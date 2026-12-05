@@ -1,0 +1,648 @@
+{
+ "subject": "chemistry",
+ "year": 2017,
+ "fetchedAt": "2026-12-02T10:51:35.328793+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "f39e74c4-4522-463e-a0b5-90cbc7147ba6",
+   "question": "The general formula of alkanones is",
+   "option": {
+    "a": "RCHO",
+    "b": "RCOR'",
+    "c": "RCOOH",
+    "d": "RCOOR"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "296a26eb-7b2e-4b51-884e-097ca4bb6f68",
+   "question": "The constituent common to duralumin and alnico is",
+   "option": {
+    "a": "Co",
+    "b": "Mn",
+    "c": "Al",
+    "d": "Mg"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "76db8d4c-de0d-4892-a6af-517faa86fa5a",
+   "question": "The shape of the S-orbital is",
+   "option": {
+    "a": "elliptical",
+    "b": "spiral",
+    "c": "circular",
+    "d": "spherical"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "dfc0c5e6-239f-4c4e-b9fd-a25fdcf61ea9",
+   "question": "Aluminium hydroxide is used in the dyeing industry as a",
+   "option": {
+    "a": "dye",
+    "b": "dispersant",
+    "c": "salt",
+    "d": "mordant"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "be4a3ce6-3dd5-4547-92e7-a0090d680c79",
+   "question": "The tincture of iodine means iodine dissolved in",
+   "option": {
+    "a": "ethanol",
+    "b": "bromine chloride",
+    "c": "chlorine water",
+    "d": "water"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "0491e059-bff8-418b-82ca-9ed3401f9f44",
+   "question": "Temporary hard water is formed when rain water containing dissolved carbon (IV) oxide flows over deposits of",
+   "option": {
+    "a": "CaCO₃",
+    "b": "Na₂CO₃",
+    "c": "Na₂SO₄",
+    "d": "CaSO₄"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3c9eae2b-d184-43ea-baf3-ec7d94c25b12",
+   "question": "The acid anhydride that will produce weak acid in water is",
+   "option": {
+    "a": "SO₃",
+    "b": "NO₂",
+    "c": "SO₂",
+    "d": "CO₂"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "78c5a2a5-9e45-4d84-81c4-7f9d5567fa4a",
+   "question": "The process that occurs when two equivalent forms of a compound are in equilibrium is",
+   "option": {
+    "a": "Isotopy",
+    "b": "Resonance",
+    "c": "Isomerism",
+    "d": "Reforming"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2215e565-9cf1-471b-acbf-8cabc9fdfa9b",
+   "question": "In the laboratory preparation of ethyl ethanoate, the water present in the mixture is removed using",
+   "option": {
+    "a": "Anhydrous CaCl₂",
+    "b": "Concentrated NaCO₃",
+    "c": "Dilute NaOH",
+    "d": "Concentrated H₂SO₄"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "46ced18e-ba12-4be2-8061-20e34bc9cd33",
+   "question": "The constituent of air necessary in the rusting process are",
+   "option": {
+    "a": "O₂ and H₂O",
+    "b": "Ar and CO₂",
+    "c": "CO₂ and H₂O",
+    "d": "O₂ and CO₂"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "f6f71f58-e226-4c7b-bfd4-13bea039e3b4",
+   "question": "For a general equation of the nature xP + yQ → mR + nS, the expression for the equilibrium constant is",
+   "option": {
+    "a": "k[P]ˣ[Q]ʸ",
+    "b": "[P]ˣ[Q]ʸ / [R]ᵐ[S]ⁿ",
+    "c": "[R]ᵐ[S]ⁿ / [P]ˣ[Q]ʸ",
+    "d": "m[R]n[S] / x[P]y[Q]"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "1022462a-7fe1-44ac-9f7c-72fecf9013dd",
+   "question": "A given mass of gas occupies 2 dm³ at 300 K. At what temperature will its volume be doubled, keeping the pressure constant?",
+   "option": {
+    "a": "400 K",
+    "b": "480 K",
+    "c": "550 K",
+    "d": "600 K"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "90818656-06aa-4a68-96e0-9c3e71b988ea",
+   "question": "The oxidation number of iodine in KIO₃ is",
+   "option": {
+    "a": "7",
+    "b": "3",
+    "c": "5",
+    "d": "6"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "0b644b3b-3a23-4852-afcd-dc5830f16759",
+   "question": "An isomer of C₅H₁₂ is",
+   "option": {
+    "a": "2-ethyl butane",
+    "b": "butane",
+    "c": "2-methyl butane",
+    "d": "2-methyl propane"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "cc6e9d8f-186f-40ab-929b-1c0e64c026fe",
+   "question": "When few drops of concentrated trioxonitrate (V) acid is added to an unknown sample and warmed, an intense yellow colouration is observed. The likely functional group present in the sample is",
+   "option": {
+    "a": "NH₂RCHCOOH",
+    "b": "CHO",
+    "c": "CO",
+    "d": "CNH₂"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "cb2bd2c3-c052-425a-a4d8-43a0656e1cbd",
+   "question": "A sample of orange juice is found to have a pH of 3.80. What is the concentration of the hydroxide ion in the juice?",
+   "option": {
+    "a": "1.6 × 10⁻⁴",
+    "b": "6.3 × 10⁻¹¹",
+    "c": "6.3 × 10⁻⁴",
+    "d": "1.6 × 10⁻¹¹"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "89bbb513-feb2-44b7-9b0d-2ee15d66be69",
+   "question": "Incomplete oxidation of ethanol yields",
+   "option": {
+    "a": "CH₃COOH",
+    "b": "CH₃COCH₃",
+    "c": "CH₃CH₂OCH₂CH₃",
+    "d": "CH₃CHO"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2fed5192-30a4-4b97-81a0-b622824c3d63",
+   "question": "The salt formed from a weak acid and a strong base hydrolyzes in water to form",
+   "option": {
+    "a": "A saturated solution",
+    "b": "an acidic solution",
+    "c": "a buffer solution",
+    "d": "an alkaline solution"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "e619c6a5-d9ab-4683-bcb9-7d0dea2e3fda",
+   "question": "The ideal gas laws and equations are true for all gases at",
+   "option": {
+    "a": "low pressures and lower temperatures",
+    "b": "low temperatures and high pressures",
+    "c": "high pressures and high temperatures",
+    "d": "low pressure and high temperatures"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ea10654c-55d1-4471-83b6-eefd6b3d8c21",
+   "question": "When ΔH is negative, a reaction is said to be",
+   "option": {
+    "a": "endothermic",
+    "b": "exothermic",
+    "c": "reversible",
+    "d": "ionic"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "5ecec455-4f7d-44ad-90fa-f2bef7df0570",
+   "question": "²²⁶₈₈Ra → ˣ₈₆Rn + alpha particle. What is the value of x?",
+   "option": {
+    "a": "226",
+    "b": "220",
+    "c": "227",
+    "d": "222"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "84ad448c-04a0-4028-a9c9-0eb2c14f7f55",
+   "question": "The shape of ammonia molecules is",
+   "option": {
+    "a": "trigonal pyramidal",
+    "b": "octahedral",
+    "c": "square planar",
+    "d": "tetrahedral"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6c3850a8-a058-4e4b-af28-ebf5df965e48",
+   "question": "The mass of silver deposited when a current of 10 A is passed through a solution of silver salt for 4830 s is [Ag = 108, F = 96500 C mol⁻¹]",
+   "option": {
+    "a": "54.0 g",
+    "b": "27.0 g",
+    "c": "13.5 g",
+    "d": "108.0 g"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "66dd1ea2-b471-44e1-9a5d-5bf576311861",
+   "question": "Tin is unaffected by air at ordinary temperature due to its",
+   "option": {
+    "a": "Low melting point",
+    "b": "Weak electropositive character",
+    "c": "High boiling point",
+    "d": "White lustrous appearance"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "e09e2e48-f8a7-47c3-b799-e5882847dd95",
+   "question": "Calculate the amount in moles of silver deposited when 9650 C of electricity is passed through a solution of silver salt [F = 96500 C mol⁻¹]",
+   "option": {
+    "a": "0.05",
+    "b": "10.8",
+    "c": "10",
+    "d": "0.1"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "727569a2-8a1c-4578-a974-3cff80120ec6",
+   "question": "The reaction of halogens with alkanes in the presence of sunlight is an example of",
+   "option": {
+    "a": "oxidation reaction",
+    "b": "addition reaction",
+    "c": "hydrogenation reaction",
+    "d": "substitution reaction"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9e6cdccb-0225-4dab-a127-41b502e36603",
+   "question": "The enzyme used in the hydrolysis of starch to dextrin and maltose is",
+   "option": {
+    "a": "lipase",
+    "b": "amylase",
+    "c": "invertase",
+    "d": "zymase"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "5b8e74b1-4633-407c-8e0d-3573300e625e",
+   "question": "The alkyl group is represented by the general formula",
+   "option": {
+    "a": "CₙH₂ₙ",
+    "b": "CₙH₂ₙ - 2",
+    "c": "CₙH₂ₙ + 1",
+    "d": "CₙH₂ₙ + 2"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "88a79717-228d-4239-9bb1-89f9c50f6465",
+   "question": "Cu₂S(g) + O₂(g) → 2Cu + SO₂(g). What is the change in the oxidation number of copper in the reaction?",
+   "option": {
+    "a": "0 to +2",
+    "b": "0 to +1",
+    "c": "+1 to 0",
+    "d": "+2 to +1"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6e86d512-41e9-4418-afb8-ff6326340678",
+   "question": "In the diagram, X is",
+   "option": {
+    "a": "SO₃",
+    "b": "SO₂",
+    "c": "S",
+    "d": "H₂S"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1777637355/ALOC-Questions/Chemistry/UTME/2017/Chemistry_2017_Q30-31_gkt7yx.png",
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "60603973-88ac-4ba6-bfdd-a2eaf0f19f9e",
+   "question": "The diagram above. Y is",
+   "option": {
+    "a": "fused CaO",
+    "b": "H₂O",
+    "c": "NaOH",
+    "d": "Concentrated H₂SO₄"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1777637355/ALOC-Questions/Chemistry/UTME/2017/Chemistry_2017_Q30-31_gkt7yx.png",
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4e70fe61-31cc-45b0-a09c-8e4a5055074f",
+   "question": "Calculate the mass of copper deposited when a current of 0.5 ampere was passed through a solution of copper (II) chloride for 45 minutes in an electrolytic cell. [Cu = 64, F = 96500 C mol⁻¹]",
+   "option": {
+    "a": "0.300 g",
+    "b": "0.250 g",
+    "c": "0.2242 g",
+    "d": "0.448 g"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b8bedf2a-e35f-44e7-ae97-d5c45543d777",
+   "question": "The IUPAC nomenclature of the structure shown (CH₂=C(CH₃)-CH₂-CH₃) is",
+   "option": {
+    "a": "3-methylbut-3-ene",
+    "b": "2-methylbut-1-ene",
+    "c": "2-ethylprop-1-ene",
+    "d": "2-methylbut-2-ene"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1777637404/ALOC-Questions/Chemistry/UTME/2017/Chemistry_2017_Q33_gwm5ho.jpg",
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "f9ea7737-d67d-4785-8c32-d9eece04fde5",
+   "question": "The reddish-brown rust on iron roofing sheets consists of",
+   "option": {
+    "a": "Fe³⁺(H₂O)₆",
+    "b": "FeO·H₂O",
+    "c": "Fe₂O₃·XH₂O",
+    "d": "Fe₃O₄·2H₂O"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c440a834-e217-4a29-b878-6493171832b2",
+   "question": "The densities of two gases, X and Y are 0.5 g dm⁻³ and 2.0 g dm⁻³ respectively. What is the rate of diffusion of X relative to Y?",
+   "option": {
+    "a": "0.1",
+    "b": "0.5",
+    "c": "2",
+    "d": "4"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2b69ac37-ce09-4df7-ae8e-43bdf0ee816f",
+   "question": "The carbon atoms in ethane are",
+   "option": {
+    "a": "sp² hybridized",
+    "b": "sp³ hybridized",
+    "c": "sp⁴ hybridized",
+    "d": "sp hybridized"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ed3c5ec6-7b15-4421-ac3d-d7389d03832f",
+   "question": "According to Charles's law, the volume of a gas becomes zero at",
+   "option": {
+    "a": "-100°C",
+    "b": "-273°C",
+    "c": "-373°C",
+    "d": "0°C"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9b72a512-c225-4632-adec-bb3bcf7232c2",
+   "question": "An oxide XO₂ has a vapour density of 32. What is the atomic mass of X?",
+   "option": {
+    "a": "20",
+    "b": "32",
+    "c": "14",
+    "d": "12"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4bd8c90f-f741-4649-bb85-6f7ff27fff06",
+   "question": "The gas that can be collected by downward displacement of air is",
+   "option": {
+    "a": "chlorine",
+    "b": "sulphur (IV) oxide",
+    "c": "carbon (IV) oxide",
+    "d": "ammonia"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "fb697236-8814-4235-a72d-76a8ebcda003",
+   "question": "In the laboratory preparation of trioxonitrate (V) acid, the nitrogen (IV) oxide formed as a by-product is removed by",
+   "option": {
+    "a": "further heating",
+    "b": "adding concentrated H₂SO₄",
+    "c": "cooling the acid solution with cold water",
+    "d": "bubbling air through the acid solution"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

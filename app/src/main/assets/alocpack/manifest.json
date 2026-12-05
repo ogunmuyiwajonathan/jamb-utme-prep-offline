@@ -1,0 +1,332 @@
+{
+  "generatedAt": "2026-12-02T11:02:37.245838+00:00",
+  "source": "https://dev.aloc.com.ng/api/v1",
+  "api": "v1",
+  "years": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "subjects": [
+    "biology",
+    "chemistry",
+    "english",
+    "mathematics",
+    "physics"
+  ],
+  "cells": [
+    {
+      "subject": "biology",
+      "year": 2012,
+      "count": 39,
+      "file": "biology/2012.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2011,
+      "count": 40,
+      "file": "biology/2011.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2010,
+      "count": 40,
+      "file": "biology/2010.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2009,
+      "count": 39,
+      "file": "biology/2009.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2008,
+      "count": 36,
+      "file": "biology/2008.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2007,
+      "count": 34,
+      "file": "biology/2007.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2006,
+      "count": 32,
+      "file": "biology/2006.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2005,
+      "count": 38,
+      "file": "biology/2005.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2004,
+      "count": 40,
+      "file": "biology/2004.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2003,
+      "count": 40,
+      "file": "biology/2003.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2024,
+      "count": 40,
+      "file": "chemistry/2024.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2023,
+      "count": 40,
+      "file": "chemistry/2023.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2022,
+      "count": 40,
+      "file": "chemistry/2022.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2021,
+      "count": 40,
+      "file": "chemistry/2021.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2020,
+      "count": 40,
+      "file": "chemistry/2020.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2019,
+      "count": 40,
+      "file": "chemistry/2019.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2018,
+      "count": 40,
+      "file": "chemistry/2018.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2017,
+      "count": 40,
+      "file": "chemistry/2017.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2016,
+      "count": 40,
+      "file": "chemistry/2016.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2015,
+      "count": 40,
+      "file": "chemistry/2015.json"
+    },
+    {
+      "subject": "english",
+      "year": 2022,
+      "count": 58,
+      "file": "english/2022.json"
+    },
+    {
+      "subject": "english",
+      "year": 2021,
+      "count": 10,
+      "file": "english/2021.json"
+    },
+    {
+      "subject": "english",
+      "year": 2020,
+      "count": 50,
+      "file": "english/2020.json"
+    },
+    {
+      "subject": "english",
+      "year": 2019,
+      "count": 60,
+      "file": "english/2019.json"
+    },
+    {
+      "subject": "english",
+      "year": 2018,
+      "count": 60,
+      "file": "english/2018.json"
+    },
+    {
+      "subject": "english",
+      "year": 2017,
+      "count": 49,
+      "file": "english/2017.json"
+    },
+    {
+      "subject": "english",
+      "year": 2016,
+      "count": 60,
+      "file": "english/2016.json"
+    },
+    {
+      "subject": "english",
+      "year": 2015,
+      "count": 60,
+      "file": "english/2015.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2024,
+      "count": 40,
+      "file": "mathematics/2024.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2023,
+      "count": 40,
+      "file": "mathematics/2023.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2022,
+      "count": 30,
+      "file": "mathematics/2022.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2021,
+      "count": 20,
+      "file": "mathematics/2021.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2020,
+      "count": 40,
+      "file": "mathematics/2020.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2019,
+      "count": 40,
+      "file": "mathematics/2019.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2018,
+      "count": 40,
+      "file": "mathematics/2018.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2017,
+      "count": 40,
+      "file": "mathematics/2017.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2016,
+      "count": 40,
+      "file": "mathematics/2016.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2015,
+      "count": 40,
+      "file": "mathematics/2015.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2024,
+      "count": 40,
+      "file": "physics/2024.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2023,
+      "count": 40,
+      "file": "physics/2023.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2022,
+      "count": 40,
+      "file": "physics/2022.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2021,
+      "count": 40,
+      "file": "physics/2021.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2020,
+      "count": 39,
+      "file": "physics/2020.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2019,
+      "count": 40,
+      "file": "physics/2019.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2018,
+      "count": 40,
+      "file": "physics/2018.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2017,
+      "count": 40,
+      "file": "physics/2017.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2016,
+      "count": 40,
+      "file": "physics/2016.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2015,
+      "count": 40,
+      "file": "physics/2015.json"
+    }
+  ],
+  "totalCells": 48,
+  "succeeded": 10,
+  "skipped": 4,
+  "failed": []
+}

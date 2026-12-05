@@ -1,0 +1,648 @@
+{
+ "subject": "mathematics",
+ "year": 2017,
+ "fetchedAt": "2026-12-02T10:41:18.119019+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "e7b95a2e-e35d-462d-8778-c6f043421339",
+   "question": "Given T = { even numbers from 1 to 12 }\nN = {common factors of 6, 8 and 12}\nFind T ∩ N",
+   "option": {
+    "a": "{2, 3}",
+    "b": "{2, 3, 4}",
+    "c": "{3, 4, 6}",
+    "d": "{2}"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "082ad2e0-c056-48e5-9b04-20578265d235",
+   "question": "What is the next number in the series 2, 1, 1/2, 1/4 ...",
+   "option": {
+    "a": "1/3",
+    "b": "2/8",
+    "c": "3/7",
+    "d": "1/8"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9e61d221-ec6e-46c2-8809-a1b380f2fcc5",
+   "question": "If U = {x : x is an integer and 1 ≤ x ≤ 20 }\nE1 = {x: x is a multiple of 3}\nE2 = {x: x is a multiple of 4} and an integer is picked at random from U, find the probability that it is not in E2",
+   "option": {
+    "a": "3/4",
+    "b": "3/10",
+    "c": "1/4",
+    "d": "1/20"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9d90d466-6234-434b-ba59-e79bf493697a",
+   "question": "The curved surface area of a cylinder 5cm high is 110cm2. Find the radius of its base\nπ = 22/7",
+   "option": {
+    "a": "2.6cm",
+    "b": "3.5cm",
+    "c": "3.6cm",
+    "d": "7.0cm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d138c0f9-f8f4-4751-996a-8e77b7b27895",
+   "question": "If two graphs Y = px<sup>2</sup> + q and y = 2x<sup>2</sup> − 1 intersect at x =2, find the value of p in terms of q",
+   "option": {
+    "a": "q − 8/7",
+    "b": "7 − q/4",
+    "c": "8 − q/2",
+    "d": "7 + q/8"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "17e710f4-ead9-4e8d-8696-0cb4de600bb0",
+   "question": "Evaluate (sin45° + sin30° ) in surd form",
+   "option": {
+    "a": "√3/2√2",
+    "b": "√3 − 1/2",
+    "c": "1/2 √2",
+    "d": "1+√2/2"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724005730/ALOC-Questions/Mathematics/2017/MATH_JAMB_2017_Q6_SOLUTION_xedzj5.jpg",
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d98a6161-1c0d-4a64-9e25-1388952b1689",
+   "question": "If y = x Sin x, find dy/dx when x = π/2",
+   "option": {
+    "a": "−π/2",
+    "b": "-1",
+    "c": "1",
+    "d": "π/2"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f8ffe1ac-419e-4808-805b-11bb59fd0b4b",
+   "question": "If temperature t is directly proportional to heat h, and when t = 20oC, h = 50 J, find t when h = 60J",
+   "option": {
+    "a": "24°C",
+    "b": "20°C",
+    "c": "34°C",
+    "d": "30°C"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "bb069591-f456-4436-83bc-f6bda96fb538",
+   "question": "Evaluate 1 - (1/5 x 2/3) + ( 5 + 2/3)",
+   "option": {
+    "a": "4",
+    "b": "3",
+    "c": "2(2/3)",
+    "d": "98/15"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8c25d930-a218-4ccb-a018-45f653be5236",
+   "question": "Given m = N√(SL/T) make T the subject of the formula",
+   "option": {
+    "a": "NSL/M",
+    "b": "N<sup>2</sup>SL/M<sup>2</sup>",
+    "c": "N<sup>2</sup>SLM",
+    "d": "NSL/M<sup>2</sup>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6e0f7b15-cf1b-46e9-a99f-16debf225df3",
+   "question": "Simplify 3<sup>n−1</sup> ×  (27<sup>n+1</sup>)/81<sup>n</sup>",
+   "option": {
+    "a": "32<sup>2n</sup>",
+    "b": "9",
+    "c": "3<sup>n</sup>",
+    "d": "3<sup>n + 1</sup>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <msup>\n      <mn>27</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mi>n</mi>\n        <mo>+</mo>\n        <mn>1</mn>\n      </mrow>\n    </msup>\n    <msup>\n      <mn>81</mn>\n      <mi>n</mi>\n    </msup>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "6d20527c-7b7f-489f-b0a1-4e9f418fcf22",
+   "question": "The locus of a point which is equidistant from the line PQ forms a",
+   "option": {
+    "a": "circle centre P",
+    "b": "pair of parallel lines each opposite to PQ",
+    "c": "circle centre Q",
+    "d": "perpendicular line to PQ"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "776b8b95-5e26-46b4-aad8-242bb7ce7da9",
+   "question": "Given the quadrilateral RSTO inscribed in the circle with O as centre. Find the size angle x and given RST = 60°",
+   "option": {
+    "a": "100o",
+    "b": "140°",
+    "c": "120°",
+    "d": "10°"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724005763/ALOC-Questions/Mathematics/2017/MATH_JAMB_2017_Q13_ynoyk0.jpg",
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "b5acbe01-f772-433e-aba7-f39f45c34ec8",
+   "question": "Find the sum of the range and the mode of the set of numbers 10, 9, 10, 9, 8, 7, 7, 10, 8, 10, 8, 4, 6, 9, 10, 9, 7, 10, 6, 5",
+   "option": {
+    "a": "16",
+    "b": "14",
+    "c": "12",
+    "d": "10"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "44260889-475c-4111-8dbc-871b474c8909",
+   "question": "The base in which the operation was performed was",
+   "option": {
+    "a": "6",
+    "b": "2",
+    "c": "4",
+    "d": "5"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724005796/ALOC-Questions/Mathematics/2017/MATH_JAMB_2017_Q16_aborgr.jpg",
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d529a756-49c8-4bf3-8e94-6dce5bb462f7",
+   "question": "The value of x + x ( xx) when x = 2 is",
+   "option": {
+    "a": "16",
+    "b": "10",
+    "c": "18",
+    "d": "24"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f7742d8f-5160-430c-8713-046d29a9c399",
+   "question": "In a regular polygon, each interior angle doubles its corresponding exterior angle. Find the number of sides of the polygon",
+   "option": {
+    "a": "8",
+    "b": "6",
+    "c": "4",
+    "d": "3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1c681117-5c86-4c2d-aa39-c6c9643d10b6",
+   "question": "A cylindrical tank has a capacity of 3080m3. What is the depth of the tank if the diameter of its base is 14m? Take pi = 22/7.",
+   "option": {
+    "a": "23m",
+    "b": "25m",
+    "c": "20m",
+    "d": "22m"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "cd02ddb7-746f-4983-929e-aaa826f34566",
+   "question": "Simplify 4√27 + 5√12 − 3√75",
+   "option": {
+    "a": "7",
+    "b": "-7",
+    "c": "-7√3",
+    "d": "7√3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e4640ab4-ffcb-423b-9516-08c18094dd69",
+   "question": "A man covered a distance of 50 miles on his first trip, on a later trip he traveled 300 miles while going 3 times as fast. His new time compared with the old distance was?",
+   "option": {
+    "a": "three times as much",
+    "b": "the same",
+    "c": "twice as much",
+    "d": "half as much"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "4a8f80d4-2794-4d42-a192-b945f9f54156",
+   "question": "In the figure, find x",
+   "option": {
+    "a": "40°",
+    "b": "55°",
+    "c": "50°",
+    "d": "60°"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724005818/ALOC-Questions/Mathematics/2017/MATH_JAMB_2017_Q22_hjbo4i.jpg",
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f1eabd44-c671-4b73-865c-5bfcdae449e3",
+   "question": "Divide 4x<sup>23</sup>  - 3x + 1 by 2x - 1",
+   "option": {
+    "a": "2x<sup>2</sup>  -x + 1",
+    "b": "2x<sup>2</sup>  - x -1",
+    "c": "2x<sup>2</sup>  + x + 1",
+    "d": "2x<sup>2</sup>  + x -1"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "df4fcb57-7905-4136-9082-81cda35f3953",
+   "question": "A car dealer bought a second-hand car for 250,000 and spent N 70,000 refurbishing it. He then sold the car for N400,000. What is the percentage gain?",
+   "option": {
+    "a": "60%",
+    "b": "32%",
+    "c": "25%",
+    "d": "20%"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "2516102f-5377-4617-9473-19fbcc199c70",
+   "question": "Find the number of ways that the letters of the word EXCELLENCE be arranged",
+   "option": {
+    "a": "(10!2!2!)/2!",
+    "b": "(10!4!)/2!",
+    "c": "10!/4!2!2!",
+    "d": "10!/2!2!"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "84e7a1e5-bbbb-4428-a7ed-117694711013",
+   "question": "Evaluate 0.00000231/0.007\n and leave the answer in standard form",
+   "option": {
+    "a": "3.3 x 10<sup>-4</sup>",
+    "b": "3.3 x 10<sup>-3</sup>",
+    "c": "3.3 x 10<sup>-5</sup>",
+    "d": "3.3 x 10<sup>-8</sup>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "2f362676-d9ba-4272-bc1c-23c62aa1c4bf",
+   "question": "If a rod 10cm in length was measured as 10.5cm, calculate the percentage error",
+   "option": {
+    "a": "5%",
+    "b": "10%",
+    "c": "8%",
+    "d": "7%"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "506952ac-a3f4-4607-9a6a-c68c2d4abf48",
+   "question": "Find the principal which amounts to ₦ 5,500 at a simple interest in 5 years at 2% per annum",
+   "option": {
+    "a": "₦ 4,900",
+    "b": "₦ 5,000",
+    "c": "₦ 4,700",
+    "d": "₦ 4,000"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "473b0147-b694-4955-bd68-26455b868b3f",
+   "question": "The pie chart shows the allocation of money to each sector in a farm. The total amount allocated to the farm is ₦ 80 000. Find the amount allocated to fertilizer",
+   "option": {
+    "a": "₦ 35, 000",
+    "b": "₦ 40,000",
+    "c": "₦ 25,000",
+    "d": "₦ 20,000"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724005849/ALOC-Questions/Mathematics/2017/MATH_JAMB_2017_Q29_a1bx8w.jpg",
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "521c2b63-f894-4616-b8e8-b74cda99c249",
+   "question": "In how many ways can the word MATHEMATICS be arranged?",
+   "option": {
+    "a": "11!/9!2!",
+    "b": "11!/9!2!2!",
+    "c": "11!/2!2!2!",
+    "d": "11!/2!2!"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "537ec068-6a6d-4a4d-a42f-7b584c7ba0c5",
+   "question": "In how many ways can the word MACICITA be arranged?",
+   "option": {
+    "a": "8!/2!",
+    "b": "8!/3!2!",
+    "c": "8!/2!2!2!",
+    "d": "8!"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "38ba42c3-e3b1-41db-a739-8e80e7594625",
+   "question": "y is inversely proportional to x and y is 6 when x = 7. Find the constant of the variation",
+   "option": {
+    "a": "47",
+    "b": "42",
+    "c": "54",
+    "d": "46"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "aaad12ab-c824-4add-a46e-9bf8f4a9c0d5",
+   "question": "Find the equation of the locus of a point p (x, y) such that pv = pw, where v= (1, 1) and w = (3, 5)",
+   "option": {
+    "a": "2x + 2y = 9",
+    "b": "2x + 3y = 8",
+    "c": "2x + y = 9",
+    "d": "x + 2y = 8"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d57d1a9b-9a27-428e-a1b6-fc16b747f516",
+   "question": "Find ∫(x<sup>2</sup>  + 3x − 5)dx",
+   "option": {
+    "a": "x3/3  - 3x2/2 - 5x + k",
+    "b": "x3/3 - 3x2/2\n + 5x + k",
+    "c": "x3/3  + 3x2/2 - 5x + k",
+    "d": "x3/3  + 3x2/2\n + 5x + k"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "804c0658-30d9-4f08-8431-9b4385ea381d",
+   "question": "In the diagram above MN is a chord of a circle KMN centre O and radius 10cm. If < MON = 140°, find, to the nearest cm, the length of the chord MN.",
+   "option": {
+    "a": "10cm",
+    "b": "19cm",
+    "c": "17cm",
+    "d": "12cm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724005931/ALOC-Questions/Mathematics/2017/MATH_JAMB_2017_Q35_znubyc.png",
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "2f9a4b5f-b614-4153-b4ba-277498f200dd",
+   "question": "Factorize completely X<sup>2</sup> +2XY+Y<sup>2</sup> +3X+3Y-18",
+   "option": {
+    "a": "(x + y + 6)(x + y -3)",
+    "b": "(x - y - 6)(x - y + 3)",
+    "c": "(x - y + 6)(x - y - 3)",
+    "d": "(x + y - 6)(x + y + 3)"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "67577d9f-771e-4323-b3cf-2a5037eac85f",
+   "question": "Make S the subject of the relation\np = s + (sm<sup>2</sup>)/nr",
+   "option": {
+    "a": "s = nrpn/r+m<sup>2</sup>",
+    "b": "s = nr + m<sup>2</sup> /mrp",
+    "c": "s = nrp/mr\n + m<sup>2</sup>",
+    "d": "s = nrp/nr\n + m<sup>2</sup>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mi>s</mi>\n      <msup>\n        <mi>m</mi>\n        <mn>2</mn>\n      </msup>\n    </mrow>\n    <mrow>\n      <mi>n</mi>\n      <mi>r</mi>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "fe122570-b072-408a-a9d2-f24995fb9de0",
+   "question": "The operation * on the set R of real number is defined by x * y = 3x + 2y − 1, find 3* − 1",
+   "option": {
+    "a": "9",
+    "b": "-9",
+    "c": "6",
+    "d": "-6"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "73135685-14d3-4e34-893d-078d8d71c752",
+   "question": "Find the gradient of the line joining the points (3, 2) and (1, 4)",
+   "option": {
+    "a": "3/2",
+    "b": "2/1",
+    "c": "-1",
+    "d": "3/2"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ac0fc244-ebd2-47a5-80f3-8567508a158f",
+   "question": "If (2√3−√2)/(√3+2√2) = m + n √ 6, find the values of m and n respectively",
+   "option": {
+    "a": "1, − 2",
+    "b": "− 2, n = 1",
+    "c": "−2/5 , 1",
+    "d": "2/3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>2</mn>\n      <msqrt>\n        <mn>3</mn>\n      </msqrt>\n      <mo>&#x2212;<!-- − --></mo>\n      <msqrt>\n        <mn>2</mn>\n      </msqrt>\n    </mrow>\n    <mrow>\n      <msqrt>\n        <mn>3</mn>\n      </msqrt>\n      <mo>+</mo>\n      <mn>2</mn>\n      <msqrt>\n        <mn>2</mn>\n      </msqrt>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "47aba9fd-4f57-432b-8a71-924f938e6d2e",
+   "question": "If α and β are the roots of the equation 3x<sup>2</sup + 5x - 2 = 0, find the value of 1/α + 1/β",
+   "option": {
+    "a": "-5/4",
+    "b": "-2/3",
+    "c": "1/2",
+    "d": "5/2"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

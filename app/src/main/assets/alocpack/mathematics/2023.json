@@ -1,0 +1,648 @@
+{
+ "subject": "mathematics",
+ "year": 2023,
+ "fetchedAt": "2026-12-02T10:47:20.340580+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "07a28ce1-e24b-48fd-957a-4e9117ee2e3f",
+   "question": "How many different 8 letter words are possible using the letters of the word SYLLABUS?",
+   "option": {
+    "a": "(8 - 1)!",
+    "b": "8!/2!",
+    "c": "8!/2!2!",
+    "d": "8!"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "40cd24db-0c19-4b61-a9a7-9c43e8588832",
+   "question": "Evaluate: 16<sup>(0.16)</sup>\n × 16<sup>(0.04)</sup>(0.04) × 2<sup>(0.2)</sup>",
+   "option": {
+    "a": "2",
+    "b": "0",
+    "c": "2<sup>0</sup>",
+    "d": "1/2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "48970460-0cb2-42be-9227-e66c2039e1f4",
+   "question": "Let '*' and '^' be two binary operations such that a * b = a<sup>2</sup>b and a ^ b = 2a + b. Find (-4 * 2) ^ (7 * -1).",
+   "option": {
+    "a": "-49",
+    "b": "64",
+    "c": "113",
+    "d": "15"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "37ad5ef8-d33f-4107-a643-fd80eafa02f5",
+   "question": "Evaluate ∫<sup>1</sup> <sub>0</sub> 4x−6<sup>3</sup>√x<sup>2</sup>−dx",
+   "option": {
+    "a": "- 5/8",
+    "b": "-8/5",
+    "c": "8/5",
+    "d": "5/8"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msubsup>\n    <mo>&#x222B;<!-- ∫ --></mo>\n    <mn>0</mn>\n    <mn>1</mn>\n  </msubsup>\n  <mn>4</mn>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>6</mn>\n  <mroot>\n    <msup>\n      <mi>x</mi>\n      <mn>2</mn>\n    </msup>\n    <mn>3</mn>\n  </mroot>\n  <mi>d</mi>\n  <mi>x</mi>\n</math>"
+  },
+  {
+   "id": "f2fdbdec-eb61-43ef-a84f-81023c3463da",
+   "question": "The population of a village decreased from 1,230 to 1,040 due to breakout of an epidemic. What is the percentage decrease in the population?",
+   "option": {
+    "a": "15.44%",
+    "b": "15.43%",
+    "c": "15.42%",
+    "d": "15.45%"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "2a596a12-f62a-4419-a862-df1543420a62",
+   "question": "The interior angle of a regular polygon is five times the size of its exterior angle. Identify the polygon.",
+   "option": {
+    "a": "dodecagon",
+    "b": "enneadecagon",
+    "c": "icosagon",
+    "d": "hendecagon"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "62405f55-c7e8-4ffb-8507-bcf1a931d8f9",
+   "question": "The area A of a circle is increasing at a constant rate of 1.5 cm <sup>2</sup>s<sup>−1</sup>\n. Find, to 3 significant figures, the rate at which the radius r of the circle is increasing when the area of the circle is 2 cm<sup>2</sup>\n.",
+   "option": {
+    "a": "0.200 cms<sup>−1</sup>",
+    "b": "0.798 cms<sup>−1</sup>",
+    "c": "0.300 cms<sup>−1</sup>",
+    "d": "0.299 cms<sup>−1</sup>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8c04775f-a441-487f-89f8-7d2558a7be58",
+   "question": "Make x the subject of the formula: y = (3x−9c)/(4x+5d)",
+   "option": {
+    "a": "x = −(9c−5dy)/4y−3",
+    "b": "x = 9c + 5dy/4y − 3",
+    "c": "x = 9c−5dy/4y−3",
+    "d": "x = −(9c+5dy)/4y−3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3d4bb4c9-ca7d-4b2f-bae4-d8d7afb61fe3",
+   "question": "Solve for x: 3(x – 1) ≤ 2 (x – 3)",
+   "option": {
+    "a": "x ≤ -3",
+    "b": "x ≥ -3",
+    "c": "x ≤ 3",
+    "d": "x ≥ 3"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "0f8118fe-07cd-41ab-8f8a-23ff1b4d6d27",
+   "question": "The diagram above is a circle with centre C. P, Q and S are points on the circumference. PS and SR are tangents to the circle. ∠PSR = 36<sup>o</sup>\n. Find ∠PQR",
+   "option": {
+    "a": "72<sup>o</sup>",
+    "b": "36<sup>o</sup>",
+    "c": "144<sup>o</sup>",
+    "d": "54<sup>o</sup>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724007804/ALOC-Questions/Mathematics/2023/Screenshot_2024-08-18_at_8.03.15_PM_e3llyp.png",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6e00f030-5886-4a0b-bb32-d7e8868d9544",
+   "question": "If a car runs at a constant speed and takes 4.5 hrs to run a distance of 225 km, what time will it take to run 150 km?",
+   "option": {
+    "a": "2 hrs",
+    "b": "4 hrs",
+    "c": "3 hrs",
+    "d": "1 hr"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6b8ebf25-b157-406e-8fa5-9c83ec80d04f",
+   "question": "Divide 1101001<sub>two</sub> by 101<sub>two</sub>",
+   "option": {
+    "a": "11101<sub>two</sub>",
+    "b": "111<sub>two</sub>",
+    "c": "10111<sub>two</sub>",
+    "d": "10101<sub>two</sub>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e8349d82-bc57-4e69-be6c-79cbed653a6d",
+   "question": "If (3−√3)/(2+√3) = a + b√3, what are the values a and b?",
+   "option": {
+    "a": "a = 9, b = -5",
+    "b": "a = 5, b = 9",
+    "c": "a = 9, b = 5",
+    "d": "a = -5, b = 9"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a063a5ad-281f-4782-8fe2-19d7b4bc3478",
+   "question": "Find the value of t, if the distance between the points P(–3, –14) and Q(t, –5) is 9 units.",
+   "option": {
+    "a": "3",
+    "b": "2",
+    "c": "- 3",
+    "d": "- 2"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "912c06c5-5deb-49b7-95fc-8144f0f681d8",
+   "question": "At simple interest, a man made a deposit of some money in the bank. The amount in his bank account after 10 years is three times the money deposited. If the interest rate stays the same, after how many years will the amount be five times the money deposited?",
+   "option": {
+    "a": "15 years",
+    "b": "25 years",
+    "c": "20 years",
+    "d": "30 years"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "b6a9f899-3987-4ebf-856d-1178bff41ac6",
+   "question": "Evaluate the following limit: lim <sub>(x→2)</sub> (x<sup>2</sup> + 4x − 12)/(x<sup>2</sup> − 2x)",
+   "option": {
+    "a": "4",
+    "b": "8",
+    "c": "0",
+    "d": "2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "51065221-2cf2-480a-98da-611fe27552ad",
+   "question": "The ages of students in a small primary school were recorded in the table below.  Estimate the mean",
+   "option": {
+    "a": "7.7",
+    "b": "7.5",
+    "c": "7.8",
+    "d": "7.6"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724007869/ALOC-Questions/Mathematics/2023/MATH_2023_Q32_qhpmgj.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3d0ebe66-dd2e-4dc7-b725-0c165f041c79",
+   "question": "A committee of 5 people is to be chosen from a group of 6 men and 4 women. How many committees are possible if there is to be a majority of women?",
+   "option": {
+    "a": "60",
+    "b": "15",
+    "c": "66",
+    "d": "4"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "b9a8de27-aff0-4dc3-9597-77a7da8a1817",
+   "question": "If D = [241−11−3321]\nFind |D|",
+   "option": {
+    "a": "16",
+    "b": "14",
+    "c": "-23",
+    "d": "-37"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724007932/ALOC-Questions/Mathematics/2023/Screenshot_2024-08-18_at_8.05.23_PM_octd6l.png",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow>\n    <mo>[</mo>\n    <mtable rowspacing=\"4pt\" columnspacing=\"1em\">\n      <mtr>\n        <mtd>\n          <mn>2</mn>\n        </mtd>\n        <mtd>\n          <mo>&#x2212;<!-- − --></mo>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mn>3</mn>\n        </mtd>\n      </mtr>\n      <mtr>\n        <mtd>\n          <mn>4</mn>\n        </mtd>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mn>2</mn>\n        </mtd>\n      </mtr>\n      <mtr>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mo>&#x2212;<!-- − --></mo>\n          <mn>3</mn>\n        </mtd>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n      </mtr>\n    </mtable>\n    <mo>]</mo>\n  </mrow>\n</math>"
+  },
+  {
+   "id": "7d214a6b-3ba2-496a-88fc-20c3f0ad526a",
+   "question": "A boat sails 8 km north from P to Q and then sails 6 km west from Q to R. Calculate the bearing of R from P. Give your answer to the nearest degree.",
+   "option": {
+    "a": "217<sup>o</sup>",
+    "b": "323<sup>o</sup>",
+    "c": "037<sup>o</sup>",
+    "d": "053<sup>o</sup>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3a414fe2-9ffb-4b0f-9164-8a4eb508d518",
+   "question": "A coin is thrown 3 times. What is the probability that atleast one head is obtained?",
+   "option": {
+    "a": "7/8",
+    "b": "3/8",
+    "c": "None the above",
+    "d": "1/8"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1813b220-e3e6-4605-b39b-0ec82c2e76d9",
+   "question": "Find the equation of straight line passing through (2, 3) and perpendicular to the line 3x+2y+4=0",
+   "option": {
+    "a": "3y = 5x - 2",
+    "b": "y = 5/3× − 2",
+    "c": "None of these",
+    "d": "3y = 2x + 5"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "06767f0e-297f-443e-93a5-bc4fd7369e1b",
+   "question": "Differentiate the function y = <sup>3</sup>√x<sup>2</sup>(2x − x<sup>2</sup>)",
+   "option": {
+    "a": "dy/dx=10x<sup>5/3</sup>/3−8x<sup>2/3</sup>/3",
+    "b": "dy/dx=10x<sup>2/3</sup>/3−8x<sup>5/3</sup>/3",
+    "c": "dy/dx=10x<sup>5/3</sup>/3−8x<sup>5/3</sup>/3",
+    "d": "dy/dx=10x<sup>2/3</sup>/3−8x<sup>5/3</sup>/3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mroot>\n    <msup>\n      <mi>x</mi>\n      <mn>2</mn>\n    </msup>\n    <mn>3</mn>\n  </mroot>\n  <mo stretchy=\"false\">(</mo>\n  <mn>2</mn>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo stretchy=\"false\">)</mo>\n</math>"
+  },
+  {
+   "id": "b28be595-a8ab-4503-a597-e5acfa5cdc3d",
+   "question": "Calculate the mean deviation of the first five prime numbers.",
+   "option": {
+    "a": "2.72",
+    "b": "5.6",
+    "c": "5.25",
+    "d": "13.6"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "755b1ed1-99cc-463c-8bb8-c8114e93d0f0",
+   "question": "Determine the area of the region bounded by y = 2x<sup>2</sup> + 10 and Y = 4x + 16\n.",
+   "option": {
+    "a": "18",
+    "b": "−10/3",
+    "c": "44/3",
+    "d": "64/3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ad98ffdf-e248-43c4-a1b8-ded7922e906a",
+   "question": "Find the value of y if 402<sub>y</sub> =102<sub>ten</sub>",
+   "option": {
+    "a": "4",
+    "b": "2",
+    "c": "5",
+    "d": "3"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c95369b0-cd6e-4113-a6fd-610d694df28c",
+   "question": "Find the value of y, if log (y + 8) + log (y - 8) = 2log 3 + 2log 5",
+   "option": {
+    "a": "y = ±5",
+    "b": "y = ±10",
+    "c": "y = ±17",
+    "d": "y = ±13"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6d3096cf-2e11-41d7-aa71-710b7d17d770",
+   "question": "In a group of 500 people, 350 people can speak English, and 400 people can speak French. Find how many people can speak both languages.",
+   "option": {
+    "a": "750",
+    "b": "850",
+    "c": "250",
+    "d": "150"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d693bf1b-5aac-408f-a7e4-c3052040e588",
+   "question": "Factorize: 16x<sup>4</sup>−y<sup>4</sup>",
+   "option": {
+    "a": "(2x−y)(2x+y)(4x<sup>2</sup>+y<sup>2</sup>)",
+    "b": "(2x+y)(2x+y)(4x<sup>2</sup>+y<sup>2</sup>)",
+    "c": "(2x−y)(2x−y)(4x<sup>2</sup>+y<sup>2</sup>)",
+    "d": "(2x−y)(2x+y)(4x<sup>2</sup>−y<sup>2</sup>)"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>16</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>4</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>y</mi>\n    <mn>4</mn>\n  </msup>\n</math>                                                                                                                                                                                            =                                            <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow>\n    <mo>[</mo>\n    <mtable rowspacing=\"4pt\" columnspacing=\"1em\">\n      <mtr>\n        <mtd>\n          <mn>2</mn>\n        </mtd>\n        <mtd>\n          <mo>&#x2212;<!-- − --></mo>\n          <mn>1</mn>\n        </mtd>\n      </mtr>\n      <mtr>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mn>0</mn>\n        </mtd>\n      </mtr>\n    </mtable>\n    <mo>]</mo>\n  </mrow>\n</math>"
+  },
+  {
+   "id": "431b80c0-325e-4581-a68a-404d4333627e",
+   "question": "If A = { 1, 2, 3, 4, 5, 6}, B = { 2, 4, 6, 8 }. Find (A – B) ⋃ (B – A).",
+   "option": {
+    "a": "{1, 3, 5, 8}",
+    "b": "{8}",
+    "c": "{1, 2, 3, 4, 5, 6, 8}",
+    "d": "{1, 3, 5}"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "580a1a2f-31bf-4793-9e07-731a491f9dcc",
+   "question": "A bag contains 8 red balls and some white balls. If the probability of drawing a white ball is half of the probability of drawing a red ball then find the probability of drawing a red ball and a white ball if the balls are drawn without replacement.",
+   "option": {
+    "a": "1/3",
+    "b": "2/9",
+    "c": "2/3",
+    "d": "8/33"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9dfd1cdd-2bcb-4aa0-9eae-869b185b80db",
+   "question": "The ages of students in a small primary school were recorded in the table below.                                                                               Estimate the median.",
+   "option": {
+    "a": "7.725",
+    "b": "6.225",
+    "c": "7.5",
+    "d": "6.5"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724007869/ALOC-Questions/Mathematics/2023/MATH_2023_Q32_qhpmgj.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e6851985-8779-4cd6-bb57-5deb1b5a20ed",
+   "question": "How many students scored at least 25%",
+   "option": {
+    "a": "16",
+    "b": "19",
+    "c": "3",
+    "d": "8"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724008016/ALOC-Questions/Mathematics/2023/MATH_2023_Q34_sissn4.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "5c917708-36b5-4090-a648-e197f19286c1",
+   "question": "If −2x<sup></sup> +6x<sup>2</sup> +17x - 21 is divided by (x+1), then the remainder is",
+   "option": {
+    "a": "32",
+    "b": "30",
+    "c": "-30",
+    "d": "-32"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "79553d64-38b2-4176-ad5d-b7a64719a74a",
+   "question": "Let a binary operation '*' be defined on a set A. The operation will be commutative if",
+   "option": {
+    "a": "a*b = b*a",
+    "b": "(a*b)*c = a*(b*c)",
+    "c": "(b ο c)*a = (b*a) ο (c*a)",
+    "d": "None of the above"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "94e0e6f9-d64a-47ce-99d2-9b3e2b6419b0",
+   "question": "Solve the following quadratic inequality: x<sup>2</sup> − x - 4 ≤ 2",
+   "option": {
+    "a": "−3 < x < 2",
+    "b": "−2 ≤ x ≤ 3",
+    "c": "x ≤ −2, x ≤ 3",
+    "d": "−2 < x < 3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "46ce095d-ed0a-414c-8f09-1512720b029c",
+   "question": "What is the general term of the sequence 3, 8, 13, 18, ...?",
+   "option": {
+    "a": "5n - 2",
+    "b": "5n + 2",
+    "c": "5",
+    "d": "5n"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8169ba49-73b2-477f-a179-ee921b18f4f9",
+   "question": "The locus of a point equidistant from two intersecting lines is",
+   "option": {
+    "a": "where the sum of the distances of two focal points is fixed",
+    "b": "the collection of points that are equally distant from a fixed point and a line",
+    "c": "the perpendicular bisector of the lines",
+    "d": "pair of bisectors of the angles between the two lines"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d7d2377f-0b79-493b-a2bf-66583876454e",
+   "question": "Two numbers are respectively 35% and 80% more than a third number. The ratio of the two numbers is",
+   "option": {
+    "a": "7 : 16",
+    "b": "3 : 4",
+    "c": "16 : 7",
+    "d": "4 : 3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "494f4bec-7644-49d5-a442-56d1d01a5eca",
+   "question": "The angle of elevation and depression of the top and bottom of another building, measured from the top of a 24 m tall building, is 30° and 60°, respectively. Determine the second building's height.",
+   "option": {
+    "a": "24 m",
+    "b": "32√3m",
+    "c": "24√3",
+    "d": "32 m"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

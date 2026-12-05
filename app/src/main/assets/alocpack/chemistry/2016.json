@@ -1,0 +1,648 @@
+{
+ "subject": "chemistry",
+ "year": 2016,
+ "fetchedAt": "2026-12-02T10:51:25.753454+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "c9ec1f3d-f76e-4ea4-bd70-aa8011ea528f",
+   "question": "In an electrochemical cell, polarization is caused by",
+   "option": {
+    "a": "Oxygen",
+    "b": "Hydrogen",
+    "c": "Tetraoxosulphate (IV) acid",
+    "d": "Chlorine"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ceed6ac8-ea9f-4d91-862c-8630889dfef0",
+   "question": "The condition required for corrosion to take place is the presence of",
+   "option": {
+    "a": "Oxygen and Carbon (IV) oxide",
+    "b": "Water and Oxygen",
+    "c": "Water and Carbon (IV) oxide and Oxygen",
+    "d": "Water and Carbon (IV) oxide"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "0c3c20d0-11a1-43e2-b48b-679efb23e353",
+   "question": "The enzyme used in the hydrolysis of starch to dextrin and maltose is",
+   "option": {
+    "a": "Zymase",
+    "b": "Sucrase",
+    "c": "Amylase",
+    "d": "Lactase"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "70b78c13-d98b-44f8-ad5c-22bd798d8e0f",
+   "question": "In the laboratory preparation of chlorine from concentrated hydrochloric acid in the presence of potassium tetraoxomanganate (VII), the product is dried by passing it through",
+   "option": {
+    "a": "Concentrated tetraoxosulphate (VI) acid",
+    "b": "Anhydrous calcium chloride",
+    "c": "Calcium oxide",
+    "d": "Sodium hydroxide"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "85feea44-266a-4feb-a52e-74f9c6a1f201",
+   "question": "The monomer of nylon is",
+   "option": {
+    "a": "Hydroxybenzene",
+    "b": "Hexanedioic acid",
+    "c": "Benzene-1,4-dicarboxylic acid",
+    "d": "Ethane-1,2-diol"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c901ba48-bd7d-415f-97de-0732685e5149",
+   "question": "The principle of column chromatography is based on the ability of the constituents to",
+   "option": {
+    "a": "React with the solvent in the column",
+    "b": "React with each other in the solvent in the column",
+    "c": "Dissolve in each other in the column",
+    "d": "Move at different speeds in the column"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d565048c-3d65-425e-ad36-88cabb76a760",
+   "question": "Ammonium chloride can be separated from its mixture with common salt by",
+   "option": {
+    "a": "Distillation",
+    "b": "Evaporation",
+    "c": "Decantation",
+    "d": "Sublimation"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "83a66a38-d7c6-45e5-adc0-0e071637f3aa",
+   "question": "The ability of carbon to form long chains is referred to as",
+   "option": {
+    "a": "Alkylation",
+    "b": "Acylation",
+    "c": "Carbonation",
+    "d": "Catenation"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b60a9c8e-2eb7-42a1-96f1-3fdd7e92ebdc",
+   "question": "The industrial preparation of hydrogen gas from water gas is referred to as",
+   "option": {
+    "a": "Bosch process",
+    "b": "Contact process",
+    "c": "Haber process",
+    "d": "Bayer process"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "dd2ac760-6fe6-49c5-ac2e-3ef50d1f233a",
+   "question": "The relative atomic mass of a naturally occurring lithium consisting of 90% ⁷₃Li and 10% ⁶₃Li is",
+   "option": {
+    "a": "6.2",
+    "b": "6.8",
+    "c": "7.1",
+    "d": "6.9"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "335c4b98-e8d1-4e95-b204-471190288f94",
+   "question": "The colour of litmus in an alkaline medium is",
+   "option": {
+    "a": "Red",
+    "b": "Yellow",
+    "c": "Pink",
+    "d": "Blue"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "0994cd06-814c-4081-827f-fbcbdd50fae5",
+   "question": "The compounds CH₃CH₂CHO and CH₃COCH₃ can be distinguished from each other using",
+   "option": {
+    "a": "Dilute ammonia",
+    "b": "Benedict's solution",
+    "c": "Tollen's reagent",
+    "d": "Sodium hydroxide solution"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "46e2a190-f177-441f-8822-dc176519cb9c",
+   "question": "Which of the following statements is true about 2-methylpropane and butane?",
+   "option": {
+    "a": "They have different number of carbon atoms",
+    "b": "They are members of same homologous series",
+    "c": "They have the same boiling points",
+    "d": "They have different chemical properties"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "7dc87f7d-754f-488d-b82b-900ddaa8607c",
+   "question": "The process that requires the use of hard water in its operation is",
+   "option": {
+    "a": "Tanning",
+    "b": "Bottling",
+    "c": "Laundry",
+    "d": "Dyeing"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a0dfe8b5-0937-4032-9a8a-113eab7a0c69",
+   "question": "What is the concentration of a solution containing 2 g of NaOH in 100 cm³ of solution? [Na = 23, O = 16, H = 1]",
+   "option": {
+    "a": "0.05 mol dm⁻³",
+    "b": "0.30 mol dm⁻³",
+    "c": "0.50 mol dm⁻³",
+    "d": "0.40 mol dm⁻³"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "43fdb069-863a-4335-bbca-8dad71a0d079",
+   "question": "The radioisotope used in industrial radiography for the rapid checking of faults in welds and casting is",
+   "option": {
+    "a": "Phosphorus-32",
+    "b": "Cobalt-60",
+    "c": "Carbon-14",
+    "d": "Iodine-131"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "46031b0e-f316-492f-8b47-b5bada10a309",
+   "question": "The compound produced when sodium peroxide is heated with excess sodium is",
+   "option": {
+    "a": "Na₂CO₃",
+    "b": "Na₂O",
+    "c": "NaNO₂",
+    "d": "NaOH"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d778c658-d5e8-4b41-ae56-65a4102611be",
+   "question": "The pollutant that contributes to the depletion of the ozone layer is",
+   "option": {
+    "a": "CFCs",
+    "b": "NO₂",
+    "c": "SO₂",
+    "d": "CO"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "725ce365-82dd-4e25-bd2e-5113ce5d2bf0",
+   "question": "Which of the following properties is not peculiar to matter?",
+   "option": {
+    "a": "Kinetic energy of particles increases from solid to gas",
+    "b": "Random motion of particles increases from gas to solid",
+    "c": "Orderliness of particles increases from gas to liquid",
+    "d": "Random motion of particles increases from liquid to gas"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d9597665-eac5-4533-99cd-fce671163e91",
+   "question": "Cast iron is used in making",
+   "option": {
+    "a": "Chains and agricultural implements",
+    "b": "Iron sheets and retort stand",
+    "c": "Nails and iron rods",
+    "d": "Stoves and cookers"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "7dd1953f-258f-48a4-9714-04b52daa13f1",
+   "question": "Which of the following compounds is used as a gaseous fuel?",
+   "option": {
+    "a": "CH₃-CH₂-CHO₂-COOH",
+    "b": "CH₃-C≡CH",
+    "c": "CH₃-CH₂-CH₂-CH₃",
+    "d": "CH₂=CH-CH₃"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "e3464df6-4b76-4e1e-b68b-1b2b0d1b9462",
+   "question": "The products formed when primary alkanols are oxidized using acidified potassium tetraoxomanganate (VII) are what?",
+   "option": {
+    "a": "CH₃CH₂CHO and H₂O",
+    "b": "CH₃CHO and CO₂",
+    "c": "CH₃CH₂COOH and H₂",
+    "d": "CH₃COOH and CO₂"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2bde41c5-2175-4e9d-988a-6378bb248137",
+   "question": "Alkanols have the general molecular formula",
+   "option": {
+    "a": "CₙH₂ₙ₋₂",
+    "b": "CₙH₂ₙ₊₁CHO",
+    "c": "CₙH₂ₙ₋₂OH",
+    "d": "CₙH₂ₙ₊₁OH"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "7bdf0cc4-3618-4e3e-9b73-6028260a8cf5",
+   "question": "Which of the following is not an alkali?",
+   "option": {
+    "a": "Ca(OH)₂",
+    "b": "NH₃",
+    "c": "NaOH",
+    "d": "Al(OH)₃"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "1111185a-f756-4fad-b669-ab3894ec26aa",
+   "question": "Which of the following statements is correct about the periodic table?",
+   "option": {
+    "a": "Elements in the same group have the same number of electron shells",
+    "b": "The non-metallic properties of the elements tend to decrease across each period",
+    "c": "Elements in the same period have the same number of valence electrons",
+    "d": "The valence electrons of the elements increase progressively across the period"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "5846d782-0aaf-47f1-931e-ee18e0b00896",
+   "question": "The metal whose ore can be concentrated by passing it through a magnetic separator is",
+   "option": {
+    "a": "Zn",
+    "b": "Sn",
+    "c": "Cu",
+    "d": "Ca"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6f93d04c-048e-4738-a9d8-ba9f9ae95e79",
+   "question": "An example of an acidic oxide is",
+   "option": {
+    "a": "NO",
+    "b": "CO",
+    "c": "SO₂",
+    "d": "CuO"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "526592ad-864e-4e1e-b15c-3c29df5f586a",
+   "question": "What volume of 0.5 M H₂SO₄ will exactly neutralize 20 cm³ of 0.1 M NaOH solution?",
+   "option": {
+    "a": "2.0 cm³",
+    "b": "5.0 cm³",
+    "c": "6.8 cm³",
+    "d": "8.3 cm³"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "41d7f233-6843-45c4-8c54-fbcd38d98035",
+   "question": "Diamond cannot be used",
+   "option": {
+    "a": "In making bicycle chains",
+    "b": "As abrasives",
+    "c": "In cutting glass and metals",
+    "d": "As dies for drawing wires"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d6750606-06aa-4258-8f0d-9d9e76897f6b",
+   "question": "Ethanol is soluble in water due to the presence of a",
+   "option": {
+    "a": "Carbonyl group",
+    "b": "Hydroxyl group",
+    "c": "Phenyl group",
+    "d": "Methyl group"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "40d9f3ce-661d-4038-8999-f628d2881e24",
+   "question": "The number of electronic shells contained in an atom with electron configuration 1s²2s²2p⁶3s²3p⁶4s² is",
+   "option": {
+    "a": "3",
+    "b": "2",
+    "c": "4",
+    "d": "5"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "cde438d5-4414-4c33-ba7c-724e506110b3",
+   "question": "The drying agent suitable for drying ammonia is",
+   "option": {
+    "a": "Calcium Chloride",
+    "b": "Calcium Oxide",
+    "c": "Phosphorus (V) Oxide",
+    "d": "Concentrated H₂SO₄"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b9f227eb-9c7f-47bc-9427-a2f31f580afb",
+   "question": "The arrangement of particles in crystal lattices can be studied using",
+   "option": {
+    "a": "X-rays",
+    "b": "β-rays",
+    "c": "α-rays",
+    "d": "γ-rays"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "f530f886-7a37-4d7b-aa0e-d3f3b84a76f9",
+   "question": "In the extraction of iron, the waste gas from the furnace is a mixture of",
+   "option": {
+    "a": "PH₃, CO and CO₂",
+    "b": "CO and C",
+    "c": "N₂, CO and CO₂",
+    "d": "PH₃ and CO"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a0f9ad48-4309-49db-8c00-261692963405",
+   "question": "In a neutralization reaction involving HCl and NaOH using litmus as indicator, the colour at the end point is",
+   "option": {
+    "a": "Blue",
+    "b": "Red",
+    "c": "Orange",
+    "d": "Purple"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "63b3b1ef-cb31-45a7-91ff-f2464c134f65",
+   "question": "An example of a solid emulsion is",
+   "option": {
+    "a": "Butter",
+    "b": "Hair cream",
+    "c": "Milk",
+    "d": "Cod-liver oil"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d1e771c5-9ee6-452a-9751-5ed260d18f47",
+   "question": "An isotope has an atomic number of 15 and a mass number of 31. The number of protons it contains is",
+   "option": {
+    "a": "16",
+    "b": "15",
+    "c": "31",
+    "d": "46"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "7ad47b02-9021-4ec8-8aa7-5cd0f14747b9",
+   "question": "Calculate the volume in cm³ of oxygen evolved at s.t.p when a current of 5 A is passed through acidified water for 193 s. \n\n[F = 96500 C mol⁻¹. Molar volume of a gas at s.t.p = 22.4 dm³]",
+   "option": {
+    "a": "0.056 dm³",
+    "b": "0.224 dm³",
+    "c": "224.000 dm³",
+    "d": "56.000 dm³"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "5c3f61d8-6cc9-45d5-bdd0-99edbf374b6b",
+   "question": "The gas that is used for the treatment of cancer is",
+   "option": {
+    "a": "Neon",
+    "b": "Radon",
+    "c": "Xenon",
+    "d": "Argon"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "1670f2e6-0038-4d5c-88d6-78b1026398a0",
+   "question": "A chemical reaction in which the hydration energy is greater than the lattice energy is referred to as",
+   "option": {
+    "a": "A reversible reaction",
+    "b": "A spontaneous reaction",
+    "c": "An endothermic reaction",
+    "d": "An exothermic reaction"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

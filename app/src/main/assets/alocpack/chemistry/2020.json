@@ -1,0 +1,648 @@
+{
+ "subject": "chemistry",
+ "year": 2020,
+ "fetchedAt": "2026-12-02T10:43:02.207258+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "b8553cb3-6947-418e-b469-a6c37f586cd8",
+   "question": "The electronic configuration of an element is 1S² 2S² 2P⁶ 3S² 3P³. How many unpaired electrons are there in the element?",
+   "option": {
+    "a": "5",
+    "b": "4",
+    "c": "3",
+    "d": "2"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d2606004-faf0-41ab-b5d7-794936a71fd5",
+   "question": "Which of the following can be obtained by fractional distillation?",
+   "option": {
+    "a": "Nitrogen from liquid air",
+    "b": "Sodium Chloride from sea water",
+    "c": "Iodine from solution of Iodine in carbon tetrachloride",
+    "d": "Sulphur from the solution of sulphur in carbon disulphide"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "248aa0b7-e9e1-4fa3-90b2-56e575235494",
+   "question": "Duralumin consists of aluminum, copper and?",
+   "option": {
+    "a": "Zinc and Gold",
+    "b": "Lead and Manganese",
+    "c": "Nickel and Silver",
+    "d": "Manganese and Magnesium"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "952385fb-8099-4aaf-9ade-a6686e6707ab",
+   "question": "An example of a polysaccharide is?",
+   "option": {
+    "a": "Dextrose",
+    "b": "Mannose",
+    "c": "Glucose",
+    "d": "Starch"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b4b16a27-e608-47b6-a463-77f009b90c39",
+   "question": "8g of CH₄ occupies 11.2 dm³ at S.T.P. What volume would 22g of CH₃CH₂CH₃ occupy under the same condition?",
+   "option": {
+    "a": "3.7dm³",
+    "b": "11.2dm³",
+    "c": "22.4dm³",
+    "d": "33dm³"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "bd129059-146f-4db1-8046-df42e623a7bd",
+   "question": "The best treatment for a student who accidentally poured conc tetraoxosulphate(vi) on his skin in the laboratory is to wash his skin with?",
+   "option": {
+    "a": "cool running water",
+    "b": "sodium hydroxide solution",
+    "c": "iodine solution",
+    "d": "sodium trioxonitrate(v) solution"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c5c104ad-598d-499c-8e83-3f5019e7a202",
+   "question": "Which of the gas laws does this graph illustrate?",
+   "option": {
+    "a": "Boyle",
+    "b": "Charles",
+    "c": "Gay-Lussac",
+    "d": "Graham"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1777638550/ALOC-Questions/Chemistry/UTME/2020/Chemistry_2020_Q7_vj8rdm.png",
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3532f5a2-b160-4328-bac5-83f55725f359",
+   "question": "What are the possible oxidation numbers of an element if its atomic number is 17?",
+   "option": {
+    "a": "-1 and 7",
+    "b": "-1 and 6",
+    "c": "-3 and 5",
+    "d": "-2 and 6"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9aa56d47-ac85-498c-ab22-00527a23e38e",
+   "question": "What process would coal undergo to give coal gas, coal tar, ammoniacal liquor and coke?",
+   "option": {
+    "a": "Steam distillation",
+    "b": "Destructive distillation",
+    "c": "Liquefication",
+    "d": "Hydrolysis"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d3f31b11-0ccb-4063-9f14-5bd8b9cd93b6",
+   "question": "Liquid black soap is made by boiling palm oil with liquid extract of ash. The function of the ash is to provide the?",
+   "option": {
+    "a": "Acid",
+    "b": "Ester of alkanoic acid",
+    "c": "Alkali",
+    "d": "Alkanol"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "dcce6391-5b2f-478a-82c3-e40dba24f376",
+   "question": "When water drops are added to calcium carbide in a container and the gas produced is passed through a jet and lighted, the resultant flame is called an?",
+   "option": {
+    "a": "Oxyethene",
+    "b": "Oxyhydrocarbon flame",
+    "c": "Oxyacetylene flame",
+    "d": "Oxymethane flame"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2b661b35-4a29-4e77-9268-1ad2aaef36ea",
+   "question": "Which of the following substances is a mixture?",
+   "option": {
+    "a": "Granulated sugar",
+    "b": "Seawater",
+    "c": "Sodium chloride",
+    "d": "Iron filling"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "5637e63a-8da5-4266-9e99-655a46dc3a4f",
+   "question": "If the quantity of oxygen occupying 2.76L container at a pressure of 0.825 atm and 300K is reduced by one-half, what is the pressure exerted by the remaining gas?",
+   "option": {
+    "a": "1.650atm",
+    "b": "0.825atm",
+    "c": "0.413atm",
+    "d": "0.275atm"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "92af2637-ed63-4555-a4be-f80a86442208",
+   "question": "Four elements P, Q, R and S have atomic numbers of 4, 10, 12 and 14 respectively. Which of these elements is a noble gas?",
+   "option": {
+    "a": "P",
+    "b": "Q",
+    "c": "R",
+    "d": "S"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "187deecb-0210-4a77-9e92-b90f7d940dc0",
+   "question": "The products of the thermal decomposition of ammonium trioxonitrate(v) are?",
+   "option": {
+    "a": "Nitrogen (I) Oxide and Water",
+    "b": "Ammonia and Oxide",
+    "c": "Nitrogen and Water",
+    "d": "Nitrogen (IV) Oxide and Water"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "eea1abf4-5203-4d82-90ad-67db7cc2cb48",
+   "question": "How many valence electrons are contained in the element ³¹₁₅P?",
+   "option": {
+    "a": "5",
+    "b": "4",
+    "c": "15",
+    "d": "31"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ced0e99a-5619-45e4-973d-2343d97a0d16",
+   "question": "The number of molecules of Carbon(iv)Oxide produced when 10.0g of CaCO₃ is treated with 0.2dm³ of 1 Mole of HCl in the equation CaCO₃ + 2HCl ⇒ CaCl₂ + H₂O + CO₂ is?",
+   "option": {
+    "a": "1.00 × 10²³",
+    "b": "6.02 × 10²³",
+    "c": "6.02 × 10²²",
+    "d": "6.02 × 10²⁴"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4f948279-02ed-447a-9251-b166ed952307",
+   "question": "The volume occupied by 1.58g of a gas at S.T.P is 500cm³. What is the relative molecular mass of the gas? [G.M.V at S.T.P = 22.4dm³]",
+   "option": {
+    "a": "28",
+    "b": "32",
+    "c": "44",
+    "d": "71"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "8c97bfed-f970-4f6a-8852-c513fcc4d154",
+   "question": "Which of the following gases will rekindle a brightly glowing splint?",
+   "option": {
+    "a": "NO₂",
+    "b": "NO",
+    "c": "N₂O",
+    "d": "Cl₂"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6165cdeb-3173-41aa-9510-7f5793147d1d",
+   "question": "The shape of ammonia molecule is?",
+   "option": {
+    "a": "Trigonal planar",
+    "b": "Octahedral",
+    "c": "Square planar",
+    "d": "Tetrahedral"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "91e0dd46-e7be-4943-bcee-8dd87e0fcdc2",
+   "question": "A few drops of conc HCl are added to about 10cm³ of a solution of pH 3.4. The pH of the resulting mixture is?",
+   "option": {
+    "a": "less than 3.4",
+    "b": "greater than 3.4",
+    "c": "unaltered",
+    "d": "the same as that of the pure water"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2d23237e-04a5-4881-a19f-f2f4d48ca743",
+   "question": "Chromatography is used to separate components of a mixture which differ in their rates of?",
+   "option": {
+    "a": "diffusion",
+    "b": "migration",
+    "c": "reaction",
+    "d": "sedimentation"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "f431f872-c4f5-40a6-85ff-2ef94285ed82",
+   "question": "Deliquescent substances are also?",
+   "option": {
+    "a": "efflorescent",
+    "b": "anhydrous",
+    "c": "hygroscopic",
+    "d": "insoluble"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3f780cb9-2254-4128-8ca5-1756ff961c4c",
+   "question": "Helium is used in observation balloons because it is?",
+   "option": {
+    "a": "Light and combustible",
+    "b": "light and non-combustible",
+    "c": "heavy and combustible",
+    "d": "heavy and non-combustible"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "1a1a3540-d4d0-4b68-b00d-1eaaeabf4ae8",
+   "question": "32g of anhydrous copper(ii)tetraoxosulphate(vi) dissolved in 1dm³ of water generated 13.0kJ of heat. The heat of solution is?",
+   "option": {
+    "a": "26.0kJ/mol",
+    "b": "65.0kJ/mol",
+    "c": "130.0kJ/mol",
+    "d": "260.0kJ/mol"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c8e1b29b-0c31-4da0-b156-ee959c88afef",
+   "question": "A gaseous metallic chloride MCl consists of 20.22% of M by mass. The formula of the chloride is? [M = 27, Cl = 35.5]",
+   "option": {
+    "a": "MCl",
+    "b": "MCl₂",
+    "c": "MCl₃",
+    "d": "M₂Cl₆"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "da971d01-a8e8-4f77-a3d7-ef7d1e99f34f",
+   "question": "What quantity of electricity will liberate 0.125 mole of oxygen molecules during the electrolysis of dilute sodium chloride solution?",
+   "option": {
+    "a": "24,125 C",
+    "b": "48,250 C",
+    "c": "72,375 C",
+    "d": "96,500 C"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "cb443275-eee4-4de6-99ca-0c2550975bc2",
+   "question": "Which of the following types of bonding does not involve the formation of new substances?",
+   "option": {
+    "a": "Metallic",
+    "b": "Covalent",
+    "c": "Co-ordinate",
+    "d": "Electrovalent"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "f77f9a08-0b04-4514-bd7b-ba062f526774",
+   "question": "An organic compound that does not undergo a reaction with both hydrogen cyanide and hydroxylamine can be?",
+   "option": {
+    "a": "Alkene",
+    "b": "Alkanal",
+    "c": "Alkanone",
+    "d": "Alkanoic Acid"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4ddc7cfc-d5fe-4fe0-8fbd-49b64101a019",
+   "question": "The substance often used for vulcanization of rubber is?",
+   "option": {
+    "a": "Chlorine",
+    "b": "Hydrogen peroxide",
+    "c": "Sulphur",
+    "d": "Tetraoxosulphate(vi) acid"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6636e9ad-a87a-40e3-a12f-1815152a157e",
+   "question": "The chlorinated alkane often used industrially to remove grease is?",
+   "option": {
+    "a": "Tetrachloromethane",
+    "b": "Chloromethane",
+    "c": "Trichloromethane",
+    "d": "Dichloromethane"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "f7d916ad-b762-4520-9092-f39ebbb0ff1a",
+   "question": "What mass of water is produced when 8.0g of hydrogen reacts with excess oxygen?",
+   "option": {
+    "a": "8.0g",
+    "b": "16.0g",
+    "c": "36.0g",
+    "d": "72.0g"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "150db475-1980-482f-9c4e-bb77888aaf7b",
+   "question": "Proteins in acid solution undergo?",
+   "option": {
+    "a": "Substitution",
+    "b": "Fermentation",
+    "c": "Hydrolysis",
+    "d": "Polymerisation"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "335cc147-2e61-49ee-916e-c9ea2de1010d",
+   "question": "The general formula for the Alkanals is?",
+   "option": {
+    "a": "R₂CO",
+    "b": "RCHO",
+    "c": "ROH",
+    "d": "RCOOR"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "db2f8202-2d8e-41f4-a4c4-68dced3d3069",
+   "question": "When cathode rays are deflected onto the electrode of an electrometer, the instrument becomes?",
+   "option": {
+    "a": "Bipolar",
+    "b": "Negatively charged",
+    "c": "Positively charged",
+    "d": "Neutral"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d7a6c570-fbe8-4d99-b9de-7f1db786ca81",
+   "question": "When a solid substance disappears completely as a gas on heating, the substance is said to have undergone?",
+   "option": {
+    "a": "Sublimation",
+    "b": "Crystallization",
+    "c": "Distillation",
+    "d": "Evaporation"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "07e02828-dbf8-495b-9375-dcb0b58e088c",
+   "question": "An electron can be added to a halogen atom to form a halide ion with?",
+   "option": {
+    "a": "8 valence electrons",
+    "b": "7 valence electrons",
+    "c": "2 valence electrons",
+    "d": "3 valence electrons"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "8447937b-e60d-47c4-84ab-8153d62c7d8c",
+   "question": "Aluminium hydroxide is used in the dyeing industry as a?",
+   "option": {
+    "a": "Dye",
+    "b": "Dispersant",
+    "c": "Salt",
+    "d": "Mordant"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "84a1b881-6849-4f0e-9456-bf311fa8d74b",
+   "question": "The most important element on the earth's crust is?",
+   "option": {
+    "a": "Nitrogen",
+    "b": "Hydrogen",
+    "c": "Oxygen",
+    "d": "Fluorine"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "044737ae-c8f0-48e9-8e8f-f9a9cbf58b1b",
+   "question": "To obtain pure carbon(ii)oxide from its mixture with carbon(iv)oxide, the mixture should be?",
+   "option": {
+    "a": "Passed over heated copper(ii)oxide",
+    "b": "Bubbled through water",
+    "c": "Bubbled through conc H₂SO₄",
+    "d": "Bubbled through conc NaOH"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

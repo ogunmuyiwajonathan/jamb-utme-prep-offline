@@ -1,0 +1,648 @@
+{
+ "subject": "chemistry",
+ "year": 2023,
+ "fetchedAt": "2026-12-02T10:43:40.708970+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "7f69132c-b093-41dc-a6e4-b075c27ee5cd",
+   "question": "What happens to the position of equilibrium, if a reversible exothermic reaction is subjected to a decrease in temperature?",
+   "option": {
+    "a": "The position of equilibrium shifts to the left",
+    "b": "The position of equilibrium shifts to the right.",
+    "c": "The position of equilibrium remains unchanged",
+    "d": "The reaction stops"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9f2a6001-537e-44c1-99f3-88b83a9ded49",
+   "question": "Which noble gas is radioactive and is produced as a decay product of uranium and thorium?",
+   "option": {
+    "a": "Argon",
+    "b": "Krypton",
+    "c": "Radon",
+    "d": "Neon"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "76609c51-fdd8-4465-99d5-74e8d3596203",
+   "question": "Which of the following reactions would be expected to have the highest entropy change?",
+   "option": {
+    "a": "Liquid → Gas",
+    "b": "Solid → Liquid",
+    "c": "Gas → Liquid",
+    "d": "Gas → Solid"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "be533085-dd0e-49a4-a876-d8bf0d3958cc",
+   "question": "What is the sum of the oxidation numbers in a neutral compound?",
+   "option": {
+    "a": "2",
+    "b": "-1",
+    "c": "0",
+    "d": "1"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a44fdb2c-5784-4bda-9163-b3400e33219d",
+   "question": "According to the kinetic theory of gases, the pressure exerted by a gas is due to?",
+   "option": {
+    "a": "The vibrations of gas particles.",
+    "b": "The weight of the gas particles",
+    "c": "The attractive forces between gas particles",
+    "d": "The collisions of gas particles with the container walls"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4a3154e1-faac-4cd8-8de6-eecbd17ca80e",
+   "question": "What is eutrophication?",
+   "option": {
+    "a": "The release of harmful chemicals into water bodies",
+    "b": "The excessive growth of algae due to nutrient enrichment",
+    "c": "The presence of heavy metals in water",
+    "d": "The formation of oil slicks on water surfaces"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9f7eabe2-8c71-4452-b367-08e22aa3a61a",
+   "question": "What is the name of the process by which ammonia is produced on an industrial scale?",
+   "option": {
+    "a": "Nitrogenation",
+    "b": "Ammoniation",
+    "c": "Nitrification",
+    "d": "Haber process"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4b3076f9-a228-4657-8241-647b2eda08ad",
+   "question": "Who proposed the planetary model of the atom with electrons orbiting the nucleus?",
+   "option": {
+    "a": "Erwin Schrödinger",
+    "b": "Ernest Rutherford",
+    "c": "Niels Bohr",
+    "d": "J.J. Thomson"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "54190021-d69a-442f-9829-8c81821ee4c3",
+   "question": "Which of the following is an example of an endothermic reaction?",
+   "option": {
+    "a": "Combustion of propane (C₃H₈) to produce carbon dioxide (CO₂) and water (H₂O).",
+    "b": "Burning of methane (CH₄) in the presence of oxygen",
+    "c": "Formation of table salt (NaCl) from sodium (Na) and chlorine (Cl₂).",
+    "d": "Decomposition of hydrogen peroxide (H₂O₂) into water (H₂O) and oxygen (O₂)."
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "0300f651-f9fe-41ef-9096-03f77a1806a7",
+   "question": "What happens to the value of the equilibrium constant (Kc) for a reaction if the reaction is reversed?",
+   "option": {
+    "a": "It becomes zero",
+    "b": "It becomes negative",
+    "c": "It remains the same",
+    "d": "It becomes the reciprocal of the original value"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "18904948-fc84-4315-a48f-c31675241dfe",
+   "question": "What is the chemical structure of soap and detergent molecules?",
+   "option": {
+    "a": "Hydrophilic head and hydrophobic tail",
+    "b": "Hydrophilic head and hydrophilic tail",
+    "c": "Hydrophobic head and hydrophobic tail",
+    "d": "Hydrophilic tail and hydrophobic head"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "adbaee38-86bd-42b4-8d56-a5de09685a72",
+   "question": "What is the solubility product constant (Ksp) used for?",
+   "option": {
+    "a": "To measure the total mass of a solute that can dissolve in a solvent",
+    "b": "To determine the concentration of a solute in a saturated solution",
+    "c": "To calculate the solubility of a solute in a given solvent",
+    "d": "To compare the solubilities of different solutes in the same solvent"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "38440553-5475-4019-9656-70a254115148",
+   "question": "Which trace gas in the atmosphere plays a significant role in the greenhouse effect?",
+   "option": {
+    "a": "Oxygen",
+    "b": "Argon",
+    "c": "Carbon dioxide",
+    "d": "Nitrogen"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "e432a915-440a-49d1-a2df-b05c75db352f",
+   "question": "Which of the following methods can be used to remove temporary hardness from water?",
+   "option": {
+    "a": "Boiling",
+    "b": "Filtration",
+    "c": "Sedimentation",
+    "d": "Chlorination"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "544be6b1-6211-459a-9f26-945feb3f4911",
+   "question": "What is Faraday's constant?",
+   "option": {
+    "a": "6.022 × 10²³ mol⁻¹",
+    "b": "3.00 × 10⁸ m/s",
+    "c": "9.81 m/s²",
+    "d": "96,485 C/mol"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "50398041-8fe5-482e-8b3e-cea0fd49c674",
+   "question": "A gas occupies a volume of 1.5 liters at a pressure of 2 atmospheres. If the pressure is increased to 4 atmospheres while the temperature remains constant, what will be the new volume of the gas?",
+   "option": {
+    "a": "6 liters",
+    "b": "1.5 liters",
+    "c": "0.75 liters",
+    "d": "3 liters"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "83ecfe6b-b6ea-4240-bfc4-8efdb4bd1ef1",
+   "question": "Stainless steel is an alloy made up of?",
+   "option": {
+    "a": "Iron and zinc",
+    "b": "Copper and tin",
+    "c": "Iron and chromium",
+    "d": "Iron and carbon"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "fe7d3da4-fdbc-405f-b964-a134a3640bba",
+   "question": "What is the state of matter in which particles are widely spaced and move freely with high kinetic energy?",
+   "option": {
+    "a": "Liquid",
+    "b": "Solid",
+    "c": "Plasma",
+    "d": "Gas"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ebf6cc63-eb65-4228-8da1-5dd33688e959",
+   "question": "Identify the reducing agent in the following reaction: Zn + CuSO₄ → ZnSO₄ + Cu",
+   "option": {
+    "a": "Cu",
+    "b": "Zn",
+    "c": "ZnSO₄",
+    "d": "CuSO₄"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2d931d82-3a4c-40e7-9970-72c291479791",
+   "question": "Balance the following redox reaction: Fe₂O₃ + CO → Fe + CO₂",
+   "option": {
+    "a": "Fe₂O₃ + CO → 2Fe + 2CO₂",
+    "b": "2Fe₂O₃ + 3CO → 4Fe + 3CO₂",
+    "c": "Fe₂O₃ + 2CO → 2Fe + 2CO₂",
+    "d": "Fe₂O₃ + 3CO → 2Fe + 3CO₂"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "7ac414ef-210c-4d97-ae47-7c29ec3c4b53",
+   "question": "What is the trend for ionization energy across a period in the periodic table?",
+   "option": {
+    "a": "Increases from left to right.",
+    "b": "Remains constant",
+    "c": "Varies randomly",
+    "d": "Decreases from left to right"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4fdde615-e80e-4c81-a753-1a249f744aa1",
+   "question": "Which type of chemical combination involves the transfer of electrons from one atom to another, resulting in the formation of oppositely charged ions?",
+   "option": {
+    "a": "Ionic bonding",
+    "b": "Hydrogen bonding",
+    "c": "Covalent bonding",
+    "d": "Metallic bonding"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9087ee4b-ae24-44cf-9307-a191e389447f",
+   "question": "Which of the following alkanes has a straight-chain structure?",
+   "option": {
+    "a": "Cyclopentane (C₅H₁₀)",
+    "b": "Isobutane (C₄H₁₀)",
+    "c": "2-methylpropane (C₄H₁₀)",
+    "d": "Pentane (C₅H₁₂)"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6e6b88c5-055a-4101-b05c-b93455d01e1f",
+   "question": "What is the product of the electrolysis of aqueous sodium chloride (NaCl) using inert electrodes?",
+   "option": {
+    "a": "Hydrogen gas at the cathode and chlorine gas at the anode",
+    "b": "Hydrogen gas at the cathode and oxygen gas at the anode",
+    "c": "Sodium metal at the cathode and chlorine gas at the anode",
+    "d": "Sodium metal at the cathode and oxygen gas at the anode"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d9db20cd-1297-4b91-80ed-b3c2c6f1be6b",
+   "question": "When an acidic solution is diluted, what happens to its pH?",
+   "option": {
+    "a": "It depends on the specific acid",
+    "b": "It decreases",
+    "c": "It remains the same",
+    "d": "It increases"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "12d3ad73-42f3-4d9b-90c7-6b041a85f6dc",
+   "question": "Which of the following factors does NOT affect the rate of a chemical reaction?",
+   "option": {
+    "a": "Concentration of reactants",
+    "b": "Presence of a catalyst",
+    "c": "Molecular weight of products",
+    "d": "Temperature"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "75170a41-0dc1-4e8f-8eae-17f2b773198d",
+   "question": "Which organic compound is responsible for the characteristic aroma of fruits?",
+   "option": {
+    "a": "Alkane",
+    "b": "Alkyne",
+    "c": "Ester",
+    "d": "Amine"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a4bd1a86-f46b-4eba-a014-c7a7e09a049d",
+   "question": "What is the molar mass of water (H₂O)?",
+   "option": {
+    "a": "18 g/mol",
+    "b": "22 g/mol",
+    "c": "16 g/mol",
+    "d": "12 g/mol"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "55b3742a-53e7-4a42-944d-80c34d68d9e2",
+   "question": "What is the chemical formula of rust, which is formed on the surface of iron in the presence of oxygen and moisture?",
+   "option": {
+    "a": "Fe₃O₄",
+    "b": "FeO",
+    "c": "Fe(OH)₃",
+    "d": "Fe₂O₃"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4649be18-a753-411e-978b-d1add8e33b8a",
+   "question": "How many pi (π) bonds are there in an alkene with six carbon atoms?",
+   "option": {
+    "a": "1",
+    "b": "6",
+    "c": "5",
+    "d": "3"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4ea81ded-566f-4af9-9c6c-cb5660ca6f66",
+   "question": "What is the principal ore of iron, from which iron is extracted?",
+   "option": {
+    "a": "Calcite",
+    "b": "Bauxite",
+    "c": "Magnetite",
+    "d": "Hematite"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3b2759bf-c606-4310-b870-2d98dc64e1e2",
+   "question": "Which group does calcium belong to in the periodic table?",
+   "option": {
+    "a": "Alkaline earth metals",
+    "b": "Halogens",
+    "c": "Alkali metals",
+    "d": "Noble gases"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d4855bd3-f03d-4309-8b73-2a4d5759c151",
+   "question": "Which of the following is a primary constituent of crude oil?",
+   "option": {
+    "a": "Pentane",
+    "b": "Ethanol",
+    "c": "Heptane",
+    "d": "Methane"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "05c38ff8-66d3-4caa-9fc0-1101d498537d",
+   "question": "What is the main source of carbon monoxide (CO) in urban areas?",
+   "option": {
+    "a": "Volcanic eruptions",
+    "b": "Vehicle emissions",
+    "c": "Forest fires",
+    "d": "Industrial processes"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b0b79e03-bfb4-4f20-93ab-2178204b681d",
+   "question": "What is the empirical formula of a compound containing 40.00% carbon, 6.67% hydrogen, and 53.33% oxygen by mass?",
+   "option": {
+    "a": "C₄H₈O₄",
+    "b": "CH₂O",
+    "c": "C₂H₄O₂",
+    "d": "C₃H₆O₃"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ec3ea0e6-e2c3-41d8-ace4-3a00bc5cb807",
+   "question": "Which separation technique is used to separate different pigments in a mixture based on their affinity for a stationary phase and a mobile phase?",
+   "option": {
+    "a": "Chromatography",
+    "b": "Filtration",
+    "c": "Decantation",
+    "d": "Distillation"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2afe5ec4-3463-4338-909b-a5d7f95dc27f",
+   "question": "What is the common name for ethanoic acid?",
+   "option": {
+    "a": "Acetic acid",
+    "b": "Butyric acid",
+    "c": "Propionic acid",
+    "d": "Formic acid"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b09c53dc-9009-4c43-8aab-2de5bb827251",
+   "question": "What type of reaction is involved in the formation of alkanols from alkenes?",
+   "option": {
+    "a": "Elimination reaction",
+    "b": "Redox reaction",
+    "c": "Substitution reaction",
+    "d": "Addition reaction"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6f1ffc00-6e8d-48d6-b0d2-7de5ac158f29",
+   "question": "What is the mass percentage of carbon (C) in methane (CH₄)? (The molar mass of carbon is approximately 12 g/mol.)",
+   "option": {
+    "a": "25%",
+    "b": "12%",
+    "c": "75%",
+    "d": "50%"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3382b77a-310f-44ac-86c5-6734735c6c67",
+   "question": "Which of the following is a common property of non-metals?",
+   "option": {
+    "a": "Exist as solids at room temperature",
+    "b": "Tend to gain electrons in chemical reactions",
+    "c": "High thermal conductivity",
+    "d": "Readily form cations in chemical reactions"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

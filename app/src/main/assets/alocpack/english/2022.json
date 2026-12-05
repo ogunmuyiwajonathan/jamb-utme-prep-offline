@@ -1,0 +1,936 @@
+{
+ "subject": "english",
+ "year": 2022,
+ "fetchedAt": "2026-12-02T10:40:45.475246+00:00",
+ "count": 58,
+ "data": [
+  {
+   "id": "8100aba5-a063-4d5d-bd14-15beea93216e",
+   "question": "What did the author of the book study?",
+   "option": {
+    "a": "B.Sc (Ed) Mathematics",
+    "b": "B.A English Language",
+    "c": "B.A Literary Studies",
+    "d": "BSc Political Science"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "ac3ca1dd-3711-4043-ae46-2cc7440dd69b",
+   "question": "The book described Talle as a?",
+   "option": {
+    "a": "The precious child",
+    "b": "The quiet one",
+    "c": "The friendly child",
+    "d": "the holy child"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "c7986a8b-bf5c-4cb4-a660-9e0af533617a",
+   "question": "Who was Omar's immediate sister?",
+   "option": {
+    "a": "Ummi",
+    "b": "Omar",
+    "c": "Salma",
+    "d": "Teemah"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "521de52d-5027-428e-b228-43205bc0c863",
+   "question": "Ummi's husband wanted to study law but the providence chose that he study _____",
+   "option": {
+    "a": "commerce",
+    "b": "accounting",
+    "c": "law",
+    "d": "history"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "3334e14a-6e71-42fe-892f-05b438d511f6",
+   "question": "The full meaning of IPO is ______",
+   "option": {
+    "a": "Independent Police Officer",
+    "b": "International Police Officer",
+    "c": "Investigating Police Officer",
+    "d": "Investigative Police Officer"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "60088c47-94a4-46f9-9301-fe003ff87683",
+   "question": "What is Ummi's Occupation?",
+   "option": {
+    "a": "Trader",
+    "b": "Teacher",
+    "c": "Business woman",
+    "d": "Nurse"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "fb9f0d50-8b0a-4e5d-82ba-56e62c1baa0a",
+   "question": "What is Ummi Matric Number?",
+   "option": {
+    "a": "UG0001",
+    "b": "UG00001",
+    "c": "UG001",
+    "d": "UG0011"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "202c7fac-51ca-4c43-b96d-120089807da9",
+   "question": "What is full meaning of EMEC",
+   "option": {
+    "a": "Examination Malpractice and Ethics Committee",
+    "b": "Examining Malpractice and Ethics Committee",
+    "c": "Examination Malpractice and Ethics Convention",
+    "d": "Examination Management and Ethics Committee"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "9735cf75-0091-4bca-bd41-01b8934efdd7",
+   "question": "What is the full name of Salma?",
+   "option": {
+    "a": "Salma Mohammed",
+    "b": "Salma Johnson",
+    "c": "Salma Samuel",
+    "d": "Salma Ahmed"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "4a4b05ca-aba9-48cd-bbd4-e913ab4dc55c",
+   "question": "Who was the narrator of the life changer?",
+   "option": {
+    "a": "Salma",
+    "b": "Ummi",
+    "c": "Omar",
+    "d": "Bint"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "9701adde-ba93-4561-91b8-e20f5c348b55",
+   "question": "How old is Bint ?",
+   "option": {
+    "a": "6 years old",
+    "b": "4 years old",
+    "c": "5 years old",
+    "d": "7 years old"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "f568c766-ae82-4f15-8a85-e253547ce85d",
+   "question": "What question did Bint ask her teacher?",
+   "option": {
+    "a": "How to say good morning",
+    "b": "How to say what is your name",
+    "c": "How to say you're welcome",
+    "d": "How to say that's very good"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "071203b3-8783-4ac7-ad40-e7b2556dc863",
+   "question": "Who were the people in the car?",
+   "option": {
+    "a": "Lawal and Labaran",
+    "b": "Habib and Labaran",
+    "c": "Lawal and Kabir",
+    "d": "Labara and Zarki"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "6b1e56c1-e51d-41a4-80b6-3b13e370edbd",
+   "question": "How much did Habib give Tomiwa personally?",
+   "option": {
+    "a": "Ten thousand naira",
+    "b": "Five Thousand Naira",
+    "c": "Thirty thousand naira",
+    "d": "Twenty Thousand naira"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "2295970e-032b-4e6f-9ca1-1dbe4facf6e4",
+   "question": "How much did Tomiwa give her roommates?",
+   "option": {
+    "a": "Five thousand naira",
+    "b": "Ten thousand Naira",
+    "c": "Fifteen thousand Naira",
+    "d": "Twenty thousand naira"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "00b16450-ab57-4037-90ca-e23c0e7e4731",
+   "question": "What was Omar's JAMB exam score?",
+   "option": {
+    "a": "230",
+    "b": "250",
+    "c": "220",
+    "d": "260"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "4320de91-db0f-41e3-b084-e8e8276c30cd",
+   "question": "What is the full meaning of the acronym EMAL",
+   "option": {
+    "a": "Examination Malpractice",
+    "b": "Examination misconduct",
+    "c": "Examination management",
+    "d": "Examination Manners"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "4e275bf8-194b-4eed-8de7-0e09a17cf389",
+   "question": "Who introduced the snail delicacy?",
+   "option": {
+    "a": "Salma",
+    "b": "Ngozi",
+    "c": "Ada",
+    "d": "Tomiwa"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "4290dde8-1353-4805-b962-a86bc6c6a240",
+   "question": "\"Nothing happened, My friend didn't feel like giving you her number so she gave you mine instead\" Who is the friend?",
+   "option": {
+    "a": "Salma",
+    "b": "Ada",
+    "c": "Tomiwa",
+    "d": "Ngozi"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "4c8e2458-321a-4e93-8cb1-c95e5f0544de",
+   "question": "It might be said that there is some kind of sibling rivalry between",
+   "option": {
+    "a": "Teemah and Bint",
+    "b": "Teemah and Omar",
+    "c": "Jamila and Omar",
+    "d": "Jamila and Teemah"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "aab2ecb0-3e70-4b98-8fbf-2a609de4b12e",
+   "question": "One reason the narrator had the habit of entering her children's room unannounced was because",
+   "option": {
+    "a": "to monitor their hygiene and tidiness",
+    "b": "to monitor their prayer life",
+    "c": "to check on their welfare",
+    "d": "to keep them studying their books"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "d219aa62-c855-4c66-b829-a0476fb6c131",
+   "question": "According to the story, one of the following is true",
+   "option": {
+    "a": "Tomiwa and Ngozi are neighbours",
+    "b": "Ada and Salma are course mates",
+    "c": "Salma and Tomiwa are rivals",
+    "d": "Salma and Tomiwa are roommates"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "This question is based on Khadijat Abubakar Jalli's novel, \"The Life Changer\""
+  },
+  {
+   "id": "e70ba750-377a-45bf-ba15-72e5080c84fa",
+   "question": "Early in which month did the southwest moonsoon break?",
+   "option": {
+    "a": "August",
+    "b": "May",
+    "c": "July",
+    "d": "June"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "May in Ayemenem is a hot, brooding month. The days are long and humid. The river shrinks and black crows gorge on bright mangoes in still, dust green trees. Red bananas ripen. Jackfruits burst. Dissolute blue bottles hum vacuously in the fruity air. Then they stun themselves against clear windowpanes and die, fatly baffled in the sun. The nights are clear but suffused with sloth and sullen expectations. <br><br>\nBut by early June the southwest monsoon breaks and there are three months of wind and water with short spells of sharp, glittering sunshine that thrilled children snatch to play with. The countryside turns an immodest green. Boundaries blur as tapioca fences take root and bloom. Brick walls turn mossgreen. Pepper vines snake up electric poles. Wild creepers burst through laterite banks and spilt across the flooded roads. Boats ply in the bazaars. And small fish appear in the puddles that fill the PWD potholes on the highways. It was raining when Rahel came\u000bback to Ayemenem. <br><br>\nSlanting silver ropes slammed into loose earth, ploughing it up like gunfire. The old house on the hill wore its steep, gabled roof pulled over its ears like a low hat. The walls, streaked with moss, had grown soft and bulged a little with dampness that seeped up from the ground. The wild, overgrown garden was full of the whisper and scurry of small lives.In the undergrowth, a rat snake rubbed itself against a glistening stone. Hopeful yellow bullfrogs cruised the scummy pond for mates. A drenched mongoose flashed across the leaf-strewn driveway. The house itself looked empty. The doors and windows were locked. The front verandah bare. Unfurnished. <br><br>\nBut the sky blue Plymouth with chrome tail fins was still parked outside, and inside, Baby Kochamma was still alive. She was Rahel's baby grand aunt, her grandfather's younger sister. Her name was really Navomi, Navomi Ipe, but everybody called her Baby. She became Baby Kochamma when she was old enough to be an aunt. Rahel hadn't come to see her, though.<br><br>\nNeither niece nor baby grandaunt laboured under any illusions on that account. Rahel had come to see her brother, Estha. They were two-egg twins. \"Dizygotic' doctors called them. Born from separate but simultaneously fertilized eggs. Estha Esthappen-was the older by 18 minutes. \nPassage A, 23- 26"
+  },
+  {
+   "id": "a5792112-7d2e-4be0-a88c-653470b4c8c2",
+   "question": "What rubbed itself against a glistening stone?",
+   "option": {
+    "a": "plymouth",
+    "b": "wild creepers",
+    "c": "bull frogs",
+    "d": "rat snakes"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "May in Ayemenem is a hot, brooding month. The days are long and humid. The river shrinks and black crows gorge on bright mangoes in still, dust green trees. Red bananas ripen. Jackfruits burst. Dissolute blue bottles hum vacuously in the fruity air. Then they stun themselves against clear windowpanes and die, fatly baffled in the sun. The nights are clear but suffused with sloth and sullen expectations. <br><br>\nBut by early June the southwest monsoon breaks and there are three months of wind and water with short spells of sharp, glittering sunshine that thrilled children snatch to play with. The countryside turns an immodest green. Boundaries blur as tapioca fences take root and bloom. Brick walls turn mossgreen. Pepper vines snake up electric poles. Wild creepers burst through laterite banks and spilt across the flooded roads. Boats ply in the bazaars. And small fish appear in the puddles that fill the PWD potholes on the highways. It was raining when Rahel came\u000bback to Ayemenem. <br><br>\nSlanting silver ropes slammed into loose earth, ploughing it up like gunfire. The old house on the hill wore its steep, gabled roof pulled over its ears like a low hat. The walls, streaked with moss, had grown soft and bulged a little with dampness that seeped up from the ground. The wild, overgrown garden was full of the whisper and scurry of small lives.In the undergrowth, a rat snake rubbed itself against a glistening stone. Hopeful yellow bullfrogs cruised the scummy pond for mates. A drenched mongoose flashed across the leaf-strewn driveway. The house itself looked empty. The doors and windows were locked. The front verandah bare. Unfurnished. <br><br>\nBut the sky blue Plymouth with chrome tail fins was still parked outside, and inside, Baby Kochamma was still alive. She was Rahel's baby grand aunt, her grandfather's younger sister. Her name was really Navomi, Navomi Ipe, but everybody called her Baby. She became Baby Kochamma when she was old enough to be an aunt. Rahel hadn't come to see her, though.<br><br>\nNeither niece nor baby grandaunt laboured under any illusions on that account. Rahel had come to see her brother, Estha. They were two-egg twins. \"Dizygotic' doctors called them. Born from separate but simultaneously fertilized eggs. Estha Esthappen-was the older by 18 minutes. \nPassage A, 23- 27"
+  },
+  {
+   "id": "d2dbb1cb-5d12-4eaf-a8f4-1cfc4e572c23",
+   "question": "Rachel had come to see_______.",
+   "option": {
+    "a": "Estha",
+    "b": "Kochamma",
+    "c": "Navomi Ipe",
+    "d": "no one"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "May in Ayemenem is a hot, brooding month. The days are long and humid. The river shrinks and black crows gorge on bright mangoes in still, dust green trees. Red bananas ripen. Jackfruits burst. Dissolute blue bottles hum vacuously in the fruity air. Then they stun themselves against clear windowpanes and die, fatly baffled in the sun. The nights are clear but suffused with sloth and sullen expectations. <br><br>\nBut by early June the southwest monsoon breaks and there are three months of wind and water with short spells of sharp, glittering sunshine that thrilled children snatch to play with. The countryside turns an immodest green. Boundaries blur as tapioca fences take root and bloom. Brick walls turn mossgreen. Pepper vines snake up electric poles. Wild creepers burst through laterite banks and spilt across the flooded roads. Boats ply in the bazaars. And small fish appear in the puddles that fill the PWD potholes on the highways. It was raining when Rahel came\u000bback to Ayemenem. <br><br>\nSlanting silver ropes slammed into loose earth, ploughing it up like gunfire. The old house on the hill wore its steep, gabled roof pulled over its ears like a low hat. The walls, streaked with moss, had grown soft and bulged a little with dampness that seeped up from the ground. The wild, overgrown garden was full of the whisper and scurry of small lives.In the undergrowth, a rat snake rubbed itself against a glistening stone. Hopeful yellow bullfrogs cruised the scummy pond for mates. A drenched mongoose flashed across the leaf-strewn driveway. The house itself looked empty. The doors and windows were locked. The front verandah bare. Unfurnished. <br><br>\nBut the sky blue Plymouth with chrome tail fins was still parked outside, and inside, Baby Kochamma was still alive. She was Rahel's baby grand aunt, her grandfather's younger sister. Her name was really Navomi, Navomi Ipe, but everybody called her Baby. She became Baby Kochamma when she was old enough to be an aunt. Rahel hadn't come to see her, though.<br><br>\nNeither niece nor baby grandaunt laboured under any illusions on that account. Rahel had come to see her brother, Estha. They were two-egg twins. \"Dizygotic' doctors called them. Born from separate but simultaneously fertilized eggs. Estha Esthappen-was the older by 18 minutes. \nPassage A, 23- 28"
+  },
+  {
+   "id": "95483f16-7dbe-41e9-94c7-f5e9ae58e898",
+   "question": "What was Baby's real name?",
+   "option": {
+    "a": "Navomi Ipe",
+    "b": "Estha",
+    "c": "Rachel",
+    "d": "Kochamma"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "May in Ayemenem is a hot, brooding month. The days are long and humid. The river shrinks and black crows gorge on bright mangoes in still, dust green trees. Red bananas ripen. Jackfruits burst. Dissolute blue bottles hum vacuously in the fruity air. Then they stun themselves against clear windowpanes and die, fatly baffled in the sun. The nights are clear but suffused with sloth and sullen expectations. <br><br>\nBut by early June the southwest monsoon breaks and there are three months of wind and water with short spells of sharp, glittering sunshine that thrilled children snatch to play with. The countryside turns an immodest green. Boundaries blur as tapioca fences take root and bloom. Brick walls turn mossgreen. Pepper vines snake up electric poles. Wild creepers burst through laterite banks and spilt across the flooded roads. Boats ply in the bazaars. And small fish appear in the puddles that fill the PWD potholes on the highways. It was raining when Rahel came\u000bback to Ayemenem. <br><br>\nSlanting silver ropes slammed into loose earth, ploughing it up like gunfire. The old house on the hill wore its steep, gabled roof pulled over its ears like a low hat. The walls, streaked with moss, had grown soft and bulged a little with dampness that seeped up from the ground. The wild, overgrown garden was full of the whisper and scurry of small lives.In the undergrowth, a rat snake rubbed itself against a glistening stone. Hopeful yellow bullfrogs cruised the scummy pond for mates. A drenched mongoose flashed across the leaf-strewn driveway. The house itself looked empty. The doors and windows were locked. The front verandah bare. Unfurnished. <br><br>\nBut the sky blue Plymouth with chrome tail fins was still parked outside, and inside, Baby Kochamma was still alive. She was Rahel's baby grand aunt, her grandfather's younger sister. Her name was really Navomi, Navomi Ipe, but everybody called her Baby. She became Baby Kochamma when she was old enough to be an aunt. Rahel hadn't come to see her, though.<br><br>\nNeither niece nor baby grandaunt laboured under any illusions on that account. Rahel had come to see her brother, Estha. They were two-egg twins. \"Dizygotic' doctors called them. Born from separate but simultaneously fertilized eggs. Estha Esthappen-was the older by 18 minutes. \nPassage A, 23- 29"
+  },
+  {
+   "id": "12c1a658-9b04-426e-95b9-0804dfb4968d",
+   "question": "Prison",
+   "option": {
+    "a": "rising",
+    "b": "risen",
+    "c": "potion",
+    "d": "motion"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "From the words lettered A to D, choose the word that rhymes with the given word."
+  },
+  {
+   "id": "07f4d09d-2edc-4189-8bdd-bda66d2b2116",
+   "question": "Crate",
+   "option": {
+    "a": "Great",
+    "b": "Mint",
+    "c": "Creek",
+    "d": "Treat"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "From the words lettered A to D, choose the word that rhymes with the given word."
+  },
+  {
+   "id": "c12d0957-fcbe-4f18-a810-ef17736c6f37",
+   "question": "Phone",
+   "option": {
+    "a": "frown",
+    "b": "grown",
+    "c": "gown",
+    "d": "brown"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "From the words lettered A to D, choose the word that rhymes with the given word."
+  },
+  {
+   "id": "bf177947-cfa4-43df-b796-3c8970637304",
+   "question": "Choose the word that has a different stress pattern",
+   "option": {
+    "a": "embrace",
+    "b": "suspect(V)",
+    "c": "member",
+    "d": "project(V)"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "7a82b731-6324-4eb4-9f2e-36d0a1c96fc5",
+   "question": "Choose the option that has the same consonant sound as the one represented by the letter(s) underlined.\n\nWatch<u>ed</u>",
+   "option": {
+    "a": "lived",
+    "b": "address",
+    "c": "letter",
+    "d": "match"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "39872982-4171-443c-9b9b-3b7e633f557c",
+   "question": "John's watch is made of GOLD.",
+   "option": {
+    "a": "Whose watch is made of gold?",
+    "b": "What is made of gold?",
+    "c": "Is John's watch made of silver?",
+    "d": "Is John's necklace made of gold?"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "In each of the following sentences, the word that receives the emphatic stress is written in capital letters. From the options lettered A to D, choose the appropriate answer."
+  },
+  {
+   "id": "92f879fb-a855-4fbe-99c1-409fa7b79ee1",
+   "question": "She WORKS at the hospital.",
+   "option": {
+    "a": "Who works at the hospital?",
+    "b": "Where does she work?",
+    "c": "Does she work at the hospital?",
+    "d": "What does she do at the hospital?"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "In each of the following sentences, the word that receives the emphatic stress is written in capital letters. From the options lettered A to D, choose the appropriate answer."
+  },
+  {
+   "id": "6b83823e-461b-43b0-b292-8cfce58ddaff",
+   "question": "Aderonke STATED she had a right to her privacy.",
+   "option": {
+    "a": "Did Aderonke lament she had a right to her privacy?",
+    "b": "Did Omowunmi state she had a right to her privacy?",
+    "c": "Did Aderonke state she had a right to his privacy?",
+    "d": "Did Aderonke state she had a right to her openness?"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "In each of the following sentences, the word that receives the emphatic stress is written in capital letters. From the options lettered A to D, choose the appropriate answer."
+  },
+  {
+   "id": "b715a56b-1c62-497a-b494-7a0fa054423c",
+   "question": "Choose the option that has the same consonant sound as the one represented by the letter(s) underlined.\n\nNa<u>t</u>ional",
+   "option": {
+    "a": "sugar",
+    "b": "raise",
+    "c": "glass",
+    "d": "tree"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "ae6441fa-fe6b-4740-bdec-a7e8c26ffaf4",
+   "question": "Identify the word that has the stress on the first syllable",
+   "option": {
+    "a": "Hotel",
+    "b": "Esteem",
+    "c": "Police",
+    "d": "Table"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "a686f548-e491-4d21-a352-0d8de9658416",
+   "question": "From the options lettered A-D, choose the option that is most nearly opposite in meaning to the underlined word.\n\nTwice, he was <u>repulsed</u> with heavy losses",
+   "option": {
+    "a": "repelled",
+    "b": "gratified",
+    "c": "irated",
+    "d": "shocked"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "78b856b2-bec2-46ee-bf43-969e4eead1e8",
+   "question": "I only visited Chidi. This means that",
+   "option": {
+    "a": "None of the above",
+    "b": "I didn't do anything asides visiting Chidi",
+    "c": "I didn't go with anyone to visit Chidi",
+    "d": "I visited Chidi and his friends"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "3eec0757-e98e-4b01-a13c-d0af80f6ce0b",
+   "question": "My father is <u>parsimonious</u>",
+   "option": {
+    "a": "thrifty",
+    "b": "ungenerous",
+    "c": "frugal",
+    "d": "generous"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "From the options lettered A-D, choose the option that is most nearly opposite in meaning to the underlined word."
+  },
+  {
+   "id": "bbc0ff2b-6377-48b7-989d-ab598a128e8b",
+   "question": "Last Easter was an <u>austere</u> period.",
+   "option": {
+    "a": "harsh",
+    "b": "severe",
+    "c": "prosperous",
+    "d": "sour"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "From the options lettered A-D, choose the option that is most nearly opposite in meaning to the underlined word."
+  },
+  {
+   "id": "c091bdc3-9cc9-41c6-8564-7506af55a1d5",
+   "question": "Choose the option that has the same consonant sound as the one represented by the letter(s) underlined.\n\n<u>F</u>oot",
+   "option": {
+    "a": "live",
+    "b": "vegetable",
+    "c": "traffic",
+    "d": "of"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "daf6d39d-f1f1-40d3-8d3b-aa48610f1619",
+   "question": "Choose the option that has a different vowel sound from the others",
+   "option": {
+    "a": "here",
+    "b": "beer",
+    "c": "idea",
+    "d": "head"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "5cf64c13-c5f5-456b-b7c4-6246c0015dea",
+   "question": "When did Christopher Marlowe get his first degree?",
+   "option": {
+    "a": "1587",
+    "b": "1583",
+    "c": "1593",
+    "d": "1564"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "Read the following passage and answer the questions below: <br><br>\nChristopher Marlowe, the son of Marlowe who is described as the clerk of St Mary's in the city of Canterbury, was born in 1564. He received his early education at The King's School in that city. He took the degrees of B.A. and M.A. in 1583 and 1587 respectively from Cambridge University. He started writing poems and became a renowned dramatist in the Admiral's Company. \n <br><br>\nMarlowe is known as one of the university wits, a group of dramatists along with Robert Greene, Thomas Nash, and George Peele. Marlowe is considered the greatest precursor to Shakespeare. When Marlowe came upon the English stage, the nature of drama was undeveloped. The verses in the dramas were lifeless. But Marlowe gave English drama an appropriate meter, diction, and method. It is really a matter of speculation what kind of greatness he would have achieved if his life had not been terminated (C++) in a duel after a brawl in a tavern (inn).  <br><br>\nThe literary life of Marlowe had a short span, from 1587 to 1593. During this period, he wrote five plays which were all tragedies as he had no comic vein. His tragedies like Dr Faustus, The Jew of Malta, and Edward Il are rated as some of the best works of the Elizabethan age. He also wrote an unfinished poem Hero and Leander and translated some parts of Ovid's (a Roman Poet) elegies.  <br><br>\nMarlowe's subjects are mostly heroic which appeals to the imagination of the play-goers. His heroes epitomize the spirit of the Renaissance. Each of them embodies a passion and tries to achieve lies in his development of the blank verse. He put it at any cost. But Marlowe's chief contribution aside from the old rhyming lines then  <br><br>\nemployed in the plays and used blank verse. Thus, the language of drama was brought closer to real life and drama was made ready for Shakespeare (1564-1616) to improve upon it. It is rightly said, \"No Marlowe, no Shakespeare\". \nPassage B, 45 - 46"
+  },
+  {
+   "id": "36d3d431-f879-466b-8b08-b56034f9437e",
+   "question": "How long was Christopher Marlowe's literary life?",
+   "option": {
+    "a": "6 years",
+    "b": "60 years",
+    "c": "10 years",
+    "d": "5 years"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "Read the following passage and answer the questions below: <br><br>\nChristopher Marlowe, the son of Marlowe who is described as the clerk of St Mary's in the city of Canterbury, was born in 1564. He received his early education at The King's School in that city. He took the degrees of B.A. and M.A. in 1583 and 1587 respectively from Cambridge University. He started writing poems and became a renowned dramatist in the Admiral's Company. \n <br><br>\nMarlowe is known as one of the university wits, a group of dramatists along with Robert Greene, Thomas Nash, and George Peele. Marlowe is considered the greatest precursor to Shakespeare. When Marlowe came upon the English stage, the nature of drama was undeveloped. The verses in the dramas were lifeless. But Marlowe gave English drama an appropriate meter, diction, and method. It is really a matter of speculation what kind of greatness he would have achieved if his life had not been terminated (C++) in a duel after a brawl in a tavern (inn).  <br><br>\nThe literary life of Marlowe had a short span, from 1587 to 1593. During this period, he wrote five plays which were all tragedies as he had no comic vein. His tragedies like Dr Faustus, The Jew of Malta, and Edward Il are rated as some of the best works of the Elizabethan age. He also wrote an unfinished poem Hero and Leander and translated some parts of Ovid's (a Roman Poet) elegies.  <br><br>\nMarlowe's subjects are mostly heroic which appeals to the imagination of the play-goers. His heroes epitomize the spirit of the Renaissance. Each of them embodies a passion and tries to achieve lies in his development of the blank verse. He put it at any cost. But Marlowe's chief contribution aside from the old rhyming lines then  <br><br>\nemployed in the plays and used blank verse. Thus, the language of drama was brought closer to real life and drama was made ready for Shakespeare (1564-1616) to improve upon it. It is rightly said, \"No Marlowe, no Shakespeare\". \nPassage B, 45 - 46"
+  },
+  {
+   "id": "cef43320-4ce7-49f9-8bee-a9a84eb37682",
+   "question": "My account with the bank is in the red. This means that my account is",
+   "option": {
+    "a": "heavy",
+    "b": "in danger",
+    "c": "overdrawn",
+    "d": "written in red ink"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "d78510aa-f236-492e-90d3-745c680bea96",
+   "question": "Between you and _____, he is a liar.",
+   "option": {
+    "a": "all of the above",
+    "b": "me",
+    "c": "i",
+    "d": "none of the above"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "Fill in the gap with the option that best completes the sentence."
+  },
+  {
+   "id": "7a0a381c-80fd-4df7-8adf-497cbdd76c82",
+   "question": "The secretary and treasurer did not do ____ job.",
+   "option": {
+    "a": "their",
+    "b": "all of the above",
+    "c": "none of the above",
+    "d": "his"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "Fill in the gap with the option that best completes the sentence."
+  },
+  {
+   "id": "6a0cd7b8-1d18-4507-a4a5-6a48125de0b0",
+   "question": "If James fails his examination, his teachers, his parents, his friends, or I ______ to be blame.",
+   "option": {
+    "a": "are",
+    "b": "is",
+    "c": "am",
+    "d": "not"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "Fill in the gap with the option that best completes the sentence."
+  },
+  {
+   "id": "0d8ca36d-1667-4afe-8b22-3faf08ca6308",
+   "question": "I have always found that it is helpful to have a few wise and trusted people to ________ you can turn for information and advice.",
+   "option": {
+    "a": "whom",
+    "b": "who",
+    "c": "whose",
+    "d": "that"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "Fill in the gap with the option that best completes the sentence."
+  },
+  {
+   "id": "b7d36ce9-cdcc-4f43-a1cf-784632e6b6bc",
+   "question": "We ought to stay away ______ the robbers come back",
+   "option": {
+    "a": "provided",
+    "b": "should in case",
+    "c": "although",
+    "d": "in case"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "Fill in the gap with the option that best completes the sentence."
+  },
+  {
+   "id": "24dafafd-6496-4697-bf7b-6d99178b8e5d",
+   "question": "It was _____ who killed the goat.",
+   "option": {
+    "a": "his",
+    "b": "him",
+    "c": "he",
+    "d": "us"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "Fill in the gap with the option that best completes the sentence."
+  },
+  {
+   "id": "10144121-b0a0-4bdb-8676-87384a14745b",
+   "question": "Bankole is upset as his wife does not understand his <u>predicament</u> .",
+   "option": {
+    "a": "sadness",
+    "b": "dilemma",
+    "c": "deadlock",
+    "d": "happiness"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "From the options lettered A-D, choose the option that is nearest in meaning to the underlined word."
+  },
+  {
+   "id": "5d0c4df9-95bd-4750-a6eb-678fc366166d",
+   "question": "It is wise not to depend on <u>mundane</u> things.",
+   "option": {
+    "a": "imported",
+    "b": "material",
+    "c": "attractive",
+    "d": "expensive"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "From the options lettered A-D, choose the option that is nearest in meaning to the underlined word."
+  },
+  {
+   "id": "25c37fbf-1739-417c-9ad4-1cdb0177aae8",
+   "question": "Now that the company is <u>insolvent</u> , it will shut down.",
+   "option": {
+    "a": "overworked",
+    "b": "unstable",
+    "c": "bankrupt",
+    "d": "affluent"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": "From the options lettered A-D, choose the option that is nearest in meaning to the underlined word."
+  },
+  {
+   "id": "633be88f-9b37-45bb-aa5c-2d2917f5c3c7",
+   "question": "Choose the option that has the same consonant sound as the one represented by the letter(s) underlined.\n\nMo<u>th</u>er",
+   "option": {
+    "a": "think",
+    "b": "teacher",
+    "c": "breathe",
+    "d": "watched"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "ef2250f5-26aa-4852-8443-660ce98fb6a7",
+   "question": "Pick out the option with a different rhyme",
+   "option": {
+    "a": "Roar",
+    "b": "Four",
+    "c": "Growl",
+    "d": "Bore"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "3ab03918-ef66-4a51-a1cc-8d3f5dcc317d",
+   "question": "Choose the word that has the same rhyme\n\nWatch",
+   "option": {
+    "a": "none of the above",
+    "b": "botch",
+    "c": "catch",
+    "d": "match"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "89a192b6-0439-43b5-8ae9-0f95e8b847ae",
+   "question": "Choose the option that has the same stress pattern as the given word.\n\nStudent",
+   "option": {
+    "a": "Refuse(N)",
+    "b": "Propose",
+    "c": "Rebel(V)",
+    "d": "Superb"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "english",
+   "section": ""
+  }
+ ]
+}

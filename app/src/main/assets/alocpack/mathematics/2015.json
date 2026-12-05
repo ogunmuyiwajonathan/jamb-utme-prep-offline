@@ -1,0 +1,648 @@
+{
+ "subject": "mathematics",
+ "year": 2015,
+ "fetchedAt": "2026-12-02T10:40:54.235808+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "b4ed599a-3a4c-48d1-abb6-f0ff7bf911bd",
+   "question": "In a town of 6250 inhabitants, there were 62 births during 1984. Find the percentage birth rate",
+   "option": {
+    "a": "3%",
+    "b": "1.0%",
+    "c": "2.5%",
+    "d": "5.40%"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "da786e8c-622a-4244-ab95-36b3e8849dbc",
+   "question": "Simplify 1¼ ÷ (2 ÷ ¼ of 28)",
+   "option": {
+    "a": "1 (3/8)",
+    "b": "2 (3/4)",
+    "c": "4 (3/8)",
+    "d": "3 (1/5)"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6011950a-b747-496c-9db8-3ec76cc1c0f5",
+   "question": "Factorize x<sup>2</sup> + 9x + 20",
+   "option": {
+    "a": "(x − 5)<sup>2</sup>",
+    "b": "(x + 5)(x + 4)",
+    "c": "(x – 5)(x + 3)",
+    "d": "(x + 3)<sup>2</sup>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "7f7f2bc9-e996-4fb9-a771-60a504214f6c",
+   "question": "If three staff of Myschool Limited agreed to share their salary arrears in the ration of their ages, which are 18 years, 20 years, 22 years respectively. If the sum of the money collected is N120,000.00K, How much does the second staff received?",
+   "option": {
+    "a": "N36,000",
+    "b": "N44,000",
+    "c": "N40,000",
+    "d": "N15,000"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3cf33672-b98a-41d2-af98-2efa4c43ea55",
+   "question": "X and Y are two sets such that n(X) = 15, n(Y) = 12 and n{X ∩ Y} = 7. Find ∩{X ∪ Y}",
+   "option": {
+    "a": "21",
+    "b": "22.5",
+    "c": "15",
+    "d": "20"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e7e00045-7e8e-4b15-812d-beb31569594c",
+   "question": "Find the x and z intercepts of the graph of 3x - z ≤ 9",
+   "option": {
+    "a": "(3, -9)",
+    "b": "(-3, 9)",
+    "c": "(-3, -9)",
+    "d": "(-3, 0)"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6197d3f8-30ae-443a-a3f6-9dd4f8fc7f52",
+   "question": "Simplify log<sub>10</sub> 1.5 + 3 log<sub>10</sub> 2 − log<sub>10</sub> 0.3",
+   "option": {
+    "a": "log<sub>10</sub>4",
+    "b": "log<sub>10</sub>40",
+    "c": "log<sub>10</sub>-40",
+    "d": "log<sub>10</sub>4<sup>-</sup>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "75774757-d487-4e6d-be51-bd7c08f9861d",
+   "question": "Find the total surface area of a cylinder of base radius 5cm and length 7cm ( π = 3.14)",
+   "option": {
+    "a": "17.8 cm<sup>2</sup>",
+    "b": "15.8 cm<sup>2</sup>",
+    "c": "75.4 cm<sup>2</sup>",
+    "d": "377.0 cm<sup>2</sup>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e12c38fc-2e55-4016-92a5-08978b96451c",
+   "question": "If x + y = 90 simplify (sinx+siny)<sup>2</sup> −2sinxsiny",
+   "option": {
+    "a": "1",
+    "b": "0",
+    "c": "2",
+    "d": "-1"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "84654fbc-85e0-409e-ae99-03329753003f",
+   "question": "A man with an annual salary of N2000, has allowances of N600. If Income Tax is 5%. How much income tax expenses does he pay each year?",
+   "option": {
+    "a": "15",
+    "b": "50",
+    "c": "70",
+    "d": "25"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "408cf09c-ddb3-42e9-82b2-858529e7c4ae",
+   "question": "Solve the equation 3x<sup>2</sup> − 4x − 5 = 0",
+   "option": {
+    "a": "x = 1.75 or − 0.15",
+    "b": "x = 2.12 or − 0.79",
+    "c": "x = 1.5 or − 0.34",
+    "d": "x = 2.35 or −1.23"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>x</mi>\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mo>&#x2212;<!-- − --></mo>\n      <mi>b</mi>\n      <mo>&#x00B1;<!-- ± --></mo>\n      <msqrt>\n        <msup>\n          <mi>b</mi>\n          <mrow class=\"MJX-TeXAtom-ORD\">\n            <mn>2</mn>\n          </mrow>\n        </msup>\n        <mo>&#x2212;<!-- − --></mo>\n        <mn>4</mn>\n        <mi>a</mi>\n        <mi>c</mi>\n      </msqrt>\n    </mrow>\n    <mrow>\n      <mn>2</mn>\n      <mi>a</mi>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "d7090022-89b6-4914-83cb-e8cf13866dbe",
+   "question": "The first and last term of a linear sequence (AP) are 6 and 10 respectively. If the sum of the sequence is 40. Find the number of terms",
+   "option": {
+    "a": "nth = 3",
+    "b": "nth = 4",
+    "c": "nth = 5",
+    "d": "nth = 6"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "560967a7-63d4-4874-8f5d-5f2377389c34",
+   "question": "Find the equation of a line which is form origin and passes through the point (−3, −4)",
+   "option": {
+    "a": "y = 3x/4",
+    "b": "y = 4x/3",
+    "c": "y = 2x/3",
+    "d": "y = x/2"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ff8586ac-a7f8-4480-b581-07f30455712e",
+   "question": "The amount A to which a principal P amounts at r% compound interest for n years is given by the formula A = P(1 + (r ÷ 100)<sup>n</sup>\n. Find A, if P = 126, r = 4 and n = 2.",
+   "option": {
+    "a": "N132.50K",
+    "b": "N136.30K",
+    "c": "N125.40K",
+    "d": "N257.42K"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "51ffebdd-b140-4c40-93d1-ab076fe0fe80",
+   "question": "Make x the subject of the equation\ns = 2 + t/5(x + ⅗y)",
+   "option": {
+    "a": "x = 5[(s − 2) ÷ t] - 3/5y",
+    "b": "x = 25[(s − 2) ÷ t] − 3ty",
+    "c": "x = [1 ÷ (s − 2)3ty]",
+    "d": "x = [5(s − 2) 2 ÷ 3ty] × t"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "85369254-f926-4ebb-ae78-ce1b81a3f2c4",
+   "question": "If log<sub>5</sub>20 = x, find x",
+   "option": {
+    "a": "1.761",
+    "b": "1.354",
+    "c": "1.861",
+    "d": "2.549"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "2ec4bbf4-f4aa-4957-9856-edb4c97be0c6",
+   "question": "Find at which rate per annum simple interest N525 will amount to N588 in 3 years.",
+   "option": {
+    "a": "3%",
+    "b": "2%",
+    "c": "5%",
+    "d": "4%"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "cafef1ff-6537-46ad-8f01-158d37c2afde",
+   "question": "Given that A = {1, 5, 7}\n\nB = {3, 9, 12, 15}\n\nC = {2, 4, 6, 8}\n\nFind (A ∪ B) ∪ C",
+   "option": {
+    "a": "{1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 15}",
+    "b": "{1, 2, 3, 5, 6, 8, 12, 15}",
+    "c": "{2, 4, 5, 9, 12, 15}",
+    "d": "{1, 5, 6, 7, 8, 9, 12, 15}"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "fe9ee71f-1a7b-4905-8ed6-aec7312f5fdc",
+   "question": "The extension of a stretched string is directly proportional to its tension. If the extension produced by a tension of 8 Newton’s is 2cm, find the extension produced by a tension of 12 newton’s.",
+   "option": {
+    "a": "2",
+    "b": "1",
+    "c": "0",
+    "d": "3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9f8aa6ee-dd15-4c83-870b-12db10950629",
+   "question": "Factorize x<sup>2</sup> −2x−15",
+   "option": {
+    "a": "(x + 3)<sup>2</sup>",
+    "b": "(x + 5)(x − 3)",
+    "c": "(x − 5)<sup>2</sup>",
+    "d": "(x − 5)(x + 3)"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ea253140-2d10-48c6-bcf7-2f6fa35c3b49",
+   "question": "If A = (−3,5) and B = (4,−1) find the co-ordinate of the mid point",
+   "option": {
+    "a": "2, ½",
+    "b": "½ , 2",
+    "c": "1, ½",
+    "d": "0, 2"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f9c643d8-4076-4105-aa50-754bcca3ce3a",
+   "question": "Find the simple interest on N325 in 5years at 3% per annum.",
+   "option": {
+    "a": "N48.75K",
+    "b": "N50.10K",
+    "c": "N75.50K",
+    "d": "N15.75K"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f4f99704-4649-462e-87d4-53b70d1c4bd6",
+   "question": "Simplify (0.09)<sup>2</sup> and give your answer correct to 4 significant figures",
+   "option": {
+    "a": "0.81",
+    "b": "0.081",
+    "c": "0.0081",
+    "d": "8.0001"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "28822d92-cd0c-4eec-8288-982d00b384ed",
+   "question": "Simplify [1÷(x<sup>2</sup> + 3x + 2)]+[1 ÷ (x<sup>2</sup> + 5x + 6)]",
+   "option": {
+    "a": "2/(x+1)<sup>2</sup>",
+    "b": "2/(x+1)(x+2)",
+    "c": "2(x+1)(x+2)",
+    "d": "2(x+1)(x+3)"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a0586cc0-467b-4f3c-b60d-83780214ef63",
+   "question": "One bag contain 3 blue and 5 red balls, another bag contain 2 blue and 4 red balls respectively. One ball is drawn for each bag. What is the probability both balls are blue",
+   "option": {
+    "a": "2/15",
+    "b": "3/24",
+    "c": "3/21",
+    "d": "3/28"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "888b205b-deee-4311-b755-3f38c0cc332c",
+   "question": "Given that A = {3, 4, 1, 10, ⅓ }\n\nB = {4, 3,⅓, ⅓, 7}.\n\nFind A∩B",
+   "option": {
+    "a": "{}",
+    "b": "{⅓, 1, 2}",
+    "c": "{3, 4, ⅓}",
+    "d": "{1, 3, ⅓}"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "0877dd31-2bd3-40f5-9bb1-990ab0d98fe6",
+   "question": "Find x if 132<sub>x</sub>  = 70 <sub>eight</sub> .",
+   "option": {
+    "a": "5",
+    "b": "3",
+    "c": "6",
+    "d": "1"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "2ec61021-5543-422d-a62c-f9fc835e1912",
+   "question": "A man sells his new brand car for N420,000 at a gain of 15%. What did it cost him?",
+   "option": {
+    "a": "N410,000",
+    "b": "N365, 217",
+    "c": "N157, 250",
+    "d": "N257,000"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6d42f2c5-07d6-4675-92ec-b8e0e009c577",
+   "question": "Find the value of x if [1÷64<sup>(x+2)</sup>] = [4<sup>(x−3)</sup> ÷16<sup>x</sup>]",
+   "option": {
+    "a": "3/2",
+    "b": "2/3",
+    "c": "1/3",
+    "d": "-3/2"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "997f6422-93ed-49c4-9ac3-bb77187cdf94",
+   "question": "Solve x<sup>2</sup> − 2x − 3 = 0",
+   "option": {
+    "a": "x = 2 or 1",
+    "b": "x = 3 or -1",
+    "c": "x = 1 or 0",
+    "d": "x = 1 or 2"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "66c7477c-ab0a-4972-a218-d965f4656edd",
+   "question": "The volume of a cylinder whose height is 4cm and whose radius 5cm is equal to (π = 3.14)",
+   "option": {
+    "a": "3.13 cm<sup>2</sup>",
+    "b": "145 cm<sup>2</sup>",
+    "c": "314 cm<sup>2</sup>",
+    "d": "214 cm<sup>2</sup>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "cecd28f9-6de7-45bd-89d3-f84b4a41044f",
+   "question": "The probability of an event A is 1/5. The probability of B is 1/3 . The probability both A and B is 1/15. What is the probability of either event A or B or both",
+   "option": {
+    "a": "2/15",
+    "b": "3/4",
+    "c": "9/15",
+    "d": "1/15"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6d31e55e-51a6-4d03-918b-daaf37b8bff9",
+   "question": "If (159.75)10 = (x)6. Find x",
+   "option": {
+    "a": "x<sub>6</sub> = 123.34<sub>6</sub>",
+    "b": "x<sub>6</sub> = 424.5<sub>6</sub>",
+    "c": "x6<sub>6</sub> = 122.43<sub>6</sub>",
+    "d": "x<sub>6</sub> = 124.456<sub>6</sub>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": "SOLUTION: <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mtable columnalign=\"center center\" rowspacing=\"4pt\" columnspacing=\"1em\" rowlines=\"solid none\" columnlines=\"solid\">\n    <mtr>\n      <mtd>\n        <mn>6</mn>\n      </mtd>\n      <mtd>\n        <mn>159</mn>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mn>6</mn>\n      </mtd>\n      <mtd>\n        <mn>26</mn>\n        <mtext>&#xA0;rem 3</mtext>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mn>6</mn>\n      </mtd>\n      <mtd>\n        <mn>4</mn>\n        <mtext>&#xA0;rem 2</mtext>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd />\n      <mtd>\n        <mn>0</mn>\n        <mtext>&#xA0;rem 4</mtext>\n      </mtd>\n    </mtr>\n  </mtable>\n  <mo stretchy=\"false\">&#x2191;<!-- ↑ --></mo>\n</math>"
+  },
+  {
+   "id": "eef3a229-72be-409c-8a23-a649602eff44",
+   "question": "A man bought a car for N800 and sold it for N520. Find his loss per cent",
+   "option": {
+    "a": "15%",
+    "b": "25%",
+    "c": "35%",
+    "d": "10%"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3e31ebeb-99a4-440a-ae71-4c3177dd3da4",
+   "question": "Simplify 6(1/12) − 2¾ + 1½",
+   "option": {
+    "a": "3(5/6)",
+    "b": "4(5/6)",
+    "c": "2(1/6)",
+    "d": "1/3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "5f1cddcf-e99c-4778-9af3-d4627db6ea0d",
+   "question": "Find the distance between the points (-2,-3) and (-2,4)",
+   "option": {
+    "a": "3m",
+    "b": "2.4m",
+    "c": "3.2m",
+    "d": "7.0m"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "21c88f03-1618-4d95-ac25-4e97ebb8ee2b",
+   "question": "Determine the third term of a geometrical progression whose first and second term are 2 and 54 respectively",
+   "option": {
+    "a": "1458",
+    "b": "1485",
+    "c": "1345",
+    "d": "1258"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "4f956913-2d0e-45dd-bf14-22824a87fe61",
+   "question": "Given that S and T are sets of real numbers such that S = {x : 0 ≤\n x ≤ 5} and T = {x : − 2 < x < 3} Find S ∪ T",
+   "option": {
+    "a": "−3 < x < ≤3",
+    "b": "−2< x < ≤5",
+    "c": "2< x < ≥ −5",
+    "d": "−1< x ≥ ≤2"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c8802d85-5433-4761-a3c4-42dbb65f5616",
+   "question": "If an investor invest N450,000 in a certain organization in order to yield X as a return of N25,000. Find the return on an investment of N700,000 by Y in the same organization.",
+   "option": {
+    "a": "N14,950.50K",
+    "b": "N25,150.30K",
+    "c": "N15,000.00K",
+    "d": "N38,888.90K"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "552d02a5-5592-45c2-a2c1-891c5be494d5",
+   "question": "Evaluate log<sub>7</sub>17",
+   "option": {
+    "a": "1.35",
+    "b": "1.353",
+    "c": "1.455",
+    "d": "0.455"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

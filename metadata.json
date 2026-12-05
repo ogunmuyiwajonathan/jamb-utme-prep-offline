@@ -1,0 +1,6 @@
+{
+  "name": "NaijaPrep",
+  "description": "Offline-first Nigerian JAMB UTME CBT simulator with 4-subject timed tests, calculator, Mistake Bank, ALOC past questions sync, and built-in Gemini AI Tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,632 @@
+{
+ "subject": "biology",
+ "year": 2012,
+ "fetchedAt": "2026-12-02T11:04:40.154647+00:00",
+ "count": 39,
+ "data": [
+  {
+   "id": "3d753380-55df-48ce-9659-cf5ede3f36ba",
+   "question": "Which of the following is most advanced in the evolutionary trend of animals?",
+   "option": {
+    "a": "Liver fluke",
+    "b": "Earthworm",
+    "c": "Snail",
+    "d": "cockroach"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "b9a4c23c-1a7c-4ab5-82dd-4159ff0b9ce8",
+   "question": "Which of the following is the lowest category of  classification?",
+   "option": {
+    "a": "Class",
+    "b": "species",
+    "c": "Family",
+    "d": "Genus"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "98fe1837-708b-4804-9001-f5ef566481ca",
+   "question": "Plants  that show secondary growth are usually found among the",
+   "option": {
+    "a": "thallophytes",
+    "b": "pteridophytes",
+    "c": "monocotyledons",
+    "d": "dicotyledons"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "52e7bd91-f8d9-4002-ace8-a7ff9bb2f2fe",
+   "question": "The fungi are a distinct group of eukaryotes mainly  because they have",
+   "option": {
+    "a": "spores",
+    "b": "no chlorophyll",
+    "c": "many fruiting bodies",
+    "d": "sexual and asexual reproduction"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "8f842c84-0142-4777-8ae9-f05a47affd9c",
+   "question": "An arthropod that is destructive at the early stage of its life cycle is",
+   "option": {
+    "a": "butterfly",
+    "b": "mosquito",
+    "c": "bee",
+    "d": "millipede"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "d8d9b31e-4f16-48d7-b49c-2cc3a4d1aab6",
+   "question": "An animal body that can be cut along its axis in any plane to give two identical parts is said to be",
+   "option": {
+    "a": "radically  symmetrical",
+    "b": "bilaterally symmetrical",
+    "c": "asymmetrical",
+    "d": "symmetrical"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "23a75a21-66c8-4d71-9c6d-65ae289db2e8",
+   "question": "Which  of the following possesses mammary gland?",
+   "option": {
+    "a": "Dogfish",
+    "b": "Whale",
+    "c": "Shark",
+    "d": "Catfish"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "73dd8b11-2b51-4aa5-ab73-7125f2d50b54",
+   "question": "The feature  that links birds to reptiles in evolution is the possession of",
+   "option": {
+    "a": "feathers",
+    "b": "beak",
+    "c": "skeleton",
+    "d": "scales"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "648a8ab5-83ec-4c4e-b744-0ca62e13d896",
+   "question": "Counter shading is an adaptive  feature that enables animals to",
+   "option": {
+    "a": "flight enemies",
+    "b": "remain undetected",
+    "c": "warn enemies",
+    "d": "attract mates"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "66e26e48-bfe0-4c1e-aa2c-ceadf1d514c6",
+   "question": "Which of the following plant structures lacks a waterproof of cuticle?",
+   "option": {
+    "a": "leaf",
+    "b": "stem",
+    "c": "root",
+    "d": "shoot"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "5fe6ace9-12ea-428e-bcb9-44ba863094b8",
+   "question": "In the mammalian male reproductive system, the part that serves as a passage for both urine and semen is the",
+   "option": {
+    "a": "urethra",
+    "b": "ureter",
+    "c": "bladder",
+    "d": "seminal vesicle"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "0e20fe1d-3fea-48a4-aa66-a3ffa477003a",
+   "question": "In plants, which of the  following is required in minute quantities  for growth?",
+   "option": {
+    "a": "copper",
+    "b": "potassium",
+    "c": "phosphorous",
+    "d": "sodium"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "7c17e7f9-bfd8-43ce-ab4a-dd51a5d06913",
+   "question": "Which of the following organisms is both parasitic and  autotrophic?",
+   "option": {
+    "a": "Sundew",
+    "b": "Loranthus",
+    "c": "Rhizopus",
+    "d": "tapeworm"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "2a76310e-3b52-4365-ad67-3159e5625dfa",
+   "question": "A function of the hydrochloric acid produced in the human stomach during digestion is to",
+   "option": {
+    "a": "neutralize the effect of bile",
+    "b": "coagulate milk protein and emulsify fats",
+    "c": "stop the action of ptyalin",
+    "d": "break up food into smaller particles"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "277dfa41-f2cc-49ce-b8a5-083efb67e0f1",
+   "question": "Which of the following is a polysaccharide?",
+   "option": {
+    "a": "Glucose",
+    "b": "sucrose",
+    "c": "Maltose",
+    "d": "Cellulose"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "ed2f7eed-4938-4db7-ba0a-8401d6fc61b2",
+   "question": "In the kidney of mammals, the site of ultra filtration is the",
+   "option": {
+    "a": "urinferous tuble",
+    "b": "Bowman capsule",
+    "c": "loop of Henle",
+    "d": "renal tuble"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "73c5961b-b9ff-4bca-be46-5e231cf3df44",
+   "question": "Which of the following  is involved1 in secondary  thickening in plants?",
+   "option": {
+    "a": "collenchyma  and  xylem cells",
+    "b": "Vascular cambium and collenchyma’s cells",
+    "c": "vascular cambium and cork cambium",
+    "d": "Cork cambium and sclerenchyma"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "f9a5c733-4bfd-42bb-9684-f402d12dd4b1",
+   "question": "An example of a fruit  that develops from a single carpel is",
+   "option": {
+    "a": "(a)okro",
+    "b": "tomato",
+    "c": "bean",
+    "d": "orange"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "8fc0759c-9d65-4b23-8fce-b99498380889",
+   "question": "Plant  growth can be artificially stimulated by the addition of",
+   "option": {
+    "a": "gibberellin",
+    "b": "kinin",
+    "c": "abscisic acid",
+    "d": "ethylene"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "1798982d-4c45-4fe3-81f8-9f4eb8bc8b2a",
+   "question": "The autonomic nervous system consists of neurons that control the",
+   "option": {
+    "a": "voluntary  muscle",
+    "b": "heart beat",
+    "c": "tongue",
+    "d": "hands"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "89f26e7c-5c83-4338-900c-360d49a147e6",
+   "question": "Plants of temperate origin can be grown in tropical areas in the vegetation zones of the",
+   "option": {
+    "a": "rain forest",
+    "b": "Guinea savanna",
+    "c": "Sudan savanna",
+    "d": "montane forest"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "d91eea3a-4216-48da-925f-b9911c2fd465",
+   "question": "The water cycle is maintained mainly by",
+   "option": {
+    "a": "evaporation  of water in the environment",
+    "b": "evaporation and condensation of water  in the environment",
+    "c": "condensation of water in the environment",
+    "d": "transpiration and respiration in plants"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "b1a70670-dc66-4e72-8b0b-3fb82f6c6bcd",
+   "question": "Organisms living in an estuarine habitat are adapted to",
+   "option": {
+    "a": "withstand   wide fluctuations in temperature",
+    "b": "survive only in water with low salinity",
+    "c": "withstand wide fluctuations in salinity",
+    "d": "feed only on phytoplankton and dead organic matter."
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "502d81fc-5f48-4782-a94a-f583cf31bdac",
+   "question": "The presence of stilt roots, pneumatophores, sunken stomata and salt glands are adaptive features of plants found in the",
+   "option": {
+    "a": "tropical rainforest",
+    "b": "mangrove swamps",
+    "c": "grassland",
+    "d": "montane forest"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "394f98b5-85de-4ced-a126-1a3e271a4a7a",
+   "question": "Which of the following animals an exist solely on the water they get from food and metabolic reactions?",
+   "option": {
+    "a": "Forest arboreal dwellers",
+    "b": "Desert dwellers",
+    "c": "forest ground dwellers",
+    "d": "rainforest dwellers"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "f3512588-d87b-4af0-81d7-107fd591ecd4",
+   "question": "The most likely first colonizers of a bare rock are",
+   "option": {
+    "a": "mosses",
+    "b": "ferns",
+    "c": "lichen",
+    "d": "fungi"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "d554768b-c14c-42ae-b4d3-f4fd87d71a12",
+   "question": "The carrying capacity of a habitat is reached when the population growth begins to",
+   "option": {
+    "a": "increase slowly",
+    "b": "increase exponentially",
+    "c": "slow down",
+    "d": "remain steady"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "27653183-4be0-4717-87f1-28a014232f10",
+   "question": "The abiotic factors that  control human population include",
+   "option": {
+    "a": "disease and famine",
+    "b": "space and rainfall",
+    "c": "flooding and earthquake",
+    "d": "temperature"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "0ddbe86d-4a72-4b68-981f-fa902c134508",
+   "question": "An indigenous method of renewing and maintaining  soil fertility is by",
+   "option": {
+    "a": "clearing farms a by burning",
+    "b": "planting one crop type",
+    "c": "adding inorganic fertilizers yearly",
+    "d": "crop rotation and shifting cultivation"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "a1c2d953-428f-4260-bf4b-146df24e8990",
+   "question": "The disease caused by water-brone pathogen include",
+   "option": {
+    "a": "gonrrhoea and poliomyelitis",
+    "b": "typhoid and syphilis",
+    "c": "tuberculosis and cholera",
+    "d": "typhoid and cholera"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "df404777-3086-4e46-b49f-906b970b8a33",
+   "question": "Which of the following is true in blood transfusion?",
+   "option": {
+    "a": "a person of blood group AB can donate blood only to another person of blood group AB",
+    "b": "Persons of blood groups A and B can donate or receive blood from each other",
+    "c": "A person of blood group AB can receive blood only from persons of blood group A or B",
+    "d": "A person of blood group O can donate only to a person of blood group O."
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "9102e0fa-70e4-49ef-8dfc-c48adce1bec4",
+   "question": "A yellow maize is planted and all the fruits obtained are of yellow seeds. When they are cross bred, yellow seeds and white seeds are obtained in a ratio 3:1. The yellow seed is said to be",
+   "option": {
+    "a": "non heritable",
+    "b": "sex linked",
+    "c": "a recessive trait",
+    "d": "a dominant trait"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "6dc4a1ff-3a37-46cd-afde-cdd35124c03a",
+   "question": "When a colour blind man marries a carrier woman. What is the probability of their offspring being colorblind?",
+   "option": {
+    "a": "25%",
+    "b": "50%",
+    "c": "75%",
+    "d": "100%"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "ee657cc5-745f-4d12-8836-ee48413b6d2f",
+   "question": "The correct base pairing for DNA is",
+   "option": {
+    "a": "adenine _ thymine and guanine_ cytosine",
+    "b": "adenine_ guanine and thymine_ cytosine",
+    "c": "adenine_ cytosine and guanine_ thymine",
+    "d": "adenine_ adenine  and cytosine_cytosine"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "bedd9ca2-0d77-4b97-a076-7b2034f0d406",
+   "question": "The short thick beak in birds is an adaptation for",
+   "option": {
+    "a": "crushing seeds",
+    "b": "sucking nectar",
+    "c": "tearing flesh",
+    "d": "straining mud"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "a2c5601b-50f6-4141-a1ea-735e010c439b",
+   "question": "The basking of Agama lizards in the sun is to",
+   "option": {
+    "a": "chance the colour of their body",
+    "b": "raise their body temperature to become active",
+    "c": "fight to defend their territories",
+    "d": "attract the female for courtship"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "f9ccf470-4d05-4a0e-bdf3-87da77acd706",
+   "question": "The significance of a very large number  of termites involved in nuptial swarming is to",
+   "option": {
+    "a": "provide birds with plenty of food",
+    "b": "ensure their perpetuation despite predatory pressure",
+    "c": "search for a favourable place to breed",
+    "d": "ensure that every individual gets a mate."
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "9131ea78-df84-4479-9425-de448dfb364a",
+   "question": "The use and disuse of body parts and the inheritance of acquired traits were used to explain",
+   "option": {
+    "a": "Darwin’s theory",
+    "b": "Lamarck’s theory",
+    "c": "genetic drift",
+    "d": "gene flow"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "9e3b069b-55c2-447e-8fc9-f0af80796583",
+   "question": "From his study of Galapagos finches, Darwin derived his theory of evolution from",
+   "option": {
+    "a": "comparative anatomy",
+    "b": "comparative physiology",
+    "c": "fossil remains",
+    "d": "comparative embryology."
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "subject": "physics",
+ "year": 2018,
+ "fetchedAt": "2026-12-02T10:49:25.844423+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "e8c91dd5-9e9d-45b2-84f3-f39b9534e417",
+   "question": "A man walks 1km due east and then 1 km due north His displacement?",
+   "option": {
+    "a": "√2 km N 45°E",
+    "b": "1 km N 30°E",
+    "c": "1 km N 15°E",
+    "d": "√2 km N 60°E"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "36a3b56c-a08f-4686-abbc-aaa460944ef3",
+   "question": "The density of 400cm³ of palm oil was 0.9gcm⁻³ before frying. If the density of the oil was 0.6gcm⁻³ after frying, assuming no loss of oil due to spilling, its new volume was?",
+   "option": {
+    "a": "1360cm³",
+    "b": "600cm³",
+    "c": "240cm³",
+    "d": "8000m³"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "136e1aab-f921-49ee-a64c-3702656892ac",
+   "question": "Natural radioactivity consists of the emission of",
+   "option": {
+    "a": "α- particles and β-rays",
+    "b": "α- particles and X-rays",
+    "c": "α- particles, β - rays and y-rays",
+    "d": "γ- rays and X-rays"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "48b82e38-61d8-4a2d-a0ea-95a0759626f1",
+   "question": "Which of the following is true of an electrical charge?",
+   "option": {
+    "a": "Positive charge means deficit electrons",
+    "b": "Negative charge means excess of electrons",
+    "c": "electric current means movement of electrons",
+    "d": "All of the above"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6dd8e30b-b7ac-4968-8fd1-f31b3399236a",
+   "question": "Which of the following does NOT describe the Image formed by a plane minor?",
+   "option": {
+    "a": "Erect",
+    "b": "Laterally inverted",
+    "c": "Same distance from mirror as object",
+    "d": "Magnified"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f1ffb7d5-e802-489f-a101-4ee1d00904e0",
+   "question": "What is the resultant resistance of the circuit in the image shown?",
+   "option": {
+    "a": "8Ω",
+    "b": "11Ω",
+    "c": "4Ω",
+    "d": "3.6Ω"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765611440/ALOC-Questions/Physics/2018/2018_Q_6_lgs4bl.jpg",
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "2573c963-2918-405e-a4b9-a745839d2735",
+   "question": "Which of the following best describes the energy changes which take place when a steam engine drives a generator which lights a lamp?",
+   "option": {
+    "a": "heat ----> Light----> Sound ----> Kinetic",
+    "b": "Kinetic ----> Light ----> Heat ----> Electricity",
+    "c": "heat ----> Kinetic ----> Electricity ----> Heat and Light",
+    "d": "electricity ----> Kinetic ----> Heat ----> Light"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "5f0911c9-a049-45d8-bd6a-6555da0ec83e",
+   "question": "Cathode rays are",
+   "option": {
+    "a": "High-energy electromagnetic waves",
+    "b": "protons",
+    "c": "neutrons",
+    "d": "streams of electrons"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d65f912c-8298-4efd-89de-753af556555c",
+   "question": "A narrow beam of white light can be split up into different Colours by a glass prism. The correct explanation is that",
+   "option": {
+    "a": "white light Is an electromagnetic wave",
+    "b": "the prism has all the colours of the white light",
+    "c": "different colours of white light travel with different speeds in glass",
+    "d": "white light has undergone total Internal reflection in the prism"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "fad94628-8b61-4711-948c-41cab803eba7",
+   "question": "The diagram shown represents a block-and-tackle pulley system on which an effort of W Newtons supports a load of 120.0N. If the efficiency of the machine is 40, then the value of W is?",
+   "option": {
+    "a": "28",
+    "b": "48.0N",
+    "c": "233.0N",
+    "d": "50.0N"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765611497/ALOC-Questions/Physics/2018/2018_Q_10_ppy08m.jpg",
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "66e552e0-ad22-4d18-8652-6446aedf076c",
+   "question": "What type of reaction is represented by the following scheme?\n²¹X + ²¹Y → ³²Z + ¹⁰n + energy",
+   "option": {
+    "a": "Fusion reaction",
+    "b": "Fission reaction",
+    "c": "Chain reaction",
+    "d": "Radioactive decay"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9460859e-8b53-4a45-b721-4dfb2fdd91c6",
+   "question": "The amount of heat needed to raise the temperature of 10kg of Copper by 1K is its",
+   "option": {
+    "a": "specific heat capacity",
+    "b": "latent heat",
+    "c": "heat capacity",
+    "d": "internal energy"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "ef4081d8-4881-4cab-a761-d2282ef8960c",
+   "question": "The electrochemical equivalent of silver is 0.0012g/C. If 36.0g of silver is to be deposited by electrolysis on a surface by passing a steady current for 5mins, the current must be?",
+   "option": {
+    "a": "6000A",
+    "b": "100A",
+    "c": "10A",
+    "d": "1A"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "1b5c301a-47bd-4544-b710-4d4998d566a7",
+   "question": "Shadows and eclipses result from the",
+   "option": {
+    "a": "refraction of light",
+    "b": "reflection of light",
+    "c": "defraction of light",
+    "d": "rectilinear propagation of light"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "fa4077d1-b7ed-483e-9e76-96d5677e7464",
+   "question": "Which of the following obeys Ohm's law?",
+   "option": {
+    "a": "all metals",
+    "b": "diode only",
+    "c": "all electrolytes",
+    "d": "glass"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "145b2afd-b0c3-43c9-84dc-b9d1454a39b9",
+   "question": "Which of the following statements are TRUE of isotopes?\nI. Isotopes of an element have the same chemical properties because they have the same number of electrons\nII. Isotopes of elements are normally separated using physical properties\nIII. Isotopes of an element have the same number of protons in their nuclei",
+   "option": {
+    "a": "I and II only",
+    "b": "I and III only",
+    "c": "II and III only",
+    "d": "I, II and III"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "c4b9066f-c27b-465a-a78b-51ef553ef3dd",
+   "question": "In the diagram given the hanging mass m2 is adjusted until m1 is on the verge of sliding. The coefficient of static",
+   "option": {
+    "a": "m₁/m₂",
+    "b": "m₁g/m₂",
+    "c": "m₂/m₁",
+    "d": "m₂g/m₁"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765611541/ALOC-Questions/Physics/2018/2018_Q_17_z9ue8y.jpg",
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7490cb1a-e429-44d9-a74e-8fc60b804277",
+   "question": "Which of the following may be used to explain a mirage?\nI. Layers of air near the road surface have varying refractive indices in hot weather\nII. Road surfaces sometimes becomes invisible in hot weather\nIII. Light from the sky can be refracted upwards after coming close to the road surface.",
+   "option": {
+    "a": "I and III only",
+    "b": "II and III only",
+    "c": "II only",
+    "d": "I, II and III"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "cb352026-1914-4da3-9641-a626fa21d58e",
+   "question": "In the diagram given if the atmospheric pressure is 760mm, the pressure in the chamber G Is",
+   "option": {
+    "a": "660mm",
+    "b": "830mm",
+    "c": "690mm",
+    "d": "860mm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765611616/ALOC-Questions/Physics/2018/2018_Q_19_mwygwr.jpg",
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a3df2c21-daca-4602-8136-4c6cde9da1ef",
+   "question": "Which of the following has the lowest internal resistance when new?",
+   "option": {
+    "a": "Leclanche cell",
+    "b": "Daniell cell",
+    "c": "Torch battery",
+    "d": "Accumulator"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f96944ae-3e31-4b38-9f7a-5f6dd8a4a2a3",
+   "question": "The pitch of an acoustic device can be increased by",
+   "option": {
+    "a": "decreasing the loudness",
+    "b": "increasing the intensity",
+    "c": "increasing the frequency",
+    "d": "decreasing the intensity"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0f6bd986-a1b1-4c4a-bdae-8496edff2793",
+   "question": "One of the features of the fission process is that",
+   "option": {
+    "a": "it leads to chain reaction",
+    "b": "its products are not radioactive",
+    "c": "neutrons are not released",
+    "d": "The sum of the masses of the reactants equals the sum of the masses of the products"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "1682e9e3-cbe3-46ac-8642-cc4ea37a9f14",
+   "question": "The linear expansivity of brass is 2 × 10⁻⁵ °C⁻¹. If the volume of a piece of brass is 15.00cm³ at 0°C, what is the volume at 100°C?",
+   "option": {
+    "a": "16.03cm³",
+    "b": "15.09cm³",
+    "c": "16.00cm³",
+    "d": "15.03cm³"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "49a034f9-e55b-47cf-8cef-99f3277d047b",
+   "question": "A lead bullet of mass 0.05 kg is fired with a velocity of 200 m/s into a lead block of mass 0.95 kg. Given that the lead block can move freely, the final kinetic energy after impact is",
+   "option": {
+    "a": "100J",
+    "b": "150J",
+    "c": "50J",
+    "d": "200J"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6c96473b-a69d-4701-9a3c-5dec0b821935",
+   "question": "In a series R-L-C circuit at resonance, the voltages across the resistor and the inductor are 30V and 40V respectively. What is the voltage across the capacitor?",
+   "option": {
+    "a": "30V",
+    "b": "70V",
+    "c": "50V",
+    "d": "40V"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d8f5df8b-c7ac-4a84-abaa-08423015fd9c",
+   "question": "If the fraction of the atoms of a radioactive material left after 120 years is 1/64, what is the half-life of the material?",
+   "option": {
+    "a": "20 years",
+    "b": "10 years",
+    "c": "2 years",
+    "d": "24 years"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "50dacf79-242a-43db-a5a6-18fe23d3b5fd",
+   "question": "In the diagram shown, which of the simple pendulum will resonate with P when set into oscillation?",
+   "option": {
+    "a": "U",
+    "b": "T",
+    "c": "R and T",
+    "d": "Q and R"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765611654/ALOC-Questions/Physics/2018/2018_Q_27_vo9k8j.jpg",
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d8336a4b-37ab-407b-b8a8-31cc36dbb184",
+   "question": "The time rate of loss of heat by a body is proportional to the",
+   "option": {
+    "a": "temperature of its surroundings",
+    "b": "temperature of the body",
+    "c": "difference in temperature between the body and its surroundings",
+    "d": "ratio of the temperature of the body to that of its surroundings"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "ab83448f-c50a-4b35-a54d-64225f83044a",
+   "question": "A positively charged rod X is brought near an uncharged metal sphere Y and is then touched by a finger with X still in place. When the finger is removed, the result is that Y has",
+   "option": {
+    "a": "no charge and a zero potential",
+    "b": "no charge and a zero potential",
+    "c": "a negative charge and a positive potential",
+    "d": "a negative charge and a negative potential"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "52900454-7695-4de8-a742-5c4ba20a5569",
+   "question": "Electrical appliances in homes are normally earthed so that",
+   "option": {
+    "a": "a person touching the appliances is safe from electric shock",
+    "b": "Both the a.c. and d.c. sources can be used",
+    "c": "The appliances are maintained at a higher pd than the earth",
+    "d": "The appliances are maintained at a lower pd than the earth"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "2dc72968-5953-438b-9cab-0e96f587bc2d",
+   "question": "The process whereby a liquid turns spontaneously into vapour is called",
+   "option": {
+    "a": "regelation",
+    "b": "evaporation",
+    "c": "boiling",
+    "d": "sublimation"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "20fb9ef2-3e85-44c8-aeca-cfe9a9ee2f25",
+   "question": "The differences observed in solids, liquids and gases may be accounted for by",
+   "option": {
+    "a": "their relative masses",
+    "b": "their melting points",
+    "c": "the spacing and forces acting between the molecules",
+    "d": "the different molecules in each of them"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "3fc84afd-bbe3-414f-8a33-c45ec04b5b5f",
+   "question": "Convex mirrors are used as driving mirrors because images formed are",
+   "option": {
+    "a": "erect, Virtual and diminished",
+    "b": "erect, real and diminished",
+    "c": "erect, virtual and magnified",
+    "d": "inverted, virtual and diminished"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "c69ef562-b9d7-466c-91fc-3f14dde68174",
+   "question": "Musical instruments playing the same note can be distinguished from one another owing to the difference in their",
+   "option": {
+    "a": "quality",
+    "b": "pitch",
+    "c": "intensity",
+    "d": "loudness"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7bb08d27-dc97-4d36-9c58-311823f6f693",
+   "question": "In the diagram shown, If the south-poles of two magnets stroke a steel bar, the polarities at T and V will respectively be",
+   "option": {
+    "a": "north and south",
+    "b": "south and south",
+    "c": "north and north",
+    "d": "south and north"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765611723/ALOC-Questions/Physics/2018/2018_Q_35_asprjk.jpg",
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "859c884b-5a10-4d8d-8092-2ca6d7ee0b2f",
+   "question": "In homes, electrical appliances and lamps are connected in parallel because",
+   "option": {
+    "a": "Each appliance receives the full mains voltage and can be switched on/off independently",
+    "b": "less voltage will be used",
+    "c": "parallel connection does not heat up the wires",
+    "d": "series connection uses high voltage"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "fd944bae-048d-4b7e-90d2-4bfa8d826e15",
+   "question": "An object moves in a circular path of radius 0.5m with a speed of 1ms⁻¹. What is its angular velocity?",
+   "option": {
+    "a": "8 rads⁻¹",
+    "b": "4 rads⁻¹",
+    "c": "1 rads⁻¹",
+    "d": "2 rads⁻¹"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0b66da2f-529e-4443-ae5e-14c83011382e",
+   "question": "What effort will a machine of efficiency 90% apply to a load of 180N if its efforts arm is twice as long as its load arm?",
+   "option": {
+    "a": "100N",
+    "b": "90N",
+    "c": "80N",
+    "d": "120N"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "eb453393-bdcf-441c-b57f-971658f75507",
+   "question": "Calculate the effective capacitance of the circuit in the diagram given",
+   "option": {
+    "a": "4μf",
+    "b": "3μf",
+    "c": "2μf",
+    "d": "1μf"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765611754/ALOC-Questions/Physics/2018/2018_Q_39_zc5gfx.jpg",
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "abcd3b79-7c7c-4329-b9d4-38266360b043",
+   "question": "The inner diameter of a small test tube can be measured accurately using a",
+   "option": {
+    "a": "Micrometres screw gauge",
+    "b": "Pair of dividers",
+    "c": "Metre rule",
+    "d": "Pair of vernier calliper"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

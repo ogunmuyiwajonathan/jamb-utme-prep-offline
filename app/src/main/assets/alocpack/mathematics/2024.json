@@ -1,0 +1,648 @@
+{
+ "subject": "mathematics",
+ "year": 2024,
+ "fetchedAt": "2026-12-02T10:47:31.128439+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "08f45a95-8039-405b-941f-88618cb499e1",
+   "question": "If the four interior angles of a quadrilateral are (x+10)°, (x-30)°, (2x-45)° and (x+15)°, then x is",
+   "option": {
+    "a": "125°",
+    "b": "82°",
+    "c": "135°",
+    "d": "60°"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e03e5fcf-8be4-470a-a289-43f9cbbf36fa",
+   "question": "Simplify (a-b)/(a+b) - (a+b)/(a-b).",
+   "option": {
+    "a": "4ab/(a²-b²)",
+    "b": "2ab/(a²-b²)",
+    "c": "-4ab/(a²-b²)",
+    "d": "2ab/(a+b)²"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c6775f43-3087-41e8-be9c-d2619eaa2fee",
+   "question": "The minimum point on the curve y = x² - 6x + 5 is at",
+   "option": {
+    "a": "(1,5)",
+    "b": "(2,3)",
+    "c": "(-3,4)",
+    "d": "(3,-4)"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "459b5494-e9dd-4385-80f2-183e0ddec081",
+   "question": "In a geometric progression the first term is 153 and the sixth term is 17/27. The sum of the first four terms is",
+   "option": {
+    "a": "860/3",
+    "b": "680/3",
+    "c": "608/3",
+    "d": "680/27"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6c412805-a58d-4ffb-bf6f-735913a1fc35",
+   "question": "If sec²θ + tan²θ = 3, then the angle θ is equal to",
+   "option": {
+    "a": "30°",
+    "b": "45°",
+    "c": "60°",
+    "d": "90°"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6a46b810-4a9e-4fed-8d85-1236a8891abf",
+   "question": "An arithmetic progression has first term 11 and fourth term 32. The sum of the first nine terms is",
+   "option": {
+    "a": "351",
+    "b": "531",
+    "c": "315",
+    "d": "153"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "683671c0-5817-476a-b949-ab7998b79fe8",
+   "question": "A triangle has angle 30°, 15° and 135°. The side opposite to the angle 30° is length 6cm. The side opposite the angle 135° is equal to",
+   "option": {
+    "a": "12cm",
+    "b": "6cm",
+    "c": "6√2cm",
+    "d": "6√3cm"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f7f47b67-24af-45c2-af76-225d6d27c2de",
+   "question": "In a circle of radius 10cm, a chord of length 10cm is xcm from its centre where x is",
+   "option": {
+    "a": "10√2",
+    "b": "5√3",
+    "c": "10√3",
+    "d": "5√2"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "68c5d9cc-4819-4222-b4a2-35ea099e69f6",
+   "question": "A steel ball of radius 1cm is dropped into a cylinder of radius 2cm and height 4cm. If the cylinder is now filled with water, what is the volume of water in the cylinder?",
+   "option": {
+    "a": "44π/3cm³",
+    "b": "12πcm³",
+    "c": "38π/3cm³",
+    "d": "40π/3cm³"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8a02a992-d244-4b12-928b-8d3ae220bdfd",
+   "question": "Differentiate y = (x² - 1/x)² with respect to x.",
+   "option": {
+    "a": "4x³ - 2 - 2/x³",
+    "b": "4x³ - 2 - 2/x³",
+    "c": "4x³ - 3x + 2/x",
+    "d": "4x³ - 4x - 3/x"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "bb252f1f-fe86-4d74-b8f8-ab9bd20623b2",
+   "question": "Simplify (log√27 - log√8)/(log3 - log2).",
+   "option": {
+    "a": "-1/4",
+    "b": "-3/2",
+    "c": "1/4",
+    "d": "3/2"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1f854a62-2c1f-4f02-9e50-98f8aecfd60d",
+   "question": "Express 3/(3-√6) in the form x + m√y.",
+   "option": {
+    "a": "3+3√6",
+    "b": "3+√6",
+    "c": "3-√6",
+    "d": "3-3√6"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "aa09c7d6-d744-4660-9928-e637f58f0eb3",
+   "question": "If (1/9)^(2x-1) = (1/81)^(2-3x), find the value of x.",
+   "option": {
+    "a": "3/4",
+    "b": "5/8",
+    "c": "-5/8",
+    "d": "-3/4"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "27f6f134-6d3b-4bb0-991e-5dcea053c5fa",
+   "question": "If α and β are the roots of 7x² + 12x - 4 = 0, find the value of αβ/(α+β)².",
+   "option": {
+    "a": "36/7",
+    "b": "7/36",
+    "c": "-7/36",
+    "d": "-36/7"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "80992cfa-6299-436a-a889-b0d4cea5faf2",
+   "question": "If (x-5) is a factor of x³ - 4x² - 11x + 30, find the remaining factors.",
+   "option": {
+    "a": "(x-3) and (x+2)",
+    "b": "(x-3) and (x-2)",
+    "c": "(x+3) and (x-2)",
+    "d": "(x+3) and (x+2)"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "430ff228-111f-4bf0-84dd-04753f4b3dd2",
+   "question": "Given that y² + xy = 5, find dy/dx.",
+   "option": {
+    "a": "-y/(2y-x)",
+    "b": "-y/(2y+x)",
+    "c": "y/(2y-x)",
+    "d": "y/(2y+x)"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "5dd11d6a-1d6e-45da-b54a-96648db317f3",
+   "question": "In how many ways can a committee of 3 women and 2 men be chosen from a group of 7 men and 5 women?",
+   "option": {
+    "a": "720",
+    "b": "500",
+    "c": "350",
+    "d": "210"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "08682801-a34d-4678-b84b-25c8062236b0",
+   "question": "Given that M is the midpoint of T(2,4) and Q(-8,6), find the length MQ.",
+   "option": {
+    "a": "√24 units",
+    "b": "√26 units",
+    "c": "√28 units",
+    "d": "√30 units"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d62c64cb-5572-4df0-9064-7cfdf8191b90",
+   "question": "The probabilities that Atta and Tunde will hit a target in a shooting contest are 1/6 and 1/9 respectively. Find the probability that only one of them will hit the target.",
+   "option": {
+    "a": "1/54",
+    "b": "13/54",
+    "c": "20/27",
+    "d": "41/54"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "819084af-6819-4262-abe3-bbf33ee27995",
+   "question": "Given that $P = \\begin{pmatrix} x & 4 \\\\ 3 & 7 \\end{pmatrix}$, $Q = \\begin{pmatrix} x & 3 \\\\ 1 & 2x \\end{pmatrix}$, and the determinant of Q is three more than that of P, find the values of x.",
+   "option": {
+    "a": "-2, -3/2",
+    "b": "-2, 3/2",
+    "c": "2, -3/2",
+    "d": "2, 3/2"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "27937e94-cd0d-4489-b32d-5c5c65431c24",
+   "question": "Adu's scores in five subjects are 85, 84, 83, 86 and 87. Calculate the standard deviation.",
+   "option": {
+    "a": "1.4",
+    "b": "1.6",
+    "c": "1.8",
+    "d": "2.0"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9a048378-26ef-4a31-b869-3b0fff25c552",
+   "question": "Find the fifth term in the binomial expansion of (q+x)⁷.",
+   "option": {
+    "a": "21q⁴x³",
+    "b": "35q⁵x²",
+    "c": "35q³x⁴",
+    "d": "21q²x⁵"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a7885fa2-849f-493e-af87-0dc1657db435",
+   "question": "Find T in terms of K, Q and S if S = 2r√(πQT + K).",
+   "option": {
+    "a": "S²/2πrQ - K/Q",
+    "b": "S²/4πr²Q - K",
+    "c": "S²/2πrQ - K",
+    "d": "S²/4πr²Q - K"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "632727f0-747f-4f6f-b234-8dddee31791b",
+   "question": "Find the equation of the normal to the curve y = 3x² + 2 at point (1, 5).",
+   "option": {
+    "a": "6y - x - 29 = 0",
+    "b": "6y + x - 31 = 0",
+    "c": "y - 6x + 1 = 0",
+    "d": "y - 6x - 1 = 0"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "7d9a8564-e362-4c17-8583-da2a1cf02155",
+   "question": "Find the radius of the circle given as 2x² + 2y² - 4x + 5y + 1 = 0.",
+   "option": {
+    "a": "√5/6",
+    "b": "5/6",
+    "c": "33/4",
+    "d": "√33/4"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9a7baa3e-54c1-4628-bd23-13e6a8c12d1c",
+   "question": "Evaluate ∫₂³(x² - 4x)dx.",
+   "option": {
+    "a": "11/3",
+    "b": "3/11",
+    "c": "-3/11",
+    "d": "-11/3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8e9c9c7f-7310-438b-a374-367c45ae4029",
+   "question": "A woman bought a grinder for ₦60,000. She sold it at a loss of 15%. How much did she sell it?",
+   "option": {
+    "a": "₦51,000",
+    "b": "₦50,0000",
+    "c": "₦53,000",
+    "d": "₦52,000"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "bacaa23b-cc0a-4693-a986-a0f22618e676",
+   "question": "The radius of a circle is given as 5cm subject to an error of 0.1cm. What is the percentage error in the area of the circle?",
+   "option": {
+    "a": "1/25",
+    "b": "1/4",
+    "c": "4",
+    "d": "25"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3b6acbd4-67ea-4a7b-a9ab-de4fe4a1fc32",
+   "question": "TQ is a tangent to circle XYTR, <YXT = 32°, <RTQ = 40°. Find <YTR.",
+   "option": {
+    "a": "108°",
+    "b": "121°",
+    "c": "140°",
+    "d": "148°"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1794058133/ALOC-Station/Mathematics/UTME/2024/Mathematics_2024_Q29.jpg",
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "446da12b-33c6-461b-8e2d-6dc4e103e050",
+   "question": "If ⁿP₃ - 6(ⁿC₄) = 0, find the value of n.",
+   "option": {
+    "a": "6",
+    "b": "5",
+    "c": "8",
+    "d": "7"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "822768c7-f448-4781-9eb2-9c6100f0bc65",
+   "question": "Find the radius of a sphere whose surface area is 154cm². [π = 22/7]",
+   "option": {
+    "a": "7cm",
+    "b": "3.5cm",
+    "c": "3cm",
+    "d": "1.75cm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d238222b-7829-4190-a1c8-2e4dec979334",
+   "question": "Find the equation of the perpendicular at point (4, 3) to the line y + 2x = 5.",
+   "option": {
+    "a": "2y - x = 2",
+    "b": "2y - x = 4",
+    "c": "y + 2x = 3",
+    "d": "y + 2x = 5"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "834ac0a1-eecb-49a1-b8e9-f78704f959e1",
+   "question": "The sum of the interior angles of a regular polygon is 1800°. Calculate the size of one exterior angle of the polygon.",
+   "option": {
+    "a": "12°",
+    "b": "18°",
+    "c": "30°",
+    "d": "24°"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c7573186-1ea8-4899-98be-241350ad93a7",
+   "question": "Find the value of p, if the line which passes through (-1, -p) and (-2p, 2) is parallel to the line 2y + 8x - 17 = 0.",
+   "option": {
+    "a": "-2/7",
+    "b": "7/6",
+    "c": "-6/7",
+    "d": "6/7"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d0ac736b-9967-4665-b701-3cf924a7733f",
+   "question": "In triangle XYZ and XQP, XP=4cm, XQ=5cm, PQ=QY=3. Find ZY.",
+   "option": {
+    "a": "8cm",
+    "b": "6cm",
+    "c": "4.8lcm",
+    "d": "3cm"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1794058133/ALOC-Station/Mathematics/UTME/2024/Mathematics_2024_Q35.jpg",
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "85e9baa4-b928-4e7b-a179-fbd732a976b0",
+   "question": "In the figure, PQRS is a circle. If PQT and SRT are straight lines, find the value of x.",
+   "option": {
+    "a": "59°",
+    "b": "77°",
+    "c": "103°",
+    "d": "121°"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1794058133/ALOC-Station/Mathematics/UTME/2024/Mathematics_2024_Q36.jpg",
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "5bad608a-3f66-48e0-ab3f-d7583766d57b",
+   "question": "Tope bought x oranges at ₦5.00 each and some mangoes at ₦4.00 each. If she bought twice as many mangoes as oranges and spent at least ₦65.00 and at most ₦130.00, find the range of values of x.",
+   "option": {
+    "a": "4 ≤ x ≤ 5",
+    "b": "5 ≤ x ≤ 8",
+    "c": "5 ≤ x ≤ 10",
+    "d": "8 < x < 10"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "37f0dd6d-d466-4343-86c3-c2f5a86d3319",
+   "question": "A student calculated the mean of 5 numbers as 45.3. On rechecking his working, he discovered that his total was short by 20.5. What is the correct mean of the 5 numbers?",
+   "option": {
+    "a": "24.8",
+    "b": "41.2",
+    "c": "49.4",
+    "d": "65.8"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "84077dbd-b385-435c-8774-b24108810f6c",
+   "question": "If y = 3x²(x³+1)^(1/2), find dy/dx.",
+   "option": {
+    "a": "6x(x²+1) + 3x² / 2(x³+1)^(1/2)",
+    "b": "12x(x²+1) + 3x² / 2(x³+1)^(1/2)",
+    "c": "15x⁴ + 6x / 2(x³+1)^(1/2)",
+    "d": "12x(x³+1) + 9x⁴ / 2(x³+1)^(1/2)"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "76cb8ad4-f737-4aa8-9f05-05f5453fa202",
+   "question": "The sum of two numbers is twice their difference. If the difference of the numbers is p, find the larger of the two numbers.",
+   "option": {
+    "a": "p/2",
+    "b": "3p/2",
+    "c": "5p/2",
+    "d": "3p"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "subject": "physics",
+ "year": 2015,
+ "fetchedAt": "2026-12-02T10:47:48.859630+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "b3083991-b439-442a-8898-544e72e65b83",
+   "question": "If the volume of a gas is recorded as 76cm³ at a temperature of 27°C with a pressure of 800mmHg. What will be the volume of the gas at S.T.P?",
+   "option": {
+    "a": "36.2cm³",
+    "b": "25.7cm³",
+    "c": "72.8cm³",
+    "d": "24.3cm³"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "585b1b69-67d8-43ae-af59-e880965a86c3",
+   "question": "Boyle’s law may be Written as",
+   "option": {
+    "a": "P1V1= P2V2",
+    "b": "V1 = V2 ÷ T1T2",
+    "c": "P1T1 = P2T2",
+    "d": "P1V1 ÷ T1 = P1V1 ÷ T2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "89ddc8df-fb4e-4a46-aaa9-82e9de80caf9",
+   "question": "The direction of the path taken by light is called",
+   "option": {
+    "a": "Locus",
+    "b": "Lines",
+    "c": "Ray",
+    "d": "Beam"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d02821c6-b48a-4296-91ea-8fb3748806f4",
+   "question": "What is the inductance (L) of an inductor whose reactance is 1Ω at 50/ π hertz (H)?",
+   "option": {
+    "a": "100 H",
+    "b": "0.01H",
+    "c": "10H",
+    "d": "1H"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b2c5ce4a-cee5-4b71-ab6e-d52d7fd5a90d",
+   "question": "A stroboscope can be used to make the wave appear …………..",
+   "option": {
+    "a": "Stationary",
+    "b": "In motion",
+    "c": "Dipper",
+    "d": "Ripple"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0c0bbc3e-fb1c-4105-b436-6fda827cdc2a",
+   "question": "In an elastic collision\n\nI. Energy is conserved\nII. Energy is decreased\nIII. Energy is increased\nIV. Linear momentum conserved",
+   "option": {
+    "a": "I only",
+    "b": "I and IV only",
+    "c": "II only",
+    "d": "III only"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7d70daa1-f567-4f02-b0a3-d9b2271d0d6b",
+   "question": "Body floats in fluid when its …………………",
+   "option": {
+    "a": "Displaces its own volume of the liquid (fluid)",
+    "b": "Displaces its own weight of the fluid",
+    "c": "Displace its own density of the fluid",
+    "d": "Is no longer subjected to gravity"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "54e49cdd-8d1f-4fa9-9ffc-8334f754b4fc",
+   "question": "The general gas law can be written as",
+   "option": {
+    "a": "PV ÷ T = a constant",
+    "b": "PV = a constant",
+    "c": "v/t = a constant",
+    "d": "p/T = a constant"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b9a24522-b315-4329-9b2f-376c3652278c",
+   "question": "A motor boy of a driver saw what seems to appear to be a pool of water a head of him, while his driver drives a new truck on a sunny day. Which of the following explains his observation?",
+   "option": {
+    "a": "He saw a flying objects",
+    "b": "He must be thinking of water and food",
+    "c": "He was seeing the shadow of the car",
+    "d": "The sun ray from the sky were passing from a hot air (layer) to cold layer"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "8d416063-aec3-4e3b-a9d0-2046641de3d5",
+   "question": "Which of the following is not luminous object?",
+   "option": {
+    "a": "The sun",
+    "b": "The moon",
+    "c": "light candle",
+    "d": "Star"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7d0fafc7-78e6-4374-901c-603fa175b842",
+   "question": "The resultant force of a couple is ………?",
+   "option": {
+    "a": "Infinity",
+    "b": "Zero",
+    "c": "One",
+    "d": "Half"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "5da978c1-58e0-41cf-bceb-d684e540f416",
+   "question": "A vector quantity can only be completely described when ……… and …………are mentioned.",
+   "option": {
+    "a": "Magnitude and motion",
+    "b": "Magnitude and direction",
+    "c": "Distance and specified displacement",
+    "d": "Moment and momentum"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "5fadd4ae-9b37-4c32-b546-9d943b90aa2e",
+   "question": "In which of the following device is the expansion of solid not required?\n\nI. Simple pendulum\nII. Fire alarms\nIII. Thermostat\nIV. Bimetallic thermometer",
+   "option": {
+    "a": "III only",
+    "b": "II & III only",
+    "c": "I only",
+    "d": "II, III & IV only"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "3a32f01c-ae4a-47da-b3b1-d5efa3be6f10",
+   "question": "If an object is placed at a height of tem above the ground at a stationary point. It posses what types of energy?",
+   "option": {
+    "a": "Mechanical energy",
+    "b": "Stationary energy",
+    "c": "Potential energy",
+    "d": "Vibrational energy"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "78e9cc3a-28f0-41ce-857c-890f46bcb013",
+   "question": "Calculate the gravitation force of attraction between two planets of 10²⁴ kg and 10²⁷kg separated by a distance of 10²⁰\nmeters",
+   "option": {
+    "a": "6.67N",
+    "b": "6.56N",
+    "c": "7.5N",
+    "d": "8.6N"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a1ed5b39-b287-44fe-b856-58df5e57a7c2",
+   "question": "Mr. F. Abioye observed his image through a plane mirror, kept at a distance 4.7m away from him in his room. At what distance is the image found from Abioye's eye?",
+   "option": {
+    "a": "9.4m",
+    "b": "7.5m",
+    "c": "5.7m",
+    "d": "6.9m"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4b03eb07-b1c8-4be3-8f80-79bb8eb781bc",
+   "question": "Primary colours of light are",
+   "option": {
+    "a": "Red, blue and green",
+    "b": "Cyan, magneta and yellow",
+    "c": "Black, blue and green",
+    "d": "None of these colours"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e7a011fe-18a1-46d8-a784-63396f1a6420",
+   "question": "Electrons were discovered by",
+   "option": {
+    "a": "James Chadwick B.",
+    "b": "J.J Thompson",
+    "c": "Sir Isaac Newton",
+    "d": "Charles Newton"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b957945e-e2da-4329-aa16-b2f6d23cba50",
+   "question": "What is the relationship mechanical advantage (MA) velocity Ratio (V.R) and efficiency with percentage?",
+   "option": {
+    "a": "e = M.A/V.R × 100 %",
+    "b": "M.A = E.V.R",
+    "c": "V.R = 1 ÷ sin θ M.A",
+    "d": "M.A = 1/E × 100%"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "06960c2c-5fdd-4704-a7c1-776104c41a42",
+   "question": "The external parts of an object can be measure accurately through the use of which scientific instrument?",
+   "option": {
+    "a": "Micrometer screw gauge",
+    "b": "Vernier Caliper",
+    "c": "Meter rule",
+    "d": "None of the instrument"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "2321ce61-106a-4014-ac99-1cf93f2ae7c9",
+   "question": "Convert 45°C to kelvin",
+   "option": {
+    "a": "318K",
+    "b": "250K",
+    "c": "184K",
+    "d": "120K"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4439b6b8-5a1a-412d-a475-e834e7adda7e",
+   "question": "A member of the crew of a SPACESHIP experiences weightlessness in a space when they",
+   "option": {
+    "a": "Fall freely from the earth’s gravitational field",
+    "b": "Is walking on the planet",
+    "c": "In between the sun and the earth",
+    "d": "Holding anything in space is negative"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "61d78f87-1787-48e5-986a-988d4836890b",
+   "question": "Radio waves belong to the class of wave whose velocity is about",
+   "option": {
+    "a": "34m/s",
+    "b": "3 × 10⁶ m/s",
+    "c": "3 × 10⁸ m/s",
+    "d": "3 × 10⁻⁸ m/s"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4592f8b7-0a8d-47c9-8313-0bc3bc37881e",
+   "question": "The compressed regions and the space-out regions in longitude wave are refers to as",
+   "option": {
+    "a": "Compression and Rarefaction",
+    "b": "Comparison and Explosion",
+    "c": "Reflection only",
+    "d": "Refraction only"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "c37c370c-9f39-400d-9ad4-c9e231e54e0c",
+   "question": "At what respective value of a, b, and c would the unit of work, the joule, be dimensionally similar to Mᵃ Lᵇ Tᶜ?",
+   "option": {
+    "a": "1, – 2, 1",
+    "b": "1, 2, – 2",
+    "c": "1, 1, –2",
+    "d": "2, 2, 1"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "c6bea810-04f6-4f6d-ab33-04e95a212cfb",
+   "question": "The device in which one circuit controls another, especially if the current in the second circuit is large or dangerous is known as",
+   "option": {
+    "a": "Electromagnetic devices",
+    "b": "Magnetic relay device",
+    "c": "None at all",
+    "d": "Sextant"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0e843efa-aff8-4918-9d69-18331c350253",
+   "question": "Heat transfer in the surrounding without a material medium is possible through?",
+   "option": {
+    "a": "Conduction",
+    "b": "Convection",
+    "c": "Radiation",
+    "d": "Expansion"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f013201d-920c-48cb-8933-3c4b4964a811",
+   "question": "Quantities of heat Q can be measured using a container called",
+   "option": {
+    "a": "Thermometer",
+    "b": "Measuring cylinder",
+    "c": "Calorimeter",
+    "d": "Meter rule"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "eff2c745-7082-4dd7-aa70-4cccc640e5ac",
+   "question": "Calorimeter is an apparatuses used for measuring the heat (Q) generated or absorbed by change of phase (state) or other physical change",
+   "option": {
+    "a": "N – W when suspended freely",
+    "b": "N–S when suspended freely",
+    "c": "S – E when suspended freely",
+    "d": "S–W when suspended freely"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "3bb50471-1208-48e4-80eb-5e854fe1ad18",
+   "question": "What type of electromagnetic radiation can be used to take photographs in the haze?",
+   "option": {
+    "a": "Radio waves",
+    "b": "infrared rays",
+    "c": "Visible light",
+    "d": "Gamma rays"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "bc566110-0ea7-4cae-a8f2-a8f6c2c38c35",
+   "question": "f a mango fruit dropped at a height of 50 meters. How long does it reach the ground? (take g = 10m/s2)",
+   "option": {
+    "a": "2 sec",
+    "b": "3 sec",
+    "c": "4sec",
+    "d": "3.2sec"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "050c0278-90ab-4ec7-92e2-8d1c186a7ef7",
+   "question": "A zinc has a heat capacity of 40 J/K, what is the mass of the zinc, given that the specific heat of zinc is 380 J/kg k",
+   "option": {
+    "a": "0.11kg",
+    "b": "0.12kg",
+    "c": "0.13kg",
+    "d": "0.14kg"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "11ade076-116f-4c40-ac03-3e0fe51ce034",
+   "question": "If a ball released from a height of 20m, How long would it take the ball to reach the ground? (assures g = 10m/s)",
+   "option": {
+    "a": "2sec",
+    "b": "3sec",
+    "c": "35sec",
+    "d": "2.4sec"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9657c1bf-0740-430e-ab81-c94fd84af6f2",
+   "question": "If the velocity ratio of a machine is 5. What is its ratio of x and y?",
+   "option": {
+    "a": "2:05",
+    "b": "1:05",
+    "c": "5 : 1",
+    "d": "3:01"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0fe7fcca-8d5a-44a8-99eb-cc94b921ee54",
+   "question": "If the mechanical advantage of a machine is 4. What is its ratio for LOAD to EFFORT?",
+   "option": {
+    "a": "4:01",
+    "b": "1:04",
+    "c": "5:01",
+    "d": "2:01"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e57b83d6-77b4-4098-a0dd-67ae9d045053",
+   "question": "For a best result using temperature to achieve an accurate measurement, it is best to use",
+   "option": {
+    "a": "Mercury thermometer",
+    "b": "gas thermometer",
+    "c": "clinical thermometer",
+    "d": "alcohol thermometer"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "bb73d569-87f0-4a61-b2bf-834399b494d8",
+   "question": "A structural engineer stood on a top of a building releasing a light and heavy object to the ground which of the following statement is true?(Neglect Air Resistance)",
+   "option": {
+    "a": "Both the light and heavy subject reach the ground at the same time",
+    "b": "The light object get to the ground first before the heavy object",
+    "c": "The heavy object to the ground first before the light object",
+    "d": "None get to the ground first"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "033c5fb6-a0e4-4308-97e5-44220fac4974",
+   "question": "If an object whose mass is 3kg moves in a circular path of a radius 0.7m, records a speed at 2m/s. What is the result of the angular velocity?",
+   "option": {
+    "a": "4 rads⁻¹",
+    "b": "1rads–1⁻¹",
+    "c": "3⁻¹rads⁻¹",
+    "d": "4rads–1⁻¹"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b82456db-82cd-4737-aaf0-bc006b92adee",
+   "question": "The optical instrument which is suitable for viewing a nearby objects is ………..?",
+   "option": {
+    "a": "Telescope",
+    "b": "sextant",
+    "c": "microscope",
+    "d": "periscope"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "82d138cd-998f-489b-8092-56101e8fd51b",
+   "question": "The symbol  ₋₁⁰X used to represent which of the particles?",
+   "option": {
+    "a": "Proton",
+    "b": "Neutron",
+    "c": "Electrons",
+    "d": "Atoms"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

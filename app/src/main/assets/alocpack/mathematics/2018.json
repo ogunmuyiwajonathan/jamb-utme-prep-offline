@@ -1,0 +1,648 @@
+{
+ "subject": "mathematics",
+ "year": 2018,
+ "fetchedAt": "2026-12-02T09:26:43.422463+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "f5926fdf-6c0a-441b-9793-c964c1f14eed",
+   "question": "In a class of 40 students, 32 offer Mathematics, 24 offer Physics and 4 offer neither Mathematics nor Physics. How many offer both Mathematics and Physics?",
+   "option": {
+    "a": "4",
+    "b": "8",
+    "c": "16",
+    "d": "20"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "65adeac1-dcf3-4a50-bdbb-fa84bc38fcc1",
+   "question": "Find the values of x for which\n\n(x+2)/4 - (2x−3)/3 < 4",
+   "option": {
+    "a": "x < 8",
+    "b": "x > -6",
+    "c": "x < 4",
+    "d": "x > -3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6be0afa0-5b55-49d0-8156-65be35788edb",
+   "question": "The pie chart shows the monthly expenditure of a public servant. The monthly expenditure on housing is twice that of school fees. How much does the worker spend on housing if his monthly income is N7200?",
+   "option": {
+    "a": "1000",
+    "b": "2000",
+    "c": "3000",
+    "d": "4000"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724006285/ALOC-Questions/Mathematics/2018/JAMB_MATH_2018_Q3_y8hiph.jpg",
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a79f7413-ce9c-4423-addb-389f7001ed20",
+   "question": "A trader realises 10x - x<sup>2</sup>\nNaira profit from the sale of x bags of corn. How many bags will give him the maximum profit?",
+   "option": {
+    "a": "7",
+    "b": "6",
+    "c": "5",
+    "d": "4"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6d22b5e6-4f65-490d-863d-b2a1485bd179",
+   "question": "If y = 23<sub>five</sub> + 101<sub>three</sub> , find y, leaving your answer in base two",
+   "option": {
+    "a": "1110",
+    "b": "10111",
+    "c": "11101",
+    "d": "111100"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3d3fcde2-0137-4db3-8f8b-f347fbfe2312",
+   "question": "Find the value of x in the diagram",
+   "option": {
+    "a": "10°",
+    "b": "28°",
+    "c": "36°",
+    "d": "40°"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724006328/ALOC-Questions/Mathematics/2018/JAMB_MATH_2018_Q6_ki6g4i.jpg",
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "956b5f88-bea8-47da-bcba-c0a2066b60fd",
+   "question": "Solve for t in the equation 3/4\nt + 13\n(21 - t) = 11",
+   "option": {
+    "a": "9/13",
+    "b": "7/13",
+    "c": "5",
+    "d": "9(3/5)"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1c8dc87b-8695-4fc3-a73a-52651c8b8b05",
+   "question": "A school girl spends 1/4\nof her pocket money on books and 1/3\non dress. What fraction remains?",
+   "option": {
+    "a": "5/6",
+    "b": "7/12",
+    "c": "5/12",
+    "d": "1/6"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "b00df576-93db-477e-af16-25227cbe78f7",
+   "question": "If x/(a+1) + y/b = 1. Make y the subject of the relation.",
+   "option": {
+    "a": "b(a+1−x)/(a+1)",
+    "b": "(a+1)/b(a−x+1)",
+    "c": "a(b−x+1)/(b+1)",
+    "d": "b/(a(b−x+1))"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "327e593c-de05-4e74-97d7-6ab0bf1a5cb1",
+   "question": "Calculate the total surface area of a cupboard which measures 12cm by 10cm by 8cm",
+   "option": {
+    "a": "1920cm<sup>2</sup>",
+    "b": "592cm<sup>2</sup>",
+    "c": "296cm<sup>2</sup>",
+    "d": "148cm<sup>2</sup>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8fec5c1a-c00f-403a-9cff-e3f135ea9436",
+   "question": "Convert 0.04945 to two significant figures",
+   "option": {
+    "a": "0.040",
+    "b": "0.049",
+    "c": "0.050",
+    "d": "0.49"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e1218e95-8096-4c6c-a88d-e08481ab20bb",
+   "question": "The probabilities that John and James pass an examination are 3/4 and 3/5 respectively. Find the probability of both boys failing the examination.",
+   "option": {
+    "a": "1/10",
+    "b": "2/10",
+    "c": "9/20",
+    "d": "11/20"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "4d6d0b00-caa4-434f-8cce-1eb6e43dec5c",
+   "question": "An arc of a circle of radius 14cm subtends angle 300° at the centre. Find the perimeter of the sector formed by the arc (take π = 22/7)",
+   "option": {
+    "a": "14.67 cm",
+    "b": "73.33 cm",
+    "c": "101.33 cm",
+    "d": "513.33 cm"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e6081cdb-024b-433e-85d7-d061a24e2173",
+   "question": "Simplify\n(〖25〗<sup>2/3</sup>)÷〖25〗<sup>(1/6)</sup>)/((1/5 )<sup>(7/6)</sup>÷(1/5 )<sp>(1/6)</sup> )",
+   "option": {
+    "a": "25",
+    "b": "1",
+    "c": "1/5",
+    "d": "1/25"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msup>\n        <mn>25</mn>\n        <mrow class=\"MJX-TeXAtom-ORD\">\n          <mfrac>\n            <mn>2</mn>\n            <mn>3</mn>\n          </mfrac>\n        </mrow>\n      </msup>\n      <mo>&#x00F7;<!-- ÷ --></mo>\n      <msup>\n        <mn>25</mn>\n        <mrow class=\"MJX-TeXAtom-ORD\">\n          <mfrac>\n            <mn>1</mn>\n            <mn>6</mn>\n          </mfrac>\n        </mrow>\n      </msup>\n    </mrow>\n    <mrow>\n      <mo stretchy=\"false\">(</mo>\n      <mfrac>\n        <mn>1</mn>\n        <mn>5</mn>\n      </mfrac>\n      <msup>\n        <mo stretchy=\"false\">)</mo>\n        <mrow class=\"MJX-TeXAtom-ORD\">\n          <mfrac>\n            <mn>7</mn>\n            <mn>6</mn>\n          </mfrac>\n        </mrow>\n      </msup>\n      <mo>&#x00F7;<!-- ÷ --></mo>\n      <mo stretchy=\"false\">(</mo>\n      <mfrac>\n        <mn>1</mn>\n        <mn>5</mn>\n      </mfrac>\n      <msup>\n        <mo stretchy=\"false\">)</mo>\n        <mrow class=\"MJX-TeXAtom-ORD\">\n          <mfrac>\n            <mn>1</mn>\n            <mn>6</mn>\n          </mfrac>\n        </mrow>\n      </msup>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "5619ba06-e1b7-4287-983b-8da09fd27f79",
+   "question": "p = [(Q(R - T)/(15))]<sup>1/3</sup>",
+   "option": {
+    "a": "T = (R+P3)/15Q",
+    "b": "T = (R-15P<sup>3</sup>)/Q",
+    "c": "T = R - (15P<sup>3</sup>)/Q",
+    "d": "T = (15R+Q)/P<sup>3</sup>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mi>Q</mi>\n      <mo stretchy=\"false\">(</mo>\n      <mi>R</mi>\n      <mo>&#x2212;<!-- − --></mo>\n      <mi>T</mi>\n      <mo stretchy=\"false\">)</mo>\n    </mrow>\n    <mn>15</mn>\n  </mfrac>\n  <msup>\n    <mo stretchy=\"false\">)</mo>\n    <mfrac>\n      <mn>1</mn>\n      <mn>3</mn>\n    </mfrac>\n  </msup>\n</math>"
+  },
+  {
+   "id": "5340844e-060a-41d4-affd-b83b6bfa07b8",
+   "question": "What is the place value of 9 in the number 3.0492?",
+   "option": {
+    "a": "9/10000",
+    "b": "9/1000",
+    "c": "9/100",
+    "d": "9/10"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "768b3c27-5eaa-4900-82b5-9dc6dbaf7631",
+   "question": "If the simple interest on a sum of money invested at 3% per annum for 2(1/2)\n  years is N123, find the principal.",
+   "option": {
+    "a": "N676.50",
+    "b": "N820",
+    "c": "N1,640",
+    "d": "N4,920"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "fa0b2991-e2a9-4624-bc0e-c013ccea7345",
+   "question": "A machine valued at N20,000 depreciates by 10% every year. What will be the value of the machine at the end of two years?",
+   "option": {
+    "a": "N16,200",
+    "b": "N14,200",
+    "c": "N12,000",
+    "d": "N8,000"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "b064a9ea-4f34-4c06-a1c8-9559aac9cf31",
+   "question": "The table shown gives the marks scored by a group of student in a test. Use the table to answer the question given.\n\nMark\t0\t1\t2\t3\t4\t5\nFrequency\t1\t2\t7\t5\t4\t3\n \n\nWhat is the median mark?",
+   "option": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724006353/ALOC-Questions/Mathematics/2018/JAMB_MATH_2018_Q19_itulpw.jpg",
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6bf54d50-1fbc-49e3-83e5-7454cafd6060",
+   "question": "The table shown gives the marks scored by a group of student in a test. Use the table to answer the question given.\n\nMark\t0\t1\t2\t3\t4\t5\nFrequency\t1\t2\t7\t5\t4\t3\nWhat is the probability of selecting a student from the group that scored 2 or 3",
+   "option": {
+    "a": "1/11",
+    "b": "5/22",
+    "c": "7/22",
+    "d": "6/11"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724006382/ALOC-Questions/Mathematics/2018/JAMB_MATH_2018_Q20_xt2oox.jpg",
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "082f4514-8f67-492e-bd55-d5a68ac0ef6f",
+   "question": "A boy walks 800m in 20 minutes. Calculate his average speed in Km/H",
+   "option": {
+    "a": "2.4",
+    "b": "4",
+    "c": "24",
+    "d": "6"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6df35266-9ae7-44f0-9659-794d76279433",
+   "question": "A car uses one litre of petrol for every 14km. If one litre of petrol cost N63.00, how far can the car go with N900.00 worth of petrol?",
+   "option": {
+    "a": "420 Km",
+    "b": "405 Km",
+    "c": "210 Km",
+    "d": "200 Km"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3223b17d-6a09-43cf-b554-c7a83ca56399",
+   "question": "In the diagram, GI is a tangent to the circle at H. If EF||GI, calculate the size of ∠EHF",
+   "option": {
+    "a": "126°",
+    "b": "72°",
+    "c": "54°",
+    "d": "28°"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724006406/ALOC-Questions/Mathematics/2018/JAMB_MATH_2018_Q23_lnsqew.jpg",
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c10526f9-c4bb-49c1-b080-7b187df96ac5",
+   "question": "How many times, correct to the nearest whole number, will a man run round a circular track of diameter 100m to cover a distance of 1000m?",
+   "option": {
+    "a": "3",
+    "b": "4",
+    "c": "5",
+    "d": "6"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "02c710b9-e142-423b-bcf1-cf136d1c0a78",
+   "question": "(0.00256×0.0064)/(0.025 × 0.08)",
+   "option": {
+    "a": "8.8 x 10<sup>-1</sup>",
+    "b": "8.8 x 10<sup>-2</sup>",
+    "c": "8.2 x 10<sup>-3</sup>",
+    "d": "8.8 x 10<sup>3</sup>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>0.00256</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>0.0064</mn>\n    </mrow>\n    <mrow>\n      <mn>0.025</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>0.08</mn>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "4b82584a-41ae-4230-a05b-6a2b5caa4402",
+   "question": "Two sisters, Taiwo and Kehinde, own a store. The ratio of Taiwo's share to Kehinde's is 11:9. Later Kehinde sells \\(\\frac{2}{3}\\) of her share to Taiwo for N720.00. Find the value of the store",
+   "option": {
+    "a": "N1,080.00",
+    "b": "N2,400.00",
+    "c": "N3,000.00",
+    "d": "N3,600.00"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "2f099abd-9bc2-456d-923c-2a07a8ce28fd",
+   "question": "A room is 12m long, 9m wide and 8m high. Find the cosine of the angle which a diagonal of the room makes with the floor of the room.",
+   "option": {
+    "a": "15/17",
+    "b": "9/17",
+    "c": "8/15",
+    "d": "12/17"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "5b9257b5-59f3-4079-902a-5ca82a9d4dd2",
+   "question": "Divide the L.C.M of 48, 64 and 80 by their H.C.F",
+   "option": {
+    "a": "20",
+    "b": "30",
+    "c": "48",
+    "d": "60"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a2b63dc5-2f0f-4ccc-a351-f1038a52687d",
+   "question": "Find the equation of the line through (5,7) parallel to the line 7x + 5y = 12",
+   "option": {
+    "a": "5x + 7y = 20",
+    "b": "7x + 5y = 70",
+    "c": "xy = 7",
+    "d": "15x + 17y = 90"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "35ddc88d-0347-444c-bf79-82beaaa3cc01",
+   "question": "A man's initial salary is N540.00 a month and increases after each period of six months by N36.00. Find his salary in the eight month of the third year.",
+   "option": {
+    "a": "N828.00",
+    "b": "N756.00",
+    "c": "N720.00",
+    "d": "N684.00"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "022fc319-de3e-4bfa-b5ff-2ae304867383",
+   "question": "A man stands on a tree 150cm high and sees a boat at an angle of depression of 74°. Find the distance of the boat from the base of the tree.",
+   "option": {
+    "a": "52 cm",
+    "b": "43 cm",
+    "c": "40 cm",
+    "d": "15 cm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3cd722db-291d-4a05-90de-22559a5ae7dd",
+   "question": "Integrate the expression 6x<sup>2</sup> - 2x + 1",
+   "option": {
+    "a": "3x<sup>3</sup> - 2x<sup>2</sup>\n + x + c",
+    "b": "2x<sup>3</sup> - x<sup>2</sup>\n + x + c",
+    "c": "2x<sup>3</sup>\n – 3x<sup>2</sup>\n + c",
+    "d": "x<sup>2</sup> + x<sup>2</sup>\n – x + c"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c8f98bd1-766c-4ffb-b366-0cd65bd7f40c",
+   "question": "In how many ways can the letters LEADER be arranged?",
+   "option": {
+    "a": "72",
+    "b": "144",
+    "c": "360",
+    "d": "720"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "53172e0c-4470-488a-9918-4a7831ac0e13",
+   "question": "In the figure below, /MX/ = 8cm, /XN/ = 12cm, /NZ/ = 4cm and ∠ XMN = ∠ XZY. Calculate /YM/",
+   "option": {
+    "a": "32 cm",
+    "b": "24 cm",
+    "c": "16 cm",
+    "d": "12 cm"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724006456/ALOC-Questions/Mathematics/2018/JAMB_MATH_2018_Q34_f4jaaq.jpg",
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "104310c9-1436-4427-a7c4-bc23f4de323b",
+   "question": "Express 495g as a percentage of 16.5kg",
+   "option": {
+    "a": "3%",
+    "b": "3(1/3)%",
+    "c": "15%",
+    "d": "30%"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3b80842c-4bd9-431e-b97a-85f7a0bafa81",
+   "question": "Evaluate (2√3 - 4) (2√3 + 4)",
+   "option": {
+    "a": "-4",
+    "b": "-2",
+    "c": "2",
+    "d": "4"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "bc622b42-b996-4209-b92b-d4d02e0b2525",
+   "question": "Find the equation of the tangent at the point (2, 0) to the curve y = x<sup>2</sup> - 2x",
+   "option": {
+    "a": "y = 2x - 4",
+    "b": "y = 2x + 4",
+    "c": "y = 2x - 2",
+    "d": "y = 2x + 2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "5dbcef3c-e704-40dc-a4db-6cbd35a4cc00",
+   "question": "Use the quadratic equation curve to answer this questions\nWhat is the minimum value of the graph?",
+   "option": {
+    "a": "-5.3",
+    "b": "0.5",
+    "c": "3",
+    "d": "8"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724006473/ALOC-Questions/Mathematics/2018/JAMB_MATH_2018_Q38_mx7r71.jpg",
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c80cda70-abed-4a68-822e-f14d831c4d3f",
+   "question": "Evaluate log<sup>2</sup>\n 8 – log<sup>3</sup> 1/9",
+   "option": {
+    "a": "-11(1/2)",
+    "b": "-1",
+    "c": "1",
+    "d": "5"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f435790d-57d2-46b4-96ad-828a27f1c2e2",
+   "question": "Tanθ is positive and Sinθ is negative. In which quadrant does θ lies",
+   "option": {
+    "a": "Second only",
+    "b": "Third only",
+    "c": "Fourth only",
+    "d": "First and third only"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

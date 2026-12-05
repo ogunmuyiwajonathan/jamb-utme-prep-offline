@@ -1,0 +1,648 @@
+{
+ "subject": "physics",
+ "year": 2024,
+ "fetchedAt": "2026-12-02T10:51:06.604553+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "2d04c3f3-f090-4512-96f4-f9edfe000981",
+   "question": "The stress experienced by a wire of diameter yπm loaded by a weight y²N is",
+   "option": {
+    "a": "πNm⁻²",
+    "b": "2πNm⁻²",
+    "c": "4πNm⁻²",
+    "d": "8πNm⁻²"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6f7db4e8-b239-4c41-a56a-f6b565348189",
+   "question": "Under which conditions is work done",
+   "option": {
+    "a": "A man supports a heavy load on his head with hands.",
+    "b": "A woman holds a pot of water",
+    "c": "A boy climbs onto a table",
+    "d": "A man pushes against a stationary petrol tanker"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "fbc136f7-76a0-4cd6-8a5c-7dd9992f851e",
+   "question": "The mechanical advantage of the machine shown above",
+   "option": {
+    "a": "7.5",
+    "b": "15.5",
+    "c": "30",
+    "d": "60"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765615437/ALOC-Questions/Physics/2024/Physics_2024_Q3_qevjoo.png",
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9f7211a9-b00f-4792-8f2c-bc0ca390043b",
+   "question": "Rainbow is formed when sunlight undergoes",
+   "option": {
+    "a": "reflection",
+    "b": "refraction",
+    "c": "dispersion",
+    "d": "diffraction"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "903773df-8254-4934-8394-7d029f4e4d32",
+   "question": "Find the value of a capacitor with voltage 5V and 30C.",
+   "option": {
+    "a": "7f",
+    "b": "6f",
+    "c": "15f",
+    "d": "0.17f"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7c6ec9b9-c515-4e2f-a710-6e0586539a50",
+   "question": "When a bus is accelerating, it must be",
+   "option": {
+    "a": "changing its speed",
+    "b": "changing its velocity",
+    "c": "changing its position",
+    "d": "changing its direction"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "38082603-802a-480a-90dc-24373e37c757",
+   "question": "The friction due to air mass can be reduced by",
+   "option": {
+    "a": "streaming",
+    "b": "lubricating",
+    "c": "propeller",
+    "d": "polishing"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "2af165f1-8798-484a-a343-903fe9b428a7",
+   "question": "Which of the following operates based on magnetic effect of electric current?",
+   "option": {
+    "a": "electric heater",
+    "b": "photocell",
+    "c": "Dynamo",
+    "d": "Cold cathode"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f6c2f2b2-350a-4caa-8ebb-65ca96c7aebb",
+   "question": "When a charged ebonite rod is brought near a charged glass rod, there will be",
+   "option": {
+    "a": "attraction",
+    "b": "repulsion",
+    "c": "spark",
+    "d": "no force experienced"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "8d3dabe4-a9c5-42c9-be27-47b4211a0883",
+   "question": "Pilots uses aneroid barometer to know the height above sea level because",
+   "option": {
+    "a": "Very accurate",
+    "b": "Small and convenient",
+    "c": "Heavy and huge",
+    "d": "Costly"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b0945ec4-61cf-4b33-a0ff-d2a0f6de0290",
+   "question": "A light ray passing from air into water at an angle of 30º from the normal in air would",
+   "option": {
+    "a": "make an angle greater than 300\n in water surface",
+    "b": "be completely absorbed by the water surface",
+    "c": "be completely reflected by the water surface",
+    "d": "make an angle less than 300\n from the normal in water"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "dc7e2438-8284-4e21-a72e-c7a5855864b7",
+   "question": "A solid cube of aluminum is 1.5cm on each edge. The density of aluminum is 2700kgm⁻³. Find the mass of the cube.",
+   "option": {
+    "a": "7.5g",
+    "b": "9.1g",
+    "c": "12.0g",
+    "d": "15.0g"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6d0293e7-1a78-4361-866b-e61e513e036b",
+   "question": "The value of R required to make the galvanometer measure voltage up to 40V in the diagram above is?",
+   "option": {
+    "a": "1885Ω",
+    "b": "1990Ω",
+    "c": "1995Ω",
+    "d": "1100Ω"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765615477/ALOC-Questions/Physics/2024/Physics_2024_Q13_p2yj5a.png",
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "ec407716-eb84-4bec-b7cc-192352609b64",
+   "question": "5 X 10⁻³kg of liquid at its boiling point is evaporated in 20s by the heat generated by a resistor of 2Ω when a current of 10A is used. The specific latent heat of vaporization of the liquid is",
+   "option": {
+    "a": "8.0 x 10⁴Jkg⁻¹",
+    "b": "8.0 x 10⁵Jkg⁻¹",
+    "c": "8.0 x 10⁶Jkg⁻¹",
+    "d": "8.0 x 10⁷Jkg⁻¹"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a0bfabfe-d46a-4028-b1a6-9a677171bc2e",
+   "question": "If the S.V.P of water vapour was 13.5mmHg at 33ºC and 7.3mmHg at 7ºC. Find the percentage relative humidity of the air on a day when average air temperature was 33ºC and dew point was 7ºC.",
+   "option": {
+    "a": "55%",
+    "b": "60%",
+    "c": "54%",
+    "d": "51%"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6a927ea3-b869-43a5-8c66-ff04154381a4",
+   "question": "Electrolysis can be investigated using",
+   "option": {
+    "a": "Voltmeter",
+    "b": "Ammeter",
+    "c": "Galvanometer",
+    "d": "Voltameter"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "1045cb05-f174-44dd-b09c-da6fafb08919",
+   "question": "A wheelbarrow inclined at 60º to the horizontal is pushed with a force of 150N. What is the horizontal component of the applied force",
+   "option": {
+    "a": "130N",
+    "b": "75N",
+    "c": "60N",
+    "d": "50N"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7bd58c99-22e1-4cb9-baf7-dc98ac56dd5e",
+   "question": "In a solar panel, solar beam is concentrated by using",
+   "option": {
+    "a": "Concave mirror",
+    "b": "Convex mirror",
+    "c": "Plane mirror",
+    "d": "Triangular mirror"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9a7c2f7f-52f1-4e60-b801-0419b3a44730",
+   "question": "A rectifier is a device that changes",
+   "option": {
+    "a": "D.C to D.C",
+    "b": "D.C to A.C",
+    "c": "A.C to A.C",
+    "d": "A.C to D.C"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "061eb4f7-7b9e-48d0-91c7-cf5a1d819f54",
+   "question": "The dimension of young's modulus, E is given by",
+   "option": {
+    "a": "MLT⁻¹",
+    "b": "MT⁻²",
+    "c": "ML⁻¹T⁻²",
+    "d": "M⁻¹T"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a39bf286-dfdb-41e3-865d-a815d37e7e3f",
+   "question": "The moon's acceleration due to gravity is 1/6 of the earth's value. The weight of a bowling ball on the moon would be",
+   "option": {
+    "a": "6 times its weight on the earth",
+    "b": "1/6 of its weight on the earth",
+    "c": "36 times its weight on the earth",
+    "d": "equal to its weight on the earth"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b59c142a-9a2f-431c-9163-31d172023e25",
+   "question": "If a sheet of an insulating material is inserted between the plates of an air capacitor, the capacitance will",
+   "option": {
+    "a": "become zero",
+    "b": "decrease",
+    "c": "increase",
+    "d": "remain unchanged"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "936a3e67-7e59-4d1a-baa9-c6120fddd62c",
+   "question": "288KJ is conducted across two opposite faces of a 3m cube of temperature gradient 90°Cm⁻¹ in 7200s. Calculate the thermal conductivity.",
+   "option": {
+    "a": "4.9 x 10⁻²Wm⁻¹k⁻¹",
+    "b": "5.0 x 10⁻²Wm⁻¹k⁻¹",
+    "c": "5.2 x 10⁻²Wm⁻¹k⁻¹",
+    "d": "5.1 x 10⁻²Wm⁻¹k⁻¹"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "c452e7db-f291-4039-b0d7-dab80e201bb6",
+   "question": "A sonometer's fundamental note is 50Hz, what is the new frequency when the tension is four times the original?",
+   "option": {
+    "a": "25Hz",
+    "b": "100Hz",
+    "c": "200Hz",
+    "d": "250Hz"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d5b5378d-477b-4ba6-9e14-3dbd57edf2f3",
+   "question": "Which of the following is not a part of model rocket?",
+   "option": {
+    "a": "The body tube",
+    "b": "The nose cones",
+    "c": "The fin",
+    "d": "Not recovery devices"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "44069783-a390-45ac-82e4-ae99265088be",
+   "question": "A thick glass tumbler cracks when boiling water is poured into it because",
+   "option": {
+    "a": "The inside expands more rapidly than the outside",
+    "b": "The inside expands less rapidly than the outside",
+    "c": "The expansion is even",
+    "d": "It does not expand"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "01001d1f-aa94-4297-a676-41287d96790a",
+   "question": "How much joules of heat are given out when a piece of iron, of mass 60g and specific heat capacity 460JKg⁻¹K⁻¹, cools from 75ºC to 35ºC",
+   "option": {
+    "a": "1000J",
+    "b": "1050J",
+    "c": "1067J",
+    "d": "1104J"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f83c03fc-3200-4590-a8c0-28ed13e8cb06",
+   "question": "The energy of light of frequency 2.0 x 10¹⁵Hz is (h = 6.63 x 10⁻³⁴Js)",
+   "option": {
+    "a": ". 3.33 x 10⁻¹⁸J",
+    "b": "1.33 x 10⁻¹⁸J",
+    "c": "1.33 x 10⁻¹⁹J",
+    "d": "3.33 x 10⁻¹⁹J"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a84f6342-e4b2-48f2-8d6f-9dab8c1b681c",
+   "question": "A mass of gas at 40mmHg is heated from 298k to 348k at constant volume. Cal the pressure exerted by the gas.",
+   "option": {
+    "a": "50.21mmHg",
+    "b": "46.71mmHg",
+    "c": "42.35mmHg",
+    "d": "35.12mmHg"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "282c21b3-ce43-498c-be5b-8af88102ce15",
+   "question": "The distance between two successive crests of a water wave is 0.25m. If a particle on the surface of the water makes four complete vertical oscillations in one second. Calculate the speed of the wave.",
+   "option": {
+    "a": "4ms⁻¹",
+    "b": "3ms⁻¹",
+    "c": "2ms⁻¹",
+    "d": "1ms⁻¹"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6240134c-c27c-4192-a736-aef8d950d79d",
+   "question": "The thermometer whose thermometric property is change in volume with temperature is",
+   "option": {
+    "a": "Resistance thermometer",
+    "b": "Thermocouple",
+    "c": "Bimetallic thermometer",
+    "d": "Liquid-in-glass thermometer"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "061bd6a9-ac28-4974-bbdf-521b75ea65b4",
+   "question": "In a series resonant circuit, the current flowing in the circuit is",
+   "option": {
+    "a": "maximum",
+    "b": "minimum",
+    "c": "zero",
+    "d": "unaffected"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d2fa8245-fc1e-4c9b-ae24-be20324713f0",
+   "question": "If a body in linear motion changes from point P to Q, the motion is",
+   "option": {
+    "a": "Translational",
+    "b": "Rotational",
+    "c": "Simple harmonic",
+    "d": "Circular"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a901bf34-28f6-4de2-a349-304a4b766e45",
+   "question": "Which of these gas laws is equivalent to workdone",
+   "option": {
+    "a": "Charle's law",
+    "b": "Pressure law",
+    "c": "Boyle's law",
+    "d": "Gay Lussac's law"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0358c48a-9876-49c8-a42f-992f47751a1f",
+   "question": "The process of adding impurities to a semiconductor material to increase its conductivity is",
+   "option": {
+    "a": "Rectification",
+    "b": "Emission",
+    "c": "Doping",
+    "d": "Stabilization"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0187ad5e-70ee-45b8-8c34-ec880a121ee1",
+   "question": "A load of 300N is to be lifted by a machine with a velocity ratio of 2 and an efficiency of 60%. What effort will be applied to lift the load?",
+   "option": {
+    "a": "100N",
+    "b": "150N",
+    "c": "250N",
+    "d": "400N"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e9fe4792-fb76-42bb-a0fb-57a4bfefe058",
+   "question": "The average translational kinetic energy of gas molecules depends on",
+   "option": {
+    "a": "Temperature only",
+    "b": "Number of moles and temperature",
+    "c": "Pressure and temperature",
+    "d": "Pressure only"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9283fce4-0efb-4f73-b8a1-496817955efb",
+   "question": "The fourth overtone of a closed pipes is 900Hz, its fundamental frequency is",
+   "option": {
+    "a": "50Hz",
+    "b": "100Hz",
+    "c": "200Hz",
+    "d": "400Hz"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e71cb523-b429-4490-942a-3b6af9da2555",
+   "question": "A cell of internal resistance of 2Ω supplies current through a resistor, X. If the efficiency of the cell is 75%, find the value of X.",
+   "option": {
+    "a": "2Ω",
+    "b": "4Ω",
+    "c": "6Ω",
+    "d": "8Ω"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "895d0e80-410e-47fb-b065-e3099c4f1056",
+   "question": "In voltage measurement, the potentiometer is preferred to voltmeter because it",
+   "option": {
+    "a": "has a wider range",
+    "b": "consumes negligible current",
+    "c": "is bulky",
+    "d": "responds faster than voltmeter"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

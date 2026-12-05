@@ -1,0 +1,648 @@
+{
+ "subject": "biology",
+ "year": 2004,
+ "fetchedAt": "2026-12-02T11:03:09.765878+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "9596ec0f-c568-41e4-854c-ce99fa3b525e",
+   "question": "The rods in the retina of the eye are examples of",
+   "option": {
+    "a": "cells",
+    "b": "Tissues",
+    "c": "organs",
+    "d": "systems"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "cff86d6a-a3df-4b26-98a9-e4266ebb3da1",
+   "question": "The absence of special food and water-conducting systems  restricts the body size in",
+   "option": {
+    "a": "algae, liverworts and mosses",
+    "b": "liverworts, mosses and ferns",
+    "c": "the bryophytes and the pteriodophytes",
+    "d": "the thallophytes and the pteriodphytes"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "26f0c11c-d3ed-43dd-8912-cd22d24c274f",
+   "question": "A plant like feature I Euglena is the",
+   "option": {
+    "a": "Pellicle",
+    "b": "pigment sport",
+    "c": "large vacuole",
+    "d": "gullet"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "590708d6-e8e3-4470-80e4-f58389f138f4",
+   "question": "The most common characteristic of the fungal hyphae is the possession of",
+   "option": {
+    "a": "cell like compartments with one nucleus each",
+    "b": "cell walls that are true are both rigid and chitinous",
+    "c": "a multicellular mycelium in strate",
+    "d": "cell like partitions formed  by cross walls"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "e3ebb2b1-56b1-4b8e-84b8-aeef0b59978a",
+   "question": "Insects are considered the most successful among the invertebrates because they",
+   "option": {
+    "a": "possess exoskeletons",
+    "b": "survive in various environmental conditions",
+    "c": "have wings for flight",
+    "d": "possess the ability to change their forms"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "c2777cce-f753-439d-8c92-47f41fb00b13",
+   "question": "The larval stage of a mosquito is called",
+   "option": {
+    "a": "wriggler",
+    "b": "Grub",
+    "c": "maggot",
+    "d": "Caterpillar"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "ac372fb4-cc50-4d42-85fb-fcbf4240e15e",
+   "question": "The function of the long-winged reproductive in a  termite colony is to",
+   "option": {
+    "a": "disperse the population",
+    "b": "feed the young",
+    "c": "participate in swarming",
+    "d": "protect the young"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "c504ffb4-b7a9-47ef-a03d-42497b55913b",
+   "question": "A peculiar characteristic of mammals is that they",
+   "option": {
+    "a": "have teeth",
+    "b": "are warm blooded",
+    "c": "haelungs",
+    "d": "have sebaceous glands"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "0ba369c2-6852-4327-a496-853ee1ffcb71",
+   "question": "In the internal structure of plants, a wide pith in the centre is common to",
+   "option": {
+    "a": "dicot stems and moocot stems",
+    "b": "dicot stems and monocot roots",
+    "c": "dicot roots and monocot roots",
+    "d": "dicotroots and monocot stems"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "e5bf9395-a2a4-4a61-93ef-2c6e1c2b4e8a",
+   "question": "The gall bladder of mammal has a duct connected to",
+   "option": {
+    "a": "liver",
+    "b": "duodenum",
+    "c": "small intestine",
+    "d": "pancreas"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "3b3b6aec-ea02-4e89-8f69-da130ec11463",
+   "question": "Al living cells require water because it",
+   "option": {
+    "a": "is a medium for all metabolic reactions",
+    "b": "is a medium that neutralizes acids in cells",
+    "c": "is the main source of energy for the cells",
+    "d": "prevents the development of disease in cells."
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "16954a74-19f4-41cc-9153-053679d09aad",
+   "question": "The Breakdown of fats and oils into simpler absorbable compounds is catalyzed by the group of enzymes called",
+   "option": {
+    "a": "lipases",
+    "b": "hydrolases",
+    "c": "amylases",
+    "d": "peptidases"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "71c252bf-1e10-4540-912e-345a96d544e5",
+   "question": "The surface of an alveolus in a mammal is well supplied with tiny blood vessels known as",
+   "option": {
+    "a": "arterioles",
+    "b": "Venules",
+    "c": "arteries",
+    "d": "capillaries"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "1fd04ae9-ff23-4a12-85dc-a48818d4c139",
+   "question": "The anaerobic fermentation of a glucose molecule yields.",
+   "option": {
+    "a": "38ATP molecules",
+    "b": "2ATP molecules and alcohol",
+    "c": "Pyruvic acid and alcohol",
+    "d": "water and carbon (IV) oxide"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "b72c0cc9-1ba6-4f8f-afce-150878b8d12d",
+   "question": "The opening of the stoma is controlled by the",
+   "option": {
+    "a": "presence of a pore",
+    "b": "increase in solute concentration  in the guard cells",
+    "c": "presence of guard cells",
+    "d": "decrease in solute concentration in the guard cells"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "f74d2f22-d1b7-4671-9fd5-a453fa0fdddc",
+   "question": "The type of reproduction that is common to both Hydra and yeast is",
+   "option": {
+    "a": "conjugation",
+    "b": "binary fission",
+    "c": "grafting",
+    "d": "Budding"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "632c5ca9-21f6-4a1e-b432-9c795cacd979",
+   "question": "The eggs of birds contain relatively larger quantities of yolk than those of amphibians and reptiles because",
+   "option": {
+    "a": "birds are generally bigger in size",
+    "b": "embroyonic development is longer in birds",
+    "c": "those of birds are fertilized internally",
+    "d": "birds lay shelled eggs"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "a0a9a9d8-2565-45d8-be87-d9fe6527229c",
+   "question": "Epigeal germination of a seed is characterized by",
+   "option": {
+    "a": "more rapid  elongation of the hypocotyl than the epicotyl",
+    "b": "more rapid elongation of the epicotyl than the hypocotyl",
+    "c": "equal growth rate of both the hypocotyl and epicotyl",
+    "d": "lack of growth of the hypocotyl"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "cad429c9-3fdb-4cf7-9ce9-3cbcb8980a68",
+   "question": "Nervous control differs from hormonal control in that the former",
+   "option": {
+    "a": "involves only chemical  transmission",
+    "b": "is a slower process",
+    "c": "produces short term changes",
+    "d": "has no specific pathway"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "016fe3ad-a5d7-4113-b254-e5af5d05e53e",
+   "question": "If a nursing mother is not  producing enough milk, her hormonal system is probably deficient in",
+   "option": {
+    "a": "prollactine",
+    "b": "estosterone",
+    "c": "thyroxin",
+    "d": "insulin"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "49b5770c-c0ce-41b6-86b4-706819b32653",
+   "question": "The two key cations involved in the action potential of nervous transmissions are",
+   "option": {
+    "a": "Na+ and Fe2+",
+    "b": "Mg2+ and K+",
+    "c": "Na+ and K+",
+    "d": "Fe2+ and Mg 2+"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "8057dedf-8671-48e3-bf61-7d452b98477b",
+   "question": "A caterpillar and an aphid living in different parts of the same plant can be said to",
+   "option": {
+    "a": "occupy the same ecological riches",
+    "b": "Be in different habitats",
+    "c": "occupy different ecological riches",
+    "d": "be in  similar micro habitats"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "9d6dc891-31b5-44fa-ab59-e3e887618d96",
+   "question": "Use the table below to answer questions 33 and 34\nZone  © (mm)\nI 45 300\nII 32 2000\nIII 30 2200\nIV 15 800\n\nHigh relative humidity will be expected in zones",
+   "option": {
+    "a": "I and II",
+    "b": "I and IV",
+    "c": "II and III",
+    "d": "II and IV"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "d6a9bb57-bf42-4144-ab76-d688484860e7",
+   "question": "Zone  © (mm)\nI 45 300\nII 32 2000\nIII 30 2200\nIV 15 800\n\nWhich of the zones is likely to be a desert",
+   "option": {
+    "a": "I",
+    "b": "II",
+    "c": "III",
+    "d": "IV"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "a44db9f5-5be6-4808-bd8a-75c78678bc21",
+   "question": "The association between termites and the cellulose digesting protozoans in heir guts is an example of",
+   "option": {
+    "a": "saprophytism",
+    "b": "mutualism",
+    "c": "parasitism",
+    "d": "commensalism"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "b4be31a6-fdad-4264-8860-852c880b8db7",
+   "question": "The progressive loss of energy at each level in a food chain  leads to",
+   "option": {
+    "a": "an increase in biomass at each successive level",
+    "b": "a decrease in biomass at each successive level",
+    "c": "an increase in the number of organisms at each successive level",
+    "d": "an increase in the total weight of living matter at each successive level."
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "e90daad4-a06a-4e7d-960b-8f62c2f7c1e0",
+   "question": "One adaptation of reptiles of water loss is the presence of",
+   "option": {
+    "a": "Keratinous scales",
+    "b": "claws on Limbs",
+    "c": "Long tails",
+    "d": "long stickly tongues"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "494cfb5b-06be-47ad-8c83-57c41ed4da86",
+   "question": "A state in Nigeria that is most susceptible to desert encroachment is",
+   "option": {
+    "a": "Kwara",
+    "b": "Taraba",
+    "c": "Kaduna",
+    "d": "Katsina"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "74b66cb8-9ba8-4edd-a3f0-c632fd8c7fdf",
+   "question": "The Scarcity of food causes a sudden decrease in population size by",
+   "option": {
+    "a": "decrease the reproductive rate",
+    "b": "bringing about immigration",
+    "c": "raising the mortality rate",
+    "d": "minimizing the rate of competition"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "521d3028-4d42-4150-b04f-dd55b5d97647",
+   "question": "The soil type that will be most difficult to plough in a wet season is one that is",
+   "option": {
+    "a": "loamy",
+    "b": "clayey",
+    "c": "sandy",
+    "d": "silty"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "117065cc-b10e-4627-a317-bed0a9f6d4ec",
+   "question": "A farm practice that results in he loss of soil fertility is",
+   "option": {
+    "a": "mixed farming",
+    "b": "bush fallowing",
+    "c": "shifting cultivation",
+    "d": "continuous cropping"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "13375905-8a35-495d-8de5-06b98f37733f",
+   "question": "Paternity disputes can most accurately be resolved though the use of",
+   "option": {
+    "a": "Gringer printing",
+    "b": "blood group typing",
+    "c": "DNA analysis",
+    "d": "tongue rolling"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "9f382d5b-8684-41fe-9ac6-ad7f5a79a550",
+   "question": "In a mendelian cross of red and white varieties of the four o’clock pant, the F1 generation expresses incomplete dominance by having flowers which are",
+   "option": {
+    "a": "white",
+    "b": "red",
+    "c": "pink",
+    "d": "multi-coloured"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "d34a1d8f-8bba-4fac-89cf-e0c087b91630",
+   "question": "Identical twins inherit their genes from",
+   "option": {
+    "a": "Different eggs and sperms",
+    "b": "The same egg and sperm",
+    "c": "two egg and a sperm",
+    "d": "one egg and two sperms"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "661ad28e-afc8-4f1e-b0f3-b7e9706334c0",
+   "question": "Sex –linked genes are located on",
+   "option": {
+    "a": "Y-chromostome",
+    "b": "X and Y chromosomes",
+    "c": "Homologens chromosomes",
+    "d": "X-Chromosome"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "5141fe9c-be85-4bc1-a460-f6756105c8a8",
+   "question": "Which of the following is an example of intraspecific competition?",
+   "option": {
+    "a": "a lizard and an ant eater chasing an insect",
+    "b": "a worker termite and a solider in a limited space",
+    "c": "a hawk and an eagle targeting the same chicken",
+    "d": "yam and potato shoots growing out through the same window"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "c6e3ca84-7873-4866-a03c-d538724ffa99",
+   "question": "Plants survive hot dry condition by",
+   "option": {
+    "a": "storing water in large parenchyma cells",
+    "b": "producing numerous leaves",
+    "c": "having numerous stomata",
+    "d": "having every green leaves"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "57993092-a35f-4ab1-8254-5efd17c15c66",
+   "question": "Rodents gnaw on food with their",
+   "option": {
+    "a": "molar teeth",
+    "b": "strong jaws",
+    "c": "flat-ridged teeth",
+    "d": "chisel like front teeth"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "4a8e2853-2fc2-4bed-8e7f-b34c2efc8c40",
+   "question": "The sports and stripes of the leopard and tiger and example of",
+   "option": {
+    "a": "cryptic colouration",
+    "b": "warning colouration",
+    "c": "Disruptive colouration",
+    "d": "counter shading"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "1ff48fcb-53b5-404c-a1a1-05d468b50a2f",
+   "question": "An evidence of the relationship between living organisms and their extinct relatives can best be obtained from",
+   "option": {
+    "a": "Embryology",
+    "b": "Comparative anatomy",
+    "c": "comparative physiology",
+    "d": "all of the above"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

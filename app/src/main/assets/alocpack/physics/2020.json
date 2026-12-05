@@ -1,0 +1,632 @@
+{
+ "subject": "physics",
+ "year": 2020,
+ "fetchedAt": "2026-12-02T10:50:12.909050+00:00",
+ "count": 39,
+ "data": [
+  {
+   "id": "f834dc7f-cd53-4fd3-9b4e-bfe1adf4cf57",
+   "question": "A few grains of table salt were put in a cup of cold water, kept at constant temperature and left undistributed. Eventually all the water tested salty. This action is due to?",
+   "option": {
+    "a": "convection",
+    "b": "osmosis",
+    "c": "capillarity",
+    "d": "diffusion"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "77021447-3f43-4427-9de0-68a2e5a93183",
+   "question": "The force required to make an object of mass m, travelling with velocity v, turn in a circle of radius r is",
+   "option": {
+    "a": "mv²/r",
+    "b": "mr²/v",
+    "c": "mrv",
+    "d": "mv/r²"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "31d11cba-7acd-4b76-849c-be80ef17bf0d",
+   "question": "A machine gun with a mass of 5kg fires a 50g bullet at a speed of 100 ms⁻¹. The recoil speed of the machine gun is",
+   "option": {
+    "a": "0.5 ms⁻¹",
+    "b": "1.5 ms⁻¹",
+    "c": "1 ms⁻¹",
+    "d": "2 ms⁻¹"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "ef200e99-92e2-4b93-8ad9-00bc0959d8bb",
+   "question": "If in a simple pendulum experiment the length of the inextensible string is increased by a factor of four, its period is increased by a factor of?",
+   "option": {
+    "a": "4",
+    "b": "π²",
+    "c": "1/4",
+    "d": "2"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "543f0e93-004e-4bf2-b75d-90f025b86550",
+   "question": "In what range of temperature is the expansion of water anomalous?",
+   "option": {
+    "a": "+208°C to +212°C",
+    "b": "-80°C to -76°C",
+    "c": "0°C to +4°C",
+    "d": "-4°C to +0°C"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "bb419272-8fed-4e5f-a422-fbb2078cf368",
+   "question": "Which of the following statements about radioactivity is true?\n\n(i) Alpha particle is positively charged\n\n(ii) Beta particle is negatively charged\n\n(iii) Gamma ray is neutral\n\n(iv) Beta particle has the  same mass as helium atom\n\n(v) Gamma ray is charged.",
+   "option": {
+    "a": "i, ii, iii, iv only",
+    "b": "i, ii, iii only",
+    "c": "iv and v only",
+    "d": "i, ii and v only"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "80a09e9b-fc04-4643-acb3-d4f502fdbb3a",
+   "question": "In the study of Physics, temperature and heat are often confused with each other. Which of the following statements correctly defines these two elements?",
+   "option": {
+    "a": "Temperature is a measure of the average kinetic energy of the molecules of a substance",
+    "b": "Heat is a measure of the total kinetic energy of the molecules in a system",
+    "c": "Different materials require different amounts of heat to cause a given change in temperature",
+    "d": "All of the above"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6e575a31-823c-417d-a386-f0515507d797",
+   "question": "The effect of closing the key K in the circuit shown in the figure above would be to?",
+   "option": {
+    "a": "increase the current by 0.4A",
+    "b": "reduce the current by 0.4A",
+    "c": "increase the current by 0.6A",
+    "d": "reduce the current by 0.6A"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765612576/ALOC-Questions/Physics/2020/PHYSICS_2020_Q_8_x9t0jv.jpg",
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "dbd70886-14e0-4ee6-b184-ead4dde68295",
+   "question": "Which of the following statements on the use of X-rays is incorrect? X-rays are used",
+   "option": {
+    "a": "In a hospital to obtain photographs of tissues and bones in the body",
+    "b": "For the treatment of malignant growths like cancer cells",
+    "c": "In detecting fingerprints",
+    "d": "To reveal hidden flaws in metal castings and welded joints work of art"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "2bfcc31f-5e37-4a04-a7c9-3e20ecf5267b",
+   "question": "Natural radioactivity consists of emission?",
+   "option": {
+    "a": "α\n -particles and β\n-rays",
+    "b": "α\n-particles and X-rays",
+    "c": "γ\n -ray and X-rays",
+    "d": "α\n -particles and β\n-rays and γ\n-rays"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "8521d01a-67bc-450b-8c17-71c3936349a9",
+   "question": "If a source of solid is moving, a stationary listener will hear a sound of different frequency. This is called?",
+   "option": {
+    "a": "doppler effect",
+    "b": "resonance",
+    "c": "ultra sound",
+    "d": "rarefaction"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e19c0cbf-6541-4000-a9bb-65b24ebfc67a",
+   "question": "Which of the following can be described as high tension transmission?",
+   "option": {
+    "a": "High resistance and low voltage",
+    "b": "Low current and high voltage",
+    "c": "High current and low voltage",
+    "d": "High current and low resistance"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4864f48f-11fb-4d28-89ab-2d1ca3aa7624",
+   "question": "What is the cost of running five 50W lamps and four 100W lamps for 10 hours if electrical energy costs 2 Kobo per KWh?",
+   "option": {
+    "a": "N0.65",
+    "b": "N0.39",
+    "c": "N3.90",
+    "d": "N0.13"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "16ce6b74-3e56-4b6f-b737-3967ce57d191",
+   "question": "Tha mass of a proton is approximately equal to that of",
+   "option": {
+    "a": "an α\n-particle",
+    "b": "a β\n-Particle",
+    "c": "a neutron",
+    "d": "an electron"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "16274de7-daba-4972-8a3c-00da3ed92e64",
+   "question": "A transformer has 300 turns of wire in the primary coil and 30 turns in the secondary coil. If the input voltage is 100 volts, the output voltage is",
+   "option": {
+    "a": "5 volts",
+    "b": "10 volts",
+    "c": "15 volts",
+    "d": "20 volts"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "1f426214-8cc7-4a3b-8f7d-ae75a199a51d",
+   "question": "A solid weighs 4.8g in air, 2.8g in water and 3.2g in Kerosine. The ratio of density of the solid to that of the kerosine is",
+   "option": {
+    "a": "2",
+    "b": "3/2",
+    "c": "2/3",
+    "d": "3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e5aa7882-2bd7-46f7-98eb-ba767fb82f16",
+   "question": "One of the following readings represents the measurement of the length of a metal rod using vernier callipers. Taking the reading accuracy into consideration, the most likely one is",
+   "option": {
+    "a": "5.16cm",
+    "b": "5.165cm",
+    "c": "5.0cm",
+    "d": "5.160cm"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "aa6b36dc-9c16-46e5-8b4a-e41ea8575c69",
+   "question": "When a sound wave passes from air into water its",
+   "option": {
+    "a": "speed and frequency increases but its wavelength remains the same",
+    "b": "speed and wavelength increases but its frequency remains the same",
+    "c": "speed decreases",
+    "d": "speed increases but its frequency and wavelength decreases"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "786a5b9f-6f18-40b6-a990-a162a8371468",
+   "question": "A convex mirror is used as a driving mirror because \n\nI. its image is erect     \n\nII. It has a large field of view\n\nIII. It has a long focal length \n\nIdentify the CORRECT statement(s)",
+   "option": {
+    "a": "I and III only",
+    "b": "I and II only",
+    "c": "II and IIII only",
+    "d": "I, II and III only"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "90ed90b0-4440-411e-90fe-c9880cfc4ef1",
+   "question": "Two mirrors of the same length are arranges as show in the diagram. A ray of light NO strikes the system at O and emerges along PQ. The emergent ray has been deviated through",
+   "option": {
+    "a": "220°",
+    "b": "200°",
+    "c": "210°",
+    "d": "180°"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765612628/ALOC-Questions/Physics/2020/PHYSICS_2020_Q_20_dsjmk2.jpg",
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "21ed992a-8636-4ad6-bf77-af080323035a",
+   "question": "A magnetic needle is suspended first at the earth's north magnetic pole and then at a point on the magnetic equator. The respective angles between the needle and the horizontal are",
+   "option": {
+    "a": "0° and 0°",
+    "b": "60° and 60°",
+    "c": "90° and 90°",
+    "d": "90° and 0°"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "de51eff5-1a86-4ce0-b323-3e248c1115eb",
+   "question": "A hydrometer is an instrument for measuring the",
+   "option": {
+    "a": "a depth of water of water in a vessel",
+    "b": "relative density of a liquid by the method of flotation",
+    "c": "relative density of a liquid by finding the apparent loss in weight",
+    "d": "relative humidity of the air"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4ab1cdf4-f9d8-42f5-a497-a59928d299aa",
+   "question": "Consider the three forces acting at O and in equilibrium as shown in the figure. Which of the following equations is/are CORRECT?\nI. P₁ cos θ₁ = P₂ cos θ₂\nII. P₃ = P₁ cos θ₁ + P₂ cos θ₂\nIII. P₁ sin θ₁ = P₂ sin θ₂",
+   "option": {
+    "a": "I only",
+    "b": "II only",
+    "c": "III only",
+    "d": "II and III"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765612655/ALOC-Questions/Physics/2020/PHYSICS_2020_Q_23_l9aleb.png",
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "719083db-c39c-4351-ba5b-abbd03d039bb",
+   "question": "The refractive index of a liquid is 1.5. If the velocity of light in vacuum is 3.0 × 10⁸ ms⁻¹, the velocity of light in the liquid is",
+   "option": {
+    "a": "1.5 × 10⁸ ms⁻¹",
+    "b": "2.0 × 10⁸ ms⁻¹",
+    "c": "3.0 × 10⁸ ms⁻¹",
+    "d": "4.5 × 10⁸ ms⁻¹"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "805b2bb6-62c0-40dd-9194-cf2f66e306ac",
+   "question": "A ship travelling towards a cliff receives the echo of its whistle after 3.5 seconds. A short while later, it receives the echo after 2.5 seconds. If the speed of sound in air under the prevalling condition is 250ms -1, how much closer is the ship to the cliff?",
+   "option": {
+    "a": "10m",
+    "b": "350m",
+    "c": "175m",
+    "d": "125m"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4ab214a7-2c33-4ecb-89a3-dc0d16dbe070",
+   "question": "Which of the following statements about defects of vision is/are CORRECT? \n\nI. For a long sighted person, close objects appear blurred\n\nII. For a short sighted person, distant objects appear blurred \n\nIII. Short sight is corrected by using a pair of converging lenses",
+   "option": {
+    "a": "I only",
+    "b": "II only",
+    "c": "I and II only",
+    "d": "II and III only"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "1be98469-9a61-45b0-be69-eccfaa280870",
+   "question": "Which of the following conditions are necessary and sufficient for total internal reflection to take place at the boundary between two optical media?\n\nI. Light is passing from optical denser medium to optically less dense medium\n\nII. Light is passing from optically less dense medium to optically denser medium\n\nIII. Angle of incidence is greater than a certain critical value\n\nIV. Angle of incidence is lesser  than a certain critical value",
+   "option": {
+    "a": "I and II only",
+    "b": "II only III only",
+    "c": "III and IV only",
+    "d": "I and III only"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "53d16f94-6e20-47f7-9948-f466f196bc20",
+   "question": "The linear expansivity of brass is 2 × 10⁻⁵ °C⁻¹. If the volume of a piece of brass is 10cm³ at 0°C, what will be its volume at 100°C?",
+   "option": {
+    "a": "10.06 cm³",
+    "b": "10.04 cm³",
+    "c": "10.02 cm³",
+    "d": "10.20 cm³"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "522bd87b-9886-49b4-931e-6c32366daf35",
+   "question": "The lower and upper fixed points marked on a Mercury-in-glass thermometer are 210mm apart. The end of the mercury column in the tube is 49mm above the lower fixed point in a room. What is the temperature of the room in degrees Celsius?",
+   "option": {
+    "a": "55.3°C",
+    "b": "23.3°C",
+    "c": "49.0°C",
+    "d": "16.43°C"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "bcde3309-c2d2-4005-9924-5b8583e0126f",
+   "question": "Heat is supplied uniformly at the rate of 100W to 1.0 × 10⁻² kg of a liquid for 20 seconds. If the temperature of the liquid rises by 5°C, then the specific heat capacity of the liquid is",
+   "option": {
+    "a": "2.0 × 10² Jkg⁻¹K⁻¹",
+    "b": "2.0 × 10² Jkg⁻¹",
+    "c": "4.0 × 10⁴ Jkg⁻¹K⁻¹",
+    "d": "4.0 × 10⁴ Jkg⁻¹"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a66bdb07-9626-41f5-beca-b59b77c3ff74",
+   "question": "Two divers G and H are at depths 20m and 40m, respectively below the water surface in a lake. The pressure on G is P₁ while the pressure on H is P₂. If the atmospheric pressure is equivalent to 10m of water, then the value of P₂/P₁ is?",
+   "option": {
+    "a": "0.5",
+    "b": "0.6",
+    "c": "1.67",
+    "d": "2"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "cd5235c9-03d1-4519-842d-87fe9f196842",
+   "question": "A 2kg block is pulled along a horizontal frictionless surface by a constant horizontal force of 10N. If the block starts from rest, what is its velocity after 5 seconds?",
+   "option": {
+    "a": "5 m/s",
+    "b": "10 m/s",
+    "c": "15 m/s",
+    "d": "25 m/s"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b4ed3c12-560a-4d2e-a3ce-5f471ae291b8",
+   "question": "The figure above represents a block-and-tackle pulley system on which an effort of W Newtons supports a load of 120.0N. If the efficiency of the machine is 40%, then the value of W is",
+   "option": {
+    "a": "28.0N",
+    "b": "48.0N",
+    "c": "288.0N",
+    "d": "50.0N"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765612693/ALOC-Questions/Physics/2020/PHYSICS_2020_Q_33_eizvpw.jpg",
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "aea84baa-5951-457e-b380-a055a00e1717",
+   "question": "In an experiment in which molten naphthalene is allowed to cool, the cooling curve in the figure was obtained. The temperature 80°C is known as the",
+   "option": {
+    "a": "Cooling temperature",
+    "b": "Boiling point",
+    "c": "Melting point",
+    "d": "Vaporization point"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765612725/ALOC-Questions/Physics/2020/PHYSICS_2020_Q_34_giruq4.jpg",
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b5b6747a-9199-446f-8b54-b7c7605357a3",
+   "question": "In the figure, the value of R is",
+   "option": {
+    "a": "3Ω",
+    "b": "6Ω",
+    "c": "4Ω",
+    "d": "5Ω"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765612768/ALOC-Questions/Physics/2020/PHYSICS_2020_Q_35_ayolyx.png",
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "ee7edf82-c52d-4e2d-9ef7-590de7dbf21e",
+   "question": "Which of the following instruments in the image consumes the highest current?",
+   "option": {
+    "a": "I",
+    "b": "II only",
+    "c": "III only",
+    "d": "IV"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765612922/ALOC-Questions/Physics/2020/Screenshot_2025-12-13_at_9.01.44_AM_muuzw3.png",
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "be44cf6a-a32f-4156-9bc6-5bd885c47121",
+   "question": "In which of the following diagrams is the length of the tube equal to one wavelength?",
+   "option": {
+    "a": "a",
+    "b": "b",
+    "c": "c",
+    "d": "d"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765612949/ALOC-Questions/Physics/2020/PHYSICS_2020_Q_37_tzrwtk.jpg",
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "06b73217-f484-40e2-94d9-d668d8c5bc30",
+   "question": "Which of the following pairs is part of the electromagnetic spectrum? \n\nI. Radio waves\n\nII. sound waves\n\nIII. Gamma rays\n\nIV. water waves",
+   "option": {
+    "a": "I and II",
+    "b": "III and IV",
+    "c": "I and III",
+    "d": "II and IV"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f2489222-1f11-494e-97c0-3fa35886eb22",
+   "question": "A substance has half of 3 min. After 6 min, the count rate was observed to be 400. What was its count rate at zero time?",
+   "option": {
+    "a": "1600",
+    "b": "1200",
+    "c": "200",
+    "d": "2400"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

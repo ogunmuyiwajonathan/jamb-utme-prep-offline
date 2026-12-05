@@ -1,0 +1,616 @@
+{
+ "subject": "biology",
+ "year": 2005,
+ "fetchedAt": "2026-12-02T11:03:22.484805+00:00",
+ "count": 38,
+ "data": [
+  {
+   "id": "4fadc560-dd04-46d2-8ac7-4d6e8b9503e1",
+   "question": "The organelle common to both plant and animal cells is the",
+   "option": {
+    "a": "centriole",
+    "b": "plasmalemma",
+    "c": "cell wall",
+    "d": "chloroplast"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "d339f6b9-cb07-416c-b2f3-6f4d0ddc679c",
+   "question": "Which of the following is likely to have a higher concentration of mitochondria?",
+   "option": {
+    "a": "Sperm cell",
+    "b": "white blood cell",
+    "c": "Egg cell",
+    "d": "red blood cell"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "9c5db6e7-8e2d-4bd8-a91a-4425b2d9d2d8",
+   "question": "The hyphal wall of fungi is rigid  owing to the presence of",
+   "option": {
+    "a": "cell wall",
+    "b": "lignin",
+    "c": "cellulose",
+    "d": "chitia"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "137f26fb-b63f-4a06-8eb2-990914bdf85d",
+   "question": "Angiosperms and gymnosperms belong to the class",
+   "option": {
+    "a": "schizophyta",
+    "b": "spermatophyte",
+    "c": "pteridophyta",
+    "d": "bryophta"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "3868dad3-779e-4c80-8144-9abc526446bf",
+   "question": "An example of a adially symmetrical organism is",
+   "option": {
+    "a": "planaria",
+    "b": "Hydra",
+    "c": "tapeworm",
+    "d": "roundworm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "c79bf3c1-65cd-4c1f-9767-4417ea08ede9",
+   "question": "the leech and the earthworm belong to the",
+   "option": {
+    "a": "molluscs",
+    "b": "crustaceans",
+    "c": "arachnids",
+    "d": "annelids"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "548fae02-74e0-4471-b132-3256a0fdc592",
+   "question": "I. Rettus rattus   II. Agama agama  II Bufo regularis  IV. Tilapia Zill. The order of evolutionary advancement  of the above",
+   "option": {
+    "a": "I, II and III , IV",
+    "b": "I, IV, III, II",
+    "c": "II, III, IV, I",
+    "d": "IV, III, II, I"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "2c11044a-7f05-4620-96af-a3d37ef486b4",
+   "question": "The stage in the life history  of a moth responsible for the destruction of agricultural crops is the",
+   "option": {
+    "a": "nymph",
+    "b": "imago",
+    "c": "pupa",
+    "d": "caterpillar"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "10fe6140-3b19-47a9-861f-0dfcfffaeb84",
+   "question": "The blackly is a vector of",
+   "option": {
+    "a": "material",
+    "b": "trypanosomiasis",
+    "c": "onchocerciasis",
+    "d": "yellow fever"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "02c8743d-6260-4b55-8118-458196603a98",
+   "question": "The transition from amphibians to mammals involves the limbs becoming arranged to support the weight  more effectively requiring modifications in the",
+   "option": {
+    "a": "collar bones and coccyx",
+    "b": "pectoral and pelvic girdles",
+    "c": "scapulae and clavicles",
+    "d": "vertebrae and sternum"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "29ac9645-1c60-4e91-87ea-d9d31df060f4",
+   "question": "The main function of the caudal fin in tilapia  is to",
+   "option": {
+    "a": "propel it forward in water",
+    "b": "seer it while changing directions",
+    "c": "balance it in eater",
+    "d": "enable it to float in water"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "1caadb6f-e66f-4746-aa15-cdc0cda65deb",
+   "question": "In the root vascular system, the stele is directly surrounding by the",
+   "option": {
+    "a": "pericycle",
+    "b": "cortex",
+    "c": "endodermis",
+    "d": "Parenchyma"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "a4f80051-ab98-4c5a-b8f5-81c06ccb1012",
+   "question": "The only vein that caries pure oxygenated blood is the",
+   "option": {
+    "a": "renal vein",
+    "b": "Pulmonary vein",
+    "c": "hepatic vein",
+    "d": "sciatic vein"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "75413147-8d18-41f6-8c21-24fc0d34b2a8",
+   "question": "The function of the fluid filled pericardium is to",
+   "option": {
+    "a": "reduce the friction caused by the pumping movements of the heart",
+    "b": "supply the heart with oxygen and nutrients",
+    "c": "prevent disease organisms from attacking the heart",
+    "d": "reduce the  intensity of the pumping action of the heart"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "f8c30b50-0cf8-4bd3-95c9-79f11e4f6f64",
+   "question": "The mammalian lung is made air light by the",
+   "option": {
+    "a": "pleural cavity",
+    "b": "mucous membrane",
+    "c": "pleural membrane",
+    "d": "diaphragm"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "e8471804-63a0-4e56-a8fb-bbd5a470ccca",
+   "question": "A test tube containing yeast in glucose solution was suspended in a converted conical flask containing alkaline pyrogallol. The  bubbles of carbon (IV) oxide produced indicate that the yeast cells are",
+   "option": {
+    "a": "respiring in the absence of oxygen",
+    "b": "librating oxygen  on their own",
+    "c": "living and consuming oxygen",
+    "d": "being killed by the alcohol produced"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "4218e7fd-cb66-401d-8eee-e3f2033742b3",
+   "question": "The urinary tubules of the kidney function through",
+   "option": {
+    "a": "osmosis and diffusion",
+    "b": "active transport and osmosis",
+    "c": "ultra filtration and selective re-absorption",
+    "d": "active transport and cytoplasmic streaming"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "ffcb0aca-486a-4a7d-8ed0-4b6a19811eaf",
+   "question": "Excess water  in plants is excreted as water vapour and droplets respectively through",
+   "option": {
+    "a": "respiration and guttation",
+    "b": "transpiration and guttation",
+    "c": "photosynthesis and guttation",
+    "d": "guttation and condensation"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "54754abd-4434-4d6b-b5e0-20756adf0c29",
+   "question": "When bacteria swim from cold to warm regions, this is known as",
+   "option": {
+    "a": "negative chemotaxis",
+    "b": "positive thermotaxis",
+    "c": "positive phototaxis",
+    "d": "negative phototaxis"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "bac49f6f-4afe-4764-a151-4f567777a2e0",
+   "question": "Hydrostatic skeleton is the type of supporting system found in",
+   "option": {
+    "a": "Mammals",
+    "b": "reptiles",
+    "c": "oligochaetes",
+    "d": "arthropods"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "99371243-4169-466e-808d-88ebe081c377",
+   "question": "Which of the following is a homeostatic response in humans?",
+   "option": {
+    "a": "withdrawing the hand from a hot object",
+    "b": "the mouth getting watery when food is lighted",
+    "c": "yawning owing to tiredness",
+    "d": "shivering in a cold environment"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "541f87f8-8af3-43d1-af3e-1d8108ff59be",
+   "question": "The optimal temperature  for breeding cockroaches is",
+   "option": {
+    "a": "15oC",
+    "b": "19oC",
+    "c": "24oC",
+    "d": "33oC"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "dee85cfa-45f0-4fba-9d9c-d760a778a658",
+   "question": "At which temperature will cockroaches not survive after 10 days?",
+   "option": {
+    "a": "15oC",
+    "b": "19oC",
+    "c": "24oC",
+    "d": "33oC"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "e4dad8ee-88f5-4df8-b3df-7e569b4e0a47",
+   "question": "The mambilla plateau is a unique Nigeria biome located in",
+   "option": {
+    "a": "Plateau State",
+    "b": "Borno state",
+    "c": "Taraba state",
+    "d": "Benue state"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "70d23790-6989-4e8e-8b71-042fe91ed76c",
+   "question": "In Nigeria, the Guinea Savanna belt borders the",
+   "option": {
+    "a": "mangrove swamps and the Sahel  savanna",
+    "b": "rainforests and the Sudan savanna",
+    "c": "deserts and the Sudan savanna",
+    "d": "rainforests and the desert."
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "85a5ed18-9d50-4ddc-a012-abde3f438f02",
+   "question": "The population density of Tridax in an abandoned square farmland of side 200m was found to be 5 plants per m2. The population size of the plant on the farm is",
+   "option": {
+    "a": "40",
+    "b": "4000",
+    "c": "40000",
+    "d": "200000"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "163c593b-a985-4ce3-9ef6-3f1c273fa04a",
+   "question": "Secondary succession is much faster then primary succession because",
+   "option": {
+    "a": "pioneer colonizers are more in number",
+    "b": "soil is already present",
+    "c": "Secondary series require less nutrients",
+    "d": "species competition is increased"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "7758e29d-dda9-4701-9801-5b678e4ae1ae",
+   "question": "Which of the following is used to test for the presence of lime in a soil sample?",
+   "option": {
+    "a": "H2SO4(aq)",
+    "b": "NaOH(aq)",
+    "c": "Hcl(aq)",
+    "d": "HNO3(aq)"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "fb203a30-f032-4345-98f1-9a7df6c8f20f",
+   "question": "The importance of practicing crop rotation  in agriculture is to",
+   "option": {
+    "a": "maintain soil fertility",
+    "b": "improve the nutritional value of crops",
+    "c": "control soil erosion",
+    "d": "ensure the growth of crops."
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "882c74fe-8496-4d18-94d5-5d686c5039f6",
+   "question": "The recycling method of solid waste disposal is unsuitable for",
+   "option": {
+    "a": "organic matter",
+    "b": "glass",
+    "c": "plastics",
+    "d": "metal scraps"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "59006fb8-95a6-4be7-b8db-b5fc2674fc25",
+   "question": "A non-renewable alternative source of energy is",
+   "option": {
+    "a": "wind generators",
+    "b": "solar panels",
+    "c": "nuclear energy",
+    "d": "hydroelectric power"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "9342566e-c8d7-4457-971f-a287f803178e",
+   "question": "Which of the following gis the best explanation for a child who is phenol-typically short and born of two tall parents?",
+   "option": {
+    "a": "The father possesses a gene for shortness",
+    "b": "The mother possesses a gene for shortness",
+    "c": "Nature makes the child short",
+    "d": "Both parents posses genes for shortness."
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "c11b1cb1-cc51-4ecb-8223-5b73562f3a32",
+   "question": "A yellow maize is crossed with the a white maize and the first filial generation produce yellow maize only. The white trait is said to exhibit",
+   "option": {
+    "a": "dominance",
+    "b": "recessiveness",
+    "c": "codominance",
+    "d": "Incomplete  dominance"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "5efd30e9-694f-4c75-a3f8-0850062a68b2",
+   "question": "The association in which one member benefits and the other is relatively unaffected by the interaction is termed",
+   "option": {
+    "a": "symbiosis",
+    "b": "parasitism",
+    "c": "commensalism",
+    "d": "Mutualism"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "caacf54e-4d3f-4e1f-9e8a-5ba7f56af839",
+   "question": "When a peacock displays its colourful  feathers, it is",
+   "option": {
+    "a": "ready for a fight",
+    "b": "protecting itself from predators",
+    "c": "protecting its mate from predator",
+    "d": "courting a female"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "01bf5335-4e79-404c-aa8c-3fd4632e934d",
+   "question": "When an animal has a dark coloured dorsal surface and light coloured ventral surface, this is an adaptation called",
+   "option": {
+    "a": "concealment coloration",
+    "b": "countershading",
+    "c": "colour blending",
+    "d": "disruptive coloration"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "1ac054b4-6526-4a5f-b9f6-a7ec769b5957",
+   "question": "The only caste in the termite colony whose members can feed themselves are the",
+   "option": {
+    "a": "reproductive",
+    "b": "workers",
+    "c": "nymhs",
+    "d": "soldiers"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "c3d9bbd6-b92b-4a8d-9bde-ecf622c675c4",
+   "question": "An evidence of a common ancestry for fishes, amphibians, reptiles, birds and mammals is the",
+   "option": {
+    "a": "possession of wings by bird and bats",
+    "b": "cold-bloodedness of fishes, amphibians and reptiles",
+    "c": "presence of gill clefts in vertebrate embryos",
+    "d": ""
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

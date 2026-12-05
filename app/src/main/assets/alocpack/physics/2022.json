@@ -1,0 +1,648 @@
+{
+ "subject": "physics",
+ "year": 2022,
+ "fetchedAt": "2026-12-02T10:50:41.533208+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "142b8465-9d4e-4ba9-bd64-194af5eb5d41",
+   "question": "Which of these is a derived unit?",
+   "option": {
+    "a": "Kilogram",
+    "b": "Metre",
+    "c": "Newton",
+    "d": "Second"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f83a4219-0754-489a-9011-d540ed4e07c0",
+   "question": "A bar magnet is divided into two pieces, which of the following statement is correct?",
+   "option": {
+    "a": "two new magnets are created",
+    "b": "the magnetic field of each separate piece becomes stronger",
+    "c": "the electric field is created",
+    "d": "the bar magnet is demagnetized"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "127d29b9-d89a-4fbb-897a-9918f2a89c4b",
+   "question": "Consider the wave equation y = 5mm sin[1cm⁻¹x - 60s⁻¹t]. The wave number is?",
+   "option": {
+    "a": "0.1 cm⁻¹",
+    "b": "10 cm⁻¹",
+    "c": "1.0 cm⁻¹",
+    "d": "2 cm⁻¹"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "59e11615-eb22-4ad6-8441-4f2ef40cfb83",
+   "question": "An object 40 cm high is 30cm from the pin hole camera. If the height of the image formed is 20 cm. What is the distance of the image from the pin height?",
+   "option": {
+    "a": "15 cm",
+    "b": "70 cm",
+    "c": "40 cm",
+    "d": "60 cm"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "60aabdc8-4df5-44a2-8d42-673c3e6693d0",
+   "question": "A bar magnet is placed near and lying along the axis of a solenoid connected to a galvanometer. The pointer of the galvanometer shows no deflection when?",
+   "option": {
+    "a": "the magnet is moved towards the stationary solenoid",
+    "b": "there is no relative motion",
+    "c": "the magnet is moved away from the stationary solenoid",
+    "d": "the solenoid is moved away from the stationary magnet"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a7434496-acb6-496c-9525-5615bdb379da",
+   "question": "Tyres are treaded to?",
+   "option": {
+    "a": "increase weight of tyres",
+    "b": "increase friction",
+    "c": "increase its longevity",
+    "d": "look good"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "451609e3-08da-4446-baa1-167820447231",
+   "question": "A car starts from rest and covers a distance of 40 m in 10 s. Calculate the magnitude of its acceleration.",
+   "option": {
+    "a": "3.20 ms⁻²",
+    "b": "0.25 ms⁻²",
+    "c": "0.80 ms⁻²",
+    "d": "4.00 ms⁻²"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9aa13d83-b9a9-4f91-8b8f-eae9b1facf20",
+   "question": "The relationship between the coefficient of linear expansion α and volumetric expansion (γ) is-----------------",
+   "option": {
+    "a": "γ = α⁻³",
+    "b": "γ = α",
+    "c": "γ = 3α",
+    "d": "γ = α³"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b1d2af7d-7bd8-4b80-acf5-22a151e93e2b",
+   "question": "Which of the following is not a consequence of hydrogen bubbles covering the copper plate of a primary cell?",
+   "option": {
+    "a": "formation of hydrogen bubbles on the electrode",
+    "b": "increase in the resistance of the cell",
+    "c": "local action",
+    "d": "polarization"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "8faf9cbd-56f1-412b-a190-4cdbbd41a13e",
+   "question": "A cell whose internal resistance is 0.55Ω\n delivers a current of 4 A to an external resistor. The lost voltage of the cell is?",
+   "option": {
+    "a": "4.00 V",
+    "b": "2.20 V",
+    "c": "0.15 V",
+    "d": "8.00 V"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6f7a3b4d-189e-4427-be64-c9ab5472eda9",
+   "question": "Which of the following liquid is a poor conductor of electricity?",
+   "option": {
+    "a": "Distilled water",
+    "b": "Tap water",
+    "c": "Sea water",
+    "d": "Drinking water"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6c91cace-eb6f-4c52-a9b4-14a05a1dc89f",
+   "question": "An isotope has an initial activity of 120 Bq. 6 days later its activity is 15 Bq. The half-life is?",
+   "option": {
+    "a": "3 days",
+    "b": "2 days",
+    "c": "1 day",
+    "d": "4 days"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0b198860-fb89-47e9-a3bd-b538d8d568d2",
+   "question": "The secondary pigments consist of?",
+   "option": {
+    "a": "blue, green, and violet",
+    "b": "yellow, green, and magenta",
+    "c": "magenta, yellow, and cyan",
+    "d": "red, green, and blue"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "25b76058-03e4-4b2f-9252-4298707e594d",
+   "question": "A person standing waist-deep in a swimming pool appears to have short legs because of light?",
+   "option": {
+    "a": "diffraction",
+    "b": "refraction",
+    "c": "reflection",
+    "d": "interference"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "486af116-930c-408b-a802-71305da419fd",
+   "question": "A tuning fork having a frequency of 312 Hz emits a wave which has a wavelength of 1.10 m. Calculate the velocity of sound.",
+   "option": {
+    "a": "312.0 ms⁻¹",
+    "b": "110.0 ms⁻¹",
+    "c": "343.2 ms⁻¹",
+    "d": "686.4 ms⁻¹"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "cefb1a0d-9e3c-41ed-8ac1-8d6a1e97969e",
+   "question": "When the plate area of a capacitor increases?",
+   "option": {
+    "a": "the voltage can withstand increase",
+    "b": "the capacitance decreases",
+    "c": "the capacitance is unaffected",
+    "d": "the capacitance increases"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0fe2a8e2-c865-43dd-b741-4ab0edf5a1a2",
+   "question": "A magnet relay is a device used for?",
+   "option": {
+    "a": "reading the magnitude of magnetic flux",
+    "b": "controlling another circuit carrying larger current",
+    "c": "turning in sports",
+    "d": "storing magnetic field"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "051cc054-1cf2-4c63-aff1-0b244257b321",
+   "question": "According to kinetic molecular model in gases,",
+   "option": {
+    "a": "the particles are closely packed together; they occupy minimum space are usually arranged in a regular pattern",
+    "b": "the particles vibrate about fixed positions and are held together by the strong intermolecular bonds between them",
+    "c": "the molecules are very far apart and occupy all the spaces made available to them",
+    "d": "the particles occur in clusters with molecules slightly further apart"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a3587d02-d799-414b-8873-7d0b884166e6",
+   "question": "A current of 0.5 A flows through a resistor when connected to a 40 V battery. How much energy is dispatched in 2 minutes?",
+   "option": {
+    "a": "2400 J",
+    "b": "9600 J",
+    "c": "1500 J",
+    "d": "1200 J"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "8ba70db1-c2b3-4a4e-bffe-29b27b10a04a",
+   "question": "For a pear-shaped conductor shown above, the concentration of charge on the outside is highest at?",
+   "option": {
+    "a": "X",
+    "b": "Z",
+    "c": "Y",
+    "d": "K"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1765614104/ALOC-Questions/Physics/2022/PHYSICS_2022_Q_20_u0ws7r.png",
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "3c541d7a-7110-4db3-b8da-d9fa53c15bd8",
+   "question": "The vapour pressure?",
+   "option": {
+    "a": "increases non-linearly with measuring temperature",
+    "b": ". increases linearly with increasing temperature",
+    "c": "decreases linearly with increasing temperature",
+    "d": "decreases non-linearly ith measuring temperature"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "92fa5fc9-f05e-455a-85ef-ce7f3360b23d",
+   "question": "The potential energy in an elastic string of force constant k, which has an extension X is?",
+   "option": {
+    "a": "kX",
+    "b": "KX²",
+    "c": "½KX²",
+    "d": ". ½K"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "618054af-ddfd-46b4-9839-6344ecb50a14",
+   "question": "A reservoir is filled with liquid of density 2000 kgm⁻³. Calculate the depth at which the pressure in the liquid will be equal to 9100 Nm⁻² (g = 10 ms⁻²)",
+   "option": {
+    "a": "0.262 m",
+    "b": "0.664 m",
+    "c": "0.819 m",
+    "d": "0.455 m"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "edc34cc1-ff02-4131-a9d5-ca6a9810eb76",
+   "question": "Water is not a good thermometric liquid because it?",
+   "option": {
+    "a": "expands unevenly between 0 ºC and 4 ºC",
+    "b": "maintains fixed density",
+    "c": "has low freezing point",
+    "d": "wets glass"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "aa919336-a40f-4cda-b85c-90ae2e83b78e",
+   "question": "Which of these is a second-class lever?",
+   "option": {
+    "a": "sugar tongs",
+    "b": "claw hammer",
+    "c": "plier",
+    "d": "wheelbarrow"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e5c55591-bc42-466f-9dd8-6a6cf2335345",
+   "question": "In the formation of sea breeze, wind blows from?",
+   "option": {
+    "a": "sky to land",
+    "b": "sea to sky",
+    "c": "land to sea",
+    "d": "sea to land"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "ec0a5b8a-e141-4b8a-8f83-0c9e1413421c",
+   "question": "Which component of fiber-optic connector has a provision of entry for the fibre along with the fixation to connector housing?",
+   "option": {
+    "a": "coupling device",
+    "b": "cable",
+    "c": "ferrule",
+    "d": "connector housing"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6baf3d6c-8ce5-45d3-8e2d-f3c0c60a3f36",
+   "question": "In order to view the sun, the most suitable instrument to use is?",
+   "option": {
+    "a": "helioscope",
+    "b": "telescope",
+    "c": "stroboscope",
+    "d": "sun meter"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "18ed2e26-c0ed-4317-9308-a558373d27e5",
+   "question": "The eclipse of the moon occurs when?",
+   "option": {
+    "a": "the moon reflects the rays from the sun to the earth",
+    "b": "the moon comes exactly between the earth and the sun",
+    "c": "the earth comes exactly between the moon and the sun",
+    "d": "the sun comes exactly between the earth and the moon"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "637f4153-1985-4306-8845-46182f39a3a3",
+   "question": "The gravitational pull on the moon is 1/6 that of the earth. If a body weighs 6.0 N on the moon, what will be the weight on the earth?",
+   "option": {
+    "a": "6.0 N",
+    "b": "5.0 N",
+    "c": "12.0 N",
+    "d": "36.0 N"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "13718a95-66a5-4e92-a8ec-484a448a7530",
+   "question": "The amount of energy required to change a kilogram of ice block into water without a change in temperature is?",
+   "option": {
+    "a": "specific latent heat of fusion of ice",
+    "b": "specific heat capacity of ice",
+    "c": "heat capacity of ice",
+    "d": "specific heat of vaporization of ice"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4bf786fa-51f5-4491-b953-7adcfa31ad83",
+   "question": "Which expression gives magnetic flux?",
+   "option": {
+    "a": "qVB sinθ",
+    "b": "μ₀I/2πr",
+    "c": "BA cos θ",
+    "d": "-N dϕ/dt"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "bce0391f-a5e9-48fe-acf4-2ba91f609f05",
+   "question": "The graph of pressure (P) against the reciprocal of the volume (I/V) in Boyles's law is a?",
+   "option": {
+    "a": "hyperbola",
+    "b": "parabola",
+    "c": "curve",
+    "d": "straight line"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "167d8f8d-c4eb-4a3c-825a-c2eb9d67ef3f",
+   "question": "What quantity of heat is required to convert 20 g of ice at 0 ºC to water at the same temperature? (Specific latent heat of ice = 336 Jg⁻¹)",
+   "option": {
+    "a": "7.06 × 10³ J",
+    "b": "5.38 × 10³ J",
+    "c": "6.72 × 10³ J",
+    "d": "1.35 × 10³ J"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7e2afac5-7f7b-457e-8d9f-495e734327ac",
+   "question": "A train of mass 1600 kg attains a speed of 25 ms⁻¹ in 20 seconds. The power developed in the engine is?",
+   "option": {
+    "a": "2.5 KW",
+    "b": "80 KW",
+    "c": "25 KW",
+    "d": "50 KW"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "dc7c6257-4bbb-46a4-b2e0-a7157d5590eb",
+   "question": "The main factor which affects the speed of sound wave is the?",
+   "option": {
+    "a": "properties of the medium",
+    "b": "amplitude of the sound wave",
+    "c": "intensity of the sound wave",
+    "d": "loudness of the sound wave"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e3b1a63b-2770-4f7b-829e-ca84d36f408b",
+   "question": "A semiconductor is formed by?",
+   "option": {
+    "a": "co-ordinate bonds",
+    "b": "electrovalent bonds",
+    "c": "a substance free of bonds",
+    "d": "covalent bonds"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "3bbf5fce-8cf3-40cc-9a44-4fa9199fc692",
+   "question": "One of the following is a scalar quantity?",
+   "option": {
+    "a": "weight",
+    "b": "momentum",
+    "c": "potential energy",
+    "d": "displacement"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b1e591a5-9b66-446a-9305-632866264128",
+   "question": "The mercury column in the barometer at notational  atmospheric pressure has a height of?",
+   "option": {
+    "a": "0.76 cm at see level",
+    "b": "760 cm at sea level",
+    "c": "7.6 cm at sea level",
+    "d": "76 cm at sea level"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "5d5f444a-1d8a-460e-96e1-1191f0530cbe",
+   "question": "If an object just begins to slide on a surface inclined at 30º to the horizontal, the coefficient of friction is?",
+   "option": {
+    "a": "√3",
+    "b": "√3/2",
+    "c": "1/√2",
+    "d": "1/√3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

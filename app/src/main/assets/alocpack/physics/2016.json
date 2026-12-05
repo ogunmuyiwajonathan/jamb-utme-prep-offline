@@ -1,0 +1,648 @@
+{
+ "subject": "physics",
+ "year": 2016,
+ "fetchedAt": "2026-12-02T10:48:24.107932+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "cd0cb50c-a606-459b-833f-6342d2ea8894",
+   "question": "Myopic defects in the human eye can be corrected through the use of a",
+   "option": {
+    "a": "Concave Mirror",
+    "b": "Concave lens",
+    "c": "Prism",
+    "d": "Convex lens"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "5560969d-8671-4d9e-ae06-090595498b38",
+   "question": "A charged particle is moving in a uniform magnetic field. if the direction of motion of the charged particle is parallel to the magnetic field, the path of the charge will",
+   "option": {
+    "a": "Be a straight line",
+    "b": "Curve inwards",
+    "c": "Be a parabola",
+    "d": "Curve outwards"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4dfecd46-424e-40be-89d8-397aa187005c",
+   "question": "What happens to a water pool on a day when the humidity of the air is very low?",
+   "option": {
+    "a": "Temperature decreases",
+    "b": "Slow evaporation",
+    "c": "Temperature increases",
+    "d": "Rapid evaporation"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "21e7c98f-372d-4794-a077-7b4fa4f48316",
+   "question": "A satellite moves in a circular orbit of radius 4R round the earth. The acceleration of the satellite in terms of g is",
+   "option": {
+    "a": "g/16",
+    "b": "g/4",
+    "c": "4/g",
+    "d": "16/g"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "fb8b7c45-81de-4217-9fd9-4a59dae583df",
+   "question": "I. Chemical II. Sound III. Electricity\n\nWhich of the above forms of energy can directly be converted to light energy?",
+   "option": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I, II and III",
+    "d": "I and III only"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d8b4aa0e-82bd-4bfb-b468-fcd824089f09",
+   "question": "If the distance between the object and the pinhole of a pinhole camera is reduced by half the size of the image of the object",
+   "option": {
+    "a": "Is quadrupled",
+    "b": "Is halved",
+    "c": "Remains the same",
+    "d": "Is double"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "3437307f-9c7a-4ae4-abdd-f10788cfa901",
+   "question": "An object is placed 15cm in front of a plane mirror. If the mirror is moved further 5cm away from the object and the image is",
+   "option": {
+    "a": "80cm",
+    "b": "40cm",
+    "c": "50cm",
+    "d": "70cm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9d7de849-fba9-4e98-b341-9cd68e2b6e90",
+   "question": "Which of the following statements is correct about a machine?",
+   "option": {
+    "a": "Efficiency of a machine is always greater than I",
+    "b": "Efficiency decreases with an increase in friction",
+    "c": "Velocity ratio depends on friction",
+    "d": "Mechanical advantage increases with an increase in friction"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "20967d65-e89e-4be3-aae9-c2684927e732",
+   "question": "The instrument used to view stars is the",
+   "option": {
+    "a": "Prism binoculars",
+    "b": "Telescope",
+    "c": "Film projector",
+    "d": "Microscope"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "2fea9227-1838-422e-81ef-0798e8479016",
+   "question": "What is the angular magnification of a telescope having objective and eyepiece lenses of a focal lengths 30cm and 3cm respectively?",
+   "option": {
+    "a": "60",
+    "b": "10",
+    "c": "30",
+    "d": "90"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f9eafc39-fb5b-4c34-8ee8-5da9e14422ae",
+   "question": "A wire of length 10m is cooled from 50oC to 10oC. Calculate the decrease in the length of the wire. [c = 3 x 10-5K-1]",
+   "option": {
+    "a": "1.8 x  10⁻⁴ m",
+    "b": "1.5 x  10⁻⁴ m",
+    "c": "1.2 x 10⁻² m",
+    "d": "1.8 x 10⁻³m"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d6fdb561-7cf2-4c45-88bb-5648e8616260",
+   "question": "When an athlete perspires after running, he loses heat through",
+   "option": {
+    "a": "Evaporation",
+    "b": "Conduction",
+    "c": "Radiation",
+    "d": "Convection"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4e8ed67b-afa5-4b7a-8a4b-020cebe683f2",
+   "question": "The rate of cooling of a heated quantity of liquid in an enclosure depends on the",
+   "option": {
+    "a": "Pressure of the liquid",
+    "b": "Temperature in the enclosure",
+    "c": "Pressure of the enclosure",
+    "d": "Volume of the liquid"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7815f12f-c43d-473c-ad5d-dea85d825a05",
+   "question": "The heat required to raise a mass of a substance through 1K is known as",
+   "option": {
+    "a": "Specific heat capacity",
+    "b": "Specific latent heat of vaporization",
+    "c": "Capacity latent heat of fusion",
+    "d": "Heat capacity"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "57a0f197-65a5-43bc-84c5-785095f3ab73",
+   "question": "A boy in a barber's shop sits between two parallel mirrors. The number of images observed by him will be",
+   "option": {
+    "a": "Infinite",
+    "b": "Ten",
+    "c": "Eight",
+    "d": "Forty"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "ee3afed2-28f2-4954-b4c0-86e516b0be5d",
+   "question": "Semiconductor is a class of solid whose conductivity increases with an increase in",
+   "option": {
+    "a": "Pressure",
+    "b": "Temperature",
+    "c": "Current",
+    "d": "Voltage"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9ba0404c-b0d6-4d2a-bbdc-db7ed66990be",
+   "question": "Which of the following statements is NOT correct?",
+   "option": {
+    "a": "Brownian motion is an evidence of the particle nature of matter",
+    "b": "Atoms combine to form molecules",
+    "c": "The molecules of matter are not in constant motion",
+    "d": "matter is made up of molecules"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7d764a9f-0461-422d-8427-c496be1c8a66",
+   "question": "A dynamo primarily converts",
+   "option": {
+    "a": "Mechanical energy into electrical energy",
+    "b": "Electrical energy into kinetic energy",
+    "c": "Potential energy into kinetic energy",
+    "d": "Kinetic energy into potential energy"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d25e8be3-c275-4898-ba24-78f9f059be1b",
+   "question": "A saturated vapour pressure of a liquid increases when the",
+   "option": {
+    "a": "Temperature of a liquid increases",
+    "b": "Volume of the liquid increases",
+    "c": "Volume of the liquid decreases",
+    "d": "Temperature of the liquid decreases"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4a74460f-5ba2-468d-80b0-03bb781efb22",
+   "question": "What force has to be exerted on a mass 60kg to give it an acceleration of 10ms-2 vertically upwards?\n[g = 10ms-2",
+   "option": {
+    "a": "300N",
+    "b": "600N",
+    "c": "1200N",
+    "d": "400N"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e690385e-d8d1-416c-a5d5-fcb1554fa640",
+   "question": "A metre rule is pivoted at its mid-point with a vertical force of 10N hanging from the distance 30cm from the mid-point. At what distance must a 15N force hang to balance the ruler horizontally?",
+   "option": {
+    "a": "30cm",
+    "b": "10cm",
+    "c": "20cm",
+    "d": "25m"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "5f87056f-7d69-41c3-9a9c-842863feb782",
+   "question": "A projectile is fired from the ground level with a velocity of 300ms-1 at an angle of a 30o to the horizontal.\nCalculate the time taken to reach the maximum height?\n[g = 10ms-2]",
+   "option": {
+    "a": "30s",
+    "b": "20s",
+    "c": "25s",
+    "d": "15s"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "3271acff-e0af-4f9a-af75-baa0e4c1074a",
+   "question": "A train with an initial velocity of 20ms-1 is subjected to a uniform deceleration of 2ms-2. The time required to bring the train to a complete halt is",
+   "option": {
+    "a": "40s",
+    "b": "10s",
+    "c": "20s",
+    "d": "5s"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6eda7348-a39a-4910-bd75-b34df975e0df",
+   "question": "Which of the following electromagnetic waves has the shortest wavelength?",
+   "option": {
+    "a": "Visible Light",
+    "b": "Ultraviolet rays",
+    "c": "Infrared rays",
+    "d": "Gamma rays"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "33143b72-05f8-4708-90cf-fe1b30970448",
+   "question": "radioactive isotope has a decay constant of 10⁻⁶ s⁻¹. Calculate its half-life.",
+   "option": {
+    "a": "5.93 × 10⁶ s",
+    "b": "6.93 × 10⁵ s",
+    "c": "6.93 × 10⁹ s",
+    "d": "5.93 × 10⁷ s"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "ac12f854-32c8-4df9-92ea-dbaea6879a42",
+   "question": "Which of the following waves is both transverse and mechanical?",
+   "option": {
+    "a": "Water waves",
+    "b": "Radio waves",
+    "c": "Sound waves",
+    "d": "X-rays"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e9b3905a-6f94-459d-b596-18f4b8302be6",
+   "question": "Calculate the temperature of 6 moles of an ideal gas at a pressure of 7.6 × 10⁶ Nm⁻² with a volume of 10⁻³ m³. [R = 8.3 J mol⁻¹ K⁻¹]",
+   "option": {
+    "a": "201°C",
+    "b": "126°C",
+    "c": "153°C",
+    "d": "185°C"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "17aba2b1-aa3d-48c0-a251-2e1b6921f440",
+   "question": "The relative density of a liquid is the ratio of the",
+   "option": {
+    "a": "Mass of water to the mass of an equal volume of liquid",
+    "b": "Upthrust in the liquid to the upthrust in water",
+    "c": "Density of water to the density of the liquid",
+    "d": "Upthrust in water to the upthrust in the liquid"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "17e317a0-99e9-4725-9cd0-35b3f6e3b119",
+   "question": "What will happen to the pressure of a gas if its temperature is reduced to -273°C?",
+   "option": {
+    "a": "It will decrease",
+    "b": "it will drop to zero",
+    "c": "It will increase",
+    "d": "It will remain constant"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6457fb2b-798a-44ff-a1d7-743ff5ca4dc0",
+   "question": "Which of the following does Not use magnetic effect of current to function?",
+   "option": {
+    "a": "Lead acid accumulator",
+    "b": "An electric bell",
+    "c": "A moving coil galvanometer",
+    "d": "A telephone receiver"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "71a74aef-20a1-436d-9b95-c578bf2b64db",
+   "question": "Vapour is said to be saturated on top of an enclosed liquid if _________",
+   "option": {
+    "a": "The rate of condensation is greater than that of vapourization",
+    "b": "The rate of condensation is equal to that of vapourization",
+    "c": "There is neither condensation nor vaporization of the liquid",
+    "d": "The rate of condensation is less that that of vaporization"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "1dfa1822-5dfe-460e-bd07-825bf4c528a1",
+   "question": "A pool of water appears to be 1.00m deep when viewed vertically from above. What is the actual depth of the pool?\n[Refractive index of water = 1.33]",
+   "option": {
+    "a": "13.300m",
+    "b": "0.750m",
+    "c": "1.013m",
+    "d": "1.330m"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "fbbbb5eb-8d31-470c-9b8a-b26652dfcb0d",
+   "question": "Shadows and eclipse result from the",
+   "option": {
+    "a": "Reflection of light",
+    "b": "Rectilinear propagation of light",
+    "c": "Diffraction of light",
+    "d": "Refraction of light"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9a48a6c7-e1bf-45bf-87f7-ec2d17b71657",
+   "question": "Which of the following is obtained when a magenta is mixed with green colour?",
+   "option": {
+    "a": "Yellow",
+    "b": "Blue",
+    "c": "White",
+    "d": "Red"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "955daed5-06eb-4fa0-8c42-a9b666472847",
+   "question": "Which of the following instruments can be used to measure current in an a.c circuit?",
+   "option": {
+    "a": "Hot wire ammeter",
+    "b": "Moving coil ammeter",
+    "c": "Tangent galvanometer",
+    "d": "Moving coil galvanometer"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "19e57a81-8e73-4cde-a81a-c52424e69752",
+   "question": "Which of the following statements about wave motion is correct?",
+   "option": {
+    "a": "Electromagnetic waves are transverse",
+    "b": "Transverse waves do not require a medium for propagation",
+    "c": "Longitudinal waves vibrate perpendicular to the direction of travel",
+    "d": "All mechanical waves are longitudinal"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7bd6aec0-4310-4435-b20b-19052d3c8530",
+   "question": "A satellite revolving around the earth is kept on its orbit by?",
+   "option": {
+    "a": "Centripetal forces only",
+    "b": "Centripetal and frictional forces",
+    "c": "Centrifugal forces only",
+    "d": "Centripetal and centrifugal forces"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "da804f8f-73ed-409f-bcf2-8c1a75a086b5",
+   "question": "A manometer is an instrument used for measuring",
+   "option": {
+    "a": "Relative density of liquid",
+    "b": "Pressure in liquids and gases",
+    "c": "Humidity",
+    "d": "Atmospheric pressure"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6b90b661-bf97-4f52-9d24-fac40a520645",
+   "question": "A body which weighs 50N in air displaces 3.7kg of water when partially immersed in water. Calculate the upthrust on the body?",
+   "option": {
+    "a": "8.7N",
+    "b": "37.0N",
+    "c": "87.0N",
+    "d": "13.0N"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "18c3cc1b-880e-4746-be09-193c717f2db8",
+   "question": "The impulse of a force is deduced from Newton's second law as",
+   "option": {
+    "a": "F = ma",
+    "b": "F = m(v−u)/t",
+    "c": ". F = mg",
+    "d": "F = mv - mu"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

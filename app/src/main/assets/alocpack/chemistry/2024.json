@@ -1,0 +1,648 @@
+{
+ "subject": "chemistry",
+ "year": 2024,
+ "fetchedAt": "2026-12-02T10:44:01.693295+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "88a9afa8-a225-4a02-b713-6086fcf1695f",
+   "question": "At a given temperature and pressure, a gas X diffuses twice as fast as gas Y. It follows that",
+   "option": {
+    "a": "Gas Y is two times as heavy as Gas X",
+    "b": "Gas Y is four times as heavy as Gas X",
+    "c": "Gas Y is monoatomic",
+    "d": "Gas X is diatomic"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2422d5a8-49a0-4232-83af-501da0121f3b",
+   "question": "The number of molecules of helium gas contained in 11.5g of the gas is",
+   "option": {
+    "a": "1.73 × 10²³",
+    "b": "1.73 × 10²²",
+    "c": "1.73 × 10²⁴",
+    "d": "1.73 × 10²¹"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "aeaacd6e-e282-4635-be7e-d077e48cec1b",
+   "question": "The constituents of Alnico are Aluminium, Nickel and",
+   "option": {
+    "a": "Mg",
+    "b": "Co",
+    "c": "Mn",
+    "d": "Cu"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a2e512a1-d2f4-4855-bdba-2c1b9cec3f6c",
+   "question": "Silver and Gold are metals found as free uncombined elements in the earth's crust, which makes them to be referred to as",
+   "option": {
+    "a": "corrosive metals",
+    "b": "reactive metals",
+    "c": "natural metals",
+    "d": "noble metals"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "dd0fe18d-7ac6-47ac-b863-c7241ef6acad",
+   "question": "In the extraction of Aluminium, the silica impurity is removed by",
+   "option": {
+    "a": "electrolysis",
+    "b": "filtration",
+    "c": "reaction with H₂SO₄",
+    "d": "precipitation"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "41db0418-b473-4f9a-a829-acf1ed0445f6",
+   "question": "When Calcium ethynide is decomposed by water, the gas produced is",
+   "option": {
+    "a": "CO",
+    "b": "H₂",
+    "c": "C₂H₂",
+    "d": "CH₄"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3e5d84b6-ba2c-44d6-be84-7978b83ce326",
+   "question": "The constituent of petroleum fraction used in surfacing road is",
+   "option": {
+    "a": "petrol",
+    "b": "diesel",
+    "c": "lubricating oil",
+    "d": "bitumen"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "23856773-2649-4c37-98e0-520254b8ed2f",
+   "question": "During the fractional distillation of crude oil, the fraction that distils at 200–250°C is",
+   "option": {
+    "a": "bitumen",
+    "b": "diesel",
+    "c": "kerosene",
+    "d": "petrol"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a4c22ebb-ccca-453c-ba34-8c95440fd046",
+   "question": "A liquid hydrocarbon obtained from fractional distillation of coal tar that is used in the pharmaceutical industry is",
+   "option": {
+    "a": "xylene",
+    "b": "benzene",
+    "c": "hexane",
+    "d": "Toluene"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "bc586d82-c4d6-4a17-8c8e-0a75dd82d829",
+   "question": "An organic compound contains 53.1% Carbon, 6.2% Hydrogen, 12.4% Nitrogen, and 28.3% Oxygen by mass. What is the molecular formula of the compound if its vapour density is 56.5? [C=12, H=1, N=14, O=16]",
+   "option": {
+    "a": "C₅H₇NO₂",
+    "b": "C₅H₆NO₂",
+    "c": "C₃H₆NO₂",
+    "d": "C₃H₇NO₂"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "04c708d3-f964-46e1-87a5-26d88b1981d3",
+   "question": "The empirical formula of an organic liquid hydrocarbon is XY. If the relative molar masses of X and Y are 72 and 6 respectively, its vapour density is likely to be",
+   "option": {
+    "a": "33",
+    "b": "66",
+    "c": "39",
+    "d": "78"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "8c076043-da3c-4837-9ede-38c4be8dea21",
+   "question": "Biuret test is a chemical test used for detecting the presence of",
+   "option": {
+    "a": "carbohydrates",
+    "b": "proteins",
+    "c": "amines",
+    "d": "alkanoates"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "e1c274cf-5e6c-46dd-b847-a1723915ff8a",
+   "question": "A gas when mixed with oxygen, it produces a very hot and easily controllable flame. What is the name of the flame and where is it used?",
+   "option": {
+    "a": "Acetylene flame; miners' lamp",
+    "b": "Oxy-ethylene; hunters' torch",
+    "c": "Oxy-ethylene flame; miners' lamp",
+    "d": "Oxy-ethylene flame; cutting and welding metals"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d4b1d9cd-fc53-4a8b-afc0-ae6138675348",
+   "question": "The number of geometrical isomers of butene are",
+   "option": {
+    "a": "2",
+    "b": "3",
+    "c": "5",
+    "d": "4"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "5ebc481a-e9dd-4ce0-a358-aeb8d5481399",
+   "question": "How many isomers has the organic compound represented by the formula C₃H₈O?",
+   "option": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "cd9cfe30-f94e-4b3a-ab41-c7e5cab543bd",
+   "question": "When a few drops of Millon's reagent is added to egg-white solution in a test tube, the white precipitate changes to",
+   "option": {
+    "a": "orange",
+    "b": "brick red",
+    "c": "reddish brown",
+    "d": "blue"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "865e5662-5d15-460f-8d6d-7fa73a15de12",
+   "question": "If the solubility of KNO₃ at 30°C is 3.10 mol/dm³, a solution containing 303g/dm³ KNO₃ is likely to be",
+   "option": {
+    "a": "saturated",
+    "b": "unsaturated",
+    "c": "supersaturated",
+    "d": "at saturation point"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b5c37938-d325-4287-9238-78479d97abf2",
+   "question": "127g of sodium chloride was dissolved in 1.0dm³ of distilled water at 25°C. Determine the solubility in moldm⁻³ of sodium chloride at that temperature. [Na = 23, Cl = 35.5]",
+   "option": {
+    "a": "1",
+    "b": "2",
+    "c": "2.2",
+    "d": "4.1"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4f9222e9-88a0-4fbc-ac2e-b31ded591c31",
+   "question": "The quantity of electricity required to deposit 180g of Ag from a molten silver trioxonitrate(V) is [Ag = 108]",
+   "option": {
+    "a": "1.08F",
+    "b": "3.30F",
+    "c": "1.67F",
+    "d": "1.80F"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c8617d85-9080-4467-acd8-881b32d1ea91",
+   "question": "What would be the order of the electrolytic cell in an industry intending the production of silver plated spoons?",
+   "option": {
+    "a": "Cathode is the spoon; anode is a silver rod; electrolyte is a soluble silver salt",
+    "b": "Cathode is a silver rod; anode is the spoon; electrolyte is a soluble silver salt",
+    "c": "Cathode is the spoon; anode is any rod; electrolyte is a soluble silver salt",
+    "d": "Cathode is any rod; anode is the spoon; electrolyte is a soluble salt"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b32f565e-b9ba-4654-a1c8-9e94deb2b13d",
+   "question": "The table shows formulae of some ions (Cations: Al³⁺, Ca²⁺, Cu²⁺, Fe³⁺, K⁺; Anions: Br⁻, CO₃²⁻, NO₃⁻, S²⁻, SO₄²⁻). In which of these compounds is the formula not correct?",
+   "option": {
+    "a": "Aluminiumtetraoxosulphate(VI), Al₂(SO₄)₃",
+    "b": "Calciumtrioxonitrate(V), Ca(NO₃)₂",
+    "c": "Iron(III)bromide, Fe₃Br",
+    "d": "Potassiumsulphide, K₂S"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1777640437/ALOC-Questions/Chemistry/UTME/2024/Chemistry_2024_Q21_zbpbek.jpg",
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6d4d0ee7-ff5f-4de5-a934-1dc49b0fb58a",
+   "question": "The pH of a 0.001 mol dm⁻³ of H₂SO₄ is [Log₁₀2 = 0.3]",
+   "option": {
+    "a": "2.7",
+    "b": "3",
+    "c": "3.3",
+    "d": "2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "0f64f407-9044-4c40-8c96-dbd67029aa26",
+   "question": "Strong acids can be distinguished from weak acids by any of the following methods, EXCEPT",
+   "option": {
+    "a": "Conductivity measurement",
+    "b": "The use of litmus paper",
+    "c": "Measurement of pH",
+    "d": "Measurement of heat of reaction"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "f12637a0-acf5-4431-8503-5ae7d8f57481",
+   "question": "The chemical formula for potassiumhexacyanoferrate(II) is",
+   "option": {
+    "a": "[Fe(CN)₆]⁴⁻",
+    "b": "K₃Fe(CN)₆",
+    "c": "Fe(CN)₆",
+    "d": "K₄Fe(CN)₆"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "54bcf4af-6f96-4832-8bb1-c5497efae971",
+   "question": "For a chemical reaction to be spontaneous, ΔG must be",
+   "option": {
+    "a": "positive",
+    "b": "negative",
+    "c": "zero",
+    "d": "equal to the enthalpy change"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2e13ace0-8877-41c0-ba02-e89f610c810e",
+   "question": "How many moles of CO₂ are produced when ethanol is burnt with 6g of oxygen?",
+   "option": {
+    "a": "0.125",
+    "b": "0.250",
+    "c": "0.375",
+    "d": "0.750"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ac696173-2acd-4fed-8a85-94b53123fd37",
+   "question": "Which of these is the most preferred separation technique for the isolation of solutes where the purity of the constituent is of utmost importance?",
+   "option": {
+    "a": "sieving",
+    "b": "Distillation",
+    "c": "recrystallization",
+    "d": "Precipitation"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4c1d3507-4282-46b0-9446-bfbd4b1eb81e",
+   "question": "In the graph above, y represents",
+   "option": {
+    "a": "endothermic reaction",
+    "b": "activation energy",
+    "c": "exothermic reaction",
+    "d": "ionization energy"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1777640487/ALOC-Questions/Chemistry/UTME/2024/Chemistry_2024_Q28_q3tdxs.png",
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "357daa16-1ef2-47a2-8be3-c6bff5cbd7ac",
+   "question": "The ions responsible for permanent hardness in water are sulphates of",
+   "option": {
+    "a": "Fe³⁺ and Mg²⁺",
+    "b": "Ca²⁺ and Mg²⁺",
+    "c": "Fe²⁺ and Fe³⁺",
+    "d": "Na⁺ and Ca²⁺"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ca419c5e-cab5-4c20-83ad-1373cf9f07ef",
+   "question": "One of the following is not a water pollutant?",
+   "option": {
+    "a": "Inorganic fertilizers",
+    "b": "Warm water affluent",
+    "c": "Oxygen gas",
+    "d": "Biodegradable waste"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3fbe10e7-8054-4ded-8467-d337a2a6b4a7",
+   "question": "CuO(s) + H₂(g) ⇌ Cu(s) + H₂O(g). In the equation above, the effect of increased pressure on the equilibrium position is that",
+   "option": {
+    "a": "the equilibrium is shifted to the left",
+    "b": "the equilibrium is shifted to the right",
+    "c": "there is no effect",
+    "d": "more H₂(g) is produced"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "27e44502-05da-44df-93bd-7054ba625378",
+   "question": "What method is suitable for the separation of gases present in air?",
+   "option": {
+    "a": "Catalytic cracking of liquid air",
+    "b": "Fractional distillation of liquid air",
+    "c": "Thermal decomposition of air",
+    "d": "Catalytic decomposition of air"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2e8d96c1-cc40-49a2-a338-435ec2838f4f",
+   "question": "The principle which states that no two electrons in the same orbital of an atom have the same value for all four quantum numbers is the",
+   "option": {
+    "a": "Aufbau principle",
+    "b": "Hund's rule",
+    "c": "Pauli Exclusion principle",
+    "d": "Dilution principle"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "8eaf27fc-21c1-40a5-855c-a9eef5b05e28",
+   "question": "How much of 5g of a radioactive element whose half life is 50 days remains after 200 days?",
+   "option": {
+    "a": "2.50 g",
+    "b": "1.25 g",
+    "c": "0.63 g",
+    "d": "0.31 g"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9623e0d6-90d3-4e78-b696-c18d7480dff1",
+   "question": "The group VIII elements are the inert gases because they",
+   "option": {
+    "a": "have lone pair of electrons on their valence shells",
+    "b": "all have completely filled valence shells",
+    "c": "are all solids",
+    "d": "are all polyatomic molecules"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "af35d9f2-bdfb-4c39-94b2-06fedd353814",
+   "question": "Na₂X ⇌ 2Na⁺ + X²⁻. The bond between Na and X is likely to be",
+   "option": {
+    "a": "covalent",
+    "b": "dative",
+    "c": "ionic",
+    "d": "metallic"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "16383408-3708-453b-bc2f-6b87b416d058",
+   "question": "The heaviest isotope of hydrogen is",
+   "option": {
+    "a": "Deuterium",
+    "b": "Protium",
+    "c": "Tritium",
+    "d": "Positron"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "811d6689-c925-41a2-8208-3f8b8a654910",
+   "question": "When Sulphur(IV)oxide is passed into solution of acidified tetraoxomanganate(VII), the colour changes from",
+   "option": {
+    "a": "blue to green",
+    "b": "pink to yellow",
+    "c": "purple to colourless",
+    "d": "Orange to green"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "09fabb0b-9df5-4c7b-9910-3c43be9eaeda",
+   "question": "Water gas obtained from the gasification of coke is made up of",
+   "option": {
+    "a": "Nitrogen and Carbon(II) oxide",
+    "b": "Nitrogen and Hydrogen",
+    "c": "Hydrogen and Carbon(II) oxide",
+    "d": "Carbon(II)oxide and Carbon(IV)oxide"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2fd76984-3ff7-461c-ad80-02a136af4fae",
+   "question": "Sulphur(IV)oxide can be used as a",
+   "option": {
+    "a": "coating agent",
+    "b": "dehydrating agent",
+    "c": "refrigerant",
+    "d": "drying agent"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "subject": "chemistry",
+ "year": 2015,
+ "fetchedAt": "2026-12-02T10:51:16.384142+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "732ae27f-26a5-4f47-a26c-fe9c6e4ad9dd",
+   "question": "The filter in the cigarette reduce the nicotine construct by",
+   "option": {
+    "a": "burning",
+    "b": "adsorption",
+    "c": "evaporation",
+    "d": "Absorption"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ead380bd-1b30-4863-8fb8-215d39631f6b",
+   "question": "Which of these require crystallization most?",
+   "option": {
+    "a": "Drug making",
+    "b": "Cement making",
+    "c": "Paint making",
+    "d": "Perfume making"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2268e2cb-e0ee-45e1-85aa-7182841fd2eb",
+   "question": "Iron is often galvanized in order to",
+   "option": {
+    "a": "Make it more malleable",
+    "b": "Remove the impurities unit",
+    "c": "Protect it against corrosion",
+    "d": "Render it passive"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "60ddce0d-a6ec-4c69-a56d-7f22dcfbe0ff",
+   "question": "In the industrial production of H₂ from water gas, the CO₂ produced along with the H₂ is removed by",
+   "option": {
+    "a": "Washing under pressure",
+    "b": "Drying over phosphorus (V) oxide",
+    "c": "Passing the mixture through limewater",
+    "d": "Using ammoniacal copper (I) chloride"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b55693bb-b4fc-4de3-a1d8-63fb4b959871",
+   "question": "The gas that is most useful in protecting humans against solar marathon is",
+   "option": {
+    "a": "chlorine",
+    "b": "ozone",
+    "c": "carbon IV oxide",
+    "d": "hydrogen sulphide"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "5ae05263-48e4-4740-92f0-af218a03a57a",
+   "question": "Vulcanization involve the removal of",
+   "option": {
+    "a": "monometer",
+    "b": "the single bond",
+    "c": "the double bond",
+    "d": "a polymer"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "8d57cea7-921d-4160-a740-917fe8c358e5",
+   "question": "The acid in electrolysis of water is dilute",
+   "option": {
+    "a": "HNO₃",
+    "b": "CH₃COOH",
+    "c": "H₂SO₄",
+    "d": "HCl"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "fb3e0464-31c1-4df8-988a-0570a6e453ae",
+   "question": "A small quantity of solid ammonium chloride (NH₄Cl) is heated gently in a test tube. The solid gradually disappears producing two gases. Later, a white cloudy deposit was observed on the cooler part of the test tube. The ammonium chloride is said to have undergone",
+   "option": {
+    "a": "Distillation",
+    "b": "Sublimation",
+    "c": "Precipitation",
+    "d": "Evaporation"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "48160802-caf8-48fa-ae9c-727330570ef7",
+   "question": "When salt loses its water of crystallization to the atmosphere on exposure, the process is said to be",
+   "option": {
+    "a": "efflorescence",
+    "b": "déliquescence",
+    "c": "effervescence",
+    "d": "fluorescence"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "229a4dd0-966e-4303-b88f-c2fe01b840cd",
+   "question": "Atomicity of ozone is",
+   "option": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ddd74e0c-b742-46b3-96c2-63acecf801f8",
+   "question": "Which of the noble gases has the greatest ionization energy",
+   "option": {
+    "a": "He",
+    "b": "Xe",
+    "c": "Ar",
+    "d": "Rn"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "159da796-9ade-415b-bdeb-0440fa71c5c2",
+   "question": "The weakest attractive force that can be observed between two molecules is",
+   "option": {
+    "a": "ionic",
+    "b": "covalent",
+    "c": "co-ordinate covalent",
+    "d": "vander Waals"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "8a08c046-ebc7-4388-87ec-aba2e1754a5d",
+   "question": "An elements used in production of matches is",
+   "option": {
+    "a": "nitrogen",
+    "b": "aluminum",
+    "c": "copper",
+    "d": "sulphur"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "541b0f2c-9a6f-4938-a5c5-0cea4962c320",
+   "question": "Cathode rays cause an object placed behind a perforated anode to cast a shadow on the screen. This observation shows that the rays",
+   "option": {
+    "a": "are positively charged",
+    "b": "are negatively charged",
+    "c": "Have mass",
+    "d": "travel in straight lines"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3d5e502a-9b07-4322-9738-a1db343849bb",
+   "question": "Flow of current in electrolytes is due to the movement of",
+   "option": {
+    "a": "electrons",
+    "b": "Holes and electron",
+    "c": "Ions",
+    "d": "Charges"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "0470fecd-9056-46d0-94de-c60ba7cf97d3",
+   "question": "A suitable reagent for distinguish between ethanoic and ethanol is",
+   "option": {
+    "a": "bromine water",
+    "b": "Fehling’s solution",
+    "c": "sodium hydrogen trioxocarbonate (iv)",
+    "d": "Ammoniacal silver trioxonitrate(V)"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "54d515a0-4801-408f-bf2f-190416a8e254",
+   "question": "The above orbital diagram shown the electronic configuration of",
+   "option": {
+    "a": "chlorine",
+    "b": "nitrogen",
+    "c": "calcium",
+    "d": "neon"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1777634690/ALOC-Questions/Chemistry/UTME/2015/Chemistry_2015_Q17_xcv9gt.jpg",
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ed9651d3-1330-456b-b4f4-d171b1cc1f38",
+   "question": "Which of the following metals burns with brick red",
+   "option": {
+    "a": "Pb",
+    "b": "Ca",
+    "c": "Na",
+    "d": "Mg"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "da1da1ec-1e6e-4123-805b-3beffaa331c8",
+   "question": "In the production of soap, concentrated sodium chloride solution is added to",
+   "option": {
+    "a": "increase the solubility of soap",
+    "b": "decrease the solubility of the soap",
+    "c": "saponify the soap",
+    "d": "emulsify the soap"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "17f17b8b-6ba9-4072-94dc-b0467862e4c4",
+   "question": "A liquid that will dissolve fat is",
+   "option": {
+    "a": "hydrochloric acid",
+    "b": "calcium hydrochloride",
+    "c": "kerosene",
+    "d": "water"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "e048cc08-bdf1-4215-8806-fd3a3ec43bf6",
+   "question": "Tartaric acid is used industrially to",
+   "option": {
+    "a": "make baking powder",
+    "b": "make fruit juice",
+    "c": "remove rust",
+    "d": "dry substance"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "e5577803-63ad-4184-a3fb-482461834bb5",
+   "question": "P₁V₁ = P₂V₂ supports?",
+   "option": {
+    "a": "Charles's law",
+    "b": "Boyle's law",
+    "c": "Graham's law",
+    "d": "Avogadro's law"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c6468e52-36fb-40f5-8778-8b3f88db578f",
+   "question": "A fixed mass of gas occupies 92 cm³ at 3°C. What will be its volume at 18°C if the pressure remains constant?",
+   "option": {
+    "a": "15.3 cm³",
+    "b": "87.3 cm³",
+    "c": "2.0 cm³",
+    "d": "97.0 cm³"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "7973d071-8e69-407e-bf3b-0db2c227bd80",
+   "question": "Which of the following ions requires the largest quantity of electricity for discharge at an electrode?",
+   "option": {
+    "a": "2.0 mole of Q³⁺",
+    "b": "2.5 mole of R²⁺",
+    "c": "3.0 mole of T⁻",
+    "d": "4.0 mole of Y⁻"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "28b7d07b-d165-4b12-9c2f-15a9296e0b82",
+   "question": "Hydrogen can be displaced from a hot alkaline solution by",
+   "option": {
+    "a": "Fe",
+    "b": "Cu",
+    "c": "Ca",
+    "d": "Sn"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a4c27dc7-0b7d-47b5-a7e0-000b865c9d57",
+   "question": "Which of the following types of alkanols undergo oxidation to produce alkanoic acids?",
+   "option": {
+    "a": "I, II and III",
+    "b": "I and II only",
+    "c": "III only",
+    "d": "I only"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "88663cdf-bf2f-4b36-ba5d-69f0a112952d",
+   "question": "Rare gases are stable because they",
+   "option": {
+    "a": "are monoatomic",
+    "b": "form ions easily",
+    "c": "have duplet or octet electronic configuration in the outermost shells in their atoms",
+    "d": "are volatile gases"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b285a446-af0f-4921-873c-f5a89c74361c",
+   "question": "A major source of oxide of nitrogen is from the burning of",
+   "option": {
+    "a": "coal",
+    "b": "wood",
+    "c": "fuel",
+    "d": "chlorofluorocarbons"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "f086dd8b-a721-4741-8ccf-d5b336b589f9",
+   "question": "Which of these radioactive elements is commonly used as a nuclear fuel?",
+   "option": {
+    "a": "uranium",
+    "b": "palladium",
+    "c": "actium",
+    "d": "thorium"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "1d7aca14-910d-4f92-a4b5-56056e2726ec",
+   "question": "All these are electromagnetic waves except",
+   "option": {
+    "a": "White light",
+    "b": "Photon",
+    "c": "X-ray",
+    "d": "Infrared"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "03767c11-47f7-4650-9b25-d21ae8d4d043",
+   "question": "Cu₂S(s) + O₂(g) = 2Cu(s) + SO₂(g). \n\nIn the above reaction, the oxidation number of Cu changes from ___ to ___?",
+   "option": {
+    "a": "+1 to 0",
+    "b": "0 to +2",
+    "c": "+2 to +1",
+    "d": "0 to +1"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "e2d6e407-2289-4820-acdd-6b4d25a5af0c",
+   "question": "The number of isomers formed by C₆H₁₄ is",
+   "option": {
+    "a": "4",
+    "b": "5",
+    "c": "2",
+    "d": "3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ed8da906-dd5c-4918-a271-f29576a11ff2",
+   "question": "The basic particles from which matter could be made up of are as follow, except?",
+   "option": {
+    "a": "Salt",
+    "b": "Atom",
+    "c": "Ion",
+    "d": "Molecule"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "bf510c8b-0fa5-40c6-9011-6444c2d32dc4",
+   "question": "The energy value of petrol can be determined by",
+   "option": {
+    "a": "Bomb calorimeter",
+    "b": "Catalytic cracker",
+    "c": "Fractionating column",
+    "d": "Thermometer"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "28c2519d-a25c-40f4-b5a9-afe0a5d4845b",
+   "question": "What volume of 0.5 mol dm⁻³ H₂SO₄ will exactly neutralize 20 cm³ of 0.1 mol dm⁻³ NaOH solution?",
+   "option": {
+    "a": "2.0 cm³",
+    "b": "5.0 cm³",
+    "c": "6.8 cm³",
+    "d": "8.3 cm³"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "1e50f949-dbad-486d-83f2-b03f9139315c",
+   "question": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen. If the molar mass of the compound is 180, find the molecular formula [H = 1, C = 12, O = 16]",
+   "option": {
+    "a": "CH₂O",
+    "b": "C₃H₆O₃",
+    "c": "C₆H₁₂O₆",
+    "d": "C₆H₁₂O₃"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "e97e7c22-29d0-4c2d-a5d4-5c9919eec0d9",
+   "question": "An oxidation state of Cr in K₂Cr₂O₇",
+   "option": {
+    "a": "7",
+    "b": "6",
+    "c": "5",
+    "d": "4"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a776a53d-66ae-4395-9022-7d9b93efe7a9",
+   "question": "The elements that belong to the third period of periodic table are",
+   "option": {
+    "a": "Li, Be, Al and D",
+    "b": "Na, P, O and Cl",
+    "c": "B, C, N, and O",
+    "d": "Na, Mg, S and Ar"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "73264792-6cc0-4533-8616-d84b5045a5e2",
+   "question": "When sugar is dissolved in tea, the reaction is accomplished by?",
+   "option": {
+    "a": "positive change",
+    "b": "negative entropy change",
+    "c": "no entropy change",
+    "d": "a minimum entropy change"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c895e9ff-10e5-445a-a571-b0aa923989a5",
+   "question": "NH₃(g) + HCl(s) → NH₄Cl(s). The entropy change in the system above is",
+   "option": {
+    "a": "positive",
+    "b": "zero",
+    "c": "negative",
+    "d": "intermediate"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

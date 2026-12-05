@@ -1,0 +1,488 @@
+{
+ "subject": "mathematics",
+ "year": 2022,
+ "fetchedAt": "2026-12-02T10:41:51.902703+00:00",
+ "count": 30,
+ "data": [
+  {
+   "id": "a0323ee3-05b2-49bd-b23f-4d4813f3d87c",
+   "question": "Solve for k in the equation 1/8<sup>k+2</sup>\n = 1",
+   "option": {
+    "a": "2",
+    "b": "-4",
+    "c": "-2",
+    "d": "4"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "cd9767ae-a9a6-4599-9dab-2776ee56ce7e",
+   "question": "Evaluate (101<sub>two</sub>)<sup>3</sup>",
+   "option": {
+    "a": "111101<sub>two</sub>",
+    "b": "11111101<sub>two</sub>",
+    "c": "1111101<sub>two</sub>",
+    "d": "11001<sub>two</sub>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "21c2e828-62e5-4ca6-8256-f4bd5edcb60d",
+   "question": "The shaded portion in the venn diagram above represents?",
+   "option": {
+    "a": "F - (E n F) - (G n F)",
+    "b": "E' n F n G'",
+    "c": "E u F u G",
+    "d": "F"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724007416/ALOC-Questions/Mathematics/2022/JAMB_MATH_2022_Q3_opy8kq.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d83afb96-518f-4977-89b7-53e19f3941c2",
+   "question": "If a fair coin is tossed twice, what is the probability of obtaining at least one head?",
+   "option": {
+    "a": "0.25",
+    "b": "0.75",
+    "c": "0.5",
+    "d": "0.33"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "588c0131-953c-431a-8f60-e21a2035acdb",
+   "question": "If the mean of 2, 5, (x+1), (x+2), 7 and 9 is 6. Find the median",
+   "option": {
+    "a": "5.5",
+    "b": "5",
+    "c": "6.5",
+    "d": "6"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "bc76a4b2-9c6a-4fae-bdb7-09046e0dcd9e",
+   "question": "If sin θ = -  3/5\n and θ lies in the third quadrant, find cos θ",
+   "option": {
+    "a": "4/5",
+    "b": "-1 1/4",
+    "c": "5/4",
+    "d": "- 4/5"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8ead5a61-815a-4878-a5e7-5566cb0cf544",
+   "question": "Simplify 1/(3−√2)\n in the form of p + q√2",
+   "option": {
+    "a": "7/(3 - 1/7√2)",
+    "b": "7/(3 + 1/7√2)",
+    "c": "3/(7 - 1/7√2)",
+    "d": "3/(7 + √2/7)"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6003a8a5-1441-475b-b62b-073151960199",
+   "question": "Find the length of a chord 3cm from the centre of a circle of radius 5cm",
+   "option": {
+    "a": "8cm",
+    "b": "5.6cm",
+    "c": "7cm",
+    "d": "6.5cm"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "96e075df-a830-412a-b9f9-1280ad9892b5",
+   "question": "Mr Adu spends his annual salary on food(f), rent(r), car maintenance, gift+B10s(g), savings(s) and some B28miscellaneous (m) as indicate in the table below:                 If the above information is represented on a pie chart. What angle represents his spending on food?",
+   "option": {
+    "a": "108.5",
+    "b": "100.8",
+    "c": "98.8",
+    "d": "120.5"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724007442/ALOC-Questions/Mathematics/2022/JAMB_MATH_2022_Q9_tovtlt.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e1620e04-81b2-4b8f-b252-2eafb7fc6514",
+   "question": "A rectangular pyramid has an area 24cm<sup>2</sup>\n and height 7.5cm. Find its volume?",
+   "option": {
+    "a": "65.0cm<sup>3</sup>",
+    "b": "70.5cm<sup>3</sup>",
+    "c": "56.5cm<sup>3</sup>",
+    "d": "60.0cm<sup>3</sup>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3b428f1c-b58e-4803-8836-b464e88b26e0",
+   "question": "The 10th term of an AP is 32. If the first term is 3/2, what is the 4th term?",
+   "option": {
+    "a": "35/3",
+    "b": "64",
+    "c": "16",
+    "d": "35/2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "063c392c-17ab-4261-a27d-43bee358bad0",
+   "question": "In the diagram above angle LNM and angle YNZ are represented by g and h respectively. Find ∠MNY",
+   "option": {
+    "a": "180° - g° - h°",
+    "b": "360° - (g-h)°",
+    "c": "180° - (g-h)°",
+    "d": "360° - g° - h°"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724007482/ALOC-Questions/Mathematics/2022/JAMB_MATH_2022_Q12_fkakkc.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "aa84dfab-e663-4a4e-b3e6-7919d7311ee1",
+   "question": "In how many ways can the letter of ZOOLOGY be arranged?",
+   "option": {
+    "a": "720",
+    "b": "360",
+    "c": "840",
+    "d": "120"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1fe4c0ed-e813-456b-accb-904037bf12fd",
+   "question": "Integrate (2x+1)<sup>3</sup>",
+   "option": {
+    "a": "2x+1<sup>3</sup>/8\n  + C",
+    "b": "2x+1<sup>4</sup>/8\n + C",
+    "c": "2x+1<sup>4</sup>/4\n + C",
+    "d": "2x+1<sup>2</sup>/6\n + C"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "bda89e00-9f13-4022-a2f4-70e7f2995cb1",
+   "question": "Given that r = √(3v/πh), make v the subject of the formula",
+   "option": {
+    "a": "v = 3 πr<sup>2</sup>\n h",
+    "b": "v = πrh/3",
+    "c": "v =  πr<sup>2</sup>h/3",
+    "d": "v = 3πrh"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "35046f47-a46b-4d1a-8945-8c79e3c79378",
+   "question": "Find the determinant of the matrix A = (2133)",
+   "option": {
+    "a": "4",
+    "b": "2",
+    "c": "5",
+    "d": "3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724007576/ALOC-Questions/Mathematics/2022/JAMB_MATH_2022_Q17_sbc8oo.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a4320a81-2e66-40d0-bd4c-ff74e92a02c5",
+   "question": "Evaluate Log<sub>2</sub> 8√2",
+   "option": {
+    "a": "3.0",
+    "b": "4.5",
+    "c": "3.5",
+    "d": "2.5"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a70f9ebb-9997-466c-be22-690fbc286208",
+   "question": "The locus of points equidistant from a fixed point.",
+   "option": {
+    "a": "circle",
+    "b": "perpendicular lines",
+    "c": "straight line",
+    "d": "bisector"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "48da8d17-336a-4882-9fc1-ce4584725142",
+   "question": "What will be the result obtained when the numerator of 96/50\n is decreased by 37.5% and its denominator decreased by 20%.",
+   "option": {
+    "a": "1.5",
+    "b": "5/2",
+    "c": "96/48",
+    "d": "0.5"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "dcda1202-9c2e-4df7-befc-2fb99f84ce3f",
+   "question": "A poultry farmer realized 200 eggs from his birds and sold 5(1/2) crates of eggs. What percentages of eggs are left?",
+   "option": {
+    "a": "82.5%",
+    "b": "15%",
+    "c": "17.5%",
+    "d": "85%"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "40a883fa-9e54-44bf-be33-91245b3c46b7",
+   "question": "If sec<sup>2</sup>θ + tan<sup>2</sup>θ = 3, then the angle θ is equal to?",
+   "option": {
+    "a": "90°",
+    "b": "30°",
+    "c": "45°",
+    "d": "60°"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "5eb53be0-a4c5-41aa-b590-03af2677330f",
+   "question": "find the limit of y = x<sup>3</sup>+6x−7/x−1\n as x tends to 1",
+   "option": {
+    "a": "9",
+    "b": "8",
+    "c": "0",
+    "d": "7"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msup>\n        <mi>x</mi>\n        <mn>3</mn>\n      </msup>\n      <mo>+</mo>\n      <mn>6</mn>\n      <mi>x</mi>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>7</mn>\n    </mrow>\n    <mrow>\n      <mi>x</mi>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "0469282e-42e7-4fe3-84a5-5eef9112d2d9",
+   "question": "Find the equation of a straight line parallel to the line 2x - y = 5 and having intercept of 5",
+   "option": {
+    "a": "2x + y = 5",
+    "b": "2x + y = -5",
+    "c": "2x - y = -5",
+    "d": "2x - y = 5"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "4504d9b2-b55a-46af-a177-8b6ed8114084",
+   "question": "Calculate the median of 14, 17, 10, 13, 18 and 10",
+   "option": {
+    "a": "12.5",
+    "b": "13.5",
+    "c": "13.2",
+    "d": "14.5"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9f2176df-1cba-4b89-9fec-d293e33b983b",
+   "question": "The equivalent of (10110.011)<sub>2</sub>\n in base 10 is?",
+   "option": {
+    "a": "26.325",
+    "b": "24.372",
+    "c": "42.443",
+    "d": "22.375"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1270f068-a408-48dd-a46c-c8fb523e7eae",
+   "question": "The cost C of running a school is directly proportional to the number of students N, if 20 students cost #10,000, How many students can #1,000,000 cover?",
+   "option": {
+    "a": "3000",
+    "b": "1000",
+    "c": "2000",
+    "d": "4000"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1ee636d2-7b03-443a-a7a2-eb1548aedcf6",
+   "question": "The coordinates of the mid-point of the line joining the points (-3,5) and (2,10) is given by?",
+   "option": {
+    "a": "( 1/2, 15/2)",
+    "b": "( 1/2, −15/2)",
+    "c": "( −1/2, −15/2)",
+    "d": "( −1/2, 15/2)"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ec657873-f856-4431-bc3c-fd4db2d97384",
+   "question": "Evaluate <sup>n</sup><sup>2 </sup> + <sup>1</sup>C<sub>(n+5)</sub> \n if n = 3",
+   "option": {
+    "a": "55",
+    "b": "45",
+    "c": "35",
+    "d": "25"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "33690e23-d263-4b8e-b8fb-f54312a7282a",
+   "question": "Given that S = 3t<sup>2</sup> + 5t - 10 is displacement of a particle in metres, calculate it initial velocity.",
+   "option": {
+    "a": "10m/s",
+    "b": "2m/s",
+    "c": "5m/s",
+    "d": "6m/s"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f78ac937-2498-4ca7-a705-90aac361bd83",
+   "question": "In the diagram above, XY = 8cm and OX = 5cm. Find Oz",
+   "option": {
+    "a": "9cm",
+    "b": "3.4cm",
+    "c": "9.1cm",
+    "d": "3cm"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "https://res.cloudinary.com/aloc-ng/image/upload/v1724007601/ALOC-Questions/Mathematics/2022/JAMB_MATH_2022_Q31_q8utod.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

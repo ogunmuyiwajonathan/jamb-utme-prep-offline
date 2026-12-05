@@ -1,0 +1,632 @@
+{
+ "subject": "biology",
+ "year": 2009,
+ "fetchedAt": "2026-12-02T11:04:06.255188+00:00",
+ "count": 39,
+ "data": [
+  {
+   "id": "ee6d6cb6-4525-4933-9670-94f8c2c98dc8",
+   "question": "What is the level of organization  of an onion bulb?",
+   "option": {
+    "a": "tissue",
+    "b": "organ",
+    "c": "systemic",
+    "d": "organism"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "a1413529-28c2-402c-805a-cbbb55eef60b",
+   "question": "A characteristic exhibited by all living organism is",
+   "option": {
+    "a": "sexual reproduction",
+    "b": "aerobic respiration",
+    "c": "the ability to move from one place to another",
+    "d": "the ability to remove unwanted substances."
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "2e57b6f6-0212-4a46-a4c4-b8b1efd72240",
+   "question": "In a cell, the genes are carried by",
+   "option": {
+    "a": "nuclear membranes",
+    "b": "chromatin threads",
+    "c": "lysosomes",
+    "d": "mitochondria"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "cf78bf3b-9fcc-494f-8300-ca2cbe619e2f",
+   "question": "Alternation of a sexual and sexual modes of reproduction is found in",
+   "option": {
+    "a": "blue-green algae",
+    "b": "Euglena",
+    "c": "fern",
+    "d": "maize"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "0ff91182-068b-4d4b-b859-d4bc404707f1",
+   "question": "The first terrestrial vertebratese volved from",
+   "option": {
+    "a": "pisces",
+    "b": "Reptilia",
+    "c": "Amphibia",
+    "d": "Mammalia"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "14183d5c-bd75-4de7-8e71-3429260e3e6c",
+   "question": "In plants, the structures that play roles similar to the arteries and veins of animals are the",
+   "option": {
+    "a": "xylem and phloem",
+    "b": "root hairs and xylem",
+    "c": "lenticels and phloem",
+    "d": "roots and stems"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "8af8d6e1-1a79-477d-acea-e70bd1b8e12d",
+   "question": "A blue-green alga is not a protophytes because",
+   "option": {
+    "a": "it is aquatic",
+    "b": "its cells are prokaryotic",
+    "c": "it cannot move",
+    "d": "it is not a green plant"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "24a031bf-21b3-4556-8c18-7ebab807ddfe",
+   "question": "The feature that makes locomotion in water easy for fish is the",
+   "option": {
+    "a": "scaly body",
+    "b": "slimy body",
+    "c": "steam lined body",
+    "d": "lateral line"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "b73b4935-ca35-44f4-ac9f-4c08484cec8e",
+   "question": "Bird toes suitable for digging have claws that are",
+   "option": {
+    "a": "blunt",
+    "b": "curved",
+    "c": "hooked",
+    "d": "sharp"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "ae762164-e0cd-498e-aa78-f1432232d7a2",
+   "question": "Chewing the cud is an adaptation peculiar to",
+   "option": {
+    "a": "herbivores",
+    "b": "omnivores",
+    "c": "rodents",
+    "d": "ruminants"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "13c52940-2514-430a-8b45-3325f1627566",
+   "question": "Which of the following is an example of a carnivorous plant?",
+   "option": {
+    "a": "Hydra",
+    "b": "Bladderwort",
+    "c": "Yeast",
+    "d": "Spirogyra"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "95b84e33-6649-4386-9e52-58e5a9abda96",
+   "question": "The part of the alimentary system of a bird where food is  ground into small particles is the",
+   "option": {
+    "a": "cloaca",
+    "b": "stomach",
+    "c": "crop",
+    "d": "gizzard"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "102473a4-8153-4a98-9939-4a8ba39a5e86",
+   "question": "Which of the following describes the sequence of blood flow fro the heart to a tissue?",
+   "option": {
+    "a": "Heart_artery_arteriole _ tissue",
+    "b": "Heart_vein_venule _tissue",
+    "c": "Heart _ venule _vein_tissue",
+    "d": "Heart _arteriole _artery_tissue"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "62bdded1-034b-4c92-8c20-5c778c614513",
+   "question": "The enzymes of the glycolytic pathway are located in  the",
+   "option": {
+    "a": "mitochondria",
+    "b": "gastric juice",
+    "c": "plasma",
+    "d": "cytoplasm"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "785783b9-f126-4ec4-9e08-1029131c8faa",
+   "question": "In insects, the structure that performs  the same function as the kidney in man is the",
+   "option": {
+    "a": "nephridium",
+    "b": "flame cell",
+    "c": "malphigiann tubule",
+    "d": "trachea"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "6c5fe20a-54e7-4b2b-97a8-7efcfd0df4d6",
+   "question": "The axial  skeleton is found in the",
+   "option": {
+    "a": "skull , ribs, vertebral column and breast bone",
+    "b": "skull humerus, vertebral column and ribs",
+    "c": "breastbone, clavicle, rids and vertebral column",
+    "d": "femur, sternum, ulnae and skull"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "d741dae2-5424-4be0-9943-56c30075ca1e",
+   "question": "The reproductive  system of a male mammal is made up of",
+   "option": {
+    "a": "claspers, prostrate, gland, sperm duct and vas deferns",
+    "b": "testis, prostrate gland, sperm duct and vas deferns",
+    "c": "oviduct , urethra, testis and sperm  duct",
+    "d": "testis, uterus, prostrate gland and sperm duct."
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "8afd449e-3cf9-4f61-9839-5f09989a9d0c",
+   "question": "In a bean seed, absorption of water at the beginning  of germination is through the",
+   "option": {
+    "a": "hilum",
+    "b": "micropyle",
+    "c": "testa",
+    "d": "plumule"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "accfd316-6305-4720-a82f-d9a30e8ba488",
+   "question": "The most important ecological factor in a terrestrial environment is",
+   "option": {
+    "a": "rainfall",
+    "b": "humidity",
+    "c": "wind",
+    "d": "soil"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "9477e6a7-d485-4f15-a56e-d7117aa14678",
+   "question": "The association between bacteria residing I the caecum and the ruminant is",
+   "option": {
+    "a": "parasitism",
+    "b": "predation",
+    "c": "saprophytism",
+    "d": "mutalism"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "ef5f26fa-b164-4613-beb0-6e98f5af653c",
+   "question": "A marine protozoan is likely to have no contractile acuole  mainly because the cytoplasm is",
+   "option": {
+    "a": "isotonic to sea water",
+    "b": "hypotonic to sea water",
+    "c": "hypertonic to sea water",
+    "d": "impervious to seas water"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "dae7c3bb-5233-4808-805a-caf43cb99de4",
+   "question": "In freshwater  marshes and swamps, the most important abiotic factor that organisms have to",
+   "option": {
+    "a": "nature  of substratum",
+    "b": "high salinity",
+    "c": "high temperature",
+    "d": "low pH"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "72c84596-9d23-4e68-a023-cac2b8c4c166",
+   "question": "Which of the following biomass could be characterized by very low rainfall, cold nights, hardays and fast blooming plants?",
+   "option": {
+    "a": "Northern Guinea savanna",
+    "b": "southern Guinea savanna",
+    "c": "Tropical desert",
+    "d": "montane forest"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "bb09f9c3-9a9d-4c10-b21b-1e601bbc6032",
+   "question": "The optimum temperature  for the growth of the organism is",
+   "option": {
+    "a": "25oC",
+    "b": "50oC",
+    "c": "75oC",
+    "d": "100oC"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "f7cc5593-59b5-404b-b1b0-b39e5c56e67b",
+   "question": "Mass of a crucible = 10g\n Mass of a crucible and soil before heating = -29g.\nMass of a crucible and sol after heating = 18g. From the information above, determine the percentage of wter in the given soil sample?",
+   "option": {
+    "a": "20%",
+    "b": "25%",
+    "c": "40%",
+    "d": "50%"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "0e0976c2-199e-442c-b745-346c9b9f7962",
+   "question": "I Onchocerciasis  II Schistosomiasis  \nIII Salmonellosis  IV Meningitis \nWhich of the diseases listed above are associated with water?",
+   "option": {
+    "a": "I and II only",
+    "b": "II, III and IV",
+    "c": "I, II and III",
+    "d": "II and IV"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "64cef5fd-52d6-4c57-afc3-62a8cadf8cd8",
+   "question": "The major cause of global warming is the",
+   "option": {
+    "a": "Burning of fossil fuel",
+    "b": "construction of dams",
+    "c": "use of electricity",
+    "d": "exploration of space"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "bc23671e-6067-4ed0-983b-9b1a874c321d",
+   "question": "The uniqueness of an individual organism in a population is accounted for by",
+   "option": {
+    "a": "evolution",
+    "b": "variation",
+    "c": "adaptation",
+    "d": "mutation"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "635c5eab-8cb4-40f2-9aac-ba029db8f564",
+   "question": "A phenotypic character with intermediate forms that can be graded from one extreme to the other is referred to as",
+   "option": {
+    "a": "discontinous variation",
+    "b": "continuous variation",
+    "c": "a mutant",
+    "d": "a genome"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "959192c7-26d4-46f9-90dd-e74cd32889b3",
+   "question": "A farmer’s assumption that the seed from a good harvest will produce a good yield is explained by the theory  of",
+   "option": {
+    "a": "evolution",
+    "b": "adaptation",
+    "c": "variation",
+    "d": "heredity"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "7f7858f3-37fd-48d7-a032-3288b077926c",
+   "question": "In Mendelian inheritance, discontinuous characters are controlled by the",
+   "option": {
+    "a": "centromeres",
+    "b": "alleles",
+    "c": "chromosomes",
+    "d": "chromatids"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "07dcf5f9-9b20-4ca5-96af-371abef153c7",
+   "question": "A woman with the ability to roll her tongue (Tt) marries a man who cannot roll his tongue  (tt). What is the probability of each of their children being a tongue roller?",
+   "option": {
+    "a": "100%",
+    "b": "75%",
+    "c": "50%",
+    "d": "25%"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "60d843a1-d187-4807-a7f1-b3868ee4dd77",
+   "question": "A health condition that isi known to have resulted from gene mutation is",
+   "option": {
+    "a": "heamophilia",
+    "b": "colour blindeness",
+    "c": "sickle cell anaemia",
+    "d": "anaemia"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "e2e9364d-0e3a-4124-a562-5060d377c2e9",
+   "question": "Plants that grow in an area that is neither too wet nor too dry are",
+   "option": {
+    "a": "xerophytes",
+    "b": "mesophytes",
+    "c": "epiphytes",
+    "d": "hydrophytes"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "7d7fc29a-277c-4a02-90cf-d0ce87e51394",
+   "question": "The part of a domestic fowl responsible  for preventing heat loss is the",
+   "option": {
+    "a": "filoplume",
+    "b": "contour feather",
+    "c": "down feather",
+    "d": "quill"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "cacf4463-bdce-4fbd-8946-b3d38d2c6306",
+   "question": "Which of the following animals is most adapted for water conservation?",
+   "option": {
+    "a": "Earthworms",
+    "b": "mammals",
+    "c": "Flatworms",
+    "d": "Insects"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "ca0d72dc-4382-4426-84ea-c0d245f2da22",
+   "question": "The specialized pigment cells that are involved in colouration and colour change in animals are the",
+   "option": {
+    "a": "xanthophyl",
+    "b": "chromatophores",
+    "c": "chlorophyll",
+    "d": "mechanic"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "250ea8d5-7886-4117-b3be-7b6c6d152055",
+   "question": "During the dry season in the tropics, the body metabolism of some animals slows to a minimal level in a process referred to as",
+   "option": {
+    "a": "hibernation",
+    "b": "aestivation",
+    "c": "dormancy",
+    "d": "sense scense"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "d91519c8-5208-4c94-8560-882e48bec6e4",
+   "question": "According to Darwin, the driving force behind evolutionary change is",
+   "option": {
+    "a": "atural selection",
+    "b": "genetic drift",
+    "c": "mutation",
+    "d": "gene flow"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

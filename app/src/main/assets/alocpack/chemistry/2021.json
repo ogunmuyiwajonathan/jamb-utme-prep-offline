@@ -1,0 +1,648 @@
+{
+ "subject": "chemistry",
+ "year": 2021,
+ "fetchedAt": "2026-12-02T10:43:17.290801+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "fa87479c-3389-404e-82ef-3d8257312761",
+   "question": "Give the common name for the following compound (CH₃)₂ CH CH₂ -Br",
+   "option": {
+    "a": "Isobutyl bromide",
+    "b": "Methyl bromide",
+    "c": "Propyl bromide",
+    "d": "Butyl bromide"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "361f8ddb-cf0c-4425-9cea-9f05bf01a13a",
+   "question": "The enzyme that converts glucose to ethyl alcohol is?",
+   "option": {
+    "a": "Maltase",
+    "b": "Zymase",
+    "c": "Diatase",
+    "d": "Invertase"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "977aa7a4-e250-40cc-9345-40f864fc1b5c",
+   "question": "The scientist who stated that matter can be converted into energy is?",
+   "option": {
+    "a": "Boyle",
+    "b": "Lavoiser",
+    "c": "Avogadro",
+    "d": "Einstein"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "32c98d82-d01b-4e2e-a05f-395c33ba9b60",
+   "question": "What is the IUPAC name for the following compound? HC≡CCH₃",
+   "option": {
+    "a": "Acetylene",
+    "b": "Methyl acetylene",
+    "c": "Butanol",
+    "d": "Decanoic acid"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "719b1c62-e00b-4650-bb68-8722609cfce4",
+   "question": "What is the chemical name for the compound CuCO₃?",
+   "option": {
+    "a": "Copper (iii) carbonate",
+    "b": "Copper (ii) carbonate",
+    "c": "Copper (i) carbonate",
+    "d": "Copper"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "51bf8495-0687-401b-a13c-178e0507c9c6",
+   "question": "A breath test used by traffic police to check drunken driving uses?",
+   "option": {
+    "a": "Tumeric on filter paper",
+    "b": "Silica gel coated with saliva nitrate",
+    "c": "Potassium permanganate-sulphuric acid",
+    "d": "Potassium dichromate-sulphuric acid"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a3cb1849-3e46-402c-804d-2ebb0f43ad99",
+   "question": "Which one of the following is not a mixture?",
+   "option": {
+    "a": "Air",
+    "b": "Mercury",
+    "c": "Milk",
+    "d": "Cement"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a527b9e1-d38b-4830-89e3-eed46b672c3e",
+   "question": "Which of the following is a non-metal that remains liquid at room temperature?",
+   "option": {
+    "a": "Chlorine",
+    "b": "Phosphorus",
+    "c": "Bromine",
+    "d": "Helium"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2a93670e-80cb-4ee0-826b-2eba92e72c7a",
+   "question": "Which of the following are chemical changes? I. cooking of food  II. digestion of food  III. freezing of water  IV. water is heated up",
+   "option": {
+    "a": "I and II",
+    "b": "I, II, and III",
+    "c": "III and IV",
+    "d": "all of the above"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "699c3920-4a08-4775-92d4-9b75694f472d",
+   "question": "The atomic weight of nitrogen is?",
+   "option": {
+    "a": "10",
+    "b": "12",
+    "c": "14",
+    "d": "16"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "7113be3f-209d-40c1-a3be-2e40dcf2315d",
+   "question": "The gas which causes global warming is?",
+   "option": {
+    "a": "O₂",
+    "b": "CO₂",
+    "c": "N₂",
+    "d": "He"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4d811897-8d06-47f2-a34b-5ed40635bffc",
+   "question": "Oxygen is absent in?",
+   "option": {
+    "a": "Kerosene",
+    "b": "Soil",
+    "c": "Glass",
+    "d": "Cement"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "0e56e3a3-75a3-4f51-a471-9f89d018826c",
+   "question": "A sample of any of the following substances disappears after some time when exposed to air like camphor, naphthalene, or dry ice. This phenomenon is called?",
+   "option": {
+    "a": "Sublimation",
+    "b": "Evaporation",
+    "c": "Diffusion",
+    "d": "Radiation"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b15909c7-2005-4ffb-be66-7848c1b1e1ee",
+   "question": "The maximum number of electrons in the N shell is?",
+   "option": {
+    "a": "2",
+    "b": "8",
+    "c": "18",
+    "d": "32"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "adbe0e39-e13d-4aab-b240-180d0b8aeaef",
+   "question": "Neutrons were discovered by?",
+   "option": {
+    "a": "James Chadwick",
+    "b": "Ernest Rutherford",
+    "c": "J.J Thompson",
+    "d": "John Dalton"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3eee6efb-c9c7-4ed8-9403-ec08acb5bf3e",
+   "question": "Which of the following is a form of calcium carbonate? I. limestone  II. marble  III. chalk  IV. egg-shells",
+   "option": {
+    "a": "I only",
+    "b": "I, II and IV",
+    "c": "I and II only",
+    "d": "I, II, III, and IV"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ca3188df-9287-42c3-9c67-5ea9e39b6d59",
+   "question": "Soaps clean surfaces on the principle based on?",
+   "option": {
+    "a": "Viscosity",
+    "b": "Floatation",
+    "c": "Elasticity",
+    "d": "Surface tension"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "42945413-0022-4151-93f7-2425a3cdc0bb",
+   "question": "The reactivity of fluorine is due to?",
+   "option": {
+    "a": "Its high electronegativity",
+    "b": "Small size of fluorine atom",
+    "c": "Availability of D-orbitals",
+    "d": "Strong f-f bond"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "81765d05-40b4-4e18-afc6-f726ce71f87f",
+   "question": "The mass number of a nucleus is?",
+   "option": {
+    "a": "Always less than its atomic number",
+    "b": "The sum of the number of protons and neutrons present in the nucleus",
+    "c": "Always more than the atomic weight",
+    "d": "A fraction"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9033e756-1f5a-4e99-9037-62ba97f6fd0d",
+   "question": "The mass of one Avogadro number of helium atoms is?",
+   "option": {
+    "a": "1.00 gram",
+    "b": "4.00 grams",
+    "c": "8.00 grams",
+    "d": "6.00 grams"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "95caea19-1c6e-4305-9084-74dcf003ade3",
+   "question": "220g of carbon dioxide contains how many moles?",
+   "option": {
+    "a": "5",
+    "b": "6",
+    "c": "3",
+    "d": "4"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "92b76633-9c52-48c7-a8e0-de5533711b77",
+   "question": "The inherited traits of an organism are controlled by?",
+   "option": {
+    "a": "RNA molecules",
+    "b": "Nucleotides",
+    "c": "DNA molecules",
+    "d": "Enzymes"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ad9b62e2-23a2-4704-ba27-0bcb27c931d1",
+   "question": "The most abundant rare gas in the atmosphere is?",
+   "option": {
+    "a": "He",
+    "b": "Ne",
+    "c": "Ar",
+    "d": "Xe"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "955a3213-acc1-416c-a77c-33eddd773f09",
+   "question": "The heat required to raise the temperature of a body by 1K is called?",
+   "option": {
+    "a": "Specific heat",
+    "b": "Thermal capacity",
+    "c": "Water equivalent",
+    "d": "None of the above"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "83494d5b-2975-46c3-a00b-09adcd5522c2",
+   "question": "The nucleus of a hydrogen atom consists of a?",
+   "option": {
+    "a": "1 proton only",
+    "b": "1 proton, 2 neutrons",
+    "c": "1 neutron only",
+    "d": "1 electron only"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2e4b0250-bbdb-420b-b485-f9ade982ec5f",
+   "question": "The metal used to recover copper from a solution of copper sulphate is?",
+   "option": {
+    "a": "Na",
+    "b": "Ag",
+    "c": "Hg",
+    "d": "Fe"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3d2be232-1139-47d1-8710-bf277ba1f55b",
+   "question": "The nucleus of an atom consists of?",
+   "option": {
+    "a": "Electrons and neutrons",
+    "b": "Electrons and protons",
+    "c": "Protons and neutrons",
+    "d": "None of the above"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "72687efc-d664-422f-a7b8-4a95a7e1895f",
+   "question": "A solution contains 20g of solute in 180g of solvent. If the solvent is water, what is the concentration of the solution in terms of mass by mass percentage?",
+   "option": {
+    "a": "11%",
+    "b": "22.20%",
+    "c": "10%",
+    "d": "20%"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d0f98db7-5721-4aae-9d3d-4dd835e2ea12",
+   "question": "The only metal that is anti-bacterial is?",
+   "option": {
+    "a": "Iron",
+    "b": "Sodium",
+    "c": "Aluminium",
+    "d": "Copper"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9838b080-7ca6-4ba8-ae02-bdaa59312be5",
+   "question": "An element having the atomic number 17 will resemble which of the following elements having atomic number as given below?",
+   "option": {
+    "a": "33",
+    "b": "35",
+    "c": "18",
+    "d": "19"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ef1ac14c-c7a1-44a0-a6cb-82ef3667b44e",
+   "question": "A chemical process in which there is a gain of electrons is known as?",
+   "option": {
+    "a": "Sublimation",
+    "b": "Reduction",
+    "c": "Oxidation",
+    "d": "Distillation"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "458bf67b-b540-4c29-8803-479a379ec1b4",
+   "question": "The reactions involving simultaneous oxidation and reduction are called?",
+   "option": {
+    "a": "Automatic reactions",
+    "b": "Alternate reactions",
+    "c": "Reduction agency",
+    "d": "Redox reactions"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c51c23a6-5ab3-47c4-8005-7f8d4775b88e",
+   "question": "A binary compound of oxygen with another element is referred to as?",
+   "option": {
+    "a": "Oxide",
+    "b": "Element",
+    "c": "Carbon",
+    "d": "Nitrogen"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "57957c42-0e90-490a-b161-3289d2c9a2aa",
+   "question": "The process or act of extracting a metal from its ore and refining it is called?",
+   "option": {
+    "a": "Extraction",
+    "b": "Metal mining",
+    "c": "Metallurgy",
+    "d": "Prospecting"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6f91c8de-8069-4378-ae2e-48bd2caf5d5a",
+   "question": "The compounds made up of only carbon and hydrogen are called?",
+   "option": {
+    "a": "Carbon compounds",
+    "b": "Hydrocarbons",
+    "c": "Atoms",
+    "d": "Carbon hydrolysis"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "49da5d0c-d1f0-43da-9e34-0713e0d83231",
+   "question": "One of the following is not a physical property of monosaccharides?",
+   "option": {
+    "a": "Monosaccharides get charred when heated",
+    "b": "Monosaccharides are water-soluble, sweet substances",
+    "c": "They are highly vital to the exploration of metals",
+    "d": "They can be reduced to sugar alcohols"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "45cc8410-8881-4257-bcd7-e1e4cf09cfc1",
+   "question": "In the troposphere, the two types of pollutants are?",
+   "option": {
+    "a": "Gaseous and particulate pollutants",
+    "b": "Carbon and metallic pollutants",
+    "c": "Natural and man-made pollutants",
+    "d": "Sulphuric and nitrogenous pollutants"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "5ebaf519-6abb-48d4-a084-3d4b3796cef9",
+   "question": "The molar enthalpy change accompanying the removal of an electron from a gas phase atom or ion in its ground state is called?",
+   "option": {
+    "a": "Electron gain enthalpy",
+    "b": "Ionization enthalpy",
+    "c": "Enthalpy change",
+    "d": "Enthalpic gas removal"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "58bc4658-e63d-49b0-9d4e-cad0380bfb0b",
+   "question": "The fourteen elements (atomic number 90-103) after actinium are called?",
+   "option": {
+    "a": "Actinoids",
+    "b": "Nucleotides",
+    "c": "Pre-actinum elements",
+    "d": "Atomic elements"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "45ce751b-f2d2-4c2e-9c6c-e4e4a9d22b15",
+   "question": "The process by which salt and water react in a limited way to form an acid or a base is?",
+   "option": {
+    "a": "Neutral process",
+    "b": "Basic acidic process",
+    "c": "Hydrolysis",
+    "d": "Sublimation"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

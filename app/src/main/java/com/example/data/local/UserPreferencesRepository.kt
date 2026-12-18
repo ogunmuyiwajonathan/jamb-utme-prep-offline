@@ -18,6 +18,7 @@ import com.example.data.model.JambSubject
 import com.example.data.model.StudyStreakInfo
 import com.example.data.model.ThemeMode
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.map
 import java.util.Calendar
 import java.util.TimeZone
@@ -52,6 +53,7 @@ class UserPreferencesRepository(private val context: Context) {
         val GEMINI_VISION_MODEL = stringPreferencesKey("gemini_vision_model")
         val OPENROUTER_API_KEY = stringPreferencesKey("openrouter_api_key")
         val OPENROUTER_VISION_MODEL = stringPreferencesKey("openrouter_vision_model")
+        val USE_CUSTOM_AI_KEYS = booleanPreferencesKey("use_custom_ai_keys")
 
         // Exam Pomodoro Focus Mode
         val POMODORO_FOCUS_ENABLED = booleanPreferencesKey("pomodoro_focus_enabled")
@@ -301,6 +303,26 @@ class UserPreferencesRepository(private val context: Context) {
         )
     }
 
+    /** OFF by default: requests then use the build-time keys embedded in the APK. */
+    val useCustomAiKeys: Flow<Boolean> = context.dataStore.data.map { prefs ->
+        prefs[Keys.USE_CUSTOM_AI_KEYS] ?: false
+    }
+
+    /**
+     * Keys actually sent to AI providers. The raw [aiProviderConfig] (used by Settings)
+     * deliberately stays empty so built-in keys are never shown or prefilled in the UI.
+     */
+    val effectiveAiProviderConfig: Flow<AiProviderConfig> = combine(
+        aiProviderConfig,
+        useCustomAiKeys
+    ) { config, useCustom ->
+        if (useCustom) config else config.copy(
+            apiKey = BuildConfig.BUILTIN_GEMINI_API_KEY,
+            geminiVisionApiKey = BuildConfig.BUILTIN_GEMINI_API_KEY,
+            openrouterApiKey = BuildConfig.BUILTIN_OPENROUTER_API_KEY
+        )
+    }
+
     val pomodoroFocusEnabled: Flow<Boolean> = context.dataStore.data.map { prefs ->
         prefs[Keys.POMODORO_FOCUS_ENABLED] ?: false
     }
@@ -390,6 +412,12 @@ class UserPreferencesRepository(private val context: Context) {
             prefs[Keys.STREAK_LAST_EPOCH_DAY] = today
         }
         return updatedStreak
+    }
+
+    suspend fun saveUseCustomAiKeys(enabled: Boolean) {
+        context.dataStore.edit { prefs ->
+            prefs[Keys.USE_CUSTOM_AI_KEYS] = enabled
+        }
     }
 
     suspend fun saveAiProviderConfig(config: AiProviderConfig) {

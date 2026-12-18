@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="NaijaPrep logo" width="120" />
+
 # NaijaPrep — Offline JAMB UTME Prep
 
 **Study 4 subjects. Practise real past questions. No login, no ads, no data needed.**

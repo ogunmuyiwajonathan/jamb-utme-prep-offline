@@ -69,6 +69,7 @@ data class HubUiState(
     val studyStreak: StudyStreakInfo = StudyStreakInfo(),
     val studentProfile: UserPreferencesRepository.StudentProfile = UserPreferencesRepository.StudentProfile(),
     val aiConfig: AiProviderConfig = AiProviderConfig(),
+    val useCustomAiKeys: Boolean = false,
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val alocSyncCheckpoint: AlocSyncCheckpoint = AlocSyncCheckpoint()
 )
@@ -100,6 +101,9 @@ class MainViewModel(
 
     private val _aiTestState = MutableStateFlow<UiState<String>>(UiState.Idle)
     val aiTestState: StateFlow<UiState<String>> = _aiTestState.asStateFlow()
+
+    private val _builtInAiTestState = MutableStateFlow<UiState<String>>(UiState.Idle)
+    val builtInAiTestState: StateFlow<UiState<String>> = _builtInAiTestState.asStateFlow()
 
     private val _launchError = MutableStateFlow<String?>(null)
     val launchError: StateFlow<String?> = _launchError.asStateFlow()
@@ -143,6 +147,8 @@ class MainViewModel(
         base.copy(studyStreak = streak)
     }.combine(repository.aiProviderConfig) { base, aiConfig ->
         base.copy(aiConfig = aiConfig)
+    }.combine(repository.useCustomAiKeys) { base, useCustom ->
+        base.copy(useCustomAiKeys = useCustom)
     }.combine(repository.themeMode) { base, themeMode ->
         base.copy(themeMode = themeMode)
     }.combine(repository.alocSyncCheckpoint) { base, checkpoint ->
@@ -202,6 +208,29 @@ class MainViewModel(
         viewModelScope.launch {
             repository.saveAiProviderConfig(config)
         }
+    }
+
+    fun setUseCustomAiKeys(enabled: Boolean) {
+        viewModelScope.launch {
+            repository.saveUseCustomAiKeys(enabled)
+        }
+    }
+
+    fun testBuiltInAi() {
+        viewModelScope.launch {
+            _builtInAiTestState.value = UiState.Loading
+            val result = repository.testBuiltInAiKeys()
+            result.onSuccess { msg -> _builtInAiTestState.value = UiState.Success(msg) }
+                .onFailure { err ->
+                    _builtInAiTestState.value = UiState.Error(
+                        err.message ?: "Built-in AI check failed."
+                    )
+                }
+        }
+    }
+
+    fun resetBuiltInAiTestState() {
+        _builtInAiTestState.value = UiState.Idle
     }
 
     fun updateThemeMode(mode: ThemeMode) {

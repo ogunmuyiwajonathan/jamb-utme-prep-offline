@@ -57,9 +57,9 @@ class UnifiedAiTutorRepository(
 
     private val sampleFallback = SampleAiTutorRepository()
 
-    override val isConfiguredFlow: Flow<Boolean> = prefsRepo.aiProviderConfig.map { it.isConfigured }
+    override val isConfiguredFlow: Flow<Boolean> = prefsRepo.effectiveAiProviderConfig.map { it.isConfigured }
 
-    override val activeNoticeFlow: Flow<String> = prefsRepo.aiProviderConfig.map { cfg ->
+    override val activeNoticeFlow: Flow<String> = prefsRepo.effectiveAiProviderConfig.map { cfg ->
         if (cfg.isConfigured) {
             "Live AI Active: ${cfg.provider.displayName} (${cfg.effectiveModel})"
         } else {
@@ -68,7 +68,7 @@ class UnifiedAiTutorRepository(
     }
 
     override suspend fun teachTopic(subjectSlug: String, topic: String): Result<String> {
-        val config = prefsRepo.aiProviderConfig.first()
+        val config = prefsRepo.effectiveAiProviderConfig.first()
         if (!config.isConfigured) {
             return Result.failure(
                 IllegalStateException("Add a Gemini API key in Settings to generate a deep-dive lesson. Offline study notes are available on the Learn tab.")
@@ -87,7 +87,7 @@ class UnifiedAiTutorRepository(
             return@flow
         }
 
-        val cfg = prefsRepo.aiProviderConfig.first()
+        val cfg = prefsRepo.effectiveAiProviderConfig.first()
         if (!cfg.isConfigured) {
             sampleFallback.explainQuestionStream(question, studentPicked, focus).collect { emit(it) }
             return@flow
@@ -116,7 +116,7 @@ class UnifiedAiTutorRepository(
         topic: String,
         count: Int
     ): Result<TopicDrillResult> {
-        val cfg = prefsRepo.aiProviderConfig.first()
+        val cfg = prefsRepo.effectiveAiProviderConfig.first()
         if (!cfg.isConfigured) {
             return sampleFallback.generateTopicDrill(subjectSlug, topic, count)
         }

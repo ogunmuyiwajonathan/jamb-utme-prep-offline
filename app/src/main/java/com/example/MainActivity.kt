@@ -211,6 +211,7 @@ fun NaijaPrepApp(isDarkTheme: Boolean = isSystemInDarkTheme()) {
     val isLaunching by mainViewModel.isLaunching.collectAsStateWithLifecycle()
     val alocDownloadState by mainViewModel.alocDownloadState.collectAsStateWithLifecycle()
     val aiTestState by mainViewModel.aiTestState.collectAsStateWithLifecycle()
+    val builtInAiTestState by mainViewModel.builtInAiTestState.collectAsStateWithLifecycle()
 
     val navController = rememberNavController()
     val deepLinkTarget = (context as? android.app.Activity)?.intent
@@ -524,7 +525,8 @@ fun NaijaPrepApp(isDarkTheme: Boolean = isSystemInDarkTheme()) {
                                     navController.navigate(ROUTE_EXAM)
                                 }
                             },
-                            onBack = { navController.popBackStack() }
+                            onBack = { navController.popBackStack() },
+                            onAskAi = { navController.navigate(ROUTE_TOPIC_AI) }
                         )
                     }
 
@@ -533,6 +535,10 @@ fun NaijaPrepApp(isDarkTheme: Boolean = isSystemInDarkTheme()) {
                             hubState = hubState,
                             alocDownloadState = alocDownloadState,
                             aiTestState = aiTestState,
+                            builtInAiTestState = builtInAiTestState,
+                            onTestBuiltInAi = mainViewModel::testBuiltInAi,
+                            onResetBuiltInAiTestState = mainViewModel::resetBuiltInAiTestState,
+                            onSetUseCustomAiKeys = mainViewModel::setUseCustomAiKeys,
                             onSelectThemeMode = mainViewModel::updateThemeMode,
                             onUpdateSubjects = mainViewModel::updateSelectedSubjects,
                             onSaveAlocToken = mainViewModel::saveAlocToken,

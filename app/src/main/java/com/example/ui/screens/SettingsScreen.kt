@@ -88,6 +88,10 @@ fun SettingsScreen(
     hubState: HubUiState,
     alocDownloadState: AlocDownloadState,
     aiTestState: UiState<String>,
+    builtInAiTestState: UiState<String> = UiState.Idle,
+    onTestBuiltInAi: () -> Unit = {},
+    onResetBuiltInAiTestState: () -> Unit = {},
+    onSetUseCustomAiKeys: (Boolean) -> Unit = {},
     onSelectThemeMode: (ThemeMode) -> Unit,
     onUpdateSubjects: (List<String>) -> Unit,
     onSaveAlocToken: (String) -> Unit,
@@ -157,7 +161,7 @@ fun SettingsScreen(
                         color = MaterialTheme.colorScheme.onBackground
                     )
                     Text(
-                        text = "Customize theme appearance, 4 UTME subjects, ALOC offline question bank, and personal AI Tutor provider.",
+                        text = "Customize theme appearance, 4 UTME subjects, offline question bank, and AI Tutor.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -361,7 +365,7 @@ fun SettingsScreen(
                 }
             }
 
-            // Multi-Provider AI Tutor Engine Card
+            // AI Tutor & Diagram Solver Card — built-in keys by default.
             item {
                 Card(
                     shape = RoundedCornerShape(18.dp),
@@ -380,417 +384,173 @@ fun SettingsScreen(
                         ) {
                             Icon(
                                 imageVector = Icons.Default.AutoAwesome,
-                                contentDescription = "AI Tutor Provider",
+                                contentDescription = "AI Tutor",
                                 tint = MaterialTheme.colorScheme.primary
                             )
                             Text(
-                                text = "AI Tutor & Drill Provider",
+                                text = "AI Tutor & Diagram Solver",
                                 style = MaterialTheme.typography.titleMedium,
                                 color = MaterialTheme.colorScheme.onSurface
                             )
                         }
 
-                        Text(
-                            text = "Paste your own API key (stored locally on-device via DataStore, zero login required) to power Explain with AI and Weak-Topic Drills.",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-
-                        ExposedDropdownMenuBox(
-                            expanded = providerDropdownExpanded,
-                            onExpandedChange = { providerDropdownExpanded = !providerDropdownExpanded }
+                        val builtInReady =
+                            com.example.BuildConfig.BUILTIN_GEMINI_API_KEY.isNotBlank() ||
+                                com.example.BuildConfig.BUILTIN_OPENROUTER_API_KEY.isNotBlank()
+                        Surface(
+                            shape = RoundedCornerShape(10.dp),
+                            color = if (builtInReady) semantic.answeredContainer else MaterialTheme.colorScheme.errorContainer
                         ) {
-                            OutlinedTextField(
-                                value = selectedProvider.displayName,
-                                onValueChange = {},
-                                readOnly = true,
-                                label = { Text("AI Provider") },
-                                trailingIcon = {
-                                    ExposedDropdownMenuDefaults.TrailingIcon(expanded = providerDropdownExpanded)
-                                },
-                                modifier = Modifier
-                                    .menuAnchor(MenuAnchorType.PrimaryNotEditable)
-                                    .fillMaxWidth()
-                                    .testTag("ai_provider_dropdown"),
-                                shape = RoundedCornerShape(12.dp)
-                            )
-                            ExposedDropdownMenu(
-                                expanded = providerDropdownExpanded,
-                                onDismissRequest = { providerDropdownExpanded = false }
-                            ) {
-                                AiProvider.entries.forEach { provider ->
-                                    DropdownMenuItem(
-                                        text = { Text(provider.displayName) },
-                                        onClick = {
-                                            selectedProvider = provider
-                                            aiModelInput = provider.defaultModel
-                                            if (provider == AiProvider.CUSTOM_OPENAI && aiBaseUrlInput.isBlank()) {
-                                                aiBaseUrlInput = provider.defaultBaseUrl
-                                            }
-                                            providerDropdownExpanded = false
-                                            aiSavedBanner = false
-                                            onResetAiTestState()
-                                        }
-                                    )
-                                }
-                            }
-                        }
-
-                        OutlinedTextField(
-                            value = aiApiKeyInput,
-                            onValueChange = {
-                                aiApiKeyInput = it
-                                aiSavedBanner = false
-                            },
-                            label = { Text("API Key") },
-                            placeholder = { Text(selectedProvider.apiKeyHint) },
-                            singleLine = true,
-                            visualTransformation = if (showAiKeyPlain) {
-                                VisualTransformation.None
-                            } else {
-                                PasswordVisualTransformation()
-                            },
-                            trailingIcon = {
-                                TextButton(onClick = { showAiKeyPlain = !showAiKeyPlain }) {
-                                    Text(if (showAiKeyPlain) "Hide" else "Show")
-                                }
-                            },
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .testTag("ai_api_key_input"),
-                            shape = RoundedCornerShape(12.dp)
-                        )
-
-                        if (selectedProvider == AiProvider.GEMINI_1 || selectedProvider == AiProvider.GEMINI_2) {
                             Text(
-                                text = "Gemini Model Version",
-                                style = MaterialTheme.typography.labelMedium,
-                                color = MaterialTheme.colorScheme.primary
+                                text = if (builtInReady) "Built-in AI Active" else "Built-in Key Missing",
+                                style = MaterialTheme.typography.labelLarge,
+                                color = if (builtInReady) semantic.answeredContent else MaterialTheme.colorScheme.onErrorContainer,
+                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)
                             )
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(6.dp)
-                            ) {
-                                listOf(
-                                    "gemini-3.5-flash-lite" to "3.5 Lite",
-                                    "gemma-3-27b-it" to "Gemma 3",
-                                    "gemini-3.8-flash" to "3.8 Flash",
-                                    "gemini-3.6-flash" to "3.6 Flash"
-                                ).forEach { (mCode, mLabel) ->
-                                    val isSelected = aiModelInput == mCode
-                                    OutlinedButton(
-                                        onClick = { aiModelInput = mCode },
-                                        modifier = Modifier.weight(1f),
-                                        contentPadding = PaddingValues(2.dp),
-                                        shape = RoundedCornerShape(8.dp),
-                                        colors = ButtonDefaults.outlinedButtonColors(
-                                            containerColor = if (isSelected) MaterialTheme.colorScheme.primaryContainer else Color.Transparent
-                                        )
-                                    ) {
-                                        Text(mLabel, style = MaterialTheme.typography.labelSmall)
-                                    }
-                                }
-                            }
                         }
-
-                        OutlinedTextField(
-                            value = aiModelInput,
-                            onValueChange = {
-                                aiModelInput = it
-                                aiSavedBanner = false
-                            },
-                            label = { Text("Model Name") },
-                            placeholder = { Text(selectedProvider.defaultModel) },
-                            singleLine = true,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .testTag("ai_model_name_input"),
-                            shape = RoundedCornerShape(12.dp)
-                        )
-
-                        Spacer(modifier = Modifier.height(6.dp))
                         Text(
-                            text = "Gemini Vision Key (Diagrams & Figures)",
-                            style = MaterialTheme.typography.titleSmall,
-                            color = MaterialTheme.colorScheme.primary,
-                            fontWeight = FontWeight.Bold
-                        )
-                        Text(
-                            text = "Used automatically to analyze diagrams & figures in physics, chemistry & math questions.",
+                            text = "Working AI keys are compiled into this app and stay hidden. No setup needed unless you want to use your own keys.",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
-
-                        OutlinedTextField(
-                            value = geminiVisionKeyInput,
-                            onValueChange = {
-                                geminiVisionKeyInput = it
-                                aiSavedBanner = false
-                            },
-                            label = { Text("Gemini Vision API Key (Key 2)") },
-                            placeholder = { Text("AQ...") },
-                            singleLine = true,
-                            visualTransformation = if (showGeminiVisionKeyPlain) VisualTransformation.None else PasswordVisualTransformation(),
-                            trailingIcon = {
-                                TextButton(onClick = { showGeminiVisionKeyPlain = !showGeminiVisionKeyPlain }) {
-                                    Text(if (showGeminiVisionKeyPlain) "Hide" else "Show")
-                                }
-                            },
-                            modifier = Modifier.fillMaxWidth(),
-                            shape = RoundedCornerShape(12.dp)
-                        )
-
-                        Text(
-                            text = "Gemini Vision Model",
-                            style = MaterialTheme.typography.labelMedium,
-                            color = MaterialTheme.colorScheme.onSurface
-                        )
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.spacedBy(6.dp)
-                        ) {
-                            listOf(
-                                "gemini-3.5-flash-lite" to "3.5 Lite (Fast)",
-                                "gemini-3.6-flash" to "3.6 Flash"
-                            ).forEach { (mModel, mLabel) ->
-                                val isSelected = geminiVisionModelInput == mModel
-                                OutlinedButton(
-                                    onClick = { geminiVisionModelInput = mModel },
-                                    modifier = Modifier.weight(1f),
-                                    contentPadding = PaddingValues(2.dp),
-                                    shape = RoundedCornerShape(8.dp),
-                                    colors = ButtonDefaults.outlinedButtonColors(
-                                        containerColor = if (isSelected) MaterialTheme.colorScheme.primaryContainer else Color.Transparent
-                                    )
-                                ) {
-                                    Text(mLabel, style = MaterialTheme.typography.labelSmall)
-                                }
-                            }
-                        }
-
-                        Spacer(modifier = Modifier.height(10.dp))
-                        Text(
-                            text = "OpenRouter (Diagrams & Fallback)",
-                            style = MaterialTheme.typography.titleSmall,
-                            color = MaterialTheme.colorScheme.primary,
-                            fontWeight = FontWeight.Bold
-                        )
-                        Text(
-                            text = "Diagram questions are routed here automatically. On 429 or 503 we retry once with openrouter/free.",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-
-                        OutlinedTextField(
-                            value = openrouterKeyInput,
-                            onValueChange = {
-                                openrouterKeyInput = it
-                                aiSavedBanner = false
-                            },
-                            label = { Text("OpenRouter API Key") },
-                            placeholder = { Text("sk-or-...") },
-                            singleLine = true,
-                            visualTransformation = if (showOpenrouterKeyPlain) VisualTransformation.None else PasswordVisualTransformation(),
-                            trailingIcon = {
-                                TextButton(onClick = { showOpenrouterKeyPlain = !showOpenrouterKeyPlain }) {
-                                    Text(if (showOpenrouterKeyPlain) "Hide" else "Show")
-                                }
-                            },
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .testTag("openrouter_key_input"),
-                            shape = RoundedCornerShape(12.dp)
-                        )
-
-                        OutlinedTextField(
-                            value = openrouterVisionInput,
-                            onValueChange = {
-                                openrouterVisionInput = it
-                                aiSavedBanner = false
-                            },
-                            label = { Text("OpenRouter Vision Model") },
-                            placeholder = { Text("google/gemma-4-31b-it:free") },
-                            singleLine = true,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .testTag("openrouter_vision_model_input"),
-                            shape = RoundedCornerShape(12.dp)
-                        )
-
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.spacedBy(6.dp)
-                        ) {
-                            listOf(
-                                "google/gemma-4-31b-it:free" to "Gemma 4",
-                                "nvidia/nemotron-3.5-super-vl:free" to "Nemotron VL",
-                                "openrouter/free" to "Free Router"
-                            ).forEach { (modelId, chipLabel) ->
-                                val isSelected = openrouterVisionInput.trim() == modelId
-                                OutlinedButton(
-                                    onClick = { openrouterVisionInput = modelId },
-                                    modifier = Modifier.weight(1f),
-                                    contentPadding = PaddingValues(2.dp),
-                                    shape = RoundedCornerShape(8.dp),
-                                    colors = ButtonDefaults.outlinedButtonColors(
-                                        containerColor = if (isSelected) MaterialTheme.colorScheme.primaryContainer else Color.Transparent
-                                    )
-                                ) {
-                                    Text(chipLabel, style = MaterialTheme.typography.labelSmall)
-                                }
-                            }
-                        }
 
                         Button(
                             onClick = {
-                                aiSavedBanner = false
-                                val orModel = openrouterVisionInput.trim().ifEmpty { "google/gemma-4-31b-it:free" }
-                                val orConfig = AiProviderConfig(
-                                    provider = AiProvider.OPENROUTER,
-                                    apiKey = openrouterKeyInput.trim(),
-                                    modelName = orModel,
-                                    customBaseUrl = aiBaseUrlInput.trim(),
-                                    geminiVisionApiKey = geminiVisionKeyInput.trim(),
-                                    geminiVisionModel = geminiVisionModelInput.trim().ifEmpty { "gemini-3.5-flash-lite" },
-                                    openrouterApiKey = openrouterKeyInput.trim(),
-                                    openrouterVisionModel = orModel
-                                )
-                                onTestAiConfig(orConfig)
+                                onResetBuiltInAiTestState()
+                                onTestBuiltInAi()
                             },
-                            enabled = aiTestState !is UiState.Loading && openrouterKeyInput.isNotBlank(),
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .height(44.dp)
-                                .testTag("test_openrouter_key_button"),
+                                .testTag("test_builtin_ai_button"),
+                            enabled = builtInReady && builtInAiTestState !is UiState.Loading,
                             shape = RoundedCornerShape(12.dp)
                         ) {
-                            Text("Test OpenRouter Key")
-                        }
-
-                        if (selectedProvider == AiProvider.CUSTOM_OPENAI) {
-                            OutlinedTextField(
-                                value = aiBaseUrlInput,
-                                onValueChange = {
-                                    aiBaseUrlInput = it
-                                    aiSavedBanner = false
-                                },
-                                label = { Text("Custom OpenAI-Compatible Base URL") },
-                                placeholder = { Text("https://api.openai.com/v1/") },
-                                singleLine = true,
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .testTag("ai_custom_url_input"),
-                                shape = RoundedCornerShape(12.dp)
+                            Text(
+                                if (builtInAiTestState is UiState.Loading) "Testing Built-in AI..." else "Test Built-in AI",
+                                maxLines = 1,
+                                softWrap = false
                             )
                         }
 
-                        val currentDraftConfig = AiProviderConfig(
-                            provider = selectedProvider,
-                            apiKey = aiApiKeyInput.trim(),
-                            modelName = aiModelInput.trim().ifEmpty { selectedProvider.defaultModel },
-                            customBaseUrl = aiBaseUrlInput.trim().ifEmpty { AiProvider.CUSTOM_OPENAI.defaultBaseUrl },
-                            geminiVisionApiKey = geminiVisionKeyInput.trim(),
-                            geminiVisionModel = geminiVisionModelInput.trim().ifEmpty { "gemini-3.5-flash-lite" },
-                            openrouterApiKey = openrouterKeyInput.trim(),
-                            openrouterVisionModel = openrouterVisionInput.trim().ifEmpty { "google/gemma-4-31b-it:free" }
-                        )
-
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.spacedBy(8.dp)
-                        ) {
-                            OutlinedButton(
-                                onClick = {
-                                    onSaveAiConfig(currentDraftConfig)
-                                    aiSavedBanner = true
-                                },
-                                modifier = Modifier
-                                    .weight(1f)
-                                    .height(48.dp)
-                                    .testTag("save_ai_config_button"),
-                                shape = RoundedCornerShape(12.dp)
-                            ) {
-                                Text("Save AI Keys")
-                            }
-
-                            Button(
-                                onClick = {
-                                    aiSavedBanner = false
-                                    onTestAiConfig(currentDraftConfig)
-                                },
-                                enabled = aiTestState !is UiState.Loading,
-                                modifier = Modifier
-                                    .weight(1f)
-                                    .height(48.dp)
-                                    .testTag("test_ai_key_button"),
-                                shape = RoundedCornerShape(12.dp)
-                            ) {
-                                if (aiTestState is UiState.Loading) {
-                                    CircularProgressIndicator(
-                                        modifier = Modifier.size(18.dp),
-                                        strokeWidth = 2.dp,
-                                        color = MaterialTheme.colorScheme.onPrimary
-                                    )
-                                } else {
-                                    Text("Test Key 1")
-                                }
-                            }
-
-                            Button(
-                                onClick = {
-                                    aiSavedBanner = false
-                                    val visionTestConfig = currentDraftConfig.copy(
-                                        apiKey = currentDraftConfig.geminiVisionApiKey.ifBlank { currentDraftConfig.apiKey },
-                                        modelName = currentDraftConfig.geminiVisionModel
-                                    )
-                                    onTestAiConfig(visionTestConfig)
-                                },
-                                enabled = aiTestState !is UiState.Loading && (geminiVisionKeyInput.isNotBlank() || openrouterKeyInput.isNotBlank() || aiApiKeyInput.isNotBlank()),
-                                modifier = Modifier
-                                    .weight(1f)
-                                    .height(48.dp)
-                                    .testTag("test_vision_key_button"),
-                                shape = RoundedCornerShape(12.dp)
-                            ) {
-                                Text("Test Key 2")
-                            }
-                        }
-
-                        if (aiSavedBanner) {
-                            Surface(
-                                shape = RoundedCornerShape(10.dp),
+                        when (builtInAiTestState) {
+                            is UiState.Success -> Surface(
+                                shape = RoundedCornerShape(12.dp),
                                 color = semantic.answeredContainer,
                                 border = BorderStroke(1.dp, semantic.answeredContent)
                             ) {
-                                Row(
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .padding(10.dp),
-                                    verticalAlignment = Alignment.CenterVertically,
-                                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                                ) {
-                                    Icon(
-                                        imageVector = Icons.Default.CheckCircle,
-                                        contentDescription = "Saved",
-                                        tint = semantic.answeredContent,
-                                        modifier = Modifier.size(18.dp)
-                                    )
-                                    Text(
-                                        text = if (currentDraftConfig.isConfigured) {
-                                            "Saved ${currentDraftConfig.provider.displayName} (${currentDraftConfig.effectiveModel}) locally."
-                                        } else {
-                                            "Cleared API key — Sample Tutor fallback active."
-                                        },
-                                        style = MaterialTheme.typography.bodySmall,
-                                        color = MaterialTheme.colorScheme.onSurface
-                                    )
-                                }
+                                Text(
+                                    text = builtInAiTestState.data,
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = semantic.answeredContent,
+                                    modifier = Modifier.fillMaxWidth().padding(12.dp)
+                                )
                             }
+                            is UiState.Error -> Surface(
+                                shape = RoundedCornerShape(12.dp),
+                                color = MaterialTheme.colorScheme.errorContainer
+                            ) {
+                                Text(
+                                    text = builtInAiTestState.message,
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onErrorContainer,
+                                    modifier = Modifier.fillMaxWidth().padding(12.dp)
+                                )
+                            }
+                            else -> Unit
                         }
 
-                        when (aiTestState) {
-                            is UiState.Success -> {
-                                Surface(
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = "Use Custom API Key (Optional)",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    color = MaterialTheme.colorScheme.onSurface
+                                )
+                                Text(
+                                    text = "Off: built-in keys • On: your own keys",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                            Switch(
+                                checked = hubState.useCustomAiKeys,
+                                onCheckedChange = onSetUseCustomAiKeys,
+                                modifier = Modifier.testTag("use_custom_ai_keys_switch")
+                            )
+                        }
+
+                        if (hubState.useCustomAiKeys) {
+                            OutlinedTextField(
+                                value = aiApiKeyInput,
+                                onValueChange = { aiApiKeyInput = it },
+                                label = { Text("Custom Gemini API Key") },
+                                singleLine = true,
+                                visualTransformation = if (showAiKeyPlain) VisualTransformation.None else PasswordVisualTransformation(),
+                                modifier = Modifier.fillMaxWidth().testTag("ai_api_key_input")
+                            )
+                            OutlinedTextField(
+                                value = openrouterKeyInput,
+                                onValueChange = { openrouterKeyInput = it },
+                                label = { Text("Custom OpenRouter API Key") },
+                                singleLine = true,
+                                visualTransformation = if (showOpenrouterKeyPlain) VisualTransformation.None else PasswordVisualTransformation(),
+                                modifier = Modifier.fillMaxWidth().testTag("openrouter_key_input")
+                            )
+                            OutlinedTextField(
+                                value = aiModelInput,
+                                onValueChange = { aiModelInput = it },
+                                label = { Text("Model (optional)") },
+                                singleLine = true,
+                                modifier = Modifier.fillMaxWidth().testTag("ai_model_name_input")
+                            )
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                OutlinedButton(
+                                    onClick = {
+                                        onSaveAiConfig(
+                                            AiProviderConfig(
+                                                provider = selectedProvider,
+                                                apiKey = aiApiKeyInput.trim(),
+                                                modelName = aiModelInput.trim().ifBlank { selectedProvider.defaultModel },
+                                                geminiVisionApiKey = geminiVisionKeyInput.trim(),
+                                                openrouterApiKey = openrouterKeyInput.trim(),
+                                                openrouterVisionModel = openrouterVisionInput.trim().ifBlank { "google/gemma-4-31b-it:free" }
+                                            )
+                                        )
+                                        aiSavedBanner = true
+                                    },
+                                    modifier = Modifier.weight(1f).testTag("save_ai_config_button")
+                                ) { Text("Save", maxLines = 1, softWrap = false) }
+                                OutlinedButton(
+                                    onClick = {
+                                        onResetAiTestState()
+                                        onTestAiConfig(
+                                            AiProviderConfig(
+                                                provider = selectedProvider,
+                                                apiKey = aiApiKeyInput.trim(),
+                                                modelName = aiModelInput.trim().ifBlank { selectedProvider.defaultModel },
+                                                openrouterApiKey = openrouterKeyInput.trim()
+                                            )
+                                        )
+                                    },
+                                    modifier = Modifier.weight(1f).testTag("test_ai_key_button")
+                                ) { Text("Test", maxLines = 1, softWrap = false) }
+                            }
+                            if (aiSavedBanner) {
+                                Text(
+                                    text = "Custom keys saved locally on this device.",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = semantic.answeredContent
+                                )
+                            }
+                            when (aiTestState) {
+                                is UiState.Success -> Surface(
                                     shape = RoundedCornerShape(12.dp),
                                     color = semantic.answeredContainer,
                                     border = BorderStroke(1.dp, semantic.answeredContent)
@@ -799,15 +559,10 @@ fun SettingsScreen(
                                         text = aiTestState.data,
                                         style = MaterialTheme.typography.bodySmall,
                                         color = semantic.answeredContent,
-                                        fontWeight = FontWeight.SemiBold,
-                                        modifier = Modifier
-                                            .fillMaxWidth()
-                                            .padding(12.dp)
+                                        modifier = Modifier.fillMaxWidth().padding(12.dp)
                                     )
                                 }
-                            }
-                            is UiState.Error -> {
-                                Surface(
+                                is UiState.Error -> Surface(
                                     shape = RoundedCornerShape(12.dp),
                                     color = MaterialTheme.colorScheme.errorContainer
                                 ) {
@@ -815,13 +570,11 @@ fun SettingsScreen(
                                         text = aiTestState.message,
                                         style = MaterialTheme.typography.bodySmall,
                                         color = MaterialTheme.colorScheme.onErrorContainer,
-                                        modifier = Modifier
-                                            .fillMaxWidth()
-                                            .padding(12.dp)
+                                        modifier = Modifier.fillMaxWidth().padding(12.dp)
                                     )
                                 }
+                                else -> Unit
                             }
-                            else -> Unit
                         }
                     }
                 }
@@ -959,520 +712,6 @@ fun SettingsScreen(
                 }
             }
 
-            // ALOC Past Questions Fetcher Card
-            item {
-                val currentYr = remember { AlocSyllabusPolicy.currentYear() }
-                val minYr = remember(currentYr) { AlocSyllabusPolicy.minAllowedYear(currentYr) }
-                val rollingYears = remember(currentYr) { AlocSyllabusPolicy.rollingYearsDescending(currentYr) }
-                val checkpoint = hubState.alocSyncCheckpoint
-                val checkpointMatchesWindow = checkpoint.windowMinYear == minYr && checkpoint.hasActiveCursor
-                var tokenSavedNotice by remember { mutableStateOf(false) }
-
-                Card(
-                    shape = RoundedCornerShape(18.dp),
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
-                ) {
-                    Column(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(16.dp),
-                        verticalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.SpaceBetween,
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Default.Key,
-                                    contentDescription = "ALOC API Token",
-                                    tint = MaterialTheme.colorScheme.primary
-                                )
-                                Text(
-                                    text = "ALOC Past Questions Sync",
-                                    style = MaterialTheme.typography.titleMedium,
-                                    color = MaterialTheme.colorScheme.onSurface
-                                )
-                            }
-                            Surface(
-                                shape = RoundedCornerShape(8.dp),
-                                color = MaterialTheme.colorScheme.primaryContainer
-                            ) {
-                                Text(
-                                    text = "$minYr–$currentYr • ${AlocSyllabusPolicy.DEFAULT_CALLS_PER_SUBJECT}/sub",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    fontWeight = FontWeight.SemiBold,
-                                    color = MaterialTheme.colorScheme.onPrimaryContainer,
-                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
-                                )
-                            }
-                        }
-
-                        Text(
-                            text = "Fetches UTME past questions from $minYr–$currentYr (auto-skipping outdated English novels before The Lekki Headmaster). Swap your ALOC key anytime — progress saves automatically.",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-
-                        if (checkpointMatchesWindow) {
-                            val resumeSubjectSlug = hubState.selectedSubjects.getOrElse(checkpoint.subjectIndex) {
-                                hubState.selectedSubjects.firstOrNull().orEmpty()
-                            }
-                            val resumeYear = rollingYears.getOrNull(checkpoint.yearIndex) ?: currentYr
-                            val resumeSubjectName = JambSubject.fromSlug(resumeSubjectSlug).displayName
-
-                            Surface(
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .testTag("aloc_checkpoint_banner"),
-                                shape = RoundedCornerShape(12.dp),
-                                color = semantic.flaggedContainer,
-                                border = BorderStroke(1.dp, semantic.flaggedContent.copy(alpha = 0.6f))
-                            ) {
-                                Column(
-                                    modifier = Modifier.padding(12.dp),
-                                    verticalArrangement = Arrangement.spacedBy(6.dp)
-                                ) {
-                                    Text(
-                                        text = if (checkpoint.isPausedMidCycle) {
-                                            "Paused at $resumeSubjectName ($resumeYear)"
-                                        } else {
-                                            "Next Cycle Ready: $resumeSubjectName ($resumeYear → $minYr)"
-                                        },
-                                        style = MaterialTheme.typography.labelLarge,
-                                        fontWeight = FontWeight.Bold,
-                                        color = semantic.flaggedContent
-                                    )
-                                    Text(
-                                        text = if (checkpoint.isPausedMidCycle) {
-                                            "Paste another ALOC key below and tap Resume Sync to continue right where you stopped."
-                                        } else {
-                                            "Newest years are already cached. Tap Continue Older Window to fetch remaining years in the 10-year range."
-                                        },
-                                        style = MaterialTheme.typography.bodySmall,
-                                        color = MaterialTheme.colorScheme.onSurface
-                                    )
-                                    TextButton(
-                                        onClick = onResetAlocCheckpoint,
-                                        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp),
-                                        modifier = Modifier.testTag("reset_aloc_checkpoint_button")
-                                    ) {
-                                        Text("Restart From $currentYr")
-                                    }
-                                }
-                            }
-                        }
-
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.SpaceBetween,
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Text(
-                                text = "Enter AccessToken",
-                                style = MaterialTheme.typography.labelSmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                            TextButton(
-                                onClick = { showAlocHelpDialog = true },
-                                contentPadding = PaddingValues(horizontal = 4.dp, vertical = 0.dp),
-                                modifier = Modifier.testTag("aloc_help_button")
-                            ) {
-                                Icon(
-                                    imageVector = Icons.AutoMirrored.Filled.HelpOutline,
-                                    contentDescription = "How to get ALOC key",
-                                    modifier = Modifier.size(15.dp)
-                                )
-                                Spacer(modifier = Modifier.width(4.dp))
-                                Text("How to get key?", style = MaterialTheme.typography.labelSmall)
-                            }
-                        }
-
-                        OutlinedTextField(
-                            value = tokenInput,
-                            onValueChange = {
-                                tokenInput = it
-                                tokenSavedNotice = false
-                            },
-                            label = { Text("ALOC AccessToken") },
-                            placeholder = { Text("Paste AccessToken from aloc.com.ng") },
-                            singleLine = true,
-                            visualTransformation = if (showTokenPlain) {
-                                VisualTransformation.None
-                            } else {
-                                PasswordVisualTransformation()
-                            },
-                            trailingIcon = {
-                                TextButton(
-                                    onClick = { showTokenPlain = !showTokenPlain }
-                                ) {
-                                    Text(if (showTokenPlain) "Hide" else "Show")
-                                }
-                            },
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .testTag("aloc_token_input"),
-                            shape = RoundedCornerShape(12.dp)
-                        )
-
-                        if (showAlocHelpDialog) {
-                            AlertDialog(
-                                onDismissRequest = { showAlocHelpDialog = false },
-                                icon = {
-                                    Icon(
-                                        imageVector = Icons.AutoMirrored.Filled.HelpOutline,
-                                        contentDescription = null,
-                                        tint = MaterialTheme.colorScheme.primary
-                                    )
-                                },
-                                title = {
-                                    Text(
-                                        text = "How to Get a Free ALOC Key",
-                                        style = MaterialTheme.typography.titleMedium
-                                    )
-                                },
-                                text = {
-                                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                                        Text(
-                                            text = "ALOC (aloc.com.ng) provides official Nigerian UTME past questions for candidates.",
-                                            style = MaterialTheme.typography.bodySmall,
-                                            color = MaterialTheme.colorScheme.onSurface
-                                        )
-                                        Text(
-                                            text = "1. Visit aloc.com.ng in your browser.",
-                                            style = MaterialTheme.typography.bodySmall,
-                                            fontWeight = FontWeight.Bold
-                                        )
-                                        Text(
-                                            text = "2. Register a free account or request a developer AccessToken.",
-                                            style = MaterialTheme.typography.bodySmall,
-                                            fontWeight = FontWeight.Bold
-                                        )
-                                        Text(
-                                            text = "3. Copy your unique AccessToken string from your ALOC dashboard.",
-                                            style = MaterialTheme.typography.bodySmall,
-                                            fontWeight = FontWeight.Bold
-                                        )
-                                        Text(
-                                            text = "4. Return to NaijaPrep, paste your key into the text field, and tap Save Key.",
-                                            style = MaterialTheme.typography.bodySmall,
-                                            fontWeight = FontWeight.Bold
-                                        )
-                                        Text(
-                                            text = "Tip: If a key hits its daily limit (HTTP 429), you can swap in another key anytime and tap Resume Sync to keep downloading right where you stopped!",
-                                            style = MaterialTheme.typography.bodySmall,
-                                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                                        )
-                                    }
-                                },
-                                confirmButton = {
-                                    Button(
-                                        onClick = { showAlocHelpDialog = false },
-                                        shape = RoundedCornerShape(10.dp)
-                                    ) {
-                                        Text("Got it")
-                                    }
-                                }
-                            )
-                        }
-
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.spacedBy(10.dp)
-                        ) {
-                            OutlinedButton(
-                                onClick = {
-                                    onSaveAlocToken(tokenInput)
-                                    tokenSavedNotice = true
-                                },
-                                modifier = Modifier
-                                    .weight(1f)
-                                    .height(48.dp)
-                                    .testTag("save_aloc_token_button"),
-                                shape = RoundedCornerShape(12.dp)
-                            ) {
-                                Text("Save Key")
-                            }
-
-                            Button(
-                                onClick = {
-                                    tokenSavedNotice = false
-                                    onDownloadOfflinePack(tokenInput)
-                                },
-                                enabled = alocDownloadState !is AlocDownloadState.Downloading,
-                                modifier = Modifier
-                                    .weight(1.5f)
-                                    .height(48.dp)
-                                    .testTag("download_aloc_button"),
-                                shape = RoundedCornerShape(12.dp)
-                            ) {
-                                if (alocDownloadState is AlocDownloadState.Downloading) {
-                                    CircularProgressIndicator(
-                                        modifier = Modifier.size(18.dp),
-                                        strokeWidth = 2.dp,
-                                        color = MaterialTheme.colorScheme.onPrimary
-                                    )
-                                    Spacer(modifier = Modifier.width(8.dp))
-                                    Text("Syncing...")
-                                } else {
-                                    Icon(
-                                        imageVector = Icons.Default.CloudDownload,
-                                        contentDescription = "Download offline pack",
-                                        modifier = Modifier.size(18.dp)
-                                    )
-                                    Spacer(modifier = Modifier.width(6.dp))
-                                    Text(
-                                        when {
-                                            checkpointMatchesWindow && checkpoint.isPausedMidCycle -> "Resume Sync"
-                                            checkpointMatchesWindow -> "Continue Window"
-                                            else -> "Download 10-Year Offline Pack"
-                                        }
-                                    )
-                                }
-                            }
-                        }
-
-                        Spacer(modifier = Modifier.height(8.dp))
-                        OutlinedButton(
-                            onClick = {
-                                tokenSavedNotice = false
-                                onDownloadAllSubjects(tokenInput)
-                            },
-                            enabled = alocDownloadState !is AlocDownloadState.Downloading,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(48.dp)
-                                .testTag("download_all_subjects_button"),
-                            shape = RoundedCornerShape(12.dp)
-                        ) {
-                            Icon(imageVector = Icons.Default.CloudDownload, contentDescription = null, modifier = Modifier.size(18.dp))
-                            Spacer(modifier = Modifier.width(8.dp))
-                            Text("Download All 5 Subjects (10 Years)")
-                        }
-
-                        if (tokenSavedNotice) {
-                            Surface(
-                                shape = RoundedCornerShape(10.dp),
-                                color = semantic.answeredContainer,
-                                border = BorderStroke(1.dp, semantic.answeredContent)
-                            ) {
-                                Text(
-                                    text = if (checkpointMatchesWindow) {
-                                        "New ALOC key saved. Your sync checkpoint was preserved — tap Resume Sync to continue."
-                                    } else {
-                                        "ALOC key saved on-device."
-                                    },
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurface,
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .padding(10.dp)
-                                )
-                            }
-                        }
-
-                        Spacer(modifier = Modifier.height(8.dp))
-                        OutlinedButton(
-                            onClick = {
-                                tokenSavedNotice = false
-                                onDownloadAllSubjects(tokenInput)
-                            },
-                            enabled = alocDownloadState !is AlocDownloadState.Downloading,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(48.dp)
-                                .testTag("download_all_subjects_button"),
-                            shape = RoundedCornerShape(12.dp)
-                        ) {
-                            Icon(imageVector = Icons.Default.CloudDownload, contentDescription = null, modifier = Modifier.size(18.dp))
-                            Spacer(modifier = Modifier.width(8.dp))
-                            Text("Download All 5 Subjects (10 Years)")
-                        }
-
-                        val resumeSubjectSlug = hubState.selectedSubjects.getOrElse(checkpoint.subjectIndex) {
-                            hubState.selectedSubjects.firstOrNull().orEmpty()
-                        }
-                        val resumeYear = rollingYears.getOrNull(checkpoint.yearIndex) ?: currentYr
-                        val resumeSubjectName = JambSubject.fromSlug(resumeSubjectSlug).displayName
-                        val resumeLocationLabel = checkpoint.resumedFromLabel.ifBlank {
-                            "$resumeSubjectName ($resumeYear)"
-                        }
-                        val totalExpectedAcrossWindow = (hubState.selectedSubjects.size * rollingYears.size).coerceAtLeast(1)
-                        val checkpointFetched = if (checkpoint.totalExpectedCount > 0) {
-                            checkpoint.successfullyFetchedCount
-                        } else if (checkpointMatchesWindow) {
-                            val roundEnd = (checkpoint.roundStartYearIndex + AlocSyllabusPolicy.DEFAULT_CALLS_PER_SUBJECT)
-                                .coerceAtMost(rollingYears.size)
-                            val roundLen = (roundEnd - checkpoint.roundStartYearIndex).coerceAtLeast(0)
-                            (checkpoint.roundStartYearIndex * hubState.selectedSubjects.size) +
-                                (checkpoint.subjectIndex * roundLen) +
-                                (checkpoint.yearIndex - checkpoint.roundStartYearIndex).coerceAtLeast(0)
-                        } else {
-                            0
-                        }
-                        val hasLiveKeySwap = checkpointMatchesWindow && (
-                            checkpoint.keySwapped ||
-                                (tokenInput.trim().isNotEmpty() &&
-                                    checkpoint.pausedTokenFingerprint.isNotEmpty() &&
-                                    AlocSyncCheckpoint.tokenFingerprint(tokenInput) != checkpoint.pausedTokenFingerprint)
-                            )
-
-                        val totalAlocInRoom = hubState.subjectCounts.values.sumOf { it.alocCount }
-
-                        when (alocDownloadState) {
-                            AlocDownloadState.Idle -> {
-                                if (checkpointMatchesWindow || checkpoint.successfullyFetchedCount > 0) {
-                                    AlocSyncProgressIndicator(
-                                        successfullyFetched = checkpointFetched,
-                                        totalExpected = checkpoint.totalExpectedCount.takeIf { it > 0 } ?: totalExpectedAcrossWindow,
-                                        isKeySwapResumed = hasLiveKeySwap,
-                                        resumingFromStatus = resumeLocationLabel,
-                                        activeStatusText = if (checkpoint.isPausedMidCycle) {
-                                            "Paused at $resumeLocationLabel • Swap ALOC key or tap Resume Sync"
-                                        } else {
-                                            "Ready to continue from $resumeLocationLabel"
-                                        },
-                                        isPaused = checkpoint.isPausedMidCycle,
-                                        savedQuestionsInRoom = totalAlocInRoom
-                                    )
-                                }
-                            }
-                            is AlocDownloadState.Downloading -> {
-                                val yearSuffix = if (alocDownloadState.currentYearLabel.isNotBlank()) {
-                                    " (${alocDownloadState.currentYearLabel})"
-                                } else ""
-                                AlocSyncProgressIndicator(
-                                    successfullyFetched = alocDownloadState.successfullyFetched,
-                                    totalExpected = alocDownloadState.totalExpected,
-                                    isKeySwapResumed = alocDownloadState.isKeySwapResumed || hasLiveKeySwap,
-                                    resumingFromStatus = alocDownloadState.resumedFromLabel.ifBlank { resumeLocationLabel },
-                                    activeStatusText = "Fetching ${alocDownloadState.currentSubject}$yearSuffix • Call ${alocDownloadState.step}/${alocDownloadState.totalSteps}...",
-                                    isPaused = false,
-                                    savedQuestionsInRoom = totalAlocInRoom,
-                                    recentlySavedQuestions = alocDownloadState.savedQuestionsInSession
-                                )
-                            }
-                            is AlocDownloadState.Success -> {
-                                val report = alocDownloadState.report
-                                val wasPaused = report.pausedCheckpoint != null
-                                AlocSyncProgressIndicator(
-                                    successfullyFetched = report.successfullyFetchedUnits,
-                                    totalExpected = report.totalExpectedUnits.coerceAtLeast(1),
-                                    isKeySwapResumed = report.isKeySwapResumed || hasLiveKeySwap,
-                                    resumingFromStatus = report.resumedFromLabel.ifBlank { resumeLocationLabel },
-                                    activeStatusText = when {
-                                        wasPaused -> "Sync paused at ${report.resumedFromLabel} • Paste a new key to continue"
-                                        report.completedFullWindowCycle -> "Full ${report.windowMinYear}–${report.windowMaxYear} syllabus window synced"
-                                        else -> "Batch complete — tap Continue Window for remaining years"
-                                    },
-                                    isPaused = wasPaused,
-                                    savedQuestionsInRoom = totalAlocInRoom,
-                                    recentlySavedQuestions = report.totalFetched
-                                )
-                                Surface(
-                                    shape = RoundedCornerShape(12.dp),
-                                    color = if (wasPaused) semantic.flaggedContainer else semantic.answeredContainer,
-                                    border = BorderStroke(
-                                        1.dp,
-                                        if (wasPaused) semantic.flaggedContent else semantic.answeredContent
-                                    )
-                                ) {
-                                    Column(
-                                        modifier = Modifier
-                                            .fillMaxWidth()
-                                            .padding(12.dp),
-                                        verticalArrangement = Arrangement.spacedBy(4.dp)
-                                    ) {
-                                        Text(
-                                            text = if (wasPaused) {
-                                                "Saved +${report.totalFetched} recent questions before pause (${report.callsMade} API calls)"
-                                            } else {
-                                                "Added +${report.totalFetched} recent questions (${report.windowMinYear}–${report.windowMaxYear}) • ${report.callsMade} API calls"
-                                            },
-                                            style = MaterialTheme.typography.titleSmall,
-                                            color = if (wasPaused) semantic.flaggedContent else semantic.answeredContent,
-                                            fontWeight = FontWeight.Bold
-                                        )
-                                        if (report.filteredOutCount > 0 || report.cleanedLegacyCount > 0) {
-                                            Text(
-                                                text = "Filtered ${report.filteredOutCount} outdated/legacy-novel downloads • Cleaned ${report.cleanedLegacyCount} older local items",
-                                                style = MaterialTheme.typography.bodySmall,
-                                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                                            )
-                                        }
-                                        report.perSubjectCounts.forEach { (slug, count) ->
-                                            Text(
-                                                text = "• ${JambSubject.fromSlug(slug).displayName}: +$count recent added",
-                                                style = MaterialTheme.typography.bodySmall,
-                                                color = MaterialTheme.colorScheme.onSurface
-                                            )
-                                        }
-                                        if (report.failedSubjects.isNotEmpty()) {
-                                            report.failedSubjects.forEach { (slug, err) ->
-                                                Text(
-                                                    text = "• Paused on ${JambSubject.fromSlug(slug).displayName}: $err",
-                                                    style = MaterialTheme.typography.bodySmall,
-                                                    color = MaterialTheme.colorScheme.error
-                                                )
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                            is AlocDownloadState.Error -> {
-                                Surface(
-                                    shape = RoundedCornerShape(12.dp),
-                                    color = MaterialTheme.colorScheme.errorContainer
-                                ) {
-                                    Text(
-                                        text = alocDownloadState.message,
-                                        style = MaterialTheme.typography.bodySmall,
-                                        color = MaterialTheme.colorScheme.onErrorContainer,
-                                        modifier = Modifier
-                                            .fillMaxWidth()
-                                            .padding(12.dp)
-                                    )
-                                }
-                            }
-                        }
-
-                        Spacer(modifier = Modifier.height(8.dp))
-                        OutlinedButton(
-                            onClick = {
-                                tokenSavedNotice = false
-                                onDownloadAllSubjects(tokenInput)
-                            },
-                            enabled = alocDownloadState !is AlocDownloadState.Downloading,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(48.dp)
-                                .testTag("download_all_subjects_button"),
-                            shape = RoundedCornerShape(12.dp)
-                        ) {
-                            Icon(imageVector = Icons.Default.CloudDownload, contentDescription = null, modifier = Modifier.size(18.dp))
-                            Spacer(modifier = Modifier.width(8.dp))
-                            Text("Download All 5 Subjects (10 Years)")
-                        }
-
-                        val resolvedSubjectStates = resolveSubjectSyncStates(
-                            selectedSubjects = hubState.selectedSubjects,
-                            checkpoint = checkpoint,
-                            subjectCounts = hubState.subjectCounts,
-                            downloadState = alocDownloadState,
-                            referenceYear = currentYr
-                        )
-                        SubjectSyncProgressGrid(
-                            subjectStates = resolvedSubjectStates,
-                            subjectCounts = hubState.subjectCounts
-                        )
-                    }
-                }
-            }
 
             // Cached Question Inventory Card
             item {

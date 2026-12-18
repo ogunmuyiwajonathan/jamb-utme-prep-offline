@@ -1,4 +1,5 @@
 import com.google.gms.googleservices.GoogleServicesPlugin.MissingGoogleServicesStrategy
+import java.util.Properties
 
 plugins {
   alias(libs.plugins.android.application)
@@ -28,6 +29,21 @@ android {
         "ALOC_ACCESS_TOKEN",
         "\"${(project.findProperty("ALOC_ACCESS_TOKEN") as String?) ?: ""}\""
     )
+
+    // Built-in AI keys are read only from the git-ignored local.properties.
+    // Missing keys default to "" so CI and other machines still build cleanly.
+    val localProperties = Properties().apply {
+      val file = rootProject.file("local.properties")
+      if (file.exists()) file.inputStream().use { load(it) }
+    }
+    fun escapeJavaString(value: String) = value
+      .replace("\\", "\\\\")
+      .replace("\"", "\\\"")
+      .replace("$", "\\$")
+    val geminiKey = escapeJavaString(localProperties.getProperty("GEMINI_API_KEY", "").trim())
+    val openRouterKey = escapeJavaString(localProperties.getProperty("OPENROUTER_API_KEY", "").trim())
+    buildConfigField("String", "BUILTIN_GEMINI_API_KEY", "\"$geminiKey\"")
+    buildConfigField("String", "BUILTIN_OPENROUTER_API_KEY", "\"$openRouterKey\"")
   }
 
   // Signing is intentionally not configured here. Use Android Studio's
@@ -52,6 +68,9 @@ android {
   buildFeatures {
     compose = true
     buildConfig = true
+  }
+  androidResources {
+    noCompress += "pdf"
   }
   testOptions { unitTests { isIncludeAndroidResources = true } }
   dependenciesInfo {

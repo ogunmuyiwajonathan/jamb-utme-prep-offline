@@ -80,9 +80,9 @@ class ExampleRobolectricTest {
 
     @Test
     fun `ai provider config applies smart defaults and normalizes custom base url`() {
-        assertEquals("gemini-2.5-flash", AiProvider.GEMINI.defaultModel)
+        assertEquals("gemini-3.5-flash-lite", AiProvider.GEMINI_1.defaultModel)
         assertEquals("llama-3.3-70b-versatile", AiProvider.GROQ.defaultModel)
-        assertEquals("google/gemini-2.5-flash", AiProvider.OPENROUTER.defaultModel)
+        assertEquals("google/gemma-4-31b-it:free", AiProvider.OPENROUTER.defaultModel)
 
         val customConfig = AiProviderConfig(
             provider = AiProvider.CUSTOM_OPENAI,
@@ -142,6 +142,9 @@ class ExampleRobolectricTest {
                 mistakeDao = db.mistakeDao(),
                 activeExamDao = db.activeExamDao(),
                 examHistoryDao = db.examHistoryDao(),
+                bookmarkDao = db.bookmarkDao(),
+                aiCacheDao = db.aiCacheDao(),
+                topicLessonDao = db.topicLessonDao(),
                 prefsRepo = prefs,
                 alocApiClient = AlocApiClient(),
                 aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
@@ -249,11 +252,11 @@ class ExampleRobolectricTest {
 
     @Test
     fun `rolling 10 year aloc window shifts dynamically and filters outdated english novels`() {
-        assertEquals(2016, AlocSyllabusPolicy.minAllowedYear(2026))
-        assertEquals(2017, AlocSyllabusPolicy.minAllowedYear(2027))
+        assertEquals(2015, AlocSyllabusPolicy.minAllowedYear(2024))
+        assertEquals(2015, AlocSyllabusPolicy.minAllowedYear(2026))
 
-        val years2026 = AlocSyllabusPolicy.rollingYearsDescending(2026)
-        assertEquals((2026 downTo 2016).toList(), years2026)
+        val years2024 = AlocSyllabusPolicy.rollingYearsDescending(2024)
+        assertEquals((2024 downTo 2015).toList(), years2024)
 
         val sampleJson = """
             {
@@ -323,6 +326,9 @@ class ExampleRobolectricTest {
                 mistakeDao = db.mistakeDao(),
                 activeExamDao = db.activeExamDao(),
                 examHistoryDao = db.examHistoryDao(),
+                bookmarkDao = db.bookmarkDao(),
+                aiCacheDao = db.aiCacheDao(),
+                topicLessonDao = db.topicLessonDao(),
                 prefsRepo = prefs,
                 alocApiClient = AlocApiClient(),
                 aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
@@ -421,7 +427,8 @@ class ExampleRobolectricTest {
                     accessToken: String,
                     subjectSlug: String,
                     year: Int?,
-                    minYear: Int
+                    minYear: Int,
+                    targetCount: Int
                 ): Result<AlocYearBatch> {
                     callLog.add(Triple(accessToken, subjectSlug, year))
                     if (accessToken == "key_1" && subjectSlug == "physics" && year == 2024) {
@@ -458,6 +465,9 @@ class ExampleRobolectricTest {
                 mistakeDao = db.mistakeDao(),
                 activeExamDao = db.activeExamDao(),
                 examHistoryDao = db.examHistoryDao(),
+                bookmarkDao = db.bookmarkDao(),
+                aiCacheDao = db.aiCacheDao(),
+                topicLessonDao = db.topicLessonDao(),
                 prefsRepo = prefs,
                 alocApiClient = fakeAlocClient,
                 aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
@@ -544,7 +554,7 @@ class ExampleRobolectricTest {
     fun `four subject sync grid resolves idle paused queued and synced states per subject`() {
         val subjects = listOf("english", "physics", "chemistry", "mathematics")
         val pausedCheckpoint = AlocSyncCheckpoint(
-            windowMinYear = 2016,
+            windowMinYear = 2015,
             roundStartYearIndex = 0,
             subjectIndex = 1,
             yearIndex = 2,
@@ -683,6 +693,9 @@ class ExampleRobolectricTest {
                 mistakeDao = db.mistakeDao(),
                 activeExamDao = db.activeExamDao(),
                 examHistoryDao = db.examHistoryDao(),
+                bookmarkDao = db.bookmarkDao(),
+                aiCacheDao = db.aiCacheDao(),
+                topicLessonDao = db.topicLessonDao(),
                 prefsRepo = prefs,
                 alocApiClient = AlocApiClient(),
                 aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())

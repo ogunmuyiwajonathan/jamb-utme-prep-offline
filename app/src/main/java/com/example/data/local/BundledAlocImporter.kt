@@ -81,7 +81,8 @@ class BundledAlocImporter(
                         q.copy(
                             topic = JambTopicTaxonomy.classify(
                                 q.subject,
-                                "${q.questionHtml} ${q.baseExplanation}"
+                                "${q.questionHtml} ${q.baseExplanation}",
+                                q.section
                             )
                         )
                     } else {

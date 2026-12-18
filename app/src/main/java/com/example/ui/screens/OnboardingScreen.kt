@@ -113,21 +113,6 @@ fun OnboardingScreen(
                         steps = 23,
                         modifier = Modifier.fillMaxWidth()
                     )
-
-                    val goals = listOf(
-                        220 to "Safe Merit",
-                        260 to "Competitive",
-                        300 to "Elite / Medicine & Engineering",
-                        330 to "Top National Scorer"
-                    )
-                    goals.forEach { (score, label) ->
-                        OutlinedButton(
-                            onClick = { target = score },
-                            modifier = Modifier.fillMaxWidth()
-                        ) {
-                            Text("$score • $label")
-                        }
-                    }
                 }
             }
 

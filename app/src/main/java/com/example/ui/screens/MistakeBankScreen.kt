@@ -32,9 +32,21 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.ui.layout.ContentScale
+import coil.compose.AsyncImage
+import coil.compose.AsyncImagePainter
+import com.example.ui.components.MissingDiagramFallbackCard
+import com.example.ui.components.isVisualQuestion
+import com.example.ui.components.resolveImageUrl
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -260,6 +272,32 @@ private fun MistakeCard(
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.onSurface
             )
+
+            var imageError by remember(q.id) { mutableStateOf(false) }
+            val resolvedUrl = resolveImageUrl(q.imageUrl)
+            val hasVisualKeywords = isVisualQuestion(q.questionHtml, q.section)
+
+            if (!resolvedUrl.isNullOrBlank() && !imageError) {
+                AsyncImage(
+                    model = resolvedUrl,
+                    contentDescription = "Question diagram",
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(160.dp),
+                    contentScale = ContentScale.Fit,
+                    onState = { state ->
+                        if (state is AsyncImagePainter.State.Error) {
+                            imageError = true
+                        }
+                    }
+                )
+            } else if ((q.imageUrl.isNullOrBlank() || imageError) && hasVisualKeywords) {
+                MissingDiagramFallbackCard(
+                    onAskAi = {
+                        onExplain(q)
+                    }
+                )
+            }
 
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Surface(

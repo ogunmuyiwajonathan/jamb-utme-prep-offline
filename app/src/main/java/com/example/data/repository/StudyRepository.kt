@@ -24,6 +24,7 @@ import com.example.data.local.TopicLessonDao
 import com.example.data.local.CachedTopicLessonEntity
 import com.example.data.local.UserPreferencesRepository
 import com.example.data.local.YearCountTuple
+import com.example.data.model.AiProvider
 import com.example.data.model.AiProviderConfig
 import com.example.data.model.AlocSyncCheckpoint
 import com.example.data.model.ExamMode
@@ -36,13 +37,16 @@ import com.example.data.model.ThemeMode
 import com.example.data.remote.AlocApiClient
 import com.example.data.remote.AlocFetchException
 import com.example.data.remote.AlocSyllabusPolicy
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
+import java.util.concurrent.ConcurrentHashMap
 
 data class LoadedExamSession(
     val entity: ActiveExamEntity,
@@ -111,6 +115,7 @@ class StudyRepository(
     val reminderSettings: Flow<Triple<Boolean, Int, Int>> = prefsRepo.reminderSettings
     val planProgress: Flow<Set<Int>> = prefsRepo.planProgress
     val aiProviderConfig: Flow<AiProviderConfig> = prefsRepo.aiProviderConfig
+    val useCustomAiKeys: Flow<Boolean> = prefsRepo.useCustomAiKeys
     val pomodoroFocusEnabled: Flow<Boolean> = prefsRepo.pomodoroFocusEnabled
     val themeMode: Flow<ThemeMode> = prefsRepo.themeMode
     val alocSyncCheckpoint: Flow<AlocSyncCheckpoint> = prefsRepo.alocSyncCheckpoint
@@ -135,13 +140,30 @@ class StudyRepository(
     val bookmarkCount: Flow<Int> = bookmarkDao.observeBookmarkCount()
     val sprintInfo: Flow<UserPreferencesRepository.SprintInfo> = prefsRepo.sprintInfo
 
-    suspend fun ensureStarterQuestionsSeeded() {
+    companion object {
+        /** Parsed offline question lists, reused when switching subjects/topics. */
+        private val parsedOfflineCache = ConcurrentHashMap<String, List<QuestionEntity>>()
+
+        suspend fun cachedQuestions(
+            key: String,
+            loader: suspend () -> List<QuestionEntity>
+        ): List<QuestionEntity> = withContext(Dispatchers.IO) {
+            parsedOfflineCache.getOrPut(key) { loader() }
+        }
+
+        fun clearParsedOfflineCache() {
+            parsedOfflineCache.clear()
+        }
+    }
+
+    suspend fun ensureStarterQuestionsSeeded() = withContext(Dispatchers.IO) {
         if (questionDao.countTotal() == 0) {
             questionDao.upsertAll(StarterQuestionSeeder.buildStarterQuestions())
         }
-        // One-time, idempotent import of the dev-time 10-year ALOC pack.
+        // Asset reads + JSON parsing happen off the main thread, exactly once per pack version.
         bundledImporter?.importIfNeeded()
         cleanupOutdatedAlocQuestions()
+        clearParsedOfflineCache()
     }
 
     suspend fun cleanupOutdatedAlocQuestions(
@@ -183,9 +205,46 @@ class StudyRepository(
 
     suspend fun saveThemeMode(mode: ThemeMode) = prefsRepo.saveThemeMode(mode)
 
+    suspend fun saveUseCustomAiKeys(enabled: Boolean) = prefsRepo.saveUseCustomAiKeys(enabled)
+
     suspend fun testAiProviderConnection(config: AiProviderConfig): Result<String> {
-        prefsRepo.saveAiProviderConfig(config)
         return aiTutorRepository.testConnection(config)
+    }
+
+    /** Lightweight connectivity check for the keys compiled into this APK. */
+    suspend fun testBuiltInAiKeys(): Result<String> = withContext(Dispatchers.IO) {
+        val geminiKey = com.example.BuildConfig.BUILTIN_GEMINI_API_KEY.trim()
+        val openRouterKey = com.example.BuildConfig.BUILTIN_OPENROUTER_API_KEY.trim()
+        if (geminiKey.isEmpty() && openRouterKey.isEmpty()) {
+            return@withContext Result.failure(
+                IllegalStateException("No built-in AI keys were compiled into this APK.")
+            )
+        }
+        val parts = mutableListOf<String>()
+        var failures = 0
+        if (geminiKey.isNotEmpty()) {
+            val config = AiProviderConfig(
+                provider = AiProvider.GEMINI_1,
+                apiKey = geminiKey,
+                modelName = "gemini-3.5-flash-lite"
+            )
+            val result = runCatching { aiTutorRepository.testConnection(config).getOrThrow() }
+            parts += if (result.isSuccess) "Gemini Text: Connected ✓" else "Gemini Text: Failed"
+            if (result.isFailure) failures++
+        }
+        if (openRouterKey.isNotEmpty()) {
+            val config = AiProviderConfig(
+                provider = AiProvider.OPENROUTER,
+                apiKey = openRouterKey,
+                openrouterApiKey = openRouterKey,
+                openrouterVisionModel = "google/gemma-4-31b-it:free"
+            )
+            val result = runCatching { aiTutorRepository.testConnection(config).getOrThrow() }
+            parts += if (result.isSuccess) "OpenRouter Vision: Connected ✓" else "OpenRouter Vision: Failed"
+            if (result.isFailure) failures++
+        }
+        val message = parts.joinToString(" | ")
+        if (failures == parts.size) Result.failure(IllegalStateException(message)) else Result.success(message)
     }
 
     suspend fun downloadAlocOfflinePack(
@@ -1029,7 +1088,9 @@ class StudyRepository(
     suspend fun completeDailySprint(): Int = prefsRepo.recordSprintCompleted()
 
     suspend fun getTopicQuestions(subjectSlug: String, topic: String): List<QuestionEntity> =
-        questionDao.getPastQuestionsForTopic(subjectSlug, topic)
+        cachedQuestions("topic|$subjectSlug|$topic") {
+            questionDao.getPastQuestionsForTopic(subjectSlug, topic)
+        }
 
     suspend fun getCachedTopicLesson(subjectSlug: String, topic: String): CachedTopicLessonEntity? =
         topicLessonDao.get("$subjectSlug|$topic")

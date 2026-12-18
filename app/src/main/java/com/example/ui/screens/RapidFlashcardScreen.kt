@@ -57,6 +57,12 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.ui.layout.ContentScale
+import coil.compose.AsyncImage
+import coil.compose.AsyncImagePainter
+import com.example.ui.components.MissingDiagramFallbackCard
+import com.example.ui.components.isVisualQuestion
+import com.example.ui.components.resolveImageUrl
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -700,6 +706,30 @@ private fun FlashcardQuestionFace(
             style = MaterialTheme.typography.titleMedium,
             color = MaterialTheme.colorScheme.onSurface
         )
+
+        var imageError by remember(question.id) { mutableStateOf(false) }
+        val resolvedUrl = resolveImageUrl(question.imageUrl)
+        val hasVisualKeywords = isVisualQuestion(question.questionHtml, question.section)
+
+        if (!resolvedUrl.isNullOrBlank() && !imageError) {
+            AsyncImage(
+                model = resolvedUrl,
+                contentDescription = "Question diagram",
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(160.dp),
+                contentScale = ContentScale.Fit,
+                onState = { state ->
+                    if (state is AsyncImagePainter.State.Error) {
+                        imageError = true
+                    }
+                }
+            )
+        } else if ((question.imageUrl.isNullOrBlank() || imageError) && hasVisualKeywords) {
+            MissingDiagramFallbackCard(
+                onAskAi = {}
+            )
+        }
 
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             listOf(

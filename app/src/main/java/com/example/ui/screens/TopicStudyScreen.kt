@@ -1,6 +1,8 @@
 package com.example.ui.screens
 
 import androidx.compose.foundation.BorderStroke
+import coil.compose.AsyncImage
+import coil.compose.AsyncImagePainter
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -28,10 +30,12 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -39,7 +43,10 @@ import com.example.data.model.JambSubject
 import com.example.data.model.JambTopicTaxonomy
 import com.example.data.model.TopicStudyGuides
 import com.example.data.model.UiState
+import com.example.ui.components.MissingDiagramFallbackCard
 import com.example.ui.components.formatQuestionHtml
+import com.example.ui.components.isVisualQuestion
+import com.example.ui.components.resolveImageUrl
 import com.example.ui.viewmodel.TopicStudyViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -47,7 +54,8 @@ import com.example.ui.viewmodel.TopicStudyViewModel
 fun TopicStudyScreen(
     viewModel: TopicStudyViewModel,
     onStartPractice: (String, String) -> Unit,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    onAskAi: () -> Unit = {}
 ) {
     val subject by viewModel.subject.collectAsStateWithLifecycle()
     val topic by viewModel.topic.collectAsStateWithLifecycle()
@@ -191,6 +199,23 @@ fun TopicStudyScreen(
                                             modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp))
                                     }
                                     Text(formatQuestionHtml(q.questionHtml).text, style = MaterialTheme.typography.bodyMedium)
+
+                                    var imageError by remember(q.id) { mutableStateOf(false) }
+                                    val resolvedUrl = resolveImageUrl(q.imageUrl)
+                                    val hasVisual = isVisualQuestion(q.questionHtml, q.section)
+                                    if (!resolvedUrl.isNullOrBlank() && !imageError) {
+                                        AsyncImage(
+                                            model = resolvedUrl,
+                                            contentDescription = "Question diagram",
+                                            modifier = Modifier.fillMaxWidth().height(160.dp),
+                                            contentScale = ContentScale.Fit,
+                                            onState = { state ->
+                                                if (state is AsyncImagePainter.State.Error) imageError = true
+                                            }
+                                        )
+                                    } else if ((q.imageUrl.isNullOrBlank() || imageError) && hasVisual) {
+                                        MissingDiagramFallbackCard(onAskAi = onAskAi)
+                                    }
                                 }
                             }
                         }

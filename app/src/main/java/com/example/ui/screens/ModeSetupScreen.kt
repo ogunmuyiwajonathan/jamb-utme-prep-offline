@@ -170,12 +170,22 @@ fun ModeSetupScreen(
                                 Spacer(modifier = Modifier.height(4.dp))
                                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
                                     listOf(20, 40, 80, 160).forEach { cnt ->
-                                        OutlinedButton(
-                                            onClick = { questionCount = cnt },
-                                            modifier = Modifier.weight(1f),
-                                            contentPadding = PaddingValues(0.dp)
-                                        ) {
-                                            Text("$cnt", style = MaterialTheme.typography.labelSmall)
+                                        if (questionCount == cnt) {
+                                            Button(
+                                                onClick = { questionCount = cnt },
+                                                modifier = Modifier.weight(1f),
+                                                contentPadding = PaddingValues(0.dp)
+                                            ) {
+                                                Text("$cnt", style = MaterialTheme.typography.labelSmall)
+                                            }
+                                        } else {
+                                            OutlinedButton(
+                                                onClick = { questionCount = cnt },
+                                                modifier = Modifier.weight(1f),
+                                                contentPadding = PaddingValues(0.dp)
+                                            ) {
+                                                Text("$cnt", style = MaterialTheme.typography.labelSmall)
+                                            }
                                         }
                                     }
                                 }
@@ -186,12 +196,22 @@ fun ModeSetupScreen(
                                 Spacer(modifier = Modifier.height(4.dp))
                                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
                                     listOf(20, 45, 60, 120).forEach { mins ->
-                                        OutlinedButton(
-                                            onClick = { timeMinutes = mins },
-                                            modifier = Modifier.weight(1f),
-                                            contentPadding = PaddingValues(0.dp)
-                                        ) {
-                                            Text("$mins m", style = MaterialTheme.typography.labelSmall)
+                                        if (timeMinutes == mins) {
+                                            Button(
+                                                onClick = { timeMinutes = mins },
+                                                modifier = Modifier.weight(1f),
+                                                contentPadding = PaddingValues(0.dp)
+                                            ) {
+                                                Text("$mins m", style = MaterialTheme.typography.labelSmall)
+                                            }
+                                        } else {
+                                            OutlinedButton(
+                                                onClick = { timeMinutes = mins },
+                                                modifier = Modifier.weight(1f),
+                                                contentPadding = PaddingValues(0.dp)
+                                            ) {
+                                                Text("$mins m", style = MaterialTheme.typography.labelSmall)
+                                            }
                                         }
                                     }
                                 }

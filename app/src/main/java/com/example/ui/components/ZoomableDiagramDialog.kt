@@ -45,7 +45,7 @@ fun ZoomableDiagramDialog(
                 .background(MaterialTheme.colorScheme.background)
         ) {
             AsyncImage(
-                model = imageUrl,
+                model = resolveImageUrl(imageUrl),
                 contentDescription = "Question diagram (zoomable)",
                 contentScale = ContentScale.Fit,
                 modifier = Modifier

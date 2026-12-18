@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
@@ -23,6 +24,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.ui.viewmodel.RevisionFlashcardViewModel
@@ -57,7 +59,13 @@ fun RevisionFlashcardScreen(
                         modifier = Modifier.weight(1f),
                         contentPadding = androidx.compose.foundation.layout.PaddingValues(2.dp)
                     ) {
-                        Text(name, style = MaterialTheme.typography.labelSmall)
+                        Text(
+                            name,
+                            style = MaterialTheme.typography.labelSmall,
+                            maxLines = 1,
+                            softWrap = false,
+                            overflow = TextOverflow.Ellipsis
+                        )
                     }
                 }
             }
@@ -115,17 +123,35 @@ fun RevisionFlashcardScreen(
                 )
 
                 Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedButton(onClick = { viewModel.previous() }, modifier = Modifier.weight(1f)) {
-                        Text("Previous")
+                    OutlinedButton(
+                        onClick = { viewModel.review(false) },
+                        modifier = Modifier.weight(1f),
+                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp)
+                    ) {
+                        Text("Again", maxLines = 1, softWrap = false)
                     }
-                    OutlinedButton(onClick = { viewModel.review(false) }, modifier = Modifier.weight(1f)) {
-                        Text("Again")
+                    Button(
+                        onClick = { viewModel.review(true) },
+                        modifier = Modifier.weight(1f),
+                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp)
+                    ) {
+                        Text("Got It", maxLines = 1, softWrap = false)
                     }
-                    Button(onClick = { viewModel.review(true) }, modifier = Modifier.weight(1f)) {
-                        Text("Got It")
+                }
+                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    OutlinedButton(
+                        onClick = { viewModel.previous() },
+                        modifier = Modifier.weight(1f),
+                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp)
+                    ) {
+                        Text("Previous", maxLines = 1, softWrap = false)
                     }
-                    OutlinedButton(onClick = { viewModel.next() }, modifier = Modifier.weight(1f)) {
-                        Text("Next")
+                    OutlinedButton(
+                        onClick = { viewModel.next() },
+                        modifier = Modifier.weight(1f),
+                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp)
+                    ) {
+                        Text("Next", maxLines = 1, softWrap = false)
                     }
                 }
             }

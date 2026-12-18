@@ -21,6 +21,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.AutoAwesome
@@ -304,16 +305,20 @@ fun TopicDrillScreen(
                                         Text(
                                             text = topic,
                                             style = MaterialTheme.typography.bodyMedium,
-                                            color = if (count > 0) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurfaceVariant
+                                            color = if (count > 0) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurfaceVariant,
+                                            modifier = Modifier.weight(1f).padding(end = 12.dp)
                                         )
                                         Text(
                                             text = when {
                                                 masteredTopics.contains("${selectedSubject.slug}|$topic") -> "✓ Mastered • Practice"
-                                                count > 0 -> "$count questions • Practice"
+                                                count > 0 -> "$count ${if (count == 1) "question" else "questions"} • Practice"
                                                 else -> "Not downloaded"
                                             },
                                             style = MaterialTheme.typography.labelSmall,
-                                            color = if (count > 0) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurfaceVariant
+                                            color = if (count > 0) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurfaceVariant,
+                                            maxLines = 1,
+                                            softWrap = false,
+                                            overflow = TextOverflow.Ellipsis
                                         )
                                     }
                                 }

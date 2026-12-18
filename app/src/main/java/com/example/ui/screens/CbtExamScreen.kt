@@ -68,21 +68,27 @@ import androidx.compose.ui.input.key.type
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil.compose.AsyncImage
+import coil.compose.AsyncImagePainter
 import com.example.R
 import com.example.data.local.QuestionEntity
 import com.example.data.model.JambSubject
+import com.example.data.model.JambTopicTaxonomy
 import com.example.data.model.UiState
 import com.example.ui.components.AiNoticeBanner
 import com.example.ui.components.ExamTopBar
+import com.example.ui.components.MissingDiagramFallbackCard
 import com.example.ui.components.PopupCalculatorSheet
 import com.example.ui.components.PracticeSummaryDialog
 import com.example.ui.components.QuestionNavigationGrid
 import com.example.ui.components.formatQuestionHtml
+import com.example.ui.components.isVisualQuestion
+import com.example.ui.components.resolveImageUrl
 import com.example.ui.theme.JetBrainsMonoFontFamily
 import com.example.ui.theme.NaijaPrepThemeTokens
 import com.example.ui.viewmodel.ExamScreenState
@@ -695,7 +701,10 @@ private fun ExamMainContent(
                 }
             }
 
-            if (q.section.isNotBlank()) {
+            val sectionText = q.section.trim()
+            val isPassage = sectionText.isNotBlank() && (sectionText.length > 220 || sectionText.contains("\n\n"))
+
+            if (isPassage) {
                 Surface(
                     onClick = onOpenPassage,
                     shape = RoundedCornerShape(10.dp),
@@ -726,10 +735,27 @@ private fun ExamMainContent(
                 }
             }
 
-            if (q.topic.isNotBlank() && !q.topic.startsWith("Past Question")) {
+            val displayTopic = if (q.topic.isBlank() || q.topic == JambTopicTaxonomy.GENERAL_TOPIC || q.topic.startsWith("Past Question")) {
+                JambTopicTaxonomy.classify(q.subject, q.questionHtml, q.section)
+            } else {
+                q.topic
+            }
+
+            if (displayTopic.isNotBlank() && displayTopic != JambTopicTaxonomy.GENERAL_TOPIC) {
                 Text(
-                    text = "Topic: ${q.topic}",
+                    text = "Topic: $displayTopic",
                     style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+
+            // Short exam instruction (e.g. "choose the word(s) that best fill the gap"), displayed inline right above question prompt.
+            if (sectionText.isNotBlank() && !isPassage) {
+                Text(
+                    text = formatQuestionHtml(sectionText),
+                    style = MaterialTheme.typography.bodyMedium.copy(
+                        fontStyle = FontStyle.Italic
+                    ),
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
@@ -744,16 +770,34 @@ private fun ExamMainContent(
                 color = MaterialTheme.colorScheme.onSurface
             )
 
-            // Optional ALOC Diagram Image
-            if (!q.imageUrl.isNullOrBlank()) {
+            // Optional ALOC Diagram Image & Fallback
+            var imageError by remember(q.id) { mutableStateOf(false) }
+            val resolvedUrl = resolveImageUrl(q.imageUrl)
+            val hasVisualKeywords = isVisualQuestion(q.questionHtml, q.section)
+
+            if (!resolvedUrl.isNullOrBlank() && !imageError) {
                 AsyncImage(
-                    model = q.imageUrl,
+                    model = resolvedUrl,
                     contentDescription = "Question diagram (tap to zoom)",
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(180.dp)
-                        .clickable { onZoomImage(q.imageUrl.orEmpty()) },
-                    contentScale = ContentScale.Fit
+                        .clickable { onZoomImage(resolvedUrl) },
+                    contentScale = ContentScale.Fit,
+                    onState = { state ->
+                        if (state is AsyncImagePainter.State.Error) {
+                            imageError = true
+                        }
+                    }
+                )
+            } else if ((q.imageUrl.isNullOrBlank() || imageError) && hasVisualKeywords) {
+                MissingDiagramFallbackCard(
+                    onAskAi = {
+                        onExplainAi(
+                            q,
+                            "This JAMB question refers to a missing diagram. Please explain the underlying concept and step-by-step solution based on the options provided."
+                        )
+                    }
                 )
             }
 
@@ -956,9 +1000,10 @@ private fun ExamMainContent(
                 )
             }
 
-            // Built-in Explanation & AI Tutor Panel in Review Mode
-            if (state.isSubmitted) {
-                val aiState = state.aiTutorStates[q.id]
+            // Built-in Explanation & AI Tutor Panel.
+            // Also shown mid-exam once the student asks for an AI explanation.
+            val aiState = state.aiTutorStates[q.id]
+            if (state.isSubmitted || aiState != null) {
                 if (q.baseExplanation.isNotBlank() && aiState == null) {
                     Surface(
                         shape = RoundedCornerShape(12.dp),

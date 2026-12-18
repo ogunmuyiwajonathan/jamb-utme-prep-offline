@@ -35,6 +35,7 @@ import androidx.compose.material.icons.filled.Visibility
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -46,6 +47,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -58,6 +60,10 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.example.data.model.NovelChapter
+import com.example.data.repository.NovelChapterRepository
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
 
@@ -72,6 +78,22 @@ fun ReaderScreen(
     var selectedPdfUri by remember { mutableStateOf<Uri?>(null) }
     var selectedPdfName by remember { mutableStateOf<String?>(null) }
     var showAssetPdfReader by remember { mutableStateOf(false) }
+    var showCleanTextReader by remember { mutableStateOf(false) }
+    // The 18.7 MB novel PDF is intentionally not bundled to keep the APK slim;
+    // fall back to the user's imported PDF or the system file picker instead.
+    val bundledPdfAvailable = remember {
+        runCatching { context.assets.open("lekki_headmaster.pdf").close() }.isSuccess
+    }
+    var chapters by remember { mutableStateOf<List<NovelChapter>>(emptyList()) }
+    var chaptersLoading by remember { mutableStateOf(false) }
+
+    LaunchedEffect(showCleanTextReader) {
+        if (showCleanTextReader && chapters.isEmpty() && !chaptersLoading) {
+            chaptersLoading = true
+            chapters = NovelChapterRepository.load(context)
+            chaptersLoading = false
+        }
+    }
 
     val pdfLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.OpenDocument()
@@ -97,10 +119,26 @@ fun ReaderScreen(
         }
     }
 
+    fun openPdfReader() {
+        when {
+            selectedPdfUri != null -> showAssetPdfReader = true
+            bundledPdfAvailable -> showAssetPdfReader = true
+            else -> pdfLauncher.launch(arrayOf("application/pdf"))
+        }
+    }
+
+    if (showCleanTextReader) {
+        CleanTextReaderScreen(
+            chapters = chapters,
+            onBack = { showCleanTextReader = false }
+        )
+        return
+    }
     if (showAssetPdfReader) {
         AssetPdfViewerScreen(
-            assetFileName = "lekki_headmaster.pdf",
-            title = "The Lekki Headmaster (PDF Reader)",
+            assetFileName = if (selectedPdfUri == null && bundledPdfAvailable) "lekki_headmaster.pdf" else null,
+            pdfUri = selectedPdfUri,
+            title = selectedPdfName ?: "The Lekki Headmaster (PDF Reader)",
             onBack = { showAssetPdfReader = false }
         )
         return
@@ -178,32 +216,57 @@ fun ReaderScreen(
                                 }
                             }
 
-                            Row(
+                            Column(
                                 modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                                verticalArrangement = Arrangement.spacedBy(10.dp)
                             ) {
                                 Button(
-                                    onClick = { showAssetPdfReader = true },
+                                    onClick = { showCleanTextReader = true },
                                     modifier = Modifier
-                                        .weight(1f)
+                                        .fillMaxWidth()
                                         .height(48.dp)
-                                        .testTag("read_bundled_pdf_button"),
+                                        .testTag("read_clean_text_button"),
                                     shape = RoundedCornerShape(12.dp)
                                 ) {
-                                    Icon(imageVector = Icons.Default.Visibility, contentDescription = null, modifier = Modifier.size(18.dp))
-                                    Spacer(modifier = Modifier.width(6.dp))
-                                    Text("Read PDF")
+                                    Icon(
+                                        imageVector = Icons.AutoMirrored.Filled.MenuBook,
+                                        contentDescription = null,
+                                        modifier = Modifier.size(18.dp)
+                                    )
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text("Read Novel (Clean Text)", maxLines = 1, softWrap = false)
                                 }
 
                                 OutlinedButton(
                                     onClick = onOpenNovelNotes,
                                     modifier = Modifier
-                                        .weight(1.1f)
+                                        .fillMaxWidth()
                                         .height(48.dp)
                                         .testTag("open_novel_notes_button"),
                                     shape = RoundedCornerShape(12.dp)
                                 ) {
-                                    Text("Study Notes & Summary")
+                                    Text("Study Notes & Summary", maxLines = 1, softWrap = false)
+                                }
+
+                                OutlinedButton(
+                                    onClick = { openPdfReader() },
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(48.dp)
+                                        .testTag("read_bundled_pdf_button"),
+                                    shape = RoundedCornerShape(12.dp)
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Default.Visibility,
+                                        contentDescription = null,
+                                        modifier = Modifier.size(18.dp)
+                                    )
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text(
+                                        if (selectedPdfUri != null) "View Selected PDF" else "View Original PDF",
+                                        maxLines = 1,
+                                        softWrap = false
+                                    )
                                 }
                             }
                         }
@@ -296,19 +359,11 @@ fun ReaderScreen(
                                             modifier = Modifier.weight(1f)
                                         )
                                         Button(
-                                            onClick = {
-                                                val intent = Intent(Intent.ACTION_VIEW).apply {
-                                                    setDataAndType(selectedPdfUri, "application/pdf")
-                                                    flags = Intent.FLAG_GRANT_READ_URI_PERMISSION
-                                                }
-                                                try {
-                                                    context.startActivity(intent)
-                                                } catch (_: Exception) {}
-                                            },
+                                            onClick = { showAssetPdfReader = true },
                                             shape = RoundedCornerShape(10.dp),
                                             contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp)
                                         ) {
-                                            Text("View PDF")
+                                            Text("View PDF", maxLines = 1, softWrap = false)
                                         }
                                     }
                                 }
@@ -324,7 +379,8 @@ fun ReaderScreen(
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AssetPdfViewerScreen(
-    assetFileName: String,
+    assetFileName: String?,
+    pdfUri: Uri?,
     title: String,
     onBack: () -> Unit
 ) {
@@ -334,47 +390,55 @@ fun AssetPdfViewerScreen(
     var pdfBitmap by remember { mutableStateOf<Bitmap?>(null) }
     var pdfRenderer by remember { mutableStateOf<PdfRenderer?>(null) }
     var parcelFileDescriptor by remember { mutableStateOf<ParcelFileDescriptor?>(null) }
+    var loadError by remember { mutableStateOf<String?>(null) }
 
-    remember(assetFileName) {
-        try {
-            val file = File(context.cacheDir, assetFileName)
-            if (!file.exists()) {
-                context.assets.open(assetFileName).use { input ->
-                    FileOutputStream(file).use { output ->
-                        input.copyTo(output)
+    LaunchedEffect(assetFileName, pdfUri) {
+        withContext(Dispatchers.IO) {
+            try {
+                val file = File(context.cacheDir, "lekki_headmaster.pdf")
+                when {
+                    assetFileName != null -> {
+                        if (!file.exists()) {
+                            context.assets.open(assetFileName).use { input ->
+                                FileOutputStream(file).use { output -> input.copyTo(output) }
+                            }
+                        }
                     }
+                    pdfUri != null -> {
+                        context.contentResolver.openInputStream(pdfUri)?.use { input ->
+                            FileOutputStream(file).use { output -> input.copyTo(output) }
+                        } ?: error("Could not open the selected PDF.")
+                    }
+                    else -> error("No PDF available. Import a PDF from your device first.")
                 }
+                val pfd = ParcelFileDescriptor.open(file, ParcelFileDescriptor.MODE_READ_ONLY)
+                val renderer = PdfRenderer(pfd)
+                parcelFileDescriptor = pfd
+                pdfRenderer = renderer
+                pageCount = renderer.pageCount.coerceAtLeast(1)
+                loadError = null
+            } catch (e: Exception) {
+                loadError = "Could not open this PDF. ${e.message ?: "Try choosing the file again."}"
             }
-            val pfd = ParcelFileDescriptor.open(file, ParcelFileDescriptor.MODE_READ_ONLY)
-            parcelFileDescriptor = pfd
-            val renderer = PdfRenderer(pfd)
-            pdfRenderer = renderer
-            pageCount = renderer.pageCount.coerceAtLeast(1)
-        } catch (e: Exception) {
-            e.printStackTrace()
-        }
-        true
-    }
-
-    fun renderPage(idx: Int) {
-        val renderer = pdfRenderer ?: return
-        try {
-            val safeIdx = idx.coerceIn(0, renderer.pageCount - 1)
-            val page = renderer.openPage(safeIdx)
-            val width = page.width * 2
-            val height = page.height * 2
-            val bmp = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
-            page.render(bmp, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
-            page.close()
-            pdfBitmap = bmp
-        } catch (e: Exception) {
-            e.printStackTrace()
         }
     }
 
-    androidx.compose.runtime.LaunchedEffect(currentPageIndex, pdfRenderer) {
-        if (pdfRenderer != null) {
-            renderPage(currentPageIndex)
+    LaunchedEffect(currentPageIndex, pdfRenderer) {
+        val renderer = pdfRenderer ?: return@LaunchedEffect
+        withContext(Dispatchers.IO) {
+            try {
+                val safeIdx = currentPageIndex.coerceIn(0, renderer.pageCount - 1)
+                val page = renderer.openPage(safeIdx)
+                val scale = (1600f / page.width.coerceAtLeast(1)).coerceIn(0.5f, 2f)
+                val width = (page.width * scale).toInt().coerceAtLeast(1)
+                val height = (page.height * scale).toInt().coerceAtLeast(1)
+                val bmp = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
+                page.render(bmp, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
+                page.close()
+                pdfBitmap = bmp
+            } catch (e: Exception) {
+                loadError = e.message ?: "Could not render this page."
+            }
         }
     }
 
@@ -453,14 +517,41 @@ fun AssetPdfViewerScreen(
                 .padding(innerPadding),
             contentAlignment = Alignment.Center
         ) {
-            if (pdfBitmap != null) {
-                Image(
-                    bitmap = pdfBitmap!!.asImageBitmap(),
-                    contentDescription = "PDF Page ${currentPageIndex + 1}",
-                    modifier = Modifier.fillMaxSize()
-                )
-            } else {
-                Text("Loading PDF document...", style = MaterialTheme.typography.bodyLarge)
+            val error = loadError
+            when {
+                error != null -> {
+                    Column(
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(12.dp),
+                        modifier = Modifier.padding(24.dp)
+                    ) {
+                        Text(
+                            text = "Could not open PDF",
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.error
+                        )
+                        Text(
+                            text = error,
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                        OutlinedButton(onClick = onBack) { Text("Back") }
+                    }
+                }
+                pdfBitmap != null -> {
+                    Image(
+                        bitmap = pdfBitmap!!.asImageBitmap(),
+                        contentDescription = "PDF Page ${currentPageIndex + 1}",
+                        modifier = Modifier.fillMaxSize()
+                    )
+                }
+                else -> {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        CircularProgressIndicator()
+                        Spacer(modifier = Modifier.height(12.dp))
+                        Text("Loading PDF document...", style = MaterialTheme.typography.bodyLarge)
+                    }
+                }
             }
         }
     }

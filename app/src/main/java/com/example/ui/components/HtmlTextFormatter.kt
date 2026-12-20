@@ -10,13 +10,41 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.em
 
 /**
+ * Normalises the plain-text maths/chemistry notation that ALOC and OCR'd exams use into
+ * either Unicode characters or the `<sup>` tags this formatter already understands:
+ *
+ *  - `x^2`, `8^(2/3)`, `3^-1`, `10^n`  →  `<sup>…</sup>`
+ *  - OCR bracket artefacts `〖27〗`      →  `(27)`
+ *
+ * Caret operators that are NOT exponents (`a ^ b`, `^ (7 * -1)`) are left untouched
+ * because their operand contains spaces or operators outside the allowed set.
+ */
+private val CARET_PAREN_EXPONENT = Regex("\\^\\(([0-9A-Za-z/.+\\-]{1,12})\\)")
+private val CARET_NUMBER_EXPONENT = Regex("\\^(-?\\d+(?:/\\d+)?)")
+private val CARET_LETTER_EXPONENT = Regex("\\^([A-Za-z])")
+
+fun normalizeMathNotation(input: String): String {
+    if (input.isEmpty()) return input
+    var out = input
+        .replace('〖', '(')
+        .replace('〗', ')')
+    // 8^(2/3) or x^(-1)
+    out = CARET_PAREN_EXPONENT.replace(out, "<sup>$1</sup>")
+    // x^2, 10^-3, 243/32^1 — digits, optional fraction
+    out = CARET_NUMBER_EXPONENT.replace(out, "<sup>$1</sup>")
+    // 10^n
+    out = CARET_LETTER_EXPONENT.replace(out, "<sup>$1</sup>")
+    return out
+}
+
+/**
  * Formats ALOC & UTME question HTML snippets (<sup>, <sub>, <b>, <i>, <u>, <br>, entities)
  * into a crisp Compose AnnotatedString without WebView overhead.
  */
 fun formatQuestionHtml(raw: String): AnnotatedString {
     if (raw.isBlank()) return AnnotatedString("")
 
-    val normalized = raw
+    val normalized = normalizeMathNotation(raw)
         .replace("<br\\s*/?>".toRegex(RegexOption.IGNORE_CASE), "\n")
         .replace("</p>\\s*<p[^>]*>".toRegex(RegexOption.IGNORE_CASE), "\n\n")
         .replace("</?p[^>]*>".toRegex(RegexOption.IGNORE_CASE), "")

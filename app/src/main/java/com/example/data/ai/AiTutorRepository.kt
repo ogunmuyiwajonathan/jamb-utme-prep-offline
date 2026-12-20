@@ -25,6 +25,12 @@ data class TopicDrillResult(
     val isSampleMode: Boolean
 )
 
+/** One message in the AI study-coach chat thread. */
+data class CoachTurn(
+    val fromStudent: Boolean,
+    val text: String
+)
+
 /**
  * Unified AI boundary routing Explain-with-AI and Weak-Topic Drill generation
  * through the user's selected provider & API key in Settings (or Sample fallback if unconfigured).
@@ -48,6 +54,16 @@ interface AiTutorRepository {
     ): Result<TopicDrillResult>
 
     suspend fun testConnection(config: AiProviderConfig): Result<String>
+
+    /**
+     * Study-coach reply grounded in the student's own snapshot ([studentContext] is the
+     * prompt block from [StudentContext.toPromptBlock]).
+     */
+    fun askCoach(
+        question: String,
+        studentContext: String,
+        history: List<CoachTurn> = emptyList()
+    ): Flow<AiStreamChunk>
 }
 
 class UnifiedAiTutorRepository(
@@ -135,6 +151,39 @@ class UnifiedAiTutorRepository(
     override suspend fun testConnection(config: AiProviderConfig): Result<String> {
         return remoteService.testConnection(config)
     }
+
+    override fun askCoach(
+        question: String,
+        studentContext: String,
+        history: List<CoachTurn>
+    ): Flow<AiStreamChunk> = flow {
+        if (question.isBlank()) {
+            emit(AiStreamChunk.Complete("Type a question for the coach first."))
+            return@flow
+        }
+        val cfg = prefsRepo.effectiveAiProviderConfig.first()
+        if (!cfg.isConfigured) {
+            sampleFallback.coachStream(question, studentContext, history).collect { emit(it) }
+            return@flow
+        }
+
+        val result = remoteService.coachAnswer(cfg, question, studentContext, history)
+        result.onSuccess { fullText ->
+            val words = fullText.split(" ")
+            val builder = StringBuilder()
+            for (i in words.indices) {
+                if (i > 0) builder.append(' ')
+                builder.append(words[i])
+                if (i % 8 == 0 || i == words.lastIndex) {
+                    emit(AiStreamChunk.Partial(builder.toString()))
+                    delay(18)
+                }
+            }
+            emit(AiStreamChunk.Complete(fullText))
+        }.onFailure { err ->
+            throw err
+        }
+    }
 }
 
 class SampleAiTutorRepository {
@@ -188,6 +237,58 @@ class SampleAiTutorRepository {
             if (i % 6 == 0 || i == words.lastIndex) {
                 emit(AiStreamChunk.Partial(builder.toString()))
                 delay(30)
+            }
+        }
+        emit(AiStreamChunk.Complete(fullText))
+    }
+
+    /**
+     * Offline coach reply used until the student adds an API key. It reads the same
+     * snapshot block the live model gets so the advice is still grounded in real data.
+     */
+    fun coachStream(
+        question: String,
+        studentContext: String,
+        history: List<CoachTurn>
+    ): Flow<AiStreamChunk> = flow {
+        val lines = studentContext.lines()
+        fun find(prefix: String): String =
+            lines.firstOrNull { it.contains(prefix, ignoreCase = true) }
+                ?.substringAfter(prefix)
+                ?.trim()
+                ?.takeIf { it.isNotEmpty() }
+                ?: "nothing recorded yet"
+
+        val weakTopics = find("Top weak topics:")
+        val mistakes = find("Unmastered mistakes:")
+        val exams = find("Recent exams:")
+        val accuracy = find("Average accuracy:")
+
+        val fullText = buildString {
+            appendLine("[Sample Coach — add an API key in Settings for live, personalised replies]")
+            appendLine()
+            appendLine("Your device data right now:")
+            appendLine("• Weakest topics: $weakTopics")
+            appendLine("• Unmastered mistakes: $mistakes")
+            appendLine("• Recent exams: $exams")
+            appendLine("• Accuracy: $accuracy")
+            appendLine()
+            appendLine("Do this next (about 25 minutes):")
+            appendLine("1. Open Mistake Bank and redo your top weak topic until you get 3 in a row right.")
+            appendLine("2. Do one 10-question timed drill on that topic in Topic AI.")
+            appendLine("3. Log the one rule you keep forgetting in your notes, then move on.")
+            appendLine()
+            append("You asked: \"${question.trim().take(120)}\" — with a live key I can answer that in full detail.")
+        }
+
+        val words = fullText.split(" ")
+        val builder = StringBuilder()
+        for (i in words.indices) {
+            if (i > 0) builder.append(' ')
+            builder.append(words[i])
+            if (i % 6 == 0 || i == words.lastIndex) {
+                emit(AiStreamChunk.Partial(builder.toString()))
+                delay(24)
             }
         }
         emit(AiStreamChunk.Complete(fullText))

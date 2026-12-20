@@ -320,6 +320,50 @@ class MultiProviderAiService {
         }
     }
 
+    /**
+     * Answers a student's own study question ("what should I study next?") using the
+     * compact on-device [studentContext] block built by
+     * [com.example.data.ai.StudentContext.toPromptBlock].
+     */
+    suspend fun coachAnswer(
+        config: AiProviderConfig,
+        question: String,
+        studentContext: String,
+        history: List<com.example.data.ai.CoachTurn> = emptyList()
+    ): Result<String> {
+        val trimmedQuestion = question.trim()
+        if (trimmedQuestion.isEmpty()) {
+            return Result.failure(IllegalArgumentException("Type a question for the coach first."))
+        }
+        val transcript = history
+            .filter { it.text.isNotBlank() }
+            .takeLast(6)
+            .joinToString("\n") { turn ->
+                if (turn.fromStudent) "Student: ${turn.text.trim().take(400)}"
+                else "Coach: ${turn.text.trim().take(400)}"
+            }
+        val prompt = buildString {
+            appendLine("You are NaijaPrep's UTME Study Coach for a Nigerian JAMB candidate.")
+            appendLine("Be direct, encouraging and practical. Write in plain English, no markdown headers.")
+            appendLine()
+            appendLine(studentContext)
+            appendLine()
+            if (transcript.isNotBlank()) {
+                appendLine("Recent conversation (oldest first):")
+                appendLine(transcript)
+                appendLine()
+            }
+            appendLine("Student's question: $trimmedQuestion")
+            appendLine()
+            appendLine("Rules:")
+            appendLine("- Use the snapshot when relevant (name their weakest topics, scores and mistakes).")
+            appendLine("- If they ask what to study, give at most 3 concrete actions with minutes each.")
+            appendLine("- If they ask about a subject concept, explain it in 3-4 short steps.")
+            appendLine("- Keep the whole reply under 180 words.")
+        }.trimIndent()
+        return generateText(config = config, prompt = prompt, expectJson = false)
+    }
+
     /** Beginner-friendly JAMB lesson for one syllabus topic. */
     suspend fun teachTopic(
         config: AiProviderConfig,

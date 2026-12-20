@@ -2,6 +2,8 @@ package com.example.data.repository
 
 import com.example.data.ai.AiStreamChunk
 import com.example.data.ai.AiTutorRepository
+import com.example.data.ai.CoachTurn
+import com.example.data.ai.StudentContext
 import com.example.data.ai.TopicDrillResult
 import com.example.data.local.ActiveExamDao
 import com.example.data.local.ActiveExamEntity
@@ -1135,6 +1137,59 @@ class StudyRepository(
     suspend fun getReminderSettings(): Triple<Boolean, Int, Int> = prefsRepo.reminderSettings.first()
 
     suspend fun getTargetScore(): Int = prefsRepo.studentProfile.first().targetJambScore
+
+    // ---- Global offline question search ----
+
+    /**
+     * Searches the on-device question bank across the stem, all four options and the
+     * syllabus topic. A blank query returns nothing. `%`, `_` and `\` typed by the
+     * student are escaped so they match literally instead of acting as SQL wildcards.
+     */
+    suspend fun searchQuestions(
+        query: String,
+        subjectSlug: String? = null,
+        limit: Int = 60
+    ): List<QuestionEntity> = withContext(Dispatchers.IO) {
+        val clean = query.trim()
+        if (clean.isEmpty()) return@withContext emptyList()
+        val escaped = clean
+            .replace("\\", "\\\\")
+            .replace("%", "\\%")
+            .replace("_", "\\_")
+        questionDao.searchQuestions(
+            pattern = "%$escaped%",
+            subject = subjectSlug.orEmpty(),
+            limit = limit.coerceIn(1, 200)
+        )
+    }
+
+    // ---- AI Study Coach (grounded in the student's own on-device data) ----
+
+    /** Builds the compact snapshot the coach model receives with every question. */
+    suspend fun buildStudentContext(): StudentContext = withContext(Dispatchers.IO) {
+        val profile = prefsRepo.studentProfile.first()
+        val subjects = prefsRepo.selectedSubjects.first()
+        val mistakeTopics = mistakeDao.getUnmasteredTopicCounts(8)
+        val mistakeSubjects = mistakeDao.getUnmasteredSubjectCounts()
+        val history = examHistoryDao.getRecentHistoryOnce(8)
+        StudentContext.from(
+            studentName = profile.studentName,
+            targetScore = profile.targetJambScore,
+            subjects = subjects,
+            mistakeTopics = mistakeTopics,
+            mistakeSubjects = mistakeSubjects,
+            history = history
+        )
+    }
+
+    /** Streams the coach's reply; the snapshot is rebuilt on every ask so it stays fresh. */
+    fun askCoach(
+        question: String,
+        history: List<CoachTurn> = emptyList()
+    ): Flow<AiStreamChunk> = flow {
+        val contextBlock = buildStudentContext().toPromptBlock()
+        aiTutorRepository.askCoach(question, contextBlock, history).collect { emit(it) }
+    }
 
     suspend fun saveStudentProfile(
         name: String,

@@ -20,6 +20,8 @@ import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.ChevronRight
 import androidx.compose.material.icons.filled.CloudDownload
 import androidx.compose.material.icons.filled.MenuBook
+import androidx.compose.material.icons.filled.Psychology
+import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -39,6 +41,8 @@ import androidx.compose.ui.unit.dp
 fun MoreScreen(
     onOpenSettings: () -> Unit,
     onOpenReader: () -> Unit,
+    onOpenSearch: () -> Unit,
+    onOpenCoach: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     Box(
@@ -80,6 +84,28 @@ fun MoreScreen(
                     icon = Icons.AutoMirrored.Filled.MenuBook,
                     testTag = "more_reader_card",
                     onClick = onOpenReader
+                )
+            }
+
+            // Question Search Card
+            item {
+                MoreMenuCard(
+                    title = "Search Past Questions",
+                    subtitle = "Find any keyword across every offline question and option",
+                    icon = Icons.Default.Search,
+                    testTag = "more_search_card",
+                    onClick = onOpenSearch
+                )
+            }
+
+            // AI Study Coach Card
+            item {
+                MoreMenuCard(
+                    title = "AI Study Coach",
+                    subtitle = "Asks about your own mistakes, weak topics and recent scores",
+                    icon = Icons.Default.Psychology,
+                    testTag = "more_coach_card",
+                    onClick = onOpenCoach
                 )
             }
 

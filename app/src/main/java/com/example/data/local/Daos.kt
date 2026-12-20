@@ -91,6 +91,34 @@ interface QuestionDao {
 
     @Query("SELECT COUNT(*) FROM questions")
     suspend fun countTotal(): Int
+
+    /**
+     * Offline full-text style search across the question stem, the four options and the
+     * syllabus topic. [pattern] is a pre-escaped LIKE pattern (see
+     * StudyRepository.searchQuestions) so a literal `%` or `_` typed by the student
+     * matches itself instead of acting as a wildcard.
+     */
+    @Query(
+        """
+        SELECT * FROM questions
+        WHERE (:subject = '' OR subject = :subject)
+          AND (
+            questionHtml LIKE :pattern ESCAPE '\'
+            OR optionA LIKE :pattern ESCAPE '\'
+            OR optionB LIKE :pattern ESCAPE '\'
+            OR optionC LIKE :pattern ESCAPE '\'
+            OR optionD LIKE :pattern ESCAPE '\'
+            OR topic LIKE :pattern ESCAPE '\'
+          )
+        ORDER BY subject ASC, year DESC
+        LIMIT :limit
+        """
+    )
+    suspend fun searchQuestions(
+        pattern: String,
+        subject: String,
+        limit: Int = 60
+    ): List<QuestionEntity>
 }
 
 @Dao
@@ -123,7 +151,43 @@ interface MistakeDao {
 
     @Query("DELETE FROM mistake_entries")
     suspend fun clearAll()
+
+    /** Weak topics for the AI coach: unmastered mistakes grouped by subject + topic. */
+    @Query(
+        """
+        SELECT subject, topic, COUNT(*) AS questionCount
+        FROM mistake_entries
+        WHERE mastered = 0 AND topic != ''
+        GROUP BY subject, topic
+        ORDER BY questionCount DESC
+        LIMIT :limit
+        """
+    )
+    suspend fun getUnmasteredTopicCounts(limit: Int = 8): List<MistakeTopicTuple>
+
+    /** Unmastered mistake totals per subject for the AI coach context. */
+    @Query(
+        """
+        SELECT subject, COUNT(*) AS questionCount
+        FROM mistake_entries
+        WHERE mastered = 0
+        GROUP BY subject
+        ORDER BY questionCount DESC
+        """
+    )
+    suspend fun getUnmasteredSubjectCounts(): List<MistakeSubjectTuple>
 }
+
+data class MistakeTopicTuple(
+    val subject: String,
+    val topic: String,
+    val questionCount: Int
+)
+
+data class MistakeSubjectTuple(
+    val subject: String,
+    val questionCount: Int
+)
 
 @Dao
 interface ActiveExamDao {
@@ -147,6 +211,10 @@ interface ExamHistoryDao {
 
     @Query("SELECT * FROM exam_history ORDER BY completedAt ASC")
     fun observeAllHistory(): Flow<List<ExamHistoryEntity>>
+
+    /** Newest completed exams, one-shot read for the AI coach's student context. */
+    @Query("SELECT * FROM exam_history ORDER BY completedAt DESC LIMIT :limit")
+    suspend fun getRecentHistoryOnce(limit: Int = 8): List<ExamHistoryEntity>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertHistory(record: ExamHistoryEntity)

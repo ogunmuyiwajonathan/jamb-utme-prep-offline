@@ -1,6 +1,7 @@
 package com.example
 
 import android.content.Context
+import android.os.Looper
 import androidx.room.Room
 import androidx.sqlite.db.SupportSQLiteDatabase
 import androidx.sqlite.db.SupportSQLiteOpenHelper
@@ -34,8 +35,12 @@ import com.example.ui.components.resolveSubjectSyncStates
 import com.example.ui.viewmodel.AlocDownloadState
 import com.example.ui.viewmodel.ExamScreenState
 import com.example.ui.viewmodel.ExamViewModel
+import com.example.ui.viewmodel.MainViewModel
 import com.example.ui.viewmodel.RapidFlashcardUiState
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -45,6 +50,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
@@ -735,6 +741,65 @@ class ExampleRobolectricTest {
             assertEquals(280, state.averageScore)
             assertEquals(280, state.bestScore)
             assertEquals(280, state.last10Sessions.single().scoreOutOf400)
+        } finally {
+            db.close()
+        }
+    }
+
+    @Test
+    fun `onboarding gate waits for loaded profile then stays complete after save`() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)
+            .allowMainThreadQueries()
+            .build()
+
+        try {
+            val prefs = UserPreferencesRepository(context)
+            val repo = StudyRepository(
+                questionDao = db.questionDao(),
+                mistakeDao = db.mistakeDao(),
+                activeExamDao = db.activeExamDao(),
+                examHistoryDao = db.examHistoryDao(),
+                bookmarkDao = db.bookmarkDao(),
+                aiCacheDao = db.aiCacheDao(),
+                topicLessonDao = db.topicLessonDao(),
+                prefsRepo = prefs,
+                alocApiClient = AlocApiClient(),
+                aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
+            )
+            val vm = MainViewModel(repo)
+
+            // Before DataStore answers, the gate must stay "not loaded" (splash), never onboarding.
+            assertFalse(vm.hubState.value.profileLoaded)
+
+            // HubUiState is WhileSubscribed, so keep a collector alive while we idle the main looper.
+            val collector = CoroutineScope(Dispatchers.Main).launch { vm.hubState.collect { } }
+            try {
+                fun awaitLoadedAfter(save: Boolean) {
+                    val deadline = System.currentTimeMillis() + 10_000L
+                    while (System.currentTimeMillis() < deadline) {
+                        shadowOf(Looper.getMainLooper()).idle()
+                        val state = vm.hubState.value
+                        if (state.profileLoaded && (!save || state.studentProfile.hasCompletedOnboarding)) return
+                        Thread.sleep(25)
+                    }
+                }
+
+                awaitLoadedAfter(save = false)
+                assertTrue(vm.hubState.value.profileLoaded)
+                assertEquals(
+                    prefs.studentProfile.first().hasCompletedOnboarding,
+                    vm.hubState.value.studentProfile.hasCompletedOnboarding
+                )
+
+                prefs.saveStudentProfile("Nancy", 300, listOf("english", "biology", "chemistry", "physics"))
+                awaitLoadedAfter(save = true)
+                assertTrue(vm.hubState.value.profileLoaded)
+                assertEquals("Nancy", vm.hubState.value.studentProfile.studentName)
+                assertTrue(vm.hubState.value.studentProfile.hasCompletedOnboarding)
+            } finally {
+                collector.cancel()
+            }
         } finally {
             db.close()
         }

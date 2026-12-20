@@ -8,11 +8,15 @@ import androidx.activity.compose.setContent
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.automirrored.outlined.MenuBook
@@ -37,6 +41,7 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationRail
 import androidx.compose.material3.NavigationRailItem
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -44,9 +49,13 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -66,6 +75,7 @@ import com.example.data.model.ThemeMode
 import com.example.data.remote.AlocApiClient
 import com.example.data.remote.MultiProviderAiService
 import com.example.data.repository.StudyRepository
+import com.example.ui.screens.AiCoachScreen
 import com.example.ui.screens.CbtExamScreen
 import com.example.ui.screens.ExamSetupScreen
 import com.example.ui.screens.MistakeBankScreen
@@ -73,15 +83,18 @@ import com.example.ui.screens.MoreScreen
 import com.example.ui.screens.NovelReaderScreen
 import com.example.ui.screens.PerformanceDashboardScreen
 import com.example.ui.screens.PracticeHubScreen
+import com.example.ui.screens.QuestionSearchScreen
 import com.example.ui.screens.RapidFlashcardScreen
 import com.example.ui.screens.ReaderScreen
 import com.example.ui.screens.SettingsScreen
 import com.example.ui.screens.TopicDrillScreen
 import com.example.ui.theme.NaijaPrepTheme
+import com.example.ui.viewmodel.AiCoachViewModel
 import com.example.ui.viewmodel.ExamViewModel
 import com.example.ui.viewmodel.MainViewModel
 import com.example.ui.viewmodel.MistakeBankViewModel
 import com.example.ui.viewmodel.PerformanceDashboardViewModel
+import com.example.ui.viewmodel.QuestionSearchViewModel
 import com.example.ui.viewmodel.RapidFlashcardViewModel
 import com.example.ui.viewmodel.TopicDrillViewModel
 
@@ -92,6 +105,8 @@ private const val ROUTE_TOPIC_AI = "topic_ai"
 private const val ROUTE_NOVEL = "novel"
 private const val ROUTE_MORE = "more"
 private const val ROUTE_READER = "reader"
+private const val ROUTE_SEARCH = "search"
+private const val ROUTE_COACH = "coach"
 private const val ROUTE_SETTINGS = "settings"
 private const val ROUTE_EXAM = "exam"
 private const val ROUTE_FLASHCARDS_PATTERN = "flashcards?subject={subject}"
@@ -149,6 +164,29 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+/** Themed placeholder while the first DataStore read completes; never the onboarding form. */
+@Composable
+private fun BootSplash() {
+    Surface(
+        modifier = Modifier.fillMaxSize(),
+        color = MaterialTheme.colorScheme.background
+    ) {
+        Box(
+            modifier = Modifier.fillMaxSize(),
+            contentAlignment = Alignment.Center
+        ) {
+            Image(
+                painter = painterResource(id = R.drawable.naijaprep_icon_1794818594496),
+                contentDescription = stringResource(id = R.string.app_name),
+                contentScale = ContentScale.Crop,
+                modifier = Modifier
+                    .size(104.dp)
+                    .clip(RoundedCornerShape(28.dp))
+            )
+        }
+    }
+}
+
 @Composable
 fun NaijaPrepApp(isDarkTheme: Boolean = isSystemInDarkTheme()) {
     val context = LocalContext.current.applicationContext
@@ -191,6 +229,13 @@ fun NaijaPrepApp(isDarkTheme: Boolean = isSystemInDarkTheme()) {
     val notificationPermission = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestPermission()
     ) { /* granted or not — reminders remain optional */ }
+
+    // Wait for the first real DataStore value before deciding: the initial HubUiState defaults
+    // hasCompletedOnboarding to false, which made the onboarding form flash on every cold start.
+    if (!hubState.profileLoaded) {
+        BootSplash()
+        return
+    }
 
     if (!hubState.studentProfile.hasCompletedOnboarding) {
         com.example.ui.screens.OnboardingScreen(
@@ -269,7 +314,11 @@ fun NaijaPrepApp(isDarkTheme: Boolean = isSystemInDarkTheme()) {
         }
     }
 
-    val showChrome = currentRoute != ROUTE_EXAM && !currentRoute.startsWith("flashcards") && !currentRoute.startsWith("exam_setup")
+    val showChrome = currentRoute != ROUTE_EXAM &&
+        !currentRoute.startsWith("flashcards") &&
+        !currentRoute.startsWith("exam_setup") &&
+        currentRoute != ROUTE_SEARCH &&
+        currentRoute != ROUTE_COACH
 
     BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
         val useNavRail = showChrome && maxWidth >= 680.dp
@@ -413,7 +462,39 @@ fun NaijaPrepApp(isDarkTheme: Boolean = isSystemInDarkTheme()) {
                     composable(ROUTE_MORE) {
                         MoreScreen(
                             onOpenSettings = { navController.navigate(ROUTE_SETTINGS) },
-                            onOpenReader = { navController.navigate(ROUTE_READER) }
+                            onOpenReader = { navController.navigate(ROUTE_READER) },
+                            onOpenSearch = { navController.navigate(ROUTE_SEARCH) },
+                            onOpenCoach = { navController.navigate(ROUTE_COACH) }
+                        )
+                    }
+
+                    composable(ROUTE_SEARCH) {
+                        val searchVm: QuestionSearchViewModel =
+                            viewModel(factory = QuestionSearchViewModel.Factory(repository))
+                        val searchState by searchVm.uiState.collectAsStateWithLifecycle()
+                        QuestionSearchScreen(
+                            uiState = searchState,
+                            onQueryChange = searchVm::updateQuery,
+                            onClearQuery = searchVm::clearQuery,
+                            onSelectSubject = searchVm::selectSubject,
+                            onToggleExpanded = searchVm::toggleExpanded,
+                            onBack = { navController.popBackStack() }
+                        )
+                    }
+
+                    composable(ROUTE_COACH) {
+                        val coachVm: AiCoachViewModel =
+                            viewModel(factory = AiCoachViewModel.Factory(repository))
+                        val coachState by coachVm.uiState.collectAsStateWithLifecycle()
+                        AiCoachScreen(
+                            uiState = coachState,
+                            onInputChange = coachVm::updateInput,
+                            onSend = { coachVm.send() },
+                            onSuggestion = { suggestion -> coachVm.send(suggestion) },
+                            onRetry = coachVm::retryLast,
+                            onDismissError = coachVm::dismissError,
+                            onClearChat = coachVm::clearChat,
+                            onBack = { navController.popBackStack() }
                         )
                     }
 

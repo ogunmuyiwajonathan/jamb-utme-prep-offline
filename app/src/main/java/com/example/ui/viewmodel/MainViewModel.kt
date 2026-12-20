@@ -68,6 +68,8 @@ data class HubUiState(
     val sprintInfo: UserPreferencesRepository.SprintInfo = UserPreferencesRepository.SprintInfo(),
     val studyStreak: StudyStreakInfo = StudyStreakInfo(),
     val studentProfile: UserPreferencesRepository.StudentProfile = UserPreferencesRepository.StudentProfile(),
+    /** False until the first real DataStore emission (so onboarding never flashes on cold start). */
+    val profileLoaded: Boolean = false,
     val aiConfig: AiProviderConfig = AiProviderConfig(),
     val useCustomAiKeys: Boolean = false,
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
@@ -160,7 +162,7 @@ class MainViewModel(
     }.combine(repository.sprintInfo) { base, sprint ->
         base.copy(sprintInfo = sprint)
     }.combine(repository.studentProfile) { base, profile ->
-        base.copy(studentProfile = profile)
+        base.copy(studentProfile = profile, profileLoaded = true)
     }.combine(repository.reminderSettings) { base, settings ->
         base.copy(remindersEnabled = settings.first, reminderHour = settings.second, reminderMinute = settings.third)
     }.combine(repository.planProgress) { base, progress ->

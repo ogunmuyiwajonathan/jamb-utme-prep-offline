@@ -9,6 +9,7 @@ import androidx.sqlite.db.framework.FrameworkSQLiteOpenHelperFactory
 import androidx.test.core.app.ApplicationProvider
 import com.example.data.ai.SampleAiTutorRepository
 import com.example.data.ai.UnifiedAiTutorRepository
+import com.example.data.local.BundledAlocImporter
 import com.example.data.local.MistakeEntryEntity
 import com.example.data.local.NaijaPrepDatabase
 import com.example.data.local.QuestionEntity
@@ -343,13 +344,13 @@ class ExampleRobolectricTest {
             val starterCount = db.questionDao().countTotal()
 
             val alocOldYear = QuestionEntity(
-                id = "aloc_physics_old_2016",
+                id = "aloc_physics_old_2014",
                 subject = "physics",
-                year = "2016",
+                year = "2014",
                 source = QuestionSource.ALOC.name,
-                topic = "Past Question (2016)",
+                topic = "Past Question (2014)",
                 section = "",
-                questionHtml = "Old 2016 physics question",
+                questionHtml = "Old 2014 physics question",
                 optionA = "1",
                 optionB = "2",
                 optionC = "3",
@@ -411,6 +412,79 @@ class ExampleRobolectricTest {
             assertNull(db.questionDao().getQuestionById(alocOldNovel.id))
             assertNotNull(db.questionDao().getQuestionById(alocRecent.id))
             assertNull(db.mistakeDao().getMistakeById(alocOldYear.id))
+        } finally {
+            db.close()
+        }
+    }
+
+    @Test
+    fun `cleanup keeps legacy bundled biology years despite the 2015 UTME window`() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)
+            .allowMainThreadQueries()
+            .build()
+
+        try {
+            val prefs = UserPreferencesRepository(context)
+            val repo = StudyRepository(
+                questionDao = db.questionDao(),
+                mistakeDao = db.mistakeDao(),
+                activeExamDao = db.activeExamDao(),
+                examHistoryDao = db.examHistoryDao(),
+                bookmarkDao = db.bookmarkDao(),
+                aiCacheDao = db.aiCacheDao(),
+                topicLessonDao = db.topicLessonDao(),
+                prefsRepo = prefs,
+                alocApiClient = AlocApiClient(),
+                aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
+            )
+            val legacyBiology = QuestionEntity(
+                id = "aloc_biology_legacy_2003",
+                subject = "biology",
+                year = "2003",
+                source = QuestionSource.ALOC.name,
+                topic = "Past Question (2003)",
+                section = "",
+                questionHtml = "Which organelle is the site of photosynthesis?",
+                optionA = "Chloroplast",
+                optionB = "Ribosome",
+                optionC = "Mitochondrion",
+                optionD = "Nucleus",
+                correctOption = "a",
+                imageUrl = null,
+                baseExplanation = "",
+                createdAt = 200L
+            )
+            db.questionDao().upsertAll(listOf(legacyBiology))
+
+            val removed = repo.cleanupOutdatedAlocQuestions(referenceYear = 2027)
+            assertEquals(0, removed)
+            assertNotNull(db.questionDao().getQuestionById(legacyBiology.id))
+        } finally {
+            db.close()
+        }
+    }
+
+    @Test
+    fun `bundled importer includes legacy biology cells from assets`() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)
+            .allowMainThreadQueries()
+            .build()
+
+        try {
+            val prefs = UserPreferencesRepository(context)
+            val importer = BundledAlocImporter(
+                context = context,
+                questionDao = db.questionDao(),
+                prefsRepo = prefs
+            )
+            val inserted = importer.importIfNeeded()
+            assertTrue("expected bundled questions to import, got $inserted", inserted > 1000)
+            val biology = db.questionDao().getAllAlocQuestions().filter { it.subject == "biology" }
+            assertTrue("expected legacy biology questions, got ${biology.size}", biology.size >= 300)
+            assertTrue(biology.any { it.year == "2003" })
+            assertTrue(biology.any { it.questionHtml.contains("photosynthesis", ignoreCase = true) })
         } finally {
             db.close()
         }
@@ -734,7 +808,23 @@ class ExampleRobolectricTest {
             )
 
             val vm = PerformanceDashboardViewModel(repo)
-            val state = vm.uiState.first { it.totalSessions > 0 }
+            // WhileSubscribed upstream runs on Dispatchers.Main; keep a collector alive
+            // and pump the Robolectric main looper so stateIn can emit.
+            var state: com.example.ui.viewmodel.PerformanceDashboardState? = null
+            val collector = CoroutineScope(Dispatchers.Main).launch {
+                vm.uiState.collect { if (it.totalSessions > 0) state = it }
+            }
+            try {
+                val deadline = System.currentTimeMillis() + 10_000L
+                while (state == null && System.currentTimeMillis() < deadline) {
+                    shadowOf(Looper.getMainLooper()).idle()
+                    Thread.sleep(25)
+                }
+            } finally {
+                collector.cancel()
+            }
+            assertNotNull("dashboard never emitted history state", state)
+            state!!
 
             // Dashboard average and best must strictly equal 280, ignore practice 0 scores
             assertEquals(1, state.last10Sessions.size)

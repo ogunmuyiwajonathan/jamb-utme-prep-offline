@@ -174,7 +174,14 @@ class StudyRepository(
         val minYear = AlocSyllabusPolicy.minAllowedYear(referenceYear)
         val allAloc = questionDao.getAllAlocQuestions()
         val outdatedIds = allAloc.filter { q ->
-            !AlocSyllabusPolicy.isWithinRollingWindow(q.year, minYear) ||
+            // Bundled biology only exists in the legacy 2003–2012 range, so it
+            // uses its own floor instead of the 10-year UTME window.
+            val floor = if (q.subject.equals("biology", ignoreCase = true)) {
+                minOf(minYear, AlocSyllabusPolicy.LEGACY_BIOLOGY_MIN_YEAR)
+            } else {
+                minYear
+            }
+            !AlocSyllabusPolicy.isWithinRollingWindow(q.year, floor) ||
                 AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
                     subjectSlug = q.subject,
                     questionHtml = q.questionHtml,

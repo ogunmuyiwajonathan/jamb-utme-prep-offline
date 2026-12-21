@@ -38,7 +38,7 @@ class BundledAlocImporter(
             return 0
         }
         val generatedAt = manifest.optString("generatedAt").ifBlank { "unknown" }
-        val version = "alocpack:${manifest.optInt("years", 0)}-$generatedAt"
+        val version = "alocpack:${manifest.optInt("totalCells", manifest.optJSONArray("cells")?.length() ?: 0)}-$generatedAt"
         if (prefsRepo.bundledAlocImportVersion.first() == version) {
             Log.d(TAG, "Bundled ALOC pack already imported ($version).")
             return 0
@@ -66,7 +66,7 @@ class BundledAlocImporter(
                     rawJson = rawJson,
                     subjectSlug = subject,
                     requestedYear = year,
-                    minYear = AlocSyllabusPolicy.FIXED_MIN_YEAR
+                    minYear = AlocSyllabusPolicy.BUNDLED_MIN_YEAR
                 )
             }.getOrElse {
                 Log.w(TAG, "Failed to parse $relativePath", it)

@@ -53,6 +53,14 @@ object AlocSyllabusPolicy {
     /** The offline pack is pinned to the ten years JAMB has actually published. */
     const val FIXED_MIN_YEAR = 2015
     const val FIXED_MAX_YEAR = 2024
+    /**
+     * The bundled biology pack stops at 2012 because ALOC's current API has no
+     * biology rows in the 2015+ window. Bundled biology years are kept as legacy
+     * content and must never be filtered out by [FIXED_MIN_YEAR] or purged by
+     * cleanup.
+     */
+    const val LEGACY_BIOLOGY_MIN_YEAR = 2001
+    const val BUNDLED_MIN_YEAR = LEGACY_BIOLOGY_MIN_YEAR
 
     fun currentYear(): Int {
         val deviceYear = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {

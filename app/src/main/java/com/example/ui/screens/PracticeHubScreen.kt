@@ -475,12 +475,18 @@ fun PracticeHubScreen(
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onTertiaryContainer
                         )
-                        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            OutlinedButton(onClick = onOpenRevisionCards) {
+                        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            OutlinedButton(
+                                onClick = onOpenRevisionCards,
+                                modifier = Modifier.fillMaxWidth()
+                            ) {
                                 Text("3-Min Revision Cards")
                             }
                             if (hubState.repeatMistakeCount > 0) {
-                                Button(onClick = onStartRepeats) {
+                                Button(
+                                    onClick = onStartRepeats,
+                                    modifier = Modifier.fillMaxWidth()
+                                ) {
                                     Text("Repeat Questions (${hubState.repeatMistakeCount})")
                                 }
                             }

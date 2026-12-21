@@ -43,7 +43,8 @@ fun SubjectSelector(
             Text(
                 text = if (isExamMode) "Selected Subjects (English Locked + 3 Electives)" else "Select Subjects (1 to 4)",
                 style = MaterialTheme.typography.titleSmall,
-                color = MaterialTheme.colorScheme.onSurface
+                color = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier.weight(1f)
             )
             Text(
                 text = "${selectedSubjects.size}/4",
@@ -93,6 +94,15 @@ fun SubjectSelector(
                     label = {
                         Text(text = if (isEnglish && isExamMode) "Use of English (Compulsory)" else sub.displayName)
                     },
+                    colors = FilterChipDefaults.filterChipColors(
+                        containerColor = MaterialTheme.colorScheme.surface,
+                        labelColor = MaterialTheme.colorScheme.onSurface,
+                        selectedContainerColor = MaterialTheme.colorScheme.primary,
+                        selectedLabelColor = MaterialTheme.colorScheme.onPrimary,
+                        disabledContainerColor = MaterialTheme.colorScheme.surface,
+                        disabledLabelColor = MaterialTheme.colorScheme.onPrimary,
+                        disabledSelectedContainerColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.55f)
+                    ),
                     shape = RoundedCornerShape(10.dp)
                 )
             }

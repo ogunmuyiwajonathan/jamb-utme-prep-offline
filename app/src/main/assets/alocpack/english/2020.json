@@ -1,8 +1,8 @@
 {
  "subject": "english",
  "year": 2020,
- "fetchedAt": "2026-12-02T09:25:21.940429+00:00",
- "count": 50,
+ "fetchedAt": "2026-12-21T22:41:20.055132+00:00",
+ "count": 58,
  "data": [
   {
    "id": "d13390b3-23e8-42f7-854b-f2e3b88d99a8",
@@ -803,6 +803,142 @@
    "examyear": "2020",
    "subject": "english",
    "section": "From the list of words or group of words lettered A to D, choose the one that is most nearest opposite in meaning to the underlined word or group of words and that will, at the same time correctly fill in the gap in the sentence."
+  },
+  {
+   "id": "3adb22da-7c08-4d96-b85b-f2dad3dc341b",
+   "question": "Rather than make <u>derogatory<u/> remarks about the host, a guest should make ________ ones",
+   "option": {
+    "a": "polite",
+    "b": "complimentary",
+    "c": "interesting",
+    "d": "honest"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "From the list of words or group of words lettered A to D, choose the one that is most nearest opposite in meaning to the underlined word or group of words and that will, at the same time correctly fill in the gap in the sentence.",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "7195b418-d689-4f3d-9856-24219447ab66",
+   "question": "Our <u>mechanised</u> services contrast sharply with the _________ operative we had before",
+   "option": {
+    "a": "electrical",
+    "b": "controlled",
+    "c": "original",
+    "d": "manual"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "From the list of words or group of words lettered A to D, choose the one that is most nearest opposite in meaning to the underlined word or group of words and that will, at the same time correctly fill in the gap in the sentence.",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "3f5d66bc-2db0-4268-8c4d-eda9a1205f5e",
+   "question": "After Ade had listened to some advice, his <u>rigid</u> ideas became more ______________",
+   "option": {
+    "a": "friendly",
+    "b": "compromising",
+    "c": "flexible",
+    "d": "democratic"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "From the list of words or group of words lettered A to D, choose the one that is most nearest opposite in meaning to the underlined word or group of words and that will, at the same time correctly fill in the gap in the sentence.",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "c6deca4f-afdd-4d56-9151-ec4e5d3a7fd9",
+   "question": "The policies of this government favour the <u>elite</u> rather than the _______________",
+   "option": {
+    "a": "masses",
+    "b": "oppressed",
+    "c": "public",
+    "d": "unemployed"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "From the list of words or group of words lettered A to D, choose the one that is most nearest opposite in meaning to the underlined word or group of words and that will, at the same time correctly fill in the gap in the sentence.",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "ae893200-2d79-425a-854f-077d52ad4c47",
+   "question": "God opposes the <u>proud</u> and rewards the _________",
+   "option": {
+    "a": "poor",
+    "b": "honest",
+    "c": "humble",
+    "d": "faithful"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "From the list of words or group of words lettered A to D, choose the one that is most nearest opposite in meaning to the underlined word or group of words and that will, at the same time correctly fill in the gap in the sentence.",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "ec3dee1c-f7ec-4c12-8049-2cc7853533ad",
+   "question": "The pilot says that it is easier to <u>take off</u> from the airport than to ___________ on the tarmac",
+   "option": {
+    "a": "land",
+    "b": "come down",
+    "c": "alight",
+    "d": "drop"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "From the list of words or group of words lettered A to D, choose the one that is most nearest opposite in meaning to the underlined word or group of words and that will, at the same time correctly fill in the gap in the sentence.",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "e850f7f6-1e6a-4748-a35b-26d991bb5179",
+   "question": "Although Chide's manners are quite <u>refined</u> , his colleagues are rather ___________",
+   "option": {
+    "a": "bold",
+    "b": "crude",
+    "c": "hostile",
+    "d": "rash"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "From the list of words or group of words lettered A to D, choose the one that is most nearest opposite in meaning to the underlined word or group of words and that will, at the same time correctly fill in the gap in the sentence.",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "bd3d8b5a-04c2-41a2-b4cc-9814bfa6fe4d",
+   "question": "I am quite <u>outspoken</u> but my brother is __________",
+   "option": {
+    "a": "dumb",
+    "b": "indolent",
+    "c": "taciturn",
+    "d": "modest"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "From the list of words or group of words lettered A to D, choose the one that is most nearest opposite in meaning to the underlined word or group of words and that will, at the same time correctly fill in the gap in the sentence.",
+   "source": "aloc_v1"
   }
  ]
 }

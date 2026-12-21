@@ -1,8 +1,8 @@
 {
  "subject": "english",
  "year": 2021,
- "fetchedAt": "2026-12-20T20:10:31.246697+00:00",
- "count": 40,
+ "fetchedAt": "2026-12-21T22:41:20.055132+00:00",
+ "count": 57,
  "data": [
   {
    "id": "0574f969-0a6d-4392-8440-e296b56a5b0d",
@@ -643,6 +643,295 @@
    "examyear": "2021",
    "subject": "english",
    "section": ""
+  },
+  {
+   "id": "8dc89a7c-b67f-44fc-98ad-d5c947281f8b",
+   "question": "Biography",
+   "option": {
+    "a": "bioGRAphy",
+    "b": "BIography",
+    "c": "biograPHY",
+    "d": "biOgraphy"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option with the correct emphatic stress indicated in capital letters from the options lettered A-D",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "01673a20-aa75-42a7-9cdf-b554d49c3d93",
+   "question": "Successful",
+   "option": {
+    "a": "SUccessful",
+    "b": "suCcessful",
+    "c": "sucCEssful",
+    "d": "succESSful"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option with the correct emphatic stress indicated in capital letters from the options lettered A-D",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "62ac9fac-8c41-48d9-9813-fbd19d08844d",
+   "question": "Democracy",
+   "option": {
+    "a": "DEmocracy",
+    "b": "deMOcracy",
+    "c": "demoCRAcy",
+    "d": "democraCY"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option with the correct emphatic stress indicated in capital letters from the options lettered A-D",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "827ca2df-384e-4068-8af1-b54901a61e70",
+   "question": "Conventional",
+   "option": {
+    "a": "conVENtional",
+    "b": "CONventional",
+    "c": "convenTIOnal",
+    "d": "conventioNAL"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option with the correct emphatic stress indicated in capital letters from the options lettered A-D",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "cbb17781-50d9-4aa5-bf89-72bf55b3aa6a",
+   "question": "The two friends made promises to _____ when they met last year",
+   "option": {
+    "a": "each other",
+    "b": "one another",
+    "c": "theirselves",
+    "d": "themselves"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "complete the statement from the options lettered A-D",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "dff37228-78e4-4f15-a452-fd2949154d6c",
+   "question": "The meeting was organised at _______ instance ?",
+   "option": {
+    "a": "whom",
+    "b": "whose's",
+    "c": "whose",
+    "d": "whom's"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "complete the statement from the options lettered A-D",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "90ae80b8-0503-4489-ad5c-31ba8011ec6f",
+   "question": "Mr. Jude made the meeting _____his poor health",
+   "option": {
+    "a": "even though",
+    "b": "inspite of",
+    "c": "in spite of",
+    "d": "despite that"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "complete the statement from the options lettered A-D",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "a6bc977d-5d4d-417c-b78e-8a9c004ecff3",
+   "question": "The manager met the ______ who came visiting last week",
+   "option": {
+    "a": "dark tall good-looking American",
+    "b": "good-looking tall dark American",
+    "c": "Tall dark American good-looking",
+    "d": "American dark tall good-looking"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "complete the statement from the options lettered A-D",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "835a1e99-7ec9-43a6-81b6-3872a5d87929",
+   "question": "H<u>ea</u>d",
+   "option": {
+    "a": "bead",
+    "b": "red",
+    "c": "rear",
+    "d": "stir"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option that has the same vowel sound as the letter(s) underlined from the options lettered A-E",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "5714712b-a270-44dd-9b05-ccc04651a4b8",
+   "question": "M<u>oo</u>n",
+   "option": {
+    "a": "cook",
+    "b": "loop",
+    "c": "pull",
+    "d": "look"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option that has the same vowel sound as the letter(s) underlined from the options lettered A-E",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "c83e6af9-5c3c-4956-8ae0-93795a29bbbf",
+   "question": "Cr<u>ee</u>p",
+   "option": {
+    "a": "beep",
+    "b": "bring",
+    "c": "tread",
+    "d": "credit"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option that has the same vowel sound as the letter(s) underlined from the options lettered A-E",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "ab059783-c533-45c4-b035-1301898c1a6e",
+   "question": "<u>K</u>ing",
+   "option": {
+    "a": "that",
+    "b": "think",
+    "c": "thine",
+    "d": "tongue"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option that has the same consonant sound as the letter(s) underlined from the options lettered A-E",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "59c64fc3-bcc9-4f01-9ad9-78960fa3e4b8",
+   "question": "<u>T</u>each",
+   "option": {
+    "a": "deviate",
+    "b": "through",
+    "c": "wrath",
+    "d": "both"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option that has the same consonant sound as the letter(s) underlined from the options lettered A-E",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "d7f273a5-25de-4d9b-bbf3-d88a658f5792",
+   "question": "<u>B</u>ark",
+   "option": {
+    "a": "climb",
+    "b": "tomb",
+    "c": "curb",
+    "d": "doubt"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option that has the same consonant sound as the letter(s) underlined from the options lettered A-E",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "c46f20d9-54dc-494c-8fb8-57973929de5b",
+   "question": "The Parents Teachers Association promised to build a CAFETERIA.",
+   "option": {
+    "a": "Does the alumni association promised to build a cafeteria?",
+    "b": "Does the school authority promised to build a library?",
+    "c": "Did the parents teachers association promise to build a library?",
+    "d": "Does the parents teachers association promised to demolish a cafeteria?"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option that best answers the question from the options lettered A-D",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "e9d3b352-e7f3-4d98-a421-782bfc43372c",
+   "question": "He SLAPPED the teacher.",
+   "option": {
+    "a": "Did he greet the teacher?",
+    "b": "Did the teacher flog him?",
+    "c": "Did he slap the nurse?",
+    "d": "Did he praise the principal?"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option that best answers the question from the options lettered A-D",
+   "source": "aloc_v1"
+  },
+  {
+   "id": "11fb27f5-bd88-47b0-bcd2-4095e6fd089b",
+   "question": "He travels every WEEKEND",
+   "option": {
+    "a": "Does he sleep every weekend?",
+    "b": "Does he wash every week days?",
+    "c": "Does he travel every month?",
+    "d": "Does he travel every day?"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "choose the option that best answers the question from the options lettered A-D",
+   "source": "aloc_v1"
   }
  ]
 }

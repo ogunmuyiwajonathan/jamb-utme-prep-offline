@@ -5,6 +5,7 @@ import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
@@ -18,8 +19,10 @@ import com.example.data.model.JambSubject
 import com.example.data.model.StudyStreakInfo
 import com.example.data.model.ThemeMode
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.map
+import java.io.IOException
 import java.util.Calendar
 import java.util.TimeZone
 
@@ -31,6 +34,11 @@ class UserPreferencesRepository(private val context: Context) {
         // No keys are stored in source. Keys come from DataStore (entered in Settings),
         // a local .env injected at build time, or the user's own GitHub release config.
         const val DEFAULT_ALOC_KEY = ""
+    }
+
+    /** Corrupt or unreadable prefs fall back to defaults instead of stalling every flow. */
+    private val preferencesFlow: Flow<Preferences> = context.dataStore.data.catch { error ->
+        if (error is IOException) emit(emptyPreferences()) else throw error
     }
 
     private object Keys {
@@ -109,7 +117,7 @@ class UserPreferencesRepository(private val context: Context) {
         val hasCompletedOnboarding: Boolean = false
     )
 
-    val selectedSubjects: Flow<List<String>> = context.dataStore.data.map { prefs ->
+    val selectedSubjects: Flow<List<String>> = preferencesFlow.map { prefs ->
         val raw = prefs[Keys.SELECTED_SUBJECTS]
         if (raw.isNullOrBlank()) {
             JambSubject.DEFAULT_FOUR
@@ -119,23 +127,23 @@ class UserPreferencesRepository(private val context: Context) {
         }
     }
 
-    val alocToken: Flow<String> = context.dataStore.data.map { prefs ->
+    val alocToken: Flow<String> = preferencesFlow.map { prefs ->
         // Settings overrides, then a build-time secret, then the bundled default key.
         prefs[Keys.ALOC_TOKEN]?.takeIf { it.isNotBlank() }
             ?: BuildConfig.ALOC_ACCESS_TOKEN.takeIf { it.isNotBlank() }
             ?: DEFAULT_ALOC_KEY
     }
 
-    val preferredExamMode: Flow<ExamMode> = context.dataStore.data.map { prefs ->
+    val preferredExamMode: Flow<ExamMode> = preferencesFlow.map { prefs ->
         val raw = prefs[Keys.PREFERRED_EXAM_MODE]
         ExamMode.entries.firstOrNull { it.name == raw } ?: ExamMode.FULL_UTME
     }
 
-    val lastAlocSyncAt: Flow<Long> = context.dataStore.data.map { prefs ->
+    val lastAlocSyncAt: Flow<Long> = preferencesFlow.map { prefs ->
         prefs[Keys.LAST_ALOC_SYNC_AT] ?: 0L
     }
 
-    val studyStreakInfo: Flow<StudyStreakInfo> = context.dataStore.data.map { prefs ->
+    val studyStreakInfo: Flow<StudyStreakInfo> = preferencesFlow.map { prefs ->
         val storedCurrent = prefs[Keys.STREAK_CURRENT] ?: 0
         val storedLongest = prefs[Keys.STREAK_LONGEST] ?: 0
         val lastDay = prefs[Keys.STREAK_LAST_EPOCH_DAY] ?: -1L
@@ -154,7 +162,7 @@ class UserPreferencesRepository(private val context: Context) {
         )
     }
 
-    val studentProfile: Flow<StudentProfile> = context.dataStore.data.map { prefs ->
+    val studentProfile: Flow<StudentProfile> = preferencesFlow.map { prefs ->
         StudentProfile(
             studentName = prefs[Keys.STUDENT_NAME].orEmpty(),
             targetJambScore = (prefs[Keys.TARGET_JAMB_SCORE] ?: 280).coerceIn(160, 400),
@@ -162,7 +170,7 @@ class UserPreferencesRepository(private val context: Context) {
         )
     }
 
-    val masteredTopics: Flow<Set<String>> = context.dataStore.data.map { prefs ->
+    val masteredTopics: Flow<Set<String>> = preferencesFlow.map { prefs ->
         prefs[Keys.MASTERED_TOPICS].orEmpty()
             .split(",")
             .map { it.trim() }
@@ -170,7 +178,7 @@ class UserPreferencesRepository(private val context: Context) {
             .toSet()
     }
 
-    val reminderSettings: Flow<Triple<Boolean, Int, Int>> = context.dataStore.data.map { prefs ->
+    val reminderSettings: Flow<Triple<Boolean, Int, Int>> = preferencesFlow.map { prefs ->
         Triple(
             prefs[Keys.REMINDERS_ENABLED] ?: true,
             prefs[Keys.REMINDER_HOUR] ?: 18,
@@ -178,7 +186,7 @@ class UserPreferencesRepository(private val context: Context) {
         )
     }
 
-    val planProgress: Flow<Set<Int>> = context.dataStore.data.map { prefs ->
+    val planProgress: Flow<Set<Int>> = preferencesFlow.map { prefs ->
         prefs[Keys.PLAN_PROGRESS].orEmpty()
             .split(",")
             .mapNotNull { it.trim().toIntOrNull() }
@@ -194,7 +202,7 @@ class UserPreferencesRepository(private val context: Context) {
         }
     }
 
-    val flashcardIntervals: Flow<Map<String, Int>> = context.dataStore.data.map { prefs ->
+    val flashcardIntervals: Flow<Map<String, Int>> = preferencesFlow.map { prefs ->
         prefs[Keys.FLASHCARD_INTERVALS].orEmpty()
             .split(",")
             .mapNotNull { entry ->
@@ -267,7 +275,7 @@ class UserPreferencesRepository(private val context: Context) {
         return result.take(4)
     }
 
-    val sprintInfo: Flow<SprintInfo> = context.dataStore.data.map { prefs ->
+    val sprintInfo: Flow<SprintInfo> = preferencesFlow.map { prefs ->
         val history = prefs[Keys.SPRINT_HISTORY].orEmpty()
             .split(",")
             .mapNotNull { it.trim().toLongOrNull() }
@@ -280,7 +288,7 @@ class UserPreferencesRepository(private val context: Context) {
         )
     }
 
-    val aiProviderConfig: Flow<AiProviderConfig> = context.dataStore.data.map { prefs ->
+    val aiProviderConfig: Flow<AiProviderConfig> = preferencesFlow.map { prefs ->
         val rawProvider = prefs[Keys.AI_PROVIDER]
         val provider = if (rawProvider.isNullOrBlank()) AiProvider.GEMINI_1 else AiProvider.fromName(rawProvider)
         val apiKey = prefs[Keys.AI_API_KEY]?.takeIf { it.isNotBlank() } ?: ""
@@ -304,7 +312,7 @@ class UserPreferencesRepository(private val context: Context) {
     }
 
     /** OFF by default: requests then use the build-time keys embedded in the APK. */
-    val useCustomAiKeys: Flow<Boolean> = context.dataStore.data.map { prefs ->
+    val useCustomAiKeys: Flow<Boolean> = preferencesFlow.map { prefs ->
         prefs[Keys.USE_CUSTOM_AI_KEYS] ?: false
     }
 
@@ -323,15 +331,15 @@ class UserPreferencesRepository(private val context: Context) {
         )
     }
 
-    val pomodoroFocusEnabled: Flow<Boolean> = context.dataStore.data.map { prefs ->
+    val pomodoroFocusEnabled: Flow<Boolean> = preferencesFlow.map { prefs ->
         prefs[Keys.POMODORO_FOCUS_ENABLED] ?: false
     }
 
-    val themeMode: Flow<ThemeMode> = context.dataStore.data.map { prefs ->
+    val themeMode: Flow<ThemeMode> = preferencesFlow.map { prefs ->
         ThemeMode.fromName(prefs[Keys.THEME_MODE])
     }
 
-    val alocSyncCheckpoint: Flow<AlocSyncCheckpoint> = context.dataStore.data.map { prefs ->
+    val alocSyncCheckpoint: Flow<AlocSyncCheckpoint> = preferencesFlow.map { prefs ->
         AlocSyncCheckpoint(
             windowMinYear = prefs[Keys.ALOC_SYNC_MIN_YEAR] ?: 0,
             roundStartYearIndex = prefs[Keys.ALOC_SYNC_ROUND_START_YEAR_IDX] ?: 0,
@@ -347,7 +355,7 @@ class UserPreferencesRepository(private val context: Context) {
         )
     }
 
-    val bundledAlocImportVersion: Flow<String> = context.dataStore.data.map { prefs ->
+    val bundledAlocImportVersion: Flow<String> = preferencesFlow.map { prefs ->
         prefs[Keys.BUNDLED_ALOC_IMPORT_VERSION].orEmpty()
     }
 

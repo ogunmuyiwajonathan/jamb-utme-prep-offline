@@ -74,9 +74,9 @@ This document catalogs every feature currently implemented in **NaijaPrep**, org
   - **Editable Model Name:** Auto-populates smart defaults (`gemini-2.5-flash`, `llama-3.3-70b-versatile`, `google/gemini-2.5-flash`, `gpt-4o-mini`) while letting you customize any model ID.
   - **Custom Endpoint URL:** Editable base URL field when `Custom OpenAI-Compatible` is selected.
   - **Save AI Config & Test API Key:** Persists settings to DataStore Preferences and tests the live REST endpoint immediately with latency and model verification feedback.
-- **Resumable ALOC Past Questions Downloader (Rolling 10-Year Syllabus Window):**
-  - **Dynamic Rolling 10-Year Window:** Automatically calculates `minYear = currentYear - 10`, queries newest years first via `&year=`, and auto-cleans stored ALOC questions older than 10 years.
-  - **Outdated English Novel Filter:** Automatically skips and purges English past questions referencing retired JAMB novels (*Sweet Sixteen*, *The Life Changer*, *In Dependence*, *Forcados High School*, *The Potter's Wheel*).
+- **Resumable ALOC Past Questions Downloader (Pinned 2015–2024 Syllabus Window):**
+  - **Fixed 10-Year Window:** `AlocSyllabusPolicy` pins the window to 2015–2024 (with overrides for bundled English 2013–2014 and legacy Biology 2003–2012), queries newest years first via `&year=`, and auto-cleans stored ALOC questions outside the allowed window.
+  - **Outdated English Novel Filter:** Automatically skips and purges English past questions referencing retired JAMB novels (*Sweet Sixteen*, *The Life Changer*, *In Dependence*, *Forcados High School*, *The Potter's Wheel*); bundled English 2013/2014 survive the year-cleanup floor but matching novel items are still filtered.
   - **Smart Credit Cap & Key-Swap Resume:** Caps each sync tap at **6 calls per subject** (rotating through older years across taps) and preserves a DataStore checkpoint if a key hits HTTP 429/401/403 so swapping to another ALOC `AccessToken` resumes right where you stopped (with an optional **Restart** button).
   - **Sync Summary:** Reports exact newly added recent questions, filtered outdated items, and purged legacy entries.
 - **4-Subject Combination Customizer:** Pick any 4 of the 13 supported JAMB subjects (enforces exact 4-subject selection) with live per-subject offline question counts.

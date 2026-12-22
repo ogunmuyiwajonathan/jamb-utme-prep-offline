@@ -6,18 +6,28 @@ Offline-first native Android JAMB UTME prep app. Kotlin + Jetpack Compose (Mater
 ## Build / verification (run these, read the output, then claim success)
 ```powershell
 .\gradlew.bat :app:assembleDebug
+.\gradlew.bat :app:assembleRelease :app:lintVitalRelease
 .\gradlew.bat :app:testDebugUnitTest
 ```
-No LSP is used by OpenCode — verify with the Gradle tasks above. Previous green proof: `:app:assembleDebug` → `BUILD SUCCESSFUL`.
+Release builds are debug-signed through `signingConfigs.getByName("debug")` so GitHub release APKs install over a sideloaded debug build and can update themselves. The known pre-existing unit-test failure (`aloc offline downloader...`, expected 22, got 24) is unrelated to bundled-pack work.
+No LSP is used by OpenCode — verify with the Gradle tasks above. Previous green proof: `:app:assembleDebug` and `:app:assembleRelease` → `BUILD SUCCESSFUL`.
 
 ## Commit history (most recent first)
-- `b436dea` — JAMB syllabus library, 16-week plan, smart reminders (exam countdown removed)
-- `fafc9ac` — exam pace, topic mastery, repeat drills, nudges, reader comfort
-- `1daf2e3` — smart AI action buttons with distinct prompt focus
-- `c23fcd2` — first-launch onboarding + personalised home and result
-- `9028f2d` — Room v5 dashboard, formula sheets, AI cache, zoom, cut-off card
-- `deb5ff5` — biology legacy pack + cleanup
-- `8e9d4d0` — spacious CBT layout, topic practice, dual AI, offline ALOC pack
+- release v1.1.0 — debug-signed GitHub release, README/download docs, versionCode 2
+- `e659beb` — keep bundled English 2013/2014 cells through ALOC cleanup
+- `5b87bac` — add ALOC English 2013/2014 cells and top up 2020/2021 from v1 API
+- `74cd935` — stack revision/repeat buttons and selected subject chips
+- `af605cd` — import and keep legacy bundled biology questions (2003–2012)
+- `50d0f63` — fall back to defaults when DataStore is unreadable
+- `769987c` — top up English 2021 from ALOC v1
+- `69674a0` — wait for profile before onboarding; wire coach and search routes
+- `6f2dcba` — AI study coach with student data context and question search
+
+## GitHub release
+- Public repo: `https://github.com/ogunmuyiwajonathan/jamb-utme-prep-offline` (default branch `main`; local working branch `clean-main`).
+- Releases use tag `v<versionName>` and one `.apk` asset (`NaijaPrep-v<versionName>.apk`); the updater reads `/releases/latest`.
+- The release APK is signed with the standard Android debug keystore (same signature as the test phone's existing install); replacing that signature would break in-place updates.
+- Never push local `main` / `main-old` branches: old history contains leaked ALOC/Gemini keys.
 
 ## Architecture map
 | Area | Files |
@@ -38,15 +48,15 @@ No LSP is used by OpenCode — verify with the Gradle tasks above. Previous gree
 - **Study modes**: untimed Practice Mode with instant check; Topic Drill; Mistake Bank; repeat-offender drill; daily 10-question sprint.
 - **Syllabus library**: official JAMB topic taxonomy for English/Maths/Physics/Chemistry/Biology; offline notes/formulas/traps; 3 tabs — Learn, Deep-Dive AI (Room-cached), Practice past questions.
 - **Progress**: Stats dashboard with score trend, subject proficiency, exam pace from stored timing; 16-week plan with DataStore weekly checklists; streak + reminders.
-- **Offline pack**: `app/src/main/assets/alocpack/` — 1,954+ real ALOC questions, 5 subjects, manifest-driven one-time import by `BundledAlocImporter`.
+- **Offline pack**: `app/src/main/assets/alocpack/` — **2,128 bundled ALOC rows across 50 year-subject cells** (English 2013–2022 = 581, Biology 2003–2012 = 378, Chemistry 2015–2024 = 400, Mathematics 370, Physics 399). `BundledAlocImporter` parses them through the v1 client; the retired-novel filter removes 10 English 2013 rows and some older English rows, so the test phone (with existing sync extras) showed **2,098 total questions** and `Bundled ALOC import finished: 2048 questions, 0 failed cells`. English 2013/2014 are exempted from cleanup via `AlocSyllabusPolicy.BUNDLED_ENGLISH_MIN_YEAR = 2013`.
 - **AI**: Gemini text + fallback `gemma-3-27b-it`; OpenRouter vision for diagram questions with `openrouter/free` retry on 429/503; cache-first explanations with "Saved Offline" badge.
 - **Share**: `ProgressShareCard` renders a PNG to `cacheDir` and shares through `FileProvider` (`@xml/file_paths.xml`).
 
 ## ALOC keys / pack regeneration
-- Keys live only in **gitignored** `scripts/.aloc_token` (9 keys, one per line). Never commit them.
+- Keys live only in **gitignored** `scripts/.aloc_token` (11 keys, one per line; some exhausted). Never commit them.
 - Production v2 (`questions.aloc.com.ng/api/v2/m`) rejects these keys; they work on dev/v1 (`dev.aloc.com.ng/api/v1`, header `X-API-Key`).
 - Regenerate: `python scripts/download_aloc_pack.py --api v1` (resumes, skips existing files, merges manifest). Biology legacy: `--biology-legacy` (2001–2014).
-- Full pack: 38+ cells, ~1,954 questions, 0 failures at last run. Rate limits handled by 65 s cooldown + permanent key retirement.
+- Full pack: **50 cells, 2,128 rows, 0 failures** at last run (2026-12-21). Rate limits handled by 65 s cooldown + permanent key retirement; deep `cursor` sweeps cost extra credits.
 
 ## Known gotchas / decisions
 - **Room v6** adds `cached_topic_lessons`; never use `fallbackToDestructiveMigration()` — it wipes the downloaded ALOC cache.

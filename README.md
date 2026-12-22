@@ -7,6 +7,7 @@
 **Study 4 subjects. Practise real past questions. No login, no ads, no data needed.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/ogunmuyiwajonathan/jamb-utme-prep-offline)](https://github.com/ogunmuyiwajonathan/jamb-utme-prep-offline/releases/latest)
 [![Platform: Android](https://img.shields.io/badge/Platform-Android-3b82f6.svg)](https://developer.android.com)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-7c3aed.svg)](https://kotlinlang.org)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-0ea5e9.svg)](https://developer.android.com/compose)
@@ -25,6 +26,16 @@ Everything personal stays on your device in Room and DataStore Preferences. Ther
 `Use of English` · `Mathematics` · `Physics` · `Chemistry` · `Biology`
 
 Your combination is **Use of English + any 3** of the other four.
+
+---
+
+## Download
+
+**[Get the latest APK](https://github.com/ogunmuyiwajonathan/jamb-utme-prep-offline/releases/latest)** — Android 7.0+ (API 24).
+
+- **v1.1.0**: 50 bundled ALOC year-subject cells, including English 2013/2014 and expanded 2020/2021 coverage (2,100+ questions on device).
+- The release APK is signed with the Android debug keystore so it can install over an existing sideloaded debug build and update in place through the in-app updater. Use your own release keystore before distributing through an app store.
+- After downloading on your phone, allow your browser to install unknown apps when prompted.
 
 ---
 
@@ -47,9 +58,9 @@ Your combination is **Use of English + any 3** of the other four.
 - **3-minute revision flip-cards** from formulas, laws, reagents and idioms
 
 ### Offline pack
-- Thousands of real ALOC past questions bundled in `app/src/main/assets/alocpack/`
-- Years and subjects chosen to match the current JAMB syllabus; novel-filtered for English
-- No network needed after install
+- **2,100+ real ALOC past questions** bundled in `app/src/main/assets/alocpack/` across **50 year-subject cells** — English 2013–2022, Biology 2003–2012, and Chemistry/Mathematics/Physics 2015–2024
+- Manifest-driven one-time import into Room; the retired-novel filter applies to English, and English 2013/2014 are kept by the cleanup floor (`BUNDLED_ENGLISH_MIN_YEAR = 2013`)
+- No network needed after install; a live ALOC sync can add newer questions when you supply your own token
 
 ### AI tutor (BYOK)
 - **Gemini** for text (`gemini-3.5-flash-lite` → `gemma-3-27b-it` fallback)
@@ -69,10 +80,11 @@ Your combination is **Use of English + any 3** of the other four.
 **Prerequisites:** Android Studio (Java 21), Android SDK, internet for first Gradle sync.
 
 ```powershell
-# Debug
+# Debug (install: app/build/outputs/apk/debug/app-debug.apk)
 .\gradlew.bat :app:assembleDebug
 
-# Release (unsigned — sign in Android Studio via Build > Generate Signed Bundle/APK)
+# Release (debug-signed so GitHub release builds install and self-update:
+# app/build/outputs/apk/release/app-release.apk)
 .\gradlew.bat :app:assembleRelease :app:lintVitalRelease
 ```
 

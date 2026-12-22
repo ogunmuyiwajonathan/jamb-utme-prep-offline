@@ -17,8 +17,8 @@ android {
     applicationId = "com.aistudio.naijaprep.jambqx"
     minSdk = 24
     targetSdk = 36
-    versionCode = 1
-    versionName = "1.0"
+    versionCode = 2
+    versionName = "1.1.0"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -46,11 +46,18 @@ android {
     buildConfigField("String", "BUILTIN_OPENROUTER_API_KEY", "\"$openRouterKey\"")
   }
 
-  // Signing is intentionally not configured here. Use Android Studio's
-  // Build > Generate Signed Bundle / APK to sign the release artifact.
+  // Release APKs are debug-signed so GitHub release builds are directly
+  // installable and can update an existing sideloaded debug install. Replace
+  // with your own release keystore before distributing through an app store.
+  signingConfigs {
+    getByName("debug") {
+      // Uses the developer's standard Android debug keystore.
+    }
+  }
 
   buildTypes {
     release {
+      signingConfig = signingConfigs.getByName("debug")
       isCrunchPngs = false
       isMinifyEnabled = true
       isShrinkResources = true

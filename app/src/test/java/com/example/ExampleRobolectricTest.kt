@@ -466,6 +466,61 @@ class ExampleRobolectricTest {
     }
 
     @Test
+    fun `cleanup keeps bundled english 2013 and 2014 cells but purges earlier english years`() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)
+            .allowMainThreadQueries()
+            .build()
+
+        try {
+            val prefs = UserPreferencesRepository(context)
+            val repo = StudyRepository(
+                questionDao = db.questionDao(),
+                mistakeDao = db.mistakeDao(),
+                activeExamDao = db.activeExamDao(),
+                examHistoryDao = db.examHistoryDao(),
+                bookmarkDao = db.bookmarkDao(),
+                aiCacheDao = db.aiCacheDao(),
+                topicLessonDao = db.topicLessonDao(),
+                prefsRepo = prefs,
+                alocApiClient = AlocApiClient(),
+                aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
+            )
+            fun alocQuestion(id: String, subject: String, year: Int, text: String) = QuestionEntity(
+                id = id,
+                subject = subject,
+                year = year.toString(),
+                source = QuestionSource.ALOC.name,
+                topic = "Past Question ($year)",
+                section = "",
+                questionHtml = text,
+                optionA = "A",
+                optionB = "B",
+                optionC = "C",
+                optionD = "D",
+                correctOption = "a",
+                imageUrl = null,
+                baseExplanation = "",
+                createdAt = 300L
+            )
+            val english2012 = alocQuestion("aloc_english_legacy_2012", "english", 2012, "Earlier English question outside the bundle.")
+            val english2013 = alocQuestion("aloc_english_legacy_2013", "english", 2013, "Bundled 2013 English comprehension question.")
+            val english2014 = alocQuestion("aloc_english_legacy_2014", "english", 2014, "Bundled 2014 English lexis question.")
+            val physics2013 = alocQuestion("aloc_physics_old_2013", "physics", 2013, "Physics question that stays outside the window.")
+            db.questionDao().upsertAll(listOf(english2012, english2013, english2014, physics2013))
+
+            val removed = repo.cleanupOutdatedAlocQuestions(referenceYear = 2027)
+            assertEquals(2, removed)
+            assertNull(db.questionDao().getQuestionById(english2012.id))
+            assertNull(db.questionDao().getQuestionById(physics2013.id))
+            assertNotNull(db.questionDao().getQuestionById(english2013.id))
+            assertNotNull(db.questionDao().getQuestionById(english2014.id))
+        } finally {
+            db.close()
+        }
+    }
+
+    @Test
     fun `bundled importer includes legacy biology cells from assets`() = runBlocking {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)

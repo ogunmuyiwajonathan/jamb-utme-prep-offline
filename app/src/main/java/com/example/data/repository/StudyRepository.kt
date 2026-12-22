@@ -175,11 +175,14 @@ class StudyRepository(
         val allAloc = questionDao.getAllAlocQuestions()
         val outdatedIds = allAloc.filter { q ->
             // Bundled biology only exists in the legacy 2003–2012 range, so it
-            // uses its own floor instead of the 10-year UTME window.
-            val floor = if (q.subject.equals("biology", ignoreCase = true)) {
-                minOf(minYear, AlocSyllabusPolicy.LEGACY_BIOLOGY_MIN_YEAR)
-            } else {
-                minYear
+            // uses its own floor. Bundled English 2013/2014 cells also predate
+            // the 2015 floor; anything else stays on the rolling-window floor.
+            val floor = when {
+                q.subject.equals("biology", ignoreCase = true) ->
+                    minOf(minYear, AlocSyllabusPolicy.LEGACY_BIOLOGY_MIN_YEAR)
+                q.subject.equals("english", ignoreCase = true) ->
+                    minOf(minYear, AlocSyllabusPolicy.BUNDLED_ENGLISH_MIN_YEAR)
+                else -> minYear
             }
             !AlocSyllabusPolicy.isWithinRollingWindow(q.year, floor) ||
                 AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(

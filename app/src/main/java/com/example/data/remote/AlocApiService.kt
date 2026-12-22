@@ -62,6 +62,13 @@ object AlocSyllabusPolicy {
     const val LEGACY_BIOLOGY_MIN_YEAR = 2001
     const val BUNDLED_MIN_YEAR = LEGACY_BIOLOGY_MIN_YEAR
 
+    /**
+     * The bundled English pack includes 2013 and 2014 cells from the v1 archive.
+     * Those two years predate the 2015 window floor, so cleanup keeps English
+     * rows from 2013 upward; earlier English years still use the window floor.
+     */
+    const val BUNDLED_ENGLISH_MIN_YEAR = 2013
+
     fun currentYear(): Int {
         val deviceYear = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             LocalDate.now().year

@@ -1,21 +1,28 @@
 package com.example.ui.viewmodel
 
+import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
+import com.example.data.ai.DrillNoticeStore
 import com.example.data.ai.TopicDrillResult
 import com.example.data.local.AiDrillPackSummary
 import com.example.data.model.JambSubject
 import com.example.data.model.UiState
 import com.example.data.repository.StudyRepository
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
-class TopicDrillViewModel(private val repository: StudyRepository) : ViewModel() {
+class TopicDrillViewModel(
+    private val repository: StudyRepository,
+    private val noticeStore: DrillNoticeStore
+) : ViewModel() {
 
     private val _selectedSubject = MutableStateFlow(JambSubject.CHEMISTRY)
     val selectedSubject: StateFlow<JambSubject> = _selectedSubject.asStateFlow()
@@ -29,8 +36,31 @@ class TopicDrillViewModel(private val repository: StudyRepository) : ViewModel()
     private val _pastTopicCounts = MutableStateFlow<Map<String, Int>>(emptyMap())
     val pastTopicCounts: StateFlow<Map<String, Int>> = _pastTopicCounts.asStateFlow()
 
+    /** Saved-pack key (`subject_topic`) -> offline/sample notice for that pack. */
+    private val _savedPackNotices = MutableStateFlow<Map<String, String>>(emptyMap())
+    val savedPackNotices: StateFlow<Map<String, String>> = _savedPackNotices.asStateFlow()
+
     init {
         refreshPastTopicCounts()
+        refreshDrillNotices()
+    }
+
+    private fun refreshDrillNotices() {
+        viewModelScope.launch {
+            _savedPackNotices.value = withContext(Dispatchers.IO) {
+                runCatching { noticeStore.loadAll() }.getOrDefault(emptyMap())
+            }
+        }
+    }
+
+    private fun persistDrillNotice(drill: TopicDrillResult) {
+        viewModelScope.launch {
+            _savedPackNotices.value = withContext(Dispatchers.IO) {
+                runCatching {
+                    noticeStore.saveNotice(drill.subject, drill.topic, drill.fallbackNotice)
+                }.getOrDefault(_savedPackNotices.value)
+            }
+        }
     }
 
     val aiTutorNotice: StateFlow<String> = repository.aiTutorRepository.activeNoticeFlow.stateIn(
@@ -87,6 +117,7 @@ class TopicDrillViewModel(private val repository: StudyRepository) : ViewModel()
             val res = repository.generateAndSaveTopicDrill(subject.slug, topic)
             res.onSuccess { drill ->
                 _generationState.value = UiState.Success(drill)
+                persistDrillNotice(drill)
                 onReadyToQuiz(drill.subject, drill.topic)
             }.onFailure { err ->
                 _generationState.value = UiState.Error(err.localizedMessage ?: "Failed to generate topic drill.")
@@ -98,10 +129,13 @@ class TopicDrillViewModel(private val repository: StudyRepository) : ViewModel()
         _generationState.value = UiState.Idle
     }
 
-    class Factory(private val repository: StudyRepository) : ViewModelProvider.Factory {
+    class Factory(
+        private val repository: StudyRepository,
+        private val appContext: Context
+    ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {
-            return TopicDrillViewModel(repository) as T
+            return TopicDrillViewModel(repository, DrillNoticeStore(appContext)) as T
         }
     }
 }

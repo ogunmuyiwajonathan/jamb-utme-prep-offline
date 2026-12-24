@@ -1,648 +1,1144 @@
 {
-  "subject": "mathematics",
-  "year": 2020,
-  "fetchedAt": "2026-12-02T09:27:08.951364+00:00",
-  "count": 40,
-  "data": [
-    {
-      "id": "0acf1e87-db03-402b-9938-efa18fefd3da",
-      "question": "Simplify 1 + 2/3 - 3 ÷ (1 + 2/3 of 6/7).",
-      "option": {
-        "a": "8/33",
-        "b": "-8/33",
-        "c": "19/21",
-        "d": "16/35"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "e1f6da98-bff3-4a20-8363-ad45cdfa6b35",
-      "question": "Evaluate (0.12)³ × 0.315/2(0.006) correct to 3 decimal places.",
-      "option": {
-        "a": "0.024",
-        "b": "0.346",
-        "c": "0.045",
-        "d": "0.365"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "c26aa5e4-6500-4850-a8c4-b77300d9a076",
-      "question": "If kt² - vt - 6 = 0, make t the subject of the formula.",
-      "option": {
-        "a": "(v±√(v²+24k))/2k",
-        "b": "(v±√(v²-24k))/2k",
-        "c": "(v±√(v²+12k))/2k",
-        "d": "(v±√(v²-12k))/2k"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "9ebbe3e1-3ff8-49a5-80f1-f2bbdb8dd5aa",
-      "question": "Simplify √2/(√2-1) + √2/(√2+1).",
-      "option": {
-        "a": "1/4√2",
-        "b": "-4√2",
-        "c": "-1/4",
-        "d": "4"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "492b6b31-1e4a-4db3-abb7-3781a74aacce",
-      "question": "The sum of the first n terms of a linear sequence is Sn = n² + 2n. Determine the general term of the sequence.",
-      "option": {
-        "a": "n + 1",
-        "b": "2n + 1",
-        "c": "3n + 1",
-        "d": "4n + 1"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a491283e-4786-455d-865f-1bc4c92b3752",
-      "question": "A solid cylinder of radius 3cm has a total surface area of 72πcm². Find its height.",
-      "option": {
-        "a": "7cm",
-        "b": "9cm",
-        "c": "10cm",
-        "d": "12cm"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "d405d980-2011-44e2-a4f6-44441c3f37fc",
-      "question": "In the figure below, PQRS is a trapezium of area 14cm² in which PQ//RS. If PQ = 4cm and SR = 3cm, find the area of triangle SQR in cm².",
-      "option": {
-        "a": "9cm²",
-        "b": "8cm²",
-        "c": "6cm²",
-        "d": "4cm²"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/mathematics_mathematics_d405d980-2011-44e2-a4f6-44441c3f37fc.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "f76af6eb-2ec7-4c7e-afc5-f988662f8e0f",
-      "question": "In the diagram, ABCD is a square of side 3½cm and ADE is a quadrant of a circle. Find the area of the figure to the nearest whole number.",
-      "option": {
-        "a": "33cm²",
-        "b": "28cm²",
-        "c": "22cm²",
-        "d": "21cm²"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/mathematics_mathematics_f76af6eb-2ec7-4c7e-afc5-f988662f8e0f.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "7c2dba62-2b6d-4ae3-8515-8fe6cc4877d0",
-      "question": "Find the volume of the figure above.",
-      "option": {
-        "a": "608πcm³",
-        "b": "846πcm³",
-        "c": "578πcm³",
-        "d": "906πcm³"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_7c2dba62-2b6d-4ae3-8515-8fe6cc4877d0.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "659bef98-b2cb-44d2-baee-5f193438aa5e",
-      "question": "The sum of the interior angles of a polygon is 20 right angles. How many sides does the polygon have?",
-      "option": {
-        "a": "10",
-        "b": "12",
-        "c": "15",
-        "d": "18"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a7821a70-968a-43f7-a1fa-aa55d4a51339",
-      "question": "In the figure below, find the value of x.",
-      "option": {
-        "a": "54°",
-        "b": "25°",
-        "c": "29°",
-        "d": "45°"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/mathematics_mathematics_a7821a70-968a-43f7-a1fa-aa55d4a51339.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "3c8dc0cf-1d2f-40aa-a8c4-a022579b42d2",
-      "question": "In the figure below, find the <RTP.",
-      "option": {
-        "a": "65°",
-        "b": "55°",
-        "c": "45°",
-        "d": "35°"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_3c8dc0cf-1d2f-40aa-a8c4-a022579b42d2.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "597660c4-68ad-42e8-ae03-f5e2211f3778",
-      "question": "Given that 1.5^x = 243/32, find the value of x.",
-      "option": {
-        "a": "8",
-        "b": "7",
-        "c": "9",
-        "d": "5"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "ab02684f-1653-4830-8de7-1eccc77eeea4",
-      "question": "If log₂₇(3^(2x)) = -1, find the value of x.",
-      "option": {
-        "a": "4/3",
-        "b": "-2/3",
-        "c": "3/2",
-        "d": "-3/4"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "30d6046c-fb96-48e4-b271-a0aa1da1b304",
-      "question": "Solve x² - 2x - 8 > 0.",
-      "option": {
-        "a": "x < -2 or x > 4",
-        "b": "x < -4 or x > 2",
-        "c": "-2 < x < 4",
-        "d": "-4 < x < 2"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "8905ab7f-eb30-4b4b-a5f3-31e0beda35bb",
-      "question": "The roots of the quadratic equation 2x² - 3x + 2 = 0 are α and β. Find the value of α² + β².",
-      "option": {
-        "a": "2",
-        "b": "1/4",
-        "c": "4",
-        "d": "1/2"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "4a86db6d-54c4-4c31-84cc-2877d6d49d44",
-      "question": "The equation of the line in diagram below is",
-      "option": {
-        "a": "2x + 3y - 6 = 0",
-        "b": "3x + 2y - 6 = 0",
-        "c": "3x - 2y - 6 = 0",
-        "d": "2x - 3y + 6 = 0"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_4a86db6d-54c4-4c31-84cc-2877d6d49d44.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "84bf0e06-78cd-46c0-995e-1264ffe0fcc3",
-      "question": "Find the distance between the point R(5,2) and the point common to the lines x - 3y = 6 and 4x + 3y = 9.",
-      "option": {
-        "a": "5",
-        "b": "3√5",
-        "c": "5√3",
-        "d": "√5"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "3af45ff3-c4be-4353-8304-286654ebcecd",
-      "question": "The shaded area below represents",
-      "option": {
-        "a": "4x - 3y ≤ 12",
-        "b": "4x + 3y ≥ 12",
-        "c": "4x - 3y ≥ 12",
-        "d": "4x + 3y ≤ 12"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/mathematics_mathematics_3af45ff3-c4be-4353-8304-286654ebcecd.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "7eaba175-a5fc-44ef-89f0-7f2f0696a0e3",
-      "question": "The piechart below shows a house wife's expenditure in a month on some selected food items. If ₦12000 was spent on beans, how much was spent on yam?",
-      "option": {
-        "a": "₦8400",
-        "b": "₦9600",
-        "c": "₦6800",
-        "d": "₦7200"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": "images/mathematics_mathematics_7eaba175-a5fc-44ef-89f0-7f2f0696a0e3.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "606d205b-99b1-4724-a859-6f55a32ed26d",
-      "question": "If 40% is the pass mark, how many students passed the examination?",
-      "option": {
-        "a": "19",
-        "b": "22",
-        "c": "25",
-        "d": "31"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_606d205b-99b1-4724-a859-6f55a32ed26d.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "e5196943-2847-4f87-a29d-c66ee6679c46",
-      "question": "How many students scored 35 or 45 marks?",
-      "option": {
-        "a": "15",
-        "b": "23",
-        "c": "27",
-        "d": "34"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_e5196943-2847-4f87-a29d-c66ee6679c46.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "051a58f4-4850-414b-8aa9-469173a76908",
-      "question": "The table below shows the number of pupils in each age group in a class. What is the probability that a pupil chosen at random is at least 11 years old?",
-      "option": {
-        "a": "27/40",
-        "b": "17/20",
-        "c": "23/30",
-        "d": "33/40"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": "images/mathematics_mathematics_051a58f4-4850-414b-8aa9-469173a76908.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "0248cf82-1108-4a34-95f8-229bb5d5f6f9",
-      "question": "Find the median of the numbers: 11,2,3,8,7,4,1,6,10,9 and 8.",
-      "option": {
-        "a": "7.5",
-        "b": "6.0",
-        "c": "7.0",
-        "d": "8.5"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "6971c7f6-05ae-43f4-94a4-08edc0b59e3f",
-      "question": "What is the mean deviation of 2,3,4,5,6 and 4?",
-      "option": {
-        "a": "3.0",
-        "b": "2.0",
-        "c": "1.0",
-        "d": "4.0"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a8be1bc3-575c-4810-b307-500e404b4daf",
-      "question": "The cumulative frequency curve below shows the distribution of the scores of 30 students in a test. Find the 60th percentile score.",
-      "option": {
-        "a": "32.5",
-        "b": "34.2",
-        "c": "36.3",
-        "d": "37.6"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/mathematics_mathematics_a8be1bc3-575c-4810-b307-500e404b4daf.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "79d53471-4898-4356-864c-ceee9efde394",
-      "question": "In a class of 50 pupils, 35 like Science and 30 like History. What is the probability of selecting a pupil who likes both Science and History?",
-      "option": {
-        "a": "0.10",
-        "b": "0.30",
-        "c": "0.60",
-        "d": "0.70"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a37fcb60-fa08-4871-8d4e-0cded687c26d",
-      "question": "Two fair dice, each numbered 1,2,...6, are tossed together. Find the probability that they both show even numbers.",
-      "option": {
-        "a": "1/3",
-        "b": "1/4",
-        "c": "1/6",
-        "d": "1/12"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a6ce760f-4967-4194-8d06-2f732a696f0d",
-      "question": "Eight football clubs are to play in a league on home and away basis. How many matches are possible?",
-      "option": {
-        "a": "14",
-        "b": "28",
-        "c": "56",
-        "d": "128"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "c7b84548-9fd3-4e11-b5b0-6fca8760caf3",
-      "question": "If $P = \\begin{pmatrix} 1 & -2 \\\\ 3 & 4 \\end{pmatrix}$ and $Q = \\begin{pmatrix} -2 & 3 \\\\ 1 & 0 \\end{pmatrix}$, find PQ.",
-      "option": {
-        "a": "$\\begin{pmatrix} 4 & 1 \\\\ -2 & 9 \\end{pmatrix}$",
-        "b": "$\\begin{pmatrix} -4 & 1 \\\\ 2 & 9 \\end{pmatrix}$",
-        "c": "$\\begin{pmatrix} -4 & 3 \\\\ -2 & 13 \\end{pmatrix}$",
-        "d": "$\\begin{pmatrix} -4 & 3 \\\\ -2 & 9 \\end{pmatrix}$"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/mathematics_mathematics_c7b84548-9fd3-4e11-b5b0-6fca8760caf3.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "fc6bbc08-2f4d-4e4c-b44e-5a0a0274884a",
-      "question": "Evaluate $\\begin{vmatrix} 2 & -3 & 1 \\\\ 0 & 1 & -2 \\\\ 1 & 2 & -3 \\end{vmatrix}$.",
-      "option": {
-        "a": "-7",
-        "b": "5",
-        "c": "-5",
-        "d": "7"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/mathematics_mathematics_fc6bbc08-2f4d-4e4c-b44e-5a0a0274884a.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "d5d02594-c339-4a05-ac78-6fa5df99bce7",
-      "question": "If $\\begin{vmatrix} 2x & -2 \\\\ 2 & 5 \\end{vmatrix} = \\begin{vmatrix} x & 4 \\\\ 3 & 2 \\end{vmatrix}$, find the value of x.",
-      "option": {
-        "a": "3",
-        "b": "2",
-        "c": "-2",
-        "d": "-1"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/mathematics_mathematics_d5d02594-c339-4a05-ac78-6fa5df99bce7.jpg",
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "41354b87-b84d-4baf-a9ba-f74a64916fea",
-      "question": "If y = 2x² - 3x + 2, find the value of x for which y is minimum.",
-      "option": {
-        "a": "1/4",
-        "b": "3/4",
-        "c": "3",
-        "d": "4"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "b2b6b668-01d2-40af-9a6c-9dcba9196aad",
-      "question": "The polynomial 2x³ + x² - 3x + p has a remainder 20 when divided by (x-2). Find the value of constant p.",
-      "option": {
-        "a": "8",
-        "b": "6",
-        "c": "-6",
-        "d": "-8"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "4d77ef47-13fe-4648-a058-5c7b64bbb0ea",
-      "question": "If ₦225.00 yields ₦27.00 in x years as simple interest at the rate of 4% per annum, find x.",
-      "option": {
-        "a": "3",
-        "b": "4",
-        "c": "12",
-        "d": "27"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "7f6f8521-333e-4f6b-bf62-98ffca8c2b61",
-      "question": "Alhaji Salami bought five (5) goats for ₦25000. He sold them to make a profit of 40%. How much did he sell each goat, if they were all sold at the same rate?",
-      "option": {
-        "a": "₦1000",
-        "b": "₦9000",
-        "c": "₦8000",
-        "d": "₦7000"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "ee0e2981-f022-4d44-8020-c70c2850f988",
-      "question": "Evaluate (sin30° - cos30°)/sin60° in surd form.",
-      "option": {
-        "a": "1/3(√3-3)",
-        "b": "3(1-√3)",
-        "c": "3-√3",
-        "d": "3(√3-3)"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "8833f599-6f63-4b43-abd6-9383f098b783",
-      "question": "If tanθ = 18/15, evaluate (sinθ - 1)/(cosθ(1-cosθ)).",
-      "option": {
-        "a": "-63/10",
-        "b": "51/10",
-        "c": "63/10",
-        "d": "-51/10"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "7432ba40-bc5a-4a7f-9cae-42f0ab5ba0ce",
-      "question": "Aloma left her home and travelled 20km on a bearing of 045°. He then went South wards until he was 20km from the starting point. How far South wards did he go?",
-      "option": {
-        "a": "40√2km",
-        "b": "20√2km",
-        "c": "25√2km",
-        "d": "30√2km"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "c06639d9-b8eb-4a8a-b215-3a6b0d227d00",
-      "question": "P(60°N, 40°W) and Q(60°N, 140°E) are two points on the earth's surface. What is the ratio of their small circle distance to their great circle distance?",
-      "option": {
-        "a": "3:4",
-        "b": "3:2",
-        "c": "4:3",
-        "d": "2:3"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2020",
-      "subject": "mathematics",
-      "section": ""
-    }
-  ]
+ "subject": "mathematics",
+ "year": 2020,
+ "fetchedAt": "2026-12-02T09:27:08.951364+00:00",
+ "count": 71,
+ "data": [
+  {
+   "id": "0acf1e87-db03-402b-9938-efa18fefd3da",
+   "question": "Simplify 1 + 2/3 - 3 ÷ (1 + 2/3 of 6/7).",
+   "option": {
+    "a": "8/33",
+    "b": "-8/33",
+    "c": "19/21",
+    "d": "16/35"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e1f6da98-bff3-4a20-8363-ad45cdfa6b35",
+   "question": "Evaluate (0.12)³ × 0.315/2(0.006) correct to 3 decimal places.",
+   "option": {
+    "a": "0.024",
+    "b": "0.346",
+    "c": "0.045",
+    "d": "0.365"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c26aa5e4-6500-4850-a8c4-b77300d9a076",
+   "question": "If kt² - vt - 6 = 0, make t the subject of the formula.",
+   "option": {
+    "a": "(v±√(v²+24k))/2k",
+    "b": "(v±√(v²-24k))/2k",
+    "c": "(v±√(v²+12k))/2k",
+    "d": "(v±√(v²-12k))/2k"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9ebbe3e1-3ff8-49a5-80f1-f2bbdb8dd5aa",
+   "question": "Simplify √2/(√2-1) + √2/(√2+1).",
+   "option": {
+    "a": "1/4√2",
+    "b": "-4√2",
+    "c": "-1/4",
+    "d": "4"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "492b6b31-1e4a-4db3-abb7-3781a74aacce",
+   "question": "The sum of the first n terms of a linear sequence is Sn = n² + 2n. Determine the general term of the sequence.",
+   "option": {
+    "a": "n + 1",
+    "b": "2n + 1",
+    "c": "3n + 1",
+    "d": "4n + 1"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a491283e-4786-455d-865f-1bc4c92b3752",
+   "question": "A solid cylinder of radius 3cm has a total surface area of 72πcm². Find its height.",
+   "option": {
+    "a": "7cm",
+    "b": "9cm",
+    "c": "10cm",
+    "d": "12cm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d405d980-2011-44e2-a4f6-44441c3f37fc",
+   "question": "In the figure below, PQRS is a trapezium of area 14cm² in which PQ//RS. If PQ = 4cm and SR = 3cm, find the area of triangle SQR in cm².",
+   "option": {
+    "a": "9cm²",
+    "b": "8cm²",
+    "c": "6cm²",
+    "d": "4cm²"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/mathematics_mathematics_d405d980-2011-44e2-a4f6-44441c3f37fc.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f76af6eb-2ec7-4c7e-afc5-f988662f8e0f",
+   "question": "In the diagram, ABCD is a square of side 3½cm and ADE is a quadrant of a circle. Find the area of the figure to the nearest whole number.",
+   "option": {
+    "a": "33cm²",
+    "b": "28cm²",
+    "c": "22cm²",
+    "d": "21cm²"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/mathematics_mathematics_f76af6eb-2ec7-4c7e-afc5-f988662f8e0f.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "7c2dba62-2b6d-4ae3-8515-8fe6cc4877d0",
+   "question": "Find the volume of the figure above.",
+   "option": {
+    "a": "608πcm³",
+    "b": "846πcm³",
+    "c": "578πcm³",
+    "d": "906πcm³"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_7c2dba62-2b6d-4ae3-8515-8fe6cc4877d0.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "659bef98-b2cb-44d2-baee-5f193438aa5e",
+   "question": "The sum of the interior angles of a polygon is 20 right angles. How many sides does the polygon have?",
+   "option": {
+    "a": "10",
+    "b": "12",
+    "c": "15",
+    "d": "18"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a7821a70-968a-43f7-a1fa-aa55d4a51339",
+   "question": "In the figure below, find the value of x.",
+   "option": {
+    "a": "54°",
+    "b": "25°",
+    "c": "29°",
+    "d": "45°"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/mathematics_mathematics_a7821a70-968a-43f7-a1fa-aa55d4a51339.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3c8dc0cf-1d2f-40aa-a8c4-a022579b42d2",
+   "question": "In the figure below, find the <RTP.",
+   "option": {
+    "a": "65°",
+    "b": "55°",
+    "c": "45°",
+    "d": "35°"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_3c8dc0cf-1d2f-40aa-a8c4-a022579b42d2.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "597660c4-68ad-42e8-ae03-f5e2211f3778",
+   "question": "Given that 1.5^x = 243/32, find the value of x.",
+   "option": {
+    "a": "8",
+    "b": "7",
+    "c": "9",
+    "d": "5"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ab02684f-1653-4830-8de7-1eccc77eeea4",
+   "question": "If log₂₇(3^(2x)) = -1, find the value of x.",
+   "option": {
+    "a": "4/3",
+    "b": "-2/3",
+    "c": "3/2",
+    "d": "-3/4"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "30d6046c-fb96-48e4-b271-a0aa1da1b304",
+   "question": "Solve x² - 2x - 8 > 0.",
+   "option": {
+    "a": "x < -2 or x > 4",
+    "b": "x < -4 or x > 2",
+    "c": "-2 < x < 4",
+    "d": "-4 < x < 2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8905ab7f-eb30-4b4b-a5f3-31e0beda35bb",
+   "question": "The roots of the quadratic equation 2x² - 3x + 2 = 0 are α and β. Find the value of α² + β².",
+   "option": {
+    "a": "2",
+    "b": "1/4",
+    "c": "4",
+    "d": "1/2"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "4a86db6d-54c4-4c31-84cc-2877d6d49d44",
+   "question": "The equation of the line in diagram below is",
+   "option": {
+    "a": "2x + 3y - 6 = 0",
+    "b": "3x + 2y - 6 = 0",
+    "c": "3x - 2y - 6 = 0",
+    "d": "2x - 3y + 6 = 0"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_4a86db6d-54c4-4c31-84cc-2877d6d49d44.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "84bf0e06-78cd-46c0-995e-1264ffe0fcc3",
+   "question": "Find the distance between the point R(5,2) and the point common to the lines x - 3y = 6 and 4x + 3y = 9.",
+   "option": {
+    "a": "5",
+    "b": "3√5",
+    "c": "5√3",
+    "d": "√5"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3af45ff3-c4be-4353-8304-286654ebcecd",
+   "question": "The shaded area below represents",
+   "option": {
+    "a": "4x - 3y ≤ 12",
+    "b": "4x + 3y ≥ 12",
+    "c": "4x - 3y ≥ 12",
+    "d": "4x + 3y ≤ 12"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/mathematics_mathematics_3af45ff3-c4be-4353-8304-286654ebcecd.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "7eaba175-a5fc-44ef-89f0-7f2f0696a0e3",
+   "question": "The piechart below shows a house wife's expenditure in a month on some selected food items. If ₦12000 was spent on beans, how much was spent on yam?",
+   "option": {
+    "a": "₦8400",
+    "b": "₦9600",
+    "c": "₦6800",
+    "d": "₦7200"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/mathematics_mathematics_7eaba175-a5fc-44ef-89f0-7f2f0696a0e3.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "606d205b-99b1-4724-a859-6f55a32ed26d",
+   "question": "If 40% is the pass mark, how many students passed the examination?",
+   "option": {
+    "a": "19",
+    "b": "22",
+    "c": "25",
+    "d": "31"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_606d205b-99b1-4724-a859-6f55a32ed26d.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e5196943-2847-4f87-a29d-c66ee6679c46",
+   "question": "How many students scored 35 or 45 marks?",
+   "option": {
+    "a": "15",
+    "b": "23",
+    "c": "27",
+    "d": "34"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_e5196943-2847-4f87-a29d-c66ee6679c46.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "051a58f4-4850-414b-8aa9-469173a76908",
+   "question": "The table below shows the number of pupils in each age group in a class. What is the probability that a pupil chosen at random is at least 11 years old?",
+   "option": {
+    "a": "27/40",
+    "b": "17/20",
+    "c": "23/30",
+    "d": "33/40"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/mathematics_mathematics_051a58f4-4850-414b-8aa9-469173a76908.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "0248cf82-1108-4a34-95f8-229bb5d5f6f9",
+   "question": "Find the median of the numbers: 11,2,3,8,7,4,1,6,10,9 and 8.",
+   "option": {
+    "a": "7.5",
+    "b": "6.0",
+    "c": "7.0",
+    "d": "8.5"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6971c7f6-05ae-43f4-94a4-08edc0b59e3f",
+   "question": "What is the mean deviation of 2,3,4,5,6 and 4?",
+   "option": {
+    "a": "3.0",
+    "b": "2.0",
+    "c": "1.0",
+    "d": "4.0"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a8be1bc3-575c-4810-b307-500e404b4daf",
+   "question": "The cumulative frequency curve below shows the distribution of the scores of 30 students in a test. Find the 60th percentile score.",
+   "option": {
+    "a": "32.5",
+    "b": "34.2",
+    "c": "36.3",
+    "d": "37.6"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/mathematics_mathematics_a8be1bc3-575c-4810-b307-500e404b4daf.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "79d53471-4898-4356-864c-ceee9efde394",
+   "question": "In a class of 50 pupils, 35 like Science and 30 like History. What is the probability of selecting a pupil who likes both Science and History?",
+   "option": {
+    "a": "0.10",
+    "b": "0.30",
+    "c": "0.60",
+    "d": "0.70"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a37fcb60-fa08-4871-8d4e-0cded687c26d",
+   "question": "Two fair dice, each numbered 1,2,...6, are tossed together. Find the probability that they both show even numbers.",
+   "option": {
+    "a": "1/3",
+    "b": "1/4",
+    "c": "1/6",
+    "d": "1/12"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a6ce760f-4967-4194-8d06-2f732a696f0d",
+   "question": "Eight football clubs are to play in a league on home and away basis. How many matches are possible?",
+   "option": {
+    "a": "14",
+    "b": "28",
+    "c": "56",
+    "d": "128"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c7b84548-9fd3-4e11-b5b0-6fca8760caf3",
+   "question": "If $P = \\begin{pmatrix} 1 & -2 \\\\ 3 & 4 \\end{pmatrix}$ and $Q = \\begin{pmatrix} -2 & 3 \\\\ 1 & 0 \\end{pmatrix}$, find PQ.",
+   "option": {
+    "a": "$\\begin{pmatrix} 4 & 1 \\\\ -2 & 9 \\end{pmatrix}$",
+    "b": "$\\begin{pmatrix} -4 & 1 \\\\ 2 & 9 \\end{pmatrix}$",
+    "c": "$\\begin{pmatrix} -4 & 3 \\\\ -2 & 13 \\end{pmatrix}$",
+    "d": "$\\begin{pmatrix} -4 & 3 \\\\ -2 & 9 \\end{pmatrix}$"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/mathematics_mathematics_c7b84548-9fd3-4e11-b5b0-6fca8760caf3.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "fc6bbc08-2f4d-4e4c-b44e-5a0a0274884a",
+   "question": "Evaluate $\\begin{vmatrix} 2 & -3 & 1 \\\\ 0 & 1 & -2 \\\\ 1 & 2 & -3 \\end{vmatrix}$.",
+   "option": {
+    "a": "-7",
+    "b": "5",
+    "c": "-5",
+    "d": "7"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/mathematics_mathematics_fc6bbc08-2f4d-4e4c-b44e-5a0a0274884a.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d5d02594-c339-4a05-ac78-6fa5df99bce7",
+   "question": "If $\\begin{vmatrix} 2x & -2 \\\\ 2 & 5 \\end{vmatrix} = \\begin{vmatrix} x & 4 \\\\ 3 & 2 \\end{vmatrix}$, find the value of x.",
+   "option": {
+    "a": "3",
+    "b": "2",
+    "c": "-2",
+    "d": "-1"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/mathematics_mathematics_d5d02594-c339-4a05-ac78-6fa5df99bce7.jpg",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "41354b87-b84d-4baf-a9ba-f74a64916fea",
+   "question": "If y = 2x² - 3x + 2, find the value of x for which y is minimum.",
+   "option": {
+    "a": "1/4",
+    "b": "3/4",
+    "c": "3",
+    "d": "4"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "b2b6b668-01d2-40af-9a6c-9dcba9196aad",
+   "question": "The polynomial 2x³ + x² - 3x + p has a remainder 20 when divided by (x-2). Find the value of constant p.",
+   "option": {
+    "a": "8",
+    "b": "6",
+    "c": "-6",
+    "d": "-8"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "4d77ef47-13fe-4648-a058-5c7b64bbb0ea",
+   "question": "If ₦225.00 yields ₦27.00 in x years as simple interest at the rate of 4% per annum, find x.",
+   "option": {
+    "a": "3",
+    "b": "4",
+    "c": "12",
+    "d": "27"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "7f6f8521-333e-4f6b-bf62-98ffca8c2b61",
+   "question": "Alhaji Salami bought five (5) goats for ₦25000. He sold them to make a profit of 40%. How much did he sell each goat, if they were all sold at the same rate?",
+   "option": {
+    "a": "₦1000",
+    "b": "₦9000",
+    "c": "₦8000",
+    "d": "₦7000"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ee0e2981-f022-4d44-8020-c70c2850f988",
+   "question": "Evaluate (sin30° - cos30°)/sin60° in surd form.",
+   "option": {
+    "a": "1/3(√3-3)",
+    "b": "3(1-√3)",
+    "c": "3-√3",
+    "d": "3(√3-3)"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8833f599-6f63-4b43-abd6-9383f098b783",
+   "question": "If tanθ = 18/15, evaluate (sinθ - 1)/(cosθ(1-cosθ)).",
+   "option": {
+    "a": "-63/10",
+    "b": "51/10",
+    "c": "63/10",
+    "d": "-51/10"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "7432ba40-bc5a-4a7f-9cae-42f0ab5ba0ce",
+   "question": "Aloma left her home and travelled 20km on a bearing of 045°. He then went South wards until he was 20km from the starting point. How far South wards did he go?",
+   "option": {
+    "a": "40√2km",
+    "b": "20√2km",
+    "c": "25√2km",
+    "d": "30√2km"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c06639d9-b8eb-4a8a-b215-3a6b0d227d00",
+   "question": "P(60°N, 40°W) and Q(60°N, 140°E) are two points on the earth's surface. What is the ratio of their small circle distance to their great circle distance?",
+   "option": {
+    "a": "3:4",
+    "b": "3:2",
+    "c": "4:3",
+    "d": "2:3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2579",
+   "question": "<p>The graph of f(x) = x<sup>2</sup> - 5x + 6 crosses the x-axis at the points&nbsp;</p>",
+   "option": {
+    "a": "<p>(-6, 0), (-1, 0)</p>",
+    "b": "<p>(-3, 0), (-2, 0)</p>",
+    "c": "<p>(-6, 0), (1, 0)</p>",
+    "d": "<p>(2, 0), (3, 0)</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given f(x) = x<sup>2 </sup>- 5x + 6</p><p>= x<sup>2</sup> - 2x - 3x + 6<br>= x(x - 2) - 3(x - 2)</p><p>= (x - 2)(x - 3)</p><p>At the point of crossing the x-axis, f(x) = 0</p><p>= (x - 2)(x - 3) = 0</p><p>Either x - 2 = 0 or x - 3 = 0</p><p>x = 2 or x = 3</p><p>(2, 0) (3, 0)</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2580",
+   "question": "<p>Factorize completely the expression </p><p>abx<sup>2</sup>+ 6y - 3ax - 2byx</p>",
+   "option": {
+    "a": "<p>(ax - 2y) (bx - 3)</p>",
+    "b": "<p>(bx + 3) (2y - ax)</p>",
+    "c": "<p>(bx + 3) (ax - 2y)</p>",
+    "d": "<p>(ax -2y) (ax-b)</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given: abx<sup>2</sup> + 6y - 3ax - 2byx</p><p>Rearranging we have:</p><p>abx2 - 3ax + 6y - 2byx</p><p>ax(bx - 3) - 2y(bx - 3)</p><p>(ax - 2y)(bx - 3)</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2581",
+   "question": "<p>Solve the following inequality (x - 3) (x - 4)&nbsp;≤&nbsp;0&nbsp;</p>",
+   "option": {
+    "a": "<p>3&nbsp;≤ x&nbsp;≤ 4</p>",
+    "b": "<p>3&nbsp;<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">&lt; x &lt; 4</span></p>",
+    "c": "<p>3&nbsp;≤ x &lt; 4</p>",
+    "d": "<p>3 &lt; x ≤ 4</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"letter-spacing: 0.4992px;\">(x - 3) (x - 4)&nbsp;≤&nbsp;0&nbsp;</span></p><p><span style=\"letter-spacing: 0.4992px;\">x - 3 <u>&gt;</u> 0 or x - 4 <u>&lt;</u> 0</span></p><p><span style=\"letter-spacing: 0.4992px;\">x&nbsp;</span><u style=\"letter-spacing: 0.4992px;\">&gt;</u><span style=\"letter-spacing: 0.4992px;\">&nbsp;3 or x&nbsp;</span><u style=\"letter-spacing: 0.4992px;\">&lt;</u><span style=\"letter-spacing: 0.4992px;\">&nbsp;4</span></p><p>∴ 3 <u>&lt;</u> x <u>&lt;</u> 4<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2582",
+   "question": "<p>The 4th term of an A.P. is 13 while the 10th term is 31. </p><p>Find the 21st term&nbsp;</p>",
+   "option": {
+    "a": "<p>175</p>",
+    "b": "<p>85</p>",
+    "c": "<p>64</p>",
+    "d": "<p>45</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The nth term of an A.P is defined as:</p><p>T<sub>n</sub> = a&nbsp; + (n - 1)d</p><p>Where a = first term,</p><p>d = common difference</p><p>So, when n = 4</p><p>T<sub>4</sub> = a + (4 - 1)d = 13 ------(1)</p><p>Similarly,</p><p>a + 9d = 31 ------(2)</p><p>Subtract equation (1) from (2)</p><p>6d = 18</p><p>d = 18/6 = 3</p><p>d = 3</p><p>from (1) put d = 3</p><p>a + 3 x 3 = 13</p><p>a = 13 - 9 = 4</p><p>But T<sub>21 </sub>= a + 20d</p><p>= 4 + (20 x 3)</p><p>= 4 + 60</p><p>= 64</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2583",
+   "question": "<p>If (1PO3)<sub>4</sub> = 115<sub>10</sub> find P.A</p>",
+   "option": {
+    "a": "<p>0</p>",
+    "b": "<p>1</p>",
+    "c": "<p>2</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(1P03)₄ = 115₁₀</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Convert from base 4 to base 10:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1 × 4³ + P × 4² + 0 × 4¹ + 3 × 4⁰ = 115</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">64 + 16P + 0 + 3 = 115</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">67 + 16P = 115</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">16P = 115 − 67</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">16P = 48</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = 48/16</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = 3</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2584",
+   "question": "<p>Evaluate 64.764<sup>2</sup> - 35.236<sup>2</sup> correct to 3 significant figures&nbsp;</p>",
+   "option": {
+    "a": "<p>2960</p>",
+    "b": "<p>2950</p>",
+    "c": "<p>2860</p>",
+    "d": "<p>2850</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Calculator work</p><p>64.764<sup>2</sup> - 35.236<sup>2</sup> = 2952.8</p><p>= 2950 (to 3 significant figures)</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2585",
+   "question": "<p>Find the value of (0.006)<sup>3</sup> + (0.0004)<sup>3</sup> in standard form&nbsp;</p>",
+   "option": {
+    "a": "<p>2.8 x 10<sup> -9</sup></p>",
+    "b": "<p>2.8 x 10<sup>-8</sup></p>",
+    "c": "<p>2.8 x 10<sup>-7</sup></p>",
+    "d": "<p>2.8 x 10<sup> -6</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>(0.006)<sup>3</sup> = 0.000000216</p><p>(0.004)<sup>3</sup> = 0.000000064</p><p>∴ (0.006)<sup>3</sup> + (0.004)<sup>3</sup> = 0.000000280</p><p>= 2.8 x 10<sup>-7</sup></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2586",
+   "question": "<p>Given that log<sub>a</sub> 2 = 0.693 and log<sub>a</sub>3 = 1.097, find log 13.5</p>",
+   "option": {
+    "a": "<p>1.404</p>",
+    "b": "<p>1.790</p>",
+    "c": "<p>2.598</p>",
+    "d": "<p>2.790</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Log<sub>a</sub> 13.5 = Log<sub>a</sub> (27/2)</p><p>= Log<sub>a</sub> (<u>3 x 3 x 3</u>)<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2</p><p>= Log (3<sup>3</sup>/2)</p><p>= Log<sub>a</sub> 3<sup>3</sup> - Log<sub>a</sub> 2</p><p>= 3(1.097) - 0.693</p><p>= 3.291 - 0.693</p><p>= 2.598</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2587",
+   "question": "<p>Simplify log<sub>2&nbsp;</sub>96&nbsp; - 2log<sub>2&nbsp;</sub>6</p>",
+   "option": {
+    "a": "<p>2-log<sub>2</sub> 3</p>",
+    "b": "<p>3-log<sub>2</sub> 3</p>",
+    "c": "<p>log<sub>2</sub> 3 - 3</p>",
+    "d": "<p>log<sub>2</sub> 3 - 2</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"letter-spacing: 0.4992px;\">Log</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2&nbsp;</sub><span style=\"letter-spacing: 0.4992px;\">96&nbsp; - 2Log</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2&nbsp;</sub><span style=\"letter-spacing: 0.4992px;\">6 = L</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">og</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">2&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">96&nbsp; - Log</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">2&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">6<sup>2</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">= Log<sub>2</sub> 96 - Log<sub>2</sub> 36</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">= Log<sub>2</sub> (96/36)<sup>2</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">= Log<sub>2</sub> (8/3)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">= Log<sub>2</sub> 8 - Log<sub>2</sub> 3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">= 3 - Log<sub>2</sub>3<br></span><br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2588",
+   "question": "<p><br></p>",
+   "option": {
+    "a": "<p>3/8</p>",
+    "b": "<p>3/4</p>",
+    "c": "<p>4/5</p>",
+    "d": "<p>5/4</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/jambpro_mathematics_a36c0a60522aadd4.png",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2589",
+   "question": "<p>A cylindrical drum of diameter 56cm contains 123.2 litres of oil when full. </p><p>Find the height of the drum in centimetres (p = 22/7)</p>",
+   "option": {
+    "a": "<p>12.5</p>",
+    "b": "<p>25.0</p>",
+    "c": "<p>45.0</p>",
+    "d": "<p>50.00</p>"
+   },
+   "answer": "d",
+   "solution": "<p>For a cylinder volume is&nbsp;</p><p>V =&nbsp;πr<sup>2</sup>h</p><p>But 1 litre = 1dm<sup>3</sup> = 1000cm<sup>3</sup></p><p>So that r = 56/2 = 28 cm</p><p>But V = 123.2 litres = 123200 cm<sup>3</sup></p><p>123200 = 22/7 x 28 x 28 x h</p><p>123200 = 2064h</p><p>h = <u>123200</u><br>&nbsp; &nbsp; &nbsp; &nbsp;2064</p><p>= 50 cm</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2590",
+   "question": "<p>The sum of two numbers is twice their difference. </p><p>If the difference of the two numbers is p, find the larger of the two numbers&nbsp;</p>",
+   "option": {
+    "a": "<p>p/2</p>",
+    "b": "<p>3p/p</p>",
+    "c": "<p>5p/2</p>",
+    "d": "<p>3p/2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L − S = p</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The sum of the numbers is twice their difference:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L + S = 2p</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Adding the two equations:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(L − S) + (L + S) = p + 2p</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2L = 3p</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L = 3p/2</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2591",
+   "question": "<p>The first term of a geometrical progression is twice its common ratio. </p><p>Find the progression if its sum to infinity is 8</p>",
+   "option": {
+    "a": "<p>8/5</p>",
+    "b": "<p>8/3</p>",
+    "c": "<p>72/25</p>",
+    "d": "<p>56/9</p>"
+   },
+   "answer": "c",
+   "solution": "<p>S<sub>n </sub>= 8 =&nbsp;<u> &nbsp;a&nbsp; &nbsp;</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1 - r</p><p>But a = 2r</p><p>8 =&nbsp;<u>&nbsp; 2r&nbsp;</u><br>&nbsp; &nbsp; &nbsp; 1 -r</p><p>8(1 - r) = 2r</p><p>4(1 -r) = r</p><p>4 - 4r = r</p><p>4 = 5r&nbsp;</p><p>r = 4/5</p><p>a = 2(4/5) = 8/5</p><p>First term = 8/5</p><p>Second = 8/5 x 4/5 = 32/25</p><p>Sum of the first two terms is</p><p>8/5 + 32/25&nbsp;</p><p>= 72/25</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2592",
+   "question": "<p>If m*n = (n − m)/(mn), evaluate -3*4</p>",
+   "option": {
+    "a": "<p>-25/12</p>",
+    "b": "<p>-7/12</p>",
+    "c": "<p>7/12</p>",
+    "d": "<p>25/12</p>"
+   },
+   "answer": "c",
+   "solution": "<p>m * n = (n − m)/(mn)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Then:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−3 * 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= [4 − (−3)]/[(-3)(4)]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 7/12</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2593",
+   "question": "<p>A binary operation * is defined by a*b = ab + a + b for any real number a and b. </p><p>If the identity element is zero, find the inverse of 2 under this operation&nbsp;</p>",
+   "option": {
+    "a": "<p>2/3&nbsp;</p>",
+    "b": "<p>1/2</p>",
+    "c": "<p>-1/2</p>",
+    "d": "<p>-2/3</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Since the identity element is zero,</p><p>Let m be the inverse of 2 the 2*m = 0</p><p>But a*b = ab + a + b</p><p>2m + 2 + m = 0</p><p>3m = -2</p><p>m = -2/3</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2597",
+   "question": "<p>What is the value of r if the distance between the points (4, 2) and (1, r) is 3 units&nbsp;</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Distance between (4, 2) and (1, r) is 3 units.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using the distance formula:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">√[(4 − 1)² + (2 − r)²] = 3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Square both sides:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(4 − 1)² + (2 − r)² = 3²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3² + (2 − r)² = 9</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">9 + (2 − r)² = 9</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(2 − r)² = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2 − r = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r = 2</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2598",
+   "question": "<p>Raila has 7 different posters to be hanged in her bedroom, living room and kitchen. </p><p>Assuming she has plans to place at&nbsp; least a poster in each of the three rooms, how many choices does she have?</p>",
+   "option": {
+    "a": "<p>49</p>",
+    "b": "<p>170</p>",
+    "c": "<p>21</p>",
+    "d": "<p>210</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The posters can be hanged in 7 permutations 3 ways. i.e.</p><p><sup>7</sup>P<sub>3</sub> =&nbsp; <u>&nbsp; &nbsp; 7 !&nbsp; &nbsp;&nbsp;</u> &nbsp; = <u>7 x 6 x 5 x 4 !</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;(7 - 3)!&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;4 !</p><p>= 7 x 6 x 5 </p><p>= 210 ways</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2601",
+   "question": "<p>Solve for x and y respectively in the simultaneous equations -2x - 5y = 3 and x + 3y = 0</p>",
+   "option": {
+    "a": "<p>-3, -9</p>",
+    "b": "<p>9, -3</p>",
+    "c": "<p>-9, 3</p>",
+    "d": "<p>3, -9</p>"
+   },
+   "answer": "c",
+   "solution": "<p>-2x - 5y = 3 ------(1)</p><p>x + 3y = 0 ------(2)</p><p>Multiply equation (2) by 2</p><p>2x + 6y = 0 ------(3)</p><p>Add (1) + (3)</p><p>y = 3</p><p>From equation (2)</p><p>x + 3(3) = 0</p><p>x + 9 = 0</p><p>x = -9</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2602",
+   "question": "<p>Factorize 9p<sup>2</sup> - q<sup>2</sup> + 6qr - 9r<sup>2</sup></p>",
+   "option": {
+    "a": "<p>(3p-3q+r) (3p-q-3r)</p>",
+    "b": "<p>(6p-3q-3r) (3p-q-4r)</p>",
+    "c": "<p>(3p-q+3r) (3p-q-3r)</p>",
+    "d": "<p>(3q-p+3r)(3q-p+3r)</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Another way of writing : 9p<sup>2</sup> - q<sup>2</sup> + 6qr - 9r<sup>2</sup> is</p><p>9p<sup>2</sup> + 9pr - 9pr + 3pq - 3pq + 6qr - q<sup>2</sup> - 9r<sup>2</sup></p><p>So that</p><p>(9p<sup>2</sup> - 3pq + 9pr) + (3pq - q<sup>2</sup> + 3qr) + (-9pr + 3q - qr<sup>2</sup>)</p><p>3p(3p - q + 3r) + q(3p - q +3r) - 3r(3p - q + 3r)</p><p>(3p - q + 3r) (3p + q - 3r)</p><p>Hence: 9p2 - q2 + 6qr - 3r2 = (3p - q + 3r) (3p + q - 3r)</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2604",
+   "question": "<p>A man invested a sum of #280.00 partly at 5%and partly at 4%. If the total interest is #12.90 &nbsp; per annum , If the amount invested at 5%</p>",
+   "option": {
+    "a": "<p>#14.00</p>",
+    "b": "<p>120.00</p>",
+    "c": "<p>#140.00</p>",
+    "d": "<p>#160.00</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Let the amount invested at 5% and 4% be P<sub>1</sub> and P<sub>2</sub> respectively,</p><p>P1 + P2 = 280 ------(1)</p><p>Interest at 5% is&nbsp;</p><p><u>P<sub>1</sub> x 5 x 1</u> = 0.05 P<sub>1</sub><br>&nbsp; &nbsp; 100</p><p>Interest at 4% is&nbsp;</p><p><u>P<sub>2</sub> x 4 x 1</u> = 0.04 P<sub>2</sub><br>&nbsp; &nbsp; &nbsp; 100</p><p>But 0.05P<sub>1</sub> + 0.04P<sub>2</sub> = 12.80</p><p>= 5P<sub>1</sub> + 4P<sub>2</sub> = 1280 ------(2)</p><p>Multiply equation (1) by 4</p><p>4P<sub>1 </sub>+ 4P<sub>2</sub> = 1120 ------(3)</p><p>Equation (2) - (3) we have</p><p>P<sub>1 </sub>= 1280 - 1120</p><p>= 160</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7347",
+   "question": "<p>Express&nbsp;&nbsp; &nbsp; &nbsp;<mark>5x-12</mark>&nbsp; &nbsp; &nbsp; &nbsp;in partial fractions&nbsp;<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;(x-2) (x-3)&nbsp;&nbsp;</p>",
+   "option": {
+    "a": "<p><u>2</u>&nbsp;-&nbsp; &nbsp;<u>&nbsp; &nbsp;3&nbsp;&nbsp;</u>&nbsp;<br>x-2&nbsp; &nbsp;x-3</p>",
+    "b": "<p><u>2</u>&nbsp; &nbsp;+&nbsp;<u>&nbsp; 3&nbsp; &nbsp;</u><br>x-2&nbsp; &nbsp; x-3</p>",
+    "c": "<p><u>&nbsp;2</u>&nbsp; &nbsp;-&nbsp;&nbsp;<u>&nbsp;3&nbsp; &nbsp;</u><br>x-3&nbsp; &nbsp; x-2</p>",
+    "d": "<p><u>5</u>&nbsp; &nbsp;+&nbsp; &nbsp;<u> &nbsp; 4&nbsp; &nbsp;</u><br>x-3&nbsp; &nbsp; &nbsp; x-2</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given&nbsp;<u>&nbsp; &nbsp;5x - 12&nbsp; &nbsp;&nbsp;</u>&nbsp;then<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;(x -2)(x - 3)</p><p><u>&nbsp; &nbsp; &nbsp;5x - 12&nbsp; &nbsp; &nbsp;</u> =&nbsp;<u> &nbsp;A&nbsp; &nbsp;</u> &nbsp; &nbsp;+&nbsp;<u> &nbsp; &nbsp;B&nbsp; &nbsp;<br></u>(x + 2)(x - 3)&nbsp; &nbsp;(x - 2)&nbsp; &nbsp; &nbsp; (x + 3)</p><p>= <u>A(x - 3) + B(x - 2)</u><br>&nbsp; &nbsp; &nbsp;(x - 2)(x - 3)</p><p>= 5x - 12 = A(x - 3) + B(x - 2)</p><p>When x = 2</p><p>5(2) - 12 = A(2 - 3) + B(2 - 2)</p><p>10 - 12 = -A</p><p>-2 = -A, A = 2</p><p>When x = 3</p><p>5(3) - 12 = A(3 - 3) + B(3 - 2)</p><p>15 - 12 = B</p><p>B = 3</p><p><u>&nbsp; &nbsp; 5x - 2&nbsp; &nbsp; &nbsp;<br></u>(x - 2)(x -3)</p><p>=&nbsp; <u>&nbsp; &nbsp;2&nbsp; &nbsp; </u>&nbsp;+&nbsp;<u> &nbsp; &nbsp;3&nbsp; &nbsp;&nbsp;</u><br>&nbsp; &nbsp;(x - 2)&nbsp; &nbsp; &nbsp;(x + 3)</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7348",
+   "question": "<p>TQ is tangent to circle XYTR, DYXT= 32<span style=\"font-size: 10.5px;\"><sup>O</sup></span>, RTQ = 40<span style=\"font-size: 10.5px;\"><sup>O</sup></span>. </p><p>Find DYTR&nbsp;</p>",
+   "option": {
+    "a": "<p>108<span style=\"font-size: 10.5px;\"><sup>O</sup></span></p>",
+    "b": "<p>121<span style=\"font-size: 10.5px;\"><sup>O</sup></span></p>",
+    "c": "<p>140<span style=\"font-size: 10.5px;\"><sup>O</sup></span></p>",
+    "d": "<p>148<span style=\"font-size: 10.5px;\"><sup>O</sup></span></p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_mathematics_018d411b1c06f0c2.png",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7350",
+   "question": "<p>A chord of a radius&nbsp;√3cm subtends an angle of 60 on the circumference of the circle. </p><p>Find the length of the chord&nbsp;</p>",
+   "option": {
+    "a": "<p>√3/2<br></p>",
+    "b": "<p>3/2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>√3cm&nbsp;<br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Radius of the circle = √3 cm</p><p>Angle at the circumference = 60°</p><p>Therefore, the angle at the centre is:</p><p>2 × 60°</p><p>= 120°</p><p>Let the chord length be c.</p><p>Using the cosine rule:</p><p>c² = r² + r² − 2r²cos120°</p><p>c² = 3 + 3 − 2(3)(−1/2)</p><p>c² = 6 + 3</p><p>c² = 9</p><p>c = 3 cm</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7352",
+   "question": "<p>The locus of all points at a distance 8cm from a point N passes through points T and S. If S is equidistant from T and N. </p><p>find the area of triangle STN&nbsp;</p>",
+   "option": {
+    "a": "<p>4√3cm<sup>2</sup></p>",
+    "b": "<p>16√3cm<sup>2</sup></p>",
+    "c": "<p>32cm<sup>2</sup></p>",
+    "d": "<p>64cm<sup>2</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7353",
+   "question": "<p>If the distance between the points(x, 3) and (-x, 2) is 5. Find X&nbsp;</p>",
+   "option": {
+    "a": "<p>6.0</p>",
+    "b": "<p>2.5&nbsp;</p>",
+    "c": "<p>√6<br></p>",
+    "d": "<p>√3&nbsp;<br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Distance between (x, 3) and (−x, 2) is 5.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using the distance formula:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">√[(x − (−x))² + (3 − 2)²] = 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">√[(2x)² + 1²] = 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">√(4x² + 1) = 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Square both sides:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4x² + 1 = 25</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4x² = 24</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x² = 6</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = ±√6</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Answer:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">√6 or −√6</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7433",
+   "question": "<p>Find the value of sin 45<sup>o</sup>&nbsp;- cos 30<sup>o</sup>&nbsp;</p>",
+   "option": {
+    "a": "<p><u>2+√6</u><br>&nbsp; &nbsp; &nbsp;4</p>",
+    "b": "<p><u>√2 +&nbsp;√3</u><br>&nbsp; &nbsp; &nbsp; 4</p>",
+    "c": "<p><u>√2 +√3</u><br>&nbsp; &nbsp; &nbsp;2</p>",
+    "d": "<p><u>√2 -√3</u><br>&nbsp; &nbsp; &nbsp;2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>From the knowledge we have:</p><p>Sin 45° = 1/√2 =&nbsp;√2/2</p><p>Cos 30° =&nbsp;√3/2</p><p>∴ Sin45° - Cos30° =&nbsp;√2/2 -&nbsp;√3/2</p><p>=&nbsp;<u>√2 - √3</u><br>&nbsp; &nbsp; &nbsp; 2</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7434",
+   "question": "<p>A cliff on the bank of a river is 300 metres high. </p><p>If the angle of depression of a point on the opposite side of the river is 60<sup>0</sup>, find the width of the river&nbsp;</p>",
+   "option": {
+    "a": "<p>100 m&nbsp;</p>",
+    "b": "<p>75√3 m&nbsp;</p>",
+    "c": "<p>100√3m&nbsp;</p>",
+    "d": "<p>200√3m</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Height of the cliff = 300 m</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Angle of depression = 60°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Angle of elevation from the opposite bank = 60°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Let the width of the river be x metres.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using tangent:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">tan 60° = 300/x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">√3 = 300/x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x√3 = 300</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 300/√3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = (300√3)/3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 100√3 m</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7436",
+   "question": "<p>Evaluate |Q + 2P| Given that<br></p><p></p>",
+   "option": {
+    "a": "<p>90</p>",
+    "b": "<p>96</p>",
+    "c": "<p>102</p>",
+    "d": "<p>120</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p>",
+   "image": "images/jambpro_mathematics_98052ba67bed37a6.png",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_30913",
+   "question": "<p>A surveyor walks 500m up a hill which slopes at an angle of 30<sup>o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the vertical height through which he rises.</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">252m</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">500m</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">250m</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">255m</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>We are given:</p><p>Distance along the slope = 500m</p><p>Slope angle =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">30<sup>o</sup></span></p><p>We need to find the vertical height.</p><p>Step 1: Use the Sine Formula</p><p>Since the vertical height is the opposite side of the right triangle formed by the hill slope, we use:</p><p>Vertical height</p><p>=&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Slope distance</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sin</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span></p><p>Vertical height=(Slope distance)×sin(θ)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=500×sin(30</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span></p><p>Since&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sin30<sup>o</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1/2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=500 × 1/</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span></p><p>​<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=250m</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_30914",
+   "question": "<p>Find the non-zero positive value of x which satisfies the equation&nbsp;</p>",
+   "option": {
+    "a": "<p><b>2</b></p>",
+    "b": "<p>√3</p>",
+    "c": "<p>√2</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p><p><br></p>",
+   "image": "images/jambpro_mathematics_dbcb15e14274fc7e.png",
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2595",
+   "question": "What is the locus of the mid points of all chords of length 6cm with a circle of radius 5cm and with centre O",
+   "option": {
+    "a": "<p>A circle of radius 4cm with centre O</p>",
+    "b": "<p>The perpendicular bisector of the chords</p>",
+    "c": "<p>A straight line passing through centre O</p>",
+    "d": "<p>A circle of radius of 6cm and with centre O</p>"
+   },
+   "answer": "a",
+   "solution": "Radius of the circle = 5 cm  Length of each chord = 6 cm  Half of the chord = 6/2  = 3 cm  Let the distance of the midpoint of the chord from the centre O be d.  Using Pythagoras' theorem:  d² + 3² = 5²  d² + 9 = 25  d² = 25 − 9  d² = 16  d = 4 cm  Therefore, all the midpoints of the chords are 4 cm from the centre O.  So, the locus is a circle with centre O and radius 4 cm.",
+   "image": null,
+   "examyear": "2020",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "subject": "english",
  "year": 2018,
  "fetchedAt": "2026-12-02T09:24:56.534009+00:00",
- "count": 60,
+ "count": 79,
  "data": [
   {
    "id": "b07a01a4-8edf-4502-a545-b90b10f323ea",
@@ -959,6 +959,310 @@
    },
    "answer": "d",
    "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_11891",
+   "question": "<p>All God's prophets were given the great&nbsp;________&nbsp;to preach the salvation.</p>",
+   "option": {
+    "a": "<p>Commision</p>",
+    "b": "<p>Commition&nbsp;</p>",
+    "c": "<p>Comision</p>",
+    "d": "<p>Commission&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>\"Commission\" means an important duty or assignment.</p><p>The prophets were given a mission by God.</p><p>The other spellings are incorrect.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the word or group of words that best completes each of the following sentences."
+  },
+  {
+   "id": "jambpro_english_11902",
+   "question": "<p>Wherever the leader went people struggled to catch a<u>____</u>of him.</p>",
+   "option": {
+    "a": "<p>Glimpse</p>",
+    "b": "<p>Look</p>",
+    "c": "<p>View</p>",
+    "d": "<p>Picture</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The expression is \"catch a glimpse of.\"</p><p class=\"MsoNormal\">A glimpse means a quick look at someone or something.</p><p class=\"MsoNormal\">People wanted to see the leader briefly.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the word or group of words that best completes each of the following sentences."
+  },
+  {
+   "id": "jambpro_english_11908",
+   "question": "<p>Mrs. Okoro&nbsp;________&nbsp;in his school since 1975.</p>",
+   "option": {
+    "a": "<p>Taught&nbsp;</p>",
+    "b": "<p>Has been teaching&nbsp;</p>",
+    "c": "<p>Was teaching&nbsp;</p>",
+    "d": "<p>Is teaching&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoNormal\">\"Since 1975\" shows an action that started in the past and continues till now.</p><p class=\"MsoNormal\">The present perfect continuous tense is needed.</p><p class=\"MsoNormal\">\"Has been teaching\" fits this situation.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the word or group of words that best completes each of the following sentences."
+  },
+  {
+   "id": "jambpro_english_11911",
+   "question": "<p>I was seriously disappointed when the&nbsp;________&nbsp; between the two teams ended in a goalless draw.</p>",
+   "option": {
+    "a": "<p>March</p>",
+    "b": "<p>Marsh</p>",
+    "c": "<p>Match</p>",
+    "d": "<p>Martch</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">A football game between two teams is called a match.</p><p class=\"MsoNormal\">\"March\" means to walk in a military way.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the word or group of words that best completes each of the following sentences."
+  },
+  {
+   "id": "jambpro_english_11915",
+   "question": "<p>The young man looked carefully at the long document, but he couldn't make&nbsp;________&nbsp;what it meant.</p>",
+   "option": {
+    "a": "<p>Up</p>",
+    "b": "<p>Out</p>",
+    "c": "<p>Off</p>",
+    "d": "<p>Through</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The expression is \"make out.\"</p><p>It means to understand or recognize something.</p><p>The young man could not understand the document.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the word or group of words that best completes each of the following sentences."
+  },
+  {
+   "id": "jambpro_english_11917",
+   "question": "<p>While the worshippers closed their eyes in prayer, a thief made&nbsp;________&nbsp;with the collection.</p>",
+   "option": {
+    "a": "<p>Away</p>",
+    "b": "<p>Up</p>",
+    "c": "<p>By</p>",
+    "d": "<p>Through</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The expression \"make away with\" means to steal something and escape with it.</p><p class=\"MsoNormal\">The thief stole the collection money.</p><p class=\"MsoNormal\">This is a common English idiom.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the word or group of words that best completes each of the following sentences."
+  },
+  {
+   "id": "jambpro_english_11918",
+   "question": "<p>If you keep playing with this door handle, it will get<u>_____</u></p>",
+   "option": {
+    "a": "<p>Loose</p>",
+    "b": "<p>Lose</p>",
+    "c": "<p>Loosed</p>",
+    "d": "<p>Loosing</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">\"Loose\" means not tightly fixed.</p><p class=\"MsoNormal\">A door handle can become loose if it is constantly played with.</p><p class=\"MsoNormal\">\"Lose\" means to misplace something.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the word or group of words that best completes each of the following sentences."
+  },
+  {
+   "id": "jambpro_english_11920",
+   "question": "<p>Thousands of students <mark>are candidates</mark> for the examination but only very few pass</p>",
+   "option": {
+    "a": "<p>Come in</p>",
+    "b": "<p>Call for</p>",
+    "c": "<p>Go into</p>",
+    "d": "<p>Enter for</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">To enter for an examination means to register for it.</p><p class=\"MsoNormal\">Candidates are people who have registered for an exam.</p><p class=\"MsoNormal\">The phrase has the closest meaning to \"are candidates for.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11941",
+   "question": "<p>Nwankwo was on the <mark>signing</mark>&nbsp;a two-year contract with the club&nbsp;</p>",
+   "option": {
+    "a": "<p>Brink</p>",
+    "b": "<p>Summit</p>",
+    "c": "<p>Height</p>",
+    "d": "<p>Shore</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">\"On the verge of\" means very close to doing something.</p><p class=\"MsoNormal\">\"Brink\" has the same meaning.</p><p class=\"MsoNormal\">Nwankwo was almost signing the contract.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11946",
+   "question": "<p>The ruler is <mark>big-hearted</mark> in his dealing with the people.</p>",
+   "option": {
+    "a": "<p>Proud</p>",
+    "b": "<p>Cruel</p>",
+    "c": "<p>Soft</p>",
+    "d": "<p>Dangerous</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">A big-hearted person is kind and generous.</p><p class=\"MsoNormal\">Such a person helps others willingly.</p><p class=\"MsoNormal\">The ruler treats people kindly.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11950",
+   "question": "<p>The event of the last Friday shows that there is no love lost, between the principal and the Vice-principal.</p>",
+   "option": {
+    "a": "<p>They liked each other</p>",
+    "b": "<p>They work independently</p>",
+    "c": "<p>They couldn't pan company</p>",
+    "d": "<p>They dislike each other</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">The expression \"there is no love lost between them\" means they do not like each other.</p><p class=\"MsoNormal\">It shows hostility or bad feelings.</p><p class=\"MsoNormal\">The Principal and Vice-Principal are not on good terms.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_11963",
+   "question": "<p>The man reasoned that there ought to be limit to sycophancy</p>",
+   "option": {
+    "a": "<p>There can be no favour beyond a reasonable point</p>",
+    "b": "<p>Pscycopharns need not talk all the time</p>",
+    "c": "<p>People should know when not to use flattery</p>",
+    "d": "<p>Sycophants should know when to grant people's request</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">Sycophancy means excessive praise or flattery.</p><p class=\"MsoNormal\">The statement says there should be a limit to it.</p><p class=\"MsoNormal\">People should not flatter others excessively.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_11978",
+   "question": "<p>He is <mark>notorious</mark> for his drunkness&nbsp;</p>",
+   "option": {
+    "a": "<p>Popular</p>",
+    "b": "<p>Known</p>",
+    "c": "<p>Well known</p>",
+    "d": "<p>Renowned</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">Notorious means famous for something bad.</p><p class=\"MsoNormal\">Renowned means famous for something good.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11989",
+   "question": "<p>The flying eagles put up a <mark>weak</mark> defence against their opponents</p>",
+   "option": {
+    "a": "<p>Strong</p>",
+    "b": "<p>Weak</p>",
+    "c": "<p>Careless</p>",
+    "d": "<p>Tactful</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Weak means lacking strength.</p><p>Strong means having strength and power.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_14258",
+   "question": "<p>The passage 'manic pleasure' means</p>",
+   "option": {
+    "a": "<p>Wicked pleasure&nbsp;</p>",
+    "b": "<p>Childish pleasure&nbsp;</p>",
+    "c": "<p>Unlimited pleasure</p>",
+    "d": "<p>Human pleasure</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage says: \"The almost manic pleasure with which children watch the collapse...\"</p><p>The word \"manic\" means extremely excited, excessive, or uncontrolled.</p><p>The author is describing the very great joy children feel when they knock down the tower.</p><p>It does not mean wicked, childish, or simply human pleasure.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In order to approach the problem of anxiety in play, let us consider the activity of building and destroying a tower.</p><p style=\"letter-spacing: 0.4992px;\">Many a mother thinks that her little son is in a 'destructive stage' or even has a 'destructive personality' because after building a big, big tower the boy cannot follow her advice to leave the tower for daddy to see, but instead must kick it an,' make it collapse. The almost manic pleasure with which children watch the collapse in a second of the product of the ion; play labour has puzzled many, especially since the child does not appreciate it at all if he is tower falls by accident or by a helpful uncle's hand.</p><p style=\"letter-spacing: 0.4992px;\">He, the builder, must destroy himself. This game, I should think.</p><p style=\"letter-spacing: 0.4992px;\">Arises from the not-so-distant experience of sudden falls at the very time when standing upright on wobbly legs afforded a new and fascinating perspective on existence.</p><p style=\"letter-spacing: 0.4992px;\">The child who consequently learns to make a tower 'stand up' enjoys causing the same tower to waver and collapse; in addition to the active mastery over a previously passive event, it makes one feels stronger to know that there is somebody weaker--and towers, unlike little sisters. can't cry and call mummy!'&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_14269",
+   "question": "<p>The expression angry tone and terrible aspect refer to the wolf's</p>",
+   "option": {
+    "a": "<p>Sonorous voice and overbearing attitude</p>",
+    "b": "<p>Towering size and thunderous voice</p>",
+    "c": "<p>Loud voice and fretting movement</p>",
+    "d": "<p>Harsh voice and menacing posture</p>"
+   },
+   "answer": "d",
+   "solution": "<p>An angry tone refers to the way the wolf spoke — his voice sounded harsh and threatening.</p><p>A terrible aspect refers to his appearance or look, which frightened the lamb.</p><p>The passage says the lamb was frightened by the wolf's angry tone and terrible aspect.</p><p>This means the wolf had a threatening voice and a frightening appearance or posture.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>A wolf, seeing a lamb drinking from a river, wanted to find a pretext for devouring him.</p><p>He stood higher up the stream and accused the lamb of muddying the water so that he could not drink.</p><p>The lamb said that he drank only with the tip of his tongue and that in any case he was standing lower down the river, and could not possibly disturb the water higher up.</p><p>When this excuse failed him, the wolf said.\"well, last year you insulted my father.''&nbsp; I wasn't even born then.'' replied the lamb.</p><p>'You always good at finding answers,' said the wolf, 'but what do you mean by taking up so much of the path where I am walking?</p><p>The lamb frightened at the wolf's angry tone and terrible aspect, told him, with all due submission, that he could not conceive how his walking on such a wide path could occasion him any inconvenience. 'What! exclaimed the wolf, seemingly in great anger and indignation. 'You are as impudent as your father who seized me by the throat last year and caused me to be kept in a cage for three months. 'If you will believe me. \"said the lamb, 'my parents are poor simple creatures who live entirely by green stuff: we are none of the hunters of your species.</p><p>\"Ah! I see it's no use talking to you,' said the wolf, drawing up close to him: 'it runs in the blood of your family to hate us wolves, and therefore, as we have come so conveniently together.</p><p>I'll just pay off a few of your forefather's scores before we part. So saying, he leaped at the lamb from behind and garotted him. </p><p>Adapted from Bennett, C.H. [1978].</p>"
+  },
+  {
+   "id": "jambpro_english_15713",
+   "question": "<p>If it had rained, we would have had to postpone the concert. It didn't rain, so<u> ______.</u></p>",
+   "option": {
+    "a": "<p>We won't have to</p>",
+    "b": "<p>We would have had to</p>",
+    "c": "<p>We wouldn't have to</p>",
+    "d": "<p>We didn't have to</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The concert would have been postponed only if it had rained.</p><p>Since it did not rain, postponement was unnecessary.</p><p>The correct conclusion is \"we didn't have to.\"</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the word(s) which best fill(s) the gap.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_english_15716",
+   "question": "<p>Knowledge of figures of speech as well as of idioms and lexical items <u>______</u> in this section.</p>",
+   "option": {
+    "a": "<p>Is tested</p>",
+    "b": "<p>Have been tested</p>",
+    "c": "<p>Are tested</p>",
+    "d": "<p>Were tested</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The main subject is \"Knowledge\", which is singular.</p><p>A singular subject takes a singular verb.</p><p>Therefore, \"is tested\" is correct.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "english",
+   "section": "Choose the word(s) which best fill(s) the gap.\n\n<p style=\"letter-spacing: 0.7488px;\"><br></p>"
+  },
+  {
+   "id": "jambpro_english_15717",
+   "question": "<p>Choose the option that has a different stress pattern</p>",
+   "option": {
+    "a": "<p>Ability</p>",
+    "b": "<p>Registration</p>",
+    "c": "<p>Quadruplicate</p>",
+    "d": "<p>Revivalist</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The stress in quadruplicate falls on a different syllable from the others.</p>",
    "image": null,
    "examyear": "2018",
    "subject": "english",

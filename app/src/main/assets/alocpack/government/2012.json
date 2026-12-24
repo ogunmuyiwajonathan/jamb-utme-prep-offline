@@ -1,0 +1,792 @@
+{
+ "subject": "government",
+ "year": 2012,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 49,
+ "data": [
+  {
+   "id": "jambpro_government_24777",
+   "question": "<p>The distinctive attribute of a state is the monopoly of</p>",
+   "option": {
+    "a": "<p>Control</p>",
+    "b": "<p>Power</p>",
+    "c": "<p>Violence</p>",
+    "d": "<p>Justice</p>"
+   },
+   "answer": "c",
+   "solution": "<p>According to the sociologist Max Weber, the state is defined as the entity that holds the monopoly on the legitimate use of physical force or violence within a given territory. </p><p>This concept emphasizes the state's role in maintaining order and enforcing laws.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24778",
+   "question": "<p>State as a political entity refers to</p>",
+   "option": {
+    "a": "<p>An organized group within a definite territory</p>",
+    "b": "<p>An association of men in a given society</p>",
+    "c": "<p>A branch of a nation</p>",
+    "d": "<p>A geographical location</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A state is a political entity that possesses a defined territory, a permanent population, a government, and the capacity to enter into relations with other states. </p><p>It is an organized political community under one government.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24779",
+   "question": "<p>Political values are acquired in any given society through</p>",
+   "option": {
+    "a": "<p>Political re-orientation</p>",
+    "b": "<p>Political campaign</p>",
+    "c": "<p>Political socialization</p>",
+    "d": "<p>Political indoctrination</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Political socialization is the process by which individuals acquire their political beliefs, values, and behaviors. </p><p>This can occur through family, education, media, and other social institutions.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_24780",
+   "question": "<p>In a democratic government, political sovereignty is vested in the</p>",
+   "option": {
+    "a": "<p>Legislature</p>",
+    "b": "<p>Elite</p>",
+    "c": "<p>Executive</p>",
+    "d": "<p>Electorate</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a democracy, sovereignty lies with the people, who exercise their power through voting and participating in the political process. </p><p>The electorate, which consists of all eligible voters, has the ultimate authority in a democratic system.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24781",
+   "question": "<p>One judicial function performed by the executive is</p>",
+   "option": {
+    "a": "<p>Granting of amnesty</p>",
+    "b": "<p>Implementing judicial orders<br></p>",
+    "c": "<p>Ensuring obedience to the law</p>",
+    "d": "<p>Appointing judges</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Granting amnesty is a judicial function that the executive branch can perform. </p><p>Amnesty is an official pardon for people who have been convicted of political offenses. </p><p>This power is often vested in the president or head of state.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_24782",
+   "question": "<p>A political system which empowers the leader with the ultimate responsibility to execute laws is</p>",
+   "option": {
+    "a": "<p>Parliamentarianism</p>",
+    "b": "<p>Presidentialism</p>",
+    "c": "<p>Dictatorship</p>",
+    "d": "<p>Autocracy</p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;In a presidential system, the president has the ultimate responsibility to execute laws. </p><p>The president acts as both the head of state and the head of government, distinct from the legislature.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24783",
+   "question": "<p>A bill is a draft which is awaiting the consideration of the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">executive</p>",
+    "b": "<p>Party caucus<br></p>",
+    "c": "<p>Legislature</p>",
+    "d": "<p>Judiciary</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A bill is a proposal for new legislation or an amendment to existing legislation that is submitted to the legislature for consideration and approval. </p><p>Once the legislature passes the bill, it becomes law.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24784",
+   "question": "<p>The private ownership of the means of production is a feature of</p>",
+   "option": {
+    "a": "<p>Capitalism</p>",
+    "b": "<p>Socialism</p>",
+    "c": "<p>Communalism</p>",
+    "d": "<p>Communism</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Capitalism is an economic system characterized by private ownership of the means of production and operation for profit. </p><p>Individuals and businesses own and control property and resources.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_24785",
+   "question": "<p>In a feudal system, the two major classes are the serfs and the</p>",
+   "option": {
+    "a": "<p>Masses</p>",
+    "b": "<p>Vassals</p>",
+    "c": "<p>Lords</p>",
+    "d": "<p>Elite</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In a feudal system, society is divided into classes with the lords (nobility) owning the land and the serfs working the land.</p><p> Serfs were bound to the land and provided labor in exchange for protection and a place to live.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_24786",
+   "question": "<p>An example of a country with a flexible constitution is</p>",
+   "option": {
+    "a": "<p>South Africa</p>",
+    "b": "<p>Britain</p>",
+    "c": "<p>Benin Republic<br></p>",
+    "d": "<p>The United States of America<br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Britain has a flexible constitution that can be changed easily by parliament.</p><p>It does not require special or strict procedures for amendment.</p><p>Its constitution is made up of laws, conventions, and legal documents.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24787",
+   "question": "<p>The rule of law is negation of</p>",
+   "option": {
+    "a": "<p>Equality before the law</p>",
+    "b": "<p>Supremacy of the law</p>",
+    "c": "<p>Limited power</p>",
+    "d": "<p>Absolute power</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The rule of law implies that no one is above the law and that laws are applied equally and fairly to all individuals. </p><p>Absolute power contradicts this principle, as it implies unchecked authority that can bypass legal constraints.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24788",
+   "question": "<p>To ensure the rights and freedom of citizens, the powers of the arms of government must be</p>",
+   "option": {
+    "a": "<p>Fused</p>",
+    "b": "<p>Incorporated</p>",
+    "c": "<p>Separated</p>",
+    "d": "<p>Rotated</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Separation of powers divides government into legislative, executive, and judicial branches.</p><p>Each branch operates independently to avoid concentration of power.</p><p>They also check and balance one another to prevent abuse.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24789",
+   "question": "<p>Delegated legislation is made by bodies other than the</p>",
+   "option": {
+    "a": "<p>President</p>",
+    "b": "<p>Governor</p>",
+    "c": "<p>Parliament</p>",
+    "d": "<p>Judiciary</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Delegated legislation is made by bodies other than the parliament.</p><p>These powers are given to them by an act of parliament.</p><p>It helps make laws faster and handle technical matters.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24790",
+   "question": "<p>The primary aim of pressure groups is to</p>",
+   "option": {
+    "a": "<p>Attract people's attention</p>",
+    "b": "<p>Protects the interest of members<br></p>",
+    "c": "<p>Captured political power</p>",
+    "d": "<p>Fight corrupt officials</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Pressure groups are organizations formed to influence government policy and protect the interests of their members. </p><p>They aim to advocate for specific causes or issues rather than seeking to capture political power.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24791",
+   "question": "<p>The French colonial system was underlined by the policy of</p>",
+   "option": {
+    "a": "<p>Assimilation</p>",
+    "b": "<p>Paternalism</p>",
+    "c": "<p>Socialism</p>",
+    "d": "<p>Indirect rule</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The French policy of assimilation aimed to make colonized people adopt French culture.</p><p>It sought to turn them into French citizens with equal rights.</p><p>They were expected to follow French laws, language, and lifestyle.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24792",
+   "question": "<p>Which of the following is used in gauging public opinion?</p>",
+   "option": {
+    "a": "<p>Constitution</p>",
+    "b": "<p>Educational institution</p>",
+    "c": "<p>Mass media</p>",
+    "d": "<p>Electoral college</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Mass media, including newspapers, television, radio, and the internet, play a crucial role in gauging public opinion. </p><p>They conduct polls, surveys, and report on public sentiments about various issues.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_24793",
+   "question": "<p>Colonization of Africa was mainly motivated by</p>",
+   "option": {
+    "a": "<p>Security considerations</p>",
+    "b": "<p>Economic reasons</p>",
+    "c": "<p>Religious reasons</p>",
+    "d": "<p>Cultural factors</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The primary motivation for the colonization of Africa by European powers was economic. </p><p>They sought to exploit the continent's vast natural resources, establish new markets for their goods, and invest capital in profitable ventures.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24794",
+   "question": "<p>The commission charged with the conduct of federal elections in Nigeria is</p>",
+   "option": {
+    "a": "<p>NEC</p>",
+    "b": "<p>FEDECO</p>",
+    "c": "<p>INEC</p>",
+    "d": "<p>NECON</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Independent National Electoral Commission (INEC) is the body responsible for conducting federal elections in Nigeria.</p><p> INEC oversees the organization and conduct of elections to ensure they are free, fair, and credible.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_24795",
+   "question": "<p>In the Hausa pre- colonial political system, a district was headed by</p>",
+   "option": {
+    "a": "<p>A Hakimi</p>",
+    "b": "<p>A Dagaci</p>",
+    "c": "<p>An Alkali</p>",
+    "d": "<p>A Waziri</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the pre-colonial Hausa political system, a district was governed by a Hakimi. </p><p>The Hakimi was responsible for administering the district, collecting taxes, and maintaining order<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24796",
+   "question": "<p>Which of the following ensured the practice of democracy in the pre-colonial Yoruba political system?</p>",
+   "option": {
+    "a": "<p>Checks and balances</p>",
+    "b": "<p>Fusion of power</p>",
+    "c": "<p>&nbsp;Individual responsibility</p>",
+    "d": "<p>The rule of law</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The pre-colonial Yoruba political system incorporated checks and balances to ensure that no single individual or group could dominate the political landscape.</p><p> This system of checks and balances helped to maintain a democratic process within the society.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24797",
+   "question": "<p>An electoral system in which parties are assigned seats in the parliament commensurate to the number of votes polled is</p>",
+   "option": {
+    "a": "<p>Absolute majority</p>",
+    "b": "<p>Simple majority<br></p>",
+    "c": "<p>Proportional representation</p>",
+    "d": "<p>Indirect election<br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Proportional representation gives parties seats based on the votes they receive.</p><p>It ensures that election results reflect the support of the people.</p><p>This system promotes fairness in representation.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24798",
+   "question": "<p>The bringing of a session of a parliament to an end through royal proclamation is known as</p>",
+   "option": {
+    "a": "<p>Political impasse</p>",
+    "b": "<p>Dissolution of parliament</p>",
+    "c": "<p>Vote of no confidence</p>",
+    "d": "<p>Prorogation of parliament</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Prorogation is the formal ending of a parliamentary session by the head of state (such as a monarch) through a royal proclamation. </p><p>It differs from dissolution, which ends the parliament altogether and triggers a general election.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24799",
+   "question": "<p>The right of citizens to participate in the affairs of government of their country is called</p>",
+   "option": {
+    "a": "<p>Economic right</p>",
+    "b": "<p>Civil right</p>",
+    "c": "<p>Political right</p>",
+    "d": "<p>Social right</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Political rights allow individuals to take part in the political process.</p><p>They include the right to vote and to be voted for.</p><p>They also allow participation in political activities and decision-making.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_24801",
+   "question": "<p>An intra-party activity for the selection of candidates for elective positions is known as</p>",
+   "option": {
+    "a": "<p>&nbsp;Primary election</p>",
+    "b": "<p>General election</p>",
+    "c": "<p>Mid-term election</p>",
+    "d": "<p>Bye-election</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A primary election is an election held within a political party to select candidates who will run for public office in the general election. </p><p>It allows party members to choose their representatives.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26205",
+   "question": "<p>Radical nationalism in Nigeria is generally attributed to the influence of</p>",
+   "option": {
+    "a": "<p>Aminu Kano</p>",
+    "b": "<p>Herbert Macaulay</p>",
+    "c": "<p>Nnamdi Azikiwe</p>",
+    "d": "<p>Mbonu Ojike</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Herbert Macaulay is regarded as the father of Nigerian nationalism.</p><p>He founded the Nigerian National Democratic Party (NNDP), the first political party in Nigeria.</p><p>His actions against colonial rule helped lay the foundation for nationalism.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26206",
+   "question": "<p>Two foreigners that directly aroused nationalist feelings among Nigerians are</p>",
+   "option": {
+    "a": "<p>Edward Blyden and Payne Jackson</p>",
+    "b": "<p>Casely Hayford and James Horton</p>",
+    "c": "<p>W.E du Boise and H.O Davies</p>",
+    "d": "<p>Marcus Garvey and Casely Hayford</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Marcus Garvey’s Pan-Africanist ideas and Casely Hayford’s political activism inspired nationalist movements across Africa, including Nigeria. </p><p>Their work promoted self-determination and African unity, which directly influenced Nigerian nationalists.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_26207",
+   "question": "<p>The Sharia legal system was first introduced in the Fourth Republic in</p>",
+   "option": {
+    "a": "<p>Kano State</p>",
+    "b": "<p>Katsina State</p>",
+    "c": "<p>Zamfara State</p>",
+    "d": "<p>Sokoto State</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Sharia legal system was first reintroduced in Nigeria's Fourth Republic in Zamfara State in 1999, </p><p>under Governor Ahmed Sani Yerima, sparking debates and expansions into other northern states.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26208",
+   "question": "<p>The main focus of Nigeria's foreign policy since independence centers on</p>",
+   "option": {
+    "a": "<p>South-south cooperation</p>",
+    "b": "<p>Sub-regionalism</p>",
+    "c": "<p>Globalism</p>",
+    "d": "<p>Afrocentrism</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Nigeria’s foreign policy since independence has focused on Afrocentrism.</p><p>This means promoting African unity and cooperation among African states.</p><p>It also includes defending African interests and supporting decolonization.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26209",
+   "question": "<p>Military intervention in Nigeria arose from</p>",
+   "option": {
+    "a": "<p>Perceived incapability of civilians to govern</p>",
+    "b": "<p>International pressure for change</p>",
+    "c": "<p>The desire for a military government</p>",
+    "d": "<p>Civilian's desire to relinquish power</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Military interventions in Nigeria were often justified by claims of poor civilian leadership.</p><p>Issues like corruption, economic problems, and political instability were cited.</p><p>This was the common reason given for coups starting from 1966 onward.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26210",
+   "question": "<p>The first institution introduced by the military to exercise legislative power was the</p>",
+   "option": {
+    "a": "<p>Supreme military council</p>",
+    "b": "<p>Armed forces ruling council</p>",
+    "c": "<p>Federal executive council</p>",
+    "d": "<p>Provisional ruling council</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Supreme Military Council was the first institution introduced by the military to exercise legislative power after the military coups in Nigeria.</p><p> It functioned as the highest governing body, making and enforcing laws.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_26211",
+   "question": "<p>The central objective of privatization in Nigeria is to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Reduce the retrenchment of workers</p>",
+    "b": "<p>Encourage prompt payment of salaries</p>",
+    "c": "<p>Improve standard of living</p>",
+    "d": "<p>Improve the efficiency of enterprises</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Privatization in Nigeria aims to improve efficiency in state-owned enterprises.</p><p>It involves transferring ownership and management to private individuals or companies.</p><p>This helps reduce government burden and improve performance.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_26212",
+   "question": "<p>Workers in the public corporations are known as</p>",
+   "option": {
+    "a": "<p>Civil servants</p>",
+    "b": "<p>Private employees</p>",
+    "c": "<p>Public servants</p>",
+    "d": "<p>Professional employees</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Workers in public corporations are known as public servants.</p><p> They work in government-owned entities and are distinguished from civil servants who work in core government ministries.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26213",
+   "question": "<p>Quota system and federal character principles were entrenched in the 1979 constitution to ensure</p>",
+   "option": {
+    "a": "<p>Loyalty</p>",
+    "b": "<p>Economic empowerment</p>",
+    "c": "<p>Equity</p>",
+    "d": "<p>Even development</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The 1979 Constitution included the federal character principle and quota system.</p><p>These were designed to ensure fair representation of all regions and ethnic groups.</p><p>They promote equality, balance, and national unity in government appointments.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_26214",
+   "question": "<p>In Nigeria, the agency mainly responsible for the maintenance of internal peace and security is the</p>",
+   "option": {
+    "a": "<p>Army</p>",
+    "b": "<p>Navy</p>",
+    "c": "<p>Civil defence corps</p>",
+    "d": "<p>Police</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Nigerian Police Force is the main agency responsible for maintaining internal peace and security, as provided in Section 214 of the Nigerian Constitution.</p><p>The army and other forces handle external threats or specialized situations.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26215",
+   "question": "<p>The National Assembly in Nigeria is primarily responsible for</p>",
+   "option": {
+    "a": "<p>Executing laws</p>",
+    "b": "<p>interpreting laws</p>",
+    "c": "<p>Ratifying appointments</p>",
+    "d": "<p>Making laws</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The National Assembly of Nigeria is responsible for making laws.</p><p>It consists of the Senate and the House of Representatives.</p><p>This function is provided for in Sections 58–59 of the 1999 Constitution.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_26216",
+   "question": "<p>The major factor militating against the efficient operation of electoral commissions in Nigeria is</p>",
+   "option": {
+    "a": "<p>Inadequate public support</p>",
+    "b": "<p>Population size</p>",
+    "c": "<p>Inadequate skilled manpower</p>",
+    "d": "<p>Excessive political interference</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Independent National Electoral Commission often faces political interference.</p><p>This affects its independence and efficiency in conducting elections.</p><p>It reduces the credibility of electoral processes in Nigeria.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26217",
+   "question": "<p>A major objective of the public Complaints Commission is</p>",
+   "option": {
+    "a": "<p>Training and promotion of public servants</p>",
+    "b": "<p>Settlement of disputes among individuals</p>",
+    "c": "<p>Addressing the grievances of individuals and groups</p>",
+    "d": "<p>Fighting corruption and indiscipline</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Public Complaints Commission handles complaints from citizens.</p><p>It ensures that people are not treated unfairly by public officials.</p><p>It provides a way to seek redress against administrative injustice.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_26218",
+   "question": "<p>The country that championed decolonization in Africa was</p>",
+   "option": {
+    "a": "<p>Nigeria</p>",
+    "b": "<p>South Africa</p>",
+    "c": "<p>Ghana</p>",
+    "d": "<p>Kenya</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Ghana, under the leadership of Kwame Nkrumah, became the first African country to gain independence from colonial rule in 1957. </p><p>This event marked the beginning of the decolonization movement in Africa.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_26219",
+   "question": "<p>One of the programmes binding members of the Commonwealth is the</p>",
+   "option": {
+    "a": "<p>Food and aid programme</p>",
+    "b": "<p>Cultural programme</p>",
+    "c": "<p>Agenda for peace</p>",
+    "d": "<p>Scholarship scheme</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Commonwealth of Nations supports education through various programmes.</p><p>One major initiative is the Commonwealth Scholarship Scheme for students from member countries.</p><p>It promotes academic exchange and development among member states.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26220",
+   "question": "<p>ECOMOG at the initial stage of its intervention in Liberia was perceived as</p>",
+   "option": {
+    "a": "<p>Neutral</p>",
+    "b": "<p>Incompetent</p>",
+    "c": "<p>Partisan</p>",
+    "d": "<p>Invaders</p>"
+   },
+   "answer": "c",
+   "solution": "<p>ECOMOG was initially seen as supporting certain factions in the Liberian conflict.</p><p>This perception was influenced by the strong role of Nigeria in the operation.</p><p>As a result, some groups accused ECOMOG of bias and lack of neutrality.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26221",
+   "question": "<p>A major drawback to the NEPAD initiative is its</p>",
+   "option": {
+    "a": "<p>Articulation by few African leaders</p>",
+    "b": "<p>Affiliation by few African union</p>",
+    "c": "<p>Inability to empower the youth</p>",
+    "d": "<p>Reliance on Western donors for funds</p>"
+   },
+   "answer": "d",
+   "solution": "<p>NEPAD relied heavily on external funding from Western donors.</p><p>This dependence made it vulnerable to donor conditions and external interests.</p><p>It raised concerns about Africa’s control over its own development agenda.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26222",
+   "question": "<p>The structures of the African Union includes</p>",
+   "option": {
+    "a": "<p>The Court of Justice, Pan African Congress and Peolpe's Assembly</p>",
+    "b": "<p>Pan African Parliament, The Court of Justice and The Peace and Security Council</p>",
+    "c": "<p>Specialized Technical Commission, The Court of Justice and Humanitarian Board</p>",
+    "d": "<p>People's Assembly, Humanitarian Board and The Peace and Security Council</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The African Union has key organs that perform important functions.</p><p>The Pan-African Parliament handles legislative matters, while the Court of Justice deals with legal issues.</p><p>The Peace and Security Council is responsible for maintaining peace and security across member states.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26223",
+   "question": "<p>The African leader mostly credited for spearheading the formation of the African Union is</p>",
+   "option": {
+    "a": "<p>Muammar Ghaddafi</p>",
+    "b": "<p>Abdelaziz Bouteflika</p>",
+    "c": "<p>Abdoulaye Wade</p>",
+    "d": "<p>Thabo Mbeki</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Muammar Ghaddafi of Libya was a central figure in the formation of the African Union.</p><p>He strongly advocated for the transformation of the Organization of African Unity (OAU) into the African Union (AU).</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_26224",
+   "question": "<p>The founding members of OPEC are</p>",
+   "option": {
+    "a": "<p>Algeria, Iran, Iraq, Saudi Arabia and Kuwait</p>",
+    "b": "<p>Nigeria, Libya, Iraq and Saudi Arabia</p>",
+    "c": "<p>Venezuela, Nigeria, Libya, Iran and Iraq</p>",
+    "d": "<p>Saudi Arabia, Iran, Iraq Kuwait and Venezuela</p>"
+   },
+   "answer": "d",
+   "solution": "<p>OPEC (Organization of the Petroleum Exporting Countries) was founded in 1960 by five countries.</p><p>They include: Saudi Arabia, Iran, Iraq, Kuwait, and Venezuela, with Nigeria joining later in 1971.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_48544",
+   "question": "<p>The sovereignty of a state is determined by</p>",
+   "option": {
+    "a": "<p>Economic and legal aspects</p>",
+    "b": "<p>Social and political aspects</p>",
+    "c": "<p>Political and legal aspects</p>",
+    "d": "<p>Economic and political aspects</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Sovereignty means the supreme authority of a state.</p><p>It is mainly based on political power and legal authority.</p><p>Political power shows control over governance.</p><p>Legal authority ensures laws are recognized and obeyed.</p><p>Together, they define the sovereignty of a state.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_48545",
+   "question": "<p>The civil service belongs to the organ of government called the</p>",
+   "option": {
+    "a": "<p>Legislature</p>",
+    "b": "<p>Executive</p>",
+    "c": "<p>Judiciary</p>",
+    "d": "<p>Parastatals</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The civil service helps to carry out government policies.</p><p>This function belongs to the executive arm.</p><p>The executive is responsible for administration.</p><p>Civil servants work under ministers and government leaders.</p><p>Therefore, they are part of the executive.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_48546",
+   "question": "<p>Ultimate power in a confederal state is</p>",
+   "option": {
+    "a": "<p>Concentrated in the central government</p>",
+    "b": "<p>Constitutionally divided between the centre and the units</p>",
+    "c": "<p>Exercised by the larger units</p>",
+    "d": "<p>Vested in the constituent units</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A confederation is a loose union of independent states.</p><p>The member states keep most of the power.</p><p>The central authority is usually weak.</p><p>Decisions depend on the agreement of the states.</p><p>So, power remains with the constituent units.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_48547",
+   "question": "<p>Federalism is a constitutional arrangement in which</p>",
+   "option": {
+    "a": "<p>The national and regional governments derive their power from the constitution</p>",
+    "b": "<p>The national government acts only through the regional governments</p>",
+    "c": "<p>Regional and local authorities exist at the pleasure of national government</p>",
+    "d": "<p>The national government does not reach individual citizens directly</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Federalism divides power between levels of government.</p><p>Both national and regional governments have authority.</p><p>Their powers come directly from the constitution.</p><p>Each level operates independently in its area.</p><p>This ensures balance and shared governance.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_48548",
+   "question": "<p>A written constitution is one that</p>",
+   "option": {
+    "a": "<p>Cannot be modified or amended</p>",
+    "b": "<p>Can only be amended by the highest legislative body</p>",
+    "c": "<p>Is contained in a single document</p>",
+    "d": "<p>&nbsp;is drawn up by draftsmen</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A written constitution is formally documented.</p><p>It is usually found in one main document.</p><p>It clearly states laws and government structure.</p><p>It can still be amended through set procedures.</p><p>The key feature is that it is documented in writing.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "government",
+   "section": "<p><br></p>"
+  }
+ ]
+}

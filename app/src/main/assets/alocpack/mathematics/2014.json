@@ -1,0 +1,664 @@
+{
+ "subject": "mathematics",
+ "year": 2014,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 41,
+ "data": [
+  {
+   "id": "jambpro_mathematics_25042",
+   "question": "<p>A woman bought a grinder for <strike>N</strike>60,000. She sold it at a loss of 15%. </p><p>How much did she sell it?</p>",
+   "option": {
+    "a": "<p><strike>N</strike>53,000</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><strike>N</strike>52,000</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\"><strike>N</strike>51,000</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\"><strike>N</strike>50,000</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25043",
+   "question": "<p>Express the product of 0.00043 and 2000 in standard form.</p>",
+   "option": {
+    "a": "<p>8.6 x 10</p>",
+    "b": "<p>8.6 x 10<sup>-3</sup></p>",
+    "c": "<p>8.3 x 10<sup>-2</sup></p>",
+    "d": "<p>8.6 x 10<sup>-1</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25044",
+   "question": "<p>A man donates 10% of his monthly net earnings to his church. </p><p>If it amounts to <strike>N</strike>4,500, what is his net monthly income?</p>",
+   "option": {
+    "a": "<p><strike>N</strike>40,500</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\"><strike>N</strike>45,000</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\"><strike>N</strike>52,500</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\"><strike>N</strike>62,000</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p><p><br></p><p></p><p><br></p><p>net monthly income=45,000</p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25046",
+   "question": "<p>Solve for x in 8x<sup>-2</sup> = <sup>2</sup>/<sub>25</sub></p>",
+   "option": {
+    "a": "<p>10</p>",
+    "b": "<p>4</p>",
+    "c": "<p>6</p>",
+    "d": "<p>8</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25047",
+   "question": "<p>Simplify <mark>2√ 2</mark><u>&nbsp;-&nbsp;&nbsp;</u><mark>√ 3</mark></p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;√ 2 +&nbsp;√ 3</p>",
+   "option": {
+    "a": "<p>3√ 6 + 1&nbsp;</p>",
+    "b": "<p>3<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">√6 - 7</span></p>",
+    "c": "<p>3<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">√6 + 7</span></p>",
+    "d": "<p>3<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">√ 6 - 1</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25048",
+   "question": "<p>Evaluate Log<sub>2</sub>8 + Log<sub>2</sub>16 - Log<sub>2</sub>4</p>",
+   "option": {
+    "a": "<p>6</p>",
+    "b": "<p>3</p>",
+    "c": "<p>4</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25049",
+   "question": "<p>If P = {1,2,3,4,5} and P ∪<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Q = {1,2,3,4,5,6,7}, list the elements in Q</span></p>",
+   "option": {
+    "a": "<p>{5,7}</p>",
+    "b": "<p>{6}</p>",
+    "c": "<p>{7}</p>",
+    "d": "<p>{6,7}</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25050",
+   "question": "<p>Factorize 2y<sup>2</sup> - 15xy + 18x<sup>2</sup></p>",
+   "option": {
+    "a": "<p>(2y - 3x) (y + 6x)<br></p>",
+    "b": "<p>&nbsp;(2y - 3x) (y - 6x)<br></p>",
+    "c": "<p>&nbsp;(2y + 3x) (y - 6x)<br></p>",
+    "d": "<p>&nbsp;(3y + 2x) (y - 6x)<br></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25051",
+   "question": "<p>Find the value of k if y - 1 is a factor of </p><p>y<sup>3</sup> + 4y<sup>2</sup> + ky - 6</p>",
+   "option": {
+    "a": "<p>- 6</p>",
+    "b": "<p>- 4</p>",
+    "c": "<p>0</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25052",
+   "question": "<p>y varies directly as w<sup>2</sup>. When y = 8, w = 2. Find y when w = 3</p>",
+   "option": {
+    "a": "<p>18</p>",
+    "b": "<p>12</p>",
+    "c": "<p>9</p>",
+    "d": "<p>6</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25053",
+   "question": "<p>P varies directly as Q and inversely as R. When Q = 36 and R = 16, P = 27. </p><p>Find the relation between P, Q and R.</p>",
+   "option": {
+    "a": "<p>P =&nbsp;<u>&nbsp; &nbsp;Q&nbsp;&nbsp;<br></u>&nbsp; &nbsp; &nbsp; &nbsp;12R</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">P =&nbsp;</span><u>12Q<br></u>&nbsp; &nbsp; &nbsp; &nbsp; R</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">P =&nbsp;</span>12QR</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">P =&nbsp;</span><u>&nbsp;12&nbsp;<br></u>&nbsp; &nbsp; &nbsp; QR</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25054",
+   "question": "<p>The 4th term of an A.P. is 13 while the 10th term is 31. </p><p>Find the 24th term.</p>",
+   "option": {
+    "a": "<p>89</p>",
+    "b": "<p>75</p>",
+    "c": "<p>73</p>",
+    "d": "<p>69</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given:</p><p>a + 3d = 13</p><p>a + 9d = 31</p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25055",
+   "question": "<p>What is the common ratio of the G.P.&nbsp;</p><p></p><p><br></p>",
+   "option": {
+    "a": "<p>√2</p>",
+    "b": "<p>√5</p>",
+    "c": "<p>3</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Common ratio r = (sqrt10 + 2sqrt5)/(sqrt10 + sqrt5). Multiply top and bottom by (sqrt10 - sqrt5): top = 10 - sqrt50 + 2sqrt50 - 10 = sqrt50 = 5sqrt2, bottom = 10 - 5 = 5. So r = 5sqrt2/5 = sqrt2.</p>",
+   "image": "images/jambpro_mathematics_3f3420704d2f7c0f.png",
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25061",
+   "question": "<p>A binary operation * is defined by x * y = x<sup>y</sup>. </p><p>If x * 2 = 12 - x, find the possible values of x</p>",
+   "option": {
+    "a": "<p>-3, -4</p>",
+    "b": "<p>3, 4</p>",
+    "c": "<p>3, -4</p>",
+    "d": "<p>-3, 4</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25062",
+   "question": "<p>Find y, if&nbsp;</p><p><br></p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>8</p>",
+    "c": "<p>5</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_mathematics_bc8230e6ca27d113.png",
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25063",
+   "question": "<p>If&nbsp;&nbsp;= - 12, find x</p>",
+   "option": {
+    "a": "<p>6</p>",
+    "b": "<p>-6</p>",
+    "c": "<p>-2</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_d391ea5823e8b4bc.png",
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25065",
+   "question": "<p>How many sides has a regular polygon whose interior angle is 135°?</p>",
+   "option": {
+    "a": "<p>8</p>",
+    "b": "<p>12</p>",
+    "c": "<p>10</p>",
+    "d": "<p>9</p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25066",
+   "question": "<p>A cylindrical tank has a capacity of 6160m<sup>3</sup>. </p><p>What is the depth of the tank if the radius of its base is 28cm?</p>",
+   "option": {
+    "a": "<p>2.5m</p>",
+    "b": "<p>8.0m</p>",
+    "c": "<p>7.5m</p>",
+    "d": "<p>5.0m</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25067",
+   "question": "<p>Find the mid point of S(-5, 4) and T(-3, -2)</p>",
+   "option": {
+    "a": "<p>4, -1</p>",
+    "b": "<p>-4, 2</p>",
+    "c": "<p>4, -2</p>",
+    "d": "<p>-4, 1</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25068",
+   "question": "<p>The gradient of a line joining (x,4) and (1,2) is <sup>1</sup>/<sub>2</sub>. </p><p>Find the value of x</p>",
+   "option": {
+    "a": "<p>-5</p>",
+    "b": "<p>5</p>",
+    "c": "<p>3</p>",
+    "d": "<p>-3</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25070",
+   "question": "<p>If sinθ = <sup>12</sup>/<sub>13</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, find the value of 1 + cosθ</span></p>",
+   "option": {
+    "a": "<p>5/13</p>",
+    "b": "<p>25/13</p>",
+    "c": "<p>18/13</p>",
+    "d": "<p>8/13</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25071",
+   "question": "<p>If y = 4x<sup>3</sup> - 2x<sup>2</sup> + x, find <sup>dy</sup>/<sub>dx</sub><br></p>",
+   "option": {
+    "a": "<p>12x<sup>2</sup> - 4x + 1</p>",
+    "b": "<p>8x<sup>2</sup> - 2x + 1<br></p>",
+    "c": "<p>8x<sup>2</sup> - 4x + 1<br></p>",
+    "d": "<p>12x<sup>2</sup> - 2x + 1<br></p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25072",
+   "question": "<p>If y = cos 3x, find<sup> dy</sup>/<sub>dx</sub></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">-3sin 3x</span><br></p>",
+    "b": "<p><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">1</sup><span style=\"letter-spacing: 0.4992px;\">/</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub><span style=\"letter-spacing: 0.4992px;\">&nbsp;sin 3x</span><br></p>",
+    "c": "<p>- <sup>1</sup>/<sub>3</sub> sin 3x<br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3sin 3x</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25073",
+   "question": "<p>Find the minimum value of y = x<sup>2</sup> - 2x - 3</p>",
+   "option": {
+    "a": "<p>-4</p>",
+    "b": "<p>4</p>",
+    "c": "<p>1</p>",
+    "d": "<p>-1</p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25076",
+   "question": "<p></p><p>Find the mode of the distribution above</p>",
+   "option": {
+    "a": "<p>4</p>",
+    "b": "<p>1</p>",
+    "c": "<p>2</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_mathematics_826e67e796ff9f83.png",
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25077",
+   "question": "<p>Find the median of 5, 9, 1, 10, 3, 8, 9, 2, 4, 5, 5, 5, 7, 3 and 6</p>",
+   "option": {
+    "a": "<p>6</p>",
+    "b": "<p>5</p>",
+    "c": "<p>4</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25078",
+   "question": "<p>Find the standard deviation of 5, 4, 3, 2, 1</p>",
+   "option": {
+    "a": "<p>√ 10<br></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">√ 2</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">√ 3</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">√ 6</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25079",
+   "question": "<p>In how many ways can a team of 3 girls be selected from 7 girls?</p>",
+   "option": {
+    "a": "<p><u>&nbsp; 7!&nbsp;&nbsp;<br></u>2!5!</p>",
+    "b": "<p><u>7!<br></u>3!</p>",
+    "c": "<p><u style=\"letter-spacing: 0.4992px;\">7!<br></u><span style=\"letter-spacing: 0.4992px;\">4!</span><br></p>",
+    "d": "<p><u style=\"letter-spacing: 0.4992px;\">&nbsp; 7!&nbsp;&nbsp;<br></u><span style=\"letter-spacing: 0.4992px;\">3!4!</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25081",
+   "question": "<p>A number is chosen at random from 10 to 30 both inclusive. </p><p>What is the probability that the number is divisible by 3?</p>",
+   "option": {
+    "a": "<p><u>3</u><br>5</p>",
+    "b": "<p><u>2</u><br>15</p>",
+    "c": "<p><u>1</u><br>10</p>",
+    "d": "<p><u>1</u><br>3</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25082",
+   "question": "<p><br></p><p>The table above represents the outcome of throwing a die 100 times. What is the probability of obtaining at least a 4?</p>",
+   "option": {
+    "a": "<p><u>&nbsp;3&nbsp;</u><br>&nbsp;4</p>",
+    "b": "<p><u>&nbsp;1&nbsp;</u><br style=\"letter-spacing: 0.4992px;\">&nbsp;5</p>",
+    "c": "<p><u>&nbsp;1&nbsp;</u><br style=\"letter-spacing: 0.4992px;\">&nbsp;2</p>",
+    "d": "<p><u>&nbsp;2&nbsp;</u><br style=\"letter-spacing: 0.4992px;\">&nbsp;5</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_mathematics_53a82d4f1cd55dfb.png",
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25083",
+   "question": "<p></p><p>From the venn diagram above, the shaded parts represent</p>",
+   "option": {
+    "a": "<p>(P∩<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q)</span>∩<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(P∩R)</span></p>",
+    "b": "<p>(P∪<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q)∩</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(P∩</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R)</span></p>",
+    "c": "<p>&nbsp;(P∪<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q)∪</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(P∪</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R)</span></p>",
+    "d": "<p>(P∩<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q)∪</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(P∪</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R)</span></p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_mathematics_80738649c87d73bc.png",
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25084",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the figure above, KL//NM, LN bisects &lt; KNM. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If angles KLN is 54</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> and angle MKN is 35</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, calculate the size of angle KMN.</span><br></p>",
+   "option": {
+    "a": "<p>19<sup>o</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">91</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">o</sup><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">89</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">o</sup><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">37</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">o</sup><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_a2e3884283f3cfd8.jpg",
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25085",
+   "question": "<p>The locus of a dog tethered to a pole with a rope of 4m is a</p>",
+   "option": {
+    "a": "<p>&nbsp;circle with diameter 4m</p>",
+    "b": "<p>circle with radius 4m</p>",
+    "c": "<p>semi-circle with diameter 4m</p>",
+    "d": "<p>semi-circle with radius 4m<br></p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25086",
+   "question": "<p>From the figure above, what is the value of p?</p>",
+   "option": {
+    "a": "<p>135<sup>o</sup></p>",
+    "b": "<p>60<sup>o</sup></p>",
+    "c": "<p>90<sup>o</sup></p>",
+    "d": "<p>45<sup>o</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_14a35fd2d16bcca8.jpg",
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25088",
+   "question": "<p>in the figure above, what is the equation of the line that passes the y-axis at (0, 5) and passes the x-axis at (5, 0)?</p>",
+   "option": {
+    "a": "<p>y = -x -5</p>",
+    "b": "<p>y = x+5</p>",
+    "c": "<p>y = -x+5</p>",
+    "d": "<p>y = x-5</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_e1236bff374c7473.jpg",
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25089",
+   "question": "<p>The pie chart above shows the monthly distribution of a man's salary on food items. </p><p>If he spent <strike>N</strike>8,000 on rice, how much did he spent on yam?</p>",
+   "option": {
+    "a": "<p><strike>N</strike>12,000</p>",
+    "b": "<p><strike style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">N</strike>24,000</p>",
+    "c": "<p><strike style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">N</strike>18,000</p>",
+    "d": "<p><strike style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">N</strike>16,000</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_bd886c1876b0accb.jpg",
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25090",
+   "question": "<p>If the angle of a sector of a circle with radius 10.5 cm is 120°, find the perimeter of the sector. [Take π=22/7<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p>48cm</p>",
+    "b": "<p>40cm</p>",
+    "c": "<p>43cm</p>",
+    "d": "<p>45cm</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25091",
+   "question": "<p>Find the equation of the straight line through(-2, 3) and perpendicular to 4x + 3y - 5 = 0</p>",
+   "option": {
+    "a": "<p>5x - 2y - 11 = 0</p>",
+    "b": "<p>3x - 4y +18 = 0</p>",
+    "c": "<p>3x + 2y - 18 = 0</p>",
+    "d": "<p>4x + 5y + 3 = 0</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25389",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Factorize a<sup>2&nbsp;</sup>− b<sup>2</sup> − 4a + 4</span><br></p>",
+   "option": {
+    "a": "<p>&nbsp;(a + b)(a − b)</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">(a − 2 + b)(a - 2- b)</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">(a + 1)(a − 2 + b)</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">(a + b) 2</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25391",
+   "question": "<p>How many sides has a regular polygon whose interior angles are 120<sup>o</sup> each</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;4</p>",
+    "b": "<p>5</p>",
+    "c": "<p>6</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25392",
+   "question": "<p>Rationalize 5 ÷ (2 − √3)</p>",
+   "option": {
+    "a": "<p>3(2 + √5)</p>",
+    "b": "<p>&nbsp;2(3 + √5)</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;5(2 + √3)</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3 √2 + 1</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

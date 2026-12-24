@@ -1,0 +1,808 @@
+{
+ "subject": "biology",
+ "year": 2001,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 50,
+ "data": [
+  {
+   "id": "jambpro_biology_40143",
+   "question": "<p>An association between the root nodule of a leguminous plant and rhizobium sp, is known as</p>",
+   "option": {
+    "a": "<p>Commmensalism</p>",
+    "b": "<p>Mycorrhiza</p>",
+    "c": "<p>Parastism</p>",
+    "d": "<p>Symbiosis</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Rhizobium bacteria live in the root nodules of leguminous plants.</p><p> The bacteria fix atmospheric nitrogen into a form the plant can use.&nbsp;</p><p>The plant, in return, provides food and shelter for the bacteria.</p><p>Since both organisms benefit, the relationship is called symbiosis (specifically mutualism).</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40145",
+   "question": "<p>Viviparity occurs mainly in the</p>",
+   "option": {
+    "a": "<p>Mammals</p>",
+    "b": "<p>Reptiles</p>",
+    "c": "<p>Aves</p>",
+    "d": "<p>Amphibians</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Viviparity means giving birth to live young (the embryo develops inside the mother and is nourished directly by her)</p><p>Mammals mainly reproduce by viviparity (with very few exceptions like the platypus and echidna).</p><p>Reptiles → mostly lay eggs (oviparous), though a few are viviparous.</p><p>Aves (birds) → oviparous (egg-laying).</p><p>Amphibians → mostly oviparous.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40146",
+   "question": "<p>Amphibians are normally found</p>",
+   "option": {
+    "a": "<p>On dry land and water</p>",
+    "b": "<p>In water and on moist land</p>",
+    "c": "<p>On moist land</p>",
+    "d": "<p>In water</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Amphibians are mostly semi-aquatic and spend part of their time on land and part in water.</p><p> They typically start out as larvae living in water, but some species have developed behavioural adaptations to bypass this.</p><p>Amphibians require moist habitats, and relative humidities of about 80% work well for most species. Hence, they live in water as well as a moist land</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40147",
+   "question": "<p>The jointed structure in insects that bears organs which are sensitive to touch, smell and vibration is the</p>",
+   "option": {
+    "a": "<p>Maxilla</p>",
+    "b": "<p>Labium</p>",
+    "c": "<p>Antenna</p>",
+    "d": "<p>Abdomen</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In insects, the antennae are jointed structures that:</p><p>Detect touch</p><p>Sense smell (olfaction)</p><p>Respond to vibrations</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40149",
+   "question": "<p>Which of following groups is the most advanced?</p>",
+   "option": {
+    "a": "<p>Pteridophytes&nbsp;</p>",
+    "b": "<p>Bryophytes&nbsp;</p>",
+    "c": "<p>Thallophytes</p>",
+    "d": "<p>Gymnosperm</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Gymnosperms are the earliest seed plants.</p><p> Gymnosperms have advanced reproductive structures compared to pteridophytes.</p><p> Gymnosperms produce seeds as well. </p><p>Gymnosperms are the most advanced.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40150",
+   "question": "<p>Most monocots are easily recognized by their</p>",
+   "option": {
+    "a": "<p>Short leaves with petioles</p>",
+    "b": "<p>Long and sword-like leaves</p>",
+    "c": "<p>Long and palm like leaves</p>",
+    "d": "<p>Short with veinlets</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Most monocotyledonous plants have:</p><p>long, narrow (sword-like) leaves, parallel venation and leaves that usually lack petioles (they have a leaf sheath instead)</p><p>Examples: maize, rice, grasses, sugarcane</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40152",
+   "question": "<p>The mode of feeding in Amoeba and Hydra is</p>",
+   "option": {
+    "a": "<p>Heterotrophic</p>",
+    "b": "<p>Holophytic</p>",
+    "c": "<p>Autotrophic</p>",
+    "d": "<p>Symbiotic</p>"
+   },
+   "answer": "a",
+   "solution": "<p>It is heterotrophic because:</p><p>Amoeba feeds by phagocytosis (engulfs food particles).</p><p>Hydra feeds by capturing prey with tentacles and ingesting it.</p><p>Both cannot manufacture their own food, so they depend on other organisms for nutrition.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40153",
+   "question": "<p>Water fleas, wood lice and barnacles belong to the group?</p>",
+   "option": {
+    "a": "<p>Arachnida</p>",
+    "b": "<p>Crustacea</p>",
+    "c": "<p>Insecta</p>",
+    "d": "<p>Chilopoda</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Crabs, prawns, lobsters, barnacles, wood lice and water fleas belong to the class</p><p> Crustaceans as aquatic free living animals.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40155",
+   "question": "<p>Which of the following organisms does not exist as a single free living cell?</p>",
+   "option": {
+    "a": "<p>Paramecium</p>",
+    "b": "<p>Mold</p>",
+    "c": "<p>Amoeba</p>",
+    "d": "<p>Chlamydomonas</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Molds are multicellular fungi made up of many cells forming hyphae and mycelium.</p><p>They do not exist as a single free-living cell.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40157",
+   "question": "<p>The center for learning and memory in the human brain is the</p>",
+   "option": {
+    "a": "<p>Medulla oblongata</p>",
+    "b": "<p>Cerebellum</p>",
+    "c": "<p>Cerebrum</p>",
+    "d": "<p>Olfactory lobe</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The cerebrum is responsible for:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">learning</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, memory</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, thinking, and reasoning</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, conscious activities,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and voluntary actions</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40164",
+   "question": "<p>Urea formation occurs in the</p>",
+   "option": {
+    "a": "<p>Heart</p>",
+    "b": "<p>Liver</p>",
+    "c": "<p>Lung</p>",
+    "d": "<p>Kidney</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The functions of the heart are to pump blood and oxygen around the body and deliver waste products (carbon dioxide) back to the lungs to be removed.&nbsp;</p><p>Urea is produced in the liver:&nbsp;&nbsp;</p><p>Production: The liver produces urea through a series of biochemical reactions called the urea cycle. </p><p>The urea cycle converts ammonia, a toxic waste product from the breakdown of amino acids, into urea, which is nontoxic and water-soluble.&nbsp;&nbsp;</p><p>Transport: Urea is dissolved into the blood and transported to the kidneys.&nbsp;&nbsp;</p><p>Excretion: The kidneys excrete urea in urine along with water and other waste products.&nbsp;</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40175",
+   "question": "<p>The gas produced during tissue respiration can be identified by using</p>",
+   "option": {
+    "a": "<p>Calcium hydroxide</p>",
+    "b": "<p>Copper sulphate</p>",
+    "c": "<p>Calcium carbonate</p>",
+    "d": "<p>Sodium hydroxide</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Tissue respiration makes carbon dioxide (CO₂).</p><p>Calcium hydroxide (limewater) turns milky with CO₂.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40178",
+   "question": "<p>A seedling grown in the dark is likely to be</p>",
+   "option": {
+    "a": "<p>Etiolated</p>",
+    "b": "<p>Dormant</p>",
+    "c": "<p>Sturdy</p>",
+    "d": "<p>Stunted</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A seedling grown in the dark gets long, pale stems because it’s trying to reach light.&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This weak, stretched growth is called etiolation.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40180",
+   "question": "<p>The enzyme invertase will hydrolyze sucrose to give</p>",
+   "option": {
+    "a": "<p>Maltose and glucose</p>",
+    "b": "<p>Glycerol and fatty acid</p>",
+    "c": "<p>Glucose and fructose</p>",
+    "d": "<p>Mannose and galactose</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Invertase breaks down sucrose (table sugar).</p><p>It splits sucrose into glucose and fructose.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40182",
+   "question": "<p>When yeast respire anaerobically, it converts simple sugar to carbon (IV) oxide and</p>",
+   "option": {
+    "a": "<p>Oxygen</p>",
+    "b": "<p>acid</p>",
+    "c": "<p>Alcohol</p>",
+    "d": "<p>Water</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Yeast anaerobic respiration breaks sugar without oxygen.</p><p>It produces carbon dioxide (CO₂) and alcohol.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40183",
+   "question": "<p>The transportation of oxygen and carbon (IV) oxide in mammals is carried out by</p>",
+   "option": {
+    "a": "<p>Leucocytes</p>",
+    "b": "<p>Thrombocytes</p>",
+    "c": "<p>Phagocytes</p>",
+    "d": "<p>Erythrocytes</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In mammals, red blood cells (erythrocytes) carry oxygen and carbon dioxide.</p><p>They contain hemoglobin, which binds these gases for transport.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40185",
+   "question": "<p>The veins of the leaf are formed by the</p>",
+   "option": {
+    "a": "<p>Vascular bundles</p>",
+    "b": "<p>Cambium cells</p>",
+    "c": "<p>Palisade tissue</p>",
+    "d": "<p>Spongy mesophyll</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The veins of a leaf are made of vascular bundles, which transport water, minerals, and food.</p><p>They also give structural support to the leaf, keeping it upright.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40187",
+   "question": "<p>The parts which function together to bring about hearing are labelled</p>",
+   "option": {
+    "a": "<p>IV, V and VI</p>",
+    "b": "<p>I, II, IV and VI</p>",
+    "c": "<p>I, II, III and IV</p>",
+    "d": "<p>I, II and IV</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The parts of the ear that enable hearing are the outer ear, middle ear, and inner ear, and the auditory nerve:</p><p>Outer ear: Sound waves enter the ear through the ear canal and hit the eardrum.</p><p>Middle ear: The eardrum vibrates and sends vibrations to the malleus, incus, and stapes, three tiny bones that amplify the sound vibrations.</p><p>Inner ear: The vibrations are sent to the cochlea, a snail-shaped organ that contains fluid and hair cells. </p><p>The vibrations cause the fluid to ripple, which moves the hair cells. </p><p>The hair cells bend, which opens pore-like channels that send an electrical signal to the brain via the auditory nerve. </p><p>The brain interprets the electrical signal as sound.</p><p>Auditory nerve: Carries the electrical signal from the inner ear to the brain.</p>",
+   "image": "images/jambpro_biology_0ff09544aeef3590.png",
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40190",
+   "question": "<p>The part labelled II is the</p>",
+   "option": {
+    "a": "<p>Fenestra ovalis</p>",
+    "b": "<p>Middle ear canal</p>",
+    "c": "<p>Internal auditrory meatus</p>",
+    "d": "<p>Ear ossicles</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Ear ossicles - Stapes, incus and Malleus</p>",
+   "image": "images/jambpro_biology_0ff09544aeef3590.png",
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40192",
+   "question": "<p>When specimen X is mixed with few drops of iodine solution, the appearance of a blue-black colour confirms that X is</p>",
+   "option": {
+    "a": "<p>Galactose</p>",
+    "b": "<p>Starch</p>",
+    "c": "<p>Sucrose</p>",
+    "d": "<p>Glucose</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Iodine solution turns blue-black in the presence of starch.</p><p>This happens because iodine fits inside the coiled structure of starch, producing the color change.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40194",
+   "question": "<p>The structure above represents a</p>",
+   "option": {
+    "a": "<p>Caudal vertebra</p>",
+    "b": "<p>Lumbar vertebra</p>",
+    "c": "<p>Thoracic vertebra</p>",
+    "d": "<p>Cervical vertebra</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The diagram shows transverse foramina (small holes in the transverse processes) and a relatively large vertebral foramen</p><p>Which are characteristic features of a cervical vertebra.</p>",
+   "image": "images/jambpro_biology_b30feef86f403871.png",
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40196",
+   "question": "<p>Blood vessel usually pass through the structure labelled</p>",
+   "option": {
+    "a": "<p>III</p>",
+    "b": "<p>II</p>",
+    "c": "<p>V</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The transverse foramina are small holes in the vertebrae that allow the vertebral arteries, veins, and sympathetic nerves to pass through. </p><p>The vertebral arteries supply blood to the brainstem and cerebellum by entering the foramen magnum.</p>",
+   "image": "images/jambpro_biology_b30feef86f403871.png",
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40199",
+   "question": "<p>Salts and water are absorbed in the roots and transported to leaves by</p>",
+   "option": {
+    "a": "<p>Diffusion through the xylem tissues</p>",
+    "b": "<p>Osmosis through the phloem tissues</p>",
+    "c": "<p>Diffusion through the phloem tissues</p>",
+    "d": "<p>Osmosis through the xylem tissues</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Salts and water are absorbed by the roots and move to the leaves through xylem tissues.</p><p>Water moves mainly by osmosis, carrying dissolved minerals along.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40202",
+   "question": "<p>The number of plants species obtained from a population study of a garden is as follows:</p><p> Guinea grass (15), Ipomea spp (5), sida spp (7) and Imperata spp (23). </p><p>What is the percentage of occurrence of Imperata spp?</p>",
+   "option": {
+    "a": "<p>35%</p>",
+    "b": "<p>16%</p>",
+    "c": "<p>46%</p>",
+    "d": "<p>23%</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Let’s solve this step by step:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Find total number of plants</span></p><p>15 + 5 + 7 + 23 = 50</p><p>Step 2: Percentage of Imperata spp</p><p>Percentage = Number of Imperata​/Total x 100 </p><p>= 23/50 x 100 </p><p>= 46%</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40204",
+   "question": "<p>Carbon (IV) oxide content of the atmosphere is least affected by</p>",
+   "option": {
+    "a": "<p>Cutting down and clearing of forests</p>",
+    "b": "<p>Forest fires</p>",
+    "c": "<p>Burning of fossil fuels</p>",
+    "d": "<p>Plant and animal respiration</p>"
+   },
+   "answer": "d",
+   "solution": "<p>CO₂ in the atmosphere is mostly affected by human activities like deforestation, forest fires, and burning fossil fuels.</p><p>Plant and animal respiration adds only a small, balanced amount, so it least affects CO₂ levels.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40205",
+   "question": "<p>The factor that least affects food shortages in sub-saharan Africa is</p>",
+   "option": {
+    "a": "<p>Flooding</p>",
+    "b": "<p>Pests</p>",
+    "c": "<p>Mixed cropping</p>",
+    "d": "<p>Drought</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Flooding, pests, and drought can destroy crops and cause food shortages.</p><p>Mixed-cropping actually reduces food shortage by growing different crops together.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40208",
+   "question": "<p>The epiphytic habitat can best be described as</p>",
+   "option": {
+    "a": "<p>Arboreal</p>",
+    "b": "<p>Estaurine</p>",
+    "c": "<p>Aquatic</p>",
+    "d": "<p>Terrestrial</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Epiphytes are plants that grow on other plants, usually trees, without harming them.</p><p>This makes their habitat arboreal (living in trees)</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40210",
+   "question": "<p>The highest percentage of energy in an ecosystem occurs at the level of the</p>",
+   "option": {
+    "a": "<p>Secondary consumer</p>",
+    "b": "<p>Decomposers</p>",
+    "c": "<p>Producers</p>",
+    "d": "<p>Primary consumers</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Producers (like plants) capture energy from the sun and have the most energy in an ecosystem.</p><p>Energy decreases at each higher level (consumers).</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40213",
+   "question": "<p>The greatest influence on a stable ecosystem in nature is exerted by</p>",
+   "option": {
+    "a": "<p>Man</p>",
+    "b": "<p>Pollution</p>",
+    "c": "<p>Animals</p>",
+    "d": "<p>Rainfall</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Rainfall controls water availability, plant growth, and the whole food chain.</p><p>It has the greatest influence on keeping an ecosystem stable.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40214",
+   "question": "<p>The physical space occupied by an organism together with its functional role in community can be described as</p>",
+   "option": {
+    "a": "<p>Environment</p>",
+    "b": "<p>Biome</p>",
+    "c": "<p>Niche</p>",
+    "d": "<p>Habitat</p>"
+   },
+   "answer": "c",
+   "solution": "<p>An organism’s niche is its role in the community plus the space it occupies.</p><p>It includes how it gets food, interacts with other organisms, and survives in its environment.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40216",
+   "question": "<p>A freshwater pond may contain</p>",
+   "option": {
+    "a": "<p>Tadpole, water boatman, leeches and crab</p>",
+    "b": "<p>Water beetle, shrimps, water snail and water bug</p>",
+    "c": "<p>Water lily, fish, water scorpion and dragon larva</p>",
+    "d": "<p>Pon skater, water lily, shark and mosquito larva</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A freshwater pond has plants and animals adapted to freshwater, like water lily, fish, insects, and their larvae.&nbsp;</p><p>These organisms depend on the pond for food, shelter, and reproduction.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40218",
+   "question": "<p>The hygrometer is used for measuring</p>",
+   "option": {
+    "a": "<p>Relative humidity</p>",
+    "b": "<p>Specific gravity</p>",
+    "c": "<p>Rainfall</p>",
+    "d": "<p>Salinity</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A hygrometer measures the amount of moisture (humidity) in the air.</p><p>It is commonly used in weather forecasting and climate studies.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40219",
+   "question": "<p>The distribution of plants in a rain forest is governed mainly by</p>",
+   "option": {
+    "a": "<p>Vegetation</p>",
+    "b": "<p>Soil types</p>",
+    "c": "<p>Amount of sunlight</p>",
+    "d": "<p>Rainfall pattern</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The distribution of plants in a rainforest depends mainly on the amount of sunlight they receive.</p><p>Different layers of the forest (canopy, understory, forest floor) get varying sunlight, affecting which plants grow where.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40220",
+   "question": "<p>Both recessive and dominant characters are found</p>",
+   "option": {
+    "a": "<p>On different chromosomes in the cell</p>",
+    "b": "<p>At the same locus of a homologous chromosome</p>",
+    "c": "<p>At different loci of a homologous chromosome</p>",
+    "d": "<p>On the same chromatid in a chromosome</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Dominant and recessive alleles are found at the same locus (position) on homologous chromosomes.</p><p>One allele may mask the other (dominant), but both are carried in the same gene location.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40221",
+   "question": "<p>The probability of a baby being a boy or a girl depends on the contribution of the</p>",
+   "option": {
+    "a": "<p>Father's sex cell</p>",
+    "b": "<p>Father's somatic chromosome</p>",
+    "c": "<p>Mother's sex cell</p>",
+    "d": "<p>Mother's X-chromosome</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The father’s sex cell (sperm) determines the baby’s sex because it can carry either an X or Y chromosome.</p><p>The mother always contributes an X chromosome, so the combination decides boy (XY) or girl (XX).</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40222",
+   "question": "<p>Which of the following statements is true of blood groups and blood transfusion?</p>",
+   "option": {
+    "a": "<p>Group O is the universal recipient</p>",
+    "b": "<p>Group A can donate to group A only</p>",
+    "c": "<p>Group AB is the universal recipient</p>",
+    "d": "<p>Group B can donate to group B only</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Blood group AB can receive blood from any group, so it is the universal recipient.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This is because AB has both A and B antigens, so it does not react against donor blood.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40223",
+   "question": "<p>Which of the following is likely to encourage inbreeding in plants?</p>",
+   "option": {
+    "a": "<p>Dioecious</p>",
+    "b": "<p>Protandrous</p>",
+    "c": "<p>Monoecious</p>",
+    "d": "<p>Hermaphrodite</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Hermaphrodite plants have both male and female reproductive organs in the same flower.</p><p>This makes it easier for self-pollination, which encourages inbreeding.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40225",
+   "question": "<p>A tall plants crossed with a dwarf one produces offspring of which half are tall and half are dwarf. What are the genotypes of the parents?</p>",
+   "option": {
+    "a": "<p>TT, TT</p>",
+    "b": "<p>Tt, tt</p>",
+    "c": "<p>TT, tt</p>",
+    "d": "<p>Tt, Tt</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Let T = tall (dominant) and t = dwarf (recessive).</p><p>Crossing Tt (tall) with tt (dwarf) gives 50% Tt (tall) and 50% tt (dwarf) offspring.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40226",
+   "question": "<p>In man, the ability to roll the tongue is a variation classified as</p>",
+   "option": {
+    "a": "<p>Anatomical</p>",
+    "b": "<p>Physiological</p>",
+    "c": "<p>Structural</p>",
+    "d": "<p>Morphological</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Tongue rolling is a physical feature of the body, so it is a morphological variation.</p><p>Morphological variations are differences in structure or form among individuals.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40227",
+   "question": "<p>Darwin is considered the first scientist who correctly explained the theory of</p>",
+   "option": {
+    "a": "<p>Special creation</p>",
+    "b": "<p>Spontaneous generation</p>",
+    "c": "<p>Use and disuse</p>",
+    "d": "<p>organic evolution</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Darwin explained how species change over time through natural selection, which is organic evolution.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This theory showed that organisms adapt to their environment, leading to the evolution of new species.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40228",
+   "question": "<p>The stem of a typical aquatic plant usually has many</p>",
+   "option": {
+    "a": "<p>Air cavities</p>",
+    "b": "<p>Intercellular space</p>",
+    "c": "<p>Water cavities</p>",
+    "d": "<p>Water conducting cells</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The stem of an aquatic plant has many air cavities (aerenchyma).</p><p>These cavities help the plant float and exchange gases in water.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40230",
+   "question": "<p>The role of the male adult honey bee is to</p>",
+   "option": {
+    "a": "<p>Clean the hive</p>",
+    "b": "<p>Ventilates the hive</p>",
+    "c": "<p>Mate with the queen</p>",
+    "d": "<p>Care for the young</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The male honey bee (drone) exists mainly to mate with the queen.</p><p>Drones do not gather food, care for young, or maintain the hive.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40231",
+   "question": "<p>The ability of an organism to live successfully in an environment is known as</p>",
+   "option": {
+    "a": "<p>Resistance</p>",
+    "b": "<p>Competition</p>",
+    "c": "<p>Succession</p>",
+    "d": "<p>Adaptation</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The ability of an organism to survive and reproduce in its environment is called adaptation.</p><p>Adaptation can be structural, behavioral, or physiological to help it cope with conditions.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40232",
+   "question": "<p>The most important adaptation of xerophytes is the ability of the protoplasm to</p>",
+   "option": {
+    "a": "<p>Resist being damaged by loss of water</p>",
+    "b": "<p>Store sugar and minerals in the vacuoles</p>",
+    "c": "<p>Absorbs water and swell</p>",
+    "d": "<p>Shrink from the cell wall</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Xerophytes are plants adapted to dry environments.</p><p>Their protoplasm can resist damage from water loss, helping the plant survive drought.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40235",
+   "question": "<p>A green snake in green grass is able to escape notice from predators because of its</p>",
+   "option": {
+    "a": "<p>Disruptive colouration</p>",
+    "b": "<p>Counter shading</p>",
+    "c": "<p>Warning colouration</p>",
+    "d": "<p>Cryptic colouration</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Cryptic coloration helps an organism blend with its environment, making it difficult for predators to notice it.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This increases its chances of survival by avoiding predators.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40238",
+   "question": "<p>For heterotrophic organisms, competition is least caused by the inadequacy of</p>",
+   "option": {
+    "a": "<p>Mates</p>",
+    "b": "<p>Space</p>",
+    "c": "<p>Light</p>",
+    "d": "<p>Nutrients</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Among autotrophs, Light is the major cause of competition because they need sunlight to manufacture their food and survive, unlike heterotrophs.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Hence, competition is least caused by the inadequacy of light.&nbsp;&nbsp;</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40239",
+   "question": "<p>The structure that holds the yolk in position is labelled</p>",
+   "option": {
+    "a": "<p>II</p>",
+    "b": "<p>I</p>",
+    "c": "<p>IV</p>",
+    "d": "<p>III</p>"
+   },
+   "answer": "d",
+   "solution": "<p>I - Albumin</p><p>II - Shell</p><p>III - Chalaza</p><p>IV - Germinal disc</p><p>The chalazae are a pair of spring-like structures that project from the equatorial region of the vitelline membrane into the albumen.</p><p>They are considered to act as balancers, maintaining the yolk in a steady position in the laid egg.</p>",
+   "image": "images/jambpro_biology_30c11f5f55ea86c5.png",
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40240",
+   "question": "<p>The part labelled IV is the</p>",
+   "option": {
+    "a": "<p>Albumen</p>",
+    "b": "<p>Germinal disc</p>",
+    "c": "<p>Yolk</p>",
+    "d": "<p>Air space</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Germinal disc as seen in the diagram.</p><p>This is the small white spot located on the surface of the yolk.</p><p> It contains the genetic material and is where embryo development begins if fertilization occurs.</p>",
+   "image": "images/jambpro_biology_30c11f5f55ea86c5.png",
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40241",
+   "question": "<p>The structures labeled II and III respectively are</p>",
+   "option": {
+    "a": "<p>Female organs and rhizoid</p>",
+    "b": "<p>Male organs and rhizoid</p>",
+    "c": "<p>Sporophyte and sori</p>",
+    "d": "<p>Annulus and stalk of sporangium</p>"
+   },
+   "answer": "b",
+   "solution": "<p>This is a fern prothallus (gametophyte). In that structure:</p><p>II points to the antheridia → the male sex organs</p><p>III points to the rhizoids → hair-like structures for anchorage and absorption</p>",
+   "image": "images/jambpro_biology_b30d92f2e914f5e0.png",
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_40242",
+   "question": "<p>In the ferns structure above is equivalent to the</p>",
+   "option": {
+    "a": "<p>Zygote of a moss</p>",
+    "b": "<p>Gametophyte generation of a moss</p>",
+    "c": "<p>Sporophyte generation of a moss</p>",
+    "d": "<p>Sporangium of a moss</p>"
+   },
+   "answer": "b",
+   "solution": "<p>That structure is a fern prothallus, which is the gametophyte stage.</p><p>In mosses, the dominant, green, independent stage is also the gametophyte generation.</p>",
+   "image": "images/jambpro_biology_b30d92f2e914f5e0.png",
+   "examyear": "2001",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

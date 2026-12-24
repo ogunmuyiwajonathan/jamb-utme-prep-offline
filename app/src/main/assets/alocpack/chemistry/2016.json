@@ -2,7 +2,7 @@
  "subject": "chemistry",
  "year": 2016,
  "fetchedAt": "2026-12-02T10:51:25.753454+00:00",
- "count": 40,
+ "count": 65,
  "data": [
   {
    "id": "c9ec1f3d-f76e-4ea4-bd70-aa8011ea528f",
@@ -640,6 +640,406 @@
    "answer": "d",
    "solution": "",
    "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2369",
+   "question": "<p>In an electrochemical cell, polarizations is caused by&nbsp;</p>",
+   "option": {
+    "a": "<p>Oxygen&nbsp;</p>",
+    "b": "<p>Hydrogen&nbsp;</p>",
+    "c": "<p>Tetraoxosulphate [vi]</p>",
+    "d": "<p>Chlorine&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2370",
+   "question": "<p>The condition required for corrosion to take place in the presence of&nbsp;</p>",
+   "option": {
+    "a": "<p>Oxygen and carbon iv oxide&nbsp;</p>",
+    "b": "<p>Water and oxygen&nbsp;</p>",
+    "c": "<p>Water ,carbon iv oxide&nbsp; and oxygen&nbsp;</p>",
+    "d": "<p>Water and carbon iv oxide&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Iron rusts (corrodes) only when both water and oxygen are present. Iron kept in dry air or in boiled, oxygen-free water does not rust.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2372",
+   "question": "<p>In the laboratory preparation of chlorine from concentrated hydrochloric acid in the presence of potassium tetraoxomamganate&nbsp; vii, the production is dried by passing through&nbsp;</p>",
+   "option": {
+    "a": "<p>Concentrated tetraoxosulphate vi acid&nbsp;</p>",
+    "b": "<p>Anhydrous calcium chloride&nbsp;</p>",
+    "c": "<p>Calcium oxide&nbsp;</p>",
+    "d": "<p>Sodium hydroxide&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Chlorine gas is produced along with moisture.</p><p>A drying agent is needed to remove the water vapour.</p><p>Concentrated H₂SO₄ absorbs the moisture effectively.</p><p>This gives dry chlorine gas.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2379",
+   "question": "<p>The relative atomic mass of naturally occurring lithium consisting of&nbsp; 90% 7/3 Li and 10% 6/3 Li is&nbsp;</p>",
+   "option": {
+    "a": "<p>6.2</p>",
+    "b": "<p>6.8</p>",
+    "c": "<p>7.1</p>",
+    "d": "<p>6.9</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Relative atomic mass = (0.90 × 7) + (0.10 × 6).</p><p>= 6.3 + 0.6.</p><p>= 6.9.</p><p>This is the weighted average of the isotopes.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2380",
+   "question": "<p>The color of litmus is an alkaline medium is&nbsp;</p>",
+   "option": {
+    "a": "<p>Red&nbsp;</p>",
+    "b": "<p>Yellow&nbsp;</p>",
+    "c": "<p>Pink&nbsp;</p>",
+    "d": "<p>Blue&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2382",
+   "question": "<p>The compounds CH<sub>3</sub> CH<sub>2</sub> CHO and CH<sub>3</sub>COOCH<sub>3</sub>&nbsp; can be distinguish from each other using&nbsp;</p>",
+   "option": {
+    "a": "<p>Dilute ammonia&nbsp;</p>",
+    "b": "<p>Benedicts solution&nbsp;</p>",
+    "c": "<p>Tollens reagents&nbsp;</p>",
+    "d": "<p>Sodium hydroxide solution&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Tollens’ reagent</p><p>CH₃CH₂CHO is an aldehyde.</p><p>Aldehydes give a silver mirror with Tollens’ reagent.</p><p>CH₃COOCH₃ is an ester and does not react.</p><p>This difference helps to distinguish them.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2389",
+   "question": "<p>Which of the following statements is correct about periodic table ?</p>",
+   "option": {
+    "a": "<p>Elements in the same group have the same number of electrons shell&nbsp;</p>",
+    "b": "<p>The non metallic properties of the elements tend to decreases across each period</p>",
+    "c": "<p>Elements in the same period have the same number of valence electrons&nbsp;</p>",
+    "d": "<p>The valence electrons of the elements increases progressively across the periods&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Elements are arranged in periods from left to right.</p><p>As the atomic number increases, electrons are added.</p><p>The number of valence electrons increases across the period.</p><p>This explains changes in chemical properties across the table</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2392",
+   "question": "<p>The empirical formula of a compound is C5H7N. If its relative molecular mass is 162, what is its molecular formula ? [ C=12 , H=1, N=14]</p>",
+   "option": {
+    "a": "<p>C<sub>10</sub>H<sub>14</sub> N<sub>2</sub></p>",
+    "b": "<p>C<sub>5</sub> H<sub>9</sub> N<sub>2</sub></p>",
+    "c": "<p>C<sub>24</sub> H<sub>12</sub> N<sub>8</sub></p>",
+    "d": "<p>C<sub>5</sub> H<sub>7</sub> N<sub>2</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Empirical formula mass = (5×12) + (7×1) + (14) = 81.</p><p>Factor = 162 ÷ 81 = 2.</p><p>Multiply all subscripts by 2.</p><p>Molecular formula = C₁₀H₁₄N₂.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2394",
+   "question": "<p>Ethanol is soluble in water due to the presence of a is&nbsp;</p>",
+   "option": {
+    "a": "<p>Carbonyl&nbsp; group&nbsp;</p>",
+    "b": "<p>Hydroxyl group&nbsp;</p>",
+    "c": "<p>Phenyl group&nbsp;</p>",
+    "d": "<p>Methyl group&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The hydroxyl group is polar.</p><p>It forms hydrogen bonds with water molecules.</p><p>This allows ethanol to mix easily with water.</p><p>So, ethanol is soluble because of the –OH group.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2395",
+   "question": "<p>CH<sub>4[g]</sub> + CL<sub>2[g]</sub>&nbsp; + CH<sub>3</sub> CI<sub>s]</sub> + HCL<sub> [g]</sub>&nbsp; The major factor that influences the rate of the reaction above is&nbsp;</p>",
+   "option": {
+    "a": "<p>Concentration&nbsp;</p>",
+    "b": "<p>Catalyst&nbsp;</p>",
+    "c": "<p>Temperature&nbsp;</p>",
+    "d": "<p>Light&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2396",
+   "question": "<p>The number of electronic shell contained in an atom with electron configuration is<sup>&nbsp; 2</sup> 2s<sup>2</sup> 2p<sup> 6</sup> 3s<sup> 2</sup> 3p<sup> 6</sup> 4s2 is&nbsp;</p>",
+   "option": {
+    "a": "3",
+    "b": "<p>2</p>",
+    "c": "<p>4</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2397",
+   "question": "<p>The drying agents suitable for drying ammonia is&nbsp;</p>",
+   "option": {
+    "a": "<p>Calcium chloride&nbsp;</p>",
+    "b": "<p>Calcium oxide&nbsp;</p>",
+    "c": "<p>Phosphorous [v] oxide&nbsp;</p>",
+    "d": "<p>Concentrated H2SO4</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Ammonia is a basic gas and reacts with acidic drying agents.</p><p>Calcium oxide does not react with ammonia.</p><p>It removes moisture by absorbing water.</p><p>So, it is suitable for drying ammonia gas.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2400",
+   "question": "<p>In a neutralization reaction involving HCI and NaOH using litmus as indicator , the color at the end points is&nbsp;</p>",
+   "option": {
+    "a": "<p>Blue&nbsp;</p>",
+    "b": "<p>Red&nbsp;</p>",
+    "c": "<p>Orange&nbsp;</p>",
+    "d": "<p>Purple&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2402",
+   "question": "<p>An isotope has an atomic number of 15 and mass number of 31. The number of proton it contains is&nbsp;</p>",
+   "option": {
+    "a": "<p>16</p>",
+    "b": "<p>15</p>",
+    "c": "<p>31</p>",
+    "d": "<p>46</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Atomic number represents the number of protons.</p><p>This value is always fixed for an element.</p><p>Mass number includes protons and neutrons.</p><p>So, the isotope has 15 protons.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2403",
+   "question": "<p>Calculate the volume in cm3 of oxygen evolved at s.t.p . When a current 5A is passed through acidified&nbsp; water for 193 s. [F = 96500 C mol<sup>-1</sup>, molar volume of gas at s.t.p = 22.4 dm<sup>3</sup>]</p>",
+   "option": {
+    "a": "<p>0.056</p>",
+    "b": "<p>0.224</p>",
+    "c": "<p>224.000</p>",
+    "d": "<p>56.000</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Charge = It = 5 x 193 = 965 C = 965/96500 = 0.01 F. At the anode 2H2O -&gt; O2 + 4H+ + 4e-, so 4 F give 1 mol O2. Moles of O2 = 0.01/4 = 0.0025 mol, volume = 0.0025 x 22400 = 56 cm3.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2407",
+   "question": "<p>N<sub>2</sub> O<sub>4[g]</sub>&nbsp; 2<font size=\"2\">NO<sub>2<sup>[g]</sup></sub> &nbsp; &nbsp;&nbsp; H=+ve&nbsp;<br>In the relation above , an increase in temperature will&nbsp;<br></font></p>",
+   "option": {
+    "a": "<p>increase the reactant production&nbsp;</p>",
+    "b": "<p>Increase the value of the equilibrium constant&nbsp;</p>",
+    "c": "<p>Shift the equilibrium to the left&nbsp;</p>",
+    "d": "<p>Decrease the value of the equilibrium constant&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2408",
+   "question": "<p>What is the concentration of solution containing 2g of NaOH in 100cm3 of solution ?</p>",
+   "option": {
+    "a": "<p>0.05moldm<sup>-3</sup></p>",
+    "b": "<p>0.30moldm<sup>-3</sup></p>",
+    "c": "<p>0.50moldm<sup>-3</sup></p>",
+    "d": "<p>0.40moldm<sup>-3</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Molar mass of NaOH = 23 + 16 + 1 = 40 g/mol.</p><p>Moles of NaOH = 2/40 = 0.05 mol.</p><p>Volume = 100 cm³ = 0.1 dm³.</p><p>Concentration = 0.05 / 0.1 = 0.5 mol dm⁻³.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2409",
+   "question": "<p>The products formed when propanol is heated over a copper catalyst in the absence of oxygen are&nbsp;</p>",
+   "option": {
+    "a": "<p>CH<sub>3</sub> CH<sub>2</sub> CHO and&nbsp; H<sub>2</sub></p>",
+    "b": "<p>CH<sub>3</sub>, CHO and CO<sub>2</sub></p>",
+    "c": "<p>CH<sub>3</sub> CH<sub>2</sub> COOH and H<sub>2</sub></p>",
+    "d": "<p>CH<sub>3</sub> ,COOH and CO<sub>2</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Heating propan-1-ol over hot copper with no oxygen removes hydrogen (dehydrogenation): CH3CH2CH2OH -&gt; CH3CH2CHO + H2. The products are propanal and hydrogen.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2410",
+   "question": "<p>Which of the following compounds is used as gaseous fuel ?</p>",
+   "option": {
+    "a": "<p>CH<sub>3</sub> - CH<sub>2</sub> -CH<sub>2</sub>- COOH</p>",
+    "b": "<p>CH<sub>3</sub>-C=CH</p>",
+    "c": "<p>CH<sub>2</sub>-CH<sub>2</sub>-CH<sub>3</sub></p>",
+    "d": "<p>CH<sub>2</sub>- CH<sub>2</sub>-CH<sub>3</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p>CH₃–C≡CH (propyne)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Propyne is a hydrocarbon that can burn in air.</span></p><p>It produces heat energy during combustion.</p><p>Such hydrocarbons can be used as gaseous fuels.</p><p>It belongs to the alkyne group.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2411",
+   "question": "<p>MnO-<sub>4[aq]</sub>&nbsp; + Y + 5 Fe<font size=\"2\"><sub><sup>2+</sup> [aq]</sub>&nbsp; &nbsp;Mn2+[aq]&nbsp; + 5Fe<sup>2+</sup><sub>[aq]</sub> + 4H<sub>2</sub>&nbsp; O<sub>[I]<br></sub>In the equation above , Y is&nbsp;<br></font></p>",
+   "option": {
+    "a": "<p><sub>&nbsp;</sub>10H<sup>2+</sup><sub>[aq]</sub></p>",
+    "b": "<p>5H<sup>2+</sup><sub> [aq]</sub></p>",
+    "c": "<p>8H<sup>2+</sup><sub> [aq]</sub></p>",
+    "d": "<p>4H<sup>2+</sup><sub> [aq]</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Permanganate ions react in acidic medium.</p><p>Hydrogen ions are needed to balance oxygen and hydrogen.</p><p>Balancing the equation gives 8H⁺.</p><p>So Y is 8H⁺(aq).</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_6060",
+   "question": "<p>The compound above exhibits&nbsp;</p>",
+   "option": {
+    "a": "<p>Geometric isomerism&nbsp;</p>",
+    "b": "<p>Positional isomerism&nbsp;</p>",
+    "c": "<p>Structural isomerism&nbsp;</p>",
+    "d": "<p>Optical isomerism&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/jambpro_chemistry_d7d3d9f1dfeabe13.png",
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_6063",
+   "question": "<p>The diagram above represents&nbsp;</p>",
+   "option": {
+    "a": "<p>A spontaneous reaction&nbsp;</p>",
+    "b": "<p>An exothermic reaction&nbsp;</p>",
+    "c": "<p>A non-spontaneous reaction&nbsp;</p>",
+    "d": "<p>An endothermic reaction&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_chemistry_97ea2d12b07928e1.png",
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_6064",
+   "question": "<p>The curve above depicts attraction between&nbsp;</p>",
+   "option": {
+    "a": "<p>Strong acid and strong base&nbsp;</p>",
+    "b": "<p>Strong acid and weak base&nbsp;</p>",
+    "c": "<p>Weak acid and weak base&nbsp;</p>",
+    "d": "<p>None of the above&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_chemistry_45ac7c21bfb26d06.png",
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_6065",
+   "question": "<p>Use the following diagram to answer this question&nbsp;<br><span style=\"letter-spacing: 0.4992px;\">The element used in the treatment of cancer is&nbsp;</span><br></p>",
+   "option": {
+    "a": "<p>Neon&nbsp;</p>",
+    "b": "<p>Radon&nbsp;</p>",
+    "c": "<p>Xenon&nbsp;</p>",
+    "d": "<p>Argon&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_chemistry_86dd67707985f32f.png",
+   "examyear": "2016",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_6066",
+   "question": "<p>From the above diagram, an ideal gas can be represented by&nbsp;</p>",
+   "option": {
+    "a": "<p>K</p>",
+    "b": "<p>M</p>",
+    "c": "<p>L</p>",
+    "d": "<p>N</p>"
+   },
+   "answer": "d",
+   "solution": "<p>For an ideal gas PV is constant at a fixed temperature, so a graph of PV against P is a horizontal straight line. Line N is horizontal; the curves K, L and M show real gases.</p>",
+   "image": "images/jambpro_chemistry_724b29333618b44f.gif",
    "examyear": "2016",
    "subject": "chemistry",
    "section": ""

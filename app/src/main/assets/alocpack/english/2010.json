@@ -1,0 +1,1464 @@
+{
+ "subject": "english",
+ "year": 2010,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 91,
+ "data": [
+  {
+   "id": "jambpro_english_23143",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">People are not interested in who rules?</span><br></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;People are not ruled by the leaders they want</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;People are not concerned about who rules them</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The rulers are not concerned about the people</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">People who rule are not intersested in the ruled</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>This option directly aligns with the phrasing of the sentence \"People are not interested in who rules?\" which suggests that the focus is on the people's lack of concern or interest in who governs or rules over them.</p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Select the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_23144",
+   "question": "<p>The witness said he had no axe to grind with his brothers?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">He had no hatred for the brothers</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">He had no axe and therefore stole the matchet</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">He had no axe and therefore borrowed their matchet</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">He had no vested interest in the brothers.</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The phrase \"no axe to grind\" is an idiom meaning that the person has no personal stake or ulterior motive related to the situation. </p><p>It does not relate to actual hatred or possession of tools.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Select the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_23145",
+   "question": "<p>The footballers moved with their tails between their legs?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;They moved happily because they won the match</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">They were unhappy because they had been despised by their opponents</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">They were ashamed because they had been defeated</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">They moved with their tails between their legs</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The phrase \"with their tails between their legs\" is used to describe someone who is feeling ashamed, embarrassed, or defeated. </p><p>It is often used figuratively to describe a person's demeanor after a setback or loss.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Select the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_23146",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The headmaster managed to take his way out of having to give a speech?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;He delivered a speech despite the difficult</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">He managed to give a speech out of a difficult situation</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">He managed to get himself out of a difficult situation</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">He managed to talk on his way</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The phrase \"talked his way out of\" implies that the headmaster used his speaking skills or persuasion to avoid giving a speech, thus extricating himself from a potentially uncomfortable or unwanted situation.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Select the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_23147",
+   "question": "<p>As regards the matter, we have crossed the rubicon</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;We are completely at loss</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">We are irrevocably committed</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">We are already qualified</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">We are perfectly committed</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;\"Crossed the Rubicon\" is an idiom derived from Julius Caesar's irreversible crossing of the Rubicon River, which marked a point of no return.</p><p> It means to take an irrevocable step that commits one to a specific course of action</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Select the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_23148",
+   "question": "<p>Uche is full of himself?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">He is conceited</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">He is complete</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">He is a rich man</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">He is careful</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;The phrase \"full of himself\" is an idiomatic expression used to describe someone who is overly proud or self-absorbed, essentially meaning that the person is conceited.&nbsp;</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Select the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_23149",
+   "question": "<p>As debutants in that tournament, the super eagles were up against their first opponents by three goals to nil?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">The Super Eagles were playing in the tournament for the first time, but they won their match by three goals to nothing</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Though the Super Eagles were rated as the weakest side in the tournament, they won their first match by three goals to nil</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Even though the Super Eagles were playing without some of their stars, they won their match by three goals to nil</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">As the best trackers in the match, the Super Eagles easily defeated their opponents by three goals to nothing</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The key phrase here is \"as debutants in that tournament,\" which indicates that this was the Super Eagles' first time participating in that particular tournament.</p><p> The phrase \"up against their first opponents by three goals to nil\" implies they led their first game by three goals, indicating a win of 3-0.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Select the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_23150",
+   "question": "<p>The woman was mournful as her husband was found dead drunk?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">She was sad because her husband was absolutely drunk</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">She was apprehensive that her husband would drink as soon as he recovered from drunken stupor</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">She was sad because her husband was drunk and always as helpless as a dead man</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">She was mourning because her husband drank and died</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The phrase \"dead drunk\" is a play on words.</p><p> While it commonly means extremely intoxicated, in this context, combined with the word \"mournful,\" it implies that the husband has died, possibly as a result of his drinking. </p><p>Option D correctly interprets this as the woman mourning her husband's death due to drinking, which is consistent with the provided information.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Select the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_23151",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I am optimistic about the interview though it was a </span><mark>mind-bending</mark><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> exercise?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;an enervating</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">a debilitating</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">a difficult</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;an easy</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The term \"mind-bending\" refers to something that is extremely challenging or complex.</p><p> Therefore, the opposite of \"mind-bending\" would be something that is not challenging at all, or \"easy\".<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23152",
+   "question": "<p>The trader was amused by the <mark>cut-throat</mark> rush for the goods?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;worrisome</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">strange</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">lacklustre</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">mad</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The phrase \"cut-throat\" in this context implies intense and aggressive competition, suggesting a very active and lively scenario. </p><p>The word \"lacklustre\" means lacking in vitality, force, or conviction; uninspired or dull, making it the opposite of the energetic and competitive scenario described as \"cut-throat\".</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23153",
+   "question": "<p>The teacher said that Ali's essay was full of many <mark>redundant</mark> details?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;unexplained</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">strange</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">necessary</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">useful</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The underlined word \"redundant\" refers to something that is not needed because it is more than is necessary; it's superfluous. </p><p>Therefore, the opposite would be something essential or required, not excessive or unnecessary.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">\"Necessary\" directly contrasts with \"redundant,\" as it implies something vital and needed, opposite of surplus and superfluous.</span><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23154",
+   "question": "<p>His father surmounted the <mark>myriad</mark> of obstacles on his way?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">most</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">few</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">all</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">many</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The phrase \"surmounted the myriad of obstacles\" suggests overcoming a vast number of difficulties.</p><p> \"Myriad\" here means a very large number.</p><p>The opposite of facing a large number of obstacles (\"myriad\") would be facing only a few obstacles, thus \"few\" is the appropriate antonym.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23155",
+   "question": "<p>Her <mark>ingenuous</mark> smile drew our attention?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">witty</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;naïve</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">clever</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;arrogant</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>\"Ingenuous\" describes someone who is innocent and unsuspecting, often implying a lack of sophistication or deceit.</p><p>&nbsp;\"Clever\" suggests someone who is quick to understand and adapt, often with a hint of cunning, which is significantly different from the simplicity and naivety implied by \"ingenuous.\"</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23156",
+   "question": "<p>Ndeni gave a <mark>flawless</mark> speech at the party?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">a wonderful</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">a careless</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">an interesting</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">an imperfect</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A \"flawless\" speech means it was perfect, without any mistakes or defects.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">\"Imperfect\" straightforwardly signifies something with flaws or defects, making it the direct opposite of \"flawless.\"</span><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23157",
+   "question": "<p>Beneath Ado's <mark>guff</mark> exterior, he's really very kind-hearted?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">nice</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">harsh</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">rough</span><br></p>",
+    "d": "<p>gentle</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23158",
+   "question": "<p>Governing a country is not always as <mark>straightforward</mark> as people sometimes imagine?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;complicated</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;troublesome</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">untoward</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">irksome</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>\"Straightforward\" means easy to understand or simple, so the opposite would be something that is not simple or easy to understand, i.e., complicated.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23159",
+   "question": "<p>The captain says sport is being <mark>debased</mark> by commercial sponsorship?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">localized</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">perverted</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;elevated</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">overvalued</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Debased\" means reduced in quality or value. </p><p>Thus, its opposite would be \"elevated,\" which means raised in quality or value.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23160",
+   "question": "<p>Aisha seems to feel <mark>ambivalent</mark> about her future?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;decisive</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">anxious</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">ambitious</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">inconsiderate</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>\"Ambivalent\" means having mixed or contradictory feelings about something, so the opposite would be having clear, definite feelings, or being decisive.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23162",
+   "question": "<p>The report of the committee contained a <mark>plethora</mark> of details?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">shortage</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">simplicity</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">multitude</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">spectrum</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>\"Plethora\" means an excess or overabundance of something. </p><p>Therefore, the opposite is a shortage, which means a lack or insufficient amount.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23163",
+   "question": "<p>The weather was still very heavy and <mark>sultry</mark>?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">wintry and shadowy</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">cold and friendly</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">cloudly and thundery</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">hot and uncomfortable</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23164",
+   "question": "<p>Ada gave her husband a look that made words <mark>superfluous</mark>?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">redundant</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">spurious</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">unnecessary</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">scanty</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Superfluous means more than is needed. Redundant and unnecessary mean the same thing, so they cannot be opposites. The opposite is scanty, meaning less than enough.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the word that is opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_23165",
+   "question": "<p>A political <mark>impasses</mark> does not offer the best opportunity for merrymaking?</p>",
+   "option": {
+    "a": "<p>&nbsp;manifesto</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">party</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">gridlock</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">rally</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;An \"impasse\" in a political context refers to a deadlock where no progress can be made, which is similar in meaning to \"gridlock.\"<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23166",
+   "question": "<p>We were all <mark>enthusiastic</mark> as we awaited the result of the election</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;bemused</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">agitated</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">elated</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">nervous</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;\"Enthusiastic\" implies being excited or eager, which closely aligns with being \"elated\" or very happy and uplifted.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23167",
+   "question": "<p>The uniform makes the guards look <mark>absurd</mark></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">dirty</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">smart</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sensible</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">ridiculous</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;\"Absurd\" means extremely unreasonable or foolish, closely synonymous with \"ridiculous.\"<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23168",
+   "question": "<p>The law is often <mark>tardy</mark> in reacting to changing attitude</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">quick</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">slow</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">exclusive</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">generous</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>\"Tardy\" means being delayed or slow, which implies that the law does not respond quickly to changes in societal attitudes.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23169",
+   "question": "<p>Isa and Ilu ate <mark>sumptuous</mark> meals on their brother's wedding day</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">expensive</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">foreign</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;insipid</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;cheap</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>\"Sumptuous\" refers to something splendid and expensive, especially regarding food, which in this context suggests that the meals were rich and costly.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23170",
+   "question": "<p>Kaltume <mark>crouched</mark> over the papers on her desk</p>",
+   "option": {
+    "a": "<p>wrote on</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">stood on</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;walked over</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">bent over</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>\"Crouched\" means to stoop or bend low, typically to get closer to something at a lower level, such as papers on a desk.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23171",
+   "question": "<p>Thousands of workers have been victims of <mark>retrenchment</mark> since the military came back to power</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">unemployment</p>",
+    "b": "<p>trench mentality<br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">suffering</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">increase in penury</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;\"Retrenchment\" is a term used primarily in business and employment to refer to reducing staff numbers to cut costs, leading to unemployment for those laid off.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23172",
+   "question": "<p>The principal gave his speech <mark>offhand</mark> at the sports meeting</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">calmly</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">beautifully</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">unconcerned</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">unprepared</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>\"Offhand\" means without preparation or forethought, indicating that the principal gave his speech spontaneously and without prior preparation.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23173",
+   "question": "<p>Jankoli was dressed in an old <mark>assortment</mark> of clothes</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">avalanche</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">homogeneity</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sameness</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">melange</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The word \"assortment\" refers to a collection or variety of different items.</p><p> \"Melange\" has a similar meaning, denoting a mixture or medley of different things, making it the closest synonym in this context</p><p>A. avalanche: Incorrect, as it refers to a large mass of something, typically snow or ice, moving rapidly, not a mixture.</p><p>B. homogeneity: Incorrect, as it refers to uniformity or sameness, which is the opposite of an assortment.</p><p>C. sameness: Incorrect, as it implies a lack of variety.</p><p>D. melange: Correct, as it means a mixture or variety, similar to \"assortment.\"</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23174",
+   "question": "<p>The director's remark was extremely <mark>apposite</mark> to the issue being discussed</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;appropriate</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">inconsequential</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">emphatic</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">adequate</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The word \"apposite\" means suitable, fitting, or relevant to the situation or subject being discussed. </p><p>In this context, the director's remark was highly relevant to the issue.</p><p>A. appropriate: Correct, as it matches the meaning of \"apposite.\"</p><p>B. inconsequential: Incorrect, as it means irrelevant or unimportant, which is the opposite of \"apposite.\"</p><p>C. emphatic: Incorrect, as it refers to being forceful or strongly expressive, not necessarily relevant or fitting.</p><p>D. adequate: Incorrect, as it means sufficient, but does not capture the sense of relevance or suitability implied by \"apposite.\"</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23175",
+   "question": "<p>The girl's father was <mark>astounded</mark> to see her appear from the shrine</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;collected</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">overwhelmed</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">embarrassed</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">astonished</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;\"Astonished\" means greatly surprised or amazed, which is a close synonym for \"astounded,\" describing the father's reaction to seeing his daughter emerge from the shrine.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23176",
+   "question": "<p>Her reputation is without a <mark>blemish</mark></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">struggle</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;problem</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">fault</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">blessing</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A \"blemish\" refers to a flaw or fault. </p><p>Saying that her reputation is without a blemish implies it is without any fault, making \"fault\" the correct synonym.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23177",
+   "question": "<p>Ugo is <mark>eligible</mark> for the post of secretary?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">nominated</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">invited</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;qualified</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">intelligent</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>\"Qualified\" means having the necessary ability, knowledge, or skills to do something competently. </p><p>This is the most fitting choice for describing Ugo as \"eligible\" for a job, suggesting he meets the required criteria or qualifications.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23178",
+   "question": "<p>This is an <mark>abridged</mark>&nbsp;version of________No longer at Ease</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">an outdated</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">an enlarged</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;an illiustrated</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">a shortened</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The word \"abridged\" means a text or piece of writing that has been shortened while retaining the essential elements or meaning. </p><p>In the context of the sentence, the abridged version refers to a condensed version of No Longer at Ease.</p><p>A. an outdated: Incorrect, as \"abridged\" has nothing to do with being outdated.</p><p>B. an enlarged: Incorrect, as \"abridged\" is the opposite of enlarged.</p><p>C. an illustrated: Incorrect, as \"abridged\" refers to shortening, not adding illustrations.</p><p>D. a shortened: Correct, as it matches the meaning of \"abridged.\"</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23179",
+   "question": "<p>Lemoti&nbsp;________ as a painter, but also as a sculptor</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">is gifted only not</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">is only not gifted</span><br></p>",
+    "c": "<p>is gifted not only</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">is only gifted</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The sentence uses the correlative conjunction \"not only...but also\" to indicate that Lemoti has multiple talents. </p><p>The phrase should start with \"not only\" to ensure the structure is grammatically correct and clearly conveys the idea.</p><p>A. is gifted only not: Incorrect, as the word order is awkward and ungrammatical.</p><p>B. is only not gifted: Incorrect, as it implies a negation of being gifted, which changes the meaning entirely.</p><p>C. is gifted not only: Correct, as it sets up the \"not only...but also\" structure, which fits the context.</p><p>D. is only gifted: Incorrect, as it fails to introduce the \"but also\" part of the sentence.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23180",
+   "question": "<p>He can recall the important dates in the nation's history, it is interesting to listen as he rattles&nbsp;________&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">off</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">over</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">up</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">out</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The phrase \"rattles off\" is an idiom meaning to quickly and effortlessly recite or list something, often from memory.</span></p><p>In this context, it describes the person's ability to rapidly recall and share important dates.</p><p>A. off: Correct, as it fits the idiomatic expression \"rattles off.\"</p><p>B. over: Incorrect, as \"rattles over\" is not a valid idiom and does not fit the context.</p><p>C. up: Incorrect, as \"rattles up\" is not a standard phrase and does not convey the intended meaning.</p><p>D. out: While \"rattles out\" could work in some contexts, it is less commonly used and does not fit as naturally as \"rattles off.\"</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23181",
+   "question": "<p>Last Monday his father asked me,&nbsp;________</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;if i had come some days before</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">if I had come the day before</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">did you come yesterday</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">had I come yesterday</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The sentence is an example of reported speech, where the tense of the original statement is shifted back. </p><p>Since the original question likely occurred on a previous day (last Monday), \"yesterday\" in the original question becomes \"the day before\" in reported speech. </p><p>Additionally, the past perfect tense \"had come\" is used to reflect the time shift.</p><p>A. if I had come some days before: This is incorrect because \"some days before\" is too vague and does not match the implied timing.</p><p>B. if I had come the day before: Correct, as it properly shifts \"yesterday\" to \"the day before\" and uses the appropriate past perfect tense.</p><p>C. did you come yesterday: Incorrect, as it is in direct speech, not reported speech, and \"yesterday\" is not adjusted to \"the day before.\"</p><p>D. had I come yesterday: Incorrect, as \"yesterday\" is not changed to \"the day before,\" and the structure is awkward.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23182",
+   "question": "<p>The boy told his mother&nbsp;________</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;that was the girl he told her about</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">that was the girl I told you about her</span><br></p>",
+    "c": "<p>that was the girl I told her about</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">that is the girl he told her about</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In reported speech \"I\" becomes \"he\" and \"you\" becomes \"her\": \"The boy told his mother that was the girl he told her about.\" Option c wrongly keeps \"I\".</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23183",
+   "question": "<p>His wife was badly injured in the fracas, but I think she will pull&nbsp;________</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;up</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">over</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">through</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">back</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The phrase \"pull through\" is an idiom meaning to recover or survive a difficult situation or illness.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23184",
+   "question": "<p>A wide range of options&nbsp;________&nbsp;made available to students in their final year last year</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">is</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;were</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;are</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">was</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The subject of the sentence is \"a wide range of options\", which, although singular in form, is treated as plural because \"options\" is the focus. </p><p>Since the action took place last year (past tense), the correct verb is \"were\", agreeing in both tense and plurality.</p><p>A. is: Incorrect, as it is present tense and singular, which does not match the past context of the sentence.</p><p>B. were: Correct, as it is plural and past tense, aligning with \"options\" and \"last year.\"</p><p>C. are: Incorrect, as it is present tense and does not match the past context.</p><p>D. was: Incorrect, as it is singular, while \"options\" implies plurality.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23185",
+   "question": "<p>One of the women who&nbsp;________&nbsp;in the premises&nbsp;________&nbsp;been ordered to quit</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">sells / have</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">sell / has</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;sell / have</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">sells / has</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The correct form should be \"One of the women who sell\" because \"who\" refers to \"women\" (suggesting more than one), requiring a plural verb (\"sell\"). </p><p>The second blank uses \"has\" because it refers to \"one,\" which is singular.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23186",
+   "question": "<p>The new trade agreement should facilitate <u>...........</u></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;more economic rapid growth</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;economic more rapid growth</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">rapid economic more growth</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">more rapid economic growth</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The phrase \"more rapid economic growth\" is grammatically correct and follows the proper order of adjectives and modifiers in English. Here's why:</p><p>A. more economic rapid growth: The adjectives are in the wrong order, making the phrase awkward and incorrect.</p><p>B. economic more rapid growth: The placement of \"more\" is incorrect and disrupts the intended meaning.</p><p>C. rapid economic more growth: The placement of \"more\" again is incorrect, and this phrase does not follow the standard adjective order.</p><p>D. more rapid economic growth: This option places the words in the correct order, with \"more\" modifying \"rapid,\" and \"rapid\" modifying \"economic growth.\"</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23187",
+   "question": "<p>The principal said that he was pleased&nbsp;________ my effort</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">on</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">of</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">with</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">about</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The correct phrase is \"pleased with\", which is commonly used to express satisfaction or approval of someone’s effort or performance.</p><p>A. on: This is incorrect, as \"pleased on\" is not a valid construction in English.</p><p>B. of: This does not fit the structure of the sentence and is not grammatically correct here.</p><p>C. with: This is the correct preposition to indicate satisfaction or approval.</p><p>D. about: While \"pleased about\" is used in some contexts, it is typically for general situations rather than directed approval of specific efforts.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23188",
+   "question": "<p>The <mark>panacea</mark> for a country's economic mess lies in systematic planning and hardwork</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;cure</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;hope</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">foresight</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">trouble</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The phrase \"The panacea for\" suggests a solution or remedy for a problem, which aligns with the meaning of \"cure\". </p><p>\"Panacea\" specifically means a remedy for all diseases or troubles.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_23189",
+   "question": "<p>Long after everyone&nbsp;________&nbsp;the hall, Obi still sat inside</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">left</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;is leaving</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">has left</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;had left</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>This sentence requires a past perfect verb to indicate that the action of people leaving the hall was completed before another past action (Obi still sitting inside).</p><p> \"Had left\" is the appropriate past perfect form of \"leave\".</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23190",
+   "question": "<p>When we looked up, we&nbsp;________ the plane some miles away</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">site</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">cited</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sited</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">sighted</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The word \"sighted\" means to see or observe something, often at a distance, which fits the context of seeing the plane some miles away.</p><p>A. site refers to a location or place, which is unrelated to observing something.</p><p>B. cited means to refer to or quote a source, which is irrelevant in this context.</p><p>C. sited means to position or locate something in a specific place, which does not align with the act of seeing the plane.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23191",
+   "question": "<p>They are the&nbsp;________&nbsp;dresses</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">baby's</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">baby</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">babies</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">babies'</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The sentence \"They are the ...... dresses\" requires a possessive form to indicate that the dresses belong to the babies.</p><p>A. baby's: This is the singular possessive form, which refers to the dresses belonging to one baby. However, the plural \"they\" suggests more than one baby.</p><p>B. baby: This is a singular noun and does not indicate possession, so it does not fit.</p><p>C. babies: This is the plural form of \"baby\" but does not show possession.</p><p>D. babies': This is the correct plural possessive form, indicating that the dresses belong to multiple babies.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23192",
+   "question": "<p>Vital&nbsp;________ is still spread&nbsp;________ word of mouth in most villages in Africa</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;information / from</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">information / with</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;information / by</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">information / through</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The correct phrase is \"Vital information is still spread through word of mouth.\" </p><p>The word \"through\" is used to indicate the means or medium by which something happens, in this case, the spreading of information via oral communication.</p><p>A. information / from: \"From\" indicates origin rather than the medium or method, so it does not fit.</p><p>B. information / with: \"With\" implies accompaniment, not the medium of spreading.</p><p>C. information / by: While \"by\" could work, it is less precise than \"through,\" which specifically refers to the method or channel.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23193",
+   "question": "<p>Western education is one of the&nbsp;________ colonial rule.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;legacies</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;evidence</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;remnants</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">inheritance</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>\"Legacies\" refers to something transmitted by or received from an ancestor or predecessor, such as a practice, knowledge, or benefit, which fits the context of what colonial rule left behind.</p><p> \"Evidence\" doesn't imply a beneficial outcome, \"remnants\" suggests leftover pieces which isn't necessarily suitable here, and \"inheritance\" typically refers to something passed down within a family.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23194",
+   "question": "<p>The man was happy that his son confessed his guilt and so the others were&nbsp;________</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">implicated</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">accused</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;punished</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;exonerated</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The phrase \"the man was happy that his son confessed his guilt\" suggests that the outcome for the others was positive.</p><p> \"Exonerated\" means to be declared not guilty of a crime, which fits the context of being cleared due to the son's confession.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23195",
+   "question": "<p>The federal Government has&nbsp;________&nbsp;child trafficking</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">postulated</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">projected</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">prescribed</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">proscribed</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The word \"proscribed\" means to forbid or prohibit something by law or official decree. </p><p>In this context, the Federal Government forbids or bans child trafficking, making \"proscribed\" the most suitable choice.</p><p>A. postulated means to suggest or assume something as a basis for reasoning, which is not relevant to banning child trafficking.</p><p>B. projected means to estimate or forecast something, which does not fit the context of forbidding an activity.</p><p>C. prescribed means to recommend or set down a rule, often related to medicine or regulations, which is not appropriate here.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23196",
+   "question": "<p>Based on the facts before me, I have no alternative ....... to hold you responsible</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">only</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">as</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">than</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">but</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>\"I have no alternative but to hold you responsible\" is a common construction in English that means \"I must hold you responsible and have no other choice.\" </p><p>The word \"but\" here is used to introduce the only remaining possibility after alternatives are considered.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23197",
+   "question": "<p>Many people would always find reasons to ....... the law</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;arrogate</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">debase</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">circumvent</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">circumspect&nbsp;</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;\"Circumvent\" means to find a way around an obstacle, often used in the context of avoiding compliance with the law in a non-direct or slightly deceptive way. </p><p>It correctly completes the sentence regarding behavior towards laws.</p><p> \"Arrogate\" involves taking or claiming something without justification, \"debase\" means to lower in value or moral quality, and \"circumspect\" means wary and unwilling to take risks, which do not fit the context.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_23198",
+   "question": "<p>C<mark>ou</mark>p</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">whup</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">hoot</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">couple</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">scout</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The underlined vowel sound in \"coup\" is /uː/, a long vowel sound as in \"blue\" or \"true.\"</p><p>A. whup: Contains the short vowel sound /ʌ/, which is different from /uː/.</p><p>B. hoot: Contains the same long vowel sound /uː/, matching the vowel in \"coup.\"</p><p>C. couple: Contains the short vowel sound /ʌ/, which is different from /uː/.</p><p>D. scout: Contains the diphthong /aʊ/, which is different from /uː/.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter (s)."
+  },
+  {
+   "id": "jambpro_english_23199",
+   "question": "<p>Ind<mark>i</mark>ct</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;bright</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;fish</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">pick</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">brick</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The underlined vowel sound in \"indict\" is /aɪ/, a diphthong as in \"sight\" or \"light.\"&nbsp;</p><p>A. bright: Contains the /aɪ/ sound, which matches the vowel sound in \"indict.\"</p><p>B. fish: Contains the short vowel sound /ɪ/, which is different from /aɪ/.</p><p>C. pick: Contains the short vowel sound /ɪ/, which is different from /aɪ/.</p><p>D. brick: Contains the short vowel sound /ɪ/, which is also different from /aɪ/.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter (s)."
+  },
+  {
+   "id": "jambpro_english_23200",
+   "question": "<p>R<mark>oa</mark>red</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">towered</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">coast</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">brought</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">rod</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The vowel sound in \"roared\" (pronounced /rɔːrd/) where the 'oa' is pronounced /ɔː/ matches with:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;towered</span></p><p>The 'owe' in \"towered\" represents the same /ɔː/ sound as the 'oa' in \"roared\".</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter (s)."
+  },
+  {
+   "id": "jambpro_english_23201",
+   "question": "<p>O<mark>f</mark> course</p>",
+   "option": {
+    "a": "<p>&nbsp;plough</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">dough</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;over</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">orphan</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The underlined consonant sound in \"of course\" is the /f/ sound from the word \"of\", where the \"f\" is pronounced as a voiceless labiodental fricative.</p><p>A. plough: The \"gh\" is silent, so there is no /f/ sound.</p><p>B. dough: The \"gh\" is silent, so there is no /f/ sound.</p><p>C. over: The \"v\" is a voiced labiodental fricative, not voiceless like /f/.</p><p>D. orphan: The \"ph\" produces the same /f/ sound as in \"of course\".</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter (s)."
+  },
+  {
+   "id": "jambpro_english_23202",
+   "question": "<p><mark>H</mark>igh</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;what</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">honest</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">who</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">vehicle</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The underlined consonant sound in \"high\" is the /h/ sound, which is a voiceless glottal fricative.</p><p>A. what: The /w/ sound is different from /h/.</p><p>B. honest: The initial h is silent, so it does not produce the /h/ sound.</p><p>C. who: The /h/ sound in \"who\" matches the /h/ sound in \"high.\"</p><p>D. vehicle: The h in \"vehicle\" is silent, so it does not have the /h/ sound.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter (s)."
+  },
+  {
+   "id": "jambpro_english_23203",
+   "question": "<p>Boys</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;stays</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;moist</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;noise</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">elbows</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The word \"boys\" rhymes with \"noise\" because both share the same ending sound /ɔɪz/.</p><p>A. stays ends with /eɪz/, which does not rhyme.</p><p>B. moist ends with /ɔɪst/, which is similar but does not have the same exact ending sound as \"boys\".</p><p>D. elbows ends with /oʊz/, which is entirely different.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_23204",
+   "question": "<p>Shine</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">clean</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;fine</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">machine</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;lain</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The word \"shine\" rhymes with \"fine\" because both words share the same vowel sound /aɪ/ and end with the same consonant sound n.</p><p>A. clean has a different vowel sound /iː/.</p><p>C. machine ends differently and does not share the same rhyme.</p><p>D. lain has a vowel sound /eɪ/, which does not match /aɪ/.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_23205",
+   "question": "<p>Seer</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">snare</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">spare</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">spear</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">square</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The word \"seer\" rhymes with \"spear\" because both share the same ending sound /ɪə(r)/. </p><p>The other options — snare, spare, and square — have a different vowel sound /eə(r)/, which does not match the sound in \"seer.\"</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_23206",
+   "question": "<p>political</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">politiCAL</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">POlitical</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">poliTIcal</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">poLItical</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In \"political\", the stress falls on the second syllable (LI). </p><p>The correct pronunciation is /pə-LIT-i-kəl/, with the emphasis clearly on LI. </p><p>This follows the standard stress pattern of many polysyllabic words in English where the stress typically shifts depending on the vowel sounds and syllable construction.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the most appropriate stress pattern from the options. The stressed syllable are written in capital letters(s)."
+  },
+  {
+   "id": "jambpro_english_23207",
+   "question": "<p>satisfactory</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">satisfacTORY</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">saTISfactory</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">SATisfactory</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">satisFACtory</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The word \"satisfactory\" follows the standard stress pattern in English, where the primary stress is placed on the third syllable (FAC). </p><p>Stress patterns in multisyllabic words are determined by the structure and origin of the word, and in this case, the stress falls naturally on \"FAC\" in \"satisfactory.\"</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the most appropriate stress pattern from the options. The stressed syllable are written in capital letters(s)."
+  },
+  {
+   "id": "jambpro_english_23208",
+   "question": "<p>captivity</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;captiviTY</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">captiVIty</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">capTIvity</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">CAPtivity</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">In English, the word \"captivity\" is typically stressed on the second syllable, so the pronunciation is /kæpˈtɪvɪti/.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The emphasis is on the \"TI\" part of the word.</span></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Choose the most appropriate stress pattern from the options. The stressed syllable are written in capital letters(s)."
+  },
+  {
+   "id": "jambpro_english_23209",
+   "question": "<p>EMEKA finished his home work yesterday.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Was Emeka helped to do his home work?</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Did Emeka do his home work yesterday?</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">When did Emeka finish his home work?</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Who finished his home work yesterday?</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The stress on \"EMEKA\" in the sentence \"EMEKA finished his home work yesterday\" implies that the focus is on who did the action.</p><p>The question \"Who finished his home work yesterday?\" directly addresses the emphasis on the person (Emeka) who completed the homework, distinguishing him from others.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_23210",
+   "question": "<p>Taiwo SAILED to London</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;Did Taiwo fly to London?</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Did Taiwo sail to Brazil?</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Did Taiwo sail to London</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Where did Taiwo sail to?</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>When emphatic stress is placed on a word, it highlights that specific word as the focus of contrast or importance in the sentence.</p><p> In this case, the word \"SAILED\" is emphasized, which means the speaker is clarifying or emphasizing that Taiwo sailed (and not some other form of travel, like flying).</p><p>Option A directly contrasts the mode of travel (flying vs. sailing), making it the correct option.</p><p>Option B shifts focus to the destination (London vs. Brazil), which is not related to the emphasized word.</p><p>Option C repeats the original sentence and does not create contrast or relate to the emphasis.</p><p>Option D focuses on the destination (\"Where\"), which is unrelated to the emphasis on \"SAILED.\"</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_23211",
+   "question": "<p>My bag is made of LEATHER</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;Whose bag is made of leather?&nbsp;</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Is my bag made of polythene?</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Abu's bag made of leather?</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Is my bag made of leather?</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Stress on LEATHER corrects a wrong idea about the material. So the sentence answers \"Is my bag made of polythene?\" - \"No, my bag is made of LEATHER.\"</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_23212",
+   "question": "<p>According to the writer, the exciting thing about spaceship Earth is that it</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">has no instrument manual</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">is not difficult to maintain</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">is peculiar to other automobiles</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;is relatively easy to operate</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The passage emphasizes that Spaceship Earth, unlike other mechanical vehicles such as automobiles that come with instruction manuals, did not come with an instrument book. </p><p>This lack of a manual is highlighted as significant and intentional, compelling humans to learn and discover essential survival techniques and principles through experience and experimentation. </p><p>This designed omission of the instruction book is a key theme discussed, making option A the most accurate reflection of the passage's content.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">One of the interesting things to me about our spaceship is that it is a mechanical vehicle, just as is an automobile.</p><p style=\"letter-spacing: 0.4992px;\">If you own a car, you realize that you must put oil and gas into it and must put water in the radiator and take care of the car as a whole.</p><p style=\"letter-spacing: 0.4992px;\">You begin to develop quite a little thermodynamic sense.</p><p style=\"letter-spacing: 0.4992px;\">You know that you are either going to have to keep the machine in a good order or it is going to be in trouble and fail to function.</p><p style=\"letter-spacing: 0.4992px;\">We have not been seeing our spaceship earth as an integrally-designed machine which to be persistently successful, must be comprehended and serviced in total.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp;Now there is one outstanding important fact regarding Spaceship Earth and that is that no instrument book came with it.</p><p style=\"letter-spacing: 0.4992px;\">I think it is very significant that there is no instrument book for successfully operating our ship, in view of the infinite attention to all other details displayed by our ship.</p><p style=\"letter-spacing: 0.4992px;\">It must be taken as deliberate and purposeful that an instruction book was omitted.</p><p style=\"letter-spacing: 0.4992px;\">Lack of instruction has forced us to find out that there are two kinds of mangoes-unripe mangoes that will kill us and ripped mangoes which will nourish us.</p><p style=\"letter-spacing: 0.4992px;\">And we had to find out ways of telling which were-which mangoes before we ate it or otherwise we would die.</p><p style=\"letter-spacing: 0.4992px;\">So we were forced because of this to devise scientific experimental procedures and to interpret effectively the significance of the experimental findings.</p><p style=\"letter-spacing: 0.4992px;\">Thus, because the instruction manual was missing, we are learning how we can safely survive on the planet.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Quite clearly, all living beings are utterly helpless at the moment of birth.</p><p style=\"letter-spacing: 0.4992px;\">The human child stays helpless longer than the young of any species.</p><p style=\"letter-spacing: 0.4992px;\">Apparently, it is part of the “invention” that man is meant to be utterly helpless through certain anthropological phases.</p><p style=\"letter-spacing: 0.4992px;\">When he begins to be able to get on a little better, he is meant to discover some of the physical principals inherent in the universe as well as the many resources around him which will further multiply his knowledge.</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Designed into this Spaceship Earth’s total wealth was a big safety factor.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This allowed man to be very ignorant for a long time until he had amassed enough experience from which to extract progressively the system of generalized principals governing increase of energy.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The designed omission of the instruction book forced man to discover retrospectively just what his most important capabilities are. He learned to generalize fundamental principles of universe.</span></p>"
+  },
+  {
+   "id": "jambpro_english_23213",
+   "question": "<p>The absence of instrument manual in Spaceship Earth has</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;made the operation of the Spaceship Earth difficult</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">forced man to devise other means of travelling in space</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;challenged man's inquistiveness</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;made man helpless</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage discusses how the lack of an instruction manual for operating \"Spaceship Earth\" has compelled humans to explore, experiment, and deduce ways to survive and thrive. </p><p>This challenge has driven human inquisitiveness and led to significant discoveries and advancements.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">One of the interesting things to me about our spaceship is that it is a mechanical vehicle, just as is an automobile.</p><p style=\"letter-spacing: 0.4992px;\">If you own a car, you realize that you must put oil and gas into it and must put water in the radiator and take care of the car as a whole.</p><p style=\"letter-spacing: 0.4992px;\">You begin to develop quite a little thermodynamic sense.</p><p style=\"letter-spacing: 0.4992px;\">You know that you are either going to have to keep the machine in a good order or it is going to be in trouble and fail to function.</p><p style=\"letter-spacing: 0.4992px;\">We have not been seeing our spaceship earth as an integrally-designed machine which to be persistently successful, must be comprehended and serviced in total.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp;Now there is one outstanding important fact regarding Spaceship Earth and that is that no instrument book came with it.</p><p style=\"letter-spacing: 0.4992px;\">I think it is very significant that there is no instrument book for successfully operating our ship, in view of the infinite attention to all other details displayed by our ship.</p><p style=\"letter-spacing: 0.4992px;\">It must be taken as deliberate and purposeful that an instruction book was omitted.</p><p style=\"letter-spacing: 0.4992px;\">Lack of instruction has forced us to find out that there are two kinds of mangoes-unripe mangoes that will kill us and ripped mangoes which will nourish us.</p><p style=\"letter-spacing: 0.4992px;\">And we had to find out ways of telling which were-which mangoes before we ate it or otherwise we would die.</p><p style=\"letter-spacing: 0.4992px;\">So we were forced because of this to devise scientific experimental procedures and to interpret effectively the significance of the experimental findings.</p><p style=\"letter-spacing: 0.4992px;\">Thus, because the instruction manual was missing, we are learning how we can safely survive on the planet.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Quite clearly, all living beings are utterly helpless at the moment of birth.</p><p style=\"letter-spacing: 0.4992px;\">The human child stays helpless longer than the young of any species.</p><p style=\"letter-spacing: 0.4992px;\">Apparently, it is part of the “invention” that man is meant to be utterly helpless through certain anthropological phases.</p><p style=\"letter-spacing: 0.4992px;\">When he begins to be able to get on a little better, he is meant to discover some of the physical principals inherent in the universe as well as the many resources around him which will further multiply his knowledge.</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Designed into this Spaceship Earth’s total wealth was a big safety factor.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This allowed man to be very ignorant for a long time until he had amassed enough experience from which to extract progressively the system of generalized principals governing increase of energy.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The designed omission of the instruction book forced man to discover retrospectively just what his most important capabilities are. He learned to generalize fundamental principles of universe.</span></p>"
+  },
+  {
+   "id": "jambpro_english_23214",
+   "question": "<p>From the passage, it can be deduced that man</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;learns by experiment and deduction</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;learns bychance and accidentally</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">is incapable of solving all his problems</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">by his nature is in constant search of knowledge</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The text specifically mentions that the absence of an instruction manual forced humans to devise scientific experimental procedures and interpret their findings effectively. </p><p>This indicates a learning process based on experimentation and deduction.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">One of the interesting things to me about our spaceship is that it is a mechanical vehicle, just as is an automobile.</p><p style=\"letter-spacing: 0.4992px;\">If you own a car, you realize that you must put oil and gas into it and must put water in the radiator and take care of the car as a whole.</p><p style=\"letter-spacing: 0.4992px;\">You begin to develop quite a little thermodynamic sense.</p><p style=\"letter-spacing: 0.4992px;\">You know that you are either going to have to keep the machine in a good order or it is going to be in trouble and fail to function.</p><p style=\"letter-spacing: 0.4992px;\">We have not been seeing our spaceship earth as an integrally-designed machine which to be persistently successful, must be comprehended and serviced in total.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp;Now there is one outstanding important fact regarding Spaceship Earth and that is that no instrument book came with it.</p><p style=\"letter-spacing: 0.4992px;\">I think it is very significant that there is no instrument book for successfully operating our ship, in view of the infinite attention to all other details displayed by our ship.</p><p style=\"letter-spacing: 0.4992px;\">It must be taken as deliberate and purposeful that an instruction book was omitted.</p><p style=\"letter-spacing: 0.4992px;\">Lack of instruction has forced us to find out that there are two kinds of mangoes-unripe mangoes that will kill us and ripped mangoes which will nourish us.</p><p style=\"letter-spacing: 0.4992px;\">And we had to find out ways of telling which were-which mangoes before we ate it or otherwise we would die.</p><p style=\"letter-spacing: 0.4992px;\">So we were forced because of this to devise scientific experimental procedures and to interpret effectively the significance of the experimental findings.</p><p style=\"letter-spacing: 0.4992px;\">Thus, because the instruction manual was missing, we are learning how we can safely survive on the planet.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Quite clearly, all living beings are utterly helpless at the moment of birth.</p><p style=\"letter-spacing: 0.4992px;\">The human child stays helpless longer than the young of any species.</p><p style=\"letter-spacing: 0.4992px;\">Apparently, it is part of the “invention” that man is meant to be utterly helpless through certain anthropological phases.</p><p style=\"letter-spacing: 0.4992px;\">When he begins to be able to get on a little better, he is meant to discover some of the physical principals inherent in the universe as well as the many resources around him which will further multiply his knowledge.</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Designed into this Spaceship Earth’s total wealth was a big safety factor.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This allowed man to be very ignorant for a long time until he had amassed enough experience from which to extract progressively the system of generalized principals governing increase of energy.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The designed omission of the instruction book forced man to discover retrospectively just what his most important capabilities are. He learned to generalize fundamental principles of universe.</span></p>"
+  },
+  {
+   "id": "jambpro_english_23215",
+   "question": "<p>The writer's mood in the passage is that of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;non-commital</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">pessimism</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">optimism</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;frustration</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The overall tone of the passage is positive and hopeful, focusing on human ability to adapt, learn, </p><p>and uncover fundamental principles of the universe despite initial disadvantages, such as the absence of a manual. </p><p>The writer views these challenges as opportunities for growth and discovery, reflecting an optimistic outlook.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">One of the interesting things to me about our spaceship is that it is a mechanical vehicle, just as is an automobile.</p><p style=\"letter-spacing: 0.4992px;\"> If you own a car, you realize that you must put oil and gas into it and must put water in the radiator and take care of the car as a whole.</p><p style=\"letter-spacing: 0.4992px;\">You begin to develop quite a little thermodynamic sense. </p><p style=\"letter-spacing: 0.4992px;\">You know that you are either going to have to keep the machine in a good order or it is going to be in trouble and fail to function. </p><p style=\"letter-spacing: 0.4992px;\">We have not been seeing our spaceship earth as an integrally-designed machine which to be persistently successful, must be comprehended and serviced in total.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp;Now there is one outstanding important fact regarding Spaceship Earth and that is that no instrument book came with it.</p><p style=\"letter-spacing: 0.4992px;\"> I think it is very significant that there is no instrument book for successfully operating our ship, in view of the infinite attention to all other details displayed by our ship. </p><p style=\"letter-spacing: 0.4992px;\">It must be taken as deliberate and purposeful that an instruction book was omitted.</p><p style=\"letter-spacing: 0.4992px;\">Lack of instruction has forced us to find out that there are two kinds of mangoes-unripe mangoes that will kill us and ripped mangoes which will nourish us.</p><p style=\"letter-spacing: 0.4992px;\"> And we had to find out ways of telling which were-which mangoes before we ate it or otherwise we would die.</p><p style=\"letter-spacing: 0.4992px;\"> So we were forced because of this to devise scientific experimental procedures and to interpret effectively the significance of the experimental findings. </p><p style=\"letter-spacing: 0.4992px;\">Thus, because the instruction manual was missing, we are learning how we can safely survive on the planet.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Quite clearly, all living beings are utterly helpless at the moment of birth. </p><p style=\"letter-spacing: 0.4992px;\">The human child stays helpless longer than the young of any species. </p><p style=\"letter-spacing: 0.4992px;\">Apparently, it is part of the “invention” that man is meant to be utterly helpless through certain anthropological phases.</p><p style=\"letter-spacing: 0.4992px;\"> When he begins to be able to get on a little better, he is meant to discover some of the physical principals inherent in the universe as well as the many resources around him which will further multiply his knowledge.</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Designed into this Spaceship Earth’s total wealth was a big safety factor. </span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This allowed man to be very ignorant for a long time until he had amassed enough experience from which to extract progressively the system of generalized principals governing increase of energy.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> The designed omission of the instruction book forced man to discover retrospectively just what his most important capabilities are. He learned to generalize fundamental principles of universe.</span></p>"
+  },
+  {
+   "id": "jambpro_english_23216",
+   "question": "<p>The expression 'stress is an issue every body can relate to experimentally' means that</p>",
+   "option": {
+    "a": "<p>&nbsp;it is better understood when experienced</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">its problem can be solved by everybody</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">everybody avoids it</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">everybody encounters it</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The phrase \"stress is an issue every body can relate to experimentally\" implies that stress is something that can be understood more deeply through personal experience. </p><p>It suggests that experiencing stress firsthand provides better insight into its effects and nuances, which aligns with option A.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Stress is by far the most common cause of ill health in our society and may be the underlying cause of as many as 70-80 per cent of all visits to family doctors.</p><p style=\"letter-spacing: 0.4992px;\">It is also the problem that every doctor shares with patients.</p><p style=\"letter-spacing: 0.4992px;\">Experts note that stress is an issue everyone can relate to experimentally. In studying and better understanding about stress, we can derive personal as well as professional benefits.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Stress can be overcome without undergoing duress.</p><p style=\"letter-spacing: 0.4992px;\">They often say anyone who wants to help someone deal with his/her stress should learn to handle his/her first.</p><p style=\"letter-spacing: 0.4992px;\">The manifestation of stress is legion. It can contribute or mimic just about any symptom you can think of.</p><p style=\"letter-spacing: 0.4992px;\">However, the main symptoms are physical, mental, emotional and behavioural.</p><p style=\"letter-spacing: 0.4992px;\">The cause of stress are multiple and varied but they can be classified into external and internal.</p><p style=\"letter-spacing: 0.4992px;\">External stressors can include relatively getting sick or dying, jobs being lost or people criticizing or one becoming angry.</p><p style=\"letter-spacing: 0.4992px;\">However, most of the stress people experience is self-generated.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Experts tell us that we create the majority of our upsets indicating that because we cause most of our own stress, we can do something about it.</p><p style=\"letter-spacing: 0.4992px;\">This gives us a measure of choice and control that we do not always have when outside forces act on us. This also leads to a basic premise about stress reduction.</p><p style=\"letter-spacing: 0.4992px;\">To master stress-change, you have to figure out what you are doing that is contributing to your problems and change it.</p><p style=\"letter-spacing: 0.4992px;\">These changes fall into behaviour, thinking, lifestyle choices and/ or situations you are in. by getting to the root causes of your stress, you can prevent recurrences.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; As a way of draining off stress energy, nothing beats aerobic exercise.</p><p style=\"letter-spacing: 0.4992px;\">To understand why, we need to review what stress is. People often think of stress as pressure at work, a demanding boss, a sick child or rush-hour traffic.</p><p style=\"letter-spacing: 0.4992px;\">These may be trigger but stress is actually the body reaction to factors such as these.</p><p style=\"letter-spacing: 0.4992px;\">Stress is the fight-or-fight response in the body, mediated by adrenaline and other stress hormones and comprised such physiologic changes as increased heart rate and blood pressure, faster breathing, muscle tension, dilated pupils, dry mouth and increased blood sugar.</p><p style=\"letter-spacing: 0.4992px;\">In other words, stress is the state of increased arousal necessary for an organism to defend itself at a time of danger.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Exercise is the most logical way to dissipate the excess energy.</p><p style=\"letter-spacing: 0.4992px;\">It is what our bodies are trying to do when we pace around or tap our legs and fingers.</p><p style=\"letter-spacing: 0.4992px;\">It is much better to channel it into a more complete form of exercise like a brisk walk, a run, a bike ride, or a game of squash.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Just as we are all capable of mounting up and sustaining a stress reaction, we have also inherited the ability to put our bodies into a state of deep relaxation called the ‘relaxation response’.</p><p style=\"letter-spacing: 0.4992px;\">In this state, all the physiologic events in the stress reaction are reversed. Pulse slows, blood pressure falls, breathing slows and muscles relax.</p>"
+  },
+  {
+   "id": "jambpro_english_23218",
+   "question": "<p>According to the passage, the major step in controlling stress is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">changing one's attitude to stressors</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">understanding the history of the disease</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">visiting family doctors for checkup and treatment</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">constant exercise to dissipate every energy</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The passage emphasizes the importance of recognizing and altering personal behaviors, thoughts, lifestyle choices, and situations contributing to one's stress. </p><p>This introspection and modification of one’s own response to stressors are highlighted as crucial steps in controlling stress.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Stress is by far the most common cause of ill health in our society and may be the underlying cause of as many as 70-80 per cent of all visits to family doctors.</p><p style=\"letter-spacing: 0.4992px;\">It is also the problem that every doctor shares with patients.</p><p style=\"letter-spacing: 0.4992px;\">Experts note that stress is an issue everyone can relate to experimentally. In studying and better understanding about stress, we can derive personal as well as professional benefits.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Stress can be overcome without undergoing duress.</p><p style=\"letter-spacing: 0.4992px;\">They often say anyone who wants to help someone deal with his/her stress should learn to handle his/her first.</p><p style=\"letter-spacing: 0.4992px;\">The manifestation of stress is legion. It can contribute or mimic just about any symptom you can think of.</p><p style=\"letter-spacing: 0.4992px;\">However, the main symptoms are physical, mental, emotional and behavioural.</p><p style=\"letter-spacing: 0.4992px;\">The cause of stress are multiple and varied but they can be classified into external and internal.</p><p style=\"letter-spacing: 0.4992px;\">External stressors can include relatively getting sick or dying, jobs being lost or people criticizing or one becoming angry.</p><p style=\"letter-spacing: 0.4992px;\">However, most of the stress people experience is self-generated.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Experts tell us that we create the majority of our upsets indicating that because we cause most of our own stress, we can do something about it.</p><p style=\"letter-spacing: 0.4992px;\">This gives us a measure of choice and control that we do not always have when outside forces act on us. This also leads to a basic premise about stress reduction.</p><p style=\"letter-spacing: 0.4992px;\">To master stress-change, you have to figure out what you are doing that is contributing to your problems and change it.</p><p style=\"letter-spacing: 0.4992px;\">These changes fall into behaviour, thinking, lifestyle choices and/ or situations you are in. by getting to the root causes of your stress, you can prevent recurrences.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; As a way of draining off stress energy, nothing beats aerobic exercise.</p><p style=\"letter-spacing: 0.4992px;\">To understand why, we need to review what stress is. People often think of stress as pressure at work, a demanding boss, a sick child or rush-hour traffic.</p><p style=\"letter-spacing: 0.4992px;\">These may be trigger but stress is actually the body reaction to factors such as these.</p><p style=\"letter-spacing: 0.4992px;\">Stress is the fight-or-fight response in the body, mediated by adrenaline and other stress hormones and comprised such physiologic changes as increased heart rate and blood pressure, faster breathing, muscle tension, dilated pupils, dry mouth and increased blood sugar.</p><p style=\"letter-spacing: 0.4992px;\">In other words, stress is the state of increased arousal necessary for an organism to defend itself at a time of danger.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Exercise is the most logical way to dissipate the excess energy.</p><p style=\"letter-spacing: 0.4992px;\">It is what our bodies are trying to do when we pace around or tap our legs and fingers.</p><p style=\"letter-spacing: 0.4992px;\">It is much better to channel it into a more complete form of exercise like a brisk walk, a run, a bike ride, or a game of squash.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Just as we are all capable of mounting up and sustaining a stress reaction, we have also inherited the ability to put our bodies into a state of deep relaxation called the ‘relaxation response’.</p><p style=\"letter-spacing: 0.4992px;\">In this state, all the physiologic events in the stress reaction are reversed. Pulse slows, blood pressure falls, breathing slows and muscles relax.</p>"
+  },
+  {
+   "id": "jambpro_english_23219",
+   "question": "<p>The experts feel one can control one's stress because</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">its cause are understandable</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">it is not difficult to control</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">external factors contribute less to stress</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">it is individually initiated</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The text points out that the majority of stress people experience is self-generated,</p><p> indicating that since individuals often cause their own stress, they have the capacity to manage and mitigate it. </p><p>This suggests that understanding and managing one's personal reactions and behaviors can significantly control stress.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Stress is by far the most common cause of ill health in our society and may be the underlying cause of as many as 70-80 per cent of all visits to family doctors.</p><p style=\"letter-spacing: 0.4992px;\">It is also the problem that every doctor shares with patients.</p><p style=\"letter-spacing: 0.4992px;\">Experts note that stress is an issue everyone can relate to experimentally. In studying and better understanding about stress, we can derive personal as well as professional benefits.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Stress can be overcome without undergoing duress.</p><p style=\"letter-spacing: 0.4992px;\">They often say anyone who wants to help someone deal with his/her stress should learn to handle his/her first.</p><p style=\"letter-spacing: 0.4992px;\">The manifestation of stress is legion. It can contribute or mimic just about any symptom you can think of.</p><p style=\"letter-spacing: 0.4992px;\">However, the main symptoms are physical, mental, emotional and behavioural.</p><p style=\"letter-spacing: 0.4992px;\">The cause of stress are multiple and varied but they can be classified into external and internal.</p><p style=\"letter-spacing: 0.4992px;\">External stressors can include relatively getting sick or dying, jobs being lost or people criticizing or one becoming angry.</p><p style=\"letter-spacing: 0.4992px;\">However, most of the stress people experience is self-generated.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Experts tell us that we create the majority of our upsets indicating that because we cause most of our own stress, we can do something about it.</p><p style=\"letter-spacing: 0.4992px;\">This gives us a measure of choice and control that we do not always have when outside forces act on us. This also leads to a basic premise about stress reduction.</p><p style=\"letter-spacing: 0.4992px;\">To master stress-change, you have to figure out what you are doing that is contributing to your problems and change it.</p><p style=\"letter-spacing: 0.4992px;\">These changes fall into behaviour, thinking, lifestyle choices and/ or situations you are in. by getting to the root causes of your stress, you can prevent recurrences.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; As a way of draining off stress energy, nothing beats aerobic exercise.</p><p style=\"letter-spacing: 0.4992px;\">To understand why, we need to review what stress is. People often think of stress as pressure at work, a demanding boss, a sick child or rush-hour traffic.</p><p style=\"letter-spacing: 0.4992px;\">These may be trigger but stress is actually the body reaction to factors such as these.</p><p style=\"letter-spacing: 0.4992px;\">Stress is the fight-or-fight response in the body, mediated by adrenaline and other stress hormones and comprised such physiologic changes as increased heart rate and blood pressure, faster breathing, muscle tension, dilated pupils, dry mouth and increased blood sugar.</p><p style=\"letter-spacing: 0.4992px;\">In other words, stress is the state of increased arousal necessary for an organism to defend itself at a time of danger.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Exercise is the most logical way to dissipate the excess energy.</p><p style=\"letter-spacing: 0.4992px;\">It is what our bodies are trying to do when we pace around or tap our legs and fingers.</p><p style=\"letter-spacing: 0.4992px;\">It is much better to channel it into a more complete form of exercise like a brisk walk, a run, a bike ride, or a game of squash.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Just as we are all capable of mounting up and sustaining a stress reaction, we have also inherited the ability to put our bodies into a state of deep relaxation called the ‘relaxation response’.</p><p style=\"letter-spacing: 0.4992px;\">In this state, all the physiologic events in the stress reaction are reversed. Pulse slows, blood pressure falls, breathing slows and muscles relax.</p>"
+  },
+  {
+   "id": "jambpro_english_23220",
+   "question": "<p>From the passage, it can be deduced that stress is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;hormonal disorder in the body system</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;individually induced problems</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;bodily reaction to internal factors</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">bodily reaction to external factors</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;While stress can be triggered by external factors like a demanding job or traffic, </p><p>the passage clarifies that stress itself is the body’s physiological response to such triggers. </p><p>This includes changes like increased heart rate and muscle tension, which are internal bodily reactions. </p><p>Hence, stress is primarily a reaction to how internal systems process various external and internal stimuli.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Stress is by far the most common cause of ill health in our society and may be the underlying cause of as many as 70-80 per cent of all visits to family doctors. </p><p>It is also the problem that every doctor shares with patients.</p><p>Experts note that stress is an issue everyone can relate to experimentally. In studying and better understanding about stress, we can derive personal as well as professional benefits.</p><p>&nbsp; Stress can be overcome without undergoing duress. </p><p>They often say anyone who wants to help someone deal with his/her stress should learn to handle his/her first. </p><p>The manifestation of stress is legion. It can contribute or mimic just about any symptom you can think of.</p><p>However, the main symptoms are physical, mental, emotional and behavioural.</p><p>The cause of stress are multiple and varied but they can be classified into external and internal. </p><p>External stressors can include relatively getting sick or dying, jobs being lost or people criticizing or one becoming angry.</p><p> However, most of the stress people experience is self-generated.</p><p>&nbsp; Experts tell us that we create the majority of our upsets indicating that because we cause most of our own stress, we can do something about it. </p><p>This gives us a measure of choice and control that we do not always have when outside forces act on us. This also leads to a basic premise about stress reduction.</p><p>To master stress-change, you have to figure out what you are doing that is contributing to your problems and change it. </p><p>These changes fall into behaviour, thinking, lifestyle choices and/ or situations you are in. by getting to the root causes of your stress, you can prevent recurrences.</p><p>&nbsp; As a way of draining off stress energy, nothing beats aerobic exercise. </p><p>To understand why, we need to review what stress is. People often think of stress as pressure at work, a demanding boss, a sick child or rush-hour traffic. </p><p>These may be trigger but stress is actually the body reaction to factors such as these.</p><p>Stress is the fight-or-fight response in the body, mediated by adrenaline and other stress hormones and comprised such physiologic changes as increased heart rate and blood pressure, faster breathing, muscle tension, dilated pupils, dry mouth and increased blood sugar.</p><p> In other words, stress is the state of increased arousal necessary for an organism to defend itself at a time of danger.</p><p>&nbsp; Exercise is the most logical way to dissipate the excess energy. </p><p>It is what our bodies are trying to do when we pace around or tap our legs and fingers. </p><p>It is much better to channel it into a more complete form of exercise like a brisk walk, a run, a bike ride, or a game of squash.</p><p>&nbsp; Just as we are all capable of mounting up and sustaining a stress reaction, we have also inherited the ability to put our bodies into a state of deep relaxation called the ‘relaxation response’.</p><p> In this state, all the physiologic events in the stress reaction are reversed. Pulse slows, blood pressure falls, breathing slows and muscles relax.</p>"
+  },
+  {
+   "id": "jambpro_english_23221",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">According to the writer, corruption is triggered off by</span></p>",
+   "option": {
+    "a": "<p>&nbsp;unnecessary afflunce</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">selfish interests</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">private officials</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">public officers</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The passage states that corruption occurs when a public official expects to be induced to perform an act that they are ordinarily required to do by law. </p><p>This highlights that the trigger for corruption, as discussed in the passage, is related to the actions and expectations of public officers, not private officials, unnecessary affluence, or selfish interests alone.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">There are many indicators with which to assess or measure corruption.</p><p style=\"letter-spacing: 0.4992px;\">One of them is the affluent living habit of the public official compared to his/her income.</p><p style=\"letter-spacing: 0.4992px;\">Corruption occurs when a public official expects to be induced to perform an act which that public official is ordinarily required to do by law.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Corruption can slow down development. One of the most widely discussed consequences of corruption is the distortion of governmental expenditure.</p><p style=\"letter-spacing: 0.4992px;\">This often results in public money being wasted on white elephant projects, rather than people-oriented services such as health and education.</p><p style=\"letter-spacing: 0.4992px;\">As a result, more opportunities are presented for corrupt use or diversion of funds.</p><p style=\"letter-spacing: 0.4992px;\">Raising the ethical standards of governance can lead to many benefits especially for the economic, political and social development of a country.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Fighting corruption and promoting governance is therefore crucial to developing an environment that facilitates the social, political and economic development of the people.</p><p style=\"letter-spacing: 0.4992px;\">However, while there are often general statements made about the effects of corruption on poverty and development, there is not an explicit recognition that corruption is more than just wealth misappropriation or abuse of power.</p><p style=\"letter-spacing: 0.4992px;\">Corruption impoverishes countries and deprives their citizens of good governance. It destabilizes economic system.</p><p style=\"letter-spacing: 0.4992px;\">When organized crime and other illegal activities flourish, basic public functions are eroded and the quality of life of the people is reduced.</p><p style=\"letter-spacing: 0.4992px;\">Bribery, for example is universally regarded as a crime, but it also reflects socio-economic problems that require broad-based preventive measures and the involvement of the society at large.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Another implication of global measures against corruption is making government work better by improving the economy.</p><p style=\"letter-spacing: 0.4992px;\">Finally, redesigning political and regulatory structures will reduce corruption and other anti-system players that encourage corrupt practices.</p>"
+  },
+  {
+   "id": "jambpro_english_23222",
+   "question": "<p>From the passage, one of the consequences of corruption is that</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;large projects are executed</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">it is beneficial to wealthy people who stole public wealth</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">it impedes the progress of a nation</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">people get what they want with so much money to spend</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage explains that corruption distorts governmental expenditure, leading to wasteful projects instead of investing in crucial public services like health and education. </p><p>This diversion and mismanagement of funds result in a slowdown of national progress and development.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">There are many indicators with which to assess or measure corruption.</p><p style=\"letter-spacing: 0.4992px;\">One of them is the affluent living habit of the public official compared to his/her income.</p><p style=\"letter-spacing: 0.4992px;\">Corruption occurs when a public official expects to be induced to perform an act which that public official is ordinarily required to do by law.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Corruption can slow down development. One of the most widely discussed consequences of corruption is the distortion of governmental expenditure.</p><p style=\"letter-spacing: 0.4992px;\">This often results in public money being wasted on white elephant projects, rather than people-oriented services such as health and education.</p><p style=\"letter-spacing: 0.4992px;\">As a result, more opportunities are presented for corrupt use or diversion of funds.</p><p style=\"letter-spacing: 0.4992px;\">Raising the ethical standards of governance can lead to many benefits especially for the economic, political and social development of a country.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Fighting corruption and promoting governance is therefore crucial to developing an environment that facilitates the social, political and economic development of the people.</p><p style=\"letter-spacing: 0.4992px;\">However, while there are often general statements made about the effects of corruption on poverty and development, there is not an explicit recognition that corruption is more than just wealth misappropriation or abuse of power.</p><p style=\"letter-spacing: 0.4992px;\">Corruption impoverishes countries and deprives their citizens of good governance. It destabilizes economic system.</p><p style=\"letter-spacing: 0.4992px;\">When organized crime and other illegal activities flourish, basic public functions are eroded and the quality of life of the people is reduced.</p><p style=\"letter-spacing: 0.4992px;\">Bribery, for example is universally regarded as a crime, but it also reflects socio-economic problems that require broad-based preventive measures and the involvement of the society at large.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Another implication of global measures against corruption is making government work better by improving the economy.</p><p style=\"letter-spacing: 0.4992px;\">Finally, redesigning political and regulatory structures will reduce corruption and other anti-system players that encourage corrupt practices.</p>"
+  },
+  {
+   "id": "jambpro_english_23223",
+   "question": "<p>Who, according to the writer should prevent corruption?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">lawyers and police</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;corrupt public officers</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">the government</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">the people</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage implies that the broader responsibility of preventing corruption rests with the government. </p><p>It discusses the need for redesigning political and regulatory structures to reduce corruption, implying that systemic changes initiated by the government are crucial for this purpose.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">There are many indicators with which to assess or measure corruption.</p><p style=\"letter-spacing: 0.4992px;\">One of them is the affluent living habit of the public official compared to his/her income.</p><p style=\"letter-spacing: 0.4992px;\">Corruption occurs when a public official expects to be induced to perform an act which that public official is ordinarily required to do by law.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Corruption can slow down development. One of the most widely discussed consequences of corruption is the distortion of governmental expenditure.</p><p style=\"letter-spacing: 0.4992px;\">This often results in public money being wasted on white elephant projects, rather than people-oriented services such as health and education.</p><p style=\"letter-spacing: 0.4992px;\">As a result, more opportunities are presented for corrupt use or diversion of funds.</p><p style=\"letter-spacing: 0.4992px;\">Raising the ethical standards of governance can lead to many benefits especially for the economic, political and social development of a country.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Fighting corruption and promoting governance is therefore crucial to developing an environment that facilitates the social, political and economic development of the people.</p><p style=\"letter-spacing: 0.4992px;\">However, while there are often general statements made about the effects of corruption on poverty and development, there is not an explicit recognition that corruption is more than just wealth misappropriation or abuse of power.</p><p style=\"letter-spacing: 0.4992px;\">Corruption impoverishes countries and deprives their citizens of good governance. It destabilizes economic system.</p><p style=\"letter-spacing: 0.4992px;\">When organized crime and other illegal activities flourish, basic public functions are eroded and the quality of life of the people is reduced.</p><p style=\"letter-spacing: 0.4992px;\">Bribery, for example is universally regarded as a crime, but it also reflects socio-economic problems that require broad-based preventive measures and the involvement of the society at large.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Another implication of global measures against corruption is making government work better by improving the economy.</p><p style=\"letter-spacing: 0.4992px;\">Finally, redesigning political and regulatory structures will reduce corruption and other anti-system players that encourage corrupt practices.</p>"
+  },
+  {
+   "id": "jambpro_english_23224",
+   "question": "<p>Which of the following is an indication of ethical standard of governance?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">fundamental human right</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">socio-economic instability</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">democratic governance</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">bloated expenditure</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The indication of an ethical standard of governance in the context of the passage refers to managing government expenditure wisely.</p><p> \"Bloated expenditure,\" especially on \"white elephant projects\" that are not people-oriented, is highlighted as a negative outcome of corruption, which distorts ethical governance.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">There are many indicators with which to assess or measure corruption.</p><p style=\"letter-spacing: 0.4992px;\">One of them is the affluent living habit of the public official compared to his/her income.</p><p style=\"letter-spacing: 0.4992px;\">Corruption occurs when a public official expects to be induced to perform an act which that public official is ordinarily required to do by law.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Corruption can slow down development. One of the most widely discussed consequences of corruption is the distortion of governmental expenditure.</p><p style=\"letter-spacing: 0.4992px;\">This often results in public money being wasted on white elephant projects, rather than people-oriented services such as health and education.</p><p style=\"letter-spacing: 0.4992px;\">As a result, more opportunities are presented for corrupt use or diversion of funds.</p><p style=\"letter-spacing: 0.4992px;\">Raising the ethical standards of governance can lead to many benefits especially for the economic, political and social development of a country.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Fighting corruption and promoting governance is therefore crucial to developing an environment that facilitates the social, political and economic development of the people.</p><p style=\"letter-spacing: 0.4992px;\">However, while there are often general statements made about the effects of corruption on poverty and development, there is not an explicit recognition that corruption is more than just wealth misappropriation or abuse of power.</p><p style=\"letter-spacing: 0.4992px;\">Corruption impoverishes countries and deprives their citizens of good governance. It destabilizes economic system.</p><p style=\"letter-spacing: 0.4992px;\">When organized crime and other illegal activities flourish, basic public functions are eroded and the quality of life of the people is reduced.</p><p style=\"letter-spacing: 0.4992px;\">Bribery, for example is universally regarded as a crime, but it also reflects socio-economic problems that require broad-based preventive measures and the involvement of the society at large.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Another implication of global measures against corruption is making government work better by improving the economy.</p><p style=\"letter-spacing: 0.4992px;\">Finally, redesigning political and regulatory structures will reduce corruption and other anti-system players that encourage corrupt practices.</p>"
+  },
+  {
+   "id": "jambpro_english_23225",
+   "question": "<p>The essence of fighting corruption according to the passage is to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">send the corrupt to goal</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">promote good governance</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;punish corrupt politicians</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;make people richer</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The essence of fighting corruption, according to the passage, is to promote good governance. </p><p>This is inferred from the discussion about the benefits of raising ethical standards in governance, which leads to better social, political, and economic development.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">There are many indicators with which to assess or measure corruption. </p><p style=\"letter-spacing: 0.4992px;\">One of them is the affluent living habit of the public official compared to his/her income. </p><p style=\"letter-spacing: 0.4992px;\">Corruption occurs when a public official expects to be induced to perform an act which that public official is ordinarily required to do by law.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Corruption can slow down development. One of the most widely discussed consequences of corruption is the distortion of governmental expenditure. </p><p style=\"letter-spacing: 0.4992px;\">This often results in public money being wasted on white elephant projects, rather than people-oriented services such as health and education. </p><p style=\"letter-spacing: 0.4992px;\">As a result, more opportunities are presented for corrupt use or diversion of funds. </p><p style=\"letter-spacing: 0.4992px;\">Raising the ethical standards of governance can lead to many benefits especially for the economic, political and social development of a country.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Fighting corruption and promoting governance is therefore crucial to developing an environment that facilitates the social, political and economic development of the people. </p><p style=\"letter-spacing: 0.4992px;\">However, while there are often general statements made about the effects of corruption on poverty and development, there is not an explicit recognition that corruption is more than just wealth misappropriation or abuse of power. </p><p style=\"letter-spacing: 0.4992px;\">Corruption impoverishes countries and deprives their citizens of good governance. It destabilizes economic system. </p><p style=\"letter-spacing: 0.4992px;\">When organized crime and other illegal activities flourish, basic public functions are eroded and the quality of life of the people is reduced.</p><p style=\"letter-spacing: 0.4992px;\"> Bribery, for example is universally regarded as a crime, but it also reflects socio-economic problems that require broad-based preventive measures and the involvement of the society at large.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Another implication of global measures against corruption is making government work better by improving the economy.</p><p style=\"letter-spacing: 0.4992px;\"> Finally, redesigning political and regulatory structures will reduce corruption and other anti-system players that encourage corrupt practices.</p>"
+  },
+  {
+   "id": "jambpro_english_23226",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">Choose the most appropriate answer in the gap numbered&nbsp;</span>16<br></p>",
+   "option": {
+    "a": "<p>ideology</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;phenomenon</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;idea</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">component</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The sentence states, \"Drought is a word that invokes strong emotions.\"</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> This implies that drought is something observable and impactful. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The term \"phenomenon\" fits here as it describes an observable event or occurrence, which aligns with the emotional and physical effects of drought. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Other options like \"ideology\" and \"idea\" are abstract and do not match the context of a natural event.</span></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Drought is a word that invokes strong emotions.</p><p style=\"letter-spacing: 0.4992px;\">This is not surprising as the...16... is usually accompanied by a number of unpleasant developments.</p><p style=\"letter-spacing: 0.4992px;\">These developments have ……..17….. for all citizens, starting from the peasant farmers to the state and federal governments which may be plunged into emergency and crisis situation which, if not successfully ……18…..could result in social unrest.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; The timeliness of the onset of the rains in various regions of the country and their adequate distribution thereafter have become…..19…. of considerable anxiety to all people.</p><p style=\"letter-spacing: 0.4992px;\">The fact, however, is that periodic reduction in the normal…..20….of rainfall in the country is not new.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Since large areas of the country are drought prone, the consequence are ……21…... Dry spells could be very severe.</p><p style=\"letter-spacing: 0.4992px;\">There are two aspects of coping with drought. One has to do with emergency measures and the other with ……22… measures.</p><p style=\"letter-spacing: 0.4992px;\">An immediate consequence of any drought would be famine.</p><p style=\"letter-spacing: 0.4992px;\">In addition, where whole populations are forced to abandon their lands or pastures in search of food, there are bound to be other lasting and…..23…. consequences such as distress, sales of cattle by livestock owners in order to buy food.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Government should provide farmers with agricultural inputs and ensure that they have easy access to these inputs under the relief…..24……</p><p style=\"letter-spacing: 0.4992px;\">Emergency measures will be much more……25…. if a mechanism is established to ensure adequate preparedness and defence against the occurrence of drought.</p>"
+  },
+  {
+   "id": "jambpro_english_23227",
+   "question": "<p>Choose the most appropriate answer in the gap numbered 17<br></p>",
+   "option": {
+    "a": "<p>feedback</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;results</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;implication</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">outcomes</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The sentence describes the effects of drought on various groups of people, ranging from farmers to the government. </p><p>The word \"implications\" appropriately reflects the broader and deeper consequences or outcomes of drought.</p><p> \"Results\" would imply direct outcomes, while \"feedback\" is irrelevant in this context. </p><p>\"Outcomes\" is close but less precise than \"implications,\" which includes potential effects and consequences.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Drought is a word that invokes strong emotions.</p><p style=\"letter-spacing: 0.4992px;\">This is not surprising as the...16... is usually accompanied by a number of unpleasant developments.</p><p style=\"letter-spacing: 0.4992px;\">These developments have ……..17….. for all citizens, starting from the peasant farmers to the state and federal governments which may be plunged into emergency and crisis situation which, if not successfully ……18…..could result in social unrest.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; The timeliness of the onset of the rains in various regions of the country and their adequate distribution thereafter have become…..19…. of considerable anxiety to all people.</p><p style=\"letter-spacing: 0.4992px;\">The fact, however, is that periodic reduction in the normal…..20….of rainfall in the country is not new.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Since large areas of the country are drought prone, the consequence are ……21…... Dry spells could be very severe.</p><p style=\"letter-spacing: 0.4992px;\">There are two aspects of coping with drought. One has to do with emergency measures and the other with ……22… measures.</p><p style=\"letter-spacing: 0.4992px;\">An immediate consequence of any drought would be famine.</p><p style=\"letter-spacing: 0.4992px;\">In addition, where whole populations are forced to abandon their lands or pastures in search of food, there are bound to be other lasting and…..23…. consequences such as distress, sales of cattle by livestock owners in order to buy food.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Government should provide farmers with agricultural inputs and ensure that they have easy access to these inputs under the relief…..24……</p><p style=\"letter-spacing: 0.4992px;\">Emergency measures will be much more……25…. if a mechanism is established to ensure adequate preparedness and defence against the occurrence of drought.</p>"
+  },
+  {
+   "id": "jambpro_english_23228",
+   "question": "<p>Choose the most appropriate answer in the gap numbered 1<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">8</span><br></p>",
+   "option": {
+    "a": "<p>managed</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">manipulated</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">examined</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">studied</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>\"Managed\" is the correct choice because it implies taking control or handling situations effectively, </p><p>which is necessary in the context of avoiding social unrest due to drought.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Drought is a word that invokes strong emotions.</p><p style=\"letter-spacing: 0.4992px;\">This is not surprising as the...16... is usually accompanied by a number of unpleasant developments.</p><p style=\"letter-spacing: 0.4992px;\">These developments have ……..17….. for all citizens, starting from the peasant farmers to the state and federal governments which may be plunged into emergency and crisis situation which, if not successfully ……18…..could result in social unrest.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; The timeliness of the onset of the rains in various regions of the country and their adequate distribution thereafter have become…..19…. of considerable anxiety to all people.</p><p style=\"letter-spacing: 0.4992px;\">The fact, however, is that periodic reduction in the normal…..20….of rainfall in the country is not new.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Since large areas of the country are drought prone, the consequence are ……21…... Dry spells could be very severe.</p><p style=\"letter-spacing: 0.4992px;\">There are two aspects of coping with drought. One has to do with emergency measures and the other with ……22… measures.</p><p style=\"letter-spacing: 0.4992px;\">An immediate consequence of any drought would be famine.</p><p style=\"letter-spacing: 0.4992px;\">In addition, where whole populations are forced to abandon their lands or pastures in search of food, there are bound to be other lasting and…..23…. consequences such as distress, sales of cattle by livestock owners in order to buy food.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Government should provide farmers with agricultural inputs and ensure that they have easy access to these inputs under the relief…..24……</p><p style=\"letter-spacing: 0.4992px;\">Emergency measures will be much more……25…. if a mechanism is established to ensure adequate preparedness and defence against the occurrence of drought.</p>"
+  },
+  {
+   "id": "jambpro_english_23229",
+   "question": "<p>Choose the most appropriate answer in the gap numbered 19<br></p>",
+   "option": {
+    "a": "<p>objects</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;subjects</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">issues</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;topics</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>\"Issues\" is the suitable term here as it conveys the idea of important topics or problems for discussion or consideration, which matches the context of anxiety over rainfall distribution.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Drought is a word that invokes strong emotions.</p><p style=\"letter-spacing: 0.4992px;\">This is not surprising as the...16... is usually accompanied by a number of unpleasant developments.</p><p style=\"letter-spacing: 0.4992px;\">These developments have ……..17….. for all citizens, starting from the peasant farmers to the state and federal governments which may be plunged into emergency and crisis situation which, if not successfully ……18…..could result in social unrest.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; The timeliness of the onset of the rains in various regions of the country and their adequate distribution thereafter have become…..19…. of considerable anxiety to all people.</p><p style=\"letter-spacing: 0.4992px;\">The fact, however, is that periodic reduction in the normal…..20….of rainfall in the country is not new.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Since large areas of the country are drought prone, the consequence are ……21…... Dry spells could be very severe.</p><p style=\"letter-spacing: 0.4992px;\">There are two aspects of coping with drought. One has to do with emergency measures and the other with ……22… measures.</p><p style=\"letter-spacing: 0.4992px;\">An immediate consequence of any drought would be famine.</p><p style=\"letter-spacing: 0.4992px;\">In addition, where whole populations are forced to abandon their lands or pastures in search of food, there are bound to be other lasting and…..23…. consequences such as distress, sales of cattle by livestock owners in order to buy food.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Government should provide farmers with agricultural inputs and ensure that they have easy access to these inputs under the relief…..24……</p><p style=\"letter-spacing: 0.4992px;\">Emergency measures will be much more……25…. if a mechanism is established to ensure adequate preparedness and defence against the occurrence of drought.</p>"
+  },
+  {
+   "id": "jambpro_english_23230",
+   "question": "<p>Choose the most appropriate answer in the gap numbered 20<br></p>",
+   "option": {
+    "a": "<p>&nbsp;amount</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">supply</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;size</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;flood</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>\"Supply\" of rainfall is the most logical choice, fitting well into the context of discussing quantities that can be higher or lower, impacting drought conditions.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Drought is a word that invokes strong emotions.</p><p style=\"letter-spacing: 0.4992px;\">This is not surprising as the...16... is usually accompanied by a number of unpleasant developments.</p><p style=\"letter-spacing: 0.4992px;\">These developments have ……..17….. for all citizens, starting from the peasant farmers to the state and federal governments which may be plunged into emergency and crisis situation which, if not successfully ……18…..could result in social unrest.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; The timeliness of the onset of the rains in various regions of the country and their adequate distribution thereafter have become…..19…. of considerable anxiety to all people.</p><p style=\"letter-spacing: 0.4992px;\">The fact, however, is that periodic reduction in the normal…..20….of rainfall in the country is not new.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Since large areas of the country are drought prone, the consequence are ……21…... Dry spells could be very severe.</p><p style=\"letter-spacing: 0.4992px;\">There are two aspects of coping with drought. One has to do with emergency measures and the other with ……22… measures.</p><p style=\"letter-spacing: 0.4992px;\">An immediate consequence of any drought would be famine.</p><p style=\"letter-spacing: 0.4992px;\">In addition, where whole populations are forced to abandon their lands or pastures in search of food, there are bound to be other lasting and…..23…. consequences such as distress, sales of cattle by livestock owners in order to buy food.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Government should provide farmers with agricultural inputs and ensure that they have easy access to these inputs under the relief…..24……</p><p style=\"letter-spacing: 0.4992px;\">Emergency measures will be much more……25…. if a mechanism is established to ensure adequate preparedness and defence against the occurrence of drought.</p>"
+  },
+  {
+   "id": "jambpro_english_23231",
+   "question": "<p>Choose the most appropriate answer in the gap numbered 21<br></p>",
+   "option": {
+    "a": "<p>&nbsp;effective</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">disastrous</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">evident</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;inevitable</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>\"Disastrous\" correctly describes the severe negative impacts or consequences, emphasizing the serious effects of drought-prone areas.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Drought is a word that invokes strong emotions.</p><p style=\"letter-spacing: 0.4992px;\">This is not surprising as the...16... is usually accompanied by a number of unpleasant developments.</p><p style=\"letter-spacing: 0.4992px;\">These developments have ……..17….. for all citizens, starting from the peasant farmers to the state and federal governments which may be plunged into emergency and crisis situation which, if not successfully ……18…..could result in social unrest.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; The timeliness of the onset of the rains in various regions of the country and their adequate distribution thereafter have become…..19…. of considerable anxiety to all people.</p><p style=\"letter-spacing: 0.4992px;\">The fact, however, is that periodic reduction in the normal…..20….of rainfall in the country is not new.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Since large areas of the country are drought prone, the consequence are ……21…... Dry spells could be very severe.</p><p style=\"letter-spacing: 0.4992px;\">There are two aspects of coping with drought. One has to do with emergency measures and the other with ……22… measures.</p><p style=\"letter-spacing: 0.4992px;\">An immediate consequence of any drought would be famine.</p><p style=\"letter-spacing: 0.4992px;\">In addition, where whole populations are forced to abandon their lands or pastures in search of food, there are bound to be other lasting and…..23…. consequences such as distress, sales of cattle by livestock owners in order to buy food.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Government should provide farmers with agricultural inputs and ensure that they have easy access to these inputs under the relief…..24……</p><p style=\"letter-spacing: 0.4992px;\">Emergency measures will be much more……25…. if a mechanism is established to ensure adequate preparedness and defence against the occurrence of drought.</p>"
+  },
+  {
+   "id": "jambpro_english_23232",
+   "question": "<p>Choose the most appropriate answer in the gap numbered&nbsp;22<br></p>",
+   "option": {
+    "a": "<p>routine</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">organized</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;urgent</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">delayed</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The passage describes coping with drought through two approaches: emergency and planned measures.</span></p><p>\"Organized\" fits well here, emphasizing the need for structured and systematic measures to deal with the problem. </p><p>\"Routine\" is too simplistic, \"urgent\" does not align with planning, and \"delayed\" contradicts the proactive approach implied.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Drought is a word that invokes strong emotions.</p><p style=\"letter-spacing: 0.4992px;\">This is not surprising as the...16... is usually accompanied by a number of unpleasant developments.</p><p style=\"letter-spacing: 0.4992px;\">These developments have ……..17….. for all citizens, starting from the peasant farmers to the state and federal governments which may be plunged into emergency and crisis situation which, if not successfully ……18…..could result in social unrest.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; The timeliness of the onset of the rains in various regions of the country and their adequate distribution thereafter have become…..19…. of considerable anxiety to all people.</p><p style=\"letter-spacing: 0.4992px;\">The fact, however, is that periodic reduction in the normal…..20….of rainfall in the country is not new.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Since large areas of the country are drought prone, the consequence are ……21…... Dry spells could be very severe.</p><p style=\"letter-spacing: 0.4992px;\">There are two aspects of coping with drought. One has to do with emergency measures and the other with ……22… measures.</p><p style=\"letter-spacing: 0.4992px;\">An immediate consequence of any drought would be famine.</p><p style=\"letter-spacing: 0.4992px;\">In addition, where whole populations are forced to abandon their lands or pastures in search of food, there are bound to be other lasting and…..23…. consequences such as distress, sales of cattle by livestock owners in order to buy food.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Government should provide farmers with agricultural inputs and ensure that they have easy access to these inputs under the relief…..24……</p><p style=\"letter-spacing: 0.4992px;\">Emergency measures will be much more……25…. if a mechanism is established to ensure adequate preparedness and defence against the occurrence of drought.</p>"
+  },
+  {
+   "id": "jambpro_english_23233",
+   "question": "<p>Choose the most appropriate answer in the gap numbered&nbsp;<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">23</span><br></p>",
+   "option": {
+    "a": "<p>&nbsp;longitudinal</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">objective</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">simultaneous</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">parallel</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The sentence refers to additional consequences of drought, such as distress sales of livestock, that occur alongside famine.&nbsp;</span></p><p style=\"letter-spacing: 0.4992px;\">\"Parallel\" is suitable here as it implies that there are additional consequences that occur at the same time as the initial consequence (famine), such as distress and forced sales of livestock.</p><p> \"Simultaneous\" could work but lacks the nuance of \"parallel,\" which better conveys the coexistence of multiple outcomes. \"Longitudinal\" and \"objective\" are unrelated to the context.</p><div><br></div>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"\">Drought is a word that invokes strong emotions.</p><p style=\"\">This is not surprising as the...16... is usually accompanied by a number of unpleasant developments.</p><p style=\"\">These developments have ……..17….. for all citizens, starting from the peasant farmers to the state and federal governments which may be plunged into emergency and crisis situation which, if not successfully ……18…..could result in social unrest.</p><p style=\"\">&nbsp; The timeliness of the onset of the rains in various regions of the country and their adequate distribution thereafter have become…..19…. of considerable anxiety to all people.</p><p style=\"\">The fact, however, is that periodic reduction in the normal…..20….of rainfall in the country is not new.</p><p style=\"\">&nbsp; Since large areas of the country are drought prone, the consequence are ……21…... Dry spells could be very severe.</p><p style=\"\">There are two aspects of coping with drought. One has to do with emergency measures and the other with ……22… measures.</p><p style=\"\">An immediate consequence of any drought would be famine.</p><p style=\"\">In addition, where whole populations are forced to abandon their lands or pastures in search of food, there are bound to be other lasting and…..23…. consequences such as distress, sales of cattle by livestock owners in order to buy food.</p><p style=\"\">&nbsp; Government should provide farmers with agricultural inputs and ensure that they have easy access to these inputs under the relief…..24……</p><p style=\"\">Emergency measures will be much more……25…. if a mechanism is established to ensure adequate preparedness and defence against the occurrence of drought.</p>"
+  },
+  {
+   "id": "jambpro_english_23234",
+   "question": "<p>Choose the most appropriate answer in the gap numbered&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">24&nbsp;</span></p>",
+   "option": {
+    "a": "<p>action</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">process</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">scheme</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;plan</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The passage discusses the provision of agricultural inputs under a relief initiative.</span></p><p> \"Scheme\" is the most appropriate word as it denotes a planned program or arrangement to provide support.</p><p> </p><p style=\"letter-spacing: 0.4992px;\">\"Scheme\" is the correct term for a systematic plan of action, especially in the context of governmental support for farmers through a structured program.</p><p>\"Action\" and \"process\" are too vague, while \"plan\" lacks the institutional connotation of a formal scheme.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Drought is a word that invokes strong emotions.</p><p style=\"letter-spacing: 0.4992px;\">This is not surprising as the...16... is usually accompanied by a number of unpleasant developments.</p><p style=\"letter-spacing: 0.4992px;\">These developments have ……..17….. for all citizens, starting from the peasant farmers to the state and federal governments which may be plunged into emergency and crisis situation which, if not successfully ……18…..could result in social unrest.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; The timeliness of the onset of the rains in various regions of the country and their adequate distribution thereafter have become…..19…. of considerable anxiety to all people.</p><p style=\"letter-spacing: 0.4992px;\">The fact, however, is that periodic reduction in the normal…..20….of rainfall in the country is not new.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Since large areas of the country are drought prone, the consequence are ……21…... Dry spells could be very severe.</p><p style=\"letter-spacing: 0.4992px;\">There are two aspects of coping with drought. One has to do with emergency measures and the other with ……22… measures.</p><p style=\"letter-spacing: 0.4992px;\">An immediate consequence of any drought would be famine.</p><p style=\"letter-spacing: 0.4992px;\">In addition, where whole populations are forced to abandon their lands or pastures in search of food, there are bound to be other lasting and…..23…. consequences such as distress, sales of cattle by livestock owners in order to buy food.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Government should provide farmers with agricultural inputs and ensure that they have easy access to these inputs under the relief…..24……</p><p style=\"letter-spacing: 0.4992px;\">Emergency measures will be much more……25…. if a mechanism is established to ensure adequate preparedness and defence against the occurrence of drought.</p>"
+  },
+  {
+   "id": "jambpro_english_23235",
+   "question": "<p>Choose the most appropriate answer in the gap numbered&nbsp;25<br></p>",
+   "option": {
+    "a": "<p>normal</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">correct</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">idealistic</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">effective</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The final sentence emphasizes the importance of preparedness and mechanisms to combat drought.</span></p><p>\"Effective\" aptly describes measures that are successful in achieving the desired results.</p><p style=\"letter-spacing: 0.4992px;\">\"Effective\" is apt for describing measures that successfully achieve their desired result, in this case, dealing with the impacts of drought.</p><p> </p><p>\"Correct\" and \"idealistic\" are less relevant, while \"normal\" does not fit the context of evaluating the success of emergency measures.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Drought is a word that invokes strong emotions.</p><p style=\"letter-spacing: 0.4992px;\">This is not surprising as the...16... is usually accompanied by a number of unpleasant developments.</p><p style=\"letter-spacing: 0.4992px;\">These developments have ……..17….. for all citizens, starting from the peasant farmers to the state and federal governments which may be plunged into emergency and crisis situation which, if not successfully ……18…..could result in social unrest.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; The timeliness of the onset of the rains in various regions of the country and their adequate distribution thereafter have become…..19…. of considerable anxiety to all people.</p><p style=\"letter-spacing: 0.4992px;\">The fact, however, is that periodic reduction in the normal…..20….of rainfall in the country is not new.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Since large areas of the country are drought prone, the consequence are ……21…... Dry spells could be very severe.</p><p style=\"letter-spacing: 0.4992px;\">There are two aspects of coping with drought. One has to do with emergency measures and the other with ……22… measures.</p><p style=\"letter-spacing: 0.4992px;\">An immediate consequence of any drought would be famine.</p><p style=\"letter-spacing: 0.4992px;\">In addition, where whole populations are forced to abandon their lands or pastures in search of food, there are bound to be other lasting and…..23…. consequences such as distress, sales of cattle by livestock owners in order to buy food.</p><p style=\"letter-spacing: 0.4992px;\">&nbsp; Government should provide farmers with agricultural inputs and ensure that they have easy access to these inputs under the relief…..24……</p><p style=\"letter-spacing: 0.4992px;\">Emergency measures will be much more……25…. if a mechanism is established to ensure adequate preparedness and defence against the occurrence of drought.</p>"
+  }
+ ]
+}

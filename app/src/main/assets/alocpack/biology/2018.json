@@ -1,0 +1,536 @@
+{
+ "subject": "biology",
+ "year": 2018,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 33,
+ "data": [
+  {
+   "id": "jambpro_biology_622",
+   "question": "The vitamins which is important in the formation of the retina pigment is a",
+   "option": {
+    "a": "Vitamin A",
+    "b": "Vitamin B",
+    "c": "Vitamin C",
+    "d": "Vitamin D"
+   },
+   "answer": "a",
+   "solution": "<p>Vitamin A has an essential role in vision in that it forms the photosensitive pigments that absorb light and initiate the visual process.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_623",
+   "question": "The hydrometer is used for measuring",
+   "option": {
+    "a": "Relative humidity",
+    "b": "Specific gravity",
+    "c": "Rainfall",
+    "d": "Salinity"
+   },
+   "answer": "b",
+   "solution": "<p>hydrometer, device for measuring some characteristics of a liquid, such as its density (weight per unit volume) or specific gravity (weight per unit volume compared with water).<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_624",
+   "question": "Double fertilization is a unique feature of",
+   "option": {
+    "a": "Angiosperms",
+    "b": "Bryophytes",
+    "c": "Pteridophytes",
+    "d": "Algae"
+   },
+   "answer": "a",
+   "solution": "<p>Double fertilization is unique to flowering plants (angiosperms) and is responsible for the formation of both the embryo and its potential food source in the seed.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_625",
+   "question": "An organism which exhibits extra cellular digestion is",
+   "option": {
+    "a": "Spirogyra",
+    "b": "Paramecium",
+    "c": "Amoeba",
+    "d": "Rhizopus"
+   },
+   "answer": "d",
+   "solution": "<p>Extracellular digestion is a process in which saprobionts feed by secreting enzymes through the cell membrane onto the food.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_626",
+   "question": "The hepatic portal vein is unique because it",
+   "option": {
+    "a": "Carries deoxygenated blood",
+    "b": "Begins and ends with capillaries",
+    "c": "Is the largest vein in mammals",
+    "d": "Carries digested food"
+   },
+   "answer": "d",
+   "solution": "<p>The hepatic portal vein (HPV) is an artery in the blood that brings blood to the liver from the gastrointestinal tract, the gallbladder, the pancreas and the spleen. </p><p>This blood contains nutrients and toxins derived from the content of the digested substance.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_627",
+   "question": "Blood circulation in a mammal is said to be double because",
+   "option": {
+    "a": "It passes twice through the heart in a complete circuit",
+    "b": "It moves in both arteries and veins",
+    "c": "It circulates in both the heart and other organs",
+    "d": "The heart contains auricles and vertricles"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_628",
+   "question": "Mineral salts can be absorbed into the roots by",
+   "option": {
+    "a": "Osmosis only",
+    "b": "Osmosis and diffusion",
+    "c": "Diffusion and active transport",
+    "d": "Inhibition only"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_632",
+   "question": "The movement of the whole organism to an external stimulus is termed",
+   "option": {
+    "a": "Tropism",
+    "b": "A taxis",
+    "c": "A nastic movement",
+    "d": "A phototropic movement"
+   },
+   "answer": "b",
+   "solution": "<p>The turning of all or part of an organism in a particular direction in response to an external stimulus.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_633",
+   "question": "If a child can receive blood from all donors, he belongs to the blood group",
+   "option": {
+    "a": "O",
+    "b": "A",
+    "c": "D",
+    "d": "AB"
+   },
+   "answer": "d",
+   "solution": "<p>Group AB can donate to other ABs but can receive from all others.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_634",
+   "question": "Which of the following animal is cold-blooded?",
+   "option": {
+    "a": "Cat",
+    "b": "Lizard",
+    "c": "Whale",
+    "d": "Bird"
+   },
+   "answer": "b",
+   "solution": "<p>Reptiles are cold-blooded animals. </p><p>This means that they cannot produce heat in their own bodies and have to rely on their surroundings to keep warm.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_635",
+   "question": "An example of a radially symmetrical organism is",
+   "option": {
+    "a": "Planaria",
+    "b": "Hydra",
+    "c": "Tapeworm",
+    "d": "Roundworm"
+   },
+   "answer": "b",
+   "solution": "<p>An animal with radial symmetry really has no right and left side or head and rear end.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_637",
+   "question": "A group of organisms of different species living in a particular area is describe as a",
+   "option": {
+    "a": "Colony",
+    "b": "Community",
+    "c": "Population",
+    "d": "Niche"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_638",
+   "question": "A pollutant that is mostly associated with acid rains is",
+   "option": {
+    "a": "Nitrogen[IV] oxide",
+    "b": "Ozone",
+    "c": "Fluorine",
+    "d": "Carbon[IV] oxide"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 10.5pt; line-height: 115%; font-family: Calibri, sans-serif;\"><font color=\"#ffffff\">Acid rain results when sulfur dioxide (SO2) and\r\nnitrogen oxides (NOX) are emitted into the atmosphere and transported by wind\r\nand air currents.</font></span><br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_639",
+   "question": "The excretory organ in insects is the",
+   "option": {
+    "a": "Kidney",
+    "b": "Malpighian tubule",
+    "c": "Flame cell",
+    "d": "Nephridium"
+   },
+   "answer": "b",
+   "solution": "<p>These are tubular excretory organs, the junction of which directly open into the mid and hindgut.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_640",
+   "question": "Cold blooded animals are refers to as",
+   "option": {
+    "a": "Poikilo thermic",
+    "b": "Homothermic",
+    "c": "Polythermic",
+    "d": "Homeostatic"
+   },
+   "answer": "a",
+   "solution": "<p>An animal that cannot regulate its own body temperature, and so changes temperature according to its environment, is called a poikilotherm. </p><p>This is also known as being cold blooded.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_641",
+   "question": "The greatest amount of energy will be obtained by the oxidation of 100kg of",
+   "option": {
+    "a": "Meat",
+    "b": "Butter",
+    "c": "Sugar",
+    "d": "Biscuits"
+   },
+   "answer": "b",
+   "solution": "<p>Butter is about 80% fat, and the rest is mostly water and each gram of fat provides twice as much energy as carbohydrate or protein.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_643",
+   "question": "Long neck in giraffe is used to illustrate the theory of",
+   "option": {
+    "a": "use and disuse",
+    "b": "Origin of species",
+    "c": "Origin of life",
+    "d": "Natural selection"
+   },
+   "answer": "a",
+   "solution": "<p>The giraffe's long neck is a perfect adaptation to the animal's natural habitat.</p><p> Clearly, the giraffe evolved this uncommon and helpful trait in order to reach those nourishing leaves.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_644",
+   "question": "The hormone secreted at IV serves to",
+   "option": {
+    "a": "Facilitate the development of facial hair",
+    "b": "Raise the level of calcium ions in the blood",
+    "c": "Lower blood glucose level",
+    "d": "Make the body react to emergencies"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_biology_bebba5508d7be1d7.jpg",
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_645",
+   "question": "Which of the following is an organ?",
+   "option": {
+    "a": "Guard cell",
+    "b": "Liver",
+    "c": "Xylem bundle",
+    "d": "Blood"
+   },
+   "answer": "b",
+   "solution": "<p>Shaped like a cone, the liver is a dark reddish-brown organ that weighs about 3 pounds.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_646",
+   "question": "<div>What is the function of trichocyst in paramecium?</div>",
+   "option": {
+    "a": "Movement",
+    "b": "Defence",
+    "c": "Excretion",
+    "d": "Reproduction"
+   },
+   "answer": "b",
+   "solution": "<p>Trichocyst, is a structure in the cortex of certain ciliate and flagellate protozoans consisting of a cavity and long, thin threads that can be ejected in response to certain stimuli.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_647",
+   "question": "In which of the following organism would glycogen be stored?",
+   "option": {
+    "a": "Spirogyra",
+    "b": "Chlamydomonas",
+    "c": "Rattus",
+    "d": "Magnifera"
+   },
+   "answer": "c",
+   "solution": "<p>Within skeletal muscle and liver, glucose is stored as glycogen.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_648",
+   "question": "A distinguishing feature of mammals is the possession of",
+   "option": {
+    "a": "Skin",
+    "b": "Scale",
+    "c": "Nail",
+    "d": "Hair"
+   },
+   "answer": "d",
+   "solution": "<p>Mammals in general are vertebrates that possess hair, and mammary glands.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_650",
+   "question": "Which of the following relationships involves only one organism?",
+   "option": {
+    "a": "Saprophytism",
+    "b": "Commensalism",
+    "c": "Parasitism",
+    "d": "Symbiosis"
+   },
+   "answer": "a",
+   "solution": "<p>Saprophytism involves only one organism feeding on the remains of dead plants and animals.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_651",
+   "question": "Etiolation is caused by the influence of",
+   "option": {
+    "a": "Mineral salts",
+    "b": "Water",
+    "c": "Carbondioxide",
+    "d": "Light"
+   },
+   "answer": "d",
+   "solution": "<p>Lack of sufficient light retards chlorophyll formation and promotes slender growth with long internodes, thus leading to pale green leaves, spindly growth, and premature drop of leaves and flowers. </p><p>This condition is known as etiolation.<br></p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_652",
+   "question": "<div>What is the function of contractile vacuole in paramecium?</div>",
+   "option": {
+    "a": "Produces enzymes",
+    "b": "Get rids of excreta",
+    "c": "Stores and digest food",
+    "d": "Gets rids of excess water"
+   },
+   "answer": "d",
+   "solution": "<p>Contractile vacuole controls the intracellular water balance by accumulating and expelling excess water out of the cell, allowing cells to survive under hypotonic stress as in pond water.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_653",
+   "question": "At fertilization",
+   "option": {
+    "a": "One chromosome from the male joins another from the female",
+    "b": "One gene from the male combines with another from the female",
+    "c": "<div>The male nucleus fuses with the female nucleus</div>",
+    "d": "One set of chromosomes combines with another set from the female"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1527",
+   "question": "The young chick is formed from",
+   "option": {
+    "a": "3",
+    "b": "3 and 4",
+    "c": "1, 3 and 5",
+    "d": "2"
+   },
+   "answer": "d",
+   "solution": "<p>The blastodisc, also called the germinal disc, is the embryo-forming part on the yolk of the egg of an animal that undergoes discoidal meroblastic cleavage.<br></p>",
+   "image": "images/jambpro_biology_bfcb7bc53d99342f.jpg",
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1528",
+   "question": "Which parts provide food for the developing chick?",
+   "option": {
+    "a": "2 and 3",
+    "b": "4 and 5",
+    "c": "3 and 4",
+    "d": "2 and 5&nbsp;"
+   },
+   "answer": "c",
+   "solution": "<p>The yolk and albumen supply food and water for the developing chick.<br></p>",
+   "image": "images/jambpro_biology_bfcb7bc53d99342f.jpg",
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1529",
+   "question": "What would happen if solution Y (the sugar solution in the thistle funnel) is more concentrated than solution X (the liquid in the beaker) in the figure above",
+   "option": {
+    "a": "The level of X will rise , Y would fall",
+    "b": "The level of X will rise , Y would rise",
+    "c": "The levels of X and Y would stay the same",
+    "d": "The level of Y would rise, X would fall"
+   },
+   "answer": "d",
+   "solution": "<p>Water would move from X to Y.<br></p>",
+   "image": "images/jambpro_biology_8d9f6465e951957c.png",
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_6077",
+   "question": "<p>Which of the labelled tissues is responsible for the transport of mineral salts and water in a living plant?</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The xylem carries water and minerals from the roots to the leaves.<br></p>",
+   "image": "images/jambpro_biology_d1e5e7bb52873c5e.png",
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_12688",
+   "question": "<p>At which stage in this cycle can man be infected?</p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>4</p>",
+    "c": "<p>5</p>",
+    "d": "<p>6</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In the animal’s intestine, the oncospheres hatch, invade the intestinal wall, and migrate to the striated muscles, where they develop into cysticercoid. </p><p>A cysticercoses can survive for several years in the animal. </p><p>Humans become infected by ingesting raw or undercooked infected meat.<br></p>",
+   "image": "images/jambpro_biology_4c6a8c6757f4bbaa.jpg",
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_12692",
+   "question": "<p>Which stage is found in the muscle of an infected pig?</p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>4</p>",
+    "c": "<p>5</p>",
+    "d": "<p>6</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Taenia solidum is a zoonotic tapeworm, with pigs as intermediate hosts and humans as definitive hosts. Pigs can become infected by ingestion of T. </p><p>solidum eggs. </p><p>When eggs are ingested, oncospheres hatch from them, penetrate the intestinal walls and migrate towards the muscles.<br></p>",
+   "image": "images/jambpro_biology_4c6a8c6757f4bbaa.jpg",
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_31270",
+   "question": "<p>In the transverse section of the leaf of maize vascular bundles are arranged in</p>",
+   "option": {
+    "a": "<p>A row</p>",
+    "b": "<p>One Circle</p>",
+    "c": "<p>Alternate Position</p>",
+    "d": "<p>Two circle</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a transverse section of a maize (monocot) leaf, the vascular bundles lie side by side in a single row along the blade, matching its parallel veins. A ring (circle) of bundles is found in a dicot stem, and scattered bundles in a monocot stem.</p>",
+   "image": null,
+   "examyear": "2018",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

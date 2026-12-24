@@ -2,7 +2,7 @@
  "subject": "biology",
  "year": 2007,
  "fetchedAt": "2026-12-02T11:03:46.467494+00:00",
- "count": 34,
+ "count": 57,
  "data": [
   {
    "id": "89850181-0ea3-40db-8835-896ab74a1345",
@@ -547,6 +547,374 @@
    "examyear": "2007",
    "subject": "biology",
    "section": ""
+  },
+  {
+   "id": "jambpro_biology_39116",
+   "question": "<p>One adaptation shown by hydrophytes in freshwater habitats is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Leaves reduced to spines</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Poor development of roots and xylem tissues</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Waxy cuticle on shoot surface&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Well-developed roots and supporting</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Hydrophytes live in or on water, so they do not need strong roots to anchor them or thick xylem to carry water: both are poorly developed. Spines and waxy cuticles are adaptations for dry places, not wet ones.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39117",
+   "question": "<p>A crucible of 5 gm weighed 10gm after filling with fresh soil. </p><p>It is then heated in an oven at 100°C for 1 hour. After <span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cooling in a desiccator, the weight was 8gm. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The percentage of water in the soil is</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">80%</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">60%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">20%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">40%</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Mass of fresh soil = 10 − 5 = 5 g</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass of dry soil = 8 − 5 = 3 g</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass of water lost = 5 − 3 = 2 g</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Percentage of water = (2 ÷ 5) × 100</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 40%</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39120",
+   "question": "<p>In which of the following Nigerian states can mountain vegetation be found?</p><div><br></div>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Taraba</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Enugu</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Bauchi</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Plateau</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Mountain vegetation in Nigeria is found on the Mambilla Plateau located in Taraba State, which has high altitude and cooler temperatures suitable for montane vegetation.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39121",
+   "question": "<p>The type of protective adaptation exhibited by the animal&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">is</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Disruptive colouration</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Flash colouration</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Countershading colouration</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Warning colouration</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The animal (a rat) shows darker coloration on the upper body and lighter coloration underneath.</p><p>This type of shading helps it blend with the environment; light from above hits the dark back, while reflected light brightens the belly, making the animal less visible to predators.</p><p>This protective adaptation is known as countershading.</p>",
+   "image": "images/jambpro_biology_760fa112316ac7b8.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39122",
+   "question": "<p>The structure labelled I is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Photosensitive</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Radiosensitive</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Chemoreceptive</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Tactile</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The structure labelled I is the whiskers (vibrissae) of the rat.</p><p>Whiskers are tactile organs, meaning they help the animal sense touch, vibrations, and nearby objects, especially in dark or underground environments.</p>",
+   "image": "images/jambpro_biology_760fa112316ac7b8.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39128",
+   "question": "<p>The diagram shows that the organisms are</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Hermaphrodite</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Viviparous</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Oviparous</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Ovoviviparous</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The diagram shows frogs releasing eggs into water.</span></p><p>Organisms that lay eggs outside the body for development are called oviparous.</p><p>Frogs are classic examples of oviparous animals.</p>",
+   "image": "images/jambpro_biology_325607dfb5756687.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39129",
+   "question": "<p>&nbsp;The breeding posture illustrated in the diagram is known as</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Mating</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Amplexus</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Courtship display</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Reproductive swimming</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>In frogs, amplexus is the breeding posture where the male clasps the female from behind to fertilize the eggs as she lays them in water.</p>",
+   "image": "images/jambpro_biology_325607dfb5756687.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39131",
+   "question": "<p>The photosynthetic pigments include</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Chlorophyll and carotenoids</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Chloroplasts and cytochromes</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Melanin and haemoglobin</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Carotenoids and hemoglobin</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Photosynthetic pigments are chemicals that absorb light for photosynthesis.</p><p>The main ones are chlorophylls and carotenoids, found in plant chloroplasts.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39132",
+   "question": "<p>Insulin is produced by the endocrine organ labelled</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">IV</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">III</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">II</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Label III is pointing to the pancreas, the organ that produces insulin, a hormone that regulates blood sugar levels.</p>",
+   "image": "images/jambpro_biology_5478f9b2fa03be34.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39133",
+   "question": "<p>The function of the structure labelled I is to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Stimulate the development of secondary sexual characters</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Prepare the body for any emergency</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Maintain proper glucose concentration in the blood</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Regulate the activities of other endocrine glands</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Label I is located in the head region, representing the pituitary gland.</p><p>The pituitary is known as the master gland because it controls and regulates the activities of other endocrine glands, such as the thyroid, adrenal gland, and gonads.</p>",
+   "image": "images/jambpro_biology_5478f9b2fa03be34.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39134",
+   "question": "<p>Monocot stems differ from dicot stems in that monocots have</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">No cambium</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">No pith</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Fewer vascular bundles</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Phloems with parenchyma</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Monocot stems lack a vascular cambium, which means they do not undergo secondary growth (thickening).</p><p>Dicot stems, on the other hand, have a vascular cambium that allows them to grow in thickness.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39136",
+   "question": "<p>Stunted growth and poor root development are a result of a deficiency in</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Sulphur</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Phosphorus</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Calcium</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Iron</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Phosphorus is essential for root development, energy transfer (ATP), and overall growth.</p><p>A deficiency leads to poor root growth and stunted growth in plants.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39139",
+   "question": "<p>Oxygenated blood is pumped to the entire body from the part labelled</p>",
+   "option": {
+    "a": "<p>IV</p>",
+    "b": "<p>III</p>",
+    "c": "<p>II</p>",
+    "d": "<p>I</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Label IV points to the left ventricle, the chamber of the heart that pumps oxygenated blood out through the aorta to the entire body.</p>",
+   "image": "images/jambpro_biology_7b27af5ca8c08a08.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39140",
+   "question": "<p>The part labelled I is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pulmonary artery</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Vena cava</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Aorta</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Bicuspid valve</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Label I points to the large vessel that carries oxygenated blood from the left ventricle to the rest of the body.</p><p>This major artery is the aorta.</p>",
+   "image": "images/jambpro_biology_7b27af5ca8c08a08.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39143",
+   "question": "<p>The experiment demonstrates</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Geotropism</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Thigmotropism</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Phototropism</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Hydrotropism</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The experiment shows germinating seedlings placed in different positions, and their roots and shoots respond to gravity:</p><p>Roots grow downward (positive geotropism)</p><p>Shoots grow upward (negative geotropism)</p><p>This demonstrates geotropism, a plant’s growth response to gravity.</p>",
+   "image": "images/jambpro_biology_8f5ed74e0da1e238.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39144",
+   "question": "<p>The part marked I will contain a high concentration of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Ascorbic acid</span></p>",
+    "b": "<p>Abscisic acid</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Ethylene</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Auxin</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In geotropism experiments, the lower side of a horizontally placed seedling accumulates more auxin.</span></p><p>This causes:</p><p>Root: higher auxin → inhibits growth → bends downward</p><p>Shoot: higher auxin → promotes growth → bends upward</p><p>Thus, the part marked I (lower side of the shoot) contains a high concentration of auxin.</p>",
+   "image": "images/jambpro_biology_8f5ed74e0da1e238.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39146",
+   "question": "<p>The part labelled IV is responsible for</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Osmoregulation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Respiration</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Ingestion</span></p>",
+    "d": "<span style=\"color: rgb(235, 237, 242); letter-spacing: 0.4992px;\">Locomotion</span>"
+   },
+   "answer": "a",
+   "solution": "<p>The diagram shows a Paramecium, and the structure labelled IV is the contractile vacuole.</p><p>Its function is to remove excess water from the cell, helping the organism maintain osmotic balance (osmoregulation).</p>",
+   "image": "images/jambpro_biology_1f5a9a7f288a8bc8.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39147",
+   "question": "<p>The organelle responsible for sexual reproduction is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">II</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">IV</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">III</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In the Paramecium diagram:</p><p>I = cilia (locomotion)</p><p>II = macronucleus (controls metabolism)</p><p>III = micronucleus (controls sexual reproduction)</p><p>IV = contractile vacuole (osmoregulation)</p><p>The micronucleus is the organelle responsible for sexual reproduction (conjugation) in Paramecium.</p>",
+   "image": "images/jambpro_biology_1f5a9a7f288a8bc8.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39151",
+   "question": "<p>The organelle responsible for heredity is</p>",
+   "option": {
+    "a": "<p>III</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">IV</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">II</span></p>",
+    "d": "<p>I</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Label II is pointing to the nucleus, the organelle that contains chromosomes (DNA) and is responsible for heredity.</p>",
+   "image": "images/jambpro_biology_4005f9edb47f1133.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39154",
+   "question": "<p>The process illustrated is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Gametogenesis</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Sporulation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Sexual reproduction in Spirogyra</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Sexual reproduction in Rhizopus</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The diagram shows two hyphae of Rhizopus forming:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1.Progametangia</span></p><p>2.Gametangia (where nuclei fuse)</p><p>3.A zygospore (thick-walled structure)</p><p>This sequence is characteristic of zygosporic reproduction in Rhizopus, a fungus.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So the process illustrated is sexual reproduction in Rhizopus.</span></p>",
+   "image": "images/jambpro_biology_83f6a5553e47c9b8.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39155",
+   "question": "<p>The structure labelled l is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Sporangium</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Hypha</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Zygospore</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Conidiospore</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In sexual reproduction of Rhizopus, two hyphae of opposite strains (+ and -) meet, their gametangia fuse, and a thick-walled, dark, warty zygospore forms. The labelled structure in the last drawing is this zygospore. Conidiospores are not formed in Rhizopus.</p>",
+   "image": "images/jambpro_biology_83f6a5553e47c9b8.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39157",
+   "question": "<p>If the dogs are offspring of a monohybrid cross and the gene G for grey head is dominant cross over its allele g, the individual whose genotype is likely to be gg is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Il</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">IV</span></p>",
+    "d": "lll"
+   },
+   "answer": "a",
+   "solution": "<p>To identify the gg genotype (recessive), look for the dog that does NOT show the dominant trait.</p><ul><li>G (grey head) is dominant</li><li>g (non-grey head) is recessive</li><li>Only gg individuals will have no grey on the head</li></ul><p>From the diagram:</p><ul><li>Dog I → grey head (must have at least one G)</li><li>Dog III → grey head</li><li>Dog IV → grey head</li><li>Dog II → no grey head → shows the recessive phenotype</li></ul>",
+   "image": "images/jambpro_biology_cd543e4ff5163995.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39158",
+   "question": "<p>Which of the following will be true of dog Il, which lost its tail in an accident, if it mates with dog III.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">None of its offspring will be born without a tail</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">¾ of its offspring will be born without tails</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">All its offspring will be born without tails</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">¼ of its offspring will be born without tails</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Losing a tail in an accident is not a genetic change — it is an acquired characteristic.</p><p>Acquired traits cannot be inherited, so the offspring will still develop normal tails.</p><p>Therefore, dog II’s injury will NOT affect its puppies.</p>",
+   "image": "images/jambpro_biology_cd543e4ff5163995.jpg",
+   "examyear": "2007",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
   }
  ]
 }

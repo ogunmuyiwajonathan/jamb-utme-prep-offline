@@ -1,0 +1,792 @@
+{
+ "subject": "chemistry",
+ "year": 2009,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 49,
+ "data": [
+  {
+   "id": "jambpro_chemistry_41645",
+   "question": "<p>Which of the following is a physical change?</p>",
+   "option": {
+    "a": "<p>&nbsp;Freezing ice cream</p>",
+    "b": "<p>Dissolving calcium in water</p>",
+    "c": "<p>Burning kerosene</p>",
+    "d": "<p>&nbsp;Exposing white phosphorus to air</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Freezing ice cream is a physical change because it only changes the state of matter (liquid to solid) without altering its chemical composition.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41654",
+   "question": "<p>The percentage of water of crystallization in ZnSO<sub>4</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.7H</span><sub style=\"letter-spacing: 0.0312rem;\">2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O is?</span></p><p>[Zn = 65, S = 32, O = 16, H = 1]</p>",
+   "option": {
+    "a": "<p>33%</p>",
+    "b": "<p>44%</p>",
+    "c": "<p>&nbsp;55%</p>",
+    "d": "<p>87%</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Step 1: Calculate molar mass</p><p>ZnSO₄ = 65 + 32 + 64 = 161 g/mol</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">7H₂O = 7 × 18 = 126 g/mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total molar mass of ZnSO₄·7H₂O = 161 + 126 = 287 g/mol</span></p><p>Step 2: Calculate % of water</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41664",
+   "question": "<p>0.0075 mole of calcium trioxocarbonate (IV) is added to 0.015 mole of a solution of hydrochloric acid.</p><p> The volume of gas evolved at s.t.p is?</p><p>[Molar volume of a gas at s.t.p = 22.4 dm3]</p>",
+   "option": {
+    "a": "<p>224cm<sup>3</sup></p>",
+    "b": "<p>&nbsp;168cm<sup>3</sup></p>",
+    "c": "<p>112cm<sup>3</sup></p>",
+    "d": "<p>100cm<sup>3</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Step 1: Write the chemical equation</p><p>CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O</p><p>CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1 mole of CaCO₃ reacts with 2 moles of HCl to produce 1 mole of CO₂.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Determine the limiting reagent</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Moles of CaCO₃ = 0.0075 mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Moles of HCl = 0.015 mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HCl required for 0.0075 mol CaCO₃ = 0.0075 × 2 = 0.015 mol</span></p><p>HCl and CaCO₃ are in exact stoichiometric ratio, so all reactants are completely used.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3: Calculate moles of CO₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the equation, 1 mole of CaCO₃ → 1 mole CO₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So, moles of CO₂ = moles of CaCO₃ = 0.0075 mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 4: Calculate volume at s.t.p</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V = n × molar volume = 0.0075 × 22.4 dm³ = 0.168 dm³ = 168 cm³</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41715",
+   "question": "<p>When sodium trioxocarbonate (IV) decahydrate loses its water of crystallization to the atmosphere, the process is?</p>",
+   "option": {
+    "a": "<p>Deliquescence</p>",
+    "b": "<p>Efflorescence</p>",
+    "c": "<p>Hygroscopic</p>",
+    "d": "<p>Effervescence</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Efflorescence is the process by which a hydrated salt loses its water of crystallization to the atmosphere on exposure to air.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41730",
+   "question": "<p>For a given solute, the concentration of its saturated solution in different solvents are?</p>",
+   "option": {
+    "a": "<p>The same at the same temperature</p>",
+    "b": "<p>Different at the same temperature</p>",
+    "c": "<p>The same at different temperature</p>",
+    "d": "<p>Constant</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The solubility of a solute depends on the nature of the solvent, so its saturated concentration varies in different solvents even at the same temperature.</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41751",
+   "question": "<p>What volume of 1.5M solution of KOH would contain 0.045 moles?</p>",
+   "option": {
+    "a": "<p>&nbsp;67.50 cm<sup>3</sup></p>",
+    "b": "<p>30.00 cm<sup>3</sup></p>",
+    "c": "<p>&nbsp;6.75 cm<sup>3</sup></p>",
+    "d": "<p>&nbsp;3.00 cm<sup>3</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>We use the molarity formu<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">la:</span></p><p></p><p>Where:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">M = molarity (1.5 M)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n = moles (0.045 mol)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V = volume in liters</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Rearrange to solve for volume:</span></p><p></p><p>Convert liters to cm³:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.03 × 1000 = 30.00 cm<sup>3</sup></span></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41756",
+   "question": "<p>The salt formed from a reaction between citric acid and sodium hydroxide in solution will be?</p>",
+   "option": {
+    "a": "<p>Acidic</p>",
+    "b": "<p>Basic</p>",
+    "c": "<p>Complex</p>",
+    "d": "<p>Neutral</p>"
+   },
+   "answer": "b",
+   "solution": "<p>sodium hydroxide is a strong base and citric acid is a weak acid.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The salt formed (sodium citrate) contains the conjugate base of the weak acid, which can accept protons from water.</span></p><p>This makes the solution basic.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41762",
+   "question": "<p>The colour changes observed when testing for reducing agents using acidified potassium heptaoxodichromate (VI) solution is?</p>",
+   "option": {
+    "a": "<p>Yellow to purple</p><p><br></p>",
+    "b": "<p>Orange to green</p>",
+    "c": "<p>Green to orange</p>",
+    "d": "<p>Purple to yellow</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Acidified potassium dichromate (Cr₂O₇²⁻) is orange because chromium is in the +6 oxidation state. </p><p>When it oxidizes a reducing agent, it is reduced to Cr³⁺, which is green, causing the color change from orange to green.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41770",
+   "question": "<p>Which of the following metals is purified commercially by electrolysis?</p>",
+   "option": {
+    "a": "<p>&nbsp;Zn</p>",
+    "b": "<p>&nbsp;Fe</p>",
+    "c": "<p>Sn</p>",
+    "d": "<p>&nbsp;Cu</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Impure copper is made the anode in an electrolytic cell, and when current passes, pure copper deposits on the cathode. </p><p>This method removes impurities effectively, making electrolysis the commercial purification process for copper.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41783",
+   "question": "<p>C(s) + H2O(g) → H2(g) + CO2(g)</p><p>ΔG for the reaction above at 1300k is -43KJ. At this temperature, the reaction is?</p>",
+   "option": {
+    "a": "<p>Not feasible</p>",
+    "b": "<p>At equilibrium</p>",
+    "c": "<p>Feasible</p>",
+    "d": "<p>Exothermic</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔG&lt;0 → reaction is spontaneous/feasible</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔG=0 → at equilibrium</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔG&gt;0 → non-feasible</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔG is negative, so the reaction can occur spontaneously at 1300 K.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41793",
+   "question": "<p></p><p>In the diagram above, which of the curves represents the evolution of oxygen with time in the equation 2KClO3(s) → 2KCl(s) + 3O2(g)?</p>",
+   "option": {
+    "a": "<p>X</p>",
+    "b": "<p>Y</p>",
+    "c": "<p>Z</p>",
+    "d": "<p>R</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Oxygen gas is produced over time, so volume of O₂ should increase with time.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Looking at the graph:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Curve Z shows a steady increase in O₂ volume with time.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Curve R also increases but more slowly.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Curves X and Y decrease or don’t fit the production pattern.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since oxygen evolution generally starts slowly then speeds up as the reaction proceeds, Z best represents oxygen evolution.</span></p>",
+   "image": "images/jambpro_chemistry_1f98e2dcf5a9d884.png",
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41800",
+   "question": "<p>A catalyst increase the rate of a chemical reaction by providing a path that?</p>",
+   "option": {
+    "a": "<p>Raise the activation energy</p>",
+    "b": "<p>Increase the temperature</p>",
+    "c": "<p>Lowers the activation energy</p>",
+    "d": "<p>Increase the concentration</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A catalyst provides an alternative reaction pathway that requires less energy for the reaction to proceed. </p><p>This lower activation energy allows more particles to react faster, increasing the reaction rate.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41804",
+   "question": "<p>CuO(s) + H<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) ↔ Cu(s) + H</span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O(g)</span></p><p>What is the effect of increasing the pressure on the equilibrium reaction above?</p>",
+   "option": {
+    "a": "<p>&nbsp;The equilibrium is shifted to the left</p>",
+    "b": "<p>The equilibrium is shifted to the right</p>",
+    "c": "<p>There is no effect</p>",
+    "d": "<p>More H2(g) is produced</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Gases on both sides: 1 mole of H₂ gas on the left and 1 mole of H₂O gas on the right.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total moles of gas on both sides are equal (1 mole each).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">According to Le Chatelier's principle:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the total moles of gas are the same on both sides, changing pressure has no effect on the equilibrium position</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41814",
+   "question": "<p>The oxidation of ammonia in excess air produces?</p>",
+   "option": {
+    "a": "<p>NO</p>",
+    "b": "<p>N<sub>2</sub>O</p>",
+    "c": "<p>&nbsp;NO<sub>2</sub></p>",
+    "d": "<p>&nbsp;N<sub>2</sub>O<sub>4</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Ammonia reacts with excess oxygen at high temperature to form nitric oxide (NO) and water. </p><p>This is the first step in the Ostwald process, where ammonia is oxidized rather than forming higher oxides like NO₂.</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41823",
+   "question": "<p>The gasification of coke is used for the manufacturing of?</p>",
+   "option": {
+    "a": "<p>Producer gas</p>",
+    "b": "<p>Natural gas</p>",
+    "c": "<p>Synthetic gas</p>",
+    "d": "<p>Industrial gas</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The gasification of coke involves reacting coke with steam or limited air to produce a mixture of CO and H₂.</p><p>Which is called water gas or synthesis gas.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This is used in the manufacture of synthetic gas (syngas).</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41825",
+   "question": "<p>Which of the following allotrope of carbon is a constituent of a lead pencil?</p>",
+   "option": {
+    "a": "<p>&nbsp;Graphite</p>",
+    "b": "<p>Diamond</p>",
+    "c": "<p>Lampblack</p>",
+    "d": "<p>&nbsp;Soot</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Graphite is a soft, layered allotrope of carbon whose layers can slide over each other, allowing it to leave a mark on paper. </p><p>This property makes it ideal for use as the “lead” in pencils.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41842",
+   "question": "<p>Copper metal dissolves in concentrated trioxonitrate (V) acid with the resultant evolution of?</p>",
+   "option": {
+    "a": "<p>CO<sub>2</sub></p>",
+    "b": "<p>SO<sub>2</sub></p>",
+    "c": "<p>NO<sub>2</sub></p>",
+    "d": "<p>&nbsp;CO</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Concentrated trioxonitrate (V) acid (HNO₃) is a strong oxidizing agent that oxidizes copper to copper(II) nitrate. </p><p>In the process, the nitrate ion is reduced to nitrogen dioxide (NO₂), which appears as brown fumes.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41843",
+   "question": "<p>The type of iron that is best suited for welding, making nails, chains and iron rods is?</p>",
+   "option": {
+    "a": "<p>Pig iron</p>",
+    "b": "<p>Wrought iron</p>",
+    "c": "<p>Cast iron</p>",
+    "d": "<p>Iron pyrites</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Wrought iron contains very little carbon, making it soft, ductile, and malleable.</p><p>Which makes it suitable for welding and shaping into nails, chains, and rods. </p><p>Pig iron and cast iron contain higher carbon content, making them brittle, while iron pyrites is an iron sulfide mineral, not usable metallic iron.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41844",
+   "question": "<p>In the electrolytic extraction of aluminum, the function of the molten cryolite is to?</p>",
+   "option": {
+    "a": "<p>Precipitate aluminium hdroxide</p>",
+    "b": "<p>Lower the melting point of aluminium oxide</p>",
+    "c": "<p>Act as a raw materials</p>",
+    "d": "<p>Act as a solvent</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In the extraction of aluminium from Aluminium oxide (alumina).</p><p>Molten Cryolite is added to lower its melting point and make electrolysis more economical by reducing the temperature required.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41846",
+   "question": "<p>A cracking process in petroleum refining can be represented by?</p>",
+   "option": {
+    "a": "<p>Heptane to heptene</p>",
+    "b": "<p>&nbsp;Heptane to 3-methylhexane</p>",
+    "c": "<p>Heptane to propene and butane</p>",
+    "d": "<p>&nbsp;Heptane to 2,3,3-trimethybutane</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Cracking is the breakdown of a large hydrocarbon molecule into smaller hydrocarbons, </p><p>Usually forming a mixture of an alkane and an alkene. Converting heptane into propene and butane.</p><p>Shows the splitting of a larger molecule into smaller ones, which represents cracking.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41847",
+   "question": "<p>Which of the following molecules has two other positional isomers?</p>",
+   "option": {
+    "a": "<p>&nbsp;CH<span style=\"font-size: 10.5px;\"><sub>3</sub></span>CH<sub>2</sub>Br</p>",
+    "b": "<p>CH<sub>3</sub>CHBrCH<sub>3</sub></p>",
+    "c": "<p>CBr<sub>2</sub>F<sub>2</sub></p>",
+    "d": "<p>CH<sub>2</sub>CHBrCH<sub>2</sub>Br</p>"
+   },
+   "answer": "d",
+   "solution": "<p>CH₂CHBrCH₂Br (1,3-dibromopropane) has two other positional isomers: 1,1-dibromopropane and 1,2-dibromopropane.</p><p>The other options do not have two additional positional isomers based on their carbon skeletons and substituent positions.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41848",
+   "question": "<p>Which of the following class of compounds can exist as dipolar ions in solution?</p>",
+   "option": {
+    "a": "<p>Alkanoic acid</p>",
+    "b": "<p>&nbsp;Fatty acids</p>",
+    "c": "<p>&nbsp;Dialkanoic acids</p>",
+    "d": "<p>Amino acids</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Amino acids contain both an acidic –COOH group and a basic –NH₂ group, so in solution they can exist as zwitterions.</p><p>Which are dipolar ions with both positive (–NH₃⁺) and negative (–COO⁻) charges. </p><p>Other options like simple alkanoic or dialkanoic acids do not have both acidic and basic groups, so they cannot form dipolar ions.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41849",
+   "question": "<p>Lucas reagent is used to test for?</p>",
+   "option": {
+    "a": "<p>Alkanes</p>",
+    "b": "<p>&nbsp;Alkanoic acids</p>",
+    "c": "<p>Alkanols</p>",
+    "d": "<p>Amines</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Lucas reagent, which is a mixture of concentrated hydrochloric acid (HCl) and zinc chloride (ZnCl₂).</p><p>Is used to distinguish between primary, secondary, and tertiary alcohols based on the rate at which they form alkyl chlorides. </p><p>Alkanes, acids, and amines do not react in this test.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41851",
+   "question": "<p>An organic compound reacted with bromine water to give a colourless solution. The compound is probably an?</p>",
+   "option": {
+    "a": "<p>Alkene</p>",
+    "b": "<p>Alkanal</p>",
+    "c": "<p>Alkyl</p>",
+    "d": "<p>Alkanone</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Alkenes contain a carbon–carbon double bond that reacts with bromine water in an addition reaction.</p><p>Decolorizing the reddish-brown bromine solution. Aldehydes (alkanals).</p><p>Alkanes, and ketones (alkanones) generally do not decolorize bromine water under normal conditions.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41852",
+   "question": "<p>Which of the following hydrocarbons is mainly used as fuel?</p>",
+   "option": {
+    "a": "<p>Methylene</p>",
+    "b": "<p>Ethylene</p>",
+    "c": "<p>&nbsp;Methane</p>",
+    "d": "<p>&nbsp;Ethyne</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Methane is the main component of natural gas and is widely used as a fuel for cooking, heating, and electricity generation.</p><p> Ethylene, ethyne, and methylene are mainly used as chemical feedstocks, not as primary fuels.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41853",
+   "question": "<p>The molecular formula of a common organic laboratory anaesthetic is?</p>",
+   "option": {
+    "a": "<p>CHCl<sub>3</sub></p>",
+    "b": "<p>CHI<sub>3</sub></p>",
+    "c": "<p>&nbsp;CCl<sub>4</sub></p>",
+    "d": "<p>&nbsp;CHF<sub>3</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Chloroform (CHCl₃) is a common laboratory anaesthetic and solvent. </p><p>Other options like CHI₃ (iodoform), CCl₄ (carbon tetrachloride), and CHF₃ (trifluoromethane) are not used as anaesthetics.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41854",
+   "question": "<p>The simplest branched-chain hydrocarbon is?</p>",
+   "option": {
+    "a": "<p>Ethane</p>",
+    "b": "<p>Ethene</p>",
+    "c": "<p>Propane</p>",
+    "d": "<p>Butane</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The simplest branched-chain hydrocarbon is isobutane (methylpropane), which is a branched isomer of butane (C₄H₁₀). </p><p>Ethane, ethene, and propane only exist as straight chains and cannot form branches.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41855",
+   "question": "<p>Organic molecules that have the suffix-ene are unsaturated hydrocarbons that have?</p>",
+   "option": {
+    "a": "<p>A single bond</p>",
+    "b": "<p>A double bond</p>",
+    "c": "<p>A triple bond</p>",
+    "d": "<p>An ionic bond</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Hydrocarbons with the suffix -ene are alkenes, which are unsaturated compounds containing at least.</p><p>One carbon–carbon double bond (C=C). Single bonds are in alkanes, triple bonds are in alkynes.</p><p>And ionic bonds are not characteristic of hydrocarbons.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41856",
+   "question": "<p>If the relative atomic mass of an element is not a whole number, it can be deduced that the element is?</p>",
+   "option": {
+    "a": "<p>Naturally radioactive</p>",
+    "b": "<p>Abundant in nature</p>",
+    "c": "<p>A transition metal&nbsp;</p>",
+    "d": "<p>An isotopic mixture</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A relative atomic mass that is not a whole number indicates the element exists naturally as a mixture of isotopes.</p><p>Each with a different mass, and the relative atomic mass is the weighted average of these isotopes.</p><p> This is not necessarily related to radioactivity, abundance, or being a transition metal.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48197",
+   "question": "<p>The basic assumption in the kinetic theory of gases that the collisions of the gaseous molecules are perfectly elastic implies that the?</p>",
+   "option": {
+    "a": "<p>Forces of attraction and repulsion are in equilibrium</p>",
+    "b": "<p>Gaseous molecules can occupy any available space</p>",
+    "c": "<p>Gaseous molecules will continue their motion indefinitely</p>",
+    "d": "<p>Gases can be compressed</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Perfectly elastic collisions mean no kinetic energy is lost, so gas molecules keep moving indefinitely unless acted on by an external force.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48199",
+   "question": "<p>The mixture of gases used in a photographer's flash tube is?</p>",
+   "option": {
+    "a": "<p>Argon and krypton</p>",
+    "b": "<p>Krypton and xenon</p>",
+    "c": "<p>Helium and argon</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Argon and xenon</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Photographer’s flash tubes use argon and xenon because these noble gases produce an intense bright white light when electrically excited.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48200",
+   "question": "<p>A mixture of sugar and sulphur can be separated by?</p>",
+   "option": {
+    "a": "<p>Dissolution in water, evaporation and filtration</p>",
+    "b": "<p>Filtration, evaporation and dissolution in water</p>",
+    "c": "<p>Dissolution in water, filtration and evaporation</p>",
+    "d": "<p>Evaporation, dissolution in water and filtration</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Sugar dissolves in water while Sulphur does not, so dissolving the mixture, filtering out sulphur.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Then evaporating the water recovers the sugar.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48205",
+   "question": "<p>Water can be obtained as the only product during the?</p>",
+   "option": {
+    "a": "<p>Combustion of hydrocarbons</p>",
+    "b": "<p>Neutraliization of an acid by base</p>",
+    "c": "<p>Combustion of hydrogen</p>",
+    "d": "<p>Electrolysis of brine</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When hydrogen burns in oxygen, the only product formed is water (H₂O).</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48206",
+   "question": "<p>The oxidation state of Cr in K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>is?</p>",
+   "option": {
+    "a": "<p>+7</p>",
+    "b": "<p>+6</p>",
+    "c": "<p>+5</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The formula is K₂Cr₂O₇. Let the oxidation state of Cr be x.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Potassium (K) = +1 each → total +2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxygen (O) = -2 each → total -14 (7 × -2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sum of oxidation states = 0 (neutral compound)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Equation:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2 (+1) + 2x + 7(−2) = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2 + 2x − 14 = 0&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2x − 12 =0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2x = 12</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥 = +6</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48207",
+   "question": "<p>Cathode rays causes an object placed behind a perforated anode to cast a shadow on the screen.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This observation shows that the rays?</span></p>",
+   "option": {
+    "a": "<p>Are positively charged</p>",
+    "b": "<p>Are negatively charged</p>",
+    "c": "<p>Have mass</p>",
+    "d": "<p>Travel in straight lines</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The shadow appears because the cathode rays cannot pass through the object and are blocked by it.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This shows that cathode rays travel in straight lines.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48209",
+   "question": "<p>The type of bonding in Cu(NH<sub>3</sub>)<sub>4</sub><sup>2</sup>+ is?</p>",
+   "option": {
+    "a": "<p>Coordinate covalent</p>",
+    "b": "<p>Electrovalent</p>",
+    "c": "<p>Metallic</p>",
+    "d": "<p>Covalent</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In Cu(NH₃)₄²⁺, each NH₃ molecule donates a lone pair of electrons to the Cu²⁺ ion, forming coordinate (dative) covalent bonds.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48210",
+   "question": "<p>A compound commonly used for sterilization and preservation of specimens and food is?</p>",
+   "option": {
+    "a": "<p>Ethanol</p>",
+    "b": "<p>Benzene</p>",
+    "c": "<p>Ether</p>",
+    "d": "<p>Ammonia</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Ethanol is widely used as a disinfectant and preservative because it kills bacteria and other microorganisms.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Making it effective for sterilizing instruments, specimens, and even preserving some food. Benzene, ether.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">And ammonia are not commonly used for sterilization or preservation in this way.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48212",
+   "question": "<p>What current will deposit 3.25g of zinc in 2hrs?</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[Zn = 65, F = 96500 mol-]</span></p>",
+   "option": {
+    "a": "<p>3.25A</p>",
+    "b": "<p>2.20A</p>",
+    "c": "<p>1.34A</p>",
+    "d": "<p>0.67A</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Moles of Zn:</p><p></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total charge needed:&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q = ne⋅F = (nZn⋅2) ⋅ 96500 = 0.1⋅96500 = 9650C</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Current :&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48213",
+   "question": "<p>The major source of oxides of nitrogen is from the burning of</p>",
+   "option": {
+    "a": "<p>Coal</p>",
+    "b": "<p>Wood</p>",
+    "c": "<p>Fuel</p>",
+    "d": "<p>Chloroflucarbons</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Burning fuels (especially petrol and diesel) at high temperatures causes nitrogen and oxygen in the air to react, forming oxides of nitrogen.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48214",
+   "question": "<p>One of the products of the thermal decomposition of sodium trioxonitrate (V) is?</p>",
+   "option": {
+    "a": "<p>Sodium</p>",
+    "b": "<p>Nitrogen</p>",
+    "c": "<p>Sodium dioxonitrate (III)</p>",
+    "d": "<p>Sodium oxide</p>"
+   },
+   "answer": "c",
+   "solution": "<p>On heating, sodium trioxonitrate (V) (NaNO₃) undergoes thermal decomposition and loses oxygen.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This converts it to sodium dioxonitrate (III) (NaNO₂) while oxygen gas is released.</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48215",
+   "question": "<p>Two equal bulbs, one containing ammonia and the other nitrogen are opened mouth - to - mouth to each other at room temperature.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The entropy in the mixture of gases is likely to?</span></p>",
+   "option": {
+    "a": "<p>Remain unchange</p>",
+    "b": "<p>Increase</p>",
+    "c": "<p>Decrease</p>",
+    "d": "<p>Change</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When two different gases (ammonia and nitrogen) mix:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mixing different gases increases disorder because the molecules spread out randomly.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Entropy (𝑆) is a measure of disorder, so it increases.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48216",
+   "question": "<p>The gas that is most useful in protecting humans against solar radiation is?</p>",
+   "option": {
+    "a": "<p>Chlorine</p>",
+    "b": "<p>Ozone</p>",
+    "c": "<p>Carbon (iv) oxide</p>",
+    "d": "<p>Hydrogen sulphide</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Ozone in the stratosphere absorbs most of the Sun’s harmful ultraviolet (UV) radiation, preventing it from reaching Earth.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This protective effect shields humans and other living organisms from UV damage.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48217",
+   "question": "<p>The equilibrium of an endothermic reaction which proceeds with an increase in volume can be shifted in the reverse direction by?</p>",
+   "option": {
+    "a": "<p>Increasing the temperature and decreasing the pressure</p>",
+    "b": "<p>Increasing the pressure and increasing the temperature</p>",
+    "c": "<p>Decreasing the temperature and increasing the pressure</p>",
+    "d": "<p>Decreasing the pressure and decreasing the temperature</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Decreasing the temperature favors the exothermic reverse reaction, and increasing the pressure favors the side with smaller volume.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Together, these changes shift the equilibrium toward the reactants.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48231",
+   "question": "<p>Which quantum number divides shells into orbitals?</p>",
+   "option": {
+    "a": "<p>Principal</p>",
+    "b": "<p>Azimuthal</p>",
+    "c": "<p>Magnetic</p>",
+    "d": "<p>&nbsp;Spin</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The azimuthal (angular momentum) quantum number l determines the shape of orbitals and divides a shell</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(given by the principal quantum number n) into subshells (s, p, d, f). Each subshell contains specific orbitals where electrons can be found.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48233",
+   "question": "<p>If an atom is represented as <sup>23</sup><sub>&nbsp;11</sub>X, which of the following deduction is correct?</p>",
+   "option": {
+    "a": "<p>&nbsp;It contains 12 protons</p>",
+    "b": "<p>It forms a covalent chloride</p>",
+    "c": "<p>Its atomic number is 23</p>",
+    "d": "<p>It contains 12 neutrons</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Let's carefully analyze the notation ²³¹¹X:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The lower number (11) is the atomic number (Z) → number of protons = 11.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The upper number (23) is the mass number (A) → protons + neutrons = 23.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Number of protons = 11&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Atomic number = 11 (not 23)&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Alkali metals have atomic number 1, 3, 11, 19, etc. → 11 is sodium (Na)&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Forms covalent chloride? Sodium typically forms ionic compounds, not covalent&nbsp;</span></p><p>That leaves the number of neutrons: 23 − 11 = 12. So the correct deduction is that it contains 12 neutrons.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48237",
+   "question": "<p>The acid used in electrolysis of water is dilute?</p>",
+   "option": {
+    "a": "<p>HNO<sub>3</sub></p>",
+    "b": "<p>CH<sub>3</sub>COOH</p>",
+    "c": "<p>H<sub>2</sub>SO<sub>4</sub></p>",
+    "d": "<p>HCI</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Dilute sulfuric acid is used because it increases water’s conductivity without producing interfering gases during electrolysis.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48240",
+   "question": "<p>Which of the following metals will show the highest metallic character?</p>",
+   "option": {
+    "a": "<p>Zinc</p>",
+    "b": "<p>Copper</p>",
+    "c": "<p>Barium</p>",
+    "d": "<p>Calcium</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Metallic character increases down a group because atomic size increases and ionization energy decreases</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Making it easier to lose electrons. Barium is below Calcium in Group 2,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So it loses electrons more easily and shows the highest metallic character among the options</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48242",
+   "question": "<p>Hydrogen sulphide gas can act as?</p>",
+   "option": {
+    "a": "<p>An oxidizing agent</p>",
+    "b": "<p>A dehydrating agent</p>",
+    "c": "<p>A bleaching agent&nbsp;&nbsp;</p>",
+    "d": "<p>A&nbsp; precipitating agent</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Hydrogen sulfide reacts with metal ions to form insoluble metal sulfides, causing them to precipitate from solution.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This property makes H₂S act as a precipitating agent.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48260",
+   "question": "<p>If 10.5g of lead (II) trioxonitrate (V) is dissolved in 20cm<sup>3</sup> of distilled water at 18<sup>0</sup>C, the solubility of the solute in mol dm<sup>-3</sup> is</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[Pb = 207, N = 14, O = 16]</span></p>",
+   "option": {
+    "a": "<p>1.60</p>",
+    "b": "<p>5.25</p>",
+    "c": "<p>16.00</p>",
+    "d": "<p>525.00</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Molar mass of Pb(NO₃)₂:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Pb = 207</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N = 14 × 2 = 28</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O = 16 × 6 = 96</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total = 207 + 28 + 96 = 331 g/mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Moles in 10.5 g:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Volume = 20 cm³ = 0.020 dm³</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Solubility:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  }
+ ]
+}

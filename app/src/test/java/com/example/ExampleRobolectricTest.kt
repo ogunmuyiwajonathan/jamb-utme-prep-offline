@@ -1,6 +1,7 @@
 package com.example
 
 import android.content.Context
+import android.content.Intent
 import android.os.Looper
 import androidx.room.Room
 import androidx.sqlite.db.SupportSQLiteDatabase
@@ -9,6 +10,7 @@ import androidx.sqlite.db.framework.FrameworkSQLiteOpenHelperFactory
 import androidx.test.core.app.ApplicationProvider
 import com.example.data.ai.SampleAiTutorRepository
 import com.example.data.ai.UnifiedAiTutorRepository
+import com.example.data.local.BookmarkedQuestionEntity
 import com.example.data.local.BundledAlocImporter
 import com.example.data.local.MistakeEntryEntity
 import com.example.data.local.NaijaPrepDatabase
@@ -17,23 +19,24 @@ import com.example.data.local.StarterQuestionSeeder
 import com.example.data.local.UserPreferencesRepository
 import com.example.data.model.AiProvider
 import com.example.data.model.AiProviderConfig
-import com.example.data.model.AlocSyncCheckpoint
 import com.example.data.model.ExamMode
 import com.example.data.model.QuestionSource
-import com.example.data.model.SubjectSyncStatus
 import com.example.data.model.ThemeMode
 import com.example.data.remote.AlocApiClient
-import com.example.data.remote.AlocFetchException
 import com.example.data.remote.AlocSyllabusPolicy
-import com.example.data.remote.AlocYearBatch
 import com.example.data.remote.MultiProviderAiService
-import com.example.data.repository.AlocSyncProgressSnapshot
+import com.example.data.reminder.StudyReminderNotifier
+import com.example.data.reminder.encodeArmedMinutes
+import com.example.data.reminder.parseArmedMinutes
+import com.example.data.update.AppUpdateRepository
+import com.example.data.update.UpdateState
+import com.example.data.update.extractSha256FromText
+import com.example.data.update.hasPendingUpdateAction
+import com.example.data.update.resolveDownloadTarget
+import com.example.data.update.shouldReopenUpdateOverlayOnForcedCheck
 import com.example.data.repository.StudyRepository
-import com.example.ui.components.calculateAlocSyncProgressPercent
 import com.example.ui.viewmodel.PerformanceDashboardViewModel
 import com.example.ui.components.formatQuestionHtml
-import com.example.ui.components.resolveSubjectSyncStates
-import com.example.ui.viewmodel.AlocDownloadState
 import com.example.ui.viewmodel.ExamScreenState
 import com.example.ui.viewmodel.ExamViewModel
 import com.example.ui.viewmodel.MainViewModel
@@ -47,6 +50,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -153,7 +157,6 @@ class ExampleRobolectricTest {
                 aiCacheDao = db.aiCacheDao(),
                 topicLessonDao = db.topicLessonDao(),
                 prefsRepo = prefs,
-                alocApiClient = AlocApiClient(),
                 aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
             )
             repo.ensureStarterQuestionsSeeded()
@@ -258,12 +261,19 @@ class ExampleRobolectricTest {
     }
 
     @Test
-    fun `rolling 10 year aloc window shifts dynamically and filters outdated english novels`() {
+    fun `rolling aloc window shifts dynamically and filters outdated english novels`() {
         assertEquals(2015, AlocSyllabusPolicy.minAllowedYear(2024))
         assertEquals(2015, AlocSyllabusPolicy.minAllowedYear(2026))
 
         val years2024 = AlocSyllabusPolicy.rollingYearsDescending(2024)
         assertEquals((2024 downTo 2015).toList(), years2024)
+
+        // Reference years past the pinned max never fetch future years; with
+        // the ceiling raised to 2025 the window is pinned to 2015..2025 and the
+        // 2015 floor is kept so the oldest bundled cells are never dropped.
+        assertEquals((2025 downTo 2015).toList(), AlocSyllabusPolicy.rollingYearsDescending(2026))
+        assertEquals((2025 downTo 2015).toList(), AlocSyllabusPolicy.rollingYearsDescending(2030))
+        assertEquals(2025, AlocSyllabusPolicy.windowMaxYear(2026))
 
         val sampleJson = """
             {
@@ -337,7 +347,6 @@ class ExampleRobolectricTest {
                 aiCacheDao = db.aiCacheDao(),
                 topicLessonDao = db.topicLessonDao(),
                 prefsRepo = prefs,
-                alocApiClient = AlocApiClient(),
                 aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
             )
             repo.ensureStarterQuestionsSeeded()
@@ -435,7 +444,6 @@ class ExampleRobolectricTest {
                 aiCacheDao = db.aiCacheDao(),
                 topicLessonDao = db.topicLessonDao(),
                 prefsRepo = prefs,
-                alocApiClient = AlocApiClient(),
                 aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
             )
             val legacyBiology = QuestionEntity(
@@ -483,7 +491,6 @@ class ExampleRobolectricTest {
                 aiCacheDao = db.aiCacheDao(),
                 topicLessonDao = db.topicLessonDao(),
                 prefsRepo = prefs,
-                alocApiClient = AlocApiClient(),
                 aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
             )
             fun alocQuestion(id: String, subject: String, year: Int, text: String) = QuestionEntity(
@@ -521,6 +528,250 @@ class ExampleRobolectricTest {
     }
 
     @Test
+    fun `english 2013 potters wheel novel questions stay at parse and cleanup while other years filter`() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)
+            .allowMainThreadQueries()
+            .build()
+
+        try {
+            val prefs = UserPreferencesRepository(context)
+            val repo = StudyRepository(
+                questionDao = db.questionDao(),
+                mistakeDao = db.mistakeDao(),
+                activeExamDao = db.activeExamDao(),
+                examHistoryDao = db.examHistoryDao(),
+                bookmarkDao = db.bookmarkDao(),
+                aiCacheDao = db.aiCacheDao(),
+                topicLessonDao = db.topicLessonDao(),
+                prefsRepo = prefs,
+                aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
+            )
+
+            // Parse-time: only 2013 is exempt; 2014 keeps the retired-novel filter.
+            val sampleJson = """
+                {
+                  "data": [
+                    {
+                      "id": 201,
+                      "question": "In The Potter's Wheel, why did the village elder oppose the new teacher?",
+                      "option": {"a": "A", "b": "B", "c": "C", "d": "D"},
+                      "answer": "a",
+                      "section": "Questions 21 - 30 are based on Chukwuemeka Ike's The Potter's Wheel",
+                      "examyear": "2013"
+                    },
+                    {
+                      "id": 202,
+                      "question": "In The Potter's Wheel, what did the protagonist study?",
+                      "option": {"a": "A", "b": "B", "c": "C", "d": "D"},
+                      "answer": "b",
+                      "section": "Questions 21 - 30 are based on Chukwuemeka Ike's The Potter's Wheel",
+                      "examyear": "2014"
+                    }
+                  ]
+                }
+            """.trimIndent()
+            val client = AlocApiClient()
+            val batch = client.parseAlocResponse(
+                rawJson = sampleJson,
+                subjectSlug = "english",
+                requestedYear = 2013,
+                minYear = AlocSyllabusPolicy.BUNDLED_MIN_YEAR
+            )
+            assertEquals(listOf("aloc_english_201"), batch.questions.map { it.id })
+            assertEquals(1, batch.filteredOutCount)
+            assertTrue(
+                !AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
+                    subjectSlug = "english",
+                    questionHtml = "In The Potter's Wheel",
+                    section = "Chukwuemeka Ike's The Potter's Wheel",
+                    examYear = 2013
+                )
+            )
+            assertTrue(
+                AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
+                    subjectSlug = "english",
+                    questionHtml = "In The Potter's Wheel",
+                    section = "Chukwuemeka Ike's The Potter's Wheel",
+                    examYear = 2014
+                )
+            )
+
+            fun novelQuestion(id: String, year: Int) = QuestionEntity(
+                id = id,
+                subject = "english",
+                year = year.toString(),
+                source = QuestionSource.ALOC.name,
+                topic = "Past Question ($year)",
+                section = "Questions 21 - 30 are based on Chukwuemeka Ike's The Potter's Wheel",
+                questionHtml = "In The Potter's Wheel, what happened in Chapter 2?",
+                optionA = "A",
+                optionB = "B",
+                optionC = "C",
+                optionD = "D",
+                correctOption = "a",
+                imageUrl = null,
+                baseExplanation = "",
+                createdAt = 400L
+            )
+            val kept2013 = novelQuestion("aloc_english_potter_2013", 2013)
+            val filtered2014 = novelQuestion("aloc_english_potter_2014", 2014)
+            db.questionDao().upsertAll(listOf(kept2013, filtered2014))
+
+            val removed = repo.cleanupOutdatedAlocQuestions(referenceYear = 2027)
+            assertEquals(1, removed)
+            assertNotNull(db.questionDao().getQuestionById(kept2013.id))
+            assertNull(db.questionDao().getQuestionById(filtered2014.id))
+        } finally {
+            db.close()
+        }
+    }
+
+    @Test
+    fun `blank option legacy aloc rows are quarantined from counts listing and search while raw row stays`() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)
+            .allowMainThreadQueries()
+            .build()
+
+        try {
+            val prefs = UserPreferencesRepository(context)
+            val repo = StudyRepository(
+                questionDao = db.questionDao(),
+                mistakeDao = db.mistakeDao(),
+                activeExamDao = db.activeExamDao(),
+                examHistoryDao = db.examHistoryDao(),
+                bookmarkDao = db.bookmarkDao(),
+                aiCacheDao = db.aiCacheDao(),
+                topicLessonDao = db.topicLessonDao(),
+                prefsRepo = prefs,
+                aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
+            )
+            val valid = QuestionEntity(
+                id = "aloc_biology_valid_2013",
+                subject = "biology",
+                year = "2013",
+                source = QuestionSource.ALOC.name,
+                topic = "Past Question (2013)",
+                section = "",
+                questionHtml = "Which organelle is the site of photosynthesis?",
+                optionA = "Chloroplast",
+                optionB = "Ribosome",
+                optionC = "Mitochondrion",
+                optionD = "Nucleus",
+                correctOption = "a",
+                imageUrl = null,
+                baseExplanation = "",
+                createdAt = 500L
+            )
+            val blankOption = QuestionEntity(
+                id = "aloc_biology_blank_option_2013",
+                subject = "biology",
+                year = "2013",
+                source = QuestionSource.ALOC.name,
+                topic = "Past Question (2013)",
+                section = "",
+                questionHtml = "Malformed mitosis keyword question with missing option D",
+                optionA = "Prophase",
+                optionB = "Metaphase",
+                optionC = "Anaphase",
+                optionD = "   ",
+                correctOption = "a",
+                imageUrl = null,
+                baseExplanation = "",
+                createdAt = 501L
+            )
+            val tabOption = QuestionEntity(
+                id = "aloc_biology_tab_option_2013",
+                subject = "biology",
+                year = "2013",
+                source = QuestionSource.ALOC.name,
+                topic = "Past Question (2013)",
+                section = "",
+                questionHtml = "Malformed tab and newline whitespace option question",
+                optionA = "Prophase",
+                optionB = "Metaphase",
+                optionC = "Anaphase",
+                optionD = "\t\n",
+                correctOption = "a",
+                imageUrl = null,
+                baseExplanation = "",
+                createdAt = 502L
+            )
+            db.questionDao().upsertAll(listOf(valid, blankOption, tabOption))
+
+            // Listing/year/ids all hide the malformed rows (spaces and ASCII tab/newline).
+            assertEquals(listOf(valid.id), db.questionDao().getQuestionsForSubject("biology").map { it.id })
+            assertEquals(listOf(valid.id), db.questionDao().getQuestionsForSubjectYear("biology", "2013").map { it.id })
+            assertEquals(listOf(valid.id), db.questionDao().getQuestionsByIds(listOf(valid.id, blankOption.id, tabOption.id)).map { it.id })
+            assertNull(db.questionDao().getQuestionById(blankOption.id))
+            assertNull(db.questionDao().getQuestionById(tabOption.id))
+
+            // Counts exclude it (subject totals and offline year totals).
+            assertEquals(1, db.questionDao().countTotal())
+            val subjectCounts = db.questionDao().observeSubjectCounts().first().associateBy { it.subject }
+            assertEquals(1, subjectCounts["biology"]?.totalCount)
+            assertEquals(1, subjectCounts["biology"]?.alocCount)
+            val yearCounts = db.questionDao().observeAlocYearCounts().first()
+            assertEquals(1, yearCounts.single().questionCount)
+
+            // Search cannot surface it, valid rows remain searchable.
+            assertTrue(db.questionDao().searchQuestions("%malformed mitosis keyword%", "", 20).isEmpty())
+            assertEquals(
+                listOf(valid.id),
+                db.questionDao().searchQuestions("%photosynthesis%", "", 20).map { it.id }
+            )
+
+            // Bookmarks exclude quarantined rows from lists, ids and counts.
+            listOf(valid, blankOption, tabOption).forEach { q ->
+                db.bookmarkDao().upsert(
+                    BookmarkedQuestionEntity(
+                        questionId = q.id,
+                        subject = "biology",
+                        topic = "Past Question (2013)"
+                    )
+                )
+            }
+            assertEquals(listOf(valid.id), db.bookmarkDao().getBookmarkedIds())
+            assertEquals(1, db.bookmarkDao().observeBookmarkCount().first())
+            assertEquals(listOf(valid.id), db.bookmarkDao().observeBookmarks().first().map { it.questionId })
+            assertEquals(listOf(valid.id), db.bookmarkDao().getBookmarksForSubject("biology").map { it.questionId })
+
+            // Unmastered mistake aggregates for the AI coach exclude quarantined rows.
+            listOf(valid, blankOption, tabOption).forEach { q ->
+                db.mistakeDao().upsertMistake(
+                    MistakeEntryEntity(
+                        questionId = q.id,
+                        subject = "biology",
+                        lastPickedOption = "b",
+                        wrongCount = 1,
+                        lastMissedAt = 600L,
+                        mastered = false,
+                        topic = if (q.id == valid.id) "Cell Biology" else "Malformed Quarantine"
+                    )
+                )
+            }
+            val topicCounts = db.mistakeDao().getUnmasteredTopicCounts(8)
+            assertEquals(1, topicCounts.size)
+            assertEquals("Cell Biology", topicCounts.single().topic)
+            assertEquals(1, topicCounts.single().questionCount)
+            val mistakeSubjectCounts = db.mistakeDao().getUnmasteredSubjectCounts()
+            assertEquals(1, mistakeSubjectCounts.size)
+            assertEquals("biology", mistakeSubjectCounts.single().subject)
+            assertEquals(1, mistakeSubjectCounts.single().questionCount)
+
+            // Raw rows are preserved in the DB and untouched by cleanup.
+            assertTrue(db.questionDao().getAllAlocQuestions().any { it.id == blankOption.id })
+            assertTrue(db.questionDao().getAllAlocQuestions().any { it.id == tabOption.id })
+            assertEquals(0, repo.cleanupOutdatedAlocQuestions(referenceYear = 2027))
+            assertTrue(db.questionDao().getAllAlocQuestions().any { it.id == blankOption.id })
+            assertTrue(db.questionDao().getAllAlocQuestions().any { it.id == tabOption.id })
+        } finally {
+            db.close()
+        }
+    }
+
+    @Test
     fun `bundled importer includes legacy biology cells from assets`() = runBlocking {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)
@@ -543,184 +794,6 @@ class ExampleRobolectricTest {
         } finally {
             db.close()
         }
-    }
-
-    @Test
-    fun `aloc offline downloader pauses on key limit and resumes with new key without restarting`() = runBlocking {
-        val context = ApplicationProvider.getApplicationContext<Context>()
-        val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)
-            .allowMainThreadQueries()
-            .build()
-
-        try {
-            val prefs = UserPreferencesRepository(context)
-            prefs.clearAlocSyncCheckpoint()
-
-            val callLog = mutableListOf<Triple<String, String, Int?>>()
-            val fakeAlocClient = object : AlocApiClient() {
-                override suspend fun fetchQuestionsForYear(
-                    accessToken: String,
-                    subjectSlug: String,
-                    year: Int?,
-                    minYear: Int,
-                    targetCount: Int
-                ): Result<AlocYearBatch> {
-                    callLog.add(Triple(accessToken, subjectSlug, year))
-                    if (accessToken == "key_1" && subjectSlug == "physics" && year == 2024) {
-                        return Result.failure(
-                            AlocFetchException(
-                                isLimitOrAuthError = true,
-                                message = "ALOC key limit reached (HTTP 429)"
-                            )
-                        )
-                    }
-                    val q = QuestionEntity(
-                        id = "aloc_${subjectSlug}_${year}",
-                        subject = subjectSlug,
-                        year = year.toString(),
-                        source = QuestionSource.ALOC.name,
-                        topic = "Past Question ($year)",
-                        section = "",
-                        questionHtml = "Sample $subjectSlug question for $year",
-                        optionA = "A",
-                        optionB = "B",
-                        optionC = "C",
-                        optionD = "D",
-                        correctOption = "a",
-                        imageUrl = null,
-                        baseExplanation = "",
-                        createdAt = System.currentTimeMillis()
-                    )
-                    return Result.success(AlocYearBatch(questions = listOf(q), filteredOutCount = 0))
-                }
-            }
-
-            val repo = StudyRepository(
-                questionDao = db.questionDao(),
-                mistakeDao = db.mistakeDao(),
-                activeExamDao = db.activeExamDao(),
-                examHistoryDao = db.examHistoryDao(),
-                bookmarkDao = db.bookmarkDao(),
-                aiCacheDao = db.aiCacheDao(),
-                topicLessonDao = db.topicLessonDao(),
-                prefsRepo = prefs,
-                alocApiClient = fakeAlocClient,
-                aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
-            )
-            val subjects = listOf("english", "physics")
-
-            // Tap 1 with key_1: completes all 6 years of english (2026..2021), then hits 429 on physics 2024
-            val firstReport = repo.downloadAlocOfflinePack(
-                token = "key_1",
-                subjects = subjects,
-                callsPerSubject = 6,
-                referenceYear = 2026,
-                onProgress = { _ -> }
-            ).getOrThrow()
-
-            assertNotNull(firstReport.pausedCheckpoint)
-            assertEquals(1, firstReport.pausedCheckpoint?.subjectIndex)
-            assertEquals(2, firstReport.pausedCheckpoint?.yearIndex) // 2026(0), 2025(1), 2024(2)
-            assertEquals(8, firstReport.totalFetched) // 6 english + 2 physics (2026, 2025)
-            assertEquals(8, firstReport.successfullyFetchedUnits)
-            assertEquals(22, firstReport.totalExpectedUnits) // 2 subjects * 11 years
-            assertEquals("Physics (2024)", firstReport.pausedCheckpoint?.resumedFromLabel)
-            assertFalse(firstReport.isKeySwapResumed)
-            assertEquals(SubjectSyncStatus.SYNCED, firstReport.subjectStates["english"]?.status)
-            assertEquals(6, firstReport.subjectStates["english"]?.completedBatches)
-            assertEquals(SubjectSyncStatus.PAUSED, firstReport.subjectStates["physics"]?.status)
-            assertEquals("2024", firstReport.subjectStates["physics"]?.currentYearLabel)
-
-            // Swap ALOC key in settings without resetting checkpoint
-            repo.saveAlocToken("key_2")
-            assertTrue(prefs.alocSyncCheckpoint.first().keySwapped)
-            callLog.clear()
-
-            // Tap 2 with key_2: must resume directly at physics 2024..2021 (4 calls) without repeating english or physics 2026/2025
-            val snapshots = mutableListOf<AlocSyncProgressSnapshot>()
-            val resumeReport = repo.downloadAlocOfflinePack(
-                token = "key_2",
-                subjects = subjects,
-                callsPerSubject = 6,
-                referenceYear = 2026,
-                onProgress = { snapshots.add(it) }
-            ).getOrThrow()
-
-            assertNull(resumeReport.pausedCheckpoint)
-            assertFalse(resumeReport.completedFullWindowCycle)
-            assertTrue(resumeReport.isKeySwapResumed)
-            assertEquals("Physics (2024)", resumeReport.resumedFromLabel)
-            assertEquals(12, resumeReport.successfullyFetchedUnits)
-            assertEquals(22, resumeReport.totalExpectedUnits)
-            assertEquals(SubjectSyncStatus.DOWNLOADING, snapshots.first().subjectStates["physics"]?.status)
-            assertEquals(SubjectSyncStatus.SYNCED, resumeReport.subjectStates["physics"]?.status)
-            assertEquals(6, resumeReport.subjectStates["physics"]?.completedBatches)
-            assertTrue(snapshots.first().isKeySwapResumed)
-            assertEquals("Physics (2024)", snapshots.first().resumedFromLabel)
-            assertEquals(8, snapshots.first().successfullyFetched)
-            assertEquals(12, snapshots.last().successfullyFetched)
-            assertEquals(4, snapshots.last().savedQuestionsInSession)
-            assertEquals(4, callLog.size)
-            assertEquals(listOf(2024, 2023, 2022, 2021), callLog.map { it.third })
-            assertTrue(callLog.all { it.first == "key_2" && it.second == "physics" })
-
-            // Tap 3 rotates to remaining 5 years in window (2020..2016) across both subjects
-            callLog.clear()
-            val rotateReport = repo.downloadAlocOfflinePack(
-                token = "key_2",
-                subjects = subjects,
-                callsPerSubject = 6,
-                referenceYear = 2026,
-                onProgress = { _ -> }
-            ).getOrThrow()
-
-            assertTrue(rotateReport.completedFullWindowCycle)
-            assertEquals(22, rotateReport.successfullyFetchedUnits)
-            assertEquals(22, rotateReport.totalExpectedUnits)
-            assertEquals(10, callLog.size) // 5 remaining years * 2 subjects
-            assertEquals(listOf(2020, 2019, 2018, 2017, 2016), callLog.filter { it.second == "english" }.map { it.third })
-            assertEquals(listOf(2020, 2019, 2018, 2017, 2016), callLog.filter { it.second == "physics" }.map { it.third })
-        } finally {
-            db.close()
-        }
-    }
-
-    @Test
-    fun `four subject sync grid resolves idle paused queued and synced states per subject`() {
-        val subjects = listOf("english", "physics", "chemistry", "mathematics")
-        val pausedCheckpoint = AlocSyncCheckpoint(
-            windowMinYear = 2015,
-            roundStartYearIndex = 0,
-            subjectIndex = 1,
-            yearIndex = 2,
-            isPausedMidCycle = true,
-            pausedReason = "HTTP 429"
-        )
-        val pausedGrid = resolveSubjectSyncStates(
-            selectedSubjects = subjects,
-            checkpoint = pausedCheckpoint,
-            subjectCounts = emptyMap(),
-            downloadState = AlocDownloadState.Idle,
-            referenceYear = 2026
-        )
-
-        assertEquals(4, pausedGrid.size)
-        assertEquals(SubjectSyncStatus.SYNCED, pausedGrid[0].status)
-        assertEquals(6, pausedGrid[0].completedBatches)
-        assertEquals(SubjectSyncStatus.PAUSED, pausedGrid[1].status)
-        assertEquals("2024", pausedGrid[1].currentYearLabel)
-        assertEquals(SubjectSyncStatus.QUEUED, pausedGrid[2].status)
-        assertEquals(SubjectSyncStatus.QUEUED, pausedGrid[3].status)
-    }
-
-    @Test
-    fun `aloc sync progress percentage calculates strictly as successfullyFetched over totalExpected times 100`() {
-        assertEquals(0f, calculateAlocSyncProgressPercent(0, 0), 0.01f)
-        assertEquals(0f, calculateAlocSyncProgressPercent(0, 44), 0.01f)
-        assertEquals(25f, calculateAlocSyncProgressPercent(11, 44), 0.01f)
-        assertEquals(50f, calculateAlocSyncProgressPercent(22, 44), 0.01f)
-        assertEquals(100f, calculateAlocSyncProgressPercent(44, 44), 0.01f)
-        assertEquals(100f, calculateAlocSyncProgressPercent(60, 44), 0.01f)
     }
 
     @Test
@@ -832,7 +905,6 @@ class ExampleRobolectricTest {
                 aiCacheDao = db.aiCacheDao(),
                 topicLessonDao = db.topicLessonDao(),
                 prefsRepo = prefs,
-                alocApiClient = AlocApiClient(),
                 aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
             )
 
@@ -909,7 +981,6 @@ class ExampleRobolectricTest {
                 aiCacheDao = db.aiCacheDao(),
                 topicLessonDao = db.topicLessonDao(),
                 prefsRepo = prefs,
-                alocApiClient = AlocApiClient(),
                 aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
             )
             val vm = MainViewModel(repo)
@@ -948,5 +1019,186 @@ class ExampleRobolectricTest {
         } finally {
             db.close()
         }
+    }
+
+    @Test
+    fun `retry after failed download resolves sha256 and version from remembered target`() {
+        val remembered = UpdateState.Available(
+            version = "1.2.0",
+            notes = "notes",
+            apkUrl = "https://example.com/app-update-v1.2.0.apk",
+            sizeBytes = 1234L,
+            sha256 = "a".repeat(64)
+        )
+
+        // Dialog is in Error after a failed download: no Available state, only the remembered target.
+        val (sha, version) = resolveDownloadTarget(
+            requestedUrl = remembered.apkUrl,
+            requestedSha = null,
+            requestedVersion = null,
+            available = null,
+            remembered = remembered
+        )
+        assertEquals(remembered.sha256, sha)
+        assertEquals(remembered.version, version)
+
+        // A remembered target for a different URL never leaks its checksum/version.
+        val (otherSha, otherVersion) = resolveDownloadTarget(
+            requestedUrl = "https://example.com/other.apk",
+            requestedSha = null,
+            requestedVersion = null,
+            available = null,
+            remembered = remembered
+        )
+        assertNull(otherSha)
+        assertNull(otherVersion)
+
+        // A live Available state wins over the remembered target.
+        val available = remembered.copy(version = "1.3.0", sha256 = "b".repeat(64))
+        val (liveSha, liveVersion) = resolveDownloadTarget(
+            requestedUrl = remembered.apkUrl,
+            requestedSha = null,
+            requestedVersion = null,
+            available = available,
+            remembered = remembered
+        )
+        assertEquals(available.sha256, liveSha)
+        assertEquals(available.version, liveVersion)
+
+        // A live Available state for a different URL must not supply its checksum/version.
+        val mismatchedAvailable = available.copy(
+            apkUrl = "https://example.com/app-update-v9.9.9.apk",
+            version = "1.4.0",
+            sha256 = "c".repeat(64)
+        )
+        val (mismatchSha, mismatchVersion) = resolveDownloadTarget(
+            requestedUrl = remembered.apkUrl,
+            requestedSha = null,
+            requestedVersion = null,
+            available = mismatchedAvailable,
+            remembered = remembered
+        )
+        assertEquals(remembered.sha256, mismatchSha)
+        assertEquals(remembered.version, mismatchVersion)
+
+        val (unmatchedSha, unmatchedVersion) = resolveDownloadTarget(
+            requestedUrl = "https://example.com/other.apk",
+            requestedSha = null,
+            requestedVersion = null,
+            available = mismatchedAvailable,
+            remembered = remembered
+        )
+        assertNull(unmatchedSha)
+        assertNull(unmatchedVersion)
+    }
+
+    @Test
+    fun `sha256 fallback accepts hyphenated and equals release body formats`() {
+        val lower = "a1b2c3d4".repeat(8)
+        val mixed = "aB1cD2e3".repeat(8)
+        assertEquals(lower, extractSha256FromText("SHA-256: $lower"))
+        assertEquals(mixed.lowercase(), extractSha256FromText("sha256=$mixed"))
+        assertEquals(mixed.lowercase(), extractSha256FromText("sha-256 = $mixed"))
+        assertEquals(lower, extractSha256FromText("SHA256:$lower"))
+
+        val releaseNotes = """
+            NaijaPrep v1.1.1
+            - Reminder improvements
+            SHA-256: $lower
+            Download the APK below.
+        """.trimIndent()
+        assertEquals(lower, extractSha256FromText(releaseNotes))
+
+        assertNull(extractSha256FromText("SHA-256: not-a-hash"))
+        assertNull(extractSha256FromText("SHA-256: " + "a".repeat(63)))
+        assertNull(extractSha256FromText("no checksum here"))
+        assertNull(extractSha256FromText("   "))
+        assertNull(extractSha256FromText(null))
+    }
+
+    @Test
+    fun `inactivity hours persist clamped between six and one hundred sixty eight hours`() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val prefs = UserPreferencesRepository(context)
+        val original = prefs.reminderSettings.first()
+        try {
+            prefs.saveReminderSettings(original.copy(inactivityHours = 48))
+            assertEquals(48, prefs.reminderSettings.first().inactivityHours)
+            prefs.saveReminderSettings(original.copy(inactivityHours = 1))
+            assertEquals(6, prefs.reminderSettings.first().inactivityHours)
+            prefs.saveReminderSettings(original.copy(inactivityHours = 999))
+            assertEquals(168, prefs.reminderSettings.first().inactivityHours)
+        } finally {
+            prefs.saveReminderSettings(original)
+            // saveReminderSettings removes dismissedEpochDay while reminders are
+            // enabled, so restore that part of the snapshot too for later tests.
+            if (original.dismissedEpochDay >= 0L) {
+                prefs.markRemindersDoneForToday()
+            } else {
+                prefs.clearRemindersDoneForToday()
+            }
+        }
+    }
+
+    @Test
+    fun `armed reminder minutes encode dedupe and reject invalid values`() {
+        assertEquals("390,1110", encodeArmedMinutes(listOf(1110, 390, 390, -5, 1440)))
+        assertEquals("", encodeArmedMinutes(emptyList()))
+        assertEquals(setOf(390, 1110), parseArmedMinutes(" 1110, 390 ,bad,-1,1440 "))
+        assertEquals(emptySet<Int>(), parseArmedMinutes(null))
+        assertEquals(emptySet<Int>(), parseArmedMinutes(""))
+    }
+
+    @Test
+    fun `reminder deep link is consumed once and never replays on recreation`() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val intent = Intent(context, MainActivity::class.java)
+            .putExtra(StudyReminderNotifier.EXTRA_NAVIGATE_TO, StudyReminderNotifier.NAV_DAILY_SPRINT)
+
+        assertEquals(StudyReminderNotifier.NAV_DAILY_SPRINT, consumeDeepLinkTarget(intent))
+        assertFalse(intent.hasExtra(StudyReminderNotifier.EXTRA_NAVIGATE_TO))
+
+        // Recreation or a later onNewIntent sees no extra, so the sprint cannot restart.
+        assertNull(consumeDeepLinkTarget(intent))
+        assertNull(consumeDeepLinkTarget(Intent(context, MainActivity::class.java)))
+        assertNull(consumeDeepLinkTarget(null))
+    }
+
+    @Test
+    fun `update repository is shared across activity re creation`() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        assertSame(
+            AppUpdateRepository.getInstance(context),
+            AppUpdateRepository.getInstance(context)
+        )
+    }
+
+    @Test
+    fun `ready to install update stays reachable from pill settings and forced check`() {
+        val apk = java.io.File("app-update-v1.2.0.apk")
+        val available = UpdateState.Available(
+            version = "1.2.0",
+            notes = "notes",
+            apkUrl = "https://example.com/a.apk",
+            sizeBytes = 1L,
+            sha256 = "a".repeat(64)
+        )
+        // Pill and Settings render an entry for Available, Downloading and ReadyToInstall.
+        assertTrue(available.hasPendingUpdateAction())
+        assertTrue(UpdateState.Downloading(0.5f).hasPendingUpdateAction())
+        assertTrue(UpdateState.ReadyToInstall(apk).hasPendingUpdateAction())
+        assertFalse(UpdateState.Idle.hasPendingUpdateAction())
+        assertFalse(UpdateState.Checking.hasPendingUpdateAction())
+        assertFalse(UpdateState.UpToDate.hasPendingUpdateAction())
+        assertFalse(UpdateState.Error("boom").hasPendingUpdateAction())
+
+        // Forced Check cannot replace an active download/ready APK: it must
+        // reopen the overlay/install path instead of returning silently.
+        assertTrue(UpdateState.ReadyToInstall(apk).shouldReopenUpdateOverlayOnForcedCheck())
+        assertTrue(UpdateState.Downloading(0.2f).shouldReopenUpdateOverlayOnForcedCheck())
+        assertFalse(available.shouldReopenUpdateOverlayOnForcedCheck())
+        assertFalse(UpdateState.Idle.shouldReopenUpdateOverlayOnForcedCheck())
+        assertFalse(UpdateState.UpToDate.shouldReopenUpdateOverlayOnForcedCheck())
+        assertFalse(UpdateState.Error("boom").shouldReopenUpdateOverlayOnForcedCheck())
     }
 }

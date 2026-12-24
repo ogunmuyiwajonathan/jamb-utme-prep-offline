@@ -113,7 +113,7 @@ fun MoreScreen(
             item {
                 MoreMenuCard(
                     title = "Settings & AI Configuration",
-                    subtitle = "Customize 5 UTME subjects and Gemini AI models",
+                    subtitle = "Customize your UTME subject combination and Gemini AI models",
                     icon = Icons.Default.Settings,
                     testTag = "more_settings_card",
                     onClick = onOpenSettings

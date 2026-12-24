@@ -7,62 +7,36 @@ import com.example.data.local.ActiveExamEntity
 import com.example.data.local.ExamHistoryEntity
 import com.example.data.local.SubjectCountTuple
 import com.example.data.local.UserPreferencesRepository
-import com.example.data.local.YearCountTuple
 import com.example.data.model.AiProviderConfig
-import com.example.data.model.AlocSyncCheckpoint
 import com.example.data.model.ExamMode
 import com.example.data.model.JambSubject
 import com.example.data.model.StudyStreakInfo
-import com.example.data.model.SubjectAlocSyncState
 import com.example.data.model.ThemeMode
 import com.example.data.model.UiState
-import com.example.data.repository.AlocSyncFailureException
-import com.example.data.repository.AlocSyncReport
 import com.example.data.repository.StudyRepository
+import com.example.data.update.shouldReopenUpdateOverlayOnForcedCheck
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-
-sealed interface AlocDownloadState {
-    data object Idle : AlocDownloadState
-    data class Downloading(
-        val currentSubject: String,
-        val currentYearLabel: String,
-        val step: Int,
-        val totalSteps: Int,
-        val successfullyFetched: Int = 0,
-        val totalExpected: Int = 1,
-        val isKeySwapResumed: Boolean = false,
-        val resumedFromLabel: String = "",
-        val savedQuestionsInSession: Int = 0,
-        val subjectStates: Map<String, SubjectAlocSyncState> = emptyMap()
-    ) : AlocDownloadState
-    data class Success(val report: AlocSyncReport) : AlocDownloadState
-    data class Error(
-        val message: String,
-        val subjectStates: Map<String, SubjectAlocSyncState> = emptyMap()
-    ) : AlocDownloadState
-}
 
 data class HubUiState(
     val selectedSubjects: List<String> = JambSubject.DEFAULT_FOUR,
     val preferredMode: ExamMode = ExamMode.FULL_UTME,
-    val alocToken: String = "",
-    val lastSyncAt: Long = 0L,
     val subjectCounts: Map<String, SubjectCountTuple> = emptyMap(),
-    /** Years whose ALOC questions are fully cached for the selected subjects -> count. */
-    val alocYearCounts: Map<String, Int> = emptyMap(),
+    /** Years whose offline questions are cached for the selected subjects -> count. */
+    val offlineYearCounts: Map<String, Int> = emptyMap(),
     val activeExam: ActiveExamEntity? = null,
     val recentHistory: List<ExamHistoryEntity> = emptyList(),
     val unmasteredMistakeCount: Int = 0,
     val repeatMistakeCount: Int = 0,
-    val remindersEnabled: Boolean = true,
-    val reminderHour: Int = 18,
-    val reminderMinute: Int = 30,
+    val reminderSettings: UserPreferencesRepository.ReminderSettings =
+        UserPreferencesRepository.ReminderSettings(),
     val planProgress: Set<Int> = emptySet(),
     val bookmarkCount: Int = 0,
     val sprintInfo: UserPreferencesRepository.SprintInfo = UserPreferencesRepository.SprintInfo(),
@@ -72,8 +46,7 @@ data class HubUiState(
     val profileLoaded: Boolean = false,
     val aiConfig: AiProviderConfig = AiProviderConfig(),
     val useCustomAiKeys: Boolean = false,
-    val themeMode: ThemeMode = ThemeMode.SYSTEM,
-    val alocSyncCheckpoint: AlocSyncCheckpoint = AlocSyncCheckpoint()
+    val themeMode: ThemeMode = ThemeMode.SYSTEM
 )
 
 class MainViewModel(
@@ -86,8 +59,21 @@ class MainViewModel(
             com.example.data.update.UpdateState.Idle
         ).asStateFlow()
 
-    fun checkForUpdate() {
-        viewModelScope.launch { appUpdateRepository?.checkForUpdate() }
+    private val _updateOverlayRequests = MutableStateFlow(0)
+    /**
+     * Incremented when a forced check cannot replace an active download or a
+     * downloaded APK; the UI reopens the overlay/install screen on each increase.
+     */
+    val updateOverlayRequests: StateFlow<Int> = _updateOverlayRequests.asStateFlow()
+
+    fun checkForUpdate(force: Boolean = false) {
+        val updateRepo = appUpdateRepository ?: return
+        val current = updateRepo.state.value
+        if (force && current.shouldReopenUpdateOverlayOnForcedCheck()) {
+            _updateOverlayRequests.value += 1
+            return
+        }
+        viewModelScope.launch { updateRepo.checkForUpdate(force) }
     }
 
     fun downloadUpdate(url: String) {
@@ -98,9 +84,6 @@ class MainViewModel(
         appUpdateRepository?.reset()
     }
 
-    private val _alocDownloadState = MutableStateFlow<AlocDownloadState>(AlocDownloadState.Idle)
-    val alocDownloadState: StateFlow<AlocDownloadState> = _alocDownloadState.asStateFlow()
-
     private val _aiTestState = MutableStateFlow<UiState<String>>(UiState.Idle)
     val aiTestState: StateFlow<UiState<String>> = _aiTestState.asStateFlow()
 
@@ -110,7 +93,7 @@ class MainViewModel(
     private val _launchError = MutableStateFlow<String?>(null)
     val launchError: StateFlow<String?> = _launchError.asStateFlow()
 
-    /** True while a year is being fetched from ALOC before an exam starts. */
+    /** True while an exam is being prepared before it starts. */
     private val _isLaunching = MutableStateFlow(false)
     val isLaunching: StateFlow<Boolean> = _isLaunching.asStateFlow()
 
@@ -122,56 +105,105 @@ class MainViewModel(
         checkForUpdate()
     }
 
+    /** DataStore-backed flows only, so onboarding/splash unlocks before Room dashboard queries run. */
+    private val fastHubState: Flow<HubUiState> = combine(
+        combine(
+            repository.selectedSubjects,
+            repository.preferredExamMode,
+            repository.studyStreakInfo,
+            repository.aiProviderConfig,
+            repository.useCustomAiKeys
+        ) { subjects, mode, streak, aiConfig, useCustom ->
+            HubUiState(
+                selectedSubjects = subjects,
+                preferredMode = mode,
+                studyStreak = streak,
+                aiConfig = aiConfig,
+                useCustomAiKeys = useCustom
+            )
+        },
+        combine(
+            repository.themeMode,
+            repository.sprintInfo,
+            repository.studentProfile,
+            repository.reminderSettings,
+            repository.planProgress
+        ) { themeMode, sprint, profile, settings, progress ->
+            HubUiState(
+                themeMode = themeMode,
+                sprintInfo = sprint,
+                studentProfile = profile,
+                profileLoaded = true,
+                reminderSettings = settings,
+                planProgress = progress
+            )
+        }
+    ) { dataStoreBase, profileBase ->
+        dataStoreBase.copy(
+            themeMode = profileBase.themeMode,
+            sprintInfo = profileBase.sprintInfo,
+            studentProfile = profileBase.studentProfile,
+            profileLoaded = profileBase.profileLoaded,
+            reminderSettings = profileBase.reminderSettings,
+            planProgress = profileBase.planProgress
+        )
+    }
+
+    /** Room-backed dashboard flows; arrive after the fast DataStore state is already on screen. */
+    private val slowHubState: Flow<HubUiState> = combine(
+        combine(
+            repository.subjectCounts,
+            repository.offlineYearCounts,
+            repository.bookmarkCount,
+            repository.activeExam
+        ) { counts, yearCounts, bookmarks, active ->
+            HubUiState(
+                subjectCounts = counts.associateBy { it.subject },
+                offlineYearCounts = yearCounts.associate { it.year to it.questionCount },
+                bookmarkCount = bookmarks,
+                activeExam = active
+            )
+        },
+        combine(
+            repository.recentHistory,
+            repository.unmasteredMistakes
+        ) { history, mistakes ->
+            HubUiState(
+                recentHistory = history,
+                unmasteredMistakeCount = mistakes.size,
+                repeatMistakeCount = mistakes.count { it.entry.wrongCount >= 2 }
+            )
+        }
+    ) { roomBase, activityBase ->
+        roomBase.copy(
+            recentHistory = activityBase.recentHistory,
+            unmasteredMistakeCount = activityBase.unmasteredMistakeCount,
+            repeatMistakeCount = activityBase.repeatMistakeCount
+        )
+    }
+
     val hubState: StateFlow<HubUiState> = combine(
-        repository.selectedSubjects,
-        repository.preferredExamMode,
-        repository.alocToken,
-        repository.lastAlocSyncAt,
-        repository.subjectCounts
-    ) { subjects, mode, token, lastSync, counts ->
-        HubUiState(
-            selectedSubjects = subjects,
-            preferredMode = mode,
-            alocToken = token,
-            lastSyncAt = lastSync,
-            subjectCounts = counts.associateBy { it.subject }
+        fastHubState,
+        slowHubState.onStart { emit(HubUiState()) }
+    ) { fast, slow ->
+        fast.copy(
+            subjectCounts = slow.subjectCounts,
+            activeExam = slow.activeExam,
+            recentHistory = slow.recentHistory,
+            unmasteredMistakeCount = slow.unmasteredMistakeCount,
+            repeatMistakeCount = slow.repeatMistakeCount,
+            offlineYearCounts = slow.offlineYearCounts,
+            bookmarkCount = slow.bookmarkCount
         )
-    }.combine(repository.activeExam) { base, active ->
-        base.copy(activeExam = active)
-    }.combine(repository.recentHistory) { base, history ->
-        base.copy(recentHistory = history)
-    }.combine(repository.unmasteredMistakes) { base, mistakes ->
-        base.copy(
-            unmasteredMistakeCount = mistakes.size,
-            repeatMistakeCount = mistakes.count { it.entry.wrongCount >= 2 }
-        )
-    }.combine(repository.studyStreakInfo) { base, streak ->
-        base.copy(studyStreak = streak)
-    }.combine(repository.aiProviderConfig) { base, aiConfig ->
-        base.copy(aiConfig = aiConfig)
-    }.combine(repository.useCustomAiKeys) { base, useCustom ->
-        base.copy(useCustomAiKeys = useCustom)
-    }.combine(repository.themeMode) { base, themeMode ->
-        base.copy(themeMode = themeMode)
-    }.combine(repository.alocSyncCheckpoint) { base, checkpoint ->
-        base.copy(alocSyncCheckpoint = checkpoint)
-    }.combine(repository.alocYearCounts) { base, yearCounts ->
-        base.copy(alocYearCounts = yearCounts.associate { it.year to it.questionCount })
-    }.combine(repository.bookmarkCount) { base, count ->
-        base.copy(bookmarkCount = count)
-    }.combine(repository.sprintInfo) { base, sprint ->
-        base.copy(sprintInfo = sprint)
-    }.combine(repository.studentProfile) { base, profile ->
-        base.copy(studentProfile = profile, profileLoaded = true)
-    }.combine(repository.reminderSettings) { base, settings ->
-        base.copy(remindersEnabled = settings.first, reminderHour = settings.second, reminderMinute = settings.third)
-    }.combine(repository.planProgress) { base, progress ->
-        base.copy(planProgress = progress)
     }.stateIn(
         scope = viewModelScope,
         started = SharingStarted.WhileSubscribed(5_000),
         initialValue = HubUiState()
     )
+
+    fun saveReminderSettings(settings: UserPreferencesRepository.ReminderSettings) {
+        viewModelScope.launch { repository.saveReminderSettings(settings) }
+    }
 
     fun saveReminderSettings(enabled: Boolean, hour: Int, minute: Int) {
         viewModelScope.launch { repository.saveReminderSettings(enabled, hour, minute) }
@@ -197,12 +229,6 @@ class MainViewModel(
     fun updatePreferredMode(mode: ExamMode) {
         viewModelScope.launch {
             repository.savePreferredExamMode(mode)
-        }
-    }
-
-    fun saveAlocToken(token: String) {
-        viewModelScope.launch {
-            repository.saveAlocToken(token)
         }
     }
 
@@ -259,75 +285,6 @@ class MainViewModel(
         _aiTestState.value = UiState.Idle
     }
 
-    fun downloadOfflinePack(tokenInput: String) {
-        viewModelScope.launch {
-            val subjects = hubState.value.selectedSubjects
-            val checkpoint = hubState.value.alocSyncCheckpoint
-            val yearsCount = com.example.data.remote.AlocSyllabusPolicy.rollingYearsDescending().size
-            val expectedTotal = (subjects.size * yearsCount).coerceAtLeast(1)
-            val initialSwapped = checkpoint.hasActiveCursor && (
-                checkpoint.keySwapped ||
-                    (checkpoint.pausedTokenFingerprint.isNotEmpty() &&
-                        com.example.data.model.AlocSyncCheckpoint.tokenFingerprint(tokenInput) != checkpoint.pausedTokenFingerprint)
-                )
-            _alocDownloadState.value = AlocDownloadState.Downloading(
-                currentSubject = JambSubject.fromSlug(subjects.first()).displayName,
-                currentYearLabel = "",
-                step = 1,
-                totalSteps = subjects.size,
-                successfullyFetched = checkpoint.successfullyFetchedCount,
-                totalExpected = checkpoint.totalExpectedCount.takeIf { it > 0 } ?: expectedTotal,
-                isKeySwapResumed = initialSwapped,
-                resumedFromLabel = checkpoint.resumedFromLabel
-            )
-            val result = repository.downloadAlocOfflinePack(
-                token = tokenInput,
-                subjects = subjects
-            ) { snapshot ->
-                _alocDownloadState.value = AlocDownloadState.Downloading(
-                    currentSubject = JambSubject.fromSlug(snapshot.subjectSlug).displayName,
-                    currentYearLabel = snapshot.yearLabel,
-                    step = snapshot.step,
-                    totalSteps = snapshot.totalSteps,
-                    successfullyFetched = snapshot.successfullyFetched,
-                    totalExpected = snapshot.totalExpected,
-                    isKeySwapResumed = snapshot.isKeySwapResumed,
-                    resumedFromLabel = snapshot.resumedFromLabel,
-                    savedQuestionsInSession = snapshot.savedQuestionsInSession,
-                    subjectStates = snapshot.subjectStates
-                )
-            }
-            result.onSuccess { report ->
-                _alocDownloadState.value = AlocDownloadState.Success(report)
-            }.onFailure { err ->
-                val failedStates = (err as? AlocSyncFailureException)?.subjectStates ?: emptyMap()
-                _alocDownloadState.value = AlocDownloadState.Error(
-                    message = err.localizedMessage ?: "Failed to download offline pack.",
-                    subjectStates = failedStates
-                )
-            }
-        }
-    }
-
-    fun downloadAllSubjects(tokenInput: String) {
-        viewModelScope.launch {
-            val allSubjects = listOf("english", "mathematics", "chemistry", "physics", "biology")
-            repository.saveSelectedSubjects(allSubjects)
-            downloadOfflinePack(tokenInput)
-        }
-    }
-
-    fun resetAlocSyncCheckpoint() {
-        viewModelScope.launch {
-            repository.clearAlocSyncCheckpoint()
-            _alocDownloadState.value = AlocDownloadState.Idle
-        }
-    }
-
-    fun resetAlocDownloadState() {
-        _alocDownloadState.value = AlocDownloadState.Idle
-    }
-
     fun startNewExamWithSubjects(mode: ExamMode, isPracticeMode: Boolean = false, subjects: List<String>, examYear: String = "AUTO", onReady: () -> Unit) {
         viewModelScope.launch {
             _launchError.value = null
@@ -344,13 +301,32 @@ class MainViewModel(
         }
     }
 
-    fun startCustomExamWithSubjects(questionCount: Int, timeMinutes: Int, subjects: List<String>, isPracticeMode: Boolean = false, examYear: String = "AUTO", onReady: () -> Unit) {
+    fun startCustomExamWithSubjects(
+        englishQuestionCount: Int,
+        otherQuestionCount: Int,
+        timeMinutes: Int,
+        subjects: List<String>,
+        isPracticeMode: Boolean = false,
+        examYear: String = "AUTO",
+        onReady: () -> Unit
+    ) {
         viewModelScope.launch {
             _launchError.value = null
             _isLaunching.value = true
             try {
-                repository.saveSelectedSubjects(subjects)
-                val res = repository.startCustomExam(questionCount, timeMinutes, isPracticeMode = isPracticeMode, examYear = examYear)
+                // Practice must never overwrite the saved 4-subject UTME combination
+                // and may include more than 4 subjects.
+                if (!isPracticeMode) {
+                    repository.saveSelectedSubjects(subjects)
+                }
+                val res = repository.startCustomExam(
+                    englishQuestionCount,
+                    otherQuestionCount,
+                    timeMinutes,
+                    isPracticeMode = isPracticeMode,
+                    examYear = examYear,
+                    subjects = subjects
+                )
                 res.onSuccess { onReady() }
                     .onFailure { _launchError.value = it.localizedMessage }
             } finally {

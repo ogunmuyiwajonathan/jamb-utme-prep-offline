@@ -1,0 +1,424 @@
+{
+ "subject": "chemistry",
+ "year": 2025,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 26,
+ "data": [
+  {
+   "id": "jambpro_chemistry_39577",
+   "question": "<p>In which process is bauxite purified?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Bayer process</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Hall-Heroult process</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Blast furnace</span></p>",
+    "d": "<p>Contact process</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Bauxite is purified by the Bayer process, where it is treated with hot sodium hydroxide to remove impurities and produce pure alumina (Al₂O₃).</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39579",
+   "question": "<p>The pollutant usually presents in a city which generate its electricity from coal is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Fog</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Carbon(II)oxide</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Smog</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Sulphur(IV)oxide</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Coal contains sulphur, and when it is burnt to generate electricity, sulphur (IV) oxide (SO<sub>2</sub>) is released as a major air pollutant.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39580",
+   "question": "<p>How many bonding pairs are present in carbon(IV)oxide molecule?</p>",
+   "option": {
+    "a": "<p>4</p>",
+    "b": "<p>3</p>",
+    "c": "<p>2</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Carbon(IV) oxide (CO<sub>2</sub>) has two double covalent bonds between carbon and the two oxygen atoms, giving two bonding pairs around the carbon atom.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39583",
+   "question": "<p>The following non-metal forms acidic oxides with oxygen except</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Phosphorus</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Sulphur</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Carbon</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Chlorine</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Most non-metals form acidic oxides when they react with oxygen. Chlorine is the exception in this context, as it does not typically form simple acidic oxides like carbon, sulphur, or phosphorus do.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39585",
+   "question": "<p>When propanol reacts with sodium metal, the gas evolved is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Carbon(IV)oxide</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Hydrogen</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Oxygen</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Propane</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When propanol reacts with sodium metal, hydrogen gas is released as sodium replaces the hydrogen atom in the alcohol to form sodium propoxide.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39586",
+   "question": "<p>A substance that dissolves readily in an organic solvent would</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Be a covalent compound</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Have strong electrostatic forces of attraction</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Have a high melting point</span></p>",
+    "d": "<p>Conduct electricity in the molten state</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Substances that dissolve readily in organic solvents are usually covalent compounds, since organic solvents dissolve substances with similar (non-polar or weakly polar) bonding.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39588",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Crude petroleum is converted to useful products by the processes of</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Fractional crystallization</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Fractional distillation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Filtration</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Chromatography</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Crude petroleum is separated into useful products based on their different boiling points by fractional distillation.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39590",
+   "question": "<p>The energy that accompanies the addition of an electron to an isolated gaseous atom is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Atomization</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Electronegativity</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Electron affinity</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Ionization</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Electron affinity is the energy change that occurs when an electron is added to an isolated gaseous atom to form a negative ion.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39593",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">An organic functional group that can likely decolourize ammoniacal silver nitrate is</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Alkene</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Alkane</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Alkyne</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Alkanol</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>An alkyne (especially a terminal alkyne) reacts with ammoniacal silver nitrate, forming a silver acetylide precipitate and causing decolourisation.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39598",
+   "question": "<p>Which compound could be used instead of CO<sub>2</sub> as an extinguisher</p><p><br></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">CaCO</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">NaHCO</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">HCl</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">O</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Sodium hydrogen carbonate can be used in fire extinguishers because it releases carbon(IV) oxide (CO<sub>2</sub>) when heated, which helps to smother fires by cutting off oxygen.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39599",
+   "question": "<p>Which of the following is an amphoteric oxide?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Na</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">O</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Al</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">O</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">CO</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">MgO</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Aluminium oxide (Al<sub>2</sub>O<sub>3</sub>) is amphoteric because it can react with both acids and bases.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39600",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the value of&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">∆</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S if the heat change in a system is 400 Joules at -263 °C</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">40 J/K</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">400 J/K</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4 J/K</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.4 J/K</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39602",
+   "question": "<p>The compound formed between<sub> 14</sub>X and <sub>16</sub>Y is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">XY</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">XY</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">X</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">Y</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">X</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sub><span style=\"letter-spacing: 0.4992px;\">Y</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">6</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Element X (14) has a valency of 4, while element Y (16) has a valency of 2.</p><p>To balance the valencies, one atom of X combines with two atoms of Y, forming XY<sub>2</sub></p><p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39603",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A compound with the molecular formula CH<sub>2</sub>O<sub>2</sub> is</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">A Carbohydrate</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">A Carboxylic acid</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">An alkanol</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">An ester</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The molecular formula CH<sub>2</sub>O<sub>2</sub> corresponds to methanoic acid (formic acid), which belongs to the carboxylic acid family.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39607",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">An organic compound that decolourizes bromine water is likely to be</span></p><div><br></div>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">C</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub><span style=\"letter-spacing: 0.4992px;\">H</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">8</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">C</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">H</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">6</sub></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">C</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sub><span style=\"letter-spacing: 0.4992px;\">H</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">10</sub></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">C</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">H</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>C<sub>2</sub>H<sub>4</sub> (ethene) is an unsaturated compound (alkene) with a carbon–carbon double bond, which decolourizes bromine water.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39608",
+   "question": "<p>Which acid is used to test for the presence of carbonates?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">HCl</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">HNO</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">H</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">SO</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sub></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">CH</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub><span style=\"letter-spacing: 0.4992px;\">COOH</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Dilute hydrochloric acid (HCl) is used to test for carbonates because it reacts with them to produce carbon(IV) oxide (CO₂), observed as effervescence.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39609",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2SO<sub>2</sub>+O<sub>2</sub>→2SO<sub>3</sub></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the reaction above, the most suitable catalyst is</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Chromium(VI) oxide</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Iron(III) oxide</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Copper(I) oxide</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Vanadium(V) oxide</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Vanadium(V) oxide (V<sub>2</sub>O<sub>2</sub>) is the catalyst used in the Contact process to convert sulphur(IV) oxide to sulphur(VI) oxide.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39610",
+   "question": "<p>H<sup>+</sup><sub>(aq)</sub>+OH<sup>-</sup><sub>(aq)</sub>→H<sub>2</sub>O<sub>(l)</sub></p><p>The equation above illustrates</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Precipitation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Hydration</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Hydrolysis</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Neutralization</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The reaction shows hydrogen ions reacting with hydroxide ions to form water, which is the definition of a neutralization reaction.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39611",
+   "question": "<p>Zn+2HCl → ZnCl<sub>2</sub> + H<sub>2</sub></p><p>In the reaction above, zinc is a reducing agent because it is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Oxidized</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">A reactant</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Reduced</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">A metal</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Zinc is a reducing agent because it loses electrons (is oxidized) during the reaction, thereby reducing hydrogen ions to hydrogen gas.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39613",
+   "question": "<p>The dehydration of CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH will give</p>",
+   "option": {
+    "a": "<p>HC=CCH<sub>2</sub>CH<sub>3</sub></p>",
+    "b": "<p>CH<sub>2</sub>=CHCH<sub>2</sub>CH<sub>3</sub></p>",
+    "c": "<p>CH<sub>3</sub>C=CCH<sub>3</sub></p>",
+    "d": "<p>CH<sub>3</sub>CH=CHCH<sub>3</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Dehydration of butan-1-ol (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH) removes water to form an alkene, mainly but-1-ene (CH<sub>2</sub>=CHCH<sub>2</sub>CH<sub>3</sub>).</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39614",
+   "question": "<p>An organic compound that liberates carbon(IV) oxide from trioxocarbonate(IV) solution is likely to be</p>",
+   "option": {
+    "a": "<p>C<sub>2</sub>H<sub>5</sub>OH</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>3</sub>H<sub>4</sub></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>6</sub>H<sub>6</sub></span></p>",
+    "d": "<p>CH<sub>3</sub>COOH</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Ethanoic acid (CH<sub>3</sub>COOH) reacts with trioxocarbonate(IV) solution to release carbon(IV) oxide (CO<sub>2</sub>), which is characteristic of acids reacting with carbonates.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_39616",
+   "question": "<p>The pair of compounds that belong to the same homologous series is</p>",
+   "option": {
+    "a": "<p>C<sub>3</sub>H<sub>8</sub> and C<sub>3</sub>H<sub>6</sub></p>",
+    "b": "<p>C<sub>4</sub>H<sub>10</sub> and C<sub>5</sub>H<sub>10</sub></p>",
+    "c": "<p>C<sub>2</sub>H<sub>4</sub> and C<sub>4</sub>H<sub>10</sub></p>",
+    "d": "<p>C<sub>2</sub>H<sub>6</sub> and C<sub>4</sub>H<sub>10</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Both compounds are alkanes and follow the general formula C<sub>n</sub>H<sub>2n+2</sub>&nbsp;so they belong to the same homologous series.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48385",
+   "question": "<p>Which of the following statements about intermolecular distances and cohesive forces between gases is correct? They are</p>",
+   "option": {
+    "a": "<p>Both large</p>",
+    "b": "<p>Both negligible</p>",
+    "c": "<p>Constant and negligible</p>",
+    "d": "<p>Large and negligible</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In gases, intermolecular distances are large, while the cohesive (intermolecular) forces are negligible because gas particles are far apart and move freely.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48386",
+   "question": "<p>If the volume of a given mass of a gas at 0 °C is 29.5 cm<sup>3</sup>, what will be the volume of the gas at 15 °C, pressure remaining constant?</p>",
+   "option": {
+    "a": "<p>31.6</p>",
+    "b": "<p>62.2</p>",
+    "c": "<p>32.7</p>",
+    "d": "<p>31.1</p>"
+   },
+   "answer": "d",
+   "solution": "<p>At constant pressure, volume is proportional to absolute temperature ( charles' law)</p><p></p><p>So the new volume is 31.1cm<sup>3</sup></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48387",
+   "question": "<p>What volume (dm<sup>3</sup>) of water will be added to 10 dm<sup>3</sup> of 2.0 mol dm<sup>3</sup> HCl acid solution to give a final solution of 0.5 mol dm<sup>3</sup></p>",
+   "option": {
+    "a": "<p>30</p>",
+    "b": "<p>40</p>",
+    "c": "<p>20</p>",
+    "d": "<p>50</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Using the dilution formula :</p><p></p><p>Final volume needed = 40dm<sup>3</sup></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Initial volume = 10dm<sup>3</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Water added = 40 - 1- = 30dm</span><sup style=\"letter-spacing: 0.0312rem;\">3</sup></p><p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48389",
+   "question": "<p>The addition of charcoal to the filter bed of sand during water treatment for the town supply is to</p><p><br></p>",
+   "option": {
+    "a": "<p>Prevent goiter</p>",
+    "b": "<p>Prevent tooth decay</p>",
+    "c": "<p>Remove odour</p>",
+    "d": "<p>Kill germs</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Charcoal (activated carbon) is added to the sand filter bed during water treatment to adsorb and remove unpleasant odours and tastes from the water.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

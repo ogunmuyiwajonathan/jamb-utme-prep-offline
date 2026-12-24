@@ -1,648 +1,1288 @@
 {
-  "subject": "physics",
-  "year": 2024,
-  "fetchedAt": "2026-12-02T10:51:06.604553+00:00",
-  "count": 40,
-  "data": [
-    {
-      "id": "2d04c3f3-f090-4512-96f4-f9edfe000981",
-      "question": "The stress experienced by a wire of diameter yπm loaded by a weight y²N is",
-      "option": {
-        "a": "πNm⁻²",
-        "b": "2πNm⁻²",
-        "c": "4πNm⁻²",
-        "d": "8πNm⁻²"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "6f7db4e8-b239-4c41-a56a-f6b565348189",
-      "question": "Under which conditions is work done",
-      "option": {
-        "a": "A man supports a heavy load on his head with hands.",
-        "b": "A woman holds a pot of water",
-        "c": "A boy climbs onto a table",
-        "d": "A man pushes against a stationary petrol tanker"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "fbc136f7-76a0-4cd6-8a5c-7dd9992f851e",
-      "question": "The mechanical advantage of the machine shown above",
-      "option": {
-        "a": "7.5",
-        "b": "15.5",
-        "c": "30",
-        "d": "60"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/physics_physics_fbc136f7-76a0-4cd6-8a5c-7dd9992f851e.png",
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "9f7211a9-b00f-4792-8f2c-bc0ca390043b",
-      "question": "Rainbow is formed when sunlight undergoes",
-      "option": {
-        "a": "reflection",
-        "b": "refraction",
-        "c": "dispersion",
-        "d": "diffraction"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "903773df-8254-4934-8394-7d029f4e4d32",
-      "question": "Find the value of a capacitor with voltage 5V and 30C.",
-      "option": {
-        "a": "7f",
-        "b": "6f",
-        "c": "15f",
-        "d": "0.17f"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "7c6ec9b9-c515-4e2f-a710-6e0586539a50",
-      "question": "When a bus is accelerating, it must be",
-      "option": {
-        "a": "changing its speed",
-        "b": "changing its velocity",
-        "c": "changing its position",
-        "d": "changing its direction"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "38082603-802a-480a-90dc-24373e37c757",
-      "question": "The friction due to air mass can be reduced by",
-      "option": {
-        "a": "streaming",
-        "b": "lubricating",
-        "c": "propeller",
-        "d": "polishing"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "2af165f1-8798-484a-a343-903fe9b428a7",
-      "question": "Which of the following operates based on magnetic effect of electric current?",
-      "option": {
-        "a": "electric heater",
-        "b": "photocell",
-        "c": "Dynamo",
-        "d": "Cold cathode"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "f6c2f2b2-350a-4caa-8ebb-65ca96c7aebb",
-      "question": "When a charged ebonite rod is brought near a charged glass rod, there will be",
-      "option": {
-        "a": "attraction",
-        "b": "repulsion",
-        "c": "spark",
-        "d": "no force experienced"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "8d3dabe4-a9c5-42c9-be27-47b4211a0883",
-      "question": "Pilots uses aneroid barometer to know the height above sea level because",
-      "option": {
-        "a": "Very accurate",
-        "b": "Small and convenient",
-        "c": "Heavy and huge",
-        "d": "Costly"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "b0945ec4-61cf-4b33-a0ff-d2a0f6de0290",
-      "question": "A light ray passing from air into water at an angle of 30º from the normal in air would",
-      "option": {
-        "a": "make an angle greater than 300\n in water surface",
-        "b": "be completely absorbed by the water surface",
-        "c": "be completely reflected by the water surface",
-        "d": "make an angle less than 300\n from the normal in water"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "dc7e2438-8284-4e21-a72e-c7a5855864b7",
-      "question": "A solid cube of aluminum is 1.5cm on each edge. The density of aluminum is 2700kgm⁻³. Find the mass of the cube.",
-      "option": {
-        "a": "7.5g",
-        "b": "9.1g",
-        "c": "12.0g",
-        "d": "15.0g"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "6d0293e7-1a78-4361-866b-e61e513e036b",
-      "question": "The value of R required to make the galvanometer measure voltage up to 40V in the diagram above is?",
-      "option": {
-        "a": "1885Ω",
-        "b": "1990Ω",
-        "c": "1995Ω",
-        "d": "1100Ω"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": "images/physics_physics_6d0293e7-1a78-4361-866b-e61e513e036b.png",
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "ec407716-eb84-4bec-b7cc-192352609b64",
-      "question": "5 X 10⁻³kg of liquid at its boiling point is evaporated in 20s by the heat generated by a resistor of 2Ω when a current of 10A is used. The specific latent heat of vaporization of the liquid is",
-      "option": {
-        "a": "8.0 x 10⁴Jkg⁻¹",
-        "b": "8.0 x 10⁵Jkg⁻¹",
-        "c": "8.0 x 10⁶Jkg⁻¹",
-        "d": "8.0 x 10⁷Jkg⁻¹"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "a0bfabfe-d46a-4028-b1a6-9a677171bc2e",
-      "question": "If the S.V.P of water vapour was 13.5mmHg at 33ºC and 7.3mmHg at 7ºC. Find the percentage relative humidity of the air on a day when average air temperature was 33ºC and dew point was 7ºC.",
-      "option": {
-        "a": "55%",
-        "b": "60%",
-        "c": "54%",
-        "d": "51%"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "6a927ea3-b869-43a5-8c66-ff04154381a4",
-      "question": "Electrolysis can be investigated using",
-      "option": {
-        "a": "Voltmeter",
-        "b": "Ammeter",
-        "c": "Galvanometer",
-        "d": "Voltameter"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "1045cb05-f174-44dd-b09c-da6fafb08919",
-      "question": "A wheelbarrow inclined at 60º to the horizontal is pushed with a force of 150N. What is the horizontal component of the applied force",
-      "option": {
-        "a": "130N",
-        "b": "75N",
-        "c": "60N",
-        "d": "50N"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "7bd58c99-22e1-4cb9-baf7-dc98ac56dd5e",
-      "question": "In a solar panel, solar beam is concentrated by using",
-      "option": {
-        "a": "Concave mirror",
-        "b": "Convex mirror",
-        "c": "Plane mirror",
-        "d": "Triangular mirror"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "9a7c2f7f-52f1-4e60-b801-0419b3a44730",
-      "question": "A rectifier is a device that changes",
-      "option": {
-        "a": "D.C to D.C",
-        "b": "D.C to A.C",
-        "c": "A.C to A.C",
-        "d": "A.C to D.C"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "061eb4f7-7b9e-48d0-91c7-cf5a1d819f54",
-      "question": "The dimension of young's modulus, E is given by",
-      "option": {
-        "a": "MLT⁻¹",
-        "b": "MT⁻²",
-        "c": "ML⁻¹T⁻²",
-        "d": "M⁻¹T"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "a39bf286-dfdb-41e3-865d-a815d37e7e3f",
-      "question": "The moon's acceleration due to gravity is 1/6 of the earth's value. The weight of a bowling ball on the moon would be",
-      "option": {
-        "a": "6 times its weight on the earth",
-        "b": "1/6 of its weight on the earth",
-        "c": "36 times its weight on the earth",
-        "d": "equal to its weight on the earth"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "b59c142a-9a2f-431c-9163-31d172023e25",
-      "question": "If a sheet of an insulating material is inserted between the plates of an air capacitor, the capacitance will",
-      "option": {
-        "a": "become zero",
-        "b": "decrease",
-        "c": "increase",
-        "d": "remain unchanged"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "936a3e67-7e59-4d1a-baa9-c6120fddd62c",
-      "question": "288KJ is conducted across two opposite faces of a 3m cube of temperature gradient 90°Cm⁻¹ in 7200s. Calculate the thermal conductivity.",
-      "option": {
-        "a": "4.9 x 10⁻²Wm⁻¹k⁻¹",
-        "b": "5.0 x 10⁻²Wm⁻¹k⁻¹",
-        "c": "5.2 x 10⁻²Wm⁻¹k⁻¹",
-        "d": "5.1 x 10⁻²Wm⁻¹k⁻¹"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "c452e7db-f291-4039-b0d7-dab80e201bb6",
-      "question": "A sonometer's fundamental note is 50Hz, what is the new frequency when the tension is four times the original?",
-      "option": {
-        "a": "25Hz",
-        "b": "100Hz",
-        "c": "200Hz",
-        "d": "250Hz"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "d5b5378d-477b-4ba6-9e14-3dbd57edf2f3",
-      "question": "Which of the following is not a part of model rocket?",
-      "option": {
-        "a": "The body tube",
-        "b": "The nose cones",
-        "c": "The fin",
-        "d": "Not recovery devices"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "44069783-a390-45ac-82e4-ae99265088be",
-      "question": "A thick glass tumbler cracks when boiling water is poured into it because",
-      "option": {
-        "a": "The inside expands more rapidly than the outside",
-        "b": "The inside expands less rapidly than the outside",
-        "c": "The expansion is even",
-        "d": "It does not expand"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "01001d1f-aa94-4297-a676-41287d96790a",
-      "question": "How much joules of heat are given out when a piece of iron, of mass 60g and specific heat capacity 460JKg⁻¹K⁻¹, cools from 75ºC to 35ºC",
-      "option": {
-        "a": "1000J",
-        "b": "1050J",
-        "c": "1067J",
-        "d": "1104J"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "f83c03fc-3200-4590-a8c0-28ed13e8cb06",
-      "question": "The energy of light of frequency 2.0 x 10¹⁵Hz is (h = 6.63 x 10⁻³⁴Js)",
-      "option": {
-        "a": ". 3.33 x 10⁻¹⁸J",
-        "b": "1.33 x 10⁻¹⁸J",
-        "c": "1.33 x 10⁻¹⁹J",
-        "d": "3.33 x 10⁻¹⁹J"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "a84f6342-e4b2-48f2-8d6f-9dab8c1b681c",
-      "question": "A mass of gas at 40mmHg is heated from 298k to 348k at constant volume. Cal the pressure exerted by the gas.",
-      "option": {
-        "a": "50.21mmHg",
-        "b": "46.71mmHg",
-        "c": "42.35mmHg",
-        "d": "35.12mmHg"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "282c21b3-ce43-498c-be5b-8af88102ce15",
-      "question": "The distance between two successive crests of a water wave is 0.25m. If a particle on the surface of the water makes four complete vertical oscillations in one second. Calculate the speed of the wave.",
-      "option": {
-        "a": "4ms⁻¹",
-        "b": "3ms⁻¹",
-        "c": "2ms⁻¹",
-        "d": "1ms⁻¹"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "6240134c-c27c-4192-a736-aef8d950d79d",
-      "question": "The thermometer whose thermometric property is change in volume with temperature is",
-      "option": {
-        "a": "Resistance thermometer",
-        "b": "Thermocouple",
-        "c": "Bimetallic thermometer",
-        "d": "Liquid-in-glass thermometer"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "061bd6a9-ac28-4974-bbdf-521b75ea65b4",
-      "question": "In a series resonant circuit, the current flowing in the circuit is",
-      "option": {
-        "a": "maximum",
-        "b": "minimum",
-        "c": "zero",
-        "d": "unaffected"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "d2fa8245-fc1e-4c9b-ae24-be20324713f0",
-      "question": "If a body in linear motion changes from point P to Q, the motion is",
-      "option": {
-        "a": "Translational",
-        "b": "Rotational",
-        "c": "Simple harmonic",
-        "d": "Circular"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "a901bf34-28f6-4de2-a349-304a4b766e45",
-      "question": "Which of these gas laws is equivalent to workdone",
-      "option": {
-        "a": "Charle's law",
-        "b": "Pressure law",
-        "c": "Boyle's law",
-        "d": "Gay Lussac's law"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "0358c48a-9876-49c8-a42f-992f47751a1f",
-      "question": "The process of adding impurities to a semiconductor material to increase its conductivity is",
-      "option": {
-        "a": "Rectification",
-        "b": "Emission",
-        "c": "Doping",
-        "d": "Stabilization"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "0187ad5e-70ee-45b8-8c34-ec880a121ee1",
-      "question": "A load of 300N is to be lifted by a machine with a velocity ratio of 2 and an efficiency of 60%. What effort will be applied to lift the load?",
-      "option": {
-        "a": "100N",
-        "b": "150N",
-        "c": "250N",
-        "d": "400N"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "e9fe4792-fb76-42bb-a0fb-57a4bfefe058",
-      "question": "The average translational kinetic energy of gas molecules depends on",
-      "option": {
-        "a": "Temperature only",
-        "b": "Number of moles and temperature",
-        "c": "Pressure and temperature",
-        "d": "Pressure only"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "9283fce4-0efb-4f73-b8a1-496817955efb",
-      "question": "The fourth overtone of a closed pipes is 900Hz, its fundamental frequency is",
-      "option": {
-        "a": "50Hz",
-        "b": "100Hz",
-        "c": "200Hz",
-        "d": "400Hz"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "e71cb523-b429-4490-942a-3b6af9da2555",
-      "question": "A cell of internal resistance of 2Ω supplies current through a resistor, X. If the efficiency of the cell is 75%, find the value of X.",
-      "option": {
-        "a": "2Ω",
-        "b": "4Ω",
-        "c": "6Ω",
-        "d": "8Ω"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "895d0e80-410e-47fb-b065-e3099c4f1056",
-      "question": "In voltage measurement, the potentiometer is preferred to voltmeter because it",
-      "option": {
-        "a": "has a wider range",
-        "b": "consumes negligible current",
-        "c": "is bulky",
-        "d": "responds faster than voltmeter"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "physics",
-      "section": ""
-    }
-  ]
+ "subject": "physics",
+ "year": 2024,
+ "fetchedAt": "2026-12-02T10:51:06.604553+00:00",
+ "count": 80,
+ "data": [
+  {
+   "id": "2d04c3f3-f090-4512-96f4-f9edfe000981",
+   "question": "The stress experienced by a wire of diameter yπm loaded by a weight y²N is",
+   "option": {
+    "a": "πNm⁻²",
+    "b": "2πNm⁻²",
+    "c": "4πNm⁻²",
+    "d": "8πNm⁻²"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6f7db4e8-b239-4c41-a56a-f6b565348189",
+   "question": "Under which conditions is work done",
+   "option": {
+    "a": "A man supports a heavy load on his head with hands.",
+    "b": "A woman holds a pot of water",
+    "c": "A boy climbs onto a table",
+    "d": "A man pushes against a stationary petrol tanker"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "fbc136f7-76a0-4cd6-8a5c-7dd9992f851e",
+   "question": "The mechanical advantage of the machine shown above",
+   "option": {
+    "a": "7.5",
+    "b": "15.5",
+    "c": "30",
+    "d": "60"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/physics_physics_fbc136f7-76a0-4cd6-8a5c-7dd9992f851e.png",
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9f7211a9-b00f-4792-8f2c-bc0ca390043b",
+   "question": "Rainbow is formed when sunlight undergoes",
+   "option": {
+    "a": "reflection",
+    "b": "refraction",
+    "c": "dispersion",
+    "d": "diffraction"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "903773df-8254-4934-8394-7d029f4e4d32",
+   "question": "Find the value of a capacitor with voltage 5V and 30C.",
+   "option": {
+    "a": "7f",
+    "b": "6f",
+    "c": "15f",
+    "d": "0.17f"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7c6ec9b9-c515-4e2f-a710-6e0586539a50",
+   "question": "When a bus is accelerating, it must be",
+   "option": {
+    "a": "changing its speed",
+    "b": "changing its velocity",
+    "c": "changing its position",
+    "d": "changing its direction"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "38082603-802a-480a-90dc-24373e37c757",
+   "question": "The friction due to air mass can be reduced by",
+   "option": {
+    "a": "streaming",
+    "b": "lubricating",
+    "c": "propeller",
+    "d": "polishing"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "2af165f1-8798-484a-a343-903fe9b428a7",
+   "question": "Which of the following operates based on magnetic effect of electric current?",
+   "option": {
+    "a": "electric heater",
+    "b": "photocell",
+    "c": "Dynamo",
+    "d": "Cold cathode"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f6c2f2b2-350a-4caa-8ebb-65ca96c7aebb",
+   "question": "When a charged ebonite rod is brought near a charged glass rod, there will be",
+   "option": {
+    "a": "attraction",
+    "b": "repulsion",
+    "c": "spark",
+    "d": "no force experienced"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "8d3dabe4-a9c5-42c9-be27-47b4211a0883",
+   "question": "Pilots uses aneroid barometer to know the height above sea level because",
+   "option": {
+    "a": "Very accurate",
+    "b": "Small and convenient",
+    "c": "Heavy and huge",
+    "d": "Costly"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b0945ec4-61cf-4b33-a0ff-d2a0f6de0290",
+   "question": "A light ray passing from air into water at an angle of 30º from the normal in air would",
+   "option": {
+    "a": "make an angle greater than 300\n in water surface",
+    "b": "be completely absorbed by the water surface",
+    "c": "be completely reflected by the water surface",
+    "d": "make an angle less than 300\n from the normal in water"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "dc7e2438-8284-4e21-a72e-c7a5855864b7",
+   "question": "A solid cube of aluminum is 1.5cm on each edge. The density of aluminum is 2700kgm⁻³. Find the mass of the cube.",
+   "option": {
+    "a": "7.5g",
+    "b": "9.1g",
+    "c": "12.0g",
+    "d": "15.0g"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6d0293e7-1a78-4361-866b-e61e513e036b",
+   "question": "The value of R required to make the galvanometer measure voltage up to 40V in the diagram above is?",
+   "option": {
+    "a": "1885Ω",
+    "b": "1990Ω",
+    "c": "1995Ω",
+    "d": "1100Ω"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/physics_physics_6d0293e7-1a78-4361-866b-e61e513e036b.png",
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "ec407716-eb84-4bec-b7cc-192352609b64",
+   "question": "5 X 10⁻³kg of liquid at its boiling point is evaporated in 20s by the heat generated by a resistor of 2Ω when a current of 10A is used. The specific latent heat of vaporization of the liquid is",
+   "option": {
+    "a": "8.0 x 10⁴Jkg⁻¹",
+    "b": "8.0 x 10⁵Jkg⁻¹",
+    "c": "8.0 x 10⁶Jkg⁻¹",
+    "d": "8.0 x 10⁷Jkg⁻¹"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a0bfabfe-d46a-4028-b1a6-9a677171bc2e",
+   "question": "If the S.V.P of water vapour was 13.5mmHg at 33ºC and 7.3mmHg at 7ºC. Find the percentage relative humidity of the air on a day when average air temperature was 33ºC and dew point was 7ºC.",
+   "option": {
+    "a": "55%",
+    "b": "60%",
+    "c": "54%",
+    "d": "51%"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6a927ea3-b869-43a5-8c66-ff04154381a4",
+   "question": "Electrolysis can be investigated using",
+   "option": {
+    "a": "Voltmeter",
+    "b": "Ammeter",
+    "c": "Galvanometer",
+    "d": "Voltameter"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "1045cb05-f174-44dd-b09c-da6fafb08919",
+   "question": "A wheelbarrow inclined at 60º to the horizontal is pushed with a force of 150N. What is the horizontal component of the applied force",
+   "option": {
+    "a": "130N",
+    "b": "75N",
+    "c": "60N",
+    "d": "50N"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7bd58c99-22e1-4cb9-baf7-dc98ac56dd5e",
+   "question": "In a solar panel, solar beam is concentrated by using",
+   "option": {
+    "a": "Concave mirror",
+    "b": "Convex mirror",
+    "c": "Plane mirror",
+    "d": "Triangular mirror"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9a7c2f7f-52f1-4e60-b801-0419b3a44730",
+   "question": "A rectifier is a device that changes",
+   "option": {
+    "a": "D.C to D.C",
+    "b": "D.C to A.C",
+    "c": "A.C to A.C",
+    "d": "A.C to D.C"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "061eb4f7-7b9e-48d0-91c7-cf5a1d819f54",
+   "question": "The dimension of young's modulus, E is given by",
+   "option": {
+    "a": "MLT⁻¹",
+    "b": "MT⁻²",
+    "c": "ML⁻¹T⁻²",
+    "d": "M⁻¹T"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a39bf286-dfdb-41e3-865d-a815d37e7e3f",
+   "question": "The moon's acceleration due to gravity is 1/6 of the earth's value. The weight of a bowling ball on the moon would be",
+   "option": {
+    "a": "6 times its weight on the earth",
+    "b": "1/6 of its weight on the earth",
+    "c": "36 times its weight on the earth",
+    "d": "equal to its weight on the earth"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b59c142a-9a2f-431c-9163-31d172023e25",
+   "question": "If a sheet of an insulating material is inserted between the plates of an air capacitor, the capacitance will",
+   "option": {
+    "a": "become zero",
+    "b": "decrease",
+    "c": "increase",
+    "d": "remain unchanged"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "936a3e67-7e59-4d1a-baa9-c6120fddd62c",
+   "question": "288KJ is conducted across two opposite faces of a 3m cube of temperature gradient 90°Cm⁻¹ in 7200s. Calculate the thermal conductivity.",
+   "option": {
+    "a": "4.9 x 10⁻²Wm⁻¹k⁻¹",
+    "b": "5.0 x 10⁻²Wm⁻¹k⁻¹",
+    "c": "5.2 x 10⁻²Wm⁻¹k⁻¹",
+    "d": "5.1 x 10⁻²Wm⁻¹k⁻¹"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "c452e7db-f291-4039-b0d7-dab80e201bb6",
+   "question": "A sonometer's fundamental note is 50Hz, what is the new frequency when the tension is four times the original?",
+   "option": {
+    "a": "25Hz",
+    "b": "100Hz",
+    "c": "200Hz",
+    "d": "250Hz"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d5b5378d-477b-4ba6-9e14-3dbd57edf2f3",
+   "question": "Which of the following is not a part of model rocket?",
+   "option": {
+    "a": "The body tube",
+    "b": "The nose cones",
+    "c": "The fin",
+    "d": "Not recovery devices"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "44069783-a390-45ac-82e4-ae99265088be",
+   "question": "A thick glass tumbler cracks when boiling water is poured into it because",
+   "option": {
+    "a": "The inside expands more rapidly than the outside",
+    "b": "The inside expands less rapidly than the outside",
+    "c": "The expansion is even",
+    "d": "It does not expand"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "01001d1f-aa94-4297-a676-41287d96790a",
+   "question": "How much joules of heat are given out when a piece of iron, of mass 60g and specific heat capacity 460JKg⁻¹K⁻¹, cools from 75ºC to 35ºC",
+   "option": {
+    "a": "1000J",
+    "b": "1050J",
+    "c": "1067J",
+    "d": "1104J"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f83c03fc-3200-4590-a8c0-28ed13e8cb06",
+   "question": "The energy of light of frequency 2.0 x 10¹⁵Hz is (h = 6.63 x 10⁻³⁴Js)",
+   "option": {
+    "a": ". 3.33 x 10⁻¹⁸J",
+    "b": "1.33 x 10⁻¹⁸J",
+    "c": "1.33 x 10⁻¹⁹J",
+    "d": "3.33 x 10⁻¹⁹J"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a84f6342-e4b2-48f2-8d6f-9dab8c1b681c",
+   "question": "A mass of gas at 40mmHg is heated from 298k to 348k at constant volume. Cal the pressure exerted by the gas.",
+   "option": {
+    "a": "50.21mmHg",
+    "b": "46.71mmHg",
+    "c": "42.35mmHg",
+    "d": "35.12mmHg"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "282c21b3-ce43-498c-be5b-8af88102ce15",
+   "question": "The distance between two successive crests of a water wave is 0.25m. If a particle on the surface of the water makes four complete vertical oscillations in one second. Calculate the speed of the wave.",
+   "option": {
+    "a": "4ms⁻¹",
+    "b": "3ms⁻¹",
+    "c": "2ms⁻¹",
+    "d": "1ms⁻¹"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6240134c-c27c-4192-a736-aef8d950d79d",
+   "question": "The thermometer whose thermometric property is change in volume with temperature is",
+   "option": {
+    "a": "Resistance thermometer",
+    "b": "Thermocouple",
+    "c": "Bimetallic thermometer",
+    "d": "Liquid-in-glass thermometer"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "061bd6a9-ac28-4974-bbdf-521b75ea65b4",
+   "question": "In a series resonant circuit, the current flowing in the circuit is",
+   "option": {
+    "a": "maximum",
+    "b": "minimum",
+    "c": "zero",
+    "d": "unaffected"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d2fa8245-fc1e-4c9b-ae24-be20324713f0",
+   "question": "If a body in linear motion changes from point P to Q, the motion is",
+   "option": {
+    "a": "Translational",
+    "b": "Rotational",
+    "c": "Simple harmonic",
+    "d": "Circular"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a901bf34-28f6-4de2-a349-304a4b766e45",
+   "question": "Which of these gas laws is equivalent to workdone",
+   "option": {
+    "a": "Charle's law",
+    "b": "Pressure law",
+    "c": "Boyle's law",
+    "d": "Gay Lussac's law"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0358c48a-9876-49c8-a42f-992f47751a1f",
+   "question": "The process of adding impurities to a semiconductor material to increase its conductivity is",
+   "option": {
+    "a": "Rectification",
+    "b": "Emission",
+    "c": "Doping",
+    "d": "Stabilization"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0187ad5e-70ee-45b8-8c34-ec880a121ee1",
+   "question": "A load of 300N is to be lifted by a machine with a velocity ratio of 2 and an efficiency of 60%. What effort will be applied to lift the load?",
+   "option": {
+    "a": "100N",
+    "b": "150N",
+    "c": "250N",
+    "d": "400N"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e9fe4792-fb76-42bb-a0fb-57a4bfefe058",
+   "question": "The average translational kinetic energy of gas molecules depends on",
+   "option": {
+    "a": "Temperature only",
+    "b": "Number of moles and temperature",
+    "c": "Pressure and temperature",
+    "d": "Pressure only"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9283fce4-0efb-4f73-b8a1-496817955efb",
+   "question": "The fourth overtone of a closed pipes is 900Hz, its fundamental frequency is",
+   "option": {
+    "a": "50Hz",
+    "b": "100Hz",
+    "c": "200Hz",
+    "d": "400Hz"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e71cb523-b429-4490-942a-3b6af9da2555",
+   "question": "A cell of internal resistance of 2Ω supplies current through a resistor, X. If the efficiency of the cell is 75%, find the value of X.",
+   "option": {
+    "a": "2Ω",
+    "b": "4Ω",
+    "c": "6Ω",
+    "d": "8Ω"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "895d0e80-410e-47fb-b065-e3099c4f1056",
+   "question": "In voltage measurement, the potentiometer is preferred to voltmeter because it",
+   "option": {
+    "a": "has a wider range",
+    "b": "consumes negligible current",
+    "c": "is bulky",
+    "d": "responds faster than voltmeter"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26319",
+   "question": "<p>A bifocal lens can be used to correct which type of defect?&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">short sightedness</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">long sightedness</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">presbyopia&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">astigmatism</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;Bifocal lenses are designed to correct presbyopia, a condition where the eye loses the ability to focus on close objects, usually due to aging. </p><p>In presbyopia, the lens of the eye becomes less flexible, making it difficult to see close objects clearly. Bifocal lenses have two distinct optical powers: one for distance vision (upper part of the lens) and one for near vision (lower part of the lens). </p><p>This dual correction helps presbyopic patients see both near and far objects clearly without needing to switch glasses.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26320",
+   "question": "<p>A car travels 8 km due north then 5 km at 60<sup>o</sup> east of north. </p><p>What is in displacement from the starting point?&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">13.21 <i>km</i></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">11.36 <i>km</i></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">8.32 <i>km</i></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">10.44 <i>km</i></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Resolve 5 km: </p><p>north = 5cos60° = 2.5 km,</p><p> east = 5sin60° = 4.33 km</p><p>Total north = 8 + 2.5</p><p> = 10.5 km</p><p>Use Pythagoras: √(10.5² + 4.33²)</p><p>= √(110.25 + 18.75)</p><p>Displacement = 11.36 km</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26321",
+   "question": "<p>An object is placed 10m in front of a plane mirror.</p><p> It is moved 8 m further away from the mirror, what will be the new image distance from the object?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">8&nbsp;<i>m</i></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">10 <i>m</i></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">18 <i>m</i></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">36 <i>m</i></span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Initial object distance from the mirror = 10 m</p><p>The object is then moved further away by an additional distance.</p><p>If the object is moved an additional 8 m away from the mirror, the new object distance is:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10 m + 8 m = 18 m</span></p><p>Since the image distance in a plane mirror equals the object distance, the image will now be 18 m behind the mirror. </p><p>Therefore, the total distance from the object to the image is:</p><p>18 m + 18 m = 36 m</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26322",
+   "question": "<p>The device used to measure the angle of dip is?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Dip protractor</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Dip circle</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Compass needle&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Sextant</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The angle of dip, also known as magnetic inclination, is the angle made by the Earth's magnetic field lines with the horizontal plane. </p><p>The dip circle is an instrument used specifically to measure this angle.</p><p> Other instruments mentioned, like the compass needle and sextant, have different uses; a compass needle measures direction, </p><p>while a sextant is used for navigation by measuring the angle between a celestial object and the horizon.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26323",
+   "question": "<p>What is the final volume of a gas with an initial volume of 546 cm<sup>3</sup> at 0<sup>o</sup>C,</p><p> if the temperature drops to -100<sup>o</sup>C</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">364 cm<sup>3</sup></span></p>",
+    "b": "<p>436 cm<sup>3</sup></p>",
+    "c": "<p>862 cm<sup>3</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">346 cm<sup>3</sup></span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given :</p><p>Initial volume (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V<sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) = 546 cm<sup>3</sup></span></p><p>Initial temperature (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) = 0°C = 273 K</span></p><p>Final temperature (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) = -100°C = 173 K</span></p><p>We need to find the final volume (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">).</span></p><p>Using Charles law</p><p>Rearrange Charles's Law to solve for&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub style=\"font-size: 10.5px;\">2</sub></span></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26324",
+   "question": "<p>Frictional force is an advantage in which of the following situations?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">stopping a car suddenly</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">holding an object firmly</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Sliding down a slide</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">walking on a slippery floor</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Frictional force is beneficial in situations where it prevents motion or provides a firm grip, such as when holding an object firmly.</p><p> Without friction, objects would easily slip out of our hands. </p><p>In options A (stopping a car suddenly) and D (walking on a slippery floor), friction also plays a role; </p><p>however, holding an object firmly (option B) is a direct and specific advantage of friction.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26325",
+   "question": "<p>Which of these materials has a very large energy gap?</p>",
+   "option": {
+    "a": "<p>Copper (Cu)&nbsp;</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Silicon (Si)&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Diamond (C)&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Graphite (C)</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The energy gap, or band gap, is the energy difference between the valence band and conduction band in a material. </p><p>Diamond, being an insulator, has a very large energy gap of about 5.5 eV,</p><p> which makes it difficult for electrons to move from the valence to the conduction band. </p><p>Copper (Cu) has no significant energy gap as it's a conductor. </p><p>Silicon (Si) has a smaller gap of about 1.1 eV as a semiconductor, and graphite (another form of carbon) has a very small or negligible band gap due to its layered structure.</p><p> Therefore, the material with the largest energy gap is diamond (option C).</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26326",
+   "question": "<p>What is the flux density of a magnetic field whose flux is 1500 μwb and a conducting surface area of 0.5 m<sup>2</sup>?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">750 μT</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">30 μT</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">300 μT</span></p>",
+    "d": "<p>3000 μT</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">B = Φ / A</span></p><p>Φ = 1500 μWb, </p><p>A = 0.5 m²</p><p>B = 1500 ÷ 0.5 </p><p>= 3000 μWb/m²</p><p>1 Wb/m² = 1 T</p><p>So B = 3000 μT</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26327",
+   "question": "<p>A body is pulled on a smooth horizontal surface with a rope at 30° to the vertical.</p><p>If the effective force pulling the body along the horizontal surface is 15 N,</p><p> Calculate the tension in the rope.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">17.3 N</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">20.0 N</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">30.0 N</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">13.0 N</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Angle is 30° to the vertical.</p><p>Horizontal force = T × sin30°</p><p>15 = T × 0.5</p><p>T = 15 ÷ 0.5</p><p>T = 30 N</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26328",
+   "question": "<p>A spherical metal ball of radius 1 cm falls with a steady velocity of 2 m/s down a viscous liquid in a container.</p><p> If the viscous force of the liquid is 0.02 N at room temperature, </p><p>calculate the coefficient of viscosity of the liquid (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">π = 3.142).</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0.021 Pa·S</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.053 Pa·S</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.010 Pa·S</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.002 Pa·S</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given</p><p>F<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>v</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= viscous force = 0.02 N</span></p><p>η = coefficient of viscosity (which we need to find)</p><p>r = radius of the sphere = 1 cm = 0.01 m</p><p>v = velocity of the sphere = 2 m/s</p><p>π = 3.142</p><p></p><p></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26329",
+   "question": "<p>If the same quantity of heat is supplied to substance P and Q</p><p> and P has temperature rise twice that of Q </p><p>and Q has a mass that is half of the mass P. </p><p>Find the ratio of the specific heat capacity of P to that of Q.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1:4</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">4:1</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1:2</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2:1</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Use Q = m × c × ΔT.</p><p>Same heat → mₚcₚΔTₚ</p><p> = mQcQΔTQ.</p><p>Given ΔTₚ = 2ΔTQ and mQ = ½mₚ.</p><p>Substitute and simplify → 2cₚ </p><p>= ½cQ.</p><p>Multiply both sides → cₚ : cQ </p><p>= 1 : 4.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26330",
+   "question": "<p>If a virtual image appears larger than the object and is formed on the same side as the object,</p><p> the possible mirror/lens used is?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Concave lens</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Convex lens</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Concave mirror</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Convex mirror</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A concave mirror can produce a virtual, larger image when the object is placed between the mirror and its focal point. </p><p>Convex mirrors and concave lenses only produce virtual, diminished images, </p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">while convex lenses form a virtual image only when the object is within the focal length, </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">which does not enlarge in the same way as a concave mirror.</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26331",
+   "question": "<p>Calculate the energy stored in an inductor of inductance 10mH when a current of 8 A flows through.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">6.4 × 10</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup style=\"font-size: 10.5px;\">−3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6.4 × 10</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup style=\"font-size: 10.5px;\">−1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J</span></p>",
+    "c": "<p>3.2 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3.2 × 10</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup style=\"font-size: 10.5px;\">−2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Where:</p><p>L = 10mH = 0.01H</p><p>I = 8A</p><p><br></p><p><br></p><p></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26332",
+   "question": "<p>The displacement of a particle is given as s = 2x<sup>3</sup> + 5x – 4, </p><p>find the equation for its velocity.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">6x<sup>2</sup> + 5x</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6x<sup>2</sup> + 5</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2x<sup>3</sup> + 5x – 4</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">6x<sup>3</sup> + 5x - 4</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Velocity is the derivative of displacement&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">s with respect to&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x:</span></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26333",
+   "question": "<p>The volume of a gas at 25<sup>o</sup>C is said to be doubled at</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">556 K</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">596 K</span></p>",
+    "c": "<p>273 K</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">334 K</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Using Charles's Law,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V ∝ T. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the volume doubles, then:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26334",
+   "question": "<p>To prevent electric appliances from damage, all but one of these is commonly used.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">fuse</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">surge protector</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">overload protectors and relays</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">switch</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Switches are used to turn appliances on and off, but they do not protect against electrical surges, overload, or short circuits. </p><p>Fuses, surge protectors, and overload protectors help protect electrical appliances from damage due to excessive current, voltage spikes, or other electrical faults.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26335",
+   "question": "<p>Pascal's law of pressure transmissibility in applicable to which of these Devices?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Hydraulic lift</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Siphon&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Hydrometer&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Hygrometer</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Pascal’s law states that pressure applied to a confined fluid is transmitted undiminished in all directions.</p><p> This principle is applied in hydraulic lifts, where a small force applied to a fluid in a narrow cylinder is transmitted to lift heavier objects in a larger cylinder.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26336",
+   "question": "<p>How long does it take a 7.50W rated filament to convert 0.01 kg of water at 100<sup>o</sup>C to steam?</p><p> [Specific latent heat of vapour of steam = 2.20×10<sup>6</sup>Jkg<sup>-1</sup>]</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">60.20 min</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">29.33 min</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">52.25 min</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">48.89 min</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>where:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q is the energy required,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m is the mass of the water,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L is the specific latent heat of vaporization.</span></p><p>Given:</p><p>m = 0.01kg</p><p>L = 2.20 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>6</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J/kg</span></p><p></p><p></p><p></p><p>t = 2933.33/60 = 48.89 minutes</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26337",
+   "question": "<p>For two traveling waves to form a standing waves, the waves must have the same:</p><p> I. Frequency </p><p>II. Wavelength </p><p>III. Amplitude </p><p>IV. Direction.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I and II</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I and III</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I, II and III</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I, II, III and IV</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>For a standing wave to form, two waves must have the same frequency, wavelength, and amplitude but travel in opposite directions. </p><p>Direction doesn’t have to be the same, as opposite directions are required to interfere constructively and destructively.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26338",
+   "question": "<p>If the mass of an object attached to the spring of a simple harmonic oscillator is doubled, </p><p>what is the ratio of the new period to the old one?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1 /√2</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">√2</span></p>",
+    "c": "<p>2</p>",
+    "d": "<p>1/2</p>"
+   },
+   "answer": "b",
+   "solution": "<p>T = 2π√(m/k).</p><p>New mass = 2m.</p><p>New period = 2π√(2m/k).</p><p>Divide new by old </p><p>→ √(2m/k) ÷ √(m/k).</p><p>Result = √2</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26339",
+   "question": "<p>A uniform solid cube material of sides 10cm has a mass of 700g. </p><p>What percentage of its volume will be submerged in water?</p><p>(relative density of water 1g/cm<sup>3</sup>)</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">50%</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">60%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">70%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">80%</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Side of the cube = 10 cm</p><p>Mass of the cube = 700 g</p><p>Relative density of water = 1 g/cm<sup>3</sup></p><p></p><p><br></p><p></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26340",
+   "question": "<p>The energy transfer process that is mostly clearly associated with a temperature difference is&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">convection&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">radiation&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">conduction&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">convection and radiation</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Energy transfer that is directly associated with a temperature difference occurs via conduction, </p><p>as it involves the transfer of thermal energy through direct contact.</p><p> Here’s how each option relates to temperature difference:</p><p>Conduction: Requires a temperature difference between objects in direct contact and transfers energy from hotter to cooler regions.</p><p>Convection: Involves the movement of fluid particles and is not solely dependent on direct contact.</p><p>Radiation: Can occur without a medium and does not require direct contact; it transfers energy through electromagnetic waves.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Conduction most directly aligns with a temperature difference.</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26341",
+   "question": "<p>The flow of blood in human body is based on the heat transfer process known as</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;heat convection</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">heat conduction</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">heat radiation</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">heat evaporation</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Convection is the process of heat transfer that involves the movement of fluids (liquids or gases). </p><p>Blood flow in the body helps distribute heat, which is an example of convection:</p><p>As blood circulates, it carries heat away from warmer parts of the body to cooler areas, helping to maintain a stable internal temperature.</p><p>Conduction and radiation do not involve the fluid movement needed to transfer heat in the bloodstream.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26342",
+   "question": "<p>The amount of energy per unit mass that must be transferred as heat when a substance completely undergoes a phase change is described as</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">heat of vapourization</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">heat of fusion</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">heat of sublimation</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">heat of transformation</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The heat required for a substance to undergo a phase change (such as melting or boiling) without changing temperature is called the heat of transformation.</p><p> This term encompasses:</p><p>Heat of vaporization: The energy needed to convert a liquid to gas.</p><p>Heat of fusion: The energy required to change a solid to liquid.</p><p>The heat of transformation refers generally to energy involved in phase changes without a temperature increase.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26343",
+   "question": "<p>Which of the following statement is NOT TRUE?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Lying on a bed of nails is more comfortable than sitting on the same bed&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">An ideal fluid has internal frictional force between its adjacent layers</span></p>",
+    "c": "<p>When a fluid is at rest in a container, all portions of the fluid must be in static equilibrium with respect to the observe</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">A change in pressure applied to an enclosed fluid is transmitted to every point of the fluid and to the walls the container.</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>An ideal fluid is defined as having no viscosity (internal friction) and no resistance to shear stress. </p><p>This means that an ideal fluid has no internal frictional forces between its adjacent layers.</p><p> Therefore, statement B is not true.</p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26344",
+   "question": "<p>The function of a moderator in a clear reactor is to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">slow down energy neutrons</span></p>",
+    "b": "<p>increase the chain reaction</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">moderate the number nuclei available for the chain reaction</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">increase the number of fissionable nuclei.</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a nuclear reactor, the purpose of a moderator is to slow down fast-moving neutrons. </p><p>When neutrons are slowed to thermal energies, they are more likely to induce further fission reactions in the fissionable nuclei (like Uranium-235 or Plutonium-239). </p><p>This increases the efficiency of the chain reaction by allowing the neutrons to be more easily absorbed by the fuel. </p><p>Moderators are typically materials like water or graphite, which slow down neutrons without capturing them.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26345",
+   "question": "<p>Which of the following statement is correct?</p><p> I. A freely suspended magnet always aligns in the North-South direction</p><p> II. The magnetic line of force due to a bar magnet cannot intersect at all</p><p> III. In Fleming's left hand rule, the middle finger represent the direction of magnetic field</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I only&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I and II only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;I, II and III only</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A freely suspended magnet always aligns in the North-South direction.</p><p>This is correct, as a magnet aligns with the Earth's magnetic field, pointing north-south.</p><p>The magnetic lines of force due to a bar magnet cannot intersect at all.</p><p>This is also correct because if magnetic field lines were to intersect,</p><p> it would imply that there are two different directions for the magnetic field at the same point, which is impossible.</p><p>In Fleming's left-hand rule, the middle finger represents the direction of the magnetic field.</p><p>This statement is incorrect. </p><p>In Fleming's left-hand rule, the middle finger represents the direction of the current, not the magnetic field.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26346",
+   "question": "<p>The magnetic flux in a coil changes from 20 x 10<sup>-1</sup> wb to 12×10<sup>-1 </sup>in 0.2s.</p><p> Calculate the value of the induced emf in the coil.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">0.4V&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.04 V</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4 V</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">40 V</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>where:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔΦ is the change in magnetic flux,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Δt is the time interval over which the change occurs.</span></p><p>Given:</p><p>Initial magnetic flux,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Φ</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>initial&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20 × 10</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Wb=2.0Wb</span></p><p>Final magnetic flux,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Φ</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>final</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;=12 × 10&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Wb=1.2Wb</span></p><p>Time interval,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Δt = 0.2s</span></p><p></p><p></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_physics_26347",
+   "question": "<p>A 1.60 × 10<sup>-19</sup> C ion is accelerated from rest through a potential difference of 0.75kV to a speed of 8.5x104 m/s.</p><p> Calculate the mass of this ion.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1.67 × 10<sup>-27</sup> kg</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;9.11 × 10<sup>-31</sup> kg</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">3.32 x 10<sup>-26</sup> kg</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">4.84 × 10<sup>-20</sup> kg</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use qV = ½mv².</p><p>Substitute → m = (2qV)/v².</p><p>Put values → m </p><p>= (2 × 1.60×10⁻¹⁹ × 750) / (8.5×10⁴)².</p><p>Square velocity → (8.5×10⁴)² </p><p>= 7.225×10⁹.</p><p>Divide → m</p><p> = 3.32 × 10⁻²⁶ kg.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26348",
+   "question": "<p>Which of the following circuit exhibits maximum power dissipation?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pure inductive circuit</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pure capacitive circuit</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Pure resistive circuit</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Combined capacitive and inductive circuit</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In an AC circuit, maximum power is dissipated in a pure resistive circuit because power dissipation depends on resistance. </p><p>In a pure resistive circuit, the current and voltage are in phase, meaning the entire current contributes to power dissipation, </p><p>with power calculated as&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐼</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑅.</span></p><p>In contrast:</p><p>Inductive and capacitive circuits store energy in magnetic and electric fields, respectively, and do not dissipate power in ideal conditions.</p><p>Combined inductive and capacitive circuits can exhibit reactive power where energy is alternately stored and released, with no net power dissipation.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26349",
+   "question": "<p>An object is placed at 20 cm in front of a concave mirror produces a threefold magnitude real image. </p><p>Obtain the focal length of the mirror.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">15cm</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6.6cm</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">7.5cm</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">10cm</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Magnification m = v/u = 3</p><p>u = 20 cm&nbsp;</p><p>v = 3 × 20</p><p> = 60 cm</p><p>Use mirror formula: 1/f = 1/u + 1/v</p><p>1/f = 1/20 + 1/60</p><p> = 4/60</p><p>f = 60/4</p><p> = 15 cm</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26350",
+   "question": "<p>Which of the following is not as a consequence or application of the phenomenon of the total internal reflection?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Brilliance of the diamond&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Working of optical fibre</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Mirage on a hot summer day</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Difference between real and apparent dept.</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Total internal reflection is a phenomenon that occurs when light travels from a denser to a less dense medium at an angle greater than the critical angle, </p><p>resulting in light reflecting entirely within the medium. Applications include:</p><p>Brilliance of diamonds: Due to multiple internal reflections.</p><p>Optical fibers: Used in telecommunications.</p><p>Mirages: An effect seen in hot environments.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26351",
+   "question": "<p>A hypermetropic person with near point 0.75m wears a spectacle of power 2.5D, the new near point is now?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">0.26 m</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.75</span><span style=\"letter-spacing: 0.4992px;\">m</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.86 m</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.17 m</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Power P = 2.5 D</p><p>Focal length f = 1/P = 1/2.5 = 0.4 m</p><p>Use: 1/f = 1/v − 1/u</p><p>1/0.4 = 1/v − 1/0.75</p><p>Solve to get v ≈ 0.26 m</p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26352",
+   "question": "<p>Which of the following has the largest number of free electrons?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pure semiconductor&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Impure semiconductor</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Insulator&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Conductor</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Conductors have the largest number of free electrons among the given options. </p><p>This high density of free electrons allows conductors, such as metals, to carry electric current efficiently, </p><p>as the electrons can move freely within the material in response to an electric field.&nbsp;</p><p>Pure semiconductor: Has a moderate number of free electrons, which are much fewer than in a conductor. In a pure semiconductor (like silicon), </p><p>electrons are tightly bound to atoms, and only a small number become free when thermal energy is applied.</p><p>Impure semiconductor: Doping a semiconductor with impurities (like phosphorus or boron in silicon) increases the number of free electrons or holes. </p><p>However, even doped semiconductors do not reach the level of free electron density found in conductors.</p><p>Insulator: Insulators have very few free electrons, as electrons are tightly bound to atoms. This makes them poor conductors of electricity.</p><p>Conductor: Has a very high density of free electrons, making it the best option for a material with the largest number of free electrons.</p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26353",
+   "question": "<p>In a PN junction diode</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">the current in the forward biased condition is generally very small</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;the current in the reversed biased condition is generally very high.&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The current in the reverse biased condition is generally very small&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The forward biased current is very small in comparison to reverse biased current.</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In a PN junction diode:</p><p>Forward Bias Condition: When the diode is forward biased (positive voltage applied to the P side and negative to the N side),</p><p> the depletion region becomes narrow, allowing current to flow easily across the junction.</p><p>This results in a significant current in the forward direction once the forward voltage threshold is reached.</p><p>Reverse Bias Condition: When the diode is reverse biased (positive voltage applied to the N side and negative to the P side),</p><p> the depletion region widens, creating a high resistance that prevents current flow. </p><p>In this condition, only a very small leakage current flows, typically in the microampere range, due to minority carriers.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26354",
+   "question": "<p>In photoelectricity, the stopping potential of a fast-moving photoelectron is&nbsp;</p><p>I. independent of frequency of incident photon&nbsp;</p><p>II. Independent of wavelength of the incident photon&nbsp;</p><p>Ill. Independent of the intensity of incident photon</p><p>Which of the statements above is/are true?&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I only&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">III only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I and II only</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Stopping potential depends on frequency.</p><p>Frequency and wavelength are related.</p><p>So it is not independent of them.</p><p>It does not depend on intensity.</p><p>Only statement III is true.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26355",
+   "question": "<p>A string of mass 2500 g and length 20 m is under a tension of 2x102 N. </p><p>If it is strucked at one end and produce a disturbance,</p><p> the disturbance will reach the other end in&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1.0 s</span></p>",
+    "b": "<p>0.5 s</p>",
+    "c": "<p>2.0 s</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3.2 s</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p><p>v is the wave speed,</p><p>T is the tension in the string,</p><p>𝜇&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">is the mass per unit length of the string.</span></p><p></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26356",
+   "question": "<p>A man's voice is usually different from a woman's voice mainly due to the difference in their</p>",
+   "option": {
+    "a": "<p>pitch</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">quality&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">loudness&nbsp;</span></p>",
+    "d": "<p>wavelength&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The primary difference between a man's and a woman's voice is due to pitch, which is determined by the frequency of the sound produced by the vocal cords. </p><p>Generally, men have thicker and longer vocal cords, which produce lower frequencies, resulting in a lower pitch. </p><p>Women, on the other hand, have shorter and thinner vocal cords, leading to higher frequencies and thus a higher pitch. </p><p>While factors like quality, loudness, and wavelength also play roles, </p><p>pitch is the most significant factor that differentiates a man’s voice from a woman’s.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26357",
+   "question": "<p>Railway lines, 25 m long, are being laid when the temperature is 15 °C. </p><p>Gaps of 1.8 cm are being left between them. </p><p>At which temperature will they its coefficient of linear expansivity is&nbsp; 1.2 × 10-5<sup>o</sup>C</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">55°C</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">50°C</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">75<sup>o</sup>C</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">110<sup>o</sup>C</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>where:</p><p>ΔL is the change in length,</p><p>L is the original length of the railway line,</p><p>α is the coefficient of linear expansivity,</p><p>ΔT is the change in temperature.</p><p>Given Data:</p><p>Original length of the railway line,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L = 25m</span></p><p>Gap left between rails,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔL = 1.8cm = 0.018m (convert cm to meters)</span></p><p>Coefficient of linear expansivity,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">α = 1.2 × 10</span><sup style=\"letter-spacing: 0.0312rem;\">-5 o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span></p><p>Initial temperature,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>initia</sub>l&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 15</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span></p><p></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_26358",
+   "question": "<p>The escape velocity of a body&nbsp;</p><p>I. Varies directly as its mass</p><p> II. Varies inversely is its mass </p><p>III. Varies directly as the square root of its mass</p><p> IV. Does depend on its mass.</p><p>Which of the above statement is true?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I only</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;II only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;III only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">IV only</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Escape velocity v = √(2GM/R).</p><p>Mass of the body is not in the formula.</p><p>Only mass of the planet matters.</p><p>So it does not depend on the body’s mass.</p><p>Statement IV is correct.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
 }

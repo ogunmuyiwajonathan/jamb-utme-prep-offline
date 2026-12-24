@@ -1,0 +1,1448 @@
+{
+ "subject": "english",
+ "year": 2003,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 90,
+ "data": [
+  {
+   "id": "jambpro_english_38350",
+   "question": "<p>The woman is one of the&nbsp;________&nbsp;of the society.</p>",
+   "option": {
+    "a": "<p>elites</p>",
+    "b": "<p>elitists</p>",
+    "c": "<p>elitist</p>",
+    "d": "<p>elite</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The structure “one of the …” must be followed by a plural noun. “Elites” is the plural form referring to people of high status in society. So: “The woman is one of the elites of the society.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38351",
+   "question": "<p>Adika&nbsp;________&nbsp;a message from the club regularly.</p>",
+   "option": {
+    "a": "<p>has received</p>",
+    "b": "<p>had received</p>",
+    "c": "<p>receives</p>",
+    "d": "<p>receive</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The adverb “regularly” shows a habitual action in the present, so we use simple present: “Adika receives a message from the club regularly.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38352",
+   "question": "<p>The armed robbers went into the house and robbed the three&nbsp;________.</p>",
+   "option": {
+    "a": "<p>women occupants.</p>",
+    "b": "<p>women's occupants.</p>",
+    "c": "<p>woman's occupants.</p>",
+    "d": "<p>woman occupants.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>“Three” needs a plural noun (“women”), and “occupants” already shows possession by context, so no apostrophe is needed. Correct sentence: “...robbed the three women occupants.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38353",
+   "question": "<p>How is the new editor&nbsp;________&nbsp;on with his work?</p>",
+   "option": {
+    "a": "<p>going</p>",
+    "b": "<p>moving</p>",
+    "c": "<p>pushing</p>",
+    "d": "<p>getting</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;The natural English expression is “get on (with)” meaning “cope/progress/manage.” So: “How is the new editor getting on with his work?”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38354",
+   "question": "<p>The doctor asked the patient what&nbsp;________.</p>",
+   "option": {
+    "a": "<p>the problem was.</p>",
+    "b": "<p>the problem is.</p>",
+    "c": "<p>is your problem.</p>",
+    "d": "<p>is the problem.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>After “asked … what …” in reported/indirect speech, we use statement word order (subject before verb) and usually backshift to past: “what the problem was.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38355",
+   "question": "<p>He put&nbsp;________&nbsp;in a basket.</p>",
+   "option": {
+    "a": "<p>white dozen eggs</p>",
+    "b": "<p>white dozen egg</p>",
+    "c": "<p>dozen white eggs</p>",
+    "d": "<p>dozen white egg</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The correct order is quantity → description → noun. We say “a/dozen white eggs,” not “white dozen eggs.” So: “He put dozen white eggs in a basket.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38356",
+   "question": "<p>If you would do me this favour, I&nbsp;________&nbsp;be very grateful.</p>",
+   "option": {
+    "a": "<p>shall</p>",
+    "b": "<p>would</p>",
+    "c": "<p>should</p>",
+    "d": "<p>will</p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;In polite/formal English, we match “If you would do me this favour” with “I should be very grateful.” This is the traditional polite conditional form.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38357",
+   "question": "<p>Ali plays&nbsp;________&nbsp;violin with remarkable skill.</p>",
+   "option": {
+    "a": "<p>the</p>",
+    "b": "<p>a</p>",
+    "c": "<p>their</p>",
+    "d": "<p>some</p>"
+   },
+   "answer": "a",
+   "solution": "<p>With musical instruments, we normally use “the” in standard English: “Ali plays the violin…”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38358",
+   "question": "<p>The sergeant spoke to me in a&nbsp;________&nbsp;manner.</p>",
+   "option": {
+    "a": "<p>course</p>",
+    "b": "<p>casual</p>",
+    "c": "<p>coarse</p>",
+    "d": "<p>coerce</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“Coarse” means rough or rude, which fits “manner.” So: “The sergeant spoke to me in a coarse manner.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38359",
+   "question": "<p>Four weeks&nbsp;________&nbsp;enough for the police to conclude their investigation.</p>",
+   "option": {
+    "a": "<p>is</p>",
+    "b": "<p>has been</p>",
+    "c": "<p>are</p>",
+    "d": "<p>were</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A period of time used as a single unit (here, “four weeks”) is treated as singular. So: “Four weeks is enough…”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38361",
+   "question": "'I can't stand people prying into my private life,' Ladi said&nbsp;________&nbsp;agreed Agbenu.",
+   "option": {
+    "a": "<p>Me too</p>",
+    "b": "<p>I also</p>",
+    "c": "<p>Likewise myself</p>",
+    "d": "<p>Me neither</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Ladi made a negative statement (“I can’t stand…”). To agree with a negative, we use “Me neither.” So: “... Ladi said. ‘Me neither,’ agreed Ag</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38362",
+   "question": "<p>As Obande does not know anyone in this city, he hopes that some kind&nbsp;________&nbsp;will put him up for the night.</p>",
+   "option": {
+    "a": "<p>inhabitants</p>",
+    "b": "<p>men</p>",
+    "c": "<p>individuals</p>",
+    "d": "<p>man</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;The idiomatic expression is “some kind man/woman/person” (singular) even though “some” is used. So: “...he hopes that some kind man will put him up for the night.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38363",
+   "question": "<p>Idakwo ran&nbsp;________&nbsp;miss the train.</p>",
+   "option": {
+    "a": "<p>lest he will</p>",
+    "b": "<p>least he may</p>",
+    "c": "<p>lest the almost</p>",
+    "d": "<p>lest he should</p>"
+   },
+   "answer": "d",
+   "solution": "<p>After “lest” (meaning “for fear that / in order not to”), we use a subjunctive-like form: “lest he should miss the train.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38364",
+   "question": "<p>The candidate's charisma should be a&nbsp;________&nbsp;factor in winning the election.</p>",
+   "option": {
+    "a": "<p>determinate</p>",
+    "b": "<p>determinant</p>",
+    "c": "<p>determinable</p>",
+    "d": "<p>determining</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The fixed expression is “a determining factor” (a factor that influences the result). So: “...should be a determining factor in winning the election.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38365",
+   "question": "<p>It was a free-for-all, and the students were blamed for taking the law&nbsp;________.</p>",
+   "option": {
+    "a": "<p>in their hands</p>",
+    "b": "<p>into their hands</p>",
+    "c": "<p>in their own hands</p>",
+    "d": "<p>into their own hands</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The idiom is “to take the law into one’s own hands” (to act without legal authority). So the full sentence is: “...blamed for taking the law into their own hands.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38366",
+   "question": "<p>It is often&nbsp;________&nbsp;that inflation&nbsp;________&nbsp;from too much money chasing very few goods.</p>",
+   "option": {
+    "a": "<p>said/result</p>",
+    "b": "<p>say/result</p>",
+    "c": "<p>say/resulted</p>",
+    "d": "<p>said/results</p>"
+   },
+   "answer": "d",
+   "solution": "<p>We need passive + present simple: “It is often said…” and the general economic statement takes present simple: “inflation results…” So: “It is often said that inflation results from…”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38367",
+   "question": "<p>Three-quarters of the people in the village&nbsp;________&nbsp;killed, but only half of their huts&nbsp;________&nbsp;affected.</p>",
+   "option": {
+    "a": "<p>was/was</p>",
+    "b": "<p>were/was</p>",
+    "c": "<p>were/were</p>",
+    "d": "<p>was/were</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“Three-quarters of the people” refers to people → plural → were. “Half of their huts” also refers to huts (plural) → were. So: “...were killed, but only half of their huts were affected.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38368",
+   "question": "<p>Be careful not to&nbsp;________&nbsp;this money.</p>",
+   "option": {
+    "a": "<p>loose</p>",
+    "b": "<p>loss</p>",
+    "c": "<p>lost</p>",
+    "d": "<p>lose</p>"
+   },
+   "answer": "d",
+   "solution": "<p>We need the verb “lose” (to misplace or no longer have). The others are adjective/noun/past form. So: “Be careful not to lose this money.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38369",
+   "question": "<p>Nowadays, many graduates are not well disposed to teaching&nbsp;________.</p>",
+   "option": {
+    "a": "<p>aren't they?</p>",
+    "b": "<p>do they?</p>",
+    "c": "<p>are they?</p>",
+    "d": "<p>they are?</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The main statement is negative (“are not”), so the question tag must be positive: “...are they?”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38370",
+   "question": "<p>The reason why he was not offered admission was&nbsp;________&nbsp;his results could be found.</p>",
+   "option": {
+    "a": "<p>when</p>",
+    "b": "<p>owing to</p>",
+    "c": "<p>that</p>",
+    "d": "<p>because</p>"
+   },
+   "answer": "c",
+   "solution": "<p>After “The reason … was,” we normally use “that” to introduce the explanation: “The reason … was that his results could be found.” (The sentence seems to be missing “not,” but with the options given, “that” is the correct linker.)</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38371",
+   "question": "<p>My classmate&nbsp;________&nbsp;I haven't seen for years, wrote to me last week.</p>",
+   "option": {
+    "a": "which",
+    "b": "<p>whom</p>",
+    "c": "<p>whose</p>",
+    "d": "<p>that</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The pronoun is the object of “haven’t seen,” so we use “whom”: “My classmate, whom I haven’t seen for years, wrote to me last week.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38372",
+   "question": "<p>It is bad to take&nbsp;________&nbsp;property without permission.</p>",
+   "option": {
+    "a": "<p>someone's else</p>",
+    "b": "<p>someone's else's</p>",
+    "c": "<p>someones'</p>",
+    "d": "<p>someone else's</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The correct possessive form is “someone else’s” (else stays with someone; ’s goes at the end). So: “...to take someone else’s property...”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38373",
+   "question": "<p>I have the&nbsp;________&nbsp;of meeting the president.</p>",
+   "option": {
+    "a": "<p>privelege</p>",
+    "b": "<p>privilege</p>",
+    "c": "<p>previlege</p>",
+    "d": "<p>priviledge</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The correct spelling is p-r-i-v-i-l-e-g-e → “privilege.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38374",
+   "question": "<p>If you saw the photograph of the man&nbsp;________, you be able to identify him?</p>",
+   "option": {
+    "a": "<p>would&nbsp;</p>",
+    "b": "<p>could</p>",
+    "c": "<p>can</p>",
+    "d": "<p>will</p>"
+   },
+   "answer": "a",
+   "solution": "<p>This is a second conditional (unreal/hypothetical): “If you saw…, would you be able…?”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38379",
+   "question": "<p>tee<mark>th</mark></p>",
+   "option": {
+    "a": "<p>tank</p>",
+    "b": "<p>thought</p>",
+    "c": "<p>though</p>",
+    "d": "<p>taught</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The “th” in “teeth” is /θ/ (voiceless). “Thought” also has /θ/. “Though” has /ð/ (voiced), and “tank”/“taught” don’t have /θ/.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38380",
+   "question": "<p>co<mark>n</mark>crete</p>",
+   "option": {
+    "a": "<p>consider</p>",
+    "b": "<p>attend</p>",
+    "c": "<p>anxious</p>",
+    "d": "<p>concern</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In “concrete” the n is pronounced /ŋ/ before c (/ˈkɒŋkriːt/). “Anxious” also has /ŋk/ (/ˈæŋkʃəs/), so it matches.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38381",
+   "question": "<p>The President SPOKE to the press.&nbsp;</p>",
+   "option": {
+    "a": "<p>Did the President speak to the press?</p>",
+    "b": "<p>Who spoke to the press?</p>",
+    "c": "<p>Did the President write to the press?</p>",
+    "d": "<p>Are these the pressmen that the President spoke to?</p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;The stress on SPOKE contrasts it with another possible action (e.g. “write”). So the related question is the one that challenges the verb.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_38382",
+   "question": "<p>My MOTHER served rice and fresh fish stew for dinner.</p>",
+   "option": {
+    "a": "<p>Did your mother serve rice and fresh stew for lunch?</p>",
+    "b": "<p>What kind of stew did your mother serve for dinner?</p>",
+    "c": "<p>Who served rice and fresh fish stew for dinner?</p>",
+    "d": "<p>What kind of meal did your mother serve for dinner?</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The stress on MOTHER shows we are emphasizing who did it, so the matching question is the one asking who.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_38383",
+   "question": "<p>From what she said, one may <mark>infer</mark> that she does not like the course.</p>",
+   "option": {
+    "a": "<p>realize</p>",
+    "b": "<p>agree</p>",
+    "c": "<p>suppose</p>",
+    "d": "<p>deduce</p>"
+   },
+   "answer": "d",
+   "solution": "<p>To infer is to <b>deduce</b>/draw a conclusion from evidence or hints.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38384",
+   "question": "<p>The man's story sounded <mark>plausible</mark> to his audience.</p>",
+   "option": {
+    "a": "<p>credulous</p>",
+    "b": "<p>credible</p>",
+    "c": "<p>entertaining</p>",
+    "d": "<p>fantastic</p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;Plausible means “seeming reasonable or believable,” which is closest to <b>credible</b>.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38385",
+   "question": "<p>The leader has the <mark>unstinting</mark> support of his party.</p>",
+   "option": {
+    "a": "<p>laudable</p>",
+    "b": "<p>unsparing</p>",
+    "c": "<p>cautious</p>",
+    "d": "<p>uninspiring</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Unstinting means giving freely or generously, without holding back. Unsparing carries the same idea of not being mean or limited in what you give.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38386",
+   "question": "<p>There was a <mark>glut</mark> of oil on the market.</p>",
+   "option": {
+    "a": "<p>an accumulation</p>",
+    "b": "<p>an increase in</p>",
+    "c": "<p>a variety</p>",
+    "d": "<p>an abundance of</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Glut means too much of something — an oversupply. An abundance of is the closest in meaning.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38387",
+   "question": "<p>The company is to <mark>shed</mark> three thousand staff this year.</p>",
+   "option": {
+    "a": "<p>lay off</p>",
+    "b": "<p>placate</p>",
+    "c": "<p>demote</p>",
+    "d": "<p>throw up</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To shed in this context means to get rid of or reduce, especially workers or excess things. <b>Lay off </b>means to dismiss workers, so it’s the closest.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38388",
+   "question": "<p>The carpenter built a <mark>commodious</mark> wardrobe.</p>",
+   "option": {
+    "a": "<p>wide</p>",
+    "b": "<p>spacious</p>",
+    "c": "<p>gigantic</p>",
+    "d": "<p>small</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Commodious means roomy, comfortable, having plenty of space — same idea as <b>spacious</b>.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38389",
+   "question": "<p>Before announcing his retirement, Ochima resolved to settle an <mark>account</mark> with the bank.</p>",
+   "option": {
+    "a": "<p>retire his loans from</p>",
+    "b": "<p>pay back all he owes</p>",
+    "c": "<p>get back at</p>",
+    "d": "<p>close his account with</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In this usage, account (often “to settle/clear his account”) means to settle debts or pay what is owed.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38390",
+   "question": "<p>Publishing as a business venture has become a hot <mark>potato</mark> in Nigeria.</p>",
+   "option": {
+    "a": "<p>expensive</p>",
+    "b": "<p>unacceptable</p>",
+    "c": "<p>unpleasant</p>",
+    "d": "<p>profitable</p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;In expressions like “a hot potato,” potato refers to a difficult or awkward/unpleasant issue that people don’t want to handle. So unpleasant is the closest.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38391",
+   "question": "<p>The <mark>essence</mark> of governance is to seek the good and well-being of the majority of the people.&nbsp;</p>",
+   "option": {
+    "a": "<p>goal</p>",
+    "b": "<p>secret</p>",
+    "c": "<p>importance</p>",
+    "d": "<p>characteristic</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Essence is the core nature or defining quality of something — what makes it what it is. That’s closest to <b>characteristic</b>.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38392",
+   "question": "<p>The boys knew that a storm was <mark>imminent</mark>.</p>",
+   "option": {
+    "a": "<p>threatening</p>",
+    "b": "<p>encroaching</p>",
+    "c": "<p>impending</p>",
+    "d": "<p>possible</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Imminent means something is about to happen very soon. <b>Impending </b>carries the same idea of being close or soon to occur.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38393",
+   "question": "<p>The nurse was in favour of <mark>voluntary euthanasia</mark>.</p>",
+   "option": {
+    "a": "<p>a sleeping pill</p>",
+    "b": "<p>a major operation</p>",
+    "c": "<p>a simple operation</p>",
+    "d": "<p>a painless death</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Voluntary euthanasia is when a person chooses to end their life to relieve suffering, usually through a painless medical procedure.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38394",
+   "question": "<p>He shared his room with a person whose behaviour was quite <mark>nauseating</mark>.</p>",
+   "option": {
+    "a": "<p>disgraceful</p>",
+    "b": "<p>disgusting</p>",
+    "c": "<p>disrespectful</p>",
+    "d": "<p>discouraging</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Nauseating means causing a feeling of sickness or revulsion — something that turns your stomach. That’s closest to disgusting.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38395",
+   "question": "<p>The <mark>cynics</mark> feared that the nation's nascent democracy would fail.</p>",
+   "option": {
+    "a": "<p>critics</p>",
+    "b": "<p>illusionists</p>",
+    "c": "<p>delinquents</p>",
+    "d": "<p>pessimists</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;Cynics are people who believe others act mostly out of selfish motives and they doubt people’s sincerity — that’s very close to being pessimistic about human behaviour.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38396",
+   "question": "<p>The party supporters <mark>vilified</mark> the Chairman for the role he played in the crisis that rocked the party.</p>",
+   "option": {
+    "a": "challenged",
+    "b": "<p>elected</p>",
+    "c": "<p>impeached</p>",
+    "d": "<p>condemned</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Vilified means spoken about very harshly or unfairly criticized, often to damage someone’s reputation. That’s closest to condemned.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38397",
+   "question": "<p>Choose the option that has a different consonant sound from the others.</p>",
+   "option": {
+    "a": "<p>chef</p>",
+    "b": "<p>shoe</p>",
+    "c": "<p>chief&nbsp;</p>",
+    "d": "<p>ocean</p>"
+   },
+   "answer": "c",
+   "solution": "<p>chef, shoe, and ocean all have the /ʃ/ sound (as in “sh”). Chief has the /tʃ/ sound (as in “ch”), so it’s the odd one out.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_38400",
+   "question": "<p>In spite of his humble beginning, Audu now throws his weight around.</p>",
+   "option": {
+    "a": "<p>Despite his obvious poverty, Audu is a proud man.</p>",
+    "b": "<p>Audu is arrogant despite his simple upbringing.</p>",
+    "c": "<p>From his poor background, Audu is now a rich man.</p>",
+    "d": "<p>His noble birth notwithstanding, Audu is s corrupt man.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Throws his weight around means he now behaves in a bossy or arrogant way. The sentence contrasts this with his humble beginning.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38401",
+   "question": "<p>Ngozi has always considered her father to be an impassioned man.</p>",
+   "option": {
+    "a": "<p>Her father is an emotional man.</p>",
+    "b": "<p>Her father is a very strict man.</p>",
+    "c": "<p>Her father is a very lively man.</p>",
+    "d": "<p>Her father is a disciplined man.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Impassioned means full of strong feeling or emotion.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38402",
+   "question": "<p>The manager paid us in hard currency.</p>",
+   "option": {
+    "a": "<p>We were paid in foreign currency.</p>",
+    "b": "<p>We were paid in dollars and pounds sterling.</p>",
+    "c": "<p>We were paid in a strong and stable currency.</p>",
+    "d": "<p>We were paid in new notes.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Hard currency means money that keeps its value and is widely accepted internationally.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38403",
+   "question": "<p>The elders rebuked Olu for taking issue with his principal.</p>",
+   "option": {
+    "a": "<p>Olu was reprimanded for arguing with his principal.</p>",
+    "b": "<p>Olu was cautioned for shouting at his principal.</p>",
+    "c": "<p>Olu was blamed for issuing a statement denying his principal.</p>",
+    "d": "<p>Olu was scolded for acting in collusion with his principal.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To take issue with someone means to disagree or argue with them. The elders rebuked him for that.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38404",
+   "question": "<p>If he went to London, he would see the Queen.</p>",
+   "option": {
+    "a": "<p>He would like to see the queen when he goes to London.</p>",
+    "b": "<p>He did not see the queen when he went to London.</p>",
+    "c": "<p>When he goes to London, he will see the Queen.</p>",
+    "d": "<p>He did not go to London and he did not see the Queen.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The sentence is a hypothetical (If + past, would + verb). It implies the condition didn’t happen, so the result didn’t happen.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38405",
+   "question": "<p>mark<mark>e</mark>t</p>",
+   "option": {
+    "a": "<p>enter</p>",
+    "b": "<p>bachelor</p>",
+    "c": "<p>mortgage</p>",
+    "d": "<p>get</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In Nigerian English, “market” is often pronounced with the short /a/ sound (as in “back”), which is closest to the vowel in “bachelor.” The others have different vowel sounds.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38406",
+   "question": "<p>c<mark>olo</mark>nel</p>",
+   "option": {
+    "a": "<strike>c</strike>olony",
+    "b": "<p>goal</p>",
+    "c": "<p>girl</p>",
+    "d": "<p>golden</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Colonel is pronounced like /ˈkɜː-nəl/ (same vowel as “girl”), not like “colony” or “golden.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38407",
+   "question": "<p>t<mark>e</mark>nd</p>",
+   "option": {
+    "a": "<p>caned</p>",
+    "b": "<p>earned</p>",
+    "c": "<p>turned</p>",
+    "d": "<p>jeopardy</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Tend has the short /e/ sound (like “ten”). Jeopardy also begins with that /e/ sound, unlike the others.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38408",
+   "question": "typist",
+   "option": {
+    "a": "superb",
+    "b": "propose",
+    "c": "rebel(verb)",
+    "d": "<p>refuse(noun)</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Typist is stressed on the first syllable (TY-pist). Refuse (noun) is also first-syllable stressed (RE-fuse).</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that has the same stress pattern as the given word."
+  },
+  {
+   "id": "jambpro_english_38409",
+   "question": "<p>cement</p>",
+   "option": {
+    "a": "<p>include</p>",
+    "b": "<p>perfect(adjective)</p>",
+    "c": "<p>employ(noun)</p>",
+    "d": "<p>interest</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Cement (ce-MENT) is stressed on the second syllable. Include (in-CLUDE) also has stress on the second syllable.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option that has the same stress pattern as the given word."
+  },
+  {
+   "id": "jambpro_english_38410",
+   "question": "<p>The company has continued to <mark>monopolize</mark> the distribution of the products.</p>",
+   "option": {
+    "a": "<p>liberalize</p>",
+    "b": "<p>centralize</p>",
+    "c": "<p>regularize</p>",
+    "d": "<p>specialize</p>"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;To monopolize is to keep control to yourself alone; to liberalize is to open it up so others can participate.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38411",
+   "question": "<p>The witness decided to <mark>conceal</mark> the evidence.</p>",
+   "option": {
+    "a": "<p>destroy</p>",
+    "b": "<p>waive</p>",
+    "c": "<p>divulge</p>",
+    "d": "<p>hide</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Conceal means to hide something; divulge means to reveal or make it known — the direct opposite.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38412",
+   "question": "<p>The members of the congregation were <mark>inspired</mark> by the sermon.</p>",
+   "option": {
+    "a": "<p>disenchanted</p>",
+    "b": "<p>disorientated</p>",
+    "c": "<p>enthralled</p>",
+    "d": "<p>bewitched</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Inspired means filled with enthusiasm or motivation; disenchanted means no longer excited or impressed — the opposite feeling.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38413",
+   "question": "<p>The agency has sworn to deal with all the <mark>apostles</mark> of the confederation.</p>",
+   "option": {
+    "a": "<p>protagonists</p>",
+    "b": "<p>opponents</p>",
+    "c": "<p>proponents</p>",
+    "d": "<p>apostates</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Apostles are devoted followers or advocates; apostates are people who abandon or renounce what they once believed — the direct opposite.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38414",
+   "question": "<p>A <mark>conservative</mark> estimate put the number of missing persons at forty.</p>",
+   "option": {
+    "a": "<p>An incorrect</p>",
+    "b": "<p>A primitive</p>",
+    "c": "<p>An accurate</p>",
+    "d": "<p>A rough</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Conservative can mean careful, controlled, not extreme. <b>Rough </b>suggests the opposite — not careful or restrained.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38415",
+   "question": "<p>He is well known for his <mark>inordinate</mark> ambition.</p>",
+   "option": {
+    "a": "<p>moderate</p>",
+    "b": "<p>excessive</p>",
+    "c": "<p>sound</p>",
+    "d": "<p>passionate</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Inordinate means excessive or too much; moderate means reasonable or within limits — the opposite.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38416",
+   "question": "<p>Students could be <mark>timid</mark>.</p>",
+   "option": {
+    "a": "<p>pugnacious</p>",
+    "b": "<p>covetous</p>",
+    "c": "<p>friendly</p>",
+    "d": "<p>bold</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Timid means shy or lacking courage; <b>bold </b>means confident and courageous — direct opposite.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38417",
+   "question": "<p>Toyin is married to an <mark>impatient</mark>, self-centered man.</p>",
+   "option": {
+    "a": "<p>an edgy</p>",
+    "b": "<p>a tolerable</p>",
+    "c": "<p>a tolerant</p>",
+    "d": "<p>a fretful</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Impatient means unable to wait calmly; tolerant means able to endure or wait without annoyance — the opposite.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38418",
+   "question": "<p>I am <mark>loath</mark> to do the assignment.</p>",
+   "option": {
+    "a": "<p>unwilling</p>",
+    "b": "<p>dying</p>",
+    "c": "<p>willing</p>",
+    "d": "<p>waiting</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Loath means unwilling or reluctant; willing is the direct opposite.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38419",
+   "question": "<p>The labour leader's <mark>recalcitrant</mark> stance was applauded.</p>",
+   "option": {
+    "a": "<p>well-informed</p>",
+    "b": "<p>uncompromising</p>",
+    "c": "<p>stubborn</p>",
+    "d": "<p>flexible</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Recalcitrant means stubborn and resistant to control; <b>flexible </b>means willing to bend or cooperate — the opposite.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38420",
+   "question": "<p>Only those who are <mark>gullible</mark>&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">fall victim to his trickery.</span></p>",
+   "option": {
+    "a": "<p>devastated</p>",
+    "b": "<p>courteous</p>",
+    "c": "<p>astute</p>",
+    "d": "<p>saucy</p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;Gullible means easily deceived or too trusting. <b>Astute </b>means sharp, perceptive, and not easily fooled — the direct opposite.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38421",
+   "question": "<p><mark>Gregarious</mark> animals can be found in the zoo.</p>",
+   "option": {
+    "a": "<p>Tame</p>",
+    "b": "<p>Lonely</p>",
+    "c": "<p>Wild</p>",
+    "d": "<p>Various</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Gregarious means sociable and liking company; <b>lonely </b>means without company — the opposite.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38422",
+   "question": "<p>The doctor examined the patient <mark>painstakingly</mark>.</p>",
+   "option": {
+    "a": "<p>professionally</p>",
+    "b": "<p>carefully</p>",
+    "c": "<p>perfunctorily</p>",
+    "d": "<p>painfully</p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;Painstakingly means doing something with great care and attention; perfunctorily means doing it quickly or mechanically, without care — the opposite.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38423",
+   "question": "<p>Agbenu was <mark>ecstatic</mark> about her result.</p>",
+   "option": {
+    "a": "<p>mad</p>",
+    "b": "<p>dispassionate</p>",
+    "c": "<p>sad</p>",
+    "d": "<p>pessimistic</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Ecstatic means extremely happy; <b>sad </b>is the direct emotional opposite.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38424",
+   "question": "<p>The view expressed by the writer in the last paragraph is that:</p>",
+   "option": {
+    "a": "<p>More people now abstain from drinking and smoking</p>",
+    "b": "<p>More people appear to take to drinking&nbsp; and smoking</p>",
+    "c": "<p>Sales of alcohol and tobacco products have improved tremendously</p>",
+    "d": "<p>The number of alcoholics and smokers is certainly increasing</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The passage says “there seems to be a <strong data-start=\"124\" data-end=\"142\" data-is-only-node=\"\">growing number</strong> of alcohol consumers and cigarette smokers,” which means the trend is upward, not that people are abstaining. It doesn’t say they’ve become alcoholics, just that more people are taking to it.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Attitudes towards the smoking of cigarettes and the consumption of alcohol may be used to illustrate typical African ethics. Apart from the fact that smoking has now been linked with lung cancer, the African moralist has always regarded smoking as an indication of moral degradation. A number of people have accepted the moralist idea on smoking. Some have refrained from smoking, and those who could influence others, such as parents and religious leaders, have also exerted their influence to prevent others from smoking. On the other hand, a good many people have remained indifferent to the moralist view and have continued to smoke. The same argument has been applied to the consumption of alcohol as a sign of wretchedness. The moralist holds the view that anybody who forms the habit of consuming alcohol will never do well in life. While this may be true in respect of a few people in society, the fear of the moralist has not been justified. However, the economist is primarily interested in the habit of smoking and the consumption of alcohol insofar as they give satisfaction to smokers and drinkers and so generate the supply of and demand for tobacco and alcohol. The economist is interested in knowing how many packets of cigarettes are consumed and to what extent an increase or fall in consumption could affect production, that is, supply. Similarly, he is interested in knowing how much beer is consumed and how the supply of beer will adjust to the demand for it. He examines the habits and the pressures that can lead to the readjustment of wants and the reallocation of resources to cover the wants.</p><p>Some moral principles associated with religion tend to lead to economic problems. Followers of certain religions are expected not to consume pork, take alcohol, or smoke tobacco. Devotees of some religious groups, on the other hand, can eat pork, while others are expected to abstain from alcohol and smoking. Strict observance of these moral rules could cripple the breweries, the cigarette factories, and some businesses. However, there seems to be a growing number of alcohol consumers and cigarette smokers – a development which should be of interest to the economist.</p><div><br></div>"
+  },
+  {
+   "id": "jambpro_english_38425",
+   "question": "<p>The positions maintained by the moralist and the economist can be described as being:</p>",
+   "option": {
+    "a": "<p>Very agreeable</p>",
+    "b": "<p>At variance&nbsp;</p>",
+    "c": "<p>Very passionate</p>",
+    "d": "<p>Quite difference</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In the passage, the moralist condemns smoking/drinking on moral grounds, but the economist looks at them as economic activities that create demand and supply. Their views don’t agree — they <strong data-start=\"244\" data-end=\"256\" data-is-only-node=\"\">conflict</strong>. That is what <strong data-start=\"271\" data-end=\"288\">“at variance”</strong> means.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">Attitudes\r\ntowards the smoking of cigarettes and the consumption of alcohol may be used to\r\nillustrate typical African ethics. Apart from the fact that smoking has now\r\nbeen linked with lung cancer, the African moralist has always regarded smoking\r\nas an indication of moral degradation. A number of people have accepted the\r\nmoralist idea on smoking. Some have refrained from smoking, and those who could\r\ninfluence others, such as parents and religious leaders, have also exerted\r\ntheir influence to prevent others from smoking. On the other hand, a good many\r\npeople have remained indifferent to the moralist view and have continued to\r\nsmoke. The same argument has been applied to the consumption of alcohol as a\r\nsign of wretchedness. The moralist holds the view that anybody who forms the\r\nhabit of consuming alcohol will never do well in life. While this may be true\r\nin respect of a few people in society, the fear of the moralist has not been\r\njustified. However, the economist is primarily interested in the habit of\r\nsmoking and the consumption of alcohol insofar as they give satisfaction to\r\nsmokers and drinkers and so generate the supply of and demand for tobacco and\r\nalcohol. The economist is interested in knowing how many packets of cigarettes\r\nare consumed and to what extent an increase or fall in consumption could affect\r\nproduction, that is, supply. Similarly, he is interested in knowing how much\r\nbeer is consumed and how the supply of beer will adjust to the demand for it.\r\nHe examines the habits and the pressures that can lead to the readjustment of\r\nwants and the reallocation of resources to cover the wants.<o:p></o:p></span></p><p>\r\n\r\n</p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">Some moral\r\nprinciples associated with religion tend to lead to economic problems.\r\nFollowers of certain religions are expected not to consume pork, take alcohol,\r\nor smoke tobacco. Devotees of some religious groups, on the other hand, can eat\r\npork, while others are expected to abstain from alcohol and smoking. Strict\r\nobservance of these moral rules could cripple the breweries, the cigarette\r\nfactories, and some businesses. However, there\r\nseems&nbsp;to&nbsp;be&nbsp;a&nbsp;growing number of alcohol consumers and cigarette\r\nsmokers – a development which should be of interest to the economist.<o:p></o:p></span></p>"
+  },
+  {
+   "id": "jambpro_english_38427",
+   "question": "<p>According to the passage, the moralist idea is that:</p>",
+   "option": {
+    "a": "<p>The smoking of cigarettes is bad and unacceptable.</p>",
+    "b": "<p>Smoking is not good, but a little alcohol may be permitted.</p>",
+    "c": "<p>It is typically African not to smoke cigarettes.</p><p><br></p>",
+    "d": "<p>People should accept a point of view only when they are convinced.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The passage says “the African moralist has always regarded smoking as an indication of <strong data-start=\"175\" data-end=\"196\" data-is-only-node=\"\">moral degradation</strong>” and that alcohol, too, is seen as a sign of wretchedness. So the moralist’s position is clearly that smoking is morally wrong, not that “a little” is okay or that it’s just “typically African.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">Attitudes\r\ntowards the smoking of cigarettes and the consumption of alcohol may be used to\r\nillustrate typical African ethics. Apart from the fact that smoking has now\r\nbeen linked with lung cancer, the African moralist has always regarded smoking\r\nas an indication of moral degradation. A number of people have accepted the\r\nmoralist idea on smoking. Some have refrained from smoking, and those who could\r\ninfluence others, such as parents and religious leaders, have also exerted\r\ntheir influence to prevent others from smoking. On the other hand, a good many\r\npeople have remained indifferent to the moralist view and have continued to\r\nsmoke. The same argument has been applied to the consumption of alcohol as a\r\nsign of wretchedness. The moralist holds the view that anybody who forms the\r\nhabit of consuming alcohol will never do well in life. While this may be true\r\nin respect of a few people in society, the fear of the moralist has not been\r\njustified. However, the economist is primarily interested in the habit of\r\nsmoking and the consumption of alcohol insofar as they give satisfaction to\r\nsmokers and drinkers and so generate the supply of and demand for tobacco and\r\nalcohol. The economist is interested in knowing how many packets of cigarettes\r\nare consumed and to what extent an increase or fall in consumption could affect\r\nproduction, that is, supply. Similarly, he is interested in knowing how much\r\nbeer is consumed and how the supply of beer will adjust to the demand for it.\r\nHe examines the habits and the pressures that can lead to the readjustment of\r\nwants and the reallocation of resources to cover the wants.<o:p></o:p></span></p><p>\r\n\r\n</p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">Some moral\r\nprinciples associated with religion tend to lead to economic problems.\r\nFollowers of certain religions are expected not to consume pork, take alcohol,\r\nor smoke tobacco. Devotees of some religious groups, on the other hand, can eat\r\npork, while others are expected to abstain from alcohol and smoking. Strict\r\nobservance of these moral rules could cripple the breweries, the cigarette\r\nfactories, and some businesses. However, there\r\nseems&nbsp;to&nbsp;be&nbsp;a&nbsp;growing number of alcohol consumers and cigarette\r\nsmokers – a development which should be of interest to the economist.<o:p></o:p></span></p>"
+  },
+  {
+   "id": "jambpro_english_38428",
+   "question": "<p>It can be concluded from the passage that morality, religion and economy are:</p>",
+   "option": {
+    "a": "<p>Certainly different</p>",
+    "b": "<p>Somewhat interconnected</p>",
+    "c": "<p>Clearly interconnected</p>",
+    "d": "<p>Certainly unrelated</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The passage shows that moral and religious rules (no alcohol, no smoking) can affect economic activities (breweries, cigarette factories), but it doesn’t say they are the same thing — just that <strong data-start=\"253\" data-end=\"284\" data-is-only-node=\"\">one can influence the other</strong>.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">Attitudes\r\ntowards the smoking of cigarettes and the consumption of alcohol may be used to\r\nillustrate typical African ethics. Apart from the fact that smoking has now\r\nbeen linked with lung cancer, the African moralist has always regarded smoking\r\nas an indication of moral degradation. A number of people have accepted the\r\nmoralist idea on smoking. Some have refrained from smoking, and those who could\r\ninfluence others, such as parents and religious leaders, have also exerted\r\ntheir influence to prevent others from smoking. On the other hand, a good many\r\npeople have remained indifferent to the moralist view and have continued to\r\nsmoke. The same argument has been applied to the consumption of alcohol as a\r\nsign of wretchedness. The moralist holds the view that anybody who forms the\r\nhabit of consuming alcohol will never do well in life. While this may be true\r\nin respect of a few people in society, the fear of the moralist has not been\r\njustified. However, the economist is primarily interested in the habit of\r\nsmoking and the consumption of alcohol insofar as they give satisfaction to\r\nsmokers and drinkers and so generate the supply of and demand for tobacco and\r\nalcohol. The economist is interested in knowing how many packets of cigarettes\r\nare consumed and to what extent an increase or fall in consumption could affect\r\nproduction, that is, supply. Similarly, he is interested in knowing how much\r\nbeer is consumed and how the supply of beer will adjust to the demand for it.\r\nHe examines the habits and the pressures that can lead to the readjustment of\r\nwants and the reallocation of resources to cover the wants.<o:p></o:p></span></p><p>\r\n\r\n</p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">Some moral\r\nprinciples associated with religion tend to lead to economic problems.\r\nFollowers of certain religions are expected not to consume pork, take alcohol,\r\nor smoke tobacco. Devotees of some religious groups, on the other hand, can eat\r\npork, while others are expected to abstain from alcohol and smoking. Strict\r\nobservance of these moral rules could cripple the breweries, the cigarette\r\nfactories, and some businesses. However, there\r\nseems&nbsp;to&nbsp;be&nbsp;a&nbsp;growing number of alcohol consumers and cigarette\r\nsmokers – a development which should be of interest to the economist.<o:p></o:p></span></p>"
+  },
+  {
+   "id": "jambpro_english_38429",
+   "question": "<p>From the passage, it can be concluded that the writer:</p>",
+   "option": {
+    "a": "<p>Was certain about the Eagle's chance&nbsp;</p>",
+    "b": "<p>Was optimistic about the chance of the Eagles</p>",
+    "c": "<p>Did not fancy the Eagle's chance&nbsp;</p>",
+    "d": "<p>Was non-committal about the chances of the Eagles</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The writer says the hope was “very much alive” and that with corrections (stronger defence, better strikers, use of reserves) Nigeria could advance. That’s not certainty, but it’s clear optimism.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p class=\"MsoNormal\" style=\"text-align:justify\">The 2002 World Cup Competition, also called Korea/Japan 2002, kicked off with a match between defending champions, France, and the Senegalese national team from Africa. Nobody had given the Senegalese any chance against the star-studded defending champions, but the 1-0 scoreline in favour of Senegal showed that African football can no longer be taken for granted.</p><p class=\"MsoNormal\" style=\"text-align:justify\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This shocking defeat of France had raised African's hopes of going beyond the first round of the tournament. So, when the Super Eagles of Nigeria filed out against Argentina on the morning of Sunday, June 2, 2002, many Nigerian football enthusiasts delayed attending church service to watch the match live on television. As expected, the Super Eagles put up strong resistance to the Argentinian challenge and the day would not have ended on a sombre note for Nigeria if the momentum had been sustained throughout the match.</span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The hope of going beyond the first round, though precarious, was very much alive as the Eagles were expected to defeat their next opponents, Sweden and England. But some shortcomings in the Nigerian national team needed to be rectified to brighten their chances against their next opponents.</span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First, the defence needed to be strengthened to prevent the opponents from incessantly terrorizing the goalkeeper.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Then the strikers also needed to improve on their lackluster performance against Argentina, since every Nigerian expected them to overwhelm their next opponents in the opening round. Lastly, rather than gamble with unfit players, a more creative use of the reserves would be necessary to smooth the way to the next round.</span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If World Cup debutants, Senegal, could nurse the hope of playing in the knock-out stages of the tournament, then the Eagles should soar instead of being intimidated by big names, for no team is invincible.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38431",
+   "question": "<p>Which of the following captures the writer's suggestion on how the Eagle's could improve their performance in subsequent matches?</p>",
+   "option": {
+    "a": "<p>Good coaching, more strikers and more defenders.</p>",
+    "b": "<p>Better goalkeeping, a better attack and a stronger midfield.</p>",
+    "c": "<p>Replacement of injured players, stronger attackers and a rugged defence.</p>",
+    "d": "<p>Fair officiating, good goalkeeping, and fast players.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage says (1) the defence must be strengthened, (2) the strikers must improve, and (3) unfit players shouldn’t be used — reserves should be used instead. That matches this option exactly.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\">The 2002 World Cup Competition, also called Korea/Japan 2002, kicked off with a match between defending champions, France, and the Senegalese national team from Africa. Nobody had given the Senegalese any chance against the star-studded defending champions, but the 1-0 scoreline in favour of Senegal showed that African football can no longer be taken for granted.</p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This shocking defeat of France had raised African's hopes of going beyond the first round of the tournament. So, when the Super Eagles of Nigeria filed out against Argentina on the morning of Sunday, June 2, 2002, many Nigerian football enthusiasts delayed attending church service to watch the match live on television. As expected, the Super Eagles put up strong resistance to the Argentinian challenge and the day would not have ended on a sombre note for Nigeria if the momentum had been sustained throughout the match.</span></p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The hope of going beyond the first round, though precarious, was very much alive as the Eagles were expected to defeat their next opponents, Sweden and England. But some shortcomings in the Nigerian national team needed to be rectified to brighten their chances against their next opponents.</span></p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First, the defence needed to be strengthened to prevent the opponents from incessantly terrorizing the goalkeeper.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Then the strikers also needed to improve on their lackluster performance against Argentina, since every Nigerian expected them to overwhelm their next opponents in the opening round. Lastly, rather than gamble with unfit players, a more creative use of the reserves would be necessary to smooth the way to the next round.</span></p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If World Cup debutants, Senegal, could nurse the hope of playing in the knock-out stages of the tournament, then the Eagles should soar instead of being intimidated by big names, for no team is invincible.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38432",
+   "question": "<p>From the argument in the last paragraph, it can be concluded that the Eagle's were:</p>",
+   "option": {
+    "a": "<p>Not as strong as the Senegalese team</p>",
+    "b": "<p>Not sure of getting to the next round&nbsp; of the tournament</p>",
+    "c": "<p>More experienced than the Senegalese team</p>",
+    "d": "<p>More timid and goal-shy than their opponents</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The writer says their hope was “precarious” and urges them not to be intimidated since “no team is invincible.” That shows some doubt, not confidence.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\">The 2002 World Cup Competition, also called Korea/Japan 2002, kicked off with a match between defending champions, France, and the Senegalese national team from Africa. Nobody had given the Senegalese any chance against the star-studded defending champions, but the 1-0 scoreline in favour of Senegal showed that African football can no longer be taken for granted.</p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This shocking defeat of France had raised African's hopes of going beyond the first round of the tournament. So, when the Super Eagles of Nigeria filed out against Argentina on the morning of Sunday, June 2, 2002, many Nigerian football enthusiasts delayed attending church service to watch the match live on television. As expected, the Super Eagles put up strong resistance to the Argentinian challenge and the day would not have ended on a sombre note for Nigeria if the momentum had been sustained throughout the match.</span></p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The hope of going beyond the first round, though precarious, was very much alive as the Eagles were expected to defeat their next opponents, Sweden and England. But some shortcomings in the Nigerian national team needed to be rectified to brighten their chances against their next opponents.</span></p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First, the defence needed to be strengthened to prevent the opponents from incessantly terrorizing the goalkeeper.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Then the strikers also needed to improve on their lackluster performance against Argentina, since every Nigerian expected them to overwhelm their next opponents in the opening round. Lastly, rather than gamble with unfit players, a more creative use of the reserves would be necessary to smooth the way to the next round.</span></p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If World Cup debutants, Senegal, could nurse the hope of playing in the knock-out stages of the tournament, then the Eagles should soar instead of being intimidated by big names, for no team is invincible.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38433",
+   "question": "<p>The word debutants, as used in the passage, mean:</p>",
+   "option": {
+    "a": "<p>Giant Killers</p>",
+    "b": "<p>First-timers</p>",
+    "c": "<p>Heard-fighters</p>",
+    "d": "<p>Underdogs</p>"
+   },
+   "answer": "b",
+   "solution": "<p>“Debutants” means those appearing or participating <strong data-start=\"107\" data-end=\"129\" data-is-only-node=\"\">for the first time</strong> — in this case, Senegal’s first World Cup.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\">The 2002 World Cup Competition, also called Korea/Japan 2002, kicked off with a match between defending champions, France, and the Senegalese national team from Africa. Nobody had given the Senegalese any chance against the star-studded defending champions, but the 1-0 scoreline in favour of Senegal showed that African football can no longer be taken for granted.</p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This shocking defeat of France had raised African's hopes of going beyond the first round of the tournament. So, when the Super Eagles of Nigeria filed out against Argentina on the morning of Sunday, June 2, 2002, many Nigerian football enthusiasts delayed attending church service to watch the match live on television. As expected, the Super Eagles put up strong resistance to the Argentinian challenge and the day would not have ended on a sombre note for Nigeria if the momentum had been sustained throughout the match.</span></p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The hope of going beyond the first round, though precarious, was very much alive as the Eagles were expected to defeat their next opponents, Sweden and England. But some shortcomings in the Nigerian national team needed to be rectified to brighten their chances against their next opponents.</span></p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First, the defence needed to be strengthened to prevent the opponents from incessantly terrorizing the goalkeeper.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Then the strikers also needed to improve on their lackluster performance against Argentina, since every Nigerian expected them to overwhelm their next opponents in the opening round. Lastly, rather than gamble with unfit players, a more creative use of the reserves would be necessary to smooth the way to the next round.</span></p><p class=\"MsoNormal\" style=\"letter-spacing: 0.4992px; text-align: justify;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If World Cup debutants, Senegal, could nurse the hope of playing in the knock-out stages of the tournament, then the Eagles should soar instead of being intimidated by big names, for no team is invincible.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38434",
+   "question": "<p>The basic causes of the elimination of certain animals from the earth include:&nbsp;</p>",
+   "option": {
+    "a": "<p>Man's penchant for meat and the sale of animals for meat and hides.</p>",
+    "b": "<p>A deliberate battle against Nature and the quest for leopard skin.</p>",
+    "c": "<p>Extensive killing of animals and the fast disappearance of their favourable habitats.</p>",
+    "d": "<p>Man's decision to live in cities and the development of large farmlands.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage says only a few animals are endangered because of heavy killing, but <strong data-start=\"209\" data-end=\"217\" data-is-only-node=\"\">most</strong> are disappearing because their natural habitats are being destroyed by humans. That matches this option.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p class=\"MsoNormal\" style=\"text-align:justify\">When man evolved a conscience, his basic relationship with other animals began to change. Until then, they were broadly divided into those that ate him when they got the chance, those that he ate when he got the chance, and a third group which competed with him for food, or was otherwise a nuisance to him in the business of keeping alive.</p><p class=\"MsoNormal\" style=\"text-align:justify\">In the primitive situation, man was, therefore, basically against nature, but as the battle was progressively won, conscience crept in; the awareness of responsibility, and a failure to meet it, produced feelings of guilt. Those who live in cities and no longer need to do battle against Nature are nowadays most active for Nature.</p><p class=\"MsoNormal\" style=\"text-align:justify\">At this time, something like a thousand kinds of animals (vertebrate animals) can be said to be in danger of extinction. A few of them have been reduced to this precarious position by extensive killing, but the majority are disappearing only as fast as the particular kind of country they need for existence is itself disappearing, and all this at the hands of man, as often as not by mistake.</p><p class=\"MsoNormal\" style=\"text-align:justify\">There are three species of turtles whose future survival is menaced by the demand for turtle soup, which would hardly justify the extermination of a giant reptile whose family has existed for 200 million years. Leopards are in jeopardy because of the fashion for their skins. As they get rarer, the prices rise, and as leopard skin coats become more expensive, the demand increases. No species can long survive the price of N60,000, which a half-grown baby leopard now carries on its skin. And crocodiles, the longest surviving reptiles, are now dwindling alarmingly as a result of the fashion in crocodile skin for ladies' handbags and men's shoes.</p><p class=\"MsoNormal\" style=\"text-align:justify\">The human population explosion spreads mankind across the land surfaces of the earth at an alarming rate. There will be twice as many of us before most of us are dead. Does this mean no room for wild animals? Of course not. With ingenuity and forethought, a place can be kept for them. To destroy their habitat is as unnecessary as it would be to pull down a great cathedral in order to grow potatoes on the site. A campaign to save what remains is the concern of a new kind of Noah's Ark - the World Wildlife Fund. It does not believe that all is lost.</p><div style=\"text-align: justify;\"><br></div>"
+  },
+  {
+   "id": "jambpro_english_38435",
+   "question": "<p>From the passage; the attitude of the writer can be described as:</p>",
+   "option": {
+    "a": "<p>Pessissmistic</p>",
+    "b": "<p>Partial</p>",
+    "c": "<p>Optimistic</p>",
+    "d": "<p>Indifferent</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Even though he lists the threats, he ends by saying a place can be kept for animals and mentions the World Wildlife Fund “does not believe that all is lost,” which is a hopeful/positive view.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">When man evolved\r\na conscience, his basic relationship with other animals began to change. Until\r\nthen, they were broadly divided into those that ate him when they got the\r\nchance, those that he ate when he got the chance, and a third group which\r\ncompeted with him for food, or was otherwise a nuisance to him in the business\r\nof keeping alive.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">In the primitive\r\nsituation, man was, therefore, basically against nature, but as the battle was\r\nprogressively won, conscience crept in; the awareness of responsibility, and a\r\nfailure to meet it, produced feelings of guilt. Those who live in cities and no\r\nlonger need to do battle against Nature are nowadays most active for Nature.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">At this time, something\r\nlike a thousand kinds of animals (vertebrate animals) can be said to be in\r\ndanger of extinction. A few of them have been reduced to this precarious\r\nposition by extensive killing, but the majority are disappearing only as fast\r\nas the particular kind of country they need for existence is itself\r\ndisappearing, and all this at the hands of man, as often as not by mistake.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">There are three\r\nspecies of turtles whose future survival is menaced by the demand for turtle\r\nsoup, which would hardly justify the extermination of a giant reptile whose\r\nfamily has existed for 200 million years. Leopards are in jeopardy because of\r\nthe fashion for their skins. As they get rarer, the prices rise, and as leopard\r\nskin coats become more expensive, the demand increases. No species can long\r\nsurvive the price of N60,000, which a half-grown baby leopard now carries on\r\nits skin. And crocodiles, the longest surviving reptiles, are now dwindling\r\nalarmingly as a result of the fashion in crocodile skin for ladies' handbags\r\nand men's shoes.<o:p></o:p></span></p><p>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n</p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">The human\r\npopulation explosion spreads mankind across the land surfaces of the earth at\r\nan alarming rate. There will be twice as many of us before most of us are dead.\r\nDoes this mean no room for wild animals? Of course not. With ingenuity and\r\nforethought, a place can be kept for them. To destroy their habitat is as\r\nunnecessary as it would be to pull down a great cathedral in order to grow\r\npotatoes on the site. A campaign to save what remains is the concern of a new\r\nkind of Noah's Ark - the World Wildlife Fund. It does not believe\r\nthat&nbsp;all&nbsp;is&nbsp;lost.<o:p></o:p></span></p>"
+  },
+  {
+   "id": "jambpro_english_38437",
+   "question": "<p>The sentence <i>There will&nbsp; be twice as many of us before most of us are dead </i>means</p>",
+   "option": {
+    "a": "<p>Mankind is fast spreading across the earth.</p>",
+    "b": "<p>The population growth rate will double before our death.</p>",
+    "c": "<p>Some increase in human and animal population growth rates.</p>",
+    "d": "<p>Many of us will die as a result of the population explosion.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The writer is saying the human population will become twice its present number within the lifetime of the people now living — i.e. population will double before most of us die.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">When man evolved\r\na conscience, his basic relationship with other animals began to change. Until\r\nthen, they were broadly divided into those that ate him when they got the\r\nchance, those that he ate when he got the chance, and a third group which\r\ncompeted with him for food, or was otherwise a nuisance to him in the business\r\nof keeping alive.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">In the primitive\r\nsituation, man was, therefore, basically against nature, but as the battle was\r\nprogressively won, conscience crept in; the awareness of responsibility, and a\r\nfailure to meet it, produced feelings of guilt. Those who live in cities and no\r\nlonger need to do battle against Nature are nowadays most active for Nature.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">At this time, something\r\nlike a thousand kinds of animals (vertebrate animals) can be said to be in\r\ndanger of extinction. A few of them have been reduced to this precarious\r\nposition by extensive killing, but the majority are disappearing only as fast\r\nas the particular kind of country they need for existence is itself\r\ndisappearing, and all this at the hands of man, as often as not by mistake.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">There are three\r\nspecies of turtles whose future survival is menaced by the demand for turtle\r\nsoup, which would hardly justify the extermination of a giant reptile whose\r\nfamily has existed for 200 million years. Leopards are in jeopardy because of\r\nthe fashion for their skins. As they get rarer, the prices rise, and as leopard\r\nskin coats become more expensive, the demand increases. No species can long\r\nsurvive the price of N60,000, which a half-grown baby leopard now carries on\r\nits skin. And crocodiles, the longest surviving reptiles, are now dwindling\r\nalarmingly as a result of the fashion in crocodile skin for ladies' handbags\r\nand men's shoes.<o:p></o:p></span></p><p>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n</p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">The human\r\npopulation explosion spreads mankind across the land surfaces of the earth at\r\nan alarming rate. There will be twice as many of us before most of us are dead.\r\nDoes this mean no room for wild animals? Of course not. With ingenuity and\r\nforethought, a place can be kept for them. To destroy their habitat is as\r\nunnecessary as it would be to pull down a great cathedral in order to grow\r\npotatoes on the site. A campaign to save what remains is the concern of a new\r\nkind of Noah's Ark - the World Wildlife Fund. It does not believe\r\nthat&nbsp;all&nbsp;is&nbsp;lost.<o:p></o:p></span></p>"
+  },
+  {
+   "id": "jambpro_english_38438",
+   "question": "<p>The expression <mark>when man evolved a conscience</mark> means when</p>",
+   "option": {
+    "a": "<p>Man becomes a critical creature.</p>",
+    "b": "<p>Man acquired new habits.</p>",
+    "c": "<p>Man developed an awareness of right and wrong.</p>",
+    "d": "<p>Man's intellect improved tremendously.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;“Evolved a conscience” means man began to feel responsible and guilty — that happens when you can tell right from wrong.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">When man evolved\r\na conscience, his basic relationship with other animals began to change. Until\r\nthen, they were broadly divided into those that ate him when they got the\r\nchance, those that he ate when he got the chance, and a third group which\r\ncompeted with him for food, or was otherwise a nuisance to him in the business\r\nof keeping alive.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">In the primitive\r\nsituation, man was, therefore, basically against nature, but as the battle was\r\nprogressively won, conscience crept in; the awareness of responsibility, and a\r\nfailure to meet it, produced feelings of guilt. Those who live in cities and no\r\nlonger need to do battle against Nature are nowadays most active for Nature.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">At this time, something\r\nlike a thousand kinds of animals (vertebrate animals) can be said to be in\r\ndanger of extinction. A few of them have been reduced to this precarious\r\nposition by extensive killing, but the majority are disappearing only as fast\r\nas the particular kind of country they need for existence is itself\r\ndisappearing, and all this at the hands of man, as often as not by mistake.<o:p></o:p></span></p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">There are three\r\nspecies of turtles whose future survival is menaced by the demand for turtle\r\nsoup, which would hardly justify the extermination of a giant reptile whose\r\nfamily has existed for 200 million years. Leopards are in jeopardy because of\r\nthe fashion for their skins. As they get rarer, the prices rise, and as leopard\r\nskin coats become more expensive, the demand increases. No species can long\r\nsurvive the price of N60,000, which a half-grown baby leopard now carries on\r\nits skin. And crocodiles, the longest surviving reptiles, are now dwindling\r\nalarmingly as a result of the fashion in crocodile skin for ladies' handbags\r\nand men's shoes.<o:p></o:p></span></p><p>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n</p><p class=\"MsoNormal\" style=\"text-align:justify\"><span lang=\"EN-US\">The human\r\npopulation explosion spreads mankind across the land surfaces of the earth at\r\nan alarming rate. There will be twice as many of us before most of us are dead.\r\nDoes this mean no room for wild animals? Of course not. With ingenuity and\r\nforethought, a place can be kept for them. To destroy their habitat is as\r\nunnecessary as it would be to pull down a great cathedral in order to grow\r\npotatoes on the site. A campaign to save what remains is the concern of a new\r\nkind of Noah's Ark - the World Wildlife Fund. It does not believe\r\nthat&nbsp;all&nbsp;is&nbsp;lost.<o:p></o:p></span></p>"
+  },
+  {
+   "id": "jambpro_english_38439",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">Choose the most appropriate option for the gap numbered 1.</span></p>",
+   "option": {
+    "a": "<p>Manuscript</p>",
+    "b": "<p>Quantum</p>",
+    "c": "<p>Free</p>",
+    "d": "<p>Document</p>"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;A speech that is written out word for word and read to the audience is called a manuscript delivery.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>A prepared speech is not easy to deliver, especially if it is not written by the presenter. A&nbsp;________1________<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;delivery is one in which the speech has been written out word for word and is read to&nbsp;________2________. This kind of delivery is usually reserved for every&nbsp;________3________ occasions when exact wording is&nbsp;</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">such as the State of the Union Address or speeches before the United Nations General&nbsp;________5________. The primary advantage is that the speech may be highly&nbsp;________6________&nbsp;in terms of word choice, turns of phrase, and development of ideas. The main disadvantage is that this type of delivery is difficult to do well. Reading aloud with meaningful&nbsp;________7________&nbsp;inflections requires the speaker to be very familiar with the text. If not, the words will come out in a choppy, expressionless way. Such poor delivery could destroy any&nbsp;________8________</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;effects created by the carefully chosen&nbsp;________9________.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Lack of familiarity with the&nbsp;________10________ could also prevent the speaker from maintaining eye contact with the people being addressed.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38440",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">Choose the most appropriate option for the gap numbered 2.</span></p>",
+   "option": {
+    "a": "<p>A congregation</p>",
+    "b": "A gathering",
+    "c": "<p>An audience</p>",
+    "d": "<p>A conference</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Speeches are read “to an audience” — the general term for people listening to a speech.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"letter-spacing: 0.4992px;\">A prepared speech is not easy to deliver, especially if it is not written by the presenter. A&nbsp;</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"letter-spacing: 0.4992px;\">1</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;delivery is one in which the speech has been written out word for word and is read to&nbsp;________2________. This kind of delivery is usually reserved for every&nbsp;________3________&nbsp;occasions when exact wording is&nbsp;</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">such as the State of the Union Address or speeches before the United Nations General&nbsp;________5________. The primary advantage is that the speech may be highly&nbsp;________6________&nbsp;in terms of word choice, turns of phrase, and development of ideas. The main disadvantage is that this type of delivery is difficult to do well. Reading aloud with meaningful&nbsp;________7________&nbsp;inflections requires the speaker to be very familiar with the text. If not, the words will come out in a choppy, expressionless way. Such poor delivery could destroy any&nbsp;________8________</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;effects created by the carefully chosen&nbsp;________9________.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Lack of familiarity with the&nbsp;________10________&nbsp;could also prevent the speaker from maintaining eye contact with the people being addressed.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38441",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">Choose the most appropriate option for the gap numbered 3.</span></p>",
+   "option": {
+    "a": "<p>Genuine</p>",
+    "b": "<p>Formal</p>",
+    "c": "<p>Guaranteed</p>",
+    "d": "<p>Impromptu</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Manuscript speeches are used for formal occasions where exact wording matters.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"letter-spacing: 0.4992px;\">A prepared speech is not easy to deliver, especially if it is not written by the presenter. A&nbsp;</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"letter-spacing: 0.4992px;\">1</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;delivery is one in which the speech has been written out word for word and is read to&nbsp;________2________. This kind of delivery is usually reserved for every&nbsp;________3________&nbsp;occasions when exact wording is&nbsp;</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">such as the State of the Union Address or speeches before the United Nations General&nbsp;________5________. The primary advantage is that the speech may be highly&nbsp;________6________&nbsp;in terms of word choice, turns of phrase, and development of ideas. The main disadvantage is that this type of delivery is difficult to do well. Reading aloud with meaningful&nbsp;________7________&nbsp;inflections requires the speaker to be very familiar with the text. If not, the words will come out in a choppy, expressionless way. Such poor delivery could destroy any&nbsp;________8________</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;effects created by the carefully chosen&nbsp;________9________.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Lack of familiarity with the&nbsp;________10________&nbsp;could also prevent the speaker from maintaining eye contact with the people being addressed.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38442",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">Choose the most appropriate option for the gap numbered 4.</span></p>",
+   "option": {
+    "a": "<p>Speculative</p>",
+    "b": "<p>Reportive</p>",
+    "c": "<p>Critical</p>",
+    "d": "<p>Conclusive</p>"
+   },
+   "answer": "c",
+   "solution": "<p>On formal occasions, the exact wording is critical — it must be said precisely as written.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"letter-spacing: 0.4992px;\">A prepared speech is not easy to deliver, especially if it is not written by the presenter. A&nbsp;</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"letter-spacing: 0.4992px;\">1</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;delivery is one in which the speech has been written out word for word and is read to&nbsp;________2________. This kind of delivery is usually reserved for every&nbsp;________3________&nbsp;occasions when exact wording is&nbsp;</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">such as the State of the Union Address or speeches before the United Nations General&nbsp;________5________. The primary advantage is that the speech may be highly&nbsp;________6________&nbsp;in terms of word choice, turns of phrase, and development of ideas. The main disadvantage is that this type of delivery is difficult to do well. Reading aloud with meaningful&nbsp;________7________&nbsp;inflections requires the speaker to be very familiar with the text. If not, the words will come out in a choppy, expressionless way. Such poor delivery could destroy any&nbsp;________8________</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;effects created by the carefully chosen&nbsp;________9________.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Lack of familiarity with the&nbsp;________10________&nbsp;could also prevent the speaker from maintaining eye contact with the people being addressed.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38443",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">Choose the most appropriate option for the gap numbered 5.</span></p>",
+   "option": {
+    "a": "<p>Organization</p>",
+    "b": "<p>Assembly</p>",
+    "c": "<p>Audience&nbsp;</p>",
+    "d": "<p>Negotiation</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The correct phrase is “the United Nations General <strong data-start=\"107\" data-end=\"119\" data-is-only-node=\"\">Assembly</strong>.”</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"letter-spacing: 0.4992px;\">A prepared speech is not easy to deliver, especially if it is not written by the presenter. A&nbsp;</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"letter-spacing: 0.4992px;\">1</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;delivery is one in which the speech has been written out word for word and is read to&nbsp;________2________. This kind of delivery is usually reserved for every&nbsp;________3________&nbsp;occasions when exact wording is&nbsp;</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">such as the State of the Union Address or speeches before the United Nations General&nbsp;________5________. The primary advantage is that the speech may be highly&nbsp;________6________&nbsp;in terms of word choice, turns of phrase, and development of ideas. The main disadvantage is that this type of delivery is difficult to do well. Reading aloud with meaningful&nbsp;________7________&nbsp;inflections requires the speaker to be very familiar with the text. If not, the words will come out in a choppy, expressionless way. Such poor delivery could destroy any&nbsp;________8________</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;effects created by the carefully chosen&nbsp;________9________.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Lack of familiarity with the&nbsp;________10________&nbsp;could also prevent the speaker from maintaining eye contact with the people being addressed.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38444",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">Choose the most appropriate option for the gap numbered 6.</span></p>",
+   "option": {
+    "a": "<p>Advanced</p>",
+    "b": "<p>Discreet</p>",
+    "c": "<p>Polished</p>",
+    "d": "<p>Analogous</p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;Manuscript speeches can be very <strong data-start=\"89\" data-end=\"101\" data-is-only-node=\"\">polished</strong> — carefully refined in wording and style.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"letter-spacing: 0.4992px;\">A prepared speech is not easy to deliver, especially if it is not written by the presenter. A&nbsp;</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"letter-spacing: 0.4992px;\">1</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;delivery is one in which the speech has been written out word for word and is read to&nbsp;________2________. This kind of delivery is usually reserved for every&nbsp;________3________&nbsp;occasions when exact wording is&nbsp;</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">such as the State of the Union Address or speeches before the United Nations General&nbsp;________5________. The primary advantage is that the speech may be highly&nbsp;________6________&nbsp;in terms of word choice, turns of phrase, and development of ideas. The main disadvantage is that this type of delivery is difficult to do well. Reading aloud with meaningful&nbsp;________7________&nbsp;inflections requires the speaker to be very familiar with the text. If not, the words will come out in a choppy, expressionless way. Such poor delivery could destroy any&nbsp;________8________</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;effects created by the carefully chosen&nbsp;________9________.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Lack of familiarity with the&nbsp;________10________&nbsp;could also prevent the speaker from maintaining eye contact with the people being addressed.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38445",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">Choose the most appropriate option for the gap numbered 7.</span></p>",
+   "option": {
+    "a": "<p>Profuse</p>",
+    "b": "<p>Vocal</p>",
+    "c": "<p>Anticipatory</p>",
+    "d": "<p>Bifocal</p>"
+   },
+   "answer": "b",
+   "solution": "<p>You read with meaningful <strong data-start=\"79\" data-end=\"100\" data-is-only-node=\"\">vocal inflections</strong> — changes in voice to show feeling and emphasis.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"letter-spacing: 0.4992px;\">A prepared speech is not easy to deliver, especially if it is not written by the presenter. A&nbsp;</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"letter-spacing: 0.4992px;\">1</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;delivery is one in which the speech has been written out word for word and is read to&nbsp;________2________. This kind of delivery is usually reserved for every&nbsp;________3________&nbsp;occasions when exact wording is&nbsp;</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">such as the State of the Union Address or speeches before the United Nations General&nbsp;________5________. The primary advantage is that the speech may be highly&nbsp;________6________&nbsp;in terms of word choice, turns of phrase, and development of ideas. The main disadvantage is that this type of delivery is difficult to do well. Reading aloud with meaningful&nbsp;________7________&nbsp;inflections requires the speaker to be very familiar with the text. If not, the words will come out in a choppy, expressionless way. Such poor delivery could destroy any&nbsp;________8________</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;effects created by the carefully chosen&nbsp;________9________.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Lack of familiarity with the&nbsp;________10________&nbsp;could also prevent the speaker from maintaining eye contact with the people being addressed.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38446",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">Choose the most appropriate option for the gap numbered 8.</span></p>",
+   "option": {
+    "a": "<p>Decisive</p>",
+    "b": "<p>Interactive</p>",
+    "c": "<p>Restrictive</p>",
+    "d": "<p>Positive</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;Poor delivery can destroy any <strong data-start=\"87\" data-end=\"99\" data-is-only-node=\"\">positive</strong> effects created by the well-written speech.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"letter-spacing: 0.4992px;\">A prepared speech is not easy to deliver, especially if it is not written by the presenter. A&nbsp;</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"letter-spacing: 0.4992px;\">1</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;delivery is one in which the speech has been written out word for word and is read to&nbsp;________2________. This kind of delivery is usually reserved for every&nbsp;________3________&nbsp;occasions when exact wording is&nbsp;</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">such as the State of the Union Address or speeches before the United Nations General&nbsp;________5________. The primary advantage is that the speech may be highly&nbsp;________6________&nbsp;in terms of word choice, turns of phrase, and development of ideas. The main disadvantage is that this type of delivery is difficult to do well. Reading aloud with meaningful&nbsp;________7________&nbsp;inflections requires the speaker to be very familiar with the text. If not, the words will come out in a choppy, expressionless way. Such poor delivery could destroy any&nbsp;________8________</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;effects created by the carefully chosen&nbsp;________9________.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Lack of familiarity with the&nbsp;________10________&nbsp;could also prevent the speaker from maintaining eye contact with the people being addressed.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38447",
+   "question": "<p>Choose the most appropriate option for the gap numbered 9.</p>",
+   "option": {
+    "a": "<p>Slang</p>",
+    "b": "<p>Language</p>",
+    "c": "<p>Rhetoric</p>",
+    "d": "<p>Dialect</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The passage talks about wording and style, so “carefully chosen <strong data-start=\"121\" data-end=\"133\" data-is-only-node=\"\">language</strong>” fits naturally.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"letter-spacing: 0.4992px;\">A prepared speech is not easy to deliver, especially if it is not written by the presenter. A&nbsp;</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"letter-spacing: 0.4992px;\">1</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;delivery is one in which the speech has been written out word for word and is read to&nbsp;________2________. This kind of delivery is usually reserved for every&nbsp;________3________&nbsp;occasions when exact wording is&nbsp;</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">such as the State of the Union Address or speeches before the United Nations General&nbsp;________5________. The primary advantage is that the speech may be highly&nbsp;________6________&nbsp;in terms of word choice, turns of phrase, and development of ideas. The main disadvantage is that this type of delivery is difficult to do well. Reading aloud with meaningful&nbsp;________7________&nbsp;inflections requires the speaker to be very familiar with the text. If not, the words will come out in a choppy, expressionless way. Such poor delivery could destroy any&nbsp;________8________</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;effects created by the carefully chosen&nbsp;________9________.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Lack of familiarity with the&nbsp;________10________&nbsp;could also prevent the speaker from maintaining eye contact with the people being addressed.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38448",
+   "question": "<p>Choose the most appropriate option for the gap numbered 10</p>",
+   "option": {
+    "a": "<p>Note</p>",
+    "b": "<p>Context</p>",
+    "c": "<p>Text</p>",
+    "d": "<p>Exchange</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The speaker must know the <strong data-start=\"79\" data-end=\"87\" data-is-only-node=\"\">text</strong> (the written speech) well to maintain eye contact and speak smoothly.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"letter-spacing: 0.4992px;\">A prepared speech is not easy to deliver, especially if it is not written by the presenter. A&nbsp;</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"letter-spacing: 0.4992px;\">1</span><u style=\"letter-spacing: 0.4992px;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;delivery is one in which the speech has been written out word for word and is read to&nbsp;________2________. This kind of delivery is usually reserved for every&nbsp;________3________&nbsp;occasions when exact wording is&nbsp;</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><u style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">such as the State of the Union Address or speeches before the United Nations General&nbsp;________5________. The primary advantage is that the speech may be highly&nbsp;________6________&nbsp;in terms of word choice, turns of phrase, and development of ideas. The main disadvantage is that this type of delivery is difficult to do well. Reading aloud with meaningful&nbsp;________7________&nbsp;inflections requires the speaker to be very familiar with the text. If not, the words will come out in a choppy, expressionless way. Such poor delivery could destroy any&nbsp;________8________</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;effects created by the carefully chosen&nbsp;________9________.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Lack of familiarity with the&nbsp;________10________&nbsp;could also prevent the speaker from maintaining eye contact with the people being addressed.</span></p>"
+  },
+  {
+   "id": "jambpro_english_38449",
+   "question": "<p>A few years ago, nobody would have believed that the economy <mark>would turn round</mark>.</p>",
+   "option": {
+    "a": "<p>Stagnate</p>",
+    "b": "<p>Deteriorate</p>",
+    "c": "<p>Change</p>",
+    "d": "Improve"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;“Turn round” (or “turn around”) usually means to get better or recover from a bad state.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  }
+ ]
+}

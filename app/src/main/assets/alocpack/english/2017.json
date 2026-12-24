@@ -2,7 +2,7 @@
  "subject": "english",
  "year": 2017,
  "fetchedAt": "2026-12-02T09:24:46.818471+00:00",
- "count": 49,
+ "count": 106,
  "data": [
   {
    "id": "0655f617-ff4b-46d6-9d63-44d1b43bac1b",
@@ -787,6 +787,918 @@
    "examyear": "2017",
    "subject": "english",
    "section": "This question is based on S. L. Manyika's INDEPENDENCE"
+  },
+  {
+   "id": "jambpro_english_12009",
+   "question": "<p>The king's security men <mark>relegated</mark> to the east&nbsp;</p>",
+   "option": {
+    "a": "<p>Discharge from&nbsp;</p>",
+    "b": "<p>Known in&nbsp;</p>",
+    "c": "<p>Accepted in&nbsp;</p>",
+    "d": "<p>Hated by&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C <b>Accepted in </b>as it is contextually\r\nantonymous to relegated meaning to be sent out from.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_12011",
+   "question": "<p>The minister <mark>averred</mark>&nbsp; his commitment&nbsp;</p>",
+   "option": {
+    "a": "<p>Denied&nbsp;</p>",
+    "b": "<p>Pledged&nbsp;</p>",
+    "c": "<p>Undertool&nbsp;</p>",
+    "d": "<p>Accented&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A Denied as it is contextually antonymous to averred\r\nmeaning to agree<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_12014",
+   "question": "<p>The company was on the brink of a financial <mark>abyss</mark>&nbsp;</p>",
+   "option": {
+    "a": "<p>Difficult&nbsp;</p>",
+    "b": "<p>Scandal&nbsp;</p>",
+    "c": "<p>Services&nbsp;</p>",
+    "d": "<p>Stability&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">The answer is D <b>Stability </b>as it is contextually antonymous to abyss\r\nmeaning ruin<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_12015",
+   "question": "<p>Nosa is <mark>indisposed</mark>&nbsp;</p>",
+   "option": {
+    "a": "<p>Anxious&nbsp;</p>",
+    "b": "<p>Fragile&nbsp;</p>",
+    "c": "<p>Healthy&nbsp;</p>",
+    "d": "<p>Cautious&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C healthy as it is contextually antonymous to <b>indisposed</b> meaning fit and available<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_12018",
+   "question": "<p>A <mark>conscientious</mark> students should receive a reward&nbsp;</p>",
+   "option": {
+    "a": "<p>An irresponsible&nbsp;</p>",
+    "b": "<p>A persistet&nbsp;</p>",
+    "c": "<p>A busy&nbsp;</p>",
+    "d": "<p>An active&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size:11.0pt;line-height:115%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\n&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language:ZH-CN;\r\nmso-bidi-language:AR-SA\">The answer is A irresponsible as it is contextually antonymous to\r\n<b>conscientious</b> meaning careful and meticulous</span><br></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_12021",
+   "question": "<p>The poem appealed to my <mark>sixth</mark>&nbsp;<mark>sense</mark></p>",
+   "option": {
+    "a": "<p>Brain&nbsp;</p>",
+    "b": "<p>Mind&nbsp;</p>",
+    "c": "<p>Instinct&nbsp;</p>",
+    "d": "<p>Intelligence</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A brain as it is contextually antonymous to sixth\r\nsense meaning baser instincts<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_12023",
+   "question": "<p>Sophie&nbsp; <mark>anticipated</mark>&nbsp; the celebration of her tenth birthday&nbsp;</p>",
+   "option": {
+    "a": "<p>Suggested&nbsp;</p>",
+    "b": "<p>Hoped for&nbsp;</p>",
+    "c": "<p>Imagined&nbsp;</p>",
+    "d": "<p>Waited for&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A suggested as it is contextually antonymous to anticipated\r\nmeaning eagerly waited for<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_12026",
+   "question": "<p>Mr. Bola is an&nbsp; <mark>irascible</mark>&nbsp; young man&nbsp;</p>",
+   "option": {
+    "a": "<p>A weak&nbsp;</p>",
+    "b": "<p>A crabbed&nbsp;</p>",
+    "c": "<p>A hilarious&nbsp;</p>",
+    "d": "<p>A rude&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A, weak as it is contextually antonymous to irascible\r\nmeaning rude<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_12029",
+   "question": "<p>She became <mark>neurotic</mark> as a result of her performance&nbsp;</p>",
+   "option": {
+    "a": "<p>Balanced&nbsp;</p>",
+    "b": "<p>Disturbed&nbsp;</p>",
+    "c": "<p>Rational&nbsp;</p>",
+    "d": "<p>Excited&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A. Balanced as it is contextually antonymous to <b>neurotic\r\n</b>meaning <b>unbalanced</b><o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_12032",
+   "question": "<p>Mallam Aliyu lived in&nbsp; <mark>lack</mark></p>",
+   "option": {
+    "a": "<p>Surplus&nbsp;</p>",
+    "b": "<p>Penury&nbsp;</p>",
+    "c": "<p>Plenitude</p>",
+    "d": "<p>Opulence&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<span style=\"font-size:11.0pt;line-height:115%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\n&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language:ZH-CN;\r\nmso-bidi-language:AR-SA\">The answer is A<b> Surplus </b>as it is contextually antonymous to lack\r\nmeaning <b>poverty</b></span>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_12034",
+   "question": "<p>You ought to&nbsp;________&nbsp;how to make the whole week a memorable one&nbsp;</p>",
+   "option": {
+    "a": "<p>Thick up&nbsp;</p>",
+    "b": "<p>Thick on&nbsp;</p>",
+    "c": "<p>Think about&nbsp;</p>",
+    "d": "<p>Think at&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C<b> Think about </b>as the combination of verb and\r\npreposition yields a fitting verb phrase<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_12037",
+   "question": "<p>Last week I&nbsp;________&nbsp;your friend in the salon&nbsp;</p>",
+   "option": {
+    "a": "<p>Came into&nbsp;</p>",
+    "b": "<p>Came by&nbsp;</p>",
+    "c": "<p>Came across</p>",
+    "d": "<p>Came over&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C <b>Came&nbsp;across as</b>&nbsp;the combination of verb and preposition yields a fitting verb phrase<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_12039",
+   "question": "<p>We might wait a little longer, but he would not&nbsp;________&nbsp;soon&nbsp;</p>",
+   "option": {
+    "a": "<p>Turn out&nbsp;</p>",
+    "b": "<p>Turn up&nbsp;</p>",
+    "c": "<p>Turn in&nbsp;</p>",
+    "d": "<p>Turn over</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size:11.0pt;line-height:115%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\n&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language:ZH-CN;\r\nmso-bidi-language:AR-SA\">&nbsp;The answer is B<b>\r\nTurn up</b> as the combination of verb and preposition\r\nyields a fitting verb phrase</span><br></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_12041",
+   "question": "<p>His&nbsp;________&nbsp;are tied, so he could not do anything to help her&nbsp;</p>",
+   "option": {
+    "a": "<p>Shoulders&nbsp;</p>",
+    "b": "<p>Arms&nbsp;</p>",
+    "c": "<p>Hands&nbsp;</p>",
+    "d": "<p>Legs&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is c&nbsp;<b>hands&nbsp;</b>as this best completes the sentence<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_12046",
+   "question": "<p>If you want to be part of the conference , you have to&nbsp;________&nbsp;a form online</p>",
+   "option": {
+    "a": "<p>Fill up&nbsp;</p>",
+    "b": "<p>Fill out&nbsp;</p>",
+    "c": "<p>Fill on&nbsp;</p>",
+    "d": "<p>Fill over&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The answer is B<b> Fill out</b> as the combination of verb and preposition yields a fitting verb phrase</p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_12047",
+   "question": "<p>The flight&nbsp;________&nbsp;has not been postponed&nbsp;</p>",
+   "option": {
+    "a": "<p>Schedule</p>",
+    "b": "<p>Timeable&nbsp;</p>",
+    "c": "<p>Menu&nbsp;</p>",
+    "d": "<p>Manifest&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A. <b>Schedule </b>as the noun best completes the\r\nsentence<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_12049",
+   "question": "<p>My wife should not worry about this trial, I will always&nbsp;________&nbsp;her&nbsp;</p>",
+   "option": {
+    "a": "<p>Stand for</p>",
+    "b": "<p>Stand by&nbsp;</p>",
+    "c": "<p>Stand on&nbsp;</p>",
+    "d": "<p>Stand over&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoNormal\">The answer is B <b>Stand by</b> as the combination of verb and preposition yields\r\na fitting verb phrase<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_12051",
+   "question": "<p>I can tell from the way he talks that he&nbsp;________&nbsp;his mentor&nbsp;</p>",
+   "option": {
+    "a": "<p>Takes after&nbsp;</p>",
+    "b": "<p>Takes up&nbsp;</p>",
+    "c": "<p>Takes from&nbsp;</p>",
+    "d": "<p>Takes back&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A<b> takes&nbsp;after as</b>&nbsp;the combination of verb and preposition yields\r\na fitting verb phrase<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_12053",
+   "question": "<p>We have time to&nbsp;________&nbsp;before the gallery opens&nbsp;</p>",
+   "option": {
+    "a": "<p>Make&nbsp;</p>",
+    "b": "<p>Waste&nbsp;</p>",
+    "c": "<p>Conserve&nbsp;</p>",
+    "d": "<p>Keep&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A <b>Make</b> as the verb best completes the sentence<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_12055",
+   "question": "<p>The time has now come&nbsp;________&nbsp;change in Nigeria&nbsp;</p>",
+   "option": {
+    "a": "<p>To&nbsp;</p>",
+    "b": "<p>For&nbsp;</p>",
+    "c": "<p>By&nbsp;</p>",
+    "d": "<p>At&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size:11.0pt;line-height:115%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\n&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language:ZH-CN;\r\nmso-bidi-language:AR-SA\">The answer is B <b>for</b> as the preposition best\r\ncompletes the sentence</span><br></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_14054",
+   "question": "<p>Advantages usually enjoyed by men began to.</p>",
+   "option": {
+    "a": "<p>Weaken through gender sensitivity</p>",
+    "b": "<p>Diminish through women emancipation&nbsp;</p>",
+    "c": "<p>Dwindle with the advancement of civilization&nbsp;</p>",
+    "d": "<p>Fade with wide self realization&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C Dwindle with the advancement of civilization\r\nas highlighted by the passage above<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Anthropologists tells us that for a society to remain stable, t-e roles of men and women must be properly well defined.</p><p>In primitive societies, the men were assigned the roles of going out to hunt, fish and fight off the hostile tribe next door while the women did the&nbsp; housekeeping and minded the children.</p><p>The men believed to be superior to the women in physical strength and capability.</p><p>There was a controversy in these societies as to what the roles of the sexes should be.</p><p>Consequently, primitive societies enjoyed great stability.</p><p>However, with the advancement of civilization, many of the special privileges traditionally enjoyed by men began to be eroded one after another.</p><p>There is hardly any sphere of human endeavour in which women have not gained a firm foothold: there are women doctors, engineers, pilots, prime ministers, judges, bankers and so on.</p><p>Today, the women's spheres of operation are no longer restricted to the home; he is successfully competing with her counterpart in every area of human activity.</p><p>But has this development been an unqualified blessing to the society?</p><p>To answer this question, let us examine some of the problems created in the process of achieving women's emancipation.</p><p>First, a large number of women including the married ones and mothers now take up paid employment.</p><p>The conditions attached to such employment make it extremely difficult if not impossible for them to take adequate care of their children at homes.</p><p>Since no one serve two masters, the health and education of the children suffer tremendously.</p><p>Adapted from Ukwuegbe C.,et al&nbsp; [2006] CATCH-UP English Language for SSCEIUME, Ibadan; Heinemann Educational Books[Nigeria] PLC.</p>"
+  },
+  {
+   "id": "jambpro_english_14056",
+   "question": "<p>According to the passage, what two masters are women struggling to serve?</p>",
+   "option": {
+    "a": "<p>The health and education of their children</p>",
+    "b": "<p>The husband and the children</p>",
+    "c": "<p>The office and the husband&nbsp;</p>",
+    "d": "<p>The office and the home</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">The answer is D The office and the home as highlighted by the\r\npassage above<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Anthropologists tells us that for a society to remain stable, t-e roles of men and women must be properly well defined.</p><p style=\"letter-spacing: 0.4992px;\">In primitive societies, the men were assigned the roles of going out to hunt, fish and fight off the hostile tribe next door while the women did the&nbsp; housekeeping and minded the children.</p><p style=\"letter-spacing: 0.4992px;\">The men believed to be superior to the women in physical strength and capability.</p><p style=\"letter-spacing: 0.4992px;\">There was a controversy in these societies as to what the roles of the sexes should be.</p><p style=\"letter-spacing: 0.4992px;\">Consequently, primitive societies enjoyed great stability.</p><p style=\"letter-spacing: 0.4992px;\">However, with the advancement of civilization, many of the special privileges traditionally enjoyed by men began to be eroded one after another.</p><p style=\"letter-spacing: 0.4992px;\">There is hardly any sphere of human endeavour in which women have not gained a firm foothold: there are women doctors, engineers, pilots, prime ministers, judges, bankers and so on.</p><p style=\"letter-spacing: 0.4992px;\">Today, the women's spheres of operation are no longer restricted to the home; he is successfully competing with her counterpart in every area of human activity.</p><p style=\"letter-spacing: 0.4992px;\">But has this development been an unqualified blessing to the society?</p><p style=\"letter-spacing: 0.4992px;\">To answer this question, let us examine some of the problems created in the process of achieving women's emancipation.</p><p style=\"letter-spacing: 0.4992px;\">First, a large number of women including the married ones and mothers now take up paid employment.</p><p style=\"letter-spacing: 0.4992px;\">The conditions attached to such employment make it extremely difficult if not impossible for them to take adequate care of their children at homes.</p><p style=\"letter-spacing: 0.4992px;\">Since no one serve two masters, the health and education of the children suffer tremendously.</p><p style=\"letter-spacing: 0.4992px;\">Adapted from Ukwuegbe C.,et al&nbsp; [2006] CATCH-UP English Language for SSCEIUME, Ibadan; Heinemann Educational Books[Nigeria] PLC.</p>"
+  },
+  {
+   "id": "jambpro_english_14058",
+   "question": "<p>According to the passage, ancient societies were secured because</p>",
+   "option": {
+    "a": "<p>men were assigned superior roles&nbsp;</p>",
+    "b": "<p>the tasks of women and men were outlined</p>",
+    "c": "<p>women accepted inferior roles</p>",
+    "d": "<p>the roles of women were commonly interpreted&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoNormal\">The answer is B The tasks of women and men were outlined as highlighted by the passage above<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Anthropologists tells us that for a society to remain stable, t-e roles of men and women must be properly well defined.</p><p style=\"letter-spacing: 0.4992px;\">In primitive societies, the men were assigned the roles of going out to hunt, fish and fight off the hostile tribe next door while the women did the&nbsp; housekeeping and minded the children.</p><p style=\"letter-spacing: 0.4992px;\">The men believed to be superior to the women in physical strength and capability.</p><p style=\"letter-spacing: 0.4992px;\">There was a controversy in these societies as to what the roles of the sexes should be.</p><p style=\"letter-spacing: 0.4992px;\">Consequently, primitive societies enjoyed great stability.</p><p style=\"letter-spacing: 0.4992px;\">However, with the advancement of civilization, many of the special privileges traditionally enjoyed by men began to be eroded one after another.</p><p style=\"letter-spacing: 0.4992px;\">There is hardly any sphere of human endeavour in which women have not gained a firm foothold: there are women doctors, engineers, pilots, prime ministers, judges, bankers and so on.</p><p style=\"letter-spacing: 0.4992px;\">Today, the women's spheres of operation are no longer restricted to the home; he is successfully competing with her counterpart in every area of human activity.</p><p style=\"letter-spacing: 0.4992px;\">But has this development been an unqualified blessing to the society?</p><p style=\"letter-spacing: 0.4992px;\">To answer this question, let us examine some of the problems created in the process of achieving women's emancipation.</p><p style=\"letter-spacing: 0.4992px;\">First, a large number of women including the married ones and mothers now take up paid employment.</p><p style=\"letter-spacing: 0.4992px;\">The conditions attached to such employment make it extremely difficult if not impossible for them to take adequate care of their children at homes.</p><p style=\"letter-spacing: 0.4992px;\">Since no one serve two masters, the health and education of the children suffer tremendously.</p><p style=\"letter-spacing: 0.4992px;\">Adapted from Ukwuegbe C.,et al&nbsp; [2006] CATCH-UP English Language for SSCEIUME, Ibadan; Heinemann Educational Books[Nigeria] PLC.</p>"
+  },
+  {
+   "id": "jambpro_english_14061",
+   "question": "<p>From the passage, it can be inferred that women emancipation results in</p>",
+   "option": {
+    "a": "<p>Women becoming covertly ambitious&nbsp;</p>",
+    "b": "<p>resentment of men by women</p>",
+    "c": "<p>crises at home&nbsp;</p>",
+    "d": "<p>men becoming nonchalant</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C Crisis at home as highlighted\r\nby the passage above<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Anthropologists tells us that for a society to remain stable, t-e roles of men and women must be properly well defined.</p><p style=\"letter-spacing: 0.4992px;\">In primitive societies, the men were assigned the roles of going out to hunt, fish and fight off the hostile tribe next door while the women did the&nbsp; housekeeping and minded the children.</p><p style=\"letter-spacing: 0.4992px;\">The men believed to be superior to the women in physical strength and capability.</p><p style=\"letter-spacing: 0.4992px;\">There was a controversy in these societies as to what the roles of the sexes should be.</p><p style=\"letter-spacing: 0.4992px;\">Consequently, primitive societies enjoyed great stability.</p><p style=\"letter-spacing: 0.4992px;\">However, with the advancement of civilization, many of the special privileges traditionally enjoyed by men began to be eroded one after another.</p><p style=\"letter-spacing: 0.4992px;\">There is hardly any sphere of human endeavour in which women have not gained a firm foothold: there are women doctors, engineers, pilots, prime ministers, judges, bankers and so on.</p><p style=\"letter-spacing: 0.4992px;\">Today, the women's spheres of operation are no longer restricted to the home; he is successfully competing with her counterpart in every area of human activity.</p><p style=\"letter-spacing: 0.4992px;\">But has this development been an unqualified blessing to the society?</p><p style=\"letter-spacing: 0.4992px;\">To answer this question, let us examine some of the problems created in the process of achieving women's emancipation.</p><p style=\"letter-spacing: 0.4992px;\">First, a large number of women including the married ones and mothers now take up paid employment.</p><p style=\"letter-spacing: 0.4992px;\">The conditions attached to such employment make it extremely difficult if not impossible for them to take adequate care of their children at homes.</p><p style=\"letter-spacing: 0.4992px;\">Since no one serve two masters, the health and education of the children suffer tremendously.</p><p style=\"letter-spacing: 0.4992px;\">Adapted from Ukwuegbe C.,et al&nbsp; [2006] CATCH-UP English Language for SSCEIUME, Ibadan; Heinemann Educational Books[Nigeria] PLC.</p>"
+  },
+  {
+   "id": "jambpro_english_14065",
+   "question": "<p>The phrase suffer tremendously, as used in the passage, means&nbsp;</p>",
+   "option": {
+    "a": "<p>greatly disadvantaged</p>",
+    "b": "<p>to become worse&nbsp;</p>",
+    "c": "<p>widely unpleased</p>",
+    "d": "<p>badly affected&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">The answer is D Badly affected as highlighted\r\nby the passage above<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Anthropologists tells us that for a society to remain stable, t-e roles of men and women must be properly well defined.</p><p style=\"letter-spacing: 0.4992px;\">In primitive societies, the men were assigned the roles of going out to hunt, fish and fight off the hostile tribe next door while the women did the&nbsp; housekeeping and minded the children.</p><p style=\"letter-spacing: 0.4992px;\">The men believed to be superior to the women in physical strength and capability.</p><p style=\"letter-spacing: 0.4992px;\">There was a controversy in these societies as to what the roles of the sexes should be.</p><p style=\"letter-spacing: 0.4992px;\">Consequently, primitive societies enjoyed great stability.</p><p style=\"letter-spacing: 0.4992px;\">However, with the advancement of civilization, many of the special privileges traditionally enjoyed by men began to be eroded one after another.</p><p style=\"letter-spacing: 0.4992px;\">There is hardly any sphere of human endeavour in which women have not gained a firm foothold: there are women doctors, engineers, pilots, prime ministers, judges, bankers and so on.</p><p style=\"letter-spacing: 0.4992px;\">Today, the women's spheres of operation are no longer restricted to the home; he is successfully competing with her counterpart in every area of human activity.</p><p style=\"letter-spacing: 0.4992px;\">But has this development been an unqualified blessing to the society?</p><p style=\"letter-spacing: 0.4992px;\">To answer this question, let us examine some of the problems created in the process of achieving women's emancipation.</p><p style=\"letter-spacing: 0.4992px;\">First, a large number of women including the married ones and mothers now take up paid employment.</p><p style=\"letter-spacing: 0.4992px;\">The conditions attached to such employment make it extremely difficult if not impossible for them to take adequate care of their children at homes.</p><p style=\"letter-spacing: 0.4992px;\">Since no one serve two masters, the health and education of the children suffer tremendously.</p><p style=\"letter-spacing: 0.4992px;\">Adapted from Ukwuegbe C.,et al&nbsp; [2006] CATCH-UP English Language for SSCEIUME, Ibadan; Heinemann Educational Books[Nigeria] PLC.T</p>"
+  },
+  {
+   "id": "jambpro_english_14066",
+   "question": "<p>The passage has gaps. Choose the most appropriate option for <mark>26</mark> gap.<br></p>",
+   "option": {
+    "a": "<p>Development</p>",
+    "b": "<p>Projected</p>",
+    "c": "<p>Arrangement</p>",
+    "d": "<p>Tenet</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size:11.0pt;line-height:115%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\n&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language:ZH-CN;\r\nmso-bidi-language:AR-SA\">The answer is A Development as this is the subject\r\nmatter of the research</span><br></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>In truth, realistic planning efforts go with infrastructural&nbsp;________26________&nbsp;.&nbsp;</p><p>It makes the planning&nbsp;________27________&nbsp;. When&nbsp;________28________. Provisions are made, infrastructural&nbsp;________29________. should be embedded.</p><p>Where these are glaringly&nbsp;________30________. Then national development and integration can be greatly&nbsp;________31________.</p><p> However, the case with most developing countries is to place other&nbsp;________32________. Interests for above the development of infrastructure.</p><p>A nation inclined to this erroneous position may continue to experience&nbsp;________33________.</p><p>This implies that infrastructural development should be made to take&nbsp;________34________. Over other sectors.&nbsp;</p><p>This is because of the immense importance of infrastructure to national&nbsp;________35________.&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_14067",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">The passage has gaps. Choose the most appropriate option for&nbsp;</span><span style=\"font-weight: bolder; letter-spacing: 0.4992px;\">27</span><span style=\"letter-spacing: 0.4992px;\">&nbsp;gap.</span><br></p>",
+   "option": {
+    "a": "<p>Holistic</p>",
+    "b": "<p>Partial</p>",
+    "c": "<p>Abnormal</p>",
+    "d": "<p>Curative</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A <b>Holistic</b> meaning general<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In truth, realistic planning efforts go with infrastructural&nbsp;________26________&nbsp;.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">It makes the planning&nbsp;________27________&nbsp;. When&nbsp;________28________. Provisions are made, infrastructural&nbsp;________29________. should be embedded.</p><p style=\"letter-spacing: 0.4992px;\">Where these are glaringly&nbsp;________30________. Then national development and integration can be greatly&nbsp;________31________.</p><p style=\"letter-spacing: 0.4992px;\">However, the case with most developing countries is to place other&nbsp;________32________. Interests for above the development of infrastructure.</p><p style=\"letter-spacing: 0.4992px;\">A nation inclined to this erroneous position may continue to experience&nbsp;________33________.</p><p style=\"letter-spacing: 0.4992px;\">This implies that infrastructural development should be made to take&nbsp;________34________. Over other sectors.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">This is because of the immense importance of infrastructure to national&nbsp;________35________.&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_14068",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">The passage has gaps. Choose the most appropriate option for&nbsp;</span><span style=\"font-weight: bolder; letter-spacing: 0.4992px;\">28</span><span style=\"letter-spacing: 0.4992px;\">&nbsp;gap.</span><br></p>",
+   "option": {
+    "a": "<p>Planning</p>",
+    "b": "<p>Budgetary</p>",
+    "c": "<p>Projected</p>",
+    "d": "<p>National</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoNormal\">The answer is B Budgetary referring to the financial plan<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In truth, realistic planning efforts go with infrastructural&nbsp;________26________&nbsp;.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">It makes the planning&nbsp;________27________&nbsp;. When&nbsp;________28________. Provisions are made, infrastructural&nbsp;________29________. should be embedded.</p><p style=\"letter-spacing: 0.4992px;\">Where these are glaringly&nbsp;________30________. Then national development and integration can be greatly&nbsp;________31________.</p><p style=\"letter-spacing: 0.4992px;\">However, the case with most developing countries is to place other&nbsp;________32________. Interests for above the development of infrastructure.</p><p style=\"letter-spacing: 0.4992px;\">A nation inclined to this erroneous position may continue to experience&nbsp;________33________.</p><p style=\"letter-spacing: 0.4992px;\">This implies that infrastructural development should be made to take&nbsp;________34________. Over other sectors.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">This is because of the immense importance of infrastructure to national&nbsp;________35________.&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_14070",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">The passage has gaps. Choose the most appropriate option for <mark>30</mark></span><span style=\"letter-spacing: 0.4992px;\">&nbsp;gap.</span><br></p>",
+   "option": {
+    "a": "<p>Shortened</p>",
+    "b": "<p>Cleared</p>",
+    "c": "<p>Omitted</p>",
+    "d": "<p>Altered</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">The answer is D <b>Altered</b> meaning<b> Changed</b><o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In truth, realistic planning efforts go with infrastructural&nbsp;________26________&nbsp;.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">It makes the planning&nbsp;________27________&nbsp;. When&nbsp;________28________. Provisions are made, infrastructural&nbsp;________29________. should be embedded.</p><p style=\"letter-spacing: 0.4992px;\">Where these are glaringly&nbsp;________30________. Then national development and integration can be greatly&nbsp;________31________.</p><p style=\"letter-spacing: 0.4992px;\">However, the case with most developing countries is to place other&nbsp;________32________. Interests for above the development of infrastructure.</p><p style=\"letter-spacing: 0.4992px;\">A nation inclined to this erroneous position may continue to experience&nbsp;________33________.</p><p style=\"letter-spacing: 0.4992px;\">This implies that infrastructural development should be made to take&nbsp;________34________. Over other sectors.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">This is because of the immense importance of infrastructure to national&nbsp;________35________.&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_14071",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">The passage has gaps. Choose the most appropriate option for <mark>31</mark></span><span style=\"letter-spacing: 0.4992px;\">&nbsp;gap.</span><br></p>",
+   "option": {
+    "a": "<p>Impaired</p>",
+    "b": "<p>Degraded</p>",
+    "c": "<p>Reduced</p>",
+    "d": "<p>Denied</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A <b>Impaired</b> meaning affected<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In truth, realistic planning efforts go with infrastructural&nbsp;________26________&nbsp;.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">It makes the planning&nbsp;________27________&nbsp;. When&nbsp;________28________. Provisions are made, infrastructural&nbsp;________29________. should be embedded.</p><p style=\"letter-spacing: 0.4992px;\">Where these are glaringly&nbsp;________30________. Then national development and integration can be greatly&nbsp;________31________.</p><p style=\"letter-spacing: 0.4992px;\">However, the case with most developing countries is to place other&nbsp;________32________. Interests for above the development of infrastructure.</p><p style=\"letter-spacing: 0.4992px;\">A nation inclined to this erroneous position may continue to experience&nbsp;________33________.</p><p style=\"letter-spacing: 0.4992px;\">This implies that infrastructural development should be made to take&nbsp;________34________. Over other sectors.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">This is because of the immense importance of infrastructure to national&nbsp;________35________.&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_14072",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">The passage has gaps. Choose the most appropriate option for <mark>32</mark></span><span style=\"letter-spacing: 0.4992px;\">&nbsp;gap.</span><br></p>",
+   "option": {
+    "a": "<p>Sectional</p>",
+    "b": "<p>Sectorial</p>",
+    "c": "<p>Selectional</p>",
+    "d": "<p>Palliative</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size:11.0pt;line-height:115%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\n&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language:ZH-CN;\r\nmso-bidi-language:AR-SA\">The answer is A. <b>Sectional</b> meaning<b> segments</b></span><br></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In truth, realistic planning efforts go with infrastructural&nbsp;________26________&nbsp;.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">It makes the planning&nbsp;________27________&nbsp;. When&nbsp;________28________. Provisions are made, infrastructural&nbsp;________29________. should be embedded.</p><p style=\"letter-spacing: 0.4992px;\">Where these are glaringly&nbsp;________30________. Then national development and integration can be greatly&nbsp;________31________.</p><p style=\"letter-spacing: 0.4992px;\">However, the case with most developing countries is to place other&nbsp;________32________. Interests for above the development of infrastructure.</p><p style=\"letter-spacing: 0.4992px;\">A nation inclined to this erroneous position may continue to experience&nbsp;________33________.</p><p style=\"letter-spacing: 0.4992px;\">This implies that infrastructural development should be made to take&nbsp;________34________. Over other sectors.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">This is because of the immense importance of infrastructure to national&nbsp;________35________.&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_14073",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">The passage has gaps. Choose the most appropriate option for <mark>33</mark></span><span style=\"letter-spacing: 0.4992px;\">&nbsp;gap.</span><br></p>",
+   "option": {
+    "a": "<p>Economic stagnation</p>",
+    "b": "<p>Recession</p>",
+    "c": "<p>Social decay</p>",
+    "d": "<p>Mismanagement</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C<b> social decay </b>as gleamed from the passage<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In truth, realistic planning efforts go with infrastructural&nbsp;________26________&nbsp;.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">It makes the planning&nbsp;________27________&nbsp;. When&nbsp;________28________. Provisions are made, infrastructural&nbsp;________29________. should be embedded.</p><p style=\"letter-spacing: 0.4992px;\">Where these are glaringly&nbsp;________30________. Then national development and integration can be greatly&nbsp;________31________.</p><p style=\"letter-spacing: 0.4992px;\">However, the case with most developing countries is to place other&nbsp;________32________. Interests for above the development of infrastructure.</p><p style=\"letter-spacing: 0.4992px;\">A nation inclined to this erroneous position may continue to experience&nbsp;________33________.</p><p style=\"letter-spacing: 0.4992px;\">This implies that infrastructural development should be made to take&nbsp;________34________. Over other sectors.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">This is because of the immense importance of infrastructure to national&nbsp;________35________.&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_14074",
+   "question": "<span style=\"color: rgb(235, 237, 242); letter-spacing: 0.4992px;\">The passage has gaps. Choose the most appropriate option for <mark>34</mark></span><span style=\"color: rgb(235, 237, 242); letter-spacing: 0.4992px;\">&nbsp;gap.</span>",
+   "option": {
+    "a": "<p>Antecedent</p>",
+    "b": "<p>Procedure</p>",
+    "c": "<p>Control</p>",
+    "d": "<p>Advantage</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A Antecedent as it means references to\r\nsomething after it has happened&nbsp;<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In truth, realistic planning efforts go with infrastructural&nbsp;________26________&nbsp;.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">It makes the planning&nbsp;________27________&nbsp;. When&nbsp;________28________. Provisions are made, infrastructural&nbsp;________29________. should be embedded.</p><p style=\"letter-spacing: 0.4992px;\">Where these are glaringly&nbsp;________30________. Then national development and integration can be greatly&nbsp;________31________.</p><p style=\"letter-spacing: 0.4992px;\">However, the case with most developing countries is to place other&nbsp;________32________. Interests for above the development of infrastructure.</p><p style=\"letter-spacing: 0.4992px;\">A nation inclined to this erroneous position may continue to experience&nbsp;________33________.</p><p style=\"letter-spacing: 0.4992px;\">This implies that infrastructural development should be made to take&nbsp;________34________. Over other sectors.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">This is because of the immense importance of infrastructure to national&nbsp;________35________.&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_14075",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">The passage has gaps. Choose the most appropriate option for <mark>35</mark></span><span style=\"letter-spacing: 0.4992px;\">&nbsp;gap.</span><br></p>",
+   "option": {
+    "a": "<p>Awareness</p>",
+    "b": "<p>Orientation</p>",
+    "c": "<p>Policy</p>",
+    "d": "<p>Growth</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">The answer is D <b>growth </b>as this is the aim of the national\r\ndevelopment<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In truth, realistic planning efforts go with infrastructural&nbsp;________26________&nbsp;.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">It makes the planning&nbsp;________27________&nbsp;. When&nbsp;________28________. Provisions are made, infrastructural&nbsp;________29________. should be embedded.</p><p style=\"letter-spacing: 0.4992px;\">Where these are glaringly&nbsp;________30________. Then national development and integration can be greatly&nbsp;________31________.</p><p style=\"letter-spacing: 0.4992px;\">However, the case with most developing countries is to place other&nbsp;________32________. Interests for above the development of infrastructure.</p><p style=\"letter-spacing: 0.4992px;\">A nation inclined to this erroneous position may continue to experience&nbsp;________33________.</p><p style=\"letter-spacing: 0.4992px;\">This implies that infrastructural development should be made to take&nbsp;________34________. Over other sectors.&nbsp;</p><p style=\"letter-spacing: 0.4992px;\">This is because of the immense importance of infrastructure to national&nbsp;________35________.&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_14076",
+   "question": "<p>This question is based on S.I Manyika's INDEPENDENCE</p><p>The college food was described as dreadful by</p>",
+   "option": {
+    "a": "<p>Jane</p>",
+    "b": "<p>Charlie</p>",
+    "c": "<p>Mehul</p>",
+    "d": "<p>Vanessa</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">The answer is D Vanessa one of the protagonists<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14077",
+   "question": "<p>According to the novel, Vanessa fell sick after the party at Charlie's place because</p>",
+   "option": {
+    "a": "<p>She drank too much and skipped meals&nbsp;</p>",
+    "b": "<p>Of the continuous ringing of Oxford bells&nbsp;</p>",
+    "c": "<p>Her room was not warm enough&nbsp;</p>",
+    "d": "<p>The food in the college was terrible&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14078",
+   "question": "<p>In the novel, it was that Vanessa's father was in the&nbsp;</p>",
+   "option": {
+    "a": "<p>Northern Protectorate&nbsp;</p>",
+    "b": "<p>Colonial service&nbsp;</p>",
+    "c": "<p>House of Commons&nbsp;</p>",
+    "d": "<p>House of lords&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoNormal\">The answer is B Colonial service as highlighted in the text&nbsp;<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14079",
+   "question": "<p>From the novel, the Nigerian film shown created mixed reactions in</p>",
+   "option": {
+    "a": "<p>Simon</p>",
+    "b": "<p>Ike</p>",
+    "c": "<p>Francis</p>",
+    "d": "<p>Margery</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoNormal\">The answer is B Ike one of the minor characters in the\r\ntext<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14080",
+   "question": "<p>The mention of Negritude, in the novel, is an example of&nbsp;</p>",
+   "option": {
+    "a": "<p>African contribution to democracy&nbsp;</p>",
+    "b": "<p>African tribal custom</p>",
+    "c": "<p>African contribution to western civilization</p>",
+    "d": "<p>African adoption of western culture&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C African contribution to Western civilization\r\nas highlighted in the text&nbsp;<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14082",
+   "question": "<p>Who among the following emphasized the importance of cross-cultural breeding?</p>",
+   "option": {
+    "a": "<p>Senghor</p>",
+    "b": "<p>Cesaire</p>",
+    "c": "<p>Charlie</p>",
+    "d": "<p>Simon</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A <b>Senghor</b> a reference to Leopold Senghor a\r\nfamous scholar<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14083",
+   "question": "<p>Mr. Richardson's daughter was bothered about Lumumba and thus wanted to go to</p>",
+   "option": {
+    "a": "<p>Gabon</p>",
+    "b": "<p>Congo</p>",
+    "c": "<p>Togo</p>",
+    "d": "<p>Guinea</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">The answer is D Guinea an Afro country<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14084",
+   "question": "<p>The first time Tayo met Vanessa was at&nbsp;</p>",
+   "option": {
+    "a": "<p>The film presentation</p>",
+    "b": "<p>Hall for tutorials&nbsp;</p>",
+    "c": "<p>The Charlie's place</p>",
+    "d": "<p>The Oxford university</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A The film presentation as highlighted in the\r\ntext&nbsp;<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14086",
+   "question": "<p>The article published in student's paper criticized women for</p>",
+   "option": {
+    "a": "<p>Playing music always&nbsp;</p>",
+    "b": "<p>Overdressing</p>",
+    "c": "<p>Distracting the men</p>",
+    "d": "<p>Partying</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">The answer is D Partying as highlighted in the text&nbsp;<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14087",
+   "question": "<p>In the novel, Francis pointed out to Ike that Nigerians</p>",
+   "option": {
+    "a": "<p>Were inexperienced in western democracy</p>",
+    "b": "<p>Had taken control of their own affairs</p>",
+    "c": "<p>Should know their history better</p>",
+    "d": "<p>Should speak with one voice&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">The answer is D Should speak with one voice as highlighted in\r\nthe text&nbsp;<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14089",
+   "question": "<p>The government didn't mind mentioning his name&nbsp;</p>",
+   "option": {
+    "a": "<p>He was not angry when I mentioned his name</p>",
+    "b": "<p>He was angry when I mentioned his name&nbsp;</p>",
+    "c": "<p>He told me not to mention his name</p>",
+    "d": "<p>He forgot to mention his name to me&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A He was not angry when I mentioned his name\r\nas it best interprets the sentence<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14090",
+   "question": "<p>The leader said he was not unaware of the plight of the people&nbsp;</p>",
+   "option": {
+    "a": "<p>He knew of their plight&nbsp;</p>",
+    "b": "<p>He was not informed of their plight&nbsp;</p>",
+    "c": "<p>He could not understand their plight&nbsp;</p>",
+    "d": "<p>He felt their plight</p>"
+   },
+   "answer": "a",
+   "solution": "<p>\"Not unaware\" is a double negative: not + unaware = aware. So the leader knew of their plight.</p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14092",
+   "question": "<p>But for the expense, i'd buy bigger car</p>",
+   "option": {
+    "a": "<p>I want to buy a bigger car because it is more expensive&nbsp;</p>",
+    "b": "<p>I will not buy bigger car because it is too expensive&nbsp;</p>",
+    "c": "<p>I would buy a bigger car if i had more money</p>",
+    "d": "<p>I would like to buy a bigger car if it was not so expensive&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\">The answer is D I would like to buy a bigger car if it is\r\nnot so expensive as it best interprets the\r\nsentence<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14093",
+   "question": "<p>No sooner had he gotten into the pool than the telephone rang&nbsp;</p>",
+   "option": {
+    "a": "<p>He didn't get into the pool because the telephone rang&nbsp;</p>",
+    "b": "<p>The telephone rang just after he got into the pool&nbsp;</p>",
+    "c": "<p>The telephone rang as he was getting into the pool&nbsp;</p>",
+    "d": "<p>The telephone rang before he got into the pool</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoNormal\">The telephone rang as he was getting into the pool as it best interprets the sentence<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14094",
+   "question": "<p>My father said I might just as well stay&nbsp; home for another year</p>",
+   "option": {
+    "a": "<p>I should stay at home because I had no other choice&nbsp;</p>",
+    "b": "<p>I might stay at home and do well</p>",
+    "c": "<p>Staying at home was probably the best thing for me</p>",
+    "d": "<p>I ought to stay at home in other to do well&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C. Staying at home was probably the best thing\r\nfor me &nbsp;as it best interprets the sentence<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": ""
+  },
+  {
+   "id": "jambpro_english_14096",
+   "question": "<p>P<mark>al</mark>m</p>",
+   "option": {
+    "a": "<p>Ranch</p>",
+    "b": "<p>Florid</p>",
+    "c": "<p>Lunch</p>",
+    "d": "<p>Plait</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A. Ranch as it has the same vowel sound /a/ as\r\npalm&nbsp;<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_14098",
+   "question": "<p>Vill<mark>ag</mark>e</p>",
+   "option": {
+    "a": "<p>Page</p>",
+    "b": "<p>Pig</p>",
+    "c": "<p>Made</p>",
+    "d": "<p>Came</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoNormal\">The answer is A Page as it has the same vowel sound /ei/\r\nas village<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_14100",
+   "question": "<p><mark>AMINA</mark>&nbsp;went to Abuja by air&nbsp;</p>",
+   "option": {
+    "a": "<p>Is Amina going to Abuja by air?</p>",
+    "b": "<p>Who went to Abuja by air?&nbsp;</p>",
+    "c": "<p>Did Amina go to Abuja by road?</p>",
+    "d": "<p>Did Amina go to Jos by air?</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When AMINA is stressed, the speaker is saying who went. The sentence answers \"Who went to Abuja by air?\" Stress on AIR would answer \"Did Amina go to Abuja by road?\".</p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_14101",
+   "question": "The way he handled the whole issue is rather <mark>despicable</mark>",
+   "option": {
+    "a": "Disturbing",
+    "b": "Likable",
+    "c": "<p>Contemptible&nbsp;</p>",
+    "d": "<p>Frustrating</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C <b>Contemptible </b>as it is synonymous with<b>\r\ndespicable</b><o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the word(s) or phrase(s) in italics."
+  },
+  {
+   "id": "jambpro_english_14102",
+   "question": "<p>The rampage was organized and directed by the <mark>militant</mark> ones among the students</p>",
+   "option": {
+    "a": "<p>Soldiers&nbsp;</p>",
+    "b": "<p>Rebellious ones&nbsp;</p>",
+    "c": "<p>Belligerent ones</p>",
+    "d": "<p>Command ones&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size:11.0pt;line-height:115%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\n&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language:ZH-CN;\r\nmso-bidi-language:AR-SA\">The answer is B<b> Rebellious one</b>s as the phrase is\r\nsynonymous with<b> militant ones</b></span><br></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the word(s) or phrase(s) in italics."
+  },
+  {
+   "id": "jambpro_english_14104",
+   "question": "The boss made a <mark>clean sweep</mark>&nbsp;of all the old hands in the office&nbsp;",
+   "option": {
+    "a": "<p>Make an adjustment&nbsp;</p>",
+    "b": "<p>Made a quick change&nbsp;</p>",
+    "c": "<p>Completely got rid&nbsp;</p>",
+    "d": "<p>Cleanly swept the office&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C Completely got rid as it is synonymous\r\nwith the phrase <b>clean sweep</b><o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the word(s) or phrase(s) in italics."
+  },
+  {
+   "id": "jambpro_english_14105",
+   "question": "<p>My friend will hate his uncle forever he left him <mark>in the lurch</mark> in his hour of need&nbsp;</p>",
+   "option": {
+    "a": "<p>Despised him</p>",
+    "b": "<p>Punished him</p>",
+    "c": "<p>Disinherited him</p>",
+    "d": "<p>Abandoned him</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size:11.0pt;line-height:115%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\n&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language:ZH-CN;\r\nmso-bidi-language:AR-SA\">The answer is D abandoned him as it is synonymous to\r\nthe phrase left him in the lurch</span><br></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the word(s) or phrase(s) in italics."
+  },
+  {
+   "id": "jambpro_english_14106",
+   "question": "<p>As the wedding day approached, the bride began to develop <mark>cold feet</mark></p>",
+   "option": {
+    "a": "<p>Fall sick&nbsp;</p>",
+    "b": "<p>Feel cold&nbsp;</p>",
+    "c": "<p>Be reluctant</p>",
+    "d": "<p>Become aggressive&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">The answer is C Be reluctant as the phrase is synonymous\r\nto cold feet<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2017",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the word(s) or phrase(s) in italics."
   }
  ]
 }

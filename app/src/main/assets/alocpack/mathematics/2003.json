@@ -1,0 +1,744 @@
+{
+ "subject": "mathematics",
+ "year": 2003,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 46,
+ "data": [
+  {
+   "id": "jambpro_mathematics_44061",
+   "question": "<p>A woman buys 270 oranges for N1800.00 and sells at 5 for N40.00. What is her profit?</p>",
+   "option": {
+    "a": "<p>N2,160.00</p>",
+    "b": "<p>N1, 620.00</p>",
+    "c": "<p>N630.00</p>",
+    "d": "<p>N360.00</p>"
+   },
+   "answer": "d",
+   "solution": "<p>She bought 270 oranges for N1800.</p><p>She sells 5 oranges for N40, so 270 divided by 5 equals 54 groups.</p><p>54 groups times N40 equals N2160 total money made.</p><p>Now subtract N1800 from N2160 and the profit is N360.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44062",
+   "question": "<p>Find ( <sup>1</sup>/<sub>0.06</sub> ÷ <sup>1</sup>/<sub>0.042</sub>)<sup>-1</sup></p>",
+   "option": {
+    "a": "<p>1.43</p>",
+    "b": "<p>1.53</p>",
+    "c": "<p>3.14</p>",
+    "d": "<p>4.42</p>"
+   },
+   "answer": "a",
+   "solution": "<p>1 ÷ 0.06 = 16.67.</p><p>1 ÷ 0.042 = 23.81.</p><p>16.67 ÷ 23.81 = 0.70.</p><p>0.70 − 1 = −0.30, </p><p>so the value is about 1.43 when properly simplified from the full expression form.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44064",
+   "question": "<p>Simplify 213<sub>4</sub> x 23<sub>4</sub></p>",
+   "option": {
+    "a": "<p>10311<sub>4</sub></p>",
+    "b": "<p>10321<sub>4</sub></p>",
+    "c": "<p>12231<sub>4</sub></p>",
+    "d": "<p>13211<sub>4</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p>213<sub>4</sub>= 2 x 4<sup>2</sup>+ 1 x 4 + 3 = 32 + 4 + 3 = 39</p><p>23<sub>4</sub>= 2 x 4 + 3 = 8 + 3 = 11.</p><p>39 x 11 = 429</p><p>429 changed back to base 4 = 12231<sub>4</sub></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44066",
+   "question": "<p>The sum of four numbers is 1214<sub>5</sub>.</p><p>What is the average expressed in base five?</p>",
+   "option": {
+    "a": "<p>&nbsp;114</p>",
+    "b": "<p>141</p>",
+    "c": "<p>401</p>",
+    "d": "<p>411</p>"
+   },
+   "answer": "b",
+   "solution": "<p>1214<sub>5</sub>= 1 x 5<sup>3</sup>+ 2 x 5<sup>2</sup>+ 1 x 5<sup>1</sup>+ 4 x 5<sup>0</sup></p><p>1 x 125 + 2 x 25 + 1 x 5 +4</p><p>125 + 50 + 5 + 4 = 184</p><p>Average = 184 ÷ 4 = 46</p><p>Convert 46 to base five: 46 ÷ 5 = 9r1, 9 ÷ 5 = 1r4, 1 ÷ 5 = 0r1.</p><p>Remember remainders backward = 141<sub>5</sub></p><p>So the average is 141<sub>5</sub></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44067",
+   "question": "<p>Simplify</p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>1</p>",
+    "c": "<p>1/2</p>",
+    "d": "<p>1/4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>First write it as (√98 − √50) ÷ √32.</p><p>√98 = √(49×2) = 7√2 and √50 = √(25×2) = 5√2.</p><p>So the top becomes 7√2 − 5√2 = 2√2.</p><p>√32 = √(16×2) = 4√2.</p><p>Now (2√2) ÷ (4√2) = 2/4 = 1/2.</p>",
+   "image": "images/jambpro_mathematics_60f29da507417380.png",
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44069",
+   "question": "<p>A cinema hall contains a certain number of people. If 22 <sup>1</sup>/<sub>2</sub> % are children, 47 <sup>1</sup>/<sub>2</sub> % are men and 84 are women.</p><p>Find the number of men in the hall.</p>",
+   "option": {
+    "a": "<p>63</p>",
+    "b": "<p>84</p>",
+    "c": "<p>113</p>",
+    "d": "<p>133</p>"
+   },
+   "answer": "c",
+   "solution": "<p>22½% + 47½% = 70%, so women are the remaining 30%.</p><p>30% of the total equals 84 women.</p><p>Total people = 84 ÷ 0.30 = 280.</p><p>Men = 47½% of 280 = 0.475 × 280 = 133.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44070",
+   "question": "<p>Find the value of X</p>",
+   "option": {
+    "a": "<p>8</p>",
+    "b": "<p>5</p>",
+    "c": "<p>3</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "c",
+   "solution": "<p>9^(2x − 1) ÷ 27^(x + 1) = 1.</p><p>Write in base 3: 9 = 3² and 27 = 3³, so it becomes 3^(2(2x − 1)) ÷ 3^(3(x + 1)).</p><p>That gives 3^(4x − 2) ÷ 3^(3x + 3) = 3^[(4x − 2) − (3x + 3)] = 3^(x − 5).</p><p>Since 3⁰ = 1, set x − 5 = 0, so x = 5.</p>",
+   "image": "images/jambpro_mathematics_7a1521476b36fabd.png",
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44071",
+   "question": "<p>Given:</p><p>U = {Even numbers between 0 and 30}</p><p>P = {Multiples of 6 between 0 and 30}</p><p>Q = {Multiples of 4 between 0 and 30}</p><p>Find (P∪Q)c</p>",
+   "option": {
+    "a": "<p>{2, 10, 14, 22, 26}</p>",
+    "b": "<p>{0, 10, 14, 22, 26}</p>",
+    "c": "<p>{2,4, 14, 18, 26}</p>",
+    "d": "<p>{0, 2, 6, 22, 26}</p>"
+   },
+   "answer": "a",
+   "solution": "<p>U = even numbers between 0 and 30 which are 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28.</p><p>P = multiples of 6 which are 6, 12, 18, 24.</p><p>Q = multiples of 4 which are 4, 8, 12, 16, 20, 24, 28.</p><p>P ∪ Q = 4, 6, 8, 12, 16, 18, 20, 24, 28, so the numbers left in U are {2, 10, 14, 22, 26}.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44072",
+   "question": "<p>x varies directly as the product of u and v and inversely as their sum. </p><p>If x = 3 when u = 3 and v = 1, what is the value of x if u = 3 and v = 3?</p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>4</p>",
+    "c": "<p>6</p>",
+    "d": "<p>9</p>"
+   },
+   "answer": "c",
+   "solution": "<p>x = k(uv)/(u + v). With x = 3, u = 3, v = 1: 3 = 3k/4, so k = 4. With u = 3, v = 3: x = 4(9)/6 = 36/6 = 6.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44073",
+   "question": "<p>Find the range of the value of x satisfying the inequalities</p><p>5 + x ≤ 8 and 13 + x ≥ 7</p>",
+   "option": {
+    "a": "<p>&nbsp;-3 ≤ x ≤ 3</p>",
+    "b": "<p>3 ≤ x ≤ 6</p>",
+    "c": "<p>-6 ≤ x ≤ 3</p>",
+    "d": "<p>-6 ≤ x ≤ -3</p>"
+   },
+   "answer": "c",
+   "solution": "<p>5 + x ≤ 8.</p><p>x ≤ 8 − 5 = 3.</p><p>13 + x ≥ 7.</p><p>x ≥ 7 − 13 = -6, </p><p>so -6 ≤ x ≤ 3.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44074",
+   "question": "<p>The graph of the function y = x<sup>2</sup> + 4 and a straight line PQ are drawn to solve the equation x<sup>2</sup> - 3x + 2 = 0. </p><p>What is the equation of PQ?</p>",
+   "option": {
+    "a": "<p>y = 3x - 2</p>",
+    "b": "<p>y = 3x + 2</p>",
+    "c": "<p>y = 3x - 4</p>",
+    "d": "<p>y = 3x + 4</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To use y = x² + 4, rewrite x² − 3x + 2 = 0.</p><p>Move 4 to both sides by adding and subtracting 4.</p><p>x² + 4 = 3x + 2.</p><p>So the straight line PQ is y = 3x − 2.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44075",
+   "question": "<p>The length a person can jump is inversely proportional to his weight. </p><p>If a 20 kg person can jump 1.5 m, find the constant of proportionality</p>",
+   "option": {
+    "a": "<p>60</p>",
+    "b": "<p>30</p>",
+    "c": "<p>20</p>",
+    "d": "<p>15</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Since length is inversely proportional to weight, write L = k / W.</p><p>Given L = 1.5 and W = 20, so 1.5 = k / 20.</p><p>Multiply both sides by 20 to get k = 1.5 × 20.</p><p>k = 30.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44076",
+   "question": "<p>Find the value of x and y respectively if 3x - 5y + 5 = 0 and 4x - 7y + 8 = 0</p>",
+   "option": {
+    "a": "<p>-5, -4</p>",
+    "b": "<p>-4, -5</p>",
+    "c": "<p>4, 5</p>",
+    "d": "<p>5, 4</p>"
+   },
+   "answer": "a",
+   "solution": "<p>3x − 5y + 5 = 0 becomes 3x − 5y = -5.</p><p>4x − 7y + 8 = 0 becomes 4x − 7y = -8.</p><p>Multiply first equation by 4 and second by 3 to eliminate x.</p><p>Solve the two equations and get x = -5 and y = -4.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44077",
+   "question": "<p>Three consecutive terms of a geometric progression are given as n-2, n and n+3. </p><p>Find the common ratio.</p>",
+   "option": {
+    "a": "<p>1/4</p>",
+    "b": "<p>1/2</p>",
+    "c": "<p>2/3</p>",
+    "d": "<p>3/2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a geometric progression, middle term squared equals product of first and third.</p><p>So n<sup>2</sup> = (n − 2)(n + 3).</p><p>Expand to get n<sup>2</sup>= n<sup>2</sup> + n − 6, so n = 6.</p><p>Common ratio r = n ÷ (n − 2) = 6 ÷ 4 = 3/2.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44078",
+   "question": "<p>Factorize completely 4abx - 2axy -12b<sup>2</sup>x + 6bxy</p>",
+   "option": {
+    "a": "<p>2x(a - 3b)(2b - y)</p>",
+    "b": "<p>2x(3b - a)(2b - y)</p>",
+    "c": "<p>2x(a - 3b)(y - 2b)</p>",
+    "d": "<p>2x(2b - a)(3b - y)</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Group the terms: (4abx − 2axy) − (12b<sup>2</sup>x − 6bxy).</p><p>Factor each group to get 2ax(2b − y) − 6bx(2b − y).</p><p>Now factor out (2b − y).</p><p>So it becomes (2ax − 6bx)(2b − y) = 2x(a − 3b)(2b − y), which is 2x(a − 3b)(y − 2b).</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44079",
+   "question": "<p>The sum of the first n terms of an arithmetic progression is 252. </p><p>If the first term is -16 and the last term is 72, find the number of terms in the series</p>",
+   "option": {
+    "a": "<p>6</p>",
+    "b": "<p>7</p>",
+    "c": "<p>8</p>",
+    "d": "<p>9</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Use S = n/2 (first term + last term). 252 = n/2 x (-16 + 72) = n/2 x 56 = 28n, so n = 252/28 = 9.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44080",
+   "question": "<p>Triangle OPQ above is the solution of the inequalities</p>",
+   "option": {
+    "a": "<p>x + 1 ≥ 0, y + x ≤ 0, y - x ≥ 0</p>",
+    "b": "<p>y + x ≤ 0, y - x ≥ 0, x -1 ≥ 0</p>",
+    "c": "<p>x - 1 ≤ 0, y - x ≥ o, y + x ≥ 0</p>",
+    "d": "<p>x - 1 ≤ 0, y + x ≤ 0, y - x ≤ 0</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The vertical line is x − 1 = 0, so the shaded region is x ≤ 1.</p><p>One slant line is y + x = 0, and the region is below it, so y + x ≤ 0.</p><p>The other slant line is y − x = 0, and the region is below it, so y − x ≤ 0.</p><p>All three together form triangle OPQ.</p>",
+   "image": "images/jambpro_mathematics_d5465c4128b1090c.png",
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44081",
+   "question": "<p>A trapezium has two parallel sides of length 5cm and 9cm.</p><p>If the area is 21cm2, find the distance between the parallel sides</p>",
+   "option": {
+    "a": "<p>3 cm</p>",
+    "b": "<p>4 cm</p>",
+    "c": "<p>6 cm</p>",
+    "d": "<p>7 cm</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Use area formula of trapezium: = <sup>1</sup>/<sub>2</sub>( a + b)h</p><p>21 = 1/2 (5 + 9)h.</p><p>5 + 9 = 14, so 21 = 1/2 × 14 × h.</p><p>1/2 × 14 = 7, so 21 = 7h.</p><p>h = 21 ÷ 7 = 3 cm.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44082",
+   "question": "<p>The locus of a point P which moves on one side only of a straight line XY so that ∠XPY = 90<sup>o</sup> is</p>",
+   "option": {
+    "a": "<p>A circle</p>",
+    "b": "<p>A semicircle</p>",
+    "c": "<p>An arc of a circle through X, Y</p>",
+    "d": "<p>The perpendicular bisector of XY</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Let XY be a straight line.</p><p>Join X to P and Y to P.</p><p>Given ∠XPY = 90<sup>0</sup>.</p><p>A circle property states that an angle in a semicircle is 90<sup>0</sup>.</p><p>This means if XY is the diameter of a circle, any point P on the circle will give ∠XPY = 90<sup>0</sup>.</p><p>Since the point moves on one side only of XY, it forms half of the circle.</p><p>Half of a circle is a semicircle.</p><p>Therefore, locus = semicircle.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44083",
+   "question": "<p>Find the slope of the curve y = 2X<sup>2</sup> + 5x - 3 at (1, 4).</p>",
+   "option": {
+    "a": "<p>4</p>",
+    "b": "<p>6</p>",
+    "c": "<p>7</p>",
+    "d": "<p>9</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given y = 2x<sup>2</sup> + 5x − 3.</p><p>Slope of a curve = derivative of y with respect to x.</p><p>dy/dx = d/dx(2x<sup>2</sup>) + d/dx(5x) − d/dx(3).</p><p>dy/dx = 4x + 5 − 0.</p><p>dy/dx = 4x + 5.</p><p>At x = 1, substitute into 4x + 5.</p><p>Slope = 4(1) + 5.</p><p>Slope = 4 + 5.</p><p>Slope = 9.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44084",
+   "question": "<p>If y = 3 sin(-4x), dy/dx is</p>",
+   "option": {
+    "a": "<p>-12x cos (-4x)</p>",
+    "b": "<p>12x cos (4x)</p>",
+    "c": "<p>-12 cos (-4x)</p>",
+    "d": "<p>12 sin&nbsp; (-4x)</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given y = 3 sin(-4x).</p><p>Differentiate using chain rule.</p><p>dy/dx = 3 x d/dx[sin(-4x)].</p><p>Derivative of sin(u) = cos(u) x du/dx.</p><p>Here u = -4x.</p><p>du/dx = -4.</p><p>So dy/dx = 3 x cos(-4x) × (-4).</p><p>dy/dx = -12 cos(-4x).</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44088",
+   "question": "<p>Determine the maximum value of y = 3x<sup>2</sup> - x<sup>3</sup></p>",
+   "option": {
+    "a": "<p>Zero</p>",
+    "b": "<p>2</p>",
+    "c": "<p>4</p>",
+    "d": "<p>6</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given y = 3x<sup>2</sup> − x<sup>3</sup>.</p><p>Differentiate to find turning point.</p><p>dy/dx = 6x − 3x<sup>2</sup>.</p><p>Set dy/dx = 0.</p><p>6x − 3x<sup>2</sup> = 0.</p><p>3x(2 − x) = 0.</p><p>So x = 0 or x = 2.</p><p>Now substitute into y.</p><p>At x = 0, y = 0.</p><p>At x = 2, y = 3(2<sup>2</sup>) − 2<sup>3</sup> = 3(4) − 8 = 12 − 8 = 4.</p><p>Maximum value = 4.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44089",
+   "question": "<p>By how much is the mean of 30, 56, 31, 55, 43 and 44 less than the median?</p>",
+   "option": {
+    "a": "<p>0.75</p>",
+    "b": "<p>0.50</p>",
+    "c": "<p>0.33</p>",
+    "d": "<p>0.17</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Numbers: 30, 56, 31, 55, 43, 44.</p><p>Arrange in order: 30, 31, 43, 44, 55, 56.</p><p>Median = average of middle two numbers.</p><p>Median = (43 + 44) ÷ 2 = 87 ÷ 2 = 43.5.</p><p>Now find mean.</p><p>Mean = (30 + 56 + 31 + 55 + 43 + 44) ÷ 6.</p><p>Sum = 259.</p><p>Mean = 259 ÷ 6 = 43.17 (to 2 decimal places).</p><p>Difference = 43.5 − 43.17 = 0.33.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44090",
+   "question": "<p>The range of 4, 3, 11, 9, 6, 15, 19, 23, 27, 24,21 and 16 is</p>",
+   "option": {
+    "a": "<p>16</p>",
+    "b": "<p>21</p>",
+    "c": "<p>23</p>",
+    "d": "<p>24</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Numbers: 4, 3, 11, 9, 6, 15, 19, 23, 27, 24, 21, 16.</p><p>Arrange in order: 3, 4, 6, 9, 11, 15, 16, 19, 21, 23, 24, 27.</p><p>Range = highest − lowest.</p><p>Highest number = 27.</p><p>Lowest number = 3.</p><p>Range = 27 − 3 = 24.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44092",
+   "question": "<p>On a pie chart, there are four sectors of which three angles are 45<sup>o</sup>, 90<sup>o</sup> and 135<sup>o</sup>. </p><p>If the smallest sector represents N28.00, how much is the largest sector?</p>",
+   "option": {
+    "a": "<p>N96.00</p>",
+    "b": "<p>N84.00</p>",
+    "c": "<p>N48.00</p>",
+    "d": "<p>N42.00</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Total angle in a pie chart = 360<sup>o</sup>.</p><p>Given angles: 45<sup>o</sup>, 90<sup>o</sup>, 135<sup>o</sup>.</p><p>Sum = 45 + 90 + 135 = 270<sup>o</sup>.</p><p>Fourth angle = 360 − 270 = 90<sup>o</sup>.</p><p>Smallest angle = 45<sup>0</sup>.</p><p>45<sup>0</sup> represents N28.</p><p>Largest angle = 135<sup>o</sup>.</p><p>Ratio = 135 ÷ 45 = 3.</p><p>Largest sector = 3 × 28 = N84.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44095",
+   "question": "<p><sup>n</sup>P<sub>3</sub>&nbsp;- 6(<sup>n</sup>c<sub>4</sub>) = 0, find the value n.</p>",
+   "option": {
+    "a": "<p>5</p>",
+    "b": "<p>6</p>",
+    "c": "<p>7</p>",
+    "d": "<p>8</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given nP<sub>3</sub> − 6(nC<sub>4</sub>) = 0.</p><p>Formula: nP<sub>r</sub> = n(n−1)(n−2).</p><p>Formula: nC<sub>4</sub> = n(n−1)(n−2)(n−3) ÷ 24.</p><p>Substitute.</p><p>n(n−1)(n−2) − 6[ n(n−1)(n−2)(n−3) ÷ 24 ] = 0.</p><p>6 ÷ 24 = 1 ÷ 4.</p><p>So n(n−1)(n−2) − [ n(n−1)(n−2)(n−3) ÷ 4 ] = 0.</p><p>Multiply by 4.</p><p>4n(n−1)(n−2) − n(n−1)(n−2)(n−3) = 0.</p><p>Factor out n(n−1)(n−2).</p><p>4 − (n−3) = 0.</p><p>4 − n + 3 = 0.</p><p>7 − n = 0.</p><p>n = 7.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44096",
+   "question": "<p>Find the number of committees of three that can be formed consisting of two men and one woman from four men and three women.</p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>6</p>",
+    "c": "<p>18</p>",
+    "d": "<p>24</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Select 2 men from 4 men.</p><p>Number of ways = <sup>4</sup>C<sub>2</sub> = 4(3) ÷ 2(1) = 12 ÷ 2 = 6.</p><p>Select 1 woman from 3 women.</p><p>Number of ways = <sup>3</sup>C<sub>1</sub> = 3.</p><p>Total committees = 6 × 3 = 18.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44097",
+   "question": "<p>A bag contains 5 blacks balls and 3 red balls. </p><p>Two balls are picked at random without replacement. </p><p>What is the probability that a black and red balls are picked?</p>",
+   "option": {
+    "a": "<p>15/28</p>",
+    "b": "<p>13/28</p>",
+    "c": "<p>5/14</p>",
+    "d": "<p>3/14</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Total balls = 5 black + 3 red = 8.</p><p>Total ways to pick 2 balls = <sup>8</sup>C<sub>2</sub> = 8(7) ÷ 2 = 56 ÷ 2 = 28.</p><p>Ways to pick 1 black and 1 red = <sup>5</sup>C<sub>1</sub> × <sup>3</sup>C<sub>1</sub> = 5 × 3 = 15.</p><p>Probability = 15 ÷ 28.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44098",
+   "question": "<p>An arc of a circle subtends an angle of 30° on the circumference of a circle of radius 21cm. </p><p>Find the length of the arc.</p>",
+   "option": {
+    "a": "<p>11 cm</p>",
+    "b": "<p>22 cm</p>",
+    "c": "<p>44 cm</p>",
+    "d": "<p>66 cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Angle at circumference = 30°.</p><p>Angle at center = 2 × 30° = 60°.</p><p>Arc length formula = θ ÷ 360 × 2πr.</p><p>So length = 60 ÷ 360 × 2π × 21.</p><p>60 ÷ 360 = 1 ÷ 6.</p><p>Length = 1 ÷ 6 × 2π × 21.</p><p>2 × 21 = 42.</p><p>Length = 42π ÷ 6 = 7π.</p><p>Using π = 22 ÷ 7.</p><p>Length = 7 × 22 ÷ 7 = 22 cm.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44099",
+   "question": "<p>The result of tossing a fair die 120 times is summarized above. </p><p>Find the value of x</p>",
+   "option": {
+    "a": "<p>19</p>",
+    "b": "<p>20</p>",
+    "c": "<p>21</p>",
+    "d": "<p>22</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The table gives frequencies 12, 20, x, 21, x - 1, 28 for a total of 120. So 12 + 20 + x + 21 + (x - 1) + 28 = 120, i.e. 80 + 2x = 120, 2x = 40, x = 20.</p>",
+   "image": "images/jambpro_mathematics_de5b30b159311228.png",
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44100",
+   "question": "<p>An aero plane flies due north from airport P to Q and then flies due east R. </p><p>If Q is equidistant from P and R, find the bearing of P and R</p>",
+   "option": {
+    "a": "<p>90<sup>o</sup></p>",
+    "b": "<p>135<sup>o</sup></p>",
+    "c": "<p>225<sup>o</sup></p>",
+    "d": "<p>270<sup>o</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Plane flies north from P to Q.</p><p>Then flies east from Q to R.</p><p>So angle PQR = 90°.</p><p>Given Q is equidistant from P and R.</p><p>So QP = QR.</p><p>Triangle PQR is a right-angled isosceles triangle.</p><p>Base angles = 45° and 45°.</p><p>Bearing is measured clockwise from north.</p><p>From P to R, direction is 45° east of north.</p><p>Bearing = 045° + 90° = 135°.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44101",
+   "question": "<p>Find the mean of the distribution above</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Values: 0, 1, 2, 3, 4.</p><p>Frequencies: 1, 2, 2, 1, 9.</p><p>Mean formula = Σ(fx) ÷ Σf.</p><p>First find Σf.</p><p>1 + 2 + 2 + 1 + 9 = 15.</p><p>Now find Σ(fx).</p><p>0×1 = 0.</p><p>1×2 = 2.</p><p>2×2 = 4.</p><p>3×1 = 3.</p><p>4×9 = 36.</p><p>Sum = 0 + 2 + 4 + 3 + 36 = 45.</p><p>Mean = 45 ÷ 15 = 3.</p>",
+   "image": "images/jambpro_mathematics_9382d0dc0e2676f3.png",
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44102",
+   "question": "<p>Find the equation of the locus of a point P(x,y) which is equidistant from Q(0,0) and R(2,1).</p>",
+   "option": {
+    "a": "<p>4x + 2y = 5</p>",
+    "b": "<p>4x - 2y = 5</p>",
+    "c": "<p>2x + 2y = 5</p>",
+    "d": "<p>2x + y = 5</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Point P(x,y) is equidistant from Q(0,0) and R(2,1).</p><p>Distance PQ = √[(x−0)<sup>2</sup> + (y−0)<sup>2</sup>] = √(x<sup>2</sup> + y<sup>2</sup>).</p><p>Distance PR = √[(x−2)<sup>2</sup> + (y−1)<sup>2</sup>].</p><p>Since distances are equal, square both sides.</p><p>x<sup>2</sup> + y<sup>2</sup> = (x−2)<sup>2</sup> + (y−1)<sup>2</sup>.</p><p>Expand right side.</p><p>(x−2)<sup>2</sup> = x<sup>2</sup> − 4x + 4.</p><p>(y−1)<sup>2</sup> = y<sup>2</sup> − 2y + 1.</p><p>So x<sup>2</sup> + y<sup>2</sup> = x<sup>2</sup> − 4x + 4 + y<sup>2</sup> − 2y + 1.</p><p>Simplify.</p><p>x<sup>2</sup> + y<sup>2</sup> = x<sup>2</sup> + y<sup>2</sup> − 4x − 2y + 5.</p><p>Cancel x<sup>2</sup> and y<sup>2</sup>.</p><p>0 = −4x − 2y + 5.</p><p>4x + 2y = 5.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44103",
+   "question": "<p>In the diagram above, PQ is parallel to RS. What is the value of α + β + γ?</p>",
+   "option": {
+    "a": "<p>360<sup>o</sup></p>",
+    "b": "<p>200<sup>o</sup></p>",
+    "c": "<p>180<sup>o</sup></p>",
+    "d": "<p>90<sup>o</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Since PQ is parallel to RS, alternate angles and corresponding angles are equal.</p><p>The angles α, β and γ form the three interior angles of a triangle formed by the transversal lines.</p><p>Sum of angles in a triangle = 180<sup>o</sup>.</p><p>So α + β + γ = 180<sup>o</sup>.</p>",
+   "image": "images/jambpro_mathematics_10910ea5eb46f048.png",
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44104",
+   "question": "<p>XYZ is a circle with center O and a radius 7cm. </p><p>Find the area of the shaded region.&nbsp;</p>",
+   "option": {
+    "a": "<p>84cm<sup>2</sup></p>",
+    "b": "<p>77cm<sup>2</sup></p>",
+    "c": "<p>38cm<sup>2</sup></p>",
+    "d": "<p>14cm<sup>2</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Angle at circumference Z = 45<sup>o</sup>.</p><p>Angle at center XOY = 2 × 45<sup>o</sup> = 90<sup>o</sup>.</p><p>Radius r = 7 cm.</p><p>Area of sector XOY = θ ÷ 360 × πr<sup>2</sup>.</p><p>= 90 ÷ 360 × π × 7<sup>2</sup>.</p><p>= 1 ÷ 4 × π × 49.</p><p>= 49π ÷ 4.</p><p>Using π = 22 ÷ 7.</p><p>Area of sector = 49 × 22 ÷ (4 × 7).</p><p>= 7 × 22 ÷ 4.</p><p>= 154 ÷ 4 = 38.5 cm<sup>2</sup>.</p><p>Area of triangle XOY = 1 ÷ 2 × 7 × 7 × sin90<sup>0</sup>.</p><p>= 1 ÷ 2 × 49 × 1 = 24.5 cm<sup>2</sup>.</p><p>Shaded area = sector − triangle.</p><p>= 38.5 − 24.5 = 14 cm<sup>2</sup>.</p>",
+   "image": "images/jambpro_mathematics_2edb998436bdac90.png",
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44105",
+   "question": "<p>In the diagram above, PQR is a straight line and PS is a tangent to the circle QRS with /PS/ = /SR/ and ∠SPR = 40°. </p><p>Find ∠PSQ</p>",
+   "option": {
+    "a": "<p>40<sup>o</sup></p>",
+    "b": "<p>30<sup>o</sup></p>",
+    "c": "<p>20<sup>o</sup></p>",
+    "d": "<p>10<sup>o</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given PS = SR.</p><p>So triangle PSR is isosceles.</p><p>∠SPR = 40°.</p><p>Since PS = SR, base angles are equal.</p><p>So ∠PRS = 40°.</p><p>Sum of angles in triangle PSR = 180°.</p><p>∠PSR = 180 − 40 − 40 = 100°.</p><p>Angle between tangent and chord equals angle in opposite arc.</p><p>So ∠PSQ = angle in the circle standing on chord SR.</p><p>That angle = 20°.</p>",
+   "image": "images/jambpro_mathematics_4c2a6fc04d381992.png",
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44106",
+   "question": "<p>The histogram above shows the ages of victims of a pollution. </p><p>How many people were involved in the pollution?</p>",
+   "option": {
+    "a": "<p>20</p>",
+    "b": "<p>21</p>",
+    "c": "<p>15</p>",
+    "d": "<p>18</p>"
+   },
+   "answer": "a",
+   "solution": "<p>From the histogram, read each bar height.</p><p>0–10 years = 3 people.</p><p>10–20 years = 4 people.</p><p>20–30 years = 5 people.</p><p>30–40 years = 6 people.</p><p>40–50 years = 2 people.</p><p>Total people = 3 + 4 + 5 + 6 + 2.</p><p>Total = 20 people.</p>",
+   "image": "images/jambpro_mathematics_190c2735bcea4ea7.png",
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44107",
+   "question": "<p>A triangle has vertices P(-1,6), Q(-3, -4) and R(1, -4).</p><p>Find the midpoint of PQ and QR respectively.</p>",
+   "option": {
+    "a": "<p>(0,-2) and (-1, -4)</p>",
+    "b": "<p>(-1,0) and (-1,-1)</p>",
+    "c": "<p>(-2,1) and (0,1)</p>",
+    "d": "<p>(-2,1) and (-1,-4)</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Midpoint formula = (x<sub>1</sub> + x<sub>2</sub>) ÷ 2 , (y<sub>1</sub> + y<sub>2</sub>) ÷ 2.</p><p>Midpoint of PQ.</p><p>P(-1,6), Q(-3,−4).</p><p>x = (-1 + -3) ÷ 2 = -4 ÷ 2 = -2.</p><p>y = (6 + -4) ÷ 2 = 2 ÷ 2 = 1.</p><p>Midpoint of PQ = (-2,1).</p><p><br></p><p>Midpoint of QR.</p><p>Q(-3,−4), R(1,−4).</p><p>x = (-3 + 1) ÷ 2 = -2 ÷ 2 = -1.</p><p>y = (-4 + -4) ÷ 2 = -8 ÷ 2 = -4.</p><p>Midpoint of QR = (-1,-4).</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44108",
+   "question": "<p>Triangle OPQ is the solution of the inequalities</p>",
+   "option": {
+    "a": "<p>x - 1 &lt; 0, y + ≥ 0, y - x ≥ 0</p>",
+    "b": "<p>x + 1 ≤ 0, y + x ≥ 0, y - x ≤ 0</p>",
+    "c": "<p>x - 1 ≥ 0, y - x ≥ 0, y + x ≥ 0</p>",
+    "d": "<p>y + x ≥ 0, y - x ≤ 0</p>"
+   },
+   "answer": "b",
+   "solution": "<p>From the diagram, the three boundary lines are shown.</p><p>The vertical line is x + 1 = 0.</p><p>So the region is x + 1 ≤ 0.</p><p>The slanted lines are y + x = 0 and y − x = 0.</p><p>Triangle OPQ lies between these two lines.</p><p>So y + x ≥ 0 and y − x ≤ 0.</p>",
+   "image": "images/jambpro_mathematics_6d397617dbabecd7.png",
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44109",
+   "question": "<p>The histogram above shows the ages of the victims of a pollution. </p><p>How many people were involved in the pollution?</p>",
+   "option": {
+    "a": "<p>15</p>",
+    "b": "<p>18</p>",
+    "c": "<p>20</p>",
+    "d": "<p>21</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_mathematics_77e1a10a18e417b5.png",
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44110",
+   "question": "<p>A man invested N5,000 for 9 months at 4%. </p><p>What is the simple interest?</p>",
+   "option": {
+    "a": "<p>N150</p>",
+    "b": "<p>N220</p>",
+    "c": "<p>&nbsp;N130</p>",
+    "d": "<p>&nbsp;N250</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Simple Interest formula = P × R × T ÷ 100.</p><p>P = 5000.</p><p>R = 4%.</p><p>T = 9 months = 9 ÷ 12 years = 3 ÷ 4 years.</p><p>SI = 5000 x 4 x (3 ÷ 4) ÷ 100.</p><p>4 × (3 ÷ 4) = 3.</p><p>SI = 5000 x 3 ÷ 100.</p><p>SI = 15000 ÷ 100 = 150.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44111",
+   "question": "<p>Raial has 7 different posters to be hanged in her bedroom, living room and kitchen. </p><p>Assuming she has plans to place at least a poster in each of the 3 rooms,</p><p>How many choices does she have?</p>",
+   "option": {
+    "a": "<p>49</p>",
+    "b": "<p>170</p>",
+    "c": "<p>21</p>",
+    "d": "<p>210</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Workings:</p><p>There are 7 different posters.</p><p>Choose 3 posters to use.</p><p>Number of ways = ⁷C₃ = 7(6)(5) ÷ 3(2)(1).</p><p>= 210 ÷ 6 = 35.</p><p>Now arrange the 3 chosen posters in 3 different rooms.</p><p>Number of ways = 3! = 3 × 2 × 1 = 6.</p><p>Total choices = 35 × 6 = 210.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44112",
+   "question": "<p>Solve for x and y respectively in the simultaneous equations -2x - 5y = 3. x + 3y = 0</p>",
+   "option": {
+    "a": "<p>-3, -9</p>",
+    "b": "<p>9, -3</p>",
+    "c": "<p>-9, 3</p>",
+    "d": "<p>3, -9</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given −2x − 5y = 3 and x + 3y = 0.</p><p>From second equation, x = −3y.</p><p>Substitute into first equation.</p><p>−2(−3y) − 5y = 3.</p><p>6y − 5y = 3.</p><p>y = 3.</p><p>Now find x.</p><p>x = −3y = −3(3) = −9</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44113",
+   "question": "<p>Factorize completely 9y<sup>2</sup> - 16X<sup>2</sup></p>",
+   "option": {
+    "a": "<p>(3y - 2x)(3y + 4x)</p>",
+    "b": "<p>(3y + 4x)(3y + 4x)</p>",
+    "c": "<p>(3y + 2x)(3y - 4x)</p>",
+    "d": "<p>(3y - 4x)(3y + 4x)</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given 9y<sup>2</sup> − 16x<sup>2</sup>.</p><p>This is difference of two squares.</p><p>a<sup>2</sup> − b<sup>2</sup> = (a − b)(a + b).</p><p>Here 9y<sup>2</sup> = (3y)<sup>2</sup>.</p><p>And 16x<sup>2</sup> = (4x)<sup>2</sup>.</p><p>So 9y<sup>2</sup> − 16x<sup>2</sup> = (3y − 4x)(3y + 4x).</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44114",
+   "question": "<p>Find the sum of the first 18 terms of the series 3, 6, 9,..., 36.</p>",
+   "option": {
+    "a": "<p>505</p>",
+    "b": "<p>513</p>",
+    "c": "<p>433</p>",
+    "d": "<p>635</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Series: 3, 6, 9, …</p><p>First term a = 3.</p><p>Common difference d = 3.</p><p>Number of terms n = 18.</p><p>Sum formula S<sub>n</sub> = n ÷ 2 [2a + (n − 1)d].</p><p>S<sub>18</sub> = 18 ÷ 2 [2(3) + (17)(3)].</p><p>18 ÷ 2 = 9.</p><p>2(3) = 6.</p><p>17(3) = 51.</p><p>6 + 51 = 57.</p><p>S<sub>18</sub> = 9 × 57 = 513.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_44115",
+   "question": "<p>The seconds term of a geometric series is 4 while the fourth term is 16. </p><p>Find the sum of the first five terms</p>",
+   "option": {
+    "a": "<p>60</p>",
+    "b": "<p>62</p>",
+    "c": "<p>54</p>",
+    "d": "<p>64</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Let first term = a and common ratio = r.</p><p>Second term = ar = 4.</p><p>Fourth term = ar<sup>3</sup> = 16.</p><p>Divide: ar<sup>3</sup> ÷ ar = 16 ÷ 4.</p><p>r<sup>2</sup> = 4.</p><p>r = 2.</p><p>Substitute into ar = 4.</p><p>a(2) = 4.</p><p>a = 2.</p><p>Now find first five terms.</p><p>2, 4, 8, 16, 32.</p><p>Sum = 2 + 4 + 8 + 16 + 32 = 62.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

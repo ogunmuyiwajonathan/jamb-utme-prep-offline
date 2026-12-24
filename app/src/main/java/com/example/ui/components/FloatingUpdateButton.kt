@@ -28,6 +28,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import com.example.data.update.UpdateState
+import com.example.data.update.hasPendingUpdateAction
 import kotlin.math.roundToInt
 
 /** Draggable, hideable update pill. Rendered only on Home and Practice Hub. */
@@ -38,7 +39,9 @@ fun FloatingUpdateButton(
     onHide: () -> Unit
 ) {
     var offset by remember { mutableStateOf(Offset(24f, 480f)) }
-    val visible = state is UpdateState.Available || state is UpdateState.Downloading
+    // Available, Downloading and ReadyToInstall all stay reachable from the pill
+    // so closing the overlay never strands a downloaded APK.
+    val visible = state.hasPendingUpdateAction()
     if (!visible) return
 
     Box(modifier = Modifier.offset { IntOffset(offset.x.roundToInt(), offset.y.roundToInt()) }) {
@@ -63,7 +66,7 @@ fun FloatingUpdateButton(
                 IconButton(onClick = onTap, modifier = Modifier.size(28.dp)) {
                     Icon(
                         Icons.Default.SystemUpdate,
-                        contentDescription = "App update available",
+                        contentDescription = "App update",
                         tint = MaterialTheme.colorScheme.primary
                     )
                 }
@@ -71,6 +74,7 @@ fun FloatingUpdateButton(
                     text = when (state) {
                         is UpdateState.Available -> "Update v${state.version}"
                         is UpdateState.Downloading -> "${(state.progress * 100).toInt()}%"
+                        is UpdateState.ReadyToInstall -> "Install update"
                         else -> ""
                     },
                     style = MaterialTheme.typography.labelMedium,

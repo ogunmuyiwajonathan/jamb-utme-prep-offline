@@ -1,8 +1,10 @@
 {
-  "generatedAt": "2026-12-21T22:41:20.055132+00:00",
+  "generatedAt": "2026-12-23T12:15:39.871423+00:00",
   "source": "https://dev.aloc.com.ng/api/v1",
   "api": "v1",
   "years": [
+    2001,
+    2002,
     2003,
     2004,
     2005,
@@ -24,12 +26,16 @@
     2021,
     2022,
     2023,
-    2024
+    2024,
+    2025
   ],
   "subjects": [
     "biology",
     "chemistry",
+    "crk",
     "english",
+    "government",
+    "literature",
     "mathematics",
     "physics"
   ],
@@ -37,306 +43,1206 @@
     {
       "subject": "biology",
       "year": 2012,
-      "count": 39,
+      "count": 61,
       "file": "biology/2012.json"
     },
     {
       "subject": "biology",
       "year": 2011,
-      "count": 40,
+      "count": 60,
       "file": "biology/2011.json"
     },
     {
       "subject": "biology",
       "year": 2010,
-      "count": 40,
+      "count": 63,
       "file": "biology/2010.json"
     },
     {
       "subject": "biology",
       "year": 2009,
-      "count": 39,
+      "count": 62,
       "file": "biology/2009.json"
     },
     {
       "subject": "biology",
       "year": 2008,
-      "count": 36,
+      "count": 64,
       "file": "biology/2008.json"
     },
     {
       "subject": "biology",
       "year": 2007,
-      "count": 34,
+      "count": 57,
       "file": "biology/2007.json"
     },
     {
       "subject": "biology",
       "year": 2006,
-      "count": 32,
+      "count": 71,
       "file": "biology/2006.json"
     },
     {
       "subject": "biology",
       "year": 2005,
-      "count": 38,
+      "count": 68,
       "file": "biology/2005.json"
     },
     {
       "subject": "biology",
       "year": 2004,
-      "count": 40,
+      "count": 63,
       "file": "biology/2004.json"
     },
     {
       "subject": "biology",
       "year": 2003,
-      "count": 40,
+      "count": 68,
       "file": "biology/2003.json"
     },
     {
       "subject": "chemistry",
       "year": 2024,
-      "count": 40,
+      "count": 80,
       "file": "chemistry/2024.json"
     },
     {
       "subject": "chemistry",
       "year": 2023,
-      "count": 40,
+      "count": 78,
       "file": "chemistry/2023.json"
     },
     {
       "subject": "chemistry",
       "year": 2022,
-      "count": 40,
+      "count": 78,
       "file": "chemistry/2022.json"
     },
     {
       "subject": "chemistry",
       "year": 2021,
-      "count": 40,
+      "count": 77,
       "file": "chemistry/2021.json"
     },
     {
       "subject": "chemistry",
       "year": 2020,
-      "count": 40,
+      "count": 63,
       "file": "chemistry/2020.json"
     },
     {
       "subject": "chemistry",
       "year": 2019,
-      "count": 40,
+      "count": 79,
       "file": "chemistry/2019.json"
     },
     {
       "subject": "chemistry",
       "year": 2018,
-      "count": 40,
+      "count": 60,
       "file": "chemistry/2018.json"
     },
     {
       "subject": "chemistry",
       "year": 2017,
-      "count": 40,
+      "count": 79,
       "file": "chemistry/2017.json"
     },
     {
       "subject": "chemistry",
       "year": 2016,
-      "count": 40,
+      "count": 65,
       "file": "chemistry/2016.json"
     },
     {
       "subject": "chemistry",
       "year": 2015,
-      "count": 40,
+      "count": 87,
       "file": "chemistry/2015.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2024,
+      "count": 75,
+      "file": "crk/2024.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2023,
+      "count": 68,
+      "file": "crk/2023.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2022,
+      "count": 75,
+      "file": "crk/2022.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2021,
+      "count": 54,
+      "file": "crk/2021.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2020,
+      "count": 55,
+      "file": "crk/2020.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2019,
+      "count": 39,
+      "file": "crk/2019.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2018,
+      "count": 57,
+      "file": "crk/2018.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2017,
+      "count": 61,
+      "file": "crk/2017.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2016,
+      "count": 83,
+      "file": "crk/2016.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2015,
+      "count": 85,
+      "file": "crk/2015.json"
     },
     {
       "subject": "english",
       "year": 2022,
-      "count": 58,
+      "count": 106,
       "file": "english/2022.json"
     },
     {
       "subject": "english",
       "year": 2021,
-      "count": 57,
+      "count": 112,
       "file": "english/2021.json"
     },
     {
       "subject": "english",
       "year": 2020,
-      "count": 58,
+      "count": 108,
       "file": "english/2020.json"
     },
     {
       "subject": "english",
       "year": 2019,
-      "count": 60,
+      "count": 75,
       "file": "english/2019.json"
     },
     {
       "subject": "english",
       "year": 2018,
-      "count": 60,
+      "count": 79,
       "file": "english/2018.json"
     },
     {
       "subject": "english",
       "year": 2017,
-      "count": 49,
+      "count": 106,
       "file": "english/2017.json"
     },
     {
       "subject": "english",
       "year": 2016,
-      "count": 60,
+      "count": 120,
       "file": "english/2016.json"
     },
     {
       "subject": "english",
       "year": 2015,
-      "count": 60,
+      "count": 145,
       "file": "english/2015.json"
+    },
+    {
+      "subject": "english",
+      "year": 2014,
+      "count": 102,
+      "file": "english/2014.json"
+    },
+    {
+      "subject": "english",
+      "year": 2013,
+      "count": 110,
+      "file": "english/2013.json"
+    },
+    {
+      "subject": "government",
+      "year": 2024,
+      "count": 75,
+      "file": "government/2024.json"
+    },
+    {
+      "subject": "government",
+      "year": 2023,
+      "count": 79,
+      "file": "government/2023.json"
+    },
+    {
+      "subject": "government",
+      "year": 2022,
+      "count": 78,
+      "file": "government/2022.json"
+    },
+    {
+      "subject": "government",
+      "year": 2021,
+      "count": 60,
+      "file": "government/2021.json"
+    },
+    {
+      "subject": "government",
+      "year": 2020,
+      "count": 40,
+      "file": "government/2020.json"
+    },
+    {
+      "subject": "government",
+      "year": 2019,
+      "count": 42,
+      "file": "government/2019.json"
+    },
+    {
+      "subject": "government",
+      "year": 2018,
+      "count": 59,
+      "file": "government/2018.json"
+    },
+    {
+      "subject": "government",
+      "year": 2017,
+      "count": 81,
+      "file": "government/2017.json"
+    },
+    {
+      "subject": "government",
+      "year": 2016,
+      "count": 56,
+      "file": "government/2016.json"
+    },
+    {
+      "subject": "government",
+      "year": 2015,
+      "count": 73,
+      "file": "government/2015.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2020,
+      "count": 58,
+      "file": "literature/2020.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2019,
+      "count": 56,
+      "file": "literature/2019.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2018,
+      "count": 58,
+      "file": "literature/2018.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2017,
+      "count": 55,
+      "file": "literature/2017.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2016,
+      "count": 55,
+      "file": "literature/2016.json"
     },
     {
       "subject": "mathematics",
       "year": 2024,
-      "count": 40,
+      "count": 72,
       "file": "mathematics/2024.json"
     },
     {
       "subject": "mathematics",
       "year": 2023,
-      "count": 40,
+      "count": 75,
       "file": "mathematics/2023.json"
     },
     {
       "subject": "mathematics",
       "year": 2022,
-      "count": 30,
+      "count": 57,
       "file": "mathematics/2022.json"
     },
     {
       "subject": "mathematics",
       "year": 2021,
-      "count": 20,
+      "count": 46,
       "file": "mathematics/2021.json"
     },
     {
       "subject": "mathematics",
       "year": 2020,
-      "count": 40,
+      "count": 71,
       "file": "mathematics/2020.json"
     },
     {
       "subject": "mathematics",
       "year": 2019,
-      "count": 40,
+      "count": 72,
       "file": "mathematics/2019.json"
     },
     {
       "subject": "mathematics",
       "year": 2018,
-      "count": 40,
+      "count": 70,
       "file": "mathematics/2018.json"
     },
     {
       "subject": "mathematics",
       "year": 2017,
-      "count": 40,
+      "count": 68,
       "file": "mathematics/2017.json"
     },
     {
       "subject": "mathematics",
       "year": 2016,
-      "count": 40,
+      "count": 70,
       "file": "mathematics/2016.json"
     },
     {
       "subject": "mathematics",
       "year": 2015,
-      "count": 40,
+      "count": 81,
       "file": "mathematics/2015.json"
     },
     {
       "subject": "physics",
       "year": 2024,
-      "count": 40,
+      "count": 80,
       "file": "physics/2024.json"
     },
     {
       "subject": "physics",
       "year": 2023,
-      "count": 40,
+      "count": 78,
       "file": "physics/2023.json"
     },
     {
       "subject": "physics",
       "year": 2022,
-      "count": 40,
+      "count": 57,
       "file": "physics/2022.json"
     },
     {
       "subject": "physics",
       "year": 2021,
-      "count": 40,
+      "count": 64,
       "file": "physics/2021.json"
     },
     {
       "subject": "physics",
       "year": 2020,
-      "count": 39,
+      "count": 67,
       "file": "physics/2020.json"
     },
     {
       "subject": "physics",
       "year": 2019,
-      "count": 40,
+      "count": 70,
       "file": "physics/2019.json"
     },
     {
       "subject": "physics",
       "year": 2018,
-      "count": 40,
+      "count": 63,
       "file": "physics/2018.json"
     },
     {
       "subject": "physics",
       "year": 2017,
-      "count": 40,
+      "count": 72,
       "file": "physics/2017.json"
     },
     {
       "subject": "physics",
       "year": 2016,
-      "count": 40,
+      "count": 71,
       "file": "physics/2016.json"
     },
     {
       "subject": "physics",
       "year": 2015,
-      "count": 40,
+      "count": 73,
       "file": "physics/2015.json"
     },
     {
-      "subject": "english",
+      "subject": "biology",
+      "year": 2025,
+      "count": 39,
+      "file": "biology/2025.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2024,
+      "count": 36,
+      "file": "biology/2024.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2023,
+      "count": 39,
+      "file": "biology/2023.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2022,
+      "count": 32,
+      "file": "biology/2022.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2021,
+      "count": 34,
+      "file": "biology/2021.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2020,
+      "count": 34,
+      "file": "biology/2020.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2019,
+      "count": 40,
+      "file": "biology/2019.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2018,
+      "count": 33,
+      "file": "biology/2018.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2017,
+      "count": 36,
+      "file": "biology/2017.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2016,
+      "count": 45,
+      "file": "biology/2016.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2015,
+      "count": 20,
+      "file": "biology/2015.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2014,
+      "count": 44,
+      "file": "biology/2014.json"
+    },
+    {
+      "subject": "biology",
       "year": 2013,
-      "count": 59,
-      "file": "english/2013.json"
+      "count": 49,
+      "file": "biology/2013.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2002,
+      "count": 50,
+      "file": "biology/2002.json"
+    },
+    {
+      "subject": "biology",
+      "year": 2001,
+      "count": 50,
+      "file": "biology/2001.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2025,
+      "count": 26,
+      "file": "chemistry/2025.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2014,
+      "count": 40,
+      "file": "chemistry/2014.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2013,
+      "count": 43,
+      "file": "chemistry/2013.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2012,
+      "count": 42,
+      "file": "chemistry/2012.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2011,
+      "count": 41,
+      "file": "chemistry/2011.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2010,
+      "count": 48,
+      "file": "chemistry/2010.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2009,
+      "count": 49,
+      "file": "chemistry/2009.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2008,
+      "count": 43,
+      "file": "chemistry/2008.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2007,
+      "count": 44,
+      "file": "chemistry/2007.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2006,
+      "count": 49,
+      "file": "chemistry/2006.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2005,
+      "count": 46,
+      "file": "chemistry/2005.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2004,
+      "count": 45,
+      "file": "chemistry/2004.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2003,
+      "count": 43,
+      "file": "chemistry/2003.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2002,
+      "count": 48,
+      "file": "chemistry/2002.json"
+    },
+    {
+      "subject": "chemistry",
+      "year": 2001,
+      "count": 46,
+      "file": "chemistry/2001.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2025,
+      "count": 40,
+      "file": "crk/2025.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2014,
+      "count": 47,
+      "file": "crk/2014.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2013,
+      "count": 49,
+      "file": "crk/2013.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2012,
+      "count": 47,
+      "file": "crk/2012.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2011,
+      "count": 49,
+      "file": "crk/2011.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2010,
+      "count": 50,
+      "file": "crk/2010.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2009,
+      "count": 49,
+      "file": "crk/2009.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2008,
+      "count": 49,
+      "file": "crk/2008.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2007,
+      "count": 47,
+      "file": "crk/2007.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2006,
+      "count": 48,
+      "file": "crk/2006.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2005,
+      "count": 49,
+      "file": "crk/2005.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2004,
+      "count": 49,
+      "file": "crk/2004.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2003,
+      "count": 48,
+      "file": "crk/2003.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2002,
+      "count": 49,
+      "file": "crk/2002.json"
+    },
+    {
+      "subject": "crk",
+      "year": 2001,
+      "count": 49,
+      "file": "crk/2001.json"
     },
     {
       "subject": "english",
-      "year": 2014,
+      "year": 2025,
       "count": 60,
-      "file": "english/2014.json"
+      "file": "english/2025.json"
+    },
+    {
+      "subject": "english",
+      "year": 2024,
+      "count": 50,
+      "file": "english/2024.json"
+    },
+    {
+      "subject": "english",
+      "year": 2023,
+      "count": 52,
+      "file": "english/2023.json"
+    },
+    {
+      "subject": "english",
+      "year": 2012,
+      "count": 74,
+      "file": "english/2012.json"
+    },
+    {
+      "subject": "english",
+      "year": 2011,
+      "count": 85,
+      "file": "english/2011.json"
+    },
+    {
+      "subject": "english",
+      "year": 2010,
+      "count": 91,
+      "file": "english/2010.json"
+    },
+    {
+      "subject": "english",
+      "year": 2009,
+      "count": 92,
+      "file": "english/2009.json"
+    },
+    {
+      "subject": "english",
+      "year": 2008,
+      "count": 86,
+      "file": "english/2008.json"
+    },
+    {
+      "subject": "english",
+      "year": 2007,
+      "count": 90,
+      "file": "english/2007.json"
+    },
+    {
+      "subject": "english",
+      "year": 2006,
+      "count": 80,
+      "file": "english/2006.json"
+    },
+    {
+      "subject": "english",
+      "year": 2005,
+      "count": 85,
+      "file": "english/2005.json"
+    },
+    {
+      "subject": "english",
+      "year": 2004,
+      "count": 71,
+      "file": "english/2004.json"
+    },
+    {
+      "subject": "english",
+      "year": 2003,
+      "count": 90,
+      "file": "english/2003.json"
+    },
+    {
+      "subject": "english",
+      "year": 2002,
+      "count": 90,
+      "file": "english/2002.json"
+    },
+    {
+      "subject": "english",
+      "year": 2001,
+      "count": 89,
+      "file": "english/2001.json"
+    },
+    {
+      "subject": "government",
+      "year": 2025,
+      "count": 35,
+      "file": "government/2025.json"
+    },
+    {
+      "subject": "government",
+      "year": 2014,
+      "count": 47,
+      "file": "government/2014.json"
+    },
+    {
+      "subject": "government",
+      "year": 2013,
+      "count": 47,
+      "file": "government/2013.json"
+    },
+    {
+      "subject": "government",
+      "year": 2012,
+      "count": 49,
+      "file": "government/2012.json"
+    },
+    {
+      "subject": "government",
+      "year": 2011,
+      "count": 50,
+      "file": "government/2011.json"
+    },
+    {
+      "subject": "government",
+      "year": 2010,
+      "count": 36,
+      "file": "government/2010.json"
+    },
+    {
+      "subject": "government",
+      "year": 2009,
+      "count": 50,
+      "file": "government/2009.json"
+    },
+    {
+      "subject": "government",
+      "year": 2008,
+      "count": 46,
+      "file": "government/2008.json"
+    },
+    {
+      "subject": "government",
+      "year": 2007,
+      "count": 49,
+      "file": "government/2007.json"
+    },
+    {
+      "subject": "government",
+      "year": 2006,
+      "count": 50,
+      "file": "government/2006.json"
+    },
+    {
+      "subject": "government",
+      "year": 2005,
+      "count": 39,
+      "file": "government/2005.json"
+    },
+    {
+      "subject": "government",
+      "year": 2004,
+      "count": 46,
+      "file": "government/2004.json"
+    },
+    {
+      "subject": "government",
+      "year": 2003,
+      "count": 43,
+      "file": "government/2003.json"
+    },
+    {
+      "subject": "government",
+      "year": 2002,
+      "count": 44,
+      "file": "government/2002.json"
+    },
+    {
+      "subject": "government",
+      "year": 2001,
+      "count": 37,
+      "file": "government/2001.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2025,
+      "count": 40,
+      "file": "literature/2025.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2024,
+      "count": 40,
+      "file": "literature/2024.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2023,
+      "count": 39,
+      "file": "literature/2023.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2022,
+      "count": 36,
+      "file": "literature/2022.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2021,
+      "count": 40,
+      "file": "literature/2021.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2015,
+      "count": 25,
+      "file": "literature/2015.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2014,
+      "count": 40,
+      "file": "literature/2014.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2013,
+      "count": 50,
+      "file": "literature/2013.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2012,
+      "count": 43,
+      "file": "literature/2012.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2011,
+      "count": 47,
+      "file": "literature/2011.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2010,
+      "count": 49,
+      "file": "literature/2010.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2009,
+      "count": 48,
+      "file": "literature/2009.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2008,
+      "count": 47,
+      "file": "literature/2008.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2007,
+      "count": 50,
+      "file": "literature/2007.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2006,
+      "count": 50,
+      "file": "literature/2006.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2005,
+      "count": 49,
+      "file": "literature/2005.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2004,
+      "count": 50,
+      "file": "literature/2004.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2003,
+      "count": 47,
+      "file": "literature/2003.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2002,
+      "count": 50,
+      "file": "literature/2002.json"
+    },
+    {
+      "subject": "literature",
+      "year": 2001,
+      "count": 44,
+      "file": "literature/2001.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2025,
+      "count": 36,
+      "file": "mathematics/2025.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2014,
+      "count": 41,
+      "file": "mathematics/2014.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2013,
+      "count": 45,
+      "file": "mathematics/2013.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2012,
+      "count": 45,
+      "file": "mathematics/2012.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2011,
+      "count": 36,
+      "file": "mathematics/2011.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2010,
+      "count": 40,
+      "file": "mathematics/2010.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2009,
+      "count": 47,
+      "file": "mathematics/2009.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2008,
+      "count": 48,
+      "file": "mathematics/2008.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2007,
+      "count": 46,
+      "file": "mathematics/2007.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2006,
+      "count": 46,
+      "file": "mathematics/2006.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2005,
+      "count": 42,
+      "file": "mathematics/2005.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2004,
+      "count": 46,
+      "file": "mathematics/2004.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2003,
+      "count": 46,
+      "file": "mathematics/2003.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2002,
+      "count": 47,
+      "file": "mathematics/2002.json"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2001,
+      "count": 46,
+      "file": "mathematics/2001.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2025,
+      "count": 40,
+      "file": "physics/2025.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2014,
+      "count": 47,
+      "file": "physics/2014.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2013,
+      "count": 47,
+      "file": "physics/2013.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2012,
+      "count": 13,
+      "file": "physics/2012.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2011,
+      "count": 45,
+      "file": "physics/2011.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2010,
+      "count": 49,
+      "file": "physics/2010.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2009,
+      "count": 88,
+      "file": "physics/2009.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2008,
+      "count": 48,
+      "file": "physics/2008.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2007,
+      "count": 38,
+      "file": "physics/2007.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2006,
+      "count": 50,
+      "file": "physics/2006.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2005,
+      "count": 49,
+      "file": "physics/2005.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2004,
+      "count": 48,
+      "file": "physics/2004.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2003,
+      "count": 49,
+      "file": "physics/2003.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2002,
+      "count": 47,
+      "file": "physics/2002.json"
+    },
+    {
+      "subject": "physics",
+      "year": 2001,
+      "count": 49,
+      "file": "physics/2001.json"
     }
   ],
-  "totalCells": 50,
-  "succeeded": 10,
-  "skipped": 4,
+  "totalCells": 200,
+  "succeeded": 125,
+  "skipped": 0,
   "failed": []
 }

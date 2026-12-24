@@ -23,6 +23,9 @@ fun AiNoticeBanner(
     notice: String,
     modifier: Modifier = Modifier
 ) {
+    // Call sites pass an empty notice most of the time; drawing the Surface then shows
+    // an empty tinted banner with a stray icon, so skip layout entirely when blank.
+    if (notice.isBlank()) return
     Surface(
         modifier = modifier.fillMaxWidth(),
         shape = RoundedCornerShape(12.dp),

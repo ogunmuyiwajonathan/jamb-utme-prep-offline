@@ -6,7 +6,10 @@ import com.example.data.model.AiProviderConfig
 import com.example.data.model.JambSubject
 import com.example.data.model.QuestionSource
 import com.example.data.remote.AlocSyllabusPolicy
+import com.example.data.remote.AiFailureKind
 import com.example.data.remote.MultiProviderAiService
+import com.example.data.remote.studentFacingAiFailureMessage
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
@@ -22,7 +25,13 @@ data class TopicDrillResult(
     val subject: String,
     val topic: String,
     val questions: List<QuestionEntity>,
-    val isSampleMode: Boolean
+    val isSampleMode: Boolean,
+    /**
+     * Plain-language notice shown wherever this drill is rendered. Non-null whenever
+     * the questions are offline samples rather than live AI output, so the student can
+     * always tell live AI failed or no key is configured.
+     */
+    val fallbackNotice: String? = null
 )
 
 /** One message in the AI study-coach chat thread. */
@@ -30,6 +39,76 @@ data class CoachTurn(
     val fromStudent: Boolean,
     val text: String
 )
+
+internal const val COACH_HISTORY_MAX_TURNS = 12
+internal const val COACH_HISTORY_MAX_CHARS = 3500
+internal const val COACH_HISTORY_TURN_CHARS = 600
+
+internal const val OFFLINE_COACH_FALLBACK_LINE =
+    "[Offline fallback — live AI could not be reached; showing your on-device study plan]"
+internal const val OFFLINE_EXPLAIN_FALLBACK_LINE =
+    "[Offline fallback — live AI could not be reached; showing the offline sample explanation]"
+
+internal const val OFFLINE_DRILL_FALLBACK_NOTICE =
+    "Offline fallback — live AI could not be reached, so this is an offline sample drill generated on your device. Check your internet connection and tap Generate again for live questions."
+internal const val SAMPLE_DRILL_NOTICE =
+    "Sample drill — no AI key is configured yet, so these questions come from the offline sample bank. Add an API key in Settings for live AI questions."
+
+/** Section markers written into generated drill questions so saved packs can be classified later. */
+internal const val DRILL_SECTION_OFFLINE_MARKER = "Offline sample drill"
+internal const val DRILL_SECTION_SAMPLE_MARKER = "Sample drill"
+
+/**
+ * Classifies a set of saved/generated drill questions purely from their content:
+ * an offline marker wins over a plain sample marker; live AI drill questions carry neither.
+ */
+internal fun drillNoticeForQuestions(questions: List<QuestionEntity>): String? {
+    val sections = questions
+        .filter { it.source.equals(QuestionSource.AI_DRILL.name, ignoreCase = true) }
+        .map { it.section }
+    if (sections.isEmpty()) return null
+    return when {
+        sections.any { it.contains(DRILL_SECTION_OFFLINE_MARKER, ignoreCase = true) } ->
+            OFFLINE_DRILL_FALLBACK_NOTICE
+        sections.any { it.contains(DRILL_SECTION_SAMPLE_MARKER, ignoreCase = true) } ->
+            SAMPLE_DRILL_NOTICE
+        else -> null
+    }
+}
+
+/**
+ * Keeps the newest [maxTurns] non-blank coach turns within [maxChars] characters in
+ * total, returned oldest first. Newer turns win when the character budget is tight.
+ */
+internal fun buildBoundedCoachHistory(
+    turns: List<CoachTurn>,
+    maxTurns: Int = COACH_HISTORY_MAX_TURNS,
+    maxChars: Int = COACH_HISTORY_MAX_CHARS
+): List<CoachTurn> {
+    if (turns.isEmpty() || maxTurns <= 0 || maxChars <= 0) return emptyList()
+    val kept = ArrayList<CoachTurn>(minOf(turns.size, maxTurns))
+    var budget = maxChars
+    for (turn in turns.asReversed()) {
+        if (kept.size >= maxTurns || budget <= 0) break
+        val text = turn.text.trim()
+        if (text.isEmpty()) continue
+        val clipped = text.take(minOf(text.length, budget))
+        kept.add(CoachTurn(fromStudent = turn.fromStudent, text = clipped))
+        budget -= clipped.length
+    }
+    return kept.asReversed()
+}
+
+/** Marks a streamed fallback reply so the student never mistakes it for a live AI reply. */
+internal fun Flow<AiStreamChunk>.withOfflineFallbackPrefix(prefix: String): Flow<AiStreamChunk> = flow {
+    val banner = "$prefix\n\n"
+    collect { chunk ->
+        when (chunk) {
+            is AiStreamChunk.Partial -> emit(AiStreamChunk.Partial(banner + chunk.text))
+            is AiStreamChunk.Complete -> emit(AiStreamChunk.Complete(banner + chunk.fullText))
+        }
+    }
+}
 
 /**
  * Unified AI boundary routing Explain-with-AI and Weak-Topic Drill generation
@@ -64,6 +143,18 @@ interface AiTutorRepository {
         studentContext: String,
         history: List<CoachTurn> = emptyList()
     ): Flow<AiStreamChunk>
+
+    /**
+     * Creates one original JAMB UTME-standard multiple-choice question with live AI for
+     * chat quiz cards. Default body keeps simple test fakes compiling; the unified
+     * repository overrides it with the real provider fallback chain. Failures always carry
+     * a plain, student-facing message.
+     */
+    suspend fun generateCoachQuizQuestion(
+        subjectHint: String?,
+        topic: String
+    ): Result<CoachQuizQuestion> =
+        Result.failure(IllegalStateException(QUIZ_AI_GENERATION_FAILED_MESSAGE))
 }
 
 class UnifiedAiTutorRepository(
@@ -90,7 +181,21 @@ class UnifiedAiTutorRepository(
                 IllegalStateException("Add a Gemini API key in Settings to generate a deep-dive lesson. Offline study notes are available on the Learn tab.")
             )
         }
-        return remoteService.teachTopic(config, subjectSlug, topic)
+        // No offline sample lesson exists for topic lessons, so surface a plain failure.
+        val result = try {
+            remoteService.teachTopic(config, subjectSlug, topic)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Result.failure(e)
+        }
+        val lesson = result.getOrNull()
+        if (!lesson.isNullOrBlank()) return Result.success(lesson)
+        return Result.failure(
+            IllegalStateException(
+                "Live AI could not generate this lesson right now. Check your connection or API key in Settings, then try again."
+            )
+        )
     }
 
     override fun explainQuestionStream(
@@ -109,22 +214,31 @@ class UnifiedAiTutorRepository(
             return@flow
         }
 
-        val result = remoteService.explainQuestion(cfg, question, studentPicked, focus)
-        result.onSuccess { fullText ->
-            val words = fullText.split(" ")
-            val builder = StringBuilder()
-            for (i in words.indices) {
-                if (i > 0) builder.append(' ')
-                builder.append(words[i])
-                if (i % 8 == 0 || i == words.lastIndex) {
-                    emit(AiStreamChunk.Partial(builder.toString()))
-                    delay(18)
-                }
-            }
-            emit(AiStreamChunk.Complete(fullText))
-        }.onFailure { err ->
-            throw err
+        val result = try {
+            remoteService.explainQuestion(cfg, question, studentPicked, focus)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Result.failure(e)
         }
+        val fullText = result.getOrNull()?.takeIf { it.isNotBlank() }
+        if (fullText == null) {
+            sampleFallback.explainQuestionStream(question, studentPicked, focus)
+                .withOfflineFallbackPrefix(OFFLINE_EXPLAIN_FALLBACK_LINE)
+                .collect { emit(it) }
+            return@flow
+        }
+        val words = fullText.split(" ")
+        val builder = StringBuilder()
+        for (i in words.indices) {
+            if (i > 0) builder.append(' ')
+            builder.append(words[i])
+            if (i % 8 == 0 || i == words.lastIndex) {
+                emit(AiStreamChunk.Partial(builder.toString()))
+                delay(18)
+            }
+        }
+        emit(AiStreamChunk.Complete(fullText))
     }
 
     override suspend fun generateTopicDrill(
@@ -138,14 +252,35 @@ class UnifiedAiTutorRepository(
         }
 
         val cleanTopic = topic.trim().ifEmpty { "Core Syllabus Review" }
-        return remoteService.generateTopicDrill(cfg, subjectSlug, cleanTopic, count).map { questions ->
-            TopicDrillResult(
-                subject = subjectSlug,
-                topic = cleanTopic,
-                questions = questions,
-                isSampleMode = false
-            )
+        val result = try {
+            remoteService.generateTopicDrill(cfg, subjectSlug, cleanTopic, count)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Result.failure(e)
         }
+        return result.fold(
+            onSuccess = { questions ->
+                Result.success(
+                    TopicDrillResult(
+                        subject = subjectSlug,
+                        topic = cleanTopic,
+                        questions = questions,
+                        isSampleMode = false
+                    )
+                )
+            },
+            onFailure = {
+                // A key IS configured here, so never tell the student to add one:
+                // label this as an offline fallback because live AI could not be reached.
+                sampleFallback.generateTopicDrill(
+                    subjectSlug = subjectSlug,
+                    topic = cleanTopic,
+                    count = count,
+                    offlineAfterFailure = true
+                )
+            }
+        )
     }
 
     override suspend fun testConnection(config: AiProviderConfig): Result<String> {
@@ -167,22 +302,68 @@ class UnifiedAiTutorRepository(
             return@flow
         }
 
-        val result = remoteService.coachAnswer(cfg, question, studentContext, history)
-        result.onSuccess { fullText ->
-            val words = fullText.split(" ")
-            val builder = StringBuilder()
-            for (i in words.indices) {
-                if (i > 0) builder.append(' ')
-                builder.append(words[i])
-                if (i % 8 == 0 || i == words.lastIndex) {
-                    emit(AiStreamChunk.Partial(builder.toString()))
-                    delay(18)
-                }
-            }
-            emit(AiStreamChunk.Complete(fullText))
-        }.onFailure { err ->
-            throw err
+        val result = try {
+            remoteService.coachAnswer(cfg, question, studentContext, history)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Result.failure(e)
         }
+        val fullText = result.getOrNull()?.takeIf { it.isNotBlank() }
+        if (fullText == null) {
+            sampleFallback.coachStream(question, studentContext, history)
+                .withOfflineFallbackPrefix(OFFLINE_COACH_FALLBACK_LINE)
+                .collect { emit(it) }
+            return@flow
+        }
+        val words = fullText.split(" ")
+        val builder = StringBuilder()
+        for (i in words.indices) {
+            if (i > 0) builder.append(' ')
+            builder.append(words[i])
+            if (i % 8 == 0 || i == words.lastIndex) {
+                emit(AiStreamChunk.Partial(builder.toString()))
+                delay(18)
+            }
+        }
+        emit(AiStreamChunk.Complete(fullText))
+    }
+
+    override suspend fun generateCoachQuizQuestion(
+        subjectHint: String?,
+        topic: String
+    ): Result<CoachQuizQuestion> {
+        val cleanTopic = topic.trim().ifEmpty { "General Review" }
+        val config = prefsRepo.effectiveAiProviderConfig.first()
+        if (!config.isConfigured) {
+            return Result.failure(IllegalStateException(QUIZ_AI_NOT_CONFIGURED_MESSAGE))
+        }
+        val result = try {
+            remoteService.generateQuizQuestion(config, subjectHint, cleanTopic)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            return Result.failure(IllegalStateException(QUIZ_AI_GENERATION_FAILED_MESSAGE))
+        }
+        return result.fold(
+            onSuccess = { Result.success(it) },
+            onFailure = { error ->
+                // Only known plain-language sentences may reach the student.
+                val raw = error.message.orEmpty()
+                val knownPlain = listOf(
+                    QUIZ_AI_GENERATION_FAILED_MESSAGE,
+                    studentFacingAiFailureMessage(AiFailureKind.AUTH),
+                    studentFacingAiFailureMessage(AiFailureKind.RATE_LIMITED),
+                    studentFacingAiFailureMessage(AiFailureKind.SERVER),
+                    studentFacingAiFailureMessage(AiFailureKind.NETWORK),
+                    studentFacingAiFailureMessage(AiFailureKind.EMPTY),
+                    studentFacingAiFailureMessage(AiFailureKind.REQUEST),
+                    studentFacingAiFailureMessage(AiFailureKind.UNKNOWN)
+                )
+                val plain = if (raw in knownPlain) raw else QUIZ_AI_GENERATION_FAILED_MESSAGE
+                Result.failure(IllegalStateException(plain))
+            }
+        )
     }
 }
 
@@ -297,7 +478,8 @@ class SampleAiTutorRepository {
     suspend fun generateTopicDrill(
         subjectSlug: String,
         topic: String,
-        count: Int
+        count: Int,
+        offlineAfterFailure: Boolean = false
     ): Result<TopicDrillResult> {
         delay(550)
         val cleanTopic = topic.trim().ifEmpty { "Core Syllabus Review" }
@@ -305,13 +487,25 @@ class SampleAiTutorRepository {
         val now = System.currentTimeMillis()
         val safeTopicKey = cleanTopic.lowercase().replace(Regex("[^a-z0-9]+"), "_").take(24)
 
-        val templates = buildSampleQuestionsForTopic(subject, cleanTopic, count, now, safeTopicKey)
+        val templates = buildSampleQuestionsForTopic(
+            subject = subject,
+            topic = cleanTopic,
+            count = count,
+            timestamp = now,
+            topicKey = safeTopicKey,
+            offlineAfterFailure = offlineAfterFailure
+        )
         return Result.success(
             TopicDrillResult(
                 subject = subject.slug,
                 topic = cleanTopic,
                 questions = templates,
-                isSampleMode = true
+                isSampleMode = true,
+                fallbackNotice = if (offlineAfterFailure) {
+                    OFFLINE_DRILL_FALLBACK_NOTICE
+                } else {
+                    SAMPLE_DRILL_NOTICE
+                }
             )
         )
     }
@@ -321,7 +515,8 @@ class SampleAiTutorRepository {
         topic: String,
         count: Int,
         timestamp: Long,
-        topicKey: String
+        topicKey: String,
+        offlineAfterFailure: Boolean = false
     ): List<QuestionEntity> {
         val bank = when {
             subject == JambSubject.ENGLISH && AlocSyllabusPolicy.isLekkiHeadmasterTopic(topic) -> listOf(
@@ -454,6 +649,42 @@ class SampleAiTutorRepository {
                     "b"
                 )
             )
+            subject == JambSubject.CRK -> listOf(
+                Triple(
+                    "[Sample Drill — $topic] Who is regarded as the father of the Jewish nation through the covenant God made with him?",
+                    listOf("Moses", "Abraham", "David", "Elijah"),
+                    "b"
+                ),
+                Triple(
+                    "[Sample Drill — $topic] On which day did the Holy Spirit descend on the disciples in Jerusalem?",
+                    listOf("Passover", "Pentecost", "Sabbath", "Easter Monday"),
+                    "b"
+                )
+            )
+            subject == JambSubject.GOVERNMENT -> listOf(
+                Triple(
+                    "[Sample Drill — $topic] Which arm of government is responsible for making laws?",
+                    listOf("The Executive", "The Legislature", "The Judiciary", "The Civil Service"),
+                    "b"
+                ),
+                Triple(
+                    "[Sample Drill — $topic] The doctrine that the three arms of government should not interfere with one another's core functions is called",
+                    listOf("Rule of law", "Separation of powers", "Delegated legislation", "Judicial precedent"),
+                    "b"
+                )
+            )
+            subject == JambSubject.LITERATURE -> listOf(
+                Triple(
+                    "[Sample Drill — $topic] 'The moon was a ghostly galleon tossed upon cloudy seas' is an example of which figure of speech?",
+                    listOf("Simile", "Metaphor", "Personification", "Hyperbole"),
+                    "b"
+                ),
+                Triple(
+                    "[Sample Drill — $topic] A speech in which a character reveals his private thoughts alone on stage is called a",
+                    listOf("Soliloquy", "Aside", "Prologue", "Chorus"),
+                    "a"
+                )
+            )
             else -> listOf(
                 Triple(
                     "[Sample Drill — $topic] Which approach best aligns with JAMB UTME syllabus expectations for ${subject.displayName}?",
@@ -484,8 +715,20 @@ class SampleAiTutorRepository {
             val qNum = idx + 1
             val explanationText = if (isLekkiNovel) {
                 "[The Lekki Headmaster Study Note] Option ${template.third.uppercase()} (${template.second[template.third[0] - 'a']}) aligns with Kabir Alabi Garba's JAMB Use of English novel 'The Lekki Headmaster', set at Stardom Schools, Lekki, following Principal Adewale Adebepo (Bepo)."
+            } else if (offlineAfterFailure) {
+                "[Offline Sample Explanation for $topic] Apply the core ${subject.displayName} rule on '$topic' to confirm option ${template.third.uppercase()}. Live AI could not be reached — check your internet connection and tap Generate again for a live drill."
             } else {
                 "[Sample Tutor Explanation for $topic] Apply the core ${subject.displayName} rule on '$topic' to confirm option ${template.third.uppercase()}. Add an API key in Settings for dynamically generated questions."
+            }
+            val sectionText = when {
+                isLekkiNovel && offlineAfterFailure ->
+                    "Current JAMB English Novel • The Lekki Headmaster • Offline sample drill (live AI could not be reached)"
+                isLekkiNovel ->
+                    "Current JAMB English Novel • The Lekki Headmaster • Sample drill (offline bank)"
+                offlineAfterFailure ->
+                    "Offline sample drill ($topic) • Live AI could not be reached"
+                else ->
+                    "Sample Drill ($topic) • Add API key in Settings for Live AI"
             }
             QuestionEntity(
                 id = "ai_${subject.slug}_${topicKey}_${timestamp}_$qNum",
@@ -493,11 +736,7 @@ class SampleAiTutorRepository {
                 year = if (isLekkiNovel) "JAMB Novel" else "Sample AI",
                 source = QuestionSource.AI_DRILL.name,
                 topic = topic,
-                section = if (isLekkiNovel) {
-                    "Current JAMB English Novel • The Lekki Headmaster"
-                } else {
-                    "Sample Drill ($topic) • Add API key in Settings for Live AI"
-                },
+                section = sectionText,
                 questionHtml = "Q$qNum. ${template.first}",
                 optionA = template.second[0],
                 optionB = template.second[1],

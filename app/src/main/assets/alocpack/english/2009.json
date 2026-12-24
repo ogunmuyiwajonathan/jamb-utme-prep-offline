@@ -1,0 +1,1480 @@
+{
+ "subject": "english",
+ "year": 2009,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 92,
+ "data": [
+  {
+   "id": "jambpro_english_37751",
+   "question": "<p>The passage suggests that the greatest problems of mass education in Nigeria are</p>",
+   "option": {
+    "a": "<p>The absence of educational broadcasts and underutilization of urban teachers.</p>",
+    "b": "<p>The reluctance of most teachers to work in rural areas and the fact that Nigeria is an orate society.</p>",
+    "c": "<p>The absence of immediate feedback in the teaching process and lack of teaching facilities.</p>",
+    "d": "<p>&nbsp;Widespread penury and ever-increasing demand for formal education.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The passage opens by naming two major problems driving the need for broadcast education: population explosion (surging demand for schooling) and debilitating mass poverty (people can’t afford tuition/boarding). </p><p>These align directly with option d.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Nigeria is currently faced with two major problems which necessitate the use of the broadcast media to satisfy the ever-increasing demand for qualitative education in the country. These are population explosion and debilitating mass poverty. Population explosion in the country has greatly increased the need for more schools so much so that demand now far outstrips the provision of educational opportunities, particularly at the post-secondary schools level. In addition, the Nigerian society is currently handicapped by a crippling economic crisis which has forced so many people out of school as a result of growing inability to meet the cost of training, like tuition fees and boarding charges.</p><p>A way out of these problems lies in the provision of educational opportunities through the use of radio and television broadcasts. Only when radio and television are fully utilized for teaching and learning can the foundation be laid for mass education, as boarding and tuition will become unnecessary for most beneficiaries. At the moment, many Nigerians are unable to enroll or stay on in school because of high cost of education and because Government is unable to provide the staggering amount needed to finance mass education via the traditional school system.</p><p>Also of importance is the fact that radio and television will offer good opportunities for the standardization of education in the country. At the moment, the best schools in terms of facilities and qualified teachers are concentrated in the urban centres to the detriment of the rural areas. This has given rise to an imbalance and uneven distribution of qualitative education in the country, so much so that experienced and qualified teachers often reject posting to rural schools, while overconcentration leads to underutilization of capable hands in urban schools. Since educational broadcasting involves the best brains producing and broadcasting educational materials from one central location and reaching out simultaneously to scattered audiences in the rural and urban areas, the quality of educational provision will be made even throughout the country.</p><p>The usual argument against the use of radio and television for teaching is the absence of immediate feedback which is thought to be essential for learning. But this handicap is more than compensated for by the listener's or watcher's ability to record and play back as often as he or she likes, any part of the lesson he or she may find confusing or difficult to understand. Besides, support facilities like telephone and postal services may be used to clarify difficulties or answer students' questions. In addition, since Nigeria is still largely an orate society, using radio and television for direct teaching will not pose a serious communication problem. A beginning must therefore be made to promote aggressive school broadcast in the country.</p>"
+  },
+  {
+   "id": "jambpro_english_37752",
+   "question": "<p>Which of the following can be concluded from the passage?</p>",
+   "option": {
+    "a": "<p>The Nigerian government does not support the use of radio and television for teaching.</p>",
+    "b": "<p>Telephone and postal services are inimical to effective school broadcasting.</p>",
+    "c": "<p>The formal education system is more expensive than the non-school type.</p>",
+    "d": "<p>Nigerians reject teaching and learning through radio and television because of lack of immediate feedback</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage says many Nigerians can’t afford tuition and boarding and that using radio and television would make those costs unnecessary, enabling mass education. That supports the conclusion that the traditional (school) system is costlier than broadcast (non-school) alternatives.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Nigeria is currently faced with two major problems which necessitate the use of the broadcast media to satisfy the ever-increasing demand for qualitative education in the country. These are population explosion and debilitating mass poverty. Population explosion in the country has greatly increased the need for more schools so much so that demand now far outstrips the provision of educational opportunities, particularly at the post-secondary schools level. In addition, the Nigerian society is currently handicapped by a crippling economic crisis which has forced so many people out of school as a result of growing inability to meet the cost of training, like tuition fees and boarding charges.</p><p style=\"letter-spacing: 0.4992px;\">A way out of these problems lies in the provision of educational opportunities through the use of radio and television broadcasts. Only when radio and television are fully utilized for teaching and learning can the foundation be laid for mass education, as boarding and tuition will become unnecessary for most beneficiaries. At the moment, many Nigerians are unable to enroll or stay on in school because of high cost of education and because Government is unable to provide the staggering amount needed to finance mass education via the traditional school system.</p><p style=\"letter-spacing: 0.4992px;\">Also of importance is the fact that radio and television will offer good opportunities for the standardization of education in the country. At the moment, the best schools in terms of facilities and qualified teachers are concentrated in the urban centres to the detriment of the rural areas. This has given rise to an imbalance and uneven distribution of qualitative education in the country, so much so that experienced and qualified teachers often reject posting to rural schools, while overconcentration leads to underutilization of capable hands in urban schools. Since educational broadcasting involves the best brains producing and broadcasting educational materials from one central location and reaching out simultaneously to scattered audiences in the rural and urban areas, the quality of educational provision will be made even throughout the country.</p><p style=\"letter-spacing: 0.4992px;\">The usual argument against the use of radio and television for teaching is the absence of immediate feedback which is thought to be essential for learning. But this handicap is more than compensated for by the listener's or watcher's ability to record and play back as often as he or she likes, any part of the lesson he or she may find confusing or difficult to understand. Besides, support facilities like telephone and postal services may be used to clarify difficulties or answer students' questions. In addition, since Nigeria is still largely an orate society, using radio and television for direct teaching will not pose a serious communication problem. A beginning must therefore be made to promote aggressive school broadcast in the country.</p>"
+  },
+  {
+   "id": "jambpro_english_37753",
+   "question": "<p>According to the passage, the major advantages of educational broadcast can be summarized as&nbsp;</p>",
+   "option": {
+    "a": "<p>Mass outreach, reduced costs and equal educational opportunities.</p>",
+    "b": "<p>Mass education, reduced poverty level and qualitative education.</p>",
+    "c": "<p>Mass access to qualitative education and reduction of the crippling economic crisis</p>",
+    "d": "<p>Increased number of schools, reduced cost of schooling and enhanced mass education.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The passage says radio and television can </p><p>1. reach scattered rural and urban learners simultaneously (mass outreach), </p><p>2. make tuition and boarding unnecessary (reduced costs), and </p><p>3. standardize lessons nationwide so rural and urban students get the same quality (equal opportunities)</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Nigeria is currently faced with two major problems which necessitate the use of the broadcast media to satisfy the ever-increasing demand for qualitative education in the country. These are population explosion and debilitating mass poverty. Population explosion in the country has greatly increased the need for more schools so much so that demand now far outstrips the provision of educational opportunities, particularly at the post-secondary schools level. In addition, the Nigerian society is currently handicapped by a crippling economic crisis which has forced so many people out of school as a result of growing inability to meet the cost of training, like tuition fees and boarding charges.</p><p><br></p><p>A way out of these problems lies in the provision of educational opportunities through the use of radio and television broadcasts. Only when radio and television are fully utilized for teaching and learning can the foundation be laid for mass education, as boarding and tuition will become unnecessary for most beneficiaries. At the moment, many Nigerians are unable to enroll or stay on in school because of high cost of education and because Government is unable to provide the staggering amount needed to finance mass education via the traditional school system.</p><p><br></p><p>Also of importance is the fact that radio and television will offer good opportunities for the standardization of education in the country. At the moment, the best schools in terms of facilities and qualified teachers are concentrated in the urban centres to the detriment of the rural areas. This has given rise to an imbalance and uneven distribution of qualitative education in the country, so much so that experienced and qualified teachers often reject posting to rural schools, while overconcentration leads to underutilization of capable hands in urban schools. Since educational broadcasting involves the best brains producing and broadcasting educational materials from one central location and reaching out simultaneously to scattered audiences in the rural and urban areas, the quality of educational provision will be made even throughout the country.</p><p><br></p><p>The usual argument against the use of radio and television for teaching is the absence of immediate feedback which is thought to be essential for learning. But this handicap is more than compensated for by the listener's or watcher's ability to record and play back as often as he or she likes, any part of the lesson he or she may find confusing or difficult to understand. Besides, support facilities like telephone and postal services may be used to clarify difficulties or answer students' questions. In addition, since Nigeria is still largely an orate society, using radio and television for direct teaching will not pose a serious communication problem. A beginning must therefore be made to promote aggressive school broadcast in the country.</p>"
+  },
+  {
+   "id": "jambpro_english_37754",
+   "question": "<p>From the last sentences of the passage, it can be deduced that education broadcasting is&nbsp;</p>",
+   "option": {
+    "a": "<p>Unknown in Nigeria</p>",
+    "b": "<p>Rarely used in Nigeria&nbsp;</p>",
+    "c": "<p>Often used in Nigeria</p>",
+    "d": "<p>Randomly used in Nigeria</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The line “A beginning must therefore be made to promote aggressive school broadcast” implies it exists as an idea but is scarcely practiced.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Nigeria is currently faced with two major problems which necessitate the use of the broadcast media to satisfy the ever-increasing demand for qualitative education in the country. These are population explosion and debilitating mass poverty. Population explosion in the country has greatly increased the need for more schools so much so that demand now far outstrips the provision of educational opportunities, particularly at the post-secondary schools level. In addition, the Nigerian society is currently handicapped by a crippling economic crisis which has forced so many people out of school as a result of growing inability to meet the cost of training, like tuition fees and boarding charges.</p><p><br></p><p>A way out of these problems lies in the provision of educational opportunities through the use of radio and television broadcasts. Only when radio and television are fully utilized for teaching and learning can the foundation be laid for mass education, as boarding and tuition will become unnecessary for most beneficiaries. At the moment, many Nigerians are unable to enroll or stay on in school because of high cost of education and because Government is unable to provide the staggering amount needed to finance mass education via the traditional school system.</p><p><br></p><p>Also of importance is the fact that radio and television will offer good opportunities for the standardization of education in the country. At the moment, the best schools in terms of facilities and qualified teachers are concentrated in the urban centres to the detriment of the rural areas. This has given rise to an imbalance and uneven distribution of qualitative education in the country, so much so that experienced and qualified teachers often reject posting to rural schools, while overconcentration leads to underutilization of capable hands in urban schools. Since educational broadcasting involves the best brains producing and broadcasting educational materials from one central location and reaching out simultaneously to scattered audiences in the rural and urban areas, the quality of educational provision will be made even throughout the country.</p><p><br></p><p>The usual argument against the use of radio and television for teaching is the absence of immediate feedback which is thought to be essential for learning. But this handicap is more than compensated for by the listener's or watcher's ability to record and play back as often as he or she likes, any part of the lesson he or she may find confusing or difficult to understand. Besides, support facilities like telephone and postal services may be used to clarify difficulties or answer students' questions. In addition, since Nigeria is still largely an orate society, using radio and television for direct teaching will not pose a serious communication problem. A beginning must therefore be made to promote aggressive school broadcast in the country.</p>"
+  },
+  {
+   "id": "jambpro_english_37756",
+   "question": "<p>The reference to the National policy of education in the passage implies that</p>",
+   "option": {
+    "a": "<p>The Government recognizes Nigerian pidgin.</p>",
+    "b": "<p>Pidgin will continue to enjoy acceptance by many Nigerians.</p>",
+    "c": "<p>It is simple to understand.&nbsp;</p>",
+    "d": "<p>Nigerian pidgin is used at all levels.</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>The standardization process of Nigerian pidgin seems to have started during the post-colonial period. Naturally, Nigerian pidgin appears to be the first choice of most Nigerians in informal situations, especially when they are among those from different ethnic and linguistic backgrounds. Thus, the selection process has tactically taken place. Among all the languages used in Nigeria today, English inclusive, Nigerian pidgin could be said to be the most widely spoken.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Evidence abounds in motor parks, parties, congregations, and most social occasions. There is also ample evidence in the electronic and print media, especially in political propaganda, campaigns, and product advertisements. Thus, in terms of spread and extensive use, Nigerian pidgin could rightly be called a national lingua franca.</span></p><p>The use of Nigerian pidgin in contemporary Nigeria could be described as most productive, extensive, and complex.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It appears that the standardization processes - selection, codification, elaboration of functions, and acceptance - which started in the post-colonial era, are now being completed in contemporary Nigeria. The reason for this assumption is simple - apart from its complex use as a lingua franca, language of media advertisement, social interaction, unofficial military training, and limited literary output, Nigerian pidgin has attained widespread acceptability in the media, political&nbsp;propaganda, and campaigns, as well as in soap operas. It is also the language of radio and television jingles. Most electronic media now use an appreciable percentage of their airtime to cast news and give reports in Nigerian pidgin. Even though its use in some newspaper columns has declined, especially with the demise of the 'Waka About' column in the Daily Times, it is, however, found extensively in some newspaper advertisements.</span></p><p>In places like Warri, Sapele, and Port Harcourt, there were reports that teachers at the lower primary taught their pupils in Nigerian pidgin. This unofficial adoption of Nigerian pidgin as the language of the lower primary education by those teachers is unjustifiable, considering the provision in the National Policy on Education, which states that, in addition to English, the major languages in the child's environment could be used at the elementary level of education.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Similarly, Nigerian pidgin has become a language of religious preaching, especially Christianity. In most rural and even urban centres where congregations are not very well-educated, pastors resort to the use of Nigerian pidgin.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The use of Nigerian pidgin as a literary language tends to have started in the sixties with the works of Achebe, Soyinka, and others. But it is in contemporary times that it has become most widespread. The number of poems, novels, and plays written and published in Nigerian pidgin is growing even more rapidly. Many more literary writers now attempt to experiment with the language. Therefore, the evidence of codification and elaboration of functions and the partial or tactical acceptance of Nigerian pidgin are clearly visible.</span></p>"
+  },
+  {
+   "id": "jambpro_english_37757",
+   "question": "<p>From the passage, which of the following is the most important reason why Nigerian pidgin is popular?</p>",
+   "option": {
+    "a": "<p>It is used in social occasions.</p>",
+    "b": "<p>It has no ethnic affiliation.</p>",
+    "c": "<p>It is extensively used along the coast.</p>",
+    "d": "<p>It is used by many creative writers.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The passage says Nigerians from different ethnic and linguistic backgrounds choose pidgin in informal settings, making it a neutral lingua franca.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">The standardization process of Nigerian pidgin seems to have started during the post-colonial period. Naturally, Nigerian pidgin appears to be the first choice of most Nigerians in informal situations, especially when they are among those from different ethnic and linguistic backgrounds. Thus, the selection process has tactically taken place. Among all the languages used in Nigeria today, English inclusive, Nigerian pidgin could be said to be the most widely spoken.</p><p style=\"letter-spacing: 0.4992px;\">Evidence abounds in motor parks, parties, congregations, and most social occasions. There is also ample evidence in the electronic and print media, especially in political propaganda, campaigns and product advertisements. Thus, in terms of spread and extensive use, Nigerian pidgin could rightly be called a national lingua franca.</p><p style=\"letter-spacing: 0.4992px;\">The use of Nigerian pidgin in contemporary Nigeria could be described as most productive, extensive and complex.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It appears that the standardization processes - selection, codification, elaboration of functions and acceptance - which started in the post-colonial era, are now being completed in contemporary Nigeria. The reason for this assumption is simple - apart from its complex use as a lingua franca, language of media advertisement, social interaction, unofficial military training and limited literary output, Nigerian pidgin has attained widespread acceptability in the media, political&nbsp;propaganda and campaigns as well as in the soap operas. It is also the language of radio and television jingles. Most electronic media now use an appreciable percentage of their airtime to cast news and give reports in Nigerian pidgin. Even though its use in some newspaper columns has declined, especially with the demise of the 'Waka About' column in the Daily Times, it is, however, found extensively in some newspaper advertisements.</span></p><p style=\"letter-spacing: 0.4992px;\">In places like Warri, Sapele and Port Harcourt, there were reports that teachers at the lower primary taught their pupils in Nigerian pidgin. This unofficial adoption of Nigerian pidgin as the language of the lower primary education by those teachers is unjustifiable, considering the provision in the National Policy on Education, which states that, in addition to English, the major languages in the child's environment could be used at the elementary level of education.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Similarly, Nigerian pidgin has become a language of religious preaching, especially Christianity. In most rural and even urban centres where congregations are not all very well-educated, pastors resort to the use of Nigerian pidgin.</span></p><p style=\"letter-spacing: 0.4992px;\">The use of Nigerian pidgin as a literary language tends to have started in the sixties with the works of Achebe, Soyinka and others. But it is in contemporary times that it has become most widespread. The number of poems, novels and plays written and published in Nigerian pidgin is growing even more rapidly. Many more literary writers now attempt to experiment with the language. Therefore, the evidence of codification and elaboration of functions and the partial or tactical acceptance of Nigerian pidgin are clearly visible.</p>"
+  },
+  {
+   "id": "jambpro_english_37758",
+   "question": "<p>The style of this passage could best be described as</p>",
+   "option": {
+    "a": "<p>Narrative only.</p>",
+    "b": "<p>Narrative and Expository.</p>",
+    "c": "<p>Persuasive and Argumentative.</p>",
+    "d": "<p>Descriptive only.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage advances a claim—that Nigerian Pidgin now functions as a national lingua franca nearing standardization—and supports it with evidence from media, education, religion, and literature, while arguing against its use in lower primary.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>The standardization process of Nigerian pidgin seems to have started during the post-colonial period. Naturally, Nigerian pidgin appears to be the first choice of most Nigerians in informal situations, especially when they are among those from different ethnic and linguistic backgrounds. Thus, the selection process has tactically taken place. Among all the languages used in Nigeria today, English inclusive, Nigerian pidgin could be said to be the most widely spoken.</p><p><br></p><p>Evidence abounds in motor parks, parties, congregations, and most social occasions. There is also ample evidence in the electronic and print media, especially in political propaganda, campaigns and product advertisements. Thus, in terms of spread and extensive use, Nigerian pidgin could rightly be called a national lingua franca.</p><p><br></p><p>The use of Nigerian pidgin in contemporary Nigeria could be described as most productive, extensive and complex. It appears that the standardization processes - selection, codification, elaboration of functions and acceptance - which started in the post-colonial era, are now being completed in contemporary Nigeria. The reason for this assumption is simple - apart from its complex use as a lingua franca, language of media advertisement, social interaction, unofficial military training and limited literary output, Nigerian pidgin has attained widespread acceptability in the media, political propaganda and campaigns as well as in the soap operas. It is also the language of radio and television jingles. Most electronic media now use an appreciable percentage of their airtime to cast news and give reports in Nigerian pidgin. Even though its use in some newspaper columns has declined, especially with the demise of the 'Waka About' column in the Daily Times, it is, however, found extensively in some newspaper advertisements.</p><p><br></p><p>In places like Warri, Sapele and Port Harcourt, there were reports that teachers at the lower primary taught their pupils in Nigerian pidgin. This unofficial adoption of Nigerian pidgin as the language of the lower primary education by those teachers is unjustifiable, considering the provision in the National Policy on Education, which states that, in addition to English, the major languages in the child's environment could be used at the elementary level of education. Similarly, Nigerian pidgin has become a language of religious preaching, especially Christianity. In most rural and even urban centres where congregations are not all very well-educated, pastors resort to the use of Nigerian pidgin.</p><p><br></p><p>The use of Nigerian pidgin as a literary language tends to have started in the sixties with the works of Achebe, Soyinka and others. But it is in contemporary times that it has become most widespread. The number of poems, novels and plays written and published in Nigerian pidgin is growing even more rapidly. Many more literary writers now attempt to experiment with the language. Therefore, the evidence of codification and elaboration of functions and the partial or tactical acceptance of Nigerian pidgin are clearly visible.</p>"
+  },
+  {
+   "id": "jambpro_english_37759",
+   "question": "<p>According to the passage, the phrase lingua franca means</p>",
+   "option": {
+    "a": "<p>Nigerian pidgin</p>",
+    "b": "<p>Common language</p>",
+    "c": "<p>Second language</p>",
+    "d": "<p>Mother tongue</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In the passage, “lingua franca” describes a language used across different ethnic and linguistic groups to communicate—i.e., a shared or common language, not necessarily anyone’s mother tongue.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>The standardization process of Nigerian pidgin seems to have started during the post-colonial period. Naturally, Nigerian pidgin appears to be the first choice of most Nigerians in informal situations, especially when they are among those from different ethnic and linguistic backgrounds. Thus, the selection process has tactically taken place. Among all the languages used in Nigeria today, English inclusive, Nigerian pidgin could be said to be the most widely spoken.</p><p><br></p><p>Evidence abounds in motor parks, parties, congregations, and most social occasions. There is also ample evidence in the electronic and print media, especially in political propaganda, campaigns and product advertisements. Thus, in terms of spread and extensive use, Nigerian pidgin could rightly be called a national lingua franca.</p><p><br></p><p>The use of Nigerian pidgin in contemporary Nigeria could be described as most productive, extensive and complex. It appears that the standardization processes - selection, codification, elaboration of functions and acceptance - which started in the post-colonial era, are now being completed in contemporary Nigeria. The reason for this assumption is simple - apart from its complex use as a lingua franca, language of media advertisement, social interaction, unofficial military training and limited literary output, Nigerian pidgin has attained widespread acceptability in the media, political propaganda and campaigns as well as in the soap operas. It is also the language of radio and television jingles. Most electronic media now use an appreciable percentage of their airtime to cast news and give reports in Nigerian pidgin. Even though its use in some newspaper columns has declined, especially with the demise of the 'Waka About' column in the Daily Times, it is, however, found extensively in some newspaper advertisements.</p><p><br></p><p>In places like Warri, Sapele and Port Harcourt, there were reports that teachers at the lower primary taught their pupils in Nigerian pidgin. This unofficial adoption of Nigerian pidgin as the language of the lower primary education by those teachers is unjustifiable, considering the provision in the National Policy on Education, which states that, in addition to English, the major languages in the child's environment could be used at the elementary level of education. Similarly, Nigerian pidgin has become a language of religious preaching, especially Christianity. In most rural and even urban centres where congregations are not all very well-educated, pastors resort to the use of Nigerian pidgin.</p><p><br></p><p>The use of Nigerian pidgin as a literary language tends to have started in the sixties with the works of Achebe, Soyinka and others. But it is in contemporary times that it has become most widespread. The number of poems, novels and plays written and published in Nigerian pidgin is growing even more rapidly. Many more literary writers now attempt to experiment with the language. Therefore, the evidence of codification and elaboration of functions and the partial or tactical acceptance of Nigerian pidgin are clearly visible.</p>"
+  },
+  {
+   "id": "jambpro_english_37760",
+   "question": "<p>The fact that Nigerian is used in primary education in places like Warri, Sapele, and Port Harcourt that it is</p>",
+   "option": {
+    "a": "<p>Universally accepted</p>",
+    "b": "<p>A Lingua Franca</p>",
+    "c": "<p>A language of instruction</p>",
+    "d": "<p>Nigeria's second lingua franca</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage reports some lower-primary teachers taught pupils in Nigerian Pidgin in Warri, Sapele, and Port Harcourt—i.e., it was used (albeit unofficially) as a medium of instruction.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>The standardization process of Nigerian pidgin seems to have started during the post-colonial period. Naturally, Nigerian pidgin appears to be the first choice of most Nigerians in informal situations, especially when they are among those from different ethnic and linguistic backgrounds. Thus, the selection process has tactically taken place. Among all the languages used in Nigeria today, English inclusive, Nigerian pidgin could be said to be the most widely spoken.</p><p><br></p><p>Evidence abounds in motor parks, parties, congregations, and most social occasions. There is also ample evidence in the electronic and print media, especially in political propaganda, campaigns and product advertisements. Thus, in terms of spread and extensive use, Nigerian pidgin could rightly be called a national lingua franca.</p><p><br></p><p>The use of Nigerian pidgin in contemporary Nigeria could be described as most productive, extensive and complex. It appears that the standardization processes - selection, codification, elaboration of functions and acceptance - which started in the post-colonial era, are now being completed in contemporary Nigeria. The reason for this assumption is simple - apart from its complex use as a lingua franca, language of media advertisement, social interaction, unofficial military training and limited literary output, Nigerian pidgin has attained widespread acceptability in the media, political propaganda and campaigns as well as in the soap operas. It is also the language of radio and television jingles. Most electronic media now use an appreciable percentage of their airtime to cast news and give reports in Nigerian pidgin. Even though its use in some newspaper columns has declined, especially with the demise of the 'Waka About' column in the Daily Times, it is, however, found extensively in some newspaper advertisements.</p><p><br></p><p>In places like Warri, Sapele and Port Harcourt, there were reports that teachers at the lower primary taught their pupils in Nigerian pidgin. This unofficial adoption of Nigerian pidgin as the language of the lower primary education by those teachers is unjustifiable, considering the provision in the National Policy on Education, which states that, in addition to English, the major languages in the child's environment could be used at the elementary level of education. Similarly, Nigerian pidgin has become a language of religious preaching, especially Christianity. In most rural and even urban centres where congregations are not all very well-educated, pastors resort to the use of Nigerian pidgin.</p><p><br></p><p>The use of Nigerian pidgin as a literary language tends to have started in the sixties with the works of Achebe, Soyinka and others. But it is in contemporary times that it has become most widespread. The number of poems, novels and plays written and published in Nigerian pidgin is growing even more rapidly. Many more literary writers now attempt to experiment with the language. Therefore, the evidence of codification and elaboration of functions and the partial or tactical acceptance of Nigerian pidgin are clearly visible.</p>"
+  },
+  {
+   "id": "jambpro_english_37762",
+   "question": "<p>The passage suggests that</p>",
+   "option": {
+    "a": "<p>Medical doctors have found 17 distinct sleep disorders.</p>",
+    "b": "<p>Inability to sleep was once considered to be chronic.</p>",
+    "c": "<p>Insomnia and fever are medical conditions that are indicative of other problems.</p>",
+    "d": "<p>The US Congress has recognized that insomnia is a symptom of other problems.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage says insomnia is often a symptom of other problems, “much as a fever suggests some sort of infection,” making both indicators of underlying issues.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Millions of people today are in serious debt. This debt can be a major factor in wrecking their cars, damaging their careers, and even ruining their marriages. It can adversely affect their health and lifespan. It is a deficit that contributes to immune suppression, creating susceptibility to various infections. Conditions as different as diabetes, heart disease, and extreme obesity, as well as other health problems, have been linked to it. Yet, most victims are oblivious to this debt. The debtor is the one who does not have enough sleep needed for well-being. This can be caused by voluntary sleep deprivation resulting from a person's lifestyle or by involuntary sleep deprivation because of illness and other causes. Medical researchers estimate that the earth's population is now getting, on average, an hour less sleep per night than what is needed. While this may seem slight, a nightly six-billion-hour debt has become the focus of research into both the variety of sleep-related illnesses and their impact on the quality of life.</p><p style=\"letter-spacing: 0.4992px;\">The medical world once viewed the chronic inability to sleep as just one disorder, commonly called insomnia.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">However, a commission created by the U.S. Congress recognized 17 distinct sleep disorders. At any rate, insomnia has so many causes that it is often considered to be a symptom of other problems, much as a fever suggests some sort of infection. Even occasional deprivation of sleep can be disastrous. Consider the case of Tom, although an experienced truck driver, he plugged his 18-wheel vehicle over an embankment, spilling 400 litres of sulphuric acid onto a major highway. Tom admits: 'I fell asleep.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">' Studies of two U.S. highways estimated that drowsy drivers caused some 50 per</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cent of the fatal crashes.</span></p><p style=\"letter-spacing: 0.4992px;\">With hundreds of thousands of sleep-related auto and other accidents happening annually, the worldwide cost to productivity and families is enormous. What factors may contribute to a lack of sleep? One is the social phenomenon often called 24/7 - operating 24 hours a day, seven days a week. The newspaper, USA Today, describes this as a cultural earthquake that is changing the way we live, noting that a new wave of round-the-clock retailers and services is profiting by mocking the clock. In many lands, people watch all-night television programmes and access the Internet when they should be sleeping. Then there is the toll taken by emotional disorders, often involving anxieties heightened by stress occasioned by the pace of life. Also, there are a variety of physical diseases that can contribute to a lack of sleep.</p><p style=\"letter-spacing: 0.4992px;\">Many doctors note how difficult it is to get their patients to take sleep seriously. One doctor complained that chronic fatigue is even considered 'a status symbol' by some. And because their condition often worsens very gradually, victims of sleep deprivation may not recognize that they suffer from a serious disorder. Many of them reason, I'm just getting old, 'I can't cope with life, so I tend to shut down. or,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I'm tired all the time because I can never get the long rest I need.</span></p><p style=\"letter-spacing: 0.4992px;\">Reversing this sleep debt is a complex challenge. But understanding how a healthy sleep cycle works and learning to identify the signs of sleep debt can provide the motivation to change. Recognizing the symptoms of a serious sleep disorder can save lives, and this should be a warning to many Nigerians, particularly those who engage in long night journeys.</p>"
+  },
+  {
+   "id": "jambpro_english_37763",
+   "question": "<p>The expression '...mocking the clock' as used in the passage, captures the&nbsp;</p>",
+   "option": {
+    "a": "<p>Phenomenon of retailers making a lot of profit because they operate at night.</p>",
+    "b": "<p>Fact that retail business is a waste of time.</p>",
+    "c": "<p>Total disregard of time by retailers and services.</p>",
+    "d": "<p>Fact that the time available to retailers and services is not enough to do good business.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The phrase describes 24/7 businesses that ignore normal day–night schedules—i.e., they “mock” time constraints by operating continuously.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Millions of people today are in serious debt. This debt can be a major factor in wrecking their cars, damaging their careers, and even ruining their marriages. It can adversely affect their health and lifespan. It is a deficit that contributes to immune suppression, creating susceptibility to various infections. Conditions as different as diabetes, heart disease, and extreme obesity, as well as other health problems, have been linked to it. Yet, most victims are oblivious to this debt. The debtor is the one who does not have enough sleep needed for well-being. This can be caused by voluntary sleep deprivation resulting from a person's lifestyle or by involuntary sleep deprivation because of illness and other causes. Medical researchers estimate that the earth's population is now getting, on average, an hour less sleep per night than what is needed. While this may seem slight, a nightly six-billion-hour debt has become the focus of research into both the variety of sleep-related illnesses and their impact on the quality of life.</p><p style=\"letter-spacing: 0.4992px;\">The medical world once viewed the chronic inability to sleep as just one disorder, commonly called insomnia.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">However, a commission created by the U.S. Congress recognized 17 distinct sleep disorders. At any rate, insomnia has so many causes that it is often considered to be a symptom of other problems, much as a fever suggests some sort of infection. Even occasional deprivation of sleep can be disastrous. Consider the case of Tom, although an experienced truck driver, he plugged his 18-wheel vehicle over an embankment, spilling 400 litres of sulphuric acid onto a major highway. Tom admits: 'I fell asleep.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">' Studies of two U.S. highways estimated that drowsy drivers caused some 50 per</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cent of the fatal crashes.</span></p><p style=\"letter-spacing: 0.4992px;\">With hundreds of thousands of sleep-related auto and other accidents happening annually, the worldwide cost to productivity and families is enormous. What factors may contribute to a lack of sleep? One is the social phenomenon often called 24/7 - operating 24 hours a day, seven days a week. The newspaper, USA Today, describes this as a cultural earthquake that is changing the way we live, noting that a new wave of round-the-clock retailers and services is profiting by mocking the clock. In many lands, people watch all-night television programmes and access the Internet when they should be sleeping. Then there is the toll taken by emotional disorders, often involving anxieties heightened by stress occasioned by the pace of life. Also, there are a variety of physical diseases that can contribute to a lack of sleep.</p><p style=\"letter-spacing: 0.4992px;\">Many doctors note how difficult it is to get their patients to take sleep seriously. One doctor complained that chronic fatigue is even considered 'a status symbol' by some. And because their condition often worsens very gradually, victims of sleep deprivation may not recognize that they suffer from a serious disorder. Many of them reason, I'm just getting old, 'I can't cope with life, so I tend to shut down. or,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I'm tired all the time because I can never get the long rest I need.</span></p><p style=\"letter-spacing: 0.4992px;\">Reversing this sleep debt is a complex challenge. But understanding how a healthy sleep cycle works and learning to identify the signs of sleep debt can provide the motivation to change. Recognizing the symptoms of a serious sleep disorder can save lives, and this should be a warning to many Nigerians, particularly those who engage in long night journeys.</p>"
+  },
+  {
+   "id": "jambpro_english_37764",
+   "question": "<p>In the first sentence of the passage, the word 'debt' is quoted because</p>",
+   "option": {
+    "a": "<p>It has been used for a specific effect.</p>",
+    "b": "<p>It has been used in the first sentence.</p>",
+    "c": "<p>Of the seriousness of the matter it addresses.</p>",
+    "d": "<p>It is capable of destroying people.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The quotation marks signal metaphorical/special usage—“debt” here means sleep debt, not money owed.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Millions of people today are in serious debt. This debt can be a major factor in wrecking their cars, damaging their careers, and even ruining their marriages. It can adversely affect their health and lifespan. It is a deficit that contributes to immune suppression, creating susceptibility to various infections. Conditions as different as diabetes, heart disease, and extreme obesity, as well as other health problems, have been linked to it. Yet, most victims are oblivious to this debt. The debtor is the one who does not have enough sleep needed for well-being. This can be caused by voluntary sleep deprivation resulting from a person's lifestyle or by involuntary sleep deprivation because of illness and other causes. Medical researchers estimate that the earth's population is now getting, on average, an hour less sleep per night than what is needed. While this may seem slight, a nightly six-billion-hour debt has become the focus of research into both the variety of sleep-related illnesses and their impact on the quality of life.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The medical world once viewed the chronic inability to sleep as just one disorder, commonly called insomnia. However, a commission created by the U.S. Congress recognized 17 distinct sleep disorders. At any rate, insomnia has so many causes that it is often considered to be a symptom of other problems, much as a fever suggests some sort of infection. Even occasional deprivation of sleep can be disastrous. Consider the case of Tom, although an experienced truck driver, he plugged his 18-wheel vehicle over an embankment, spilling 400 litres of sulphuric acid onto a major highway. Tom admits: 'I fell asleep.' Studies of two U.S. highways estimated that drowsy drivers caused some 50 percent of the fatal crashes.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">With hundreds of thousands of sleep-related auto and other accidents happening annually, the worldwide cost to productivity and families is enormous. What factors may contribute to a lack of sleep? One is the social phenomenon often called 24/7 - operating 24 hours a day, seven days a week. The newspaper, USA Today, describes this as a cultural earthquake that is changing the way we live, noting that a new wave of round-the-clock retailers and services is profiting by mocking the clock. In many lands, people watch all-night television programmes and access the Internet when they should be sleeping. Then there is the toll taken by emotional disorders, often involving anxieties heightened by stress occasioned by the pace of life. Also, there are a variety of physical diseases that can contribute to a lack of sleep.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Many doctors note how difficult it is to get their patients to take sleep seriously. One doctor complained that chronic fatigue is even considered 'a status symbol' by some. And because their condition often worsens very gradually, victims of sleep deprivation may not recognize that they suffer from a serious disorder. Many of them reason, I'm just getting old, 'I can't cope with life, so I tend to shut down. or, I'm tired all the time because I can never get the long rest I need.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Reversing this sleep debt is a complex challenge. But understanding how a healthy sleep cycle works and learning to identify the signs of sleep debt can provide the motivation to change. Recognizing the symptoms of a serious sleep disorder can save lives, and this should be a warning to many Nigerians, particularly those who engage in long night journeys.</span></p>"
+  },
+  {
+   "id": "jambpro_english_37765",
+   "question": "<p>From the passage, Doctors find it hard to convince their patients of the gravity of lack of sleep because</p>",
+   "option": {
+    "a": "<p>It is caused by a variety of reasons.</p>",
+    "b": "<p>The patients are often tired and cannot get enough sleep.</p>",
+    "c": "<p>People believe that it enhances one's personality.</p>",
+    "d": "<p>Its impact on the patient is low.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage says some see chronic fatigue as a “status symbol,” so they don’t take sleep loss seriously—making it hard for doctors to convince them.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Millions of people today are in serious debt. This debt can be a major factor in wrecking their cars, damaging their careers, and even ruining their marriages. It can adversely affect their health and lifespan. It is a deficit that contributes to immune suppression, creating susceptibility to various infections. Conditions as different as diabetes, heart disease, and extreme obesity, as well as other health problems, have been linked to it. Yet, most victims are oblivious to this debt. The debtor is the one who does not have enough sleep needed for well-being. This can be caused by voluntary sleep deprivation resulting from a person's lifestyle or by involuntary sleep deprivation because of illness and other causes. Medical researchers estimate that the earth's population is now getting, on average, an hour less sleep per night than what is needed. While this may seem slight, a nightly six-billion-hour debt has become the focus of research into both the variety of sleep-related illnesses and their impact on the quality of life.</p><p style=\"letter-spacing: 0.4992px;\">The medical world once viewed the chronic inability to sleep as just one disorder, commonly called insomnia.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">However, a commission created by the U.S. Congress recognized 17 distinct sleep disorders. At any rate, insomnia has so many causes that it is often considered to be a symptom of other problems, much as a fever suggests some sort of infection. Even occasional deprivation of sleep can be disastrous. Consider the case of Tom, although an experienced truck driver, he plugged his 18-wheel vehicle over an embankment, spilling 400 litres of sulphuric acid onto a major highway. Tom admits: 'I fell asleep.</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">' Studies of two U.S. highways estimated that drowsy drivers caused some 50 per</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cent of the fatal crashes.</span></p><p style=\"letter-spacing: 0.4992px;\">With hundreds of thousands of sleep-related auto and other accidents happening annually, the worldwide cost to productivity and families is enormous. What factors may contribute to a lack of sleep? One is the social phenomenon often called 24/7 - operating 24 hours a day, seven days a week. The newspaper, USA Today, describes this as a cultural earthquake that is changing the way we live, noting that a new wave of round-the-clock retailers and services is profiting by mocking the clock. In many lands, people watch all-night television programmes and access the Internet when they should be sleeping. Then there is the toll taken by emotional disorders, often involving anxieties heightened by stress occasioned by the pace of life. Also, there are a variety of physical diseases that can contribute to a lack of sleep.</p><p style=\"letter-spacing: 0.4992px;\">Many doctors note how difficult it is to get their patients to take sleep seriously. One doctor complained that chronic fatigue is even considered 'a status symbol' by some. And because their condition often worsens very gradually, victims of sleep deprivation may not recognize that they suffer from a serious disorder. Many of them reason, I'm just getting old, 'I can't cope with life, so I tend to shut down. or,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I'm tired all the time because I can never get the long rest I need.</span></p><p style=\"letter-spacing: 0.4992px;\">Reversing this sleep debt is a complex challenge. But understanding how a healthy sleep cycle works and learning to identify the signs of sleep debt can provide the motivation to change. Recognizing the symptoms of a serious sleep disorder can save lives, and this should be a warning to many Nigerians, particularly those who engage in long night journeys.</p>"
+  },
+  {
+   "id": "jambpro_english_37770",
+   "question": "<p>Choose the appropriate option for the gap numbered 5.</p>",
+   "option": {
+    "a": "<p>interest</p>",
+    "b": "<p>awareness</p>",
+    "c": "<p>view</p>",
+    "d": "<p>service</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The natural collocation is “customer service”, and the passage discusses better treatment, personalization, and advisory roles—i.e., service quality rising “to a higher dimension.”</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">Business executives selling industrial and high price-tag customer goods have come to the&nbsp;</span><u style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp; &nbsp;</u><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">1</span><u style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp; &nbsp;</u><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">that there should be a better approach to buyer-seller&nbsp;________2________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;In Nigeria, a new brand of salesmanship is emerging. Today, such&nbsp;________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">3________&nbsp;as&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">consultative selling, relationship marketing, and value-added selling have become common catchphrases with professional salespeople. Salespeople are now&nbsp;________4________&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">from pushy, hard selling to consultations, playing business advisory and problem-solving roles for their customers. Customer________5________&nbsp;has assumed a higher dimension. Salespeople and their companies are beginning to realize that the only way to stay in business and possibly be ahead of&nbsp;________6________&nbsp;&nbsp;is to give adequate attention to the needs of customers. Salespeople and business executives are beginning to understand that customer&nbsp;________7________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is what ensures a robust bottom line. The only way to do this is to give special attention to the needs of customers. First-time purchase is the beginning of a relationship. We now have a very&nbsp;________8________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;marketplace in which people feel a need for personal intimacy and excellent service. In fact, some customers want to be pampered. They want customized service. They want a salesperson who comes to them with a&nbsp;________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">9________&nbsp;knowledge of their needs and has&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">ready-made solutions to their problems. The ability to&nbsp;________10________&nbsp;&nbsp;the needs of the customer and provide adequate information that helps the customer to make informed purchase decisions are attributes that the modern customer respects and appreciates in good professional salespeople.</span></p>"
+  },
+  {
+   "id": "jambpro_english_37771",
+   "question": "<p>Choose the appropriate option for the gap numbered 6.</p>",
+   "option": {
+    "a": "<p>distribution</p>",
+    "b": "competition",
+    "c": "<p>consumption</p>",
+    "d": "<p>production</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The set phrase is <strong data-start=\"60\" data-end=\"94\" data-is-only-node=\"\">“be ahead of the competition,”</strong> meaning to outperform rivals by focusing on customer needs.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">Business executives selling industrial and high price-tag customer goods have come to the&nbsp;</span><u style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp; &nbsp;</u><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">1</span><u style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp; &nbsp;</u><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">that there should be a better approach to buyer-seller&nbsp;________2________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;In Nigeria, a new brand of salesmanship is emerging. Today, such&nbsp;________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">3________&nbsp;as&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">consultative selling, relationship marketing, and value-added selling have become common catchphrases with professional salespeople. Salespeople are now&nbsp;________4________&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">from pushy, hard selling to consultations, playing business advisory and problem-solving roles for their customers. Customer________5________&nbsp;has assumed a higher dimension. Salespeople and their companies are beginning to realize that the only way to stay in business and possibly be ahead of&nbsp;________6________&nbsp;&nbsp;is to give adequate attention to the needs of customers. Salespeople and business executives are beginning to understand that customer&nbsp;________7________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is what ensures a robust bottom line. The only way to do this is to give special attention to the needs of customers. First-time purchase is the beginning of a relationship. We now have a very&nbsp;________8________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;marketplace in which people feel a need for personal intimacy and excellent service. In fact, some customers want to be pampered. They want customized service. They want a salesperson who comes to them with a&nbsp;________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">9________&nbsp;knowledge of their needs and has&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">ready-made solutions to their problems. The ability to&nbsp;________10________&nbsp;&nbsp;the needs of the customer and provide adequate information that helps the customer to make informed purchase decisions are attributes that the modern customer respects and appreciates in good professional salespeople.</span></p>"
+  },
+  {
+   "id": "jambpro_english_37773",
+   "question": "<p>Choose the appropriate option for the gap numbered 8.</p>",
+   "option": {
+    "a": "<p>tangible</p>",
+    "b": "<p>rowdy</p>",
+    "c": "<p>sensitive</p>",
+    "d": "<p>desirable</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“Sensitive marketplace” fits the idea that today’s market is finely attuned to customers’ feelings and expects personalized, high-touch service.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">Business executives selling industrial and high price-tag customer goods have come to the&nbsp;</span><u style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp; &nbsp;</u><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">1</span><u style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp; &nbsp;</u><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">that there should be a better approach to buyer-seller&nbsp;________2________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;In Nigeria, a new brand of salesmanship is emerging. Today, such&nbsp;________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">3________&nbsp;as&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">consultative selling, relationship marketing, and value-added selling have become common catchphrases with professional salespeople. Salespeople are now&nbsp;________4________&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">from pushy, hard selling to consultations, playing business advisory and problem-solving roles for their customers. Customer________5________&nbsp;has assumed a higher dimension. Salespeople and their companies are beginning to realize that the only way to stay in business and possibly be ahead of&nbsp;________6________&nbsp;&nbsp;is to give adequate attention to the needs of customers. Salespeople and business executives are beginning to understand that customer&nbsp;________7________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is what ensures a robust bottom line. The only way to do this is to give special attention to the needs of customers. First-time purchase is the beginning of a relationship. We now have a very&nbsp;________8________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;marketplace in which people feel a need for personal intimacy and excellent service. In fact, some customers want to be pampered. They want customized service. They want a salesperson who comes to them with a&nbsp;________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">9________&nbsp;knowledge of their needs and has&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">ready-made solutions to their problems. The ability to&nbsp;________10________&nbsp;&nbsp;the needs of the customer and provide adequate information that helps the customer to make informed purchase decisions are attributes that the modern customer respects and appreciates in good professional salespeople.</span></p>"
+  },
+  {
+   "id": "jambpro_english_37774",
+   "question": "<p>Choose the appropriate option for the gap numbered 9.</p>",
+   "option": {
+    "a": "<p>prior</p>",
+    "b": "<p>full</p>",
+    "c": "<p>biased</p>",
+    "d": "<p>simple</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The collocation “prior knowledge of their needs” fits best—customers want salespeople who already understand them before proposing solutions.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">Business executives selling industrial and high price-tag customer goods have come to the&nbsp;</span><u style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp; &nbsp;</u><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">1</span><u style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp; &nbsp;</u><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">that there should be a better approach to buyer-seller&nbsp;________2________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;In Nigeria, a new brand of salesmanship is emerging. Today, such&nbsp;________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">3________&nbsp;as&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">consultative selling, relationship marketing, and value-added selling have become common catchphrases with professional salespeople. Salespeople are now&nbsp;________4________&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">from pushy, hard selling to consultations, playing business advisory and problem-solving roles for their customers. Customer________5________&nbsp;has assumed a higher dimension. Salespeople and their companies are beginning to realize that the only way to stay in business and possibly be ahead of&nbsp;________6________&nbsp;&nbsp;is to give adequate attention to the needs of customers. Salespeople and business executives are beginning to understand that customer&nbsp;________7________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is what ensures a robust bottom line. The only way to do this is to give special attention to the needs of customers. First-time purchase is the beginning of a relationship. We now have a very&nbsp;________8________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;marketplace in which people feel a need for personal intimacy and excellent service. In fact, some customers want to be pampered. They want customized service. They want a salesperson who comes to them with a&nbsp;________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">9________&nbsp;knowledge of their needs and has&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">ready-made solutions to their problems. The ability to&nbsp;________10________&nbsp;&nbsp;the needs of the customer and provide adequate information that helps the customer to make informed purchase decisions are attributes that the modern customer respects and appreciates in good professional salespeople.</span></p>"
+  },
+  {
+   "id": "jambpro_english_37776",
+   "question": "<p>It was our collective idea, but Ado was doing everything to steal the show.</p>",
+   "option": {
+    "a": "<p>Ado was not part of the planning, but he tried to rob us of the benefits of it.</p>",
+    "b": "<p>We planned the show together, but Ado was trying to abort it.</p>",
+    "c": "<p>It was a joint project, but Ado is trying to attract the most attention.</p>",
+    "d": "<p>We collated the idea for the show, but Ado was trying to steal the programme.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“Steal the show” is an idiom meaning to draw the most praise/spotlight, not to steal the plan itself.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37777",
+   "question": "<p>As we watched, he just popped along to the shop for some bread.</p>",
+   "option": {
+    "a": "<p>He has walked slowly to the shop.</p>",
+    "b": "<p>He stole some bread from the shop, but we could not stop him.</p>",
+    "c": "<p>He broke into the bread shop before our very eyes.</p>",
+    "d": "<p>He went quickly to the shop for some bread.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>“Popped along” is an informal way to say went briefly/quickly to a nearby place.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37778",
+   "question": "<p>In all ramifications, Chief Adeyemi was a successful principal of the school.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">He was partly a failure and partly a success.</span></p>",
+    "b": "<p>Everyone admitted that he was largely during his tenure.</p>",
+    "c": "<p>He was not totally successful in the school.</p>",
+    "d": "<p>His tenure witnessed a huge success.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>“In all ramifications” means in every respect/area, so the sentence asserts comprehensive success during his tenure.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37779",
+   "question": "<p>I couldn't buy the biscuit because of the hold-up in the supermarket.</p>",
+   "option": {
+    "a": "<p>The shop has not opened.</p>",
+    "b": "<p>The attendant was slow.</p>",
+    "c": "<p>Armed robbers were there.</p>",
+    "d": "<p>There was nobody to attend to me.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In this context, “hold-up” means a robbery (e.g., at gunpoint), which prevented the purchase.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37780",
+   "question": "<p>You could have heard the sound if you weren't asleep.</p>",
+   "option": {
+    "a": "<p>You were not asleep, so you heard the sound.</p>",
+    "b": "<p>You were asleep, so you did not hear the sound.</p>",
+    "c": "<p>You heard the sound, though you were asleep.</p>",
+    "d": "<p>You did not hear the sound, though you were not asleep.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>It’s a counterfactual: if you hadn’t been asleep, you would have heard it ⇒ being asleep prevented you from hearing it.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37781",
+   "question": "<p>Musa will not do the job well because he has an itching palm.</p>",
+   "option": {
+    "a": "<p>He has rashes in his palm.</p>",
+    "b": "<p>He is always looking for something to touch.</p>",
+    "c": "<p>He is always ready to accept a bribe.</p>",
+    "d": "<p>He is always tapping people on the back.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“An itching palm” is an idiom for greed for money—a tendency to seek/accept bribes.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37782",
+   "question": "<p>Emeka was always conspicuous by his absence when it came to attending lectures.</p>",
+   "option": {
+    "a": "<p>That Emeka always attended lectures made him conspicuous at school.</p>",
+    "b": "<p>Emeka's absence from lectures was all to glaring.</p>",
+    "c": "<p>It was obvious that Emeka was not present at lectures.</p>",
+    "d": "<p>What made Emeka conspicuous was his occasional absence from school.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“Conspicuous by his absence” means his absence was noticeable/obvious, especially since it happened whenever lectures were held.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37783",
+   "question": "<p>He was injured by friendly fire.</p>",
+   "option": {
+    "a": "He was wounded in the war by a friend of his who fired a shot mistakenly.",
+    "b": "<p>He was injured by a gunshot that was fired by a friend.</p>",
+    "c": "<p>He was hit in a war by a weapon fired by his own side.</p>",
+    "d": "<p>It was a war, and he was hit by a bomb fired by an unknown soldier</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“Friendly fire” means unintentional attack from one’s own forces, not from the enemy.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37784",
+   "question": "<p>Kola visits us on occasion, and I don't like it.</p>",
+   "option": {
+    "a": "<p>I do not like Kola because he visits only when an event is being celebrated.</p>",
+    "b": "<p>I hate the fact that Kola only visits us when something is being celebrated.</p>",
+    "c": "<p>That Kola does not visit us often is something I object to.</p>",
+    "d": "<p>Kola seldom visits us, and that's because he is a fair-weather friend.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“On occasion” means infrequently/now and then; the speaker dislikes his infrequent visits, not visits tied to celebrations or fair weather.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37785",
+   "question": "<p>At the time I arrived, Olu was lying in the third place.</p>",
+   "option": {
+    "a": "<p>Olu's third position coincided with my arrival.</p>",
+    "b": "<p>When I arrived, Olu was sleeping in the space reserved for him.</p>",
+    "c": "<p>It was a competition, and Olu was in third place when I arrived.</p>",
+    "d": "<p>On my arrival at the competition, Olu went to sleep.</p>"
+   },
+   "answer": "c",
+   "solution": "“Lying in third place” is an idiom meaning holding 3rd position (ranking), not physically lying down.",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37786",
+   "question": "<p>We had <mark>difficulty</mark> eating the meat because it was leathery.</p>",
+   "option": {
+    "a": "<p>bitter</p>",
+    "b": "<p>stringy</p>",
+    "c": "<p>tough</p>",
+    "d": "<p>tender</p>"
+   },
+   "answer": "d",
+   "solution": "<p>“Tough” means hard/difficult (or hard to chew); the opposite is <b>“tender</b>” (soft/easy to chew).</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37787",
+   "question": "<p>The boy is too <mark>indolent</mark> to do well in school.</p>",
+   "option": {
+    "a": "<p>intelligent</p>",
+    "b": "<p>industrious</p>",
+    "c": "<p>inactive</p>",
+    "d": "<p>slothful</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Indolent means lazy;<b> industrious </b>means hardworking—the direct opposite.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37788",
+   "question": "<p>Salasi's <mark>tremendous</mark> effort has yielded results.</p>",
+   "option": {
+    "a": "<p>absolute</p>",
+    "b": "<p>insignificant</p>",
+    "c": "<p>unimaginable</p>",
+    "d": "<p>prohibitive</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Tremendous means very great or huge; the opposite is<b> insignificant</b>—very small or trivial.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37789",
+   "question": "<p>The <mark>computerized</mark> service of the new banks is heartwarming.</p>",
+   "option": {
+    "a": "<p>manual</p>",
+    "b": "<p>mechanical</p>",
+    "c": "<p>electrical</p>",
+    "d": "<p>condensed</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Computerized = operated by computers; the opposite is<b> manual</b> = done by hand without computers.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37790",
+   "question": "Life has become a <mark>misery</mark> for many owing to the harsh economic conditions of the country.",
+   "option": {
+    "a": "<p>drudgery</p>",
+    "b": "<p>ridicule</p>",
+    "c": "<p>ritual</p>",
+    "d": "<p>comfort</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Misery means great suffering or distress; the opposite state is <b>comfort</b>—ease, and well-being.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37791",
+   "question": "<p>The company director has a <mark>vivacious</mark> personality.</p>",
+   "option": {
+    "a": "<p>a positive</p>",
+    "b": "<p>an unmanageable</p>",
+    "c": "<p>an unimpressive</p>",
+    "d": "<p>a gregarious</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Vivacious means lively and full of energy; the closest opposite here is<b> unimpressive</b>—dull, lacking sparkle or liveliness.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37792",
+   "question": "<p>Young people have a <mark>penchant</mark> for fast cars.</p>",
+   "option": {
+    "a": "<p>likeness</p>",
+    "b": "<p>passion</p>",
+    "c": "<p>madness</p>",
+    "d": "<p>dislike</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Penchant means a strong liking or preference; its opposite is<b> dislike.</b></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37793",
+   "question": "<p>&nbsp; Most of his latest actions are <mark>militant</mark> in nature</p>",
+   "option": {
+    "a": "<p>commanding</p>",
+    "b": "<p>civil</p>",
+    "c": "<p>zealous</p>",
+    "d": "<p>passionate</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Militant means combative/aggressive; <b>civil</b> implies peaceful, non-violent behavior—the opposite tone.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37794",
+   "question": "<p>His ideas sounded quite <mark>palatable</mark>, yet they were jettisoned by the group.</p>",
+   "option": {
+    "a": "<p>accepted</p>",
+    "b": "<p>dumped</p>",
+    "c": "<p>denied</p>",
+    "d": "<p>criticized</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Palatable means pleasant/acceptable; the opposite is something rejected/discarded—i.e., <b>dumped.</b></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37795",
+   "question": "<p>The compulsory leave made her feel <mark>listless</mark>.</p>",
+   "option": {
+    "a": "<p>restful</p>",
+    "b": "<p>great</p>",
+    "c": "<p>fat</p>",
+    "d": "<p>energetic</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Listless means lacking energy or enthusiasm; the opposite is<b> energetic.</b></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37796",
+   "question": "<p>\"A novel is an <mark>embellished</mark> falsehood\", said the teacher.</p>",
+   "option": {
+    "a": "<p>enriched</p>",
+    "b": "<p>exaggerated</p>",
+    "c": "<p>adorned</p>",
+    "d": "<p>obliterated</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Embellished means decorated or exaggerated; the closest opposite given is <b>obliterated</b>—wiped out/removed rather than adorned.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37797",
+   "question": "<p>I have had enough of your <mark>impudence</mark>.</p>",
+   "option": {
+    "a": "<p>politeness</p>",
+    "b": "<p>incivility</p>",
+    "c": "<p>arrogance</p>",
+    "d": "<p>boldness</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Impudence = rude disrespect; the opposite is <b>politeness</b> = courteous respect.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37798",
+   "question": "<p>His comment was not <mark>printable</mark>.</p>",
+   "option": {
+    "a": "<p>punishable</p>",
+    "b": "<p>suitable</p>",
+    "c": "<p>offensive</p>",
+    "d": "<p>unfair</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Printable means suitable for publication; its opposite is <b>offensive</b>/unprintable—not fit to print.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37799",
+   "question": "<p>We were <mark>collectively</mark> responsible for keeping the machine in good shape.</p>",
+   "option": {
+    "a": "<p>jointly</p>",
+    "b": "<p>severally</p>",
+    "c": "<p>dutifully</p>",
+    "d": "<p>socially</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Collectively means together/jointly; the opposite is <b>severally</b>—individually, separately.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37800",
+   "question": "<p><mark>Curiously</mark>, he escaped unhurt.</p>",
+   "option": {
+    "a": "<p>interestingly</p>",
+    "b": "<p>unsurprisingly</p>",
+    "c": "<p>annoyingly</p>",
+    "d": "<p>unusually</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Curiously often means “oddly/strangely (enough)”; the opposite tone is “<b>unsurprisingly</b>”—nothing odd or unexpected.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37801",
+   "question": "<p>Agwube's explanation of her poor performance at the examination only <mark>begged</mark> the question.</p>",
+   "option": {
+    "a": "<p>delayed her punishment</p>",
+    "b": "<p>sounded quite convincing</p>",
+    "c": "<p>did not address the issue</p>",
+    "d": "<p>over-flogged the matter</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Here, “begged” references the idiom “beg the question,” meaning to evade or ignore the real point rather than deal with it directly.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37802",
+   "question": "<p>We have every need to preserve some of our national monuments for <mark>posterity</mark>.</p>",
+   "option": {
+    "a": "<p>prosperity</p>",
+    "b": "<p>future</p>",
+    "c": "<p>national pride</p>",
+    "d": "<p>collective gain.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Posterity means <b>future </b>generations—people who come after us.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37803",
+   "question": "<p>He <mark>commands</mark> the confidence and respect of all his subordinates.</p>",
+   "option": {
+    "a": "<p>requests</p>",
+    "b": "<p>enjoys</p>",
+    "c": "<p>enforces</p>",
+    "d": "<p>conjures</p>"
+   },
+   "answer": "b",
+   "solution": "<p>To command confidence and respect is to receive or enjoy it because people freely give it. You cannot enforce respect. So \"commands\" here means \"enjoys\".</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37804",
+   "question": "<p>The President has mapped out so many <mark>laudable</mark> projects to embark upon.</p>",
+   "option": {
+    "a": "<p>laughable</p>",
+    "b": "<p>good</p>",
+    "c": "<p>praiseworthy</p>",
+    "d": "<p>valuable</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Laudable means deserving praise or commendation—i.e., <b>praiseworthy</b>.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37805",
+   "question": "<p>Nobody knew the source of the <mark>altercation</mark> between the couple.</p>",
+   "option": {
+    "a": "<p>alter ego</p>",
+    "b": "<p>quarrel</p>",
+    "c": "<p>deep love</p>",
+    "d": "<p>wealth</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Altercation means a heated argument/dispute—i.e., a <b>quarrel.</b></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37806",
+   "question": "<p>His poetry is said to be <mark>inscrutable</mark>.</p>",
+   "option": {
+    "a": "<p>ludicrous</p>",
+    "b": "<p>unlearned</p>",
+    "c": "<p>inseparable</p>",
+    "d": "<p>mysterious</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Inscrutable means hard to read or understand—enigmatic, <b>mysterious.</b></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37807",
+   "question": "<p>Hers was a <mark>specious</mark> argument about the Government of the day.</p>",
+   "option": {
+    "a": "<p>misleading</p>",
+    "b": "<p>precious</p>",
+    "c": "<p>spacious</p>",
+    "d": "<p>true</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Specious means something that seems true or valid but is actually false—i.e., superficially plausible yet deceptive.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37808",
+   "question": "<p>The Lagos bus conductor wore his professional&nbsp;<mark>livery</mark>.</p>",
+   "option": {
+    "a": "<p>badge</p>",
+    "b": "<p>shoe</p>",
+    "c": "<p>uniform</p>",
+    "d": "<p>cap</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Livery is a distinctive <b>uniform </b>worn by servants, officials, or members of an organization</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37809",
+   "question": "<p>If Joy hadn't <mark>tripped</mark> up halfway, she would have come first.</p>",
+   "option": {
+    "a": "<p>discouraged</p>",
+    "b": "<p>disqualified</p>",
+    "c": "<p>interrupted&nbsp;</p>",
+    "d": "<p>exhausted</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“To trip” a switch/breaker means to cut off/interrupt the flow (e.g., “the power tripped”), making<b> interrupted</b> the closest meaning among the options.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37810",
+   "question": "<p>There must be something <mark>sinister</mark> about her late arrival.</p>",
+   "option": {
+    "a": "<p>reasonable</p>",
+    "b": "<p>joyful</p>",
+    "c": "<p>hopeful</p>",
+    "d": "<p>ominous</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sinister means threatening or suggesting evil—closest in sense to <b>ominous</b>.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37811",
+   "question": "<p>The <mark>unification</mark> of the country has brought about great technological advancement.</p>",
+   "option": {
+    "a": "<p>restoration</p>",
+    "b": "<p>agreement</p>",
+    "c": "<p>cohesion</p>",
+    "d": "<p>stability</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Unification means bringing parts together into one whole—closest in sense to <b>cohesion</b> (sticking/holding together).</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37812",
+   "question": "<p>His <mark>amnesia</mark> has affected his career.</p>",
+   "option": {
+    "a": "<p>loss of focus</p>",
+    "b": "<p>loss of sight</p>",
+    "c": "<p>loss of memory&nbsp;</p>",
+    "d": "<p>loss of direction</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Amnesia is a medical term for impaired or lost memory, either partial or complete.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37813",
+   "question": "<p>Idris' <mark>forbearance</mark> endeared him to us.</p>",
+   "option": {
+    "a": "<p>hard work</p>",
+    "b": "<p>patience</p>",
+    "c": "<p>wisdom</p>",
+    "d": "<p>good manners</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Forbearance means self-control and restraint—calmly patient endurance, especially under provocation.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37814",
+   "question": "<p>They hated the police and, by <mark>implication</mark>, me</p>",
+   "option": {
+    "a": "<p>extension</p>",
+    "b": "<p>inference</p>",
+    "c": "<p>examination</p>",
+    "d": "<p>application</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Implication is what is suggested or inferred rather than stated outright—i.e., an inference.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37815",
+   "question": "<p>He is really very mean. He&nbsp;________&nbsp;not lend me the money I wanted.</p>",
+   "option": {
+    "a": "<p>should</p>",
+    "b": "could",
+    "c": "<p>would</p>",
+    "d": "<p>won't</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Past refusal is best expressed with “would not”: He would not lend me the money I wanted.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37816",
+   "question": "<p>When the cashier told him to join the queue, he considered it&nbsp;________&nbsp;his dignity.</p>",
+   "option": {
+    "a": "<p>a drawback to</p>",
+    "b": "<p>an affront on</p>",
+    "c": "<p>withdrawal from</p>",
+    "d": "<p>a strain on</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The sense is “an insult to his dignity.” Standard collocation is “an affront to (someone’s) dignity”; among the given options, “an affront on” is the closest semantic fit.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37817",
+   "question": "<p>If anyone greets you, it is only polite to return&nbsp;________&nbsp;greeting.</p>",
+   "option": {
+    "a": "<p>your</p>",
+    "b": "<p>the one's</p>",
+    "c": "<p>anyone's</p>",
+    "d": "<p>one's</p>"
+   },
+   "answer": "d",
+   "solution": "<p>With the indefinite subject “anyone,” the correct generic possessive is “one’s” → “return one’s greeting.”</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37818",
+   "question": "<p>Amina lives&nbsp;________&nbsp;campus.</p>",
+   "option": {
+    "a": "<p>in the</p>",
+    "b": "<p>on</p>",
+    "c": "<p>at the</p>",
+    "d": "<p>inside</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The natural preposition is “on campus” for residence within university grounds: Amina lives on campus.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37819",
+   "question": "<p>An acceptance of the offer would be a departure from the several rejections that&nbsp;<u>&nbsp; &nbsp; &nbsp; .</u></p>",
+   "option": {
+    "a": "<p>had taken place</p>",
+    "b": "<p>have taken place</p>",
+    "c": "<p>will take place</p>",
+    "d": "<p>took place</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The present perfect (have taken place) matches “several rejections” with current relevance up to now, making the acceptance a departure from that ongoing record.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37820",
+   "question": "<p>The&nbsp;________&nbsp;part of a new book is often written by a more experienced writer.</p>",
+   "option": {
+    "a": "<p>foreward</p>",
+    "b": "<p>foreword</p>",
+    "c": "<p>forward</p>",
+    "d": "<p>forword</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A foreword is the introductory section of a book, typically written by someone other than the author</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37821",
+   "question": "<p>The officer acted in&nbsp;________&nbsp;the instructions.</p>",
+   "option": {
+    "a": "<p>accordance by</p>",
+    "b": "<p>accordance to</p>",
+    "c": "<p>accordance of</p>",
+    "d": "<p>accordance with</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The fixed expression is “in accordance with (something)”, meaning “in conformity with” the instructions.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37822",
+   "question": "<p>The bomb was&nbsp;<u>&nbsp; &nbsp; &nbsp;.</u></p>",
+   "option": {
+    "a": "<p>detonated</p>",
+    "b": "<p>dismantled</p>",
+    "c": "<p>deactivated</p>",
+    "d": "<p>depleted</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The most common collocation is “a bomb was detonated”—i.e., it was exploded (usually intentionally).</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37823",
+   "question": "<p>If you want to succeed in life, don't be envious&nbsp;________&nbsp;other people's achievements.</p>",
+   "option": {
+    "a": "<p>of</p>",
+    "b": "<p>to</p>",
+    "c": "<p>with</p>",
+    "d": "<p>on</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The correct preposition is “envious of”: don’t be envious of other people’s achievements.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37824",
+   "question": "<p>They are taught to value honour&nbsp;________&nbsp;their lives.</p>",
+   "option": {
+    "a": "<p>from</p>",
+    "b": "<p>in</p>",
+    "c": "<p>than</p>",
+    "d": "<p>above</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The idiom is “value X above Y” meaning “esteem X more than Y”: they value honour above their lives.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37825",
+   "question": "<p>Our plan for the trip fell&nbsp;________&nbsp;when the rich man did not give us a life<u>&nbsp; &nbsp; &nbsp;.</u></p>",
+   "option": {
+    "a": "<p>off/boat</p>",
+    "b": "<p>through/line</p>",
+    "c": "<p>down/jacket</p>",
+    "d": "<p>in/help</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The idiom is “fell through” (the plan failed), and “lifeline” (“life line” here) means crucial support that the rich man didn’t provide.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37826",
+   "question": "<p>I missed the match though it was shown on television on two&nbsp;________&nbsp;nights.</p>",
+   "option": {
+    "a": "<p>concurrent</p>",
+    "b": "<p>consistent</p>",
+    "c": "<p>concrete</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">consecutive</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>“Consecutive nights” means two nights in a row, which fits the context of repeated TV broadcasts.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37827",
+   "question": "<p>The company paid some money to Abu to&nbsp;________&nbsp;him for the losses he suffered during the accident.</p>",
+   "option": {
+    "a": "<p>indemnify</p>",
+    "b": "<p>condole with</p>",
+    "c": "<p>settle</p>",
+    "d": "<p>recompense</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Indemnify means to compensate someone for loss or damage—exactly matching “paid some money… for the losses he suffered.”</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37828",
+   "question": "<p>You are just putting the hat on,&nbsp;________&nbsp;?</p>",
+   "option": {
+    "a": "<p>don't you</p>",
+    "b": "<p>isn't it</p>",
+    "c": "<p>aren't you</p>",
+    "d": "<p>not so</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Tag question for a positive present-continuous clause (you are …) is the negative form aren’t you?</p><p>Aren't you?</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37829",
+   "question": "<p>The government has frowned upon politicians who are out to&nbsp;________&nbsp;wealth.</p>",
+   "option": {
+    "a": "gain",
+    "b": "amass",
+    "c": "steal",
+    "d": "waste"
+   },
+   "answer": "b",
+   "solution": "<p>The natural collocation is “amass wealth”—accumulate large amounts, often with a negative tone.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37830",
+   "question": "<p>I tried to discourage him, but he persisted&nbsp;________&nbsp;revealing the secret of his son.</p>",
+   "option": {
+    "a": "<p>for</p>",
+    "b": "<p>in</p>",
+    "c": "<p>on</p>",
+    "d": "<p>to</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The correct collocation is “persist in + -ing”: he persisted in revealing the secret.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37831",
+   "question": "<p>He was determined to&nbsp;________&nbsp;all opposition into submission.</p>",
+   "option": {
+    "a": "<p>push</p>",
+    "b": "<p>cow</p>",
+    "c": "<p>box</p>",
+    "d": "<p>pound</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The idiom “cow into submission” means to intimidate or bully opponents until they give in.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37832",
+   "question": "<p>I am told that the market is&nbsp;________&nbsp;in the interests of people from all&nbsp;________&nbsp;of life.</p>",
+   "option": {
+    "a": "<p>tuned/walks</p>",
+    "b": "<p>constructed/places</p>",
+    "c": "<p>designed/places</p>",
+    "d": "<p>set/works</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The fixed idiom is “people from all walks of life.” “Tuned” can mean adjusted to suit—i.e., tuned to/in the interests of those people.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37833",
+   "question": "<p>Uche has been&nbsp;________&nbsp;with his pen pal for years.</p>",
+   "option": {
+    "a": "<p>exchange</p>",
+    "b": "<p>correspondence</p>",
+    "c": "<p>favour</p>",
+    "d": "<p>cord</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The idiom is “be in correspondence with” someone—i.e., regularly exchange letters/messages. The sentence implies “has been in correspondence with his pen pal for years.”</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37834",
+   "question": "<p>Abba became&nbsp;________&nbsp;about his inability to pass the examination.</p>",
+   "option": {
+    "a": "<p>despondent</p>",
+    "b": "<p>disenchanted</p>",
+    "c": "<p>dogmatic</p>",
+    "d": "<p>joyful</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Despondent means deeply discouraged or dejected—how someone would feel about failing an exam.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37835",
+   "question": "<p>sheer</p>",
+   "option": {
+    "a": "<p>dear</p>",
+    "b": "<p>shirt</p>",
+    "c": "<p>spare</p>",
+    "d": "<p>shade</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Sheer rhymes with dear (/ʃɪə(r)/ vs. /dɪə(r)/); the others have different vowel sounds.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_37836",
+   "question": "<p>great</p>",
+   "option": {
+    "a": "<p>creek</p>",
+    "b": "<p>crate</p>",
+    "c": "<p>knit</p>",
+    "d": "<p>treat</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Great (/greɪt/) rhymes with crate (/kreɪt/); the others have different vowel sounds.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_37837",
+   "question": "<p>own</p>",
+   "option": {
+    "a": "<p>brown</p>",
+    "b": "<p>frown</p>",
+    "c": "<p>gown</p>",
+    "d": "<p>phone</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Own (/oʊn/) rhymes with phone (/foʊn/); the others use the /aʊn/ sound.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_37838",
+   "question": "<p>ceremoniously</p>",
+   "option": {
+    "a": "<p>CEremoniously</p>",
+    "b": "<p>ceREmoniously</p>",
+    "c": "<p>cereMOniously</p>",
+    "d": "<p>ceremoNIously</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The primary stress stays on MO (3rd syllable), same as in ceremonious → ce-re-MO-ni-ous-ly.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters."
+  },
+  {
+   "id": "jambpro_english_37839",
+   "question": "<p>understandable</p>",
+   "option": {
+    "a": "<p>unDERstandable</p>",
+    "b": "<p>understandABLE</p>",
+    "c": "<p>UNderstanble</p>",
+    "d": "<p>underSTANDable</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The primary stress falls on STAND in understandable (un-der-STAND-a-ble).</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters."
+  },
+  {
+   "id": "jambpro_english_37840",
+   "question": "<p>management</p>",
+   "option": {
+    "a": "<p>MAnagement</p>",
+    "b": "<p>maNAgenent</p>",
+    "c": "<p>manaGEment</p>",
+    "d": "<p>manageMENT</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Primary stress is on the first syllable: MAN-age-ment.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters."
+  },
+  {
+   "id": "jambpro_english_37841",
+   "question": "<p>LAM called Uche a pilot.</p>",
+   "option": {
+    "a": "<p>What did LAM call Uche?</p>",
+    "b": "<p>Did Okoro call Uche a pilot?</p>",
+    "c": "<p>Did LAM call Uche a driver?</p>",
+    "d": "<p>Did LAM wish Uche to be a pilot?</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Emphatic stress on LAM contrasts who did the calling; the corrective question swaps the subject (Okoro vs. Lam).</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_37842",
+   "question": "<p>The girl DANCED in the village square.</p>",
+   "option": {
+    "a": "<p>Who danced in the village square?</p>",
+    "b": "<p>Is this the village square where the girl danced?</p>",
+    "c": "<p>Did the girl dance in the village square?</p>",
+    "d": "<p>Did the girl sing in the village square?</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Emphasis on DANCED contrasts the verb; the natural corrective question challenges the action (dance vs. sing).</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_37843",
+   "question": "<p>My father READ the newspaper.</p>",
+   "option": {
+    "a": "Did my father steal the newspaper?",
+    "b": "<p>Who read the newspaper?</p>",
+    "c": "<p>What did my father read?</p>",
+    "d": "<p>Whose father read the newspaper?</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Emphasis on READ contrasts the action; this question challenges the verb (steal vs. read), which the emphatic stress corrects.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_38044",
+   "question": "<p>C<mark>au</mark>ght</p>",
+   "option": {
+    "a": "<p>hot</p>",
+    "b": "<p>water</p>",
+    "c": "<p>sup</p>",
+    "d": "<p>wrong</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In many accents of English (incl. British/Nigerian), caught has the vowel /ɔː/. Water typically shares this /ɔː/ sound, while hot (/ɒ/), sup (/ʌ/), and wrong (/ɒ/ in BrE) do not.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38045",
+   "question": "<p>C<mark>ou</mark>ntry</p>",
+   "option": {
+    "a": "<p>worry</p>",
+    "b": "<p>courteous</p>",
+    "c": "<p>bought</p>",
+    "d": "<p>poultry</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38047",
+   "question": "<p>tr<mark>a</mark>p</p>",
+   "option": {
+    "a": "<p>wonder</p>",
+    "b": "<p>because</p>",
+    "c": "<p>plait</p>",
+    "d": "<p>quantity</p>"
+   },
+   "answer": "c",
+   "solution": "<p>trap has the TRAP vowel /æ/ (as in cat). plait (the hair-braid word) is pronounced /plæt/, so it shares the same /æ/ sound.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">wonder → /ʌ/</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">because → /ɪ/ + /ˈkɒz/ (or /ˈkɔːz/)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">quantity → /ɒ/ (or /ɑː/)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So plait is the match.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38048",
+   "question": "<p>Re<mark>s</mark>t</p>",
+   "option": {
+    "a": "<p>result</p>",
+    "b": "<p>show</p>",
+    "c": "<p>unasked</p>",
+    "d": "<p>wise</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The s in rest is the voiceless sound /s/.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">unasked contains the same /s/ sound (…/ʌn-ɑːskt/).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">result → /z/ sound (/rɪˈzʌlt/).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">show → /ʃ/ (“sh”)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">wise → /z/ (/waɪz/).</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38049",
+   "question": "<p><mark>J</mark>oint</p>",
+   "option": {
+    "a": "<p>dagger</p>",
+    "b": "<p>advantage</p>",
+    "c": "<p>guardian</p>",
+    "d": "<p>mightier</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The J in joint is the voiced affricate /dʒ/ (as in jam). advantage ends with the same sound (/ədˈvɑːntɪdʒ/).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">dagger → /g/</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">guardian → /g/ + /d/… (no /dʒ/)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">mightier → no /dʒ/</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38050",
+   "question": "<p><mark>Th</mark>ought</p>",
+   "option": {
+    "a": "<p>taught</p>",
+    "b": "<p>weather</p>",
+    "c": "<p>theatre</p>",
+    "d": "<p>fate</p>"
+   },
+   "answer": "c",
+   "solution": "<p>th in thought is the voiceless dental fricative /θ/.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">theatre also has /θ/ at the start.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">taught → /t/, weather → /ð/ (voiced “th”), fate → /f/.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37775",
+   "question": "Choose the appropriate option for the gap numbered 10.",
+   "option": {
+    "a": "<p>analyze</p>",
+    "b": "<p>present</p>",
+    "c": "<p>organize</p>",
+    "d": "<p>discuss</p>"
+   },
+   "answer": "a",
+   "solution": "The natural collocation is “analyze customer needs”—diagnosing what the buyer requires before providing information for an informed purchase.",
+   "image": null,
+   "examyear": "2009",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">Business executives selling industrial and high price-tag customer goods have come to the&nbsp;</span><u style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp; &nbsp;</u><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">1</span><u style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp; &nbsp;</u><span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">that there should be a better approach to buyer-seller&nbsp;________2________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;In Nigeria, a new brand of salesmanship is emerging. Today, such&nbsp;________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">3________&nbsp;as&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">consultative selling, relationship marketing, and value-added selling have become common catchphrases with professional salespeople. Salespeople are now&nbsp;________4________&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">from pushy, hard selling to consultations, playing business advisory and problem-solving roles for their customers. Customer________5________&nbsp;has assumed a higher dimension. Salespeople and their companies are beginning to realize that the only way to stay in business and possibly be ahead of&nbsp;________6________&nbsp;&nbsp;is to give adequate attention to the needs of customers. Salespeople and business executives are beginning to understand that customer&nbsp;________7________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is what ensures a robust bottom line. The only way to do this is to give special attention to the needs of customers. First-time purchase is the beginning of a relationship. We now have a very&nbsp;________8________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;marketplace in which people feel a need for personal intimacy and excellent service. In fact, some customers want to be pampered. They want customized service. They want a salesperson who comes to them with a&nbsp;________</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">9________&nbsp;knowledge of their needs and has&nbsp;</span><span style=\"color: rgb(136, 142, 168); font-size: 0.875rem; letter-spacing: 0.0312rem;\">ready-made solutions to their problems. The ability to&nbsp;________10________&nbsp;&nbsp;the needs of the customer and provide adequate information that helps the customer to make informed purchase decisions are attributes that the modern customer respects and appreciates in good professional salespeople.</span></p>"
+  }
+ ]
+}

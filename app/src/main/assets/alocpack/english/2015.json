@@ -2,7 +2,7 @@
  "subject": "english",
  "year": 2015,
  "fetchedAt": "2026-12-02T09:24:21.454810+00:00",
- "count": 60,
+ "count": 145,
  "data": [
   {
    "id": "34fc24df-62ad-45b4-9f03-2fc61a580668",
@@ -963,6 +963,1366 @@
    "examyear": "2015",
    "subject": "english",
    "section": ""
+  },
+  {
+   "id": "jambpro_english_17355",
+   "question": "<p>The expression third party as used in the passage, means:</p>",
+   "option": {
+    "a": "<p>Politician</p>",
+    "b": "<p>Intruder</p>",
+    "c": "<p>Conformist</p>",
+    "d": "<p>Mediator</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#efefef\"> In the passage, the term \"third party\" refers to a mediator. A mediator is a neutral and impartial individual or entity who helps facilitate communication and negotiation between conflicting parties. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#efefef\">They do not have a direct stake in the conflict but aim to assist the parties in finding a resolution that satisfies everyone involved. Mediators are often seen as unbiased facilitators who work to bridge the gap between conflicting parties and help them reach a mutually agreeable solution. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#efefef\">They play a crucial role in conflict management by promoting peaceful and constructive dialogues, thereby avoiding the need for physical coercion or military approaches.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p> There are so many different approaches to conflict management, each of which may have utility in particular circumstances. </p><p>A great deal of scholarship has been devoted to analyzing how and in what situations different approaches can be applied most effectively.\r\n\r\nConflict management approaches can be classified into two broad categories: firstly, on the basis of the level of escalation in which the particular conflict is being managed. In this sense, one can distinguish between the peaceful and the military approaches. </p><p>The trademarks of the peaceful approaches are negotiation, verbal persuasion, use of inducements, denial of privileges and subtle manipulations, short of the use of physical forces. While those of the military approaches relate to the use of physical coercion. The use of physical force could be by a party to the conflict or a third party to promote one side's interest, impose a settlement or create a situation in which diplomatic negotiations can occur.\r\n</p><p>\r\nSecondly, conflict management approaches can also be classified according to the status of the participants in the bargaining process. For example, a conflict could be managed through negotiation, that is, direct bargaining by the parties involved in the conflict or through mediation, that is, with the help of a third party.</p>"
+  },
+  {
+   "id": "jambpro_english_17359",
+   "question": "<p>From the passage, it can be deduced that:</p>",
+   "option": {
+    "a": "<p>All nations adopt the peaceful approach&nbsp;</p>",
+    "b": "<p>All nations prefer the military option&nbsp;</p>",
+    "c": "<p>Prevailing circumstances push a warring nation to sue for peace.</p>",
+    "d": "<p>Conflicts are noted for facilitating opportunity.</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#efefef\">From the passage, it can be deduced that conflict management approaches can vary depending on the level of escalation and the status of the participants. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#efefef\">The passage mentions two broad categories of conflict management approaches: peaceful and military approaches. Peaceful approaches involve negotiation, verbal persuasion, inducements, denial of privileges, and subtle manipulations, while military approaches relate to the use of physical coercion.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">There are so many different approaches to conflict management, each of which may have utility in particular circumstances. A great deal of scholarship has been devoted to analysing how and in what situations different approaches can be applied most effectively.</p><p style=\"letter-spacing: 0.7488px;\">Conflict management approaches can be classified into two broad categories: firstly, on the basis of the level of escalation in which the particular conflict is being managed. In this sense, one can distinguish between the peaceful and the military approaches. The trademarks of the peaceful approaches are negotiation, verbal persuasion, use of inducements, denial of privileges and subtle manipulations, short of the use of physical forces. While those of the military approaches relate to the use of physical coercion. The use of physical force could be by a party to the conflict or a third party to promote one side's interest, impose a settlement or create a situation in which diplomatic negotiations can occur.</p><p style=\"letter-spacing: 0.7488px;\">Secondly, conflict management approaches can also be classified according to the status of the participants in the bargaining process. For example, a conflict could be managed through negotiation, that is, direct bargaining by the parties involved in the conflict or through mediation, that is, with the help of a third party.</p>"
+  },
+  {
+   "id": "jambpro_english_17362",
+   "question": "<p>Which of the following statements can be inferred from the passage?</p>",
+   "option": {
+    "a": "<p>The approach to employ in conflict management depends on the state of affairs.</p>",
+    "b": "<p>Only one conflict management approach can be applied in all situations.</p>",
+    "c": "<p>All conflict management approaches can be applied in all situations.</p>",
+    "d": "<p>There is a general disagreement among scholars on conflict management.</p>"
+   },
+   "answer": "a",
+   "solution": "<p style=\"border: 0px solid rgb(217, 217, 227); --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(69,89,164,.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 transparent; --tw-shadow: 0 0 transparent; --tw-shadow-colored: 0 0 transparent; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; margin: 1.25em 0px; font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The passage mentions that there are different approaches to conflict management, and each approach may have utility in particular circumstances. </font></p><p style=\"border: 0px solid rgb(217, 217, 227); --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(69,89,164,.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 transparent; --tw-shadow: 0 0 transparent; --tw-shadow-colored: 0 0 transparent; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; margin: 1.25em 0px; font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">It also states that conflict management approaches can be classified based on the level of escalation and the status of the participants in the bargaining process. </font></p><p style=\"border: 0px solid rgb(217, 217, 227); --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(69,89,164,.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 transparent; --tw-shadow: 0 0 transparent; --tw-shadow-colored: 0 0 transparent; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; margin: 1.25em 0px; font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">Peaceful approaches involve negotiation, verbal persuasion, and other non-coercive methods, while military approaches relate to the use of physical force.</font></p><p style=\"border: 0px solid rgb(217, 217, 227); --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(69,89,164,.5); --tw-ring-offset-shadow: 0 0 transparent; --tw-ring-shadow: 0 0 transparent; --tw-shadow: 0 0 transparent; --tw-shadow-colored: 0 0 transparent; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; margin: 1.25em 0px 0px; font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">From this information, we can infer that the approach to employ in conflict management depends on the state of affairs, including the specific circumstances of the conflict, the level of escalation, and the participants involved. </font></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p> There are so many different approaches to conflict management, each of which may have utility in particular circumstances. </p><p>A great deal of scholarship has been devoted to analyzing how and in what situations different approaches can be applied most effectively.\r\n\r\nConflict management approaches can be classified into two broad categories: firstly, on the basis of the level of escalation in which the particular conflict is being managed. In this sense, one can distinguish between the peaceful and the military approaches. The trademarks of the peaceful approaches are negotiation, verbal persuasion, use of inducements, denial of privileges and subtle manipulations, short of the use of physical forces. While those of the military approaches relate to the use of physical coercion. The use of physical force could be by a party to the conflict or a third party to promote one side's interest, impose a settlement or create a situation in which diplomatic negotiations can occur.\r\n</p><p>\r\nSecondly, conflict management approaches can also be classified according to the status of the participants in the bargaining process. For example, a conflict could be managed through negotiation, that is, direct bargaining by the parties involved in the conflict or through mediation, that is, with the help of a third party.\r\n</p>"
+  },
+  {
+   "id": "jambpro_english_17366",
+   "question": "<p>According to the passage, the different approaches to conflict management are:</p>",
+   "option": {
+    "a": "<p>Pernicious.</p>",
+    "b": "<p>Uniform.</p>",
+    "c": "<p>Misleading.</p>",
+    "d": "<p>Fundamental.</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The passage discusses different approaches to conflict management and classifies them into two broad categories based on the escalation level and the participants' status. The two broad categories are peaceful approaches and military approaches.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>There are so many different approaches to conflict management, each of which may have utility in particular circumstances.\r\n</p><p>A great deal of scholarship has been devoted to analyzing how and in what situations different approaches can be applied most effectively.\r\nConflict management approaches can be classified into two broad categories: firstly, on the basis of the level of escalation in which the particular conflict is being managed. In this sense, one can distinguish between the peaceful and the military approaches. </p><p>The trademarks of the peaceful approaches are negotiation, verbal persuasion, use of inducements, denial of privileges and subtle manipulations, short of the use of physical forces. While those of the military approaches relate to the use of physical coercion. The use of physical force could be by a party to the conflict or a third party to promote one side's interest, impose a settlement or create a situation in which diplomatic negotiations can occur.\r\n</p><p>\r\nSecondly, conflict management approaches can also be classified according to the status of the participants in the bargaining process. For example, a conflict could be managed through negotiation, that is, direct bargaining by the parties involved in the conflict or through mediation, that is, with the help of a third party.\r\n</p>"
+  },
+  {
+   "id": "jambpro_english_17370",
+   "question": "<p>The word utility, as used in the passage, means:</p>",
+   "option": {
+    "a": "<p>Difficulty.</p>",
+    "b": "<p><span style=\"letter-spacing: 0.7488px;\">Attitude.</span><br></p>",
+    "c": "<p>Usefulness.</p>",
+    "d": "<p>Management.</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\">In the context of the passage, the word \"utility\"\r\nrefers to the usefulness or practicality of different approaches to conflict\r\nmanagement in specific circumstances. <o:p></o:p></p>\r\n\r\n<p class=\"MsoNormal\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It means that each approach may have value and can be\r\nbeneficial when applied in particular situations. The passage mentions that\r\nthere are various conflict management approaches, and their \"utility\"\r\nlies in how effectively they can be applied to address conflicts depending on\r\nthe specific circumstances involved.</span></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p> There are so many different approaches to conflict management, each of which may have utility in particular circumstances. </p><p>A great deal of scholarship has been devoted to analyzing how and in what situations different approaches can be applied most effectively.\r\nConflict management approaches can be classified into two broad categories: firstly, on the basis of the level of escalation in which the particular conflict is being managed. In this sense, one can distinguish between the peaceful and the military approaches. </p><p>The trademarks of the peaceful approaches are negotiation, verbal persuasion, use of inducements, denial of privileges and subtle manipulations, short of the use of physical forces. While those of the military approaches relate to the use of physical coercion. The use of physical force could be by a party to the conflict or a third party to promote one side's interest, impose a settlement or create a situation in which diplomatic negotiations can occur.</p><p>\r\n\r\nSecondly, conflict management approaches can also be classified according to the status of the participants in the bargaining process. For example, a conflict could be managed through negotiation, that is, direct bargaining by the parties involved in the conflict or through mediation, that is, with the help of a third party.\r\n</p>"
+  },
+  {
+   "id": "jambpro_english_17415",
+   "question": "<p>The information that Efua's diary leaked to all in the school was first made known to her by:</p>",
+   "option": {
+    "a": "<p>Caro</p>",
+    "b": "<p>Ansa</p>",
+    "c": "<p>Nene</p>",
+    "d": "<p>Joke</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\".\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_english_17416",
+   "question": "<p>What do you want? Don't it offend your pure gentle soul to be sitting behind me? In the except above, pure and gentle soul referred to:</p>",
+   "option": {
+    "a": "<p>Nene</p>",
+    "b": "<p>Jimi</p>",
+    "c": "<p>Efua</p>",
+    "d": "<p>Ansa</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17417",
+   "question": "<p>What did Ansa do when Efua was introduce to him for the first time?</p>",
+   "option": {
+    "a": "<p>He smiled sheepishly.</p>",
+    "b": "<p>He murmured awkwardly.</p>",
+    "c": "<p>He snubbed her.</p>",
+    "d": "<p>He embarrassed her.</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17418",
+   "question": "<p>After her graduation, Nene hope to study&nbsp;</p>",
+   "option": {
+    "a": "<p>Accountancy</p>",
+    "b": "<p>Architecture</p>",
+    "c": "<p>Law</p>",
+    "d": "<p>Education</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17419",
+   "question": "<p>At one time, the closeness between Jimi and Wole heightened because they wanted to&nbsp;</p>",
+   "option": {
+    "a": "<p>Contend with Jimi's adversaries at Forcado's High School.</p>",
+    "b": "<p>Unite against the bullying of the elder brother.</p>",
+    "c": "<p>Present a common front in their quest to learn at school.</p>",
+    "d": "<p>Practise the act of dancing in the school choir.</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17420",
+   "question": "<p>Teacher Bade earned the nickname 'Cane' because he was&nbsp;</p>",
+   "option": {
+    "a": "<p>Discipline master in the school.</p>",
+    "b": "<p>Always ready&nbsp;</p>",
+    "c": "<p>Always ready to punish offenders.</p>",
+    "d": "<p>Always ready to appreciate student</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17421",
+   "question": "<p>From the storyline, we could conclude that Forcado's high school emphasized&nbsp;</p>",
+   "option": {
+    "a": "<p>Individuality</p>",
+    "b": "<p>Conformity</p>",
+    "c": "<p>Duplicity</p>",
+    "d": "<p>Truancy</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17422",
+   "question": "<p>Despite the fact that Ansa was not as brilliant as Jimi, he still saw Jim as a</p>",
+   "option": {
+    "a": "<p>Friendly and likeable person&nbsp;</p>",
+    "b": "<p>A timid and likeable person</p>",
+    "c": "<p>Likeable but hustle person</p>",
+    "d": "<p>Humle and likeable person</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17423",
+   "question": "<p>Jimi was able to run away from the policemen when the asked him to stop by</p>",
+   "option": {
+    "a": "<p>Getting help from a good samaritan&nbsp;</p>",
+    "b": "<p>Jumping into a nearby bush</p>",
+    "c": "<p>Hiding under the table</p>",
+    "d": "<p>Jumping into a moving bus</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17424",
+   "question": "<p>The impromptu meeting to prepare for the mid-term dinner was attended by the</p>",
+   "option": {
+    "a": "<p>School prefects</p>",
+    "b": "<p>Organizing Committee</p>",
+    "c": "<p>SS3 students</p>",
+    "d": "<p>School teachers</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17425",
+   "question": "<p>What did Jimi occupy himself with as he took his shower</p>",
+   "option": {
+    "a": "<p>He was whistling&nbsp;</p>",
+    "b": "<p>He was crying&nbsp;</p>",
+    "c": "<p>He was dancing&nbsp;</p>",
+    "d": "<p>He was boarding</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17426",
+   "question": "<p>Who was considered a bright spark in an unspoken contest with Jimi over their chemistry result?</p>",
+   "option": {
+    "a": "<p>Ese</p>",
+    "b": "<p>Caro</p>",
+    "c": "<p>Nene</p>",
+    "d": "<p>Efua</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17428",
+   "question": "<p>The teacher's attitude towards Efua was that of:</p>",
+   "option": {
+    "a": "<p>Recognition</p>",
+    "b": "<p>Misconception</p>",
+    "c": "<p>Misapplication</p>",
+    "d": "<p>Repression</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17429",
+   "question": "<p>Which of the best describes Aunty Moni's character traits?</p>",
+   "option": {
+    "a": "<p>Garrulous</p>",
+    "b": "<p>Docile</p>",
+    "c": "<p>Arrogant</p>",
+    "d": "<p>Extravagant</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The question is based on A.H Mohammend's \"The Last Days at Forcado High School\"."
+  },
+  {
+   "id": "jambpro_english_17430",
+   "question": "<p>The workers tightened their hold on the capital</p>",
+   "option": {
+    "a": "<p>They tightened a rope round their capital</p>",
+    "b": "<p>They controlled their capital more strictly</p>",
+    "c": "<p>They held onto other workers in the capital</p>",
+    "d": "<p>They stretched their hold on the capital and beyond</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The sentence suggests that the workers are exerting more control or influence over the capital, which means they are managing it more strictly or firmly. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"tightened\" implies increasing control or hold over something, and in this context, it refers to the capital they are managing.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_17432",
+   "question": "<p>Amedu's action provoked severe criticism&nbsp;</p>",
+   "option": {
+    "a": "<p>His actions were seriously rejected.</p>",
+    "b": "<p>His actions were severe and accepted.</p>",
+    "c": "<p>His action was itemized because he was young.</p>",
+    "d": "<p>His action provoked humour.</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> The phrase \"provoked severe criticism\" suggests that Amedu's actions were met with strong disapproval or rejection. So, it means that people seriously disapproved of or rejected what Amedu did.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_17435",
+   "question": "<p>I haven't seen the movie, and my brother hasn't either.</p>",
+   "option": {
+    "a": "I have seen the movie but neither of my brothers have",
+    "b": "<p>My brother and I have'nt seen the movie.</p>",
+    "c": "<p>Only my brother has seen the movie.</p>",
+    "d": "<p>I was the only one that has seen the movie.</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The sentence \"I haven't seen the movie, and my brother hasn't either.\" implies that both the speaker and the speaker's brother have not seen the movie. Thus, option B correctly conveys this information.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_17437",
+   "question": "<p>Sule would have been given the car if his father had not complained.</p>",
+   "option": {
+    "a": "<p>He wasn't given the car because his father complained.</p>",
+    "b": "<p>He was given the car because his father complained.</p>",
+    "c": "<p>His father complained about his car, and he was given.</p>",
+    "d": "<p>He was given the car even though his father didn't complain.</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The sentence \"Sule would have been given the car if his father had not complained.\" indicates that Sule did not receive the car and the reason for this is his father's complaint. Thus, option A accurately conveys this information.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_17439",
+   "question": "<p>Adayi cannot halt the march of time.</p>",
+   "option": {
+    "a": "<p>She is willing to march on.</p>",
+    "b": "<p>She cannot change the way things happen.</p>",
+    "c": "<p>She halts the march on time.</p>",
+    "d": "<p>She cannot alter the peace march.</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> The phrase \"halt the march of time\" is a metaphor that refers to the inability to stop or change the natural progression of events, circumstances or life itself.</font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> So, when the sentence says that \"Adayi cannot halt the march of time\", it means that Adayi cannot control or change the way things are happening or the course of events. Thus, option B best explains the information conveyed in the sentence.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_17440",
+   "question": "<p>The lecture is Uye's Road to Damascus.</p>",
+   "option": {
+    "a": "<p>The lecture is an opportunity to travel to Damascus</p>",
+    "b": "<p>The lecture is an experience that changes the way she thinks.</p>",
+    "c": "<p>The lecture talks exclusively about Damascus.</p>",
+    "d": "<p>The lecture is an experience that cannot be changed.</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The phrase \"Road to Damascus\" is a reference to the biblical story of Paul's conversion on the road to Damascus. This phrase is often used metaphorically to describe a dramatic change in beliefs or a fundamental change in perception. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">So when the sentence says \"The lecture is Uye's Road to Damascus\", it implies that the lecture brought about a significant change in Uye's thinking or beliefs.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_17441",
+   "question": "<p>Ado is one of the backwoodsmen.</p>",
+   "option": {
+    "a": "<p>He is one of those that live in a distant and undeveloped area.</p>",
+    "b": "<p>He is one of the active member of the community.<span style=\"font-size: 14px;\"></span></p>",
+    "c": "<p>He is one of those that live in the most developed part of the city.</p>",
+    "d": "<p>He is one of the honest men that live in the community.</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The term \"backwoodsmen\" refers to people who live in remote, rural, or underdeveloped areas, often in or near forests. It is used to describe individuals who live in conditions that are removed from urban or developed areas. Hence, option A best explains the information conveyed in the sentence.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_17443",
+   "question": "<p>Bello said he would pitch his tent with the club.</p>",
+   "option": {
+    "a": "<p>He would support the club</p>",
+    "b": "<p>He would build a pitch in the club.</p>",
+    "c": "<p>He would build a tent on the pitch.</p>",
+    "d": "<p>He would distance himself from the club</p>"
+   },
+   "answer": "a",
+   "solution": "<p><font color=\"#ffffff\"><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">The phrase \"pitch his tent with\" is an idiomatic expression meaning to ally with, join or support. So, in this context, it means </span><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">that Bello would support or join the club.</span></font><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_17448",
+   "question": "<p>Try not to lose heart, said the man.</p>",
+   "option": {
+    "a": "<p>Try not to be bold and weak</p>",
+    "b": "<p>Try not to become sad and hopeless.</p>",
+    "c": "<p>Try not to be happy and feelable.</p>",
+    "d": "<p>Try not to be timed and hopeless.</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The phrase \"lose heart\" is an idiomatic expression that means to become discouraged, sad, or lose hope. So, in this context, the man is advising someone to remain hopeful and not to become disheartened or hopeless.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_17451",
+   "question": "<p>Kasim would have attended the party if he had been invited.</p>",
+   "option": {
+    "a": "<p>He would not have attended even if he was invited.</p>",
+    "b": "<p>He attended the party before he was invited.</p>",
+    "c": "<p>He was not invited, and so he did not attend&nbsp;</p>",
+    "d": "<p>He attended the party without an invitation.</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The sentence implies that Kasim did not attend the party because he wasn't invited. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The phrase \"would have attended\" indicates a condition that was not met - in this case, receiving an invitation. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">Therefore, we can infer that Kasim didn't attend the party due to lack of invitation.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_17454",
+   "question": "<p>Adewale's arrival always triggers a media <mark>frenzy</mark></p>",
+   "option": {
+    "a": "<p>Violence</p>",
+    "b": "<p>Agitation</p>",
+    "c": "<p>Calm</p>",
+    "d": "<p>Excitement</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"frenzy\" in the sentence refers to a state or period of uncontrolled excitement or wild behavior, typically associated with chaos or agitation. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">Its opposite is \"calm,\" which implies a state of peace, tranquillity, or serenity. So, if Adewale's arrival triggers a media frenzy (chaos, excitement), the opposite would be triggering a media calm.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17458",
+   "question": "<p>She said the experience was <mark>harrowing</mark>.</p>",
+   "option": {
+    "a": "<p>Educating.</p>",
+    "b": "<p>Frightening.</p>",
+    "c": "<p>Pleasant.</p>",
+    "d": "<p>Strange.</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> The word \"harrowing\" refers to something that is acutely distressing or painful. Therefore, the opposite of a harrowing experience would be a \"pleasant\" one, which suggests comfort, enjoyment, or satisfaction.</font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> So, if she described the experience as harrowing (distressing, painful), the opposite would be describing it as pleasant (comfortable, enjoyable).</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17460",
+   "question": "<p>The house was <mark>invaded</mark>&nbsp;&nbsp;by the young officers.</p>",
+   "option": {
+    "a": "<p>Set up</p>",
+    "b": "<p>Put down</p>",
+    "c": "<p>Defended</p>",
+    "d": "<p>Built</p>"
+   },
+   "answer": "c",
+   "solution": "<p><font color=\"#ffffff\"><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">The opposite of \"invaded\" is \"defended.\" \"Invaded\" means to enter a place forcefully with hostile intent, while \"defended\" means to protect or resist an attack. </span><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">In this context, if the house was invaded, the opposite action would be defending it against the intrusion.</span></font></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17463",
+   "question": "<p>I like Adamu's <mark>weird</mark><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">________attitude.</span></p>",
+   "option": {
+    "a": "<p>Buoyant</p>",
+    "b": "<p>Peculiar</p>",
+    "c": "<p>Zestful</p>",
+    "d": "<p>Normal</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"color: rgb(235, 237, 242); font-size: 1rem; white-space-collapse: preserve; background-color: rgba(247,247,248,var(--tw-bg-opacity)); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; letter-spacing: normal;\">The word \"weird\" is used to describe something strange or unusual. So, if someone's attitude is described as \"weird,\" it means it is out of the ordinary or not typical. </span></p><p><span style=\"color: rgb(235, 237, 242); font-size: 1rem; white-space-collapse: preserve; background-color: rgba(247,247,248,var(--tw-bg-opacity)); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; letter-spacing: normal;\">The opposite of something strange or unusual is something that is \"normal,\" or typical. Thus, if you find Adamu's attitude weird (unusual), the opposite would be finding his attitude normal (typical).</span></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17465",
+   "question": "<p>She is known for her <mark>bizarre</mark> little town.</p>",
+   "option": {
+    "a": "<p>Natural</p>",
+    "b": "<p>Weird</p>",
+    "c": "<p>Obsolete</p>",
+    "d": "<p>Odious</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> The word \"bizarre\" refers to something very strange or unusual. Thus, if a town is described as \"bizarre,\" it is seen as unusual or extraordinary in some way. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The opposite of bizarre would be something usual or typical, and in this case, the closest opposite would be \"natural,\" as it suggests something that is ordinary or normal.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17466",
+   "question": "<p>Lami normally <mark>scurries</mark> around town</p>",
+   "option": {
+    "a": "<p>Scampers</p>",
+    "b": "<p>Dashes</p>",
+    "c": "<p>Dawdles</p>",
+    "d": "<p>Scuttles</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"scurries\" implies quick movement or rushing around. On the other hand, \"dawdles\" suggests slow, leisurely movement or lagging behind. Therefore, \"dawdles\" is the opposite of \"scurries\" in this context.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17470",
+   "question": "<p>Sule's poem is always <mark>explicit</mark> and compelling.</p>",
+   "option": {
+    "a": "<p>Exciting</p>",
+    "b": "<p>Clear</p>",
+    "c": "<p>Ambiguous</p>",
+    "d": "<p>Long</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The term \"explicit\" refers to something that is clear, direct, and fully expressed without leaving any room for confusion or doubt. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">On the contrary, \"ambiguous\" refers to something that can't be understood in more than one way or is unclear, which makes it the opposite of \"explicit\".</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17474",
+   "question": "<p>Usman smiled in________a <mark>scornful</mark> way.</p>",
+   "option": {
+    "a": "<p>Respectful</p>",
+    "b": "<p>Derisive</p>",
+    "c": "<p>Sarcastic</p>",
+    "d": "<p>Deluded</p>"
+   },
+   "answer": "a",
+   "solution": "<span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> The term \"scornful\" refers to expressing contempt or derision, while \"respectful\" means showing politeness or deference, which makes it the opposite of \"scornful\".</font></span>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17477",
+   "question": "<p>Alade is noted for his <mark>erratic</mark> behaviour.</p>",
+   "option": {
+    "a": "<p>Fitful</p>",
+    "b": "<p>Bizarre</p>",
+    "c": "<p>Consistent</p>",
+    "d": "<p>Euphoric</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The opposite of \"erratic\" is \"consistent.\" \"Erratic\" means unpredictable or irregular in behavior, while \"consistent\" means always behaving in the same way or showing a regular pattern. </font></span></p><p><font color=\"#ffffff\"><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">If someone is noted for erratic behaviour, it means their actions are unpredictable. </span><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">Therefore, the opposite would be consistent, indicating that their behavior is steady and follows a predictable pattern.</span></font></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17480",
+   "question": "<p>The priest knowns Ochai as an <mark>abstainer</mark></p>",
+   "option": {
+    "a": "<p>Someone who always drinks alcohol&nbsp;</p>",
+    "b": "<p>Someone who holds onto his ideal</p>",
+    "c": "<p>Someone who reads a lot</p>",
+    "d": "<p>Someone who never cares about others</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"abstainer\" refers to someone who voluntarily refrains from drinking alcohol or consuming certain substances. The opposite of an abstainer would be someone who does not abstain and drinks alcohol regularly.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17486",
+   "question": "<p>She gave a <mark>caustic</mark> remark on the occasion</p>",
+   "option": {
+    "a": "<p>Tangible</p>",
+    "b": "<p>Friendly&nbsp;</p>",
+    "c": "<p>Insignificant</p>",
+    "d": "<p>Sarcastic</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"caustic\" means critical, sarcastic, or bitter in a way that can be hurtful or cutting. \"Sarcastic\" has a similar meaning, expressing sharp, mocking, or ironic remarks.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17490",
+   "question": "<p><font face=\"Söhne, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, Helvetica Neue, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji\"><span style=\"font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">It was a good try but it didn't quite </font><mark><font color=\"#ffffff\">work </font></mark></span></font><font color=\"#ffffff\" face=\"Söhne, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, Helvetica Neue, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji\"><span style=\"font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">________out</span></font></p>",
+   "option": {
+    "a": "<p>Come to</p>",
+    "b": "<p>Come off</p>",
+    "c": "<p>Come from</p>",
+    "d": "<p>Come for</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The phrase \"it didn't quite work out\" means that the attempt was not completely successful. \"Come off\" is a phrasal verb that means to succeed or to happen as planned. </font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17492",
+   "question": "<p>Garuba's performance in the competition was&nbsp; <mark>horrid</mark>.</p>",
+   "option": {
+    "a": "<p>Terrible</p>",
+    "b": "<p>Encouraging</p>",
+    "c": "<p>Commendable</p>",
+    "d": "<p>Rigid</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"horrid\" means causing horror or shock, and it is used to describe something that is very unpleasant or terrible. Therefore, the word that is nearest in meaning to \"horrid\" is \"terrible,\" which also means very unpleasant or causing fear or dismay.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17496",
+   "question": "<p>Just give me the basic <mark>facts</mark> with needless details.</p>",
+   "option": {
+    "a": "<p>Relevant</p>",
+    "b": "<p>Extraneous&nbsp;</p>",
+    "c": "<p>Essential</p>",
+    "d": "<p>Critical</p>"
+   },
+   "answer": "c",
+   "solution": "<p><font color=\"#ffffff\" face=\"Söhne, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, Helvetica Neue, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji\"><span style=\"font-size: 24px; letter-spacing: normal;\">Essential\" means something that is necessary or crucial, which aligns closely with the idea of relevance, focusing on what is necessary or important without including unnecessary details.</span></font><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17498",
+   "question": "<p>Usama likes toys made with bright and <mark>animated</mark> colours.</p>",
+   "option": {
+    "a": "<p>Dull</p>",
+    "b": "<p>Sparkling</p>",
+    "c": "<p>Black</p>",
+    "d": "<p>Deep</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"sparkling\" here means shining brightly or with vivacity, which is similar in meaning to the \"bright and animated\" colors mentioned in the sentence.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17501",
+   "question": "<p>The man has a strong <mark>distaste</mark> for alcohol</p>",
+   "option": {
+    "a": "<p>Love</p>",
+    "b": "<p>Aversion</p>",
+    "c": "<p>Desire</p>",
+    "d": "<p>Excitement</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> The word \"aversion\" means a strong dislike or distaste for something. In the sentence, it is mentioned that the man has a \"strong distaste\" for alcohol, which indicates a strong dislike. </font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17503",
+   "question": "<p>The&nbsp; <mark>schism</mark> in the organization is on the increase.</p>",
+   "option": {
+    "a": "<p>Disagreement</p>",
+    "b": "<p><span style=\"letter-spacing: 0.7488px;\">Understanding</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.7488px;\">Opportunity</span><br></p>",
+    "d": "<p>Rot</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"schism\" means a division or disagreement within an organization or a group. In the sentence, it is mentioned that the \"schism\" in the organization is on the increase, which means that the disagreement or division is growing</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17505",
+   "question": "<p>Sule admires people who have <mark>unbending</mark> character</p>",
+   "option": {
+    "a": "<p>Mobil</p>",
+    "b": "<p>Steady</p>",
+    "c": "<p>Wavering</p>",
+    "d": "<p>Unstable</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"unbending\" means having a firm and resolute character that does not easily change or waver. In the sentence, it is mentioned that Sule admires people with \"unbending character,\" which means he admires those who are steady, firm, and resolute in their beliefs or actions.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17507",
+   "question": "<p>He <mark>detests</mark> honesty.</p>",
+   "option": {
+    "a": "<p>Likes</p>",
+    "b": "<p>Hates</p>",
+    "c": "<p>Encourages</p>",
+    "d": "<p>Commands</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"detests\" means to feel intense dislike or hatred towards something or someone. In the sentence, it is mentioned that \"He detests honesty,\" which means he strongly dislikes or hates honesty. </font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_17509",
+   "question": "<p>The number of stores will be&nbsp;________&nbsp;twenty to thirty.</p>",
+   "option": {
+    "a": "<p>From&nbsp;</p>",
+    "b": "<p>On</p>",
+    "c": "<p>At&nbsp;</p>",
+    "d": "<p>Into</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"color: rgb(55, 65, 81); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve; background-color: rgb(255, 255, 255);\">The sentence should read, \"The number of stores will be from twenty to thirty.\" The word \"from\" is used to indicate a range or interval between two numbers; in this case, the number of stores can be any value between twenty and thirty.</span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17511",
+   "question": "<font color=\"#ffffff\"><u>.............</u> bomb had earlier been defused.</font>",
+   "option": {
+    "a": "<p>A leaf</p>",
+    "b": "<p>An alive</p>",
+    "c": "<p>A life</p>",
+    "d": "<p>A live</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The sentence should read, \"A live bomb had earlier been defused.\" In this context, \"live\" is used to describe the bomb as active and capable of exploding. \"A live\" is the correct phrase here.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17513",
+   "question": "<p>The mechanic did not tell me the brakes&nbsp;________&nbsp;bad</p>",
+   "option": {
+    "a": "<p>Were</p>",
+    "b": "<p>Are</p>",
+    "c": "<p>Is</p>",
+    "d": "<p>Was</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The correct sentence is, \"The mechanic did not tell me the brakes were bad.\" \"Were\" is the past tense of the verb \"to be,\" and it is used here because we are talking about the condition of the brakes in the past.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17514",
+   "question": "<p>Tayo could have supplied the goods, but it was&nbsp;________&nbsp;into two.&nbsp;</p>",
+   "option": {
+    "a": "<p>Splitting</p>",
+    "b": "<p>Split</p>",
+    "c": "<p>Spilted</p>",
+    "d": "<p>Splits</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The correct sentence is, \"Tayo could have supplied the goods, but it was split into two.\" \"Split\" is the past participle form of the verb \"to split,\" and it is used here to show that the goods were divided or separated into two parts.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17518",
+   "question": "<p>Had Aisha realized&nbsp; what marriage entails she&nbsp;________&nbsp;</p>",
+   "option": {
+    "a": "<p>Could not have rush into it.</p>",
+    "b": "<p>Would have rushes into it</p>",
+    "c": "<p>Would not have rushed into it</p>",
+    "d": "<p>Would not had rushed into it</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The sentence suggests that Aisha didn't understand what marriage entails before getting into it. So, if she had understood it, she might not have rushed into it. Thus, the option \"Would not have rushed into it\" completes the sentence correctly.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17519",
+   "question": "<p>The company deals&nbsp;________&nbsp;computer software&nbsp;</p>",
+   "option": {
+    "a": "<p>with</p>",
+    "b": "<p>for</p>",
+    "c": "<p>in</p>",
+    "d": "<p>to</p>"
+   },
+   "answer": "c",
+   "solution": "<span style=\"color: rgb(235, 237, 242); font-size: 1rem; white-space-collapse: preserve; background-color: rgba(247,247,248,var(--tw-bg-opacity)); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; letter-spacing: normal;\"> When you're talking about the type of business a company is involved in, you use 'in'. So, saying \"The company deals in computer software\" means that the company's business is selling or distributing computer software.</span>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17520",
+   "question": "<p>There's no logic&nbsp;________&nbsp;any of their claims.</p>",
+   "option": {
+    "a": "<p>with</p>",
+    "b": "<p>in</p>",
+    "c": "<p>from</p>",
+    "d": "<p>up</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">When we talk about something making sense or being rational, we often use 'in'. So, saying \"There's no logic in any of their claims\" means that their claims do not make sense or are not reasonable.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17521",
+   "question": "<p><u>.........</u> the house was an easy task for the demolition squad.</p>",
+   "option": {
+    "a": "<p>Bringing forth</p>",
+    "b": "<p>Tearing down</p>",
+    "c": "<p>Bringing up</p>",
+    "d": "<p>Tearing with</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">In the context of this sentence, \"tearing down\" is the correct phrase. It refers to the act of demolishing or destroying a structure, which is what a demolition squad is tasked to do.</font></span></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17524",
+   "question": "<p>The player sat on the bench&nbsp; ________&nbsp;the match lasted.</p>",
+   "option": {
+    "a": "<p>before</p>",
+    "b": "<p>when</p>",
+    "c": "<p>that</p>",
+    "d": "<p>while</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">\"While\" is used to indicate that two events are happening at the same time. In this case, the player was sitting on the bench at the same time the match was happening. Therefore, \"while\" fits best in the sentence</font></span><span style=\"background-color: rgb(247, 247, 248); color: rgb(55, 65, 81); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">.</span></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17527",
+   "question": "<p>He ran out when he saw the teacher&nbsp;________&nbsp;?</p>",
+   "option": {
+    "a": "<p>didn't he</p>",
+    "b": "<p>isn't the</p>",
+    "c": "<p>does he</p>",
+    "d": "<p>is he</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">In English, we use tag questions (a statement followed by a mini-question) to confirm or check information or ask for agreement. Here, \"didn't he\" is a tag question used to confirm the information presented in the statement \"He ran out when he saw the teacher\". So, the full sentence would read: \"He ran out when he saw the teacher, didn't he?\"</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17530",
+   "question": "<p>Parents should be good examples&nbsp;________&nbsp;their children</p>",
+   "option": {
+    "a": "<p>to</p>",
+    "b": "<p>at</p>",
+    "c": "<p>from</p>",
+    "d": "<p>by</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The correct sentence is, \"Parents should be good examples to their children.\" The preposition \"to\" is used to show the relationship between parents and their children in terms of setting a good example.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17531",
+   "question": "<p>He travelled&nbsp; ________ last week</p>",
+   "option": {
+    "a": "<p>somewhat</p>",
+    "b": "<p>some where</p>",
+    "c": "<p>some what</p>",
+    "d": "<p>somewhere</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The correct sentence is, \"He travelled somewhere last week.\" The word \"somewhere\" is used to indicate that the person traveled to an unspecified or unknown place.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17532",
+   "question": "<p>He was present at the party&nbsp;________?</p>",
+   "option": {
+    "a": "<p>wasn't he</p>",
+    "b": "<p>did he</p>",
+    "c": "<p>couldn't he</p>",
+    "d": "<p>didn't he</p>"
+   },
+   "answer": "a",
+   "solution": "<p><font color=\"#ffffff\" face=\"Söhne, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, Helvetica Neue, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji\"><span style=\"font-size: 24px; letter-spacing: normal;\">This is a tag question used in English to confirm or seek agreement. </span></font></p><p><font color=\"#ffffff\" face=\"Söhne, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, Helvetica Neue, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji\"><span style=\"font-size: 24px; letter-spacing: normal;\">Since the statement is positive (\"He was present at the party\"), the tag question should be negative (\"wasn't he\") to maintain balance.</span></font><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17533",
+   "question": "<p>The prisoners had been&nbsp; ________&nbsp;from all contacts</p>",
+   "option": {
+    "a": "<p>kept upon</p>",
+    "b": "<p>kept apart</p>",
+    "c": "<p>kept for</p>",
+    "d": "<p>kept on</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The correct sentence is, \"The prisoners had been kept apart from all contacts.\" \"Kept apart\" means they were separated or isolated from others, and it fits the context of the sentence.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17535",
+   "question": "<p>We detest these&nbsp;________&nbsp;declared the woman</p>",
+   "option": {
+    "a": "<p>types of programme</p>",
+    "b": "<p>types of programmes</p>",
+    "c": "<p>type of programmes</p>",
+    "d": "<p>type of programme</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The correct sentence is, \"We detest these types of programmes,\" where \"programmes\" is plural, so we need to use \"types of programmes\" to match the plural form of the noun \"programmes.\"</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17536",
+   "question": "<p>Lima doesn't like working in the dark________?</p>",
+   "option": {
+    "a": "<p>has she</p>",
+    "b": "<p>does she</p>",
+    "c": "<p>will she</p>",
+    "d": "<p>did she</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> The correct sentence is, \"Lima doesn't like working in the dark, does she?\" The question tag \"does she\" is used to seek confirmation or agreement, and it should match the auxiliary verb \"does\" used in the main statement.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17538",
+   "question": "<p>Oboro will always&nbsp;________his friends&nbsp;</p>",
+   "option": {
+    "a": "<p>Stand up for</p>",
+    "b": "<p>Stand down for</p>",
+    "c": "<p>Stand across for</p>",
+    "d": "<p>Stand besides for</p>"
+   },
+   "answer": "a",
+   "solution": "<span style=\"color: rgb(235, 237, 242); font-size: 1rem; white-space-collapse: preserve; background-color: rgba(247,247,248,var(--tw-bg-opacity)); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; letter-spacing: normal;\">The correct phrase is \"Oboro will always stand up for his friends.\" This means that Oboro will support and defend his friends when they need help or protection.</span>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17539",
+   "question": "<p>She arrived&nbsp;________&nbsp;air for the occasion</p>",
+   "option": {
+    "a": "<p>for</p>",
+    "b": "<p>in</p>",
+    "c": "<p>with</p>",
+    "d": "<p>by</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"color: rgb(55, 65, 81); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve; background-color: rgb(247, 247, 248);\">T</span><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">he correct sentence is \"She arrived by air for the occasion.\" This means she arrived at the occasion by air or in an airplane.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17541",
+   "question": "<p>Audu overbalanced and&nbsp; ________&nbsp;the water<br></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.7488px;\">fell from</span><br></p>",
+    "b": "<p><span style=\"letter-spacing: 0.7488px;\">fell at</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.7488px;\">fell into</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.7488px;\">fell for</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The correct sentence is \"Audu overbalanced and fell into the water.\" This means Audu lost balance and ended up in the water.</font></span></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_17544",
+   "question": "<p>Suite</p>",
+   "option": {
+    "a": "<p>tree</p>",
+    "b": "<p>breath</p>",
+    "c": "<p>bleat</p>",
+    "d": "<p>sweet</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">Rhyming words are words that have the same ending sounds. In this case, \"suite\" and \"sweet\" both end with the \"eet\" sound. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">Hence they rhyme with each other.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_17546",
+   "question": "<p>Cart</p>",
+   "option": {
+    "a": "<p>lash</p>",
+    "b": "<p>cat</p>",
+    "c": "<p>part</p>",
+    "d": "<p>pack</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">Rhyming words are words that have the same ending sounds. In this case, \"cart\" and \"part\" both end with the \"art\" sound, hence they rhyme with each other.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_17547",
+   "question": "<p>Sight</p>",
+   "option": {
+    "a": "<p>skate</p>",
+    "b": "<p>short</p>",
+    "c": "<p>cite</p>",
+    "d": "<p>plait</p>"
+   },
+   "answer": "c",
+   "solution": "<p><font color=\"#ffffff\"><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">Rhyming words are words that have the same ending sound. \"Sight\" and \"cite\" both end with the \"ite\" sound, hence they rhyme with each other. It's worth noting that despite different spellings, \"cite\" is pronounced the same way as \"sight</span><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">\".</span></font><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_17548",
+   "question": "<p><span style=\"letter-spacing: 0.7488px;\">Programmatic</span><br></p>",
+   "option": {
+    "a": "<p>proGRAMmatic</p>",
+    "b": "<p>PROgrammatic</p>",
+    "c": "<p>programMATIC</p>",
+    "d": "<p>programmatiC</p>"
+   },
+   "answer": "c",
+   "solution": "<span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The stress pattern for the word \"programmatic\" is programMATIC, with the stress on the second syllable (-MAT-).</font></span>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern."
+  },
+  {
+   "id": "jambpro_english_17549",
+   "question": "<font color=\"#ffffff\">Certification</font>",
+   "option": {
+    "a": "<p>certiFIcation</p>",
+    "b": "<p>CERtification</p>",
+    "c": "certifiCAtion",
+    "d": "<p>cerTIfication</p>"
+   },
+   "answer": "c",
+   "solution": "<span style=\"color: rgb(235, 237, 242); font-size: 1rem; white-space-collapse: preserve; background-color: rgba(247,247,248,var(--tw-bg-opacity)); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; letter-spacing: normal;\">The stress pattern for the word \"certification\" is certifiCAtion, with the stress on the third syllable (-CA-).</span>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern."
+  },
+  {
+   "id": "jambpro_english_17550",
+   "question": "<p>Motivation.</p>",
+   "option": {
+    "a": "<p>moTIvation</p>",
+    "b": "<p>motivaTION</p>",
+    "c": "<p>motiVAtion</p>",
+    "d": "<p>Motivation</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Words ending in -tion are stressed on the syllable just before -tion: mo-ti-VA-tion. So the pattern is motiVAtion.</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern."
+  },
+  {
+   "id": "jambpro_english_17552",
+   "question": "<p>Bukola's UNCLE is a strict teacher</p>",
+   "option": {
+    "a": "<p>Is Bukola's uncle a strict cook?</p>",
+    "b": "<p>Is Tunde's uncle a strict teacher?</p>",
+    "c": "<p>Is Bukola's aunt a strict teacher?</p>",
+    "d": "<p>Is Bukola's uncle an easygoing teacher?</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Stress on UNCLE corrects a wrong idea about which relative is the teacher. So the sentence answers \"Is Bukola's aunt a strict teacher?\" Stress on BUKOLA would answer the Tunde question.</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_17554",
+   "question": "<p>She put the spoon on the <mark>CHAIR</mark>.</p>",
+   "option": {
+    "a": "<p>Did she put the spoon on the table?</p>",
+    "b": "<p>Did she put the spoon on the chair?</p>",
+    "c": "<p>Who put the spoon on the chair?</p>",
+    "d": "<p>Who took the spoon on the chair?</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"color: rgb(235, 237, 242); font-size: 1rem; white-space-collapse: preserve; background-color: rgba(247,247,248,var(--tw-bg-opacity)); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; letter-spacing: normal;\">The given sentence is \"She put the spoon on the CHAIR.\" To relate to the sentence, the stress on CHAIR corrects a wrong idea about the place.</span></p><p><span style=\"color: rgb(235, 237, 242); font-size: 1rem; white-space-collapse: preserve; background-color: rgba(247,247,248,var(--tw-bg-opacity)); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; letter-spacing: normal;\"> Option A asks, \"Did she put the spoon on the table?\" The reply \"She put the spoon on the CHAIR\" corrects the wrong place (table), so CHAIR carries the stress.</span></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_17556",
+   "question": "<p><mark>ASA</mark> is a lawyer.</p>",
+   "option": {
+    "a": "<p>Is Asa a robber?</p>",
+    "b": "<p>Who is a lawyer?</p>",
+    "c": "<p>Is Asa a lawyer?</p>",
+    "d": "<p>Was Asa the lawyer?</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Stress on ASA tells us who is a lawyer. So the sentence answers \"Who is a lawyer?\" Stress on LAWYER would answer \"Is Asa a robber?\".</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_17564",
+   "question": "<p>I do not think any sane person would have acted that way.</p>",
+   "option": {
+    "a": "<p>rations</p>",
+    "b": "<p>composed</p>",
+    "c": "<p>secret</p>",
+    "d": "<p>cruel</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The sentence mentions that the action of the person was unusual, indicating that it was not rational or normal behaviour. The word \"cruel\" means showing a lack of empathy or causing harm to others, which fits the context of the sentence as it implies the person's behavior was not reasonable or kind.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_17568",
+   "question": "<p>Neither Agbo nor his parents&nbsp;________&nbsp;</p>",
+   "option": {
+    "a": "<p>attended&nbsp;</p>",
+    "b": "<p>attend</p>",
+    "c": "<p>has attended</p>",
+    "d": "<p>attends</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The sentence is in the past tense and refers to Agbo and his parents. Since \"Agbo\" is a singular subject, we use the singular form of the verb \"attend\" (attended) to agree with \"Agbo.\" The verb \"attended\" indicates an action that has already happened in the past.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_17576",
+   "question": "<p>Had they considered his public image carefully, he&nbsp;________&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.7488px;\">might have stood aside</span><br></p>",
+    "b": "<p>would have stepped aside</p>",
+    "c": "<p>should have stepped aside</p>",
+    "d": "<p>He would have stood down</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> The sentence talks about someone considering their public image, suggesting that they might have acted differently based on that consideration. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">Option B, \"would have stepped aside,\" indicates that the person would have chosen to remove themselves from a situation or position. It fits well in the context, expressing a hypothetical outcome based on careful consideration of their public image.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_17580",
+   "question": "<p>Of course, we all saw the culprit&nbsp;________</p>",
+   "option": {
+    "a": "<p>approached</p>",
+    "b": "<p>approaching&nbsp;</p>",
+    "c": "<p>approaches</p>",
+    "d": "<p>approach</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"approaching\" refers to something that is getting closer in time or space. In this case, the action of the culprit is still ongoing from the perspective of the speaker when they \"saw\" it. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">Therefore, the word \"approaching\" is the correct option to fill in the gap. The sentence becomes: \"Of course, we all saw the culprit approaching.\"</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_17585",
+   "question": "<p>________&nbsp;you come early to my house, clean up my flat.</p>",
+   "option": {
+    "a": "<p>while</p>",
+    "b": "<p>chance</p>",
+    "c": "<p>should</p>",
+    "d": "When"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> The word \"should\" is used here as a conditional clause that expresses a hypothetical or polite request. It means \"if\" or \"in case\" in this context. </font></span></p><p><font color=\"#ffffff\"><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">So, the full sentence reads: </span><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">\"Should you come early to my house, clean up my flat,\" which means, \"If you come early to my house, please clean up my flat.\"</span></font></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_17587",
+   "question": "<p>They let him go in&nbsp;________&nbsp;a fortune to build</p>",
+   "option": {
+    "a": "<p>respect</p>",
+    "b": "<p>regard</p>",
+    "c": "<p>disregard</p>",
+    "d": "<p>consideration</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The word \"consideration\" in this context means taking into account certain facts or circumstances. So the sentence, \"They let him go in consideration of his age,\" means that his age was taken into account, or considered when they decided to let him go. The other options do not fit logically in the sentence.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_17590",
+   "question": "<p>He does not seem to known how to solve the problem&nbsp;________&nbsp;?</p>",
+   "option": {
+    "a": "<p>does not he</p>",
+    "b": "<p>does he not</p>",
+    "c": "<p>does he</p>",
+    "d": "<p>doesn't he?</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> This is an example of a question tag. Question tags are used to confirm or check information. They are often used when the speaker believes something to be true or is seeking agreement.</font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> In this case, \"Does he not\" is the correct tag question for the statement \"He does not seem to know how to solve the problem.\" So, the complete sentence is: \"He does not seem to know how to solve the problem, does he not?\"</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_17593",
+   "question": "<p>The weather is probably&nbsp; ________&nbsp; appealing for people who live&nbsp; in Jos&nbsp; ________&nbsp; for those who live in other places.</p>",
+   "option": {
+    "a": "<p>as much/as</p>",
+    "b": "<p>more/than</p>",
+    "c": "<p>no less/than</p>",
+    "d": "<p>at least at/but</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">In this sentence, \"more\" and \"than\" are used to compare the appeal of the weather for people living in different places. The sentence suggests that the weather is probably more appealing (better or more desirable) for people who live in Jos than for those who live in other places. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">So, the sentence reads: \"The weather is probably more appealing for people who live in Jos.\" The other options do not fit grammatically in this sentence.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_17596",
+   "question": "<p>___ told of his impending arrival; I worked hard to make his shorts very comfortable.</p>",
+   "option": {
+    "a": "<p>Have being</p>",
+    "b": "<p>Having been</p>",
+    "c": "<p>Have I been</p>",
+    "d": "<p>Having being</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">\"Having been\" is a form of perfect participle that shows that an action was completed in the past before another action started. </font></span><span style=\"color: rgb(255, 255, 255); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\">In the sentence, \"Having been told of his impending arrival; I worked hard to make his shorts very comfortable,\" it means that the speaker was informed about someone's upcoming arrival and then worked hard to make his shorts comfortable. The other options do not fit grammatically in this context.</span></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
   }
  ]
 }

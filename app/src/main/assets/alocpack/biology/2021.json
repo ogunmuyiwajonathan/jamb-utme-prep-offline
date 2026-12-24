@@ -1,0 +1,552 @@
+{
+ "subject": "biology",
+ "year": 2021,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 34,
+ "data": [
+  {
+   "id": "jambpro_biology_435",
+   "question": "A food substance was treated with few drops of Sudan III solution and a red colora was obtained. The food contained",
+   "option": {
+    "a": "Protein",
+    "b": "Starch",
+    "c": "Fat",
+    "d": "Mineral salt"
+   },
+   "answer": "c",
+   "solution": "<p>Sudan III is used to identify the presence of lipids in liquids. </p><p>It will stain fat cells red.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_436",
+   "question": "Oozing out of water from the leaves of plants in a humid environment is known as",
+   "option": {
+    "a": "Transpiration",
+    "b": "Osmosis",
+    "c": "Ginocytosis",
+    "d": "Guttation"
+   },
+   "answer": "d",
+   "solution": "<p>Guttation is a natural process in plants pertaining to a plant pushing out or secreting excess liquid from its leaves or blades.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_437",
+   "question": "The element that is essential for the coagulation of blood is",
+   "option": {
+    "a": "Potassium",
+    "b": "Calcium",
+    "c": "Phosphorous",
+    "d": "Iron"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_438",
+   "question": "Anaerobic respiration differs from aerobic respiration by the production of",
+   "option": {
+    "a": "Less amount of energy and water",
+    "b": "Greater amount of energy and alcohol",
+    "c": "Less amount of energy and alcohol",
+    "d": "Greater amount of energy and water"
+   },
+   "answer": "c",
+   "solution": "<p>Carbon dioxide and water are the end products of aerobic respiration, while alcohol is the end product of anaerobic respiration. </p><p>Aerobic respiration releases more energy than anaerobic respiration.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_439",
+   "question": "Stomatal pores open when there is",
+   "option": {
+    "a": "An increase in the sugar content of guard cells",
+    "b": "A decrease in the osmotic concentration of guard cells",
+    "c": "A decrease in the sugar content of mesophyll cells",
+    "d": "An increase in the sugar content of mesophylls cells"
+   },
+   "answer": "a",
+   "solution": "<p>Stomata are pores on the leaf surface, which are formed by a pair of curved, tubular guard cells; an increase in turgor pressure deforms the guard cells, resulting in the opening of the stomata.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_440",
+   "question": "The process of deamination is essential for the",
+   "option": {
+    "a": "Digestion of protein",
+    "b": "Secretion of bile",
+    "c": "Formation of urea",
+    "d": "Formation of antibody"
+   },
+   "answer": "a",
+   "solution": "<p>Deamination is the process by which amino acids(proteins) are broken down.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_441",
+   "question": "A band of connective tissues linking two bones in a joint is known as",
+   "option": {
+    "a": "Tendon",
+    "b": "Cartilage",
+    "c": "Synovial membrane",
+    "d": "Ligament"
+   },
+   "answer": "d",
+   "solution": "<p>Ligaments are bands of tissue that help connect bones, joints, and organs and hold them in place.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_442",
+   "question": "The appendicular skeleton is composed of the pectoral girdle",
+   "option": {
+    "a": "Pelvic girdle ,fore and hind limbs",
+    "b": "Pelvic girdle and fore limbs",
+    "c": "Lumbar vertebrae and pelvic girdle",
+    "d": "Lumbar vertebrae, fore and hind limbs"
+   },
+   "answer": "a",
+   "solution": "<p>The appendicular skeleton is comprised of the upper and lower extremities, which include the shoulder girdle and pelvis.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_443",
+   "question": "The companion cells are part of the",
+   "option": {
+    "a": "Pericycle",
+    "b": "Phloem",
+    "c": "Pith",
+    "d": "Xylem"
+   },
+   "answer": "b",
+   "solution": "<p>companion cells are type of cells found within the phloem of flowering plants.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_444",
+   "question": "In which of the following groups of vertebrates, would the largest amount of yolk be found in the egg?",
+   "option": {
+    "a": "Mammals",
+    "b": "Fishes",
+    "c": "Amphibians",
+    "d": "Reptiles"
+   },
+   "answer": "d",
+   "solution": "<p>In oviparous reptiles' eggs are laid quite early and the embryos are relatively undeveloped. </p><p>The eggs are white with soft, but tough, leathery shells and contain a large amount of yolk. </p><p>This yolk is the only source of nutrients to the developing embryos and is rich in fat, protein, and calcium.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_445",
+   "question": "The construction of dams may lead to an increase in the prevalence of",
+   "option": {
+    "a": "Typhoid fever, measles and yellow fever",
+    "b": "Tuberculosis, leprosy and trypanosomiasis",
+    "c": "Guinea worm, malaria and tuberculosis",
+    "d": "Malaria, bilharziasis and onchocerciasis"
+   },
+   "answer": "d",
+   "solution": "<p>Since the habitat of the vectors for this disease are unkept water bodies therefore the construction of drams increases their prevalence.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_446",
+   "question": "Floating microscopic  heterotrophs are mostly grouped as",
+   "option": {
+    "a": "Phytoplankton",
+    "b": "Zooplankton",
+    "c": "Microbes",
+    "d": "Nekton"
+   },
+   "answer": "b",
+   "solution": "<p>Zooplankton are a type of heterotrophic plankton that range from microscopic organisms to large species, such as jellyfish. </p><p>Zooplankton are found within large bodies of water, including oceans and freshwater systems.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_447",
+   "question": "<p>Vaccination is carried out in order to</p>",
+   "option": {
+    "a": "Check the production of poison",
+    "b": "Increase the activity of the white blood cells",
+    "c": "Increase the number of red blood cells",
+    "d": "Stimulate the production of antibodies"
+   },
+   "answer": "d",
+   "solution": "<p>Vaccines contain weakened or dead pathogens.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">These pathogens trigger the immune system.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The body then produces antibodies against the disease.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This helps the body fight the disease faster in future infections.</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_448",
+   "question": "A soil consisting of alumina and iron[ll]oxide is known as",
+   "option": {
+    "a": "Loamy soil",
+    "b": "Clayey soil",
+    "c": "Laterite",
+    "d": "Podzol"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_449",
+   "question": "<p>A sign  + is used to indicate an association where an organism gains, while  O is used where an organism is unaffected. </p><p>An association indicated as + O  is known as</p>",
+   "option": {
+    "a": "Predation",
+    "b": "Commensalism",
+    "c": "Parasitism",
+    "d": "Competition"
+   },
+   "answer": "b",
+   "solution": "<p>An association between two organisms in which one benefits and the other derives neither benefit nor harm.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_450",
+   "question": "The most recently evolved structure in animals is",
+   "option": {
+    "a": "Feather",
+    "b": "Cilium",
+    "c": "Scale",
+    "d": "Hair"
+   },
+   "answer": "d",
+   "solution": "<p>Hair, which provides insulation and protection, is seen as one of the main evolutionary innovations that led to the rise of mammals. </p><p>But the origins of hair date back to an unknown reptile ancestor that lived more than 300 million years ago, in the Paleozoic era.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_451",
+   "question": "The order in which organic revolution has progressed in plants is",
+   "option": {
+    "a": "Thallophyta, schizophyta , bryophyta, pteridophya and spermatophyta",
+    "b": "Bryophta, pteridophyta, spermatophyta, thallophyta and schizophyta",
+    "c": "Pteridophyta, spermatophyta ,thallophtyta, schizophyta and bryophyta",
+    "d": "Schizophyta , thallophyta ,bryophyta , pteridophyta and spermatophyta"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_452",
+   "question": "Coelom is absent in the class of animal termed",
+   "option": {
+    "a": "Molusca",
+    "b": "Coelenterata",
+    "c": "Arthropoda",
+    "d": "Reptilia"
+   },
+   "answer": "b",
+   "solution": "<p>The principal body cavity in most animals, located between the intestinal canal and the body wall.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_453",
+   "question": "Which of the following features are all associated with monocots?",
+   "option": {
+    "a": "Fibrous roots system, branched network of veins and one seed leaf",
+    "b": "One seed leaf, petals in threes or groups of threes and parallel venation of leaves",
+    "c": "Fibrous roots system, two seeds leaves and floral parts in trees",
+    "d": "one seed leaf, net veined leaves and petals in trees multiples of tree"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_454",
+   "question": "<p>The set of fins that controls steering, balancing and change of direction and pitch in fish is</p>",
+   "option": {
+    "a": "Dorsal and anal",
+    "b": "Caudal and dorsal",
+    "c": "Pectoral and pelvic",
+    "d": "Anal and pelvic"
+   },
+   "answer": "c",
+   "solution": "<p>Pectoral fins help the fish to steer and change direction.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Pelvic fins help in balancing the fish in water.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They also assist in controlling pitch and movement.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, pectoral and pelvic fins perform these functions.</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_455",
+   "question": "Peripheral arrangement of vascular tissue in dicots is a characteristic of the internal structure of the",
+   "option": {
+    "a": "Leaf",
+    "b": "Petiole",
+    "c": "Root",
+    "d": "Stem"
+   },
+   "answer": "d",
+   "solution": "<p>The stem is composed of three tissue systems that include the epidermis, vascular, and ground tissues, all of which are made from the simple cell types.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_456",
+   "question": "Which of the following structural features are adapted for uses other than water conservation?",
+   "option": {
+    "a": "Feathers in bird",
+    "b": "Scales in animals",
+    "c": "Spines in plants",
+    "d": "Succulents stems"
+   },
+   "answer": "a",
+   "solution": "<p>The feathers of birds help conserve water by preventing water vapor leaving the skin from diffusing into the atmosphere.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_457",
+   "question": "<p>A certain savanna grasshopper changes colour from green during rainy season to black during the dry season and black after the dry season bush fires.</p><p>The reason for these colour changes is that the</p>",
+   "option": {
+    "a": "Grasshopper is getting older",
+    "b": "Grasshopper is avoiding  predation",
+    "c": "Environmental temperature is changing",
+    "d": "Grasshopper is frequently moulting"
+   },
+   "answer": "b",
+   "solution": "<p>Grasshoppers are able to change the color of their body to the color of the soil on which they live to be less visible to potential predators.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_458",
+   "question": "<p>In a group of male Agama lizards, the one with the brightest head colour is the ?</p>",
+   "option": {
+    "a": "Largest",
+    "b": "Youngest",
+    "c": "Oldest",
+    "d": "Dominant"
+   },
+   "answer": "d",
+   "solution": "<p>Dominant male Agama lizards usually have brighter colours.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The bright colour helps them attract females.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It also helps to scare away rival males.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the brightest male is usually the dominant one.</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_459",
+   "question": "<p>Complex social behavior and organization are mostly found in</p>",
+   "option": {
+    "a": "Birds",
+    "b": "Insects",
+    "c": "Reptiles",
+    "d": "Mammals"
+   },
+   "answer": "b",
+   "solution": "<p>Social insects include ants, termites and bees.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They live in colonies with division of labour.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Each member performs special duties for the group.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, complex social organization is mostly common in insects.</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_460",
+   "question": "<p>The mutation theory of organic evolution was propounded by</p>",
+   "option": {
+    "a": "Gregor Mendel",
+    "b": "Jean Lamarck",
+    "c": "Hugo de Vries",
+    "d": "Charles Darwin"
+   },
+   "answer": "c",
+   "solution": "<p>Hugo de Vries proposed the mutation theory.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The theory states that sudden changes called mutations lead to evolution.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Charles Darwin proposed the theory of natural selection.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, mutation theory was not propounded by Charles Darwin.</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_462",
+   "question": "Viviparity occurs in the",
+   "option": {
+    "a": "Mammals",
+    "b": "Reptiles",
+    "c": "Aves",
+    "d": "Amphibians"
+   },
+   "answer": "a",
+   "solution": "<p>Viviparity is the retention and growth of the fertilized egg within the maternal body until the young animal, as a larva or newborn, is capable of independent existence and it occurs in mammals.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_463",
+   "question": "The jointed structure in insects that bears organs that are sensitive  to touch smells, and vibration is the",
+   "option": {
+    "a": "Maxilla",
+    "b": "Labium",
+    "c": "Antenna",
+    "d": "Abdomen"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoNormal\"><span style=\"line-height: 115%;\"><font color=\"#ffffff\" style=\"\"><span style=\"font-size: 10.5pt;\">The\r\nantennae are a pair of sense organs located near the front of an insect's head </span><span style=\"font-size: 14px;\">capsulate</span><span style=\"font-size: 10.5pt;\">&nbsp;are usually covered with olfactory receptors that can detect odor\r\nmolecules in the air (the sense of smell).</span></font></span><o:p></o:p></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_464",
+   "question": "Which of the following groups is the most advanced?",
+   "option": {
+    "a": "Pteridophytes",
+    "b": "Bryophytes",
+    "c": "Thallophytes",
+    "d": "Gymnosperms"
+   },
+   "answer": "d",
+   "solution": "<p>Gymnosperms possess several key evolutionary innovations compared to pteridophytes, bryophyte and thallophytes. </p><p>They produce sperm-containing pollen, which is carried through the air by the wind to the female.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1502",
+   "question": "The structure labelled II articulates with III to form a",
+   "option": {
+    "a": "Sliding Joint",
+    "b": "Hinge Joint",
+    "c": "Pivot Joint",
+    "d": "Ball-and-Socket joint"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_biology_9ffeff4c29992854.jpg",
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1503",
+   "question": "Which of the bones is the radius?",
+   "option": {
+    "a": "I",
+    "b": "II",
+    "c": "III",
+    "d": "IV"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/jambpro_biology_9ffeff4c29992854.jpg",
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1505",
+   "question": "The part that will develop into an organ for feeling is labelled",
+   "option": {
+    "a": "I",
+    "b": "II",
+    "c": "III",
+    "d": "IV"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_biology_b5b269d4a994297f.png",
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1506",
+   "question": "The structure labelled II and III respectively are",
+   "option": {
+    "a": "Female organs and rhizoid",
+    "b": "Male organs and rhizoid",
+    "c": "Sporophyte and sori",
+    "d": "Annulus and stalk sporangium"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_biology_ea3aa95cbb56c33c.png",
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1507",
+   "question": "In ferns, the structure above is equivalent to the",
+   "option": {
+    "a": "Zygote of a moss",
+    "b": "Gametophyte generation of a moss",
+    "c": "Sporophyte generation of a moss",
+    "d": "Sporangium of a moss"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_biology_ea3aa95cbb56c33c.png",
+   "examyear": "2021",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

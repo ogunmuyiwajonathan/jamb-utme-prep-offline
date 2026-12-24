@@ -1,0 +1,584 @@
+{
+ "subject": "biology",
+ "year": 2024,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 36,
+ "data": [
+  {
+   "id": "jambpro_biology_26359",
+   "question": "<p>Why is oxygen necessary for seed germination?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">To provide water for the seedling</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">To regulate soil temperature</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">To provide energy for cellular processes</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">to facilitate nutrient uptake from soil</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Oxygen is crucial for seed germination because it allows the seed to undergo aerobic respiration, </p><p>which provides the energy needed for cellular processes involved in growth. </p><p>During germination, the seed's stored food is broken down to release energy, which is essential for developing the seedling. </p><p>Water, soil temperature, and nutrients are also important for germination, but oxygen specifically aids in energy production through respiration.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26360",
+   "question": "<p>Sudan Savannah is found in which part of Nigeria?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">South-South</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;South- West</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">North-East</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">South-East</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Sudan Savannah zone is primarily located in the northern parts of Nigeria, especially in the north-east and north-west regions.</p><p> This region is characterized by grasslands with scattered trees and experiences a dry season and a shorter rainy season.</p><p> The South-South and South-West regions have rainforest and mangrove vegetation, not savannah.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26361",
+   "question": "<p>Which of the following organisms can be found in the mangrove swamp?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Desert tortoise</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Freshwater fish</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Mudskippers</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Polar bear</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Mudskippers are fish adapted to live in the mangrove swamp environment, where they can breathe through their skin and spend time on land. </p><p>They are well-suited to the muddy, brackish waters of mangrove swamps. </p><p>Other options like desert tortoises, freshwater fish, and polar bears are not suited to the mangrove swamp ecosystem.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26362",
+   "question": "<p>The mineral required for the formation of red blood cells in animal cells is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">calcium</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">sodium&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">iron&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">iodine</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Iron is an essential mineral for the formation of red blood cells as it is a key component of hemoglobin, </p><p>the molecule responsible for carrying oxygen in the blood.</p><p> Deficiency in iron can lead to anemia. </p><p>Calcium is important for bones, sodium for nerve function, and iodine for thyroid function, </p><p>but they are not directly involved in red blood cell formation.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26363",
+   "question": "<p>Antibodies are found in</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">platelet&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">plasma&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">red blood cells</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">white blood cells</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;Antibodies are proteins produced by the immune system to help fight infections, and they are found in the plasma, the liquid component of blood.</p><p> Plasma carries antibodies throughout the body to detect and neutralize pathogens. </p><p>Platelets are involved in blood clotting, red blood cells carry oxygen, and white blood cells are part of the immune response but do not contain antibodies.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26364",
+   "question": "<p>Which type of circulation is present&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">in arthropods and mollusks?&nbsp;</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Double circulation&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Single circulation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Open circulation</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Close circulation&nbsp;</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Arthropods and mollusks have an open circulatory system where blood is not confined entirely within blood vessels.</p><p> Instead, it flows freely within body cavities, directly bathing organs and tissues. </p><p>In contrast, closed circulatory systems (like those in humans) have blood contained within vessels.</p><p> Single and double circulations refer to specific types of closed circulatory systems.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26365",
+   "question": "<p>&nbsp;Which of the following is a mutualistic relationship?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Tapeworm and Intestine</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Plasmodium and man</span></p>",
+    "c": "<p>Algae and fungi</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Lion and goat</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Lichen represents a mutualistic relationship between algae and fungi, </p><p>where both organisms benefit: the algae produce food through photosynthesis, </p><p>and the fungi provide structure and absorb water. </p><p>The other options describe parasitic or predator-prey relationships,</p><p> where one organism benefits at the expense of the other.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26366",
+   "question": "<p>Birds moving away from their&nbsp;<span style=\"letter-spacing: 0.4992px;\">nest&nbsp;</span>due to unfavourable climate conditions is an example of&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">structural adaptation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">behavioural adaptation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">physiological adaptation&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">evolutionary adaptation</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;Behavioral adaptation refers to actions or behaviors that organisms adopt to survive in their environment. </p><p>When birds migrate or move away from their nest due to unfavorable climate conditions,</p><p> they are exhibiting a behavioral adaptation to avoid adverse conditions. </p><p>Structural adaptations relate to physical features, physiological adaptations involve internal body processes, </p><p>and evolutionary adaptation refers to changes over many generations.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26367",
+   "question": "<p>What part of the brain is responsible for smell?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cerebellum&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Cerebral cortex</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Olfactory lobe</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Medulla oblongata</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The olfactory lobe is the part of the brain responsible for processing smells. </p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It receives sensory information from the olfactory receptors in the nose and interprets it as different odors.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> The cerebellum is associated with balance and coordination, the cerebral cortex handles higher brain functions, </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and the medulla oblongata controls involuntary actions like breathing and heartbeat.</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26368",
+   "question": "<p>Sharp claws and beaks are adaptations possessed by&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">heron</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">eagle&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">ostrich&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">penguin</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Eagles have sharp claws (talons) and strong beaks, which are adaptations for hunting and tearing flesh. </p><p>These features help them catch and eat prey. Other birds like herons, ostriches, </p><p>and penguins have different adaptations suited to their feeding habits and environments </p><p>but lack the sharp claws and beaks characteristic of predatory birds like eagles.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26369",
+   "question": "<p>Which of the following promotes ab<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">scission?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Auxin&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Gibberellin</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Cytokinin&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Ethylene</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Ethylene is a plant hormone that promotes abscission, the process of shedding leaves, flowers, or fruits. </p><p>It helps plants shed parts that are no longer needed or are damaged. </p><p>Auxins, gibberellins, and cytokinins are other plant hormones with various functions, </p><p>but ethylene specifically plays a role in abscission.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26370",
+   "question": "<p>Which of the following organizations promote conservation of organisms?&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;WHO</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">UNESCO&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">NAFDAC&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">WWF</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The World Wildlife Fund (WWF) is an international organization dedicated to conservation and the protection of endangered species and habitats. </p><p>WHO (World Health Organization) focuses on health, UNESCO promotes education, science, and culture, </p><p>and NAFDAC (National Agency for Food and Drug Administration and Control) regulates food and drugs in Nigeria.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26371",
+   "question": "<p>Which of the following reduces wear and tear on bones?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Synovial membrane</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Cartilage&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Tendon&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Muscles</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Cartilage is a flexible connective tissue that covers the ends of bones in joints, reducing friction and preventing wear and tear during movement. </p><p>The synovial membrane produces synovial fluid to lubricate joints, tendons connect muscles to bones, </p><p>and muscles facilitate movement, but cartilage specifically acts as a cushion to reduce bone wear.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26372",
+   "question": "<p>A plant cell is plasmolyzed as a result of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">endosmosis&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">endocytosis&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">exosmosis&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">exocytosis</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Plasmolysis occurs when water exits a plant cell through exosmosis (movement of water out of the cell), causing the cell membrane to shrink away from the cell wall. </p><p>This process happens when a cell is placed in a hypertonic solution, causing water to move out. </p><p>Endosmosis is the inward movement of water, </p><p>while endocytosis and exocytosis are processes involving the movement of larger particles into and out of the cell.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26373",
+   "question": "<p>The soldier termite differs from the worker termite by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">large abdomen and weak mandibles&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">large head and strong mandibles</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">small head and weak mandibles</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">small abdomen and strong mandibles</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Soldier termites have a large head and strong mandibles, which are adaptations for defense. </p><p>Their mandibles allow them to protect the colony from predators. </p><p>Worker termites, in contrast, have smaller heads and weaker mandibles as they are responsible for building, foraging, and feeding.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26374",
+   "question": "<p>In a monohybrid cross between a tall plant (Tt) and a short plant (tt), the phenotypic ratio of the progeny will be</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;1:1&nbsp;</span></p>",
+    "b": "<p>1:2:1</p>",
+    "c": "<p>2:2</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3:1</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a monohybrid cross between a heterozygous tall plant (Tt) and a homozygous short plant (tt), the possible genotypes for the progeny are Tt (tall) and tt (short). </p><p>This results in a 1:1 phenotypic ratio: half the plants will be tall, and half will be short.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26375",
+   "question": "<p>A character that is expressed in a female only when it is homozygous but expresses itself in the male always is known as&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">chromosomal trait&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">allele&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sex-linked trait</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">allelomorph</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A <strong>sex-linked trait</strong> is a characteristic associated with genes on the sex chromosomes, typically the X chromosome.</p><p> In females (XX), a recessive sex-linked trait must be present on both X chromosomes to be expressed, </p><p>meaning the female must be homozygous for the trait. In males (XY), </p><p>having the trait on the single X chromosome is enough for expression,</p><p> as there is no corresponding allele on the Y chromosome.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26376",
+   "question": "<p>Termites communicate by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">sound and smell</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Touch and smell</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sound and touch</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">sight and touch</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Termites use touch (tactile communication) and smell (chemical signals called pheromones) to communicate.</p><p> These methods are crucial for coordination within the colony, including food gathering, defense, and reproduction. </p><p>They do not rely on sight as they often live in dark environments.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26377",
+   "question": "<p>The ABO blood grouping antigens are found on the surface of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">erythrocytes</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">leucocytes&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">platelets&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">plasma</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The ABO blood grouping system is based on the presence of specific antigens (A and B) on the surface of <strong>erythrocytes</strong> (red blood cells). </p><p>These antigens determine an individual's blood type. </p><p>Plasma contains antibodies, not antigens, and leucocytes and platelets are not involved in the ABO system.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26378",
+   "question": "<p>The distribution of tilapia fish is primarily affected by&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">temperature</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">water depth</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">humidity&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">pressure</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><strong>Temperature</strong> is a critical factor for the survival and distribution of tilapia fish. </p><p>These fish are ectothermic and thrive in warm water environments. </p><p>Drastic changes in temperature can impact their metabolism, growth, and reproduction.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26379",
+   "question": "<p>Yellow fever is transmitted by which vector?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Female anopheles mosquito&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Flea&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Aedes mosquito</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Sandfly</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p><strong>Aedes mosquitoes</strong>, particularly <strong>Aedes aegypti</strong>, are the primary vectors for transmitting yellow fever.</p><p> They spread the virus when they bite humans.</p><p> Female Anopheles mosquitoes are vectors for malaria, not yellow fever.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26380",
+   "question": "<p>Air spaces are found in which structure of a plant?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Chloroplasts</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Lenticels&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Mitochondria&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Ribosome</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><strong>Lenticels</strong> are structures on the stems and roots of plants that facilitate gas exchange. </p><p>They have air spaces that allow oxygen and carbon dioxide to move in and out of the plant tissues.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26381",
+   "question": "<p>The cell wall of a plant cell is made up of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">cellulose&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">protein&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sucrose&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">peptidoglycan</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The <strong>cell wall</strong> in plant cells is primarily composed of <strong>cellulose</strong>,</p><p> a polysaccharide that provides structural support. </p><p>Peptidoglycan is found in bacterial cell walls,</p><p> while proteins and sucrose are not structural components of the plant cell wall.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26382",
+   "question": "<p>The membrane of a vacuole is called</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">phospholid bilayer</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">cytoplasmic matrix</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">cistern&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">tonoplast</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The <strong>tonoplast</strong> is the membrane that surrounds the vacuole in plant cells. </p><p>It regulates the movement of ions, nutrients, and waste materials in and out of the vacuole. </p><p>The phospholipid bilayer is the basic structure of all cellular membranes, </p><p>but the specific name for the vacuole membrane is tonoplast.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26383",
+   "question": "<p>&nbsp;Which of the following is found in arid land?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cactus</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Water lettuce</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Cotton&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Shea butter</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><strong>Cactus</strong> plants are adapted to survive in arid environments due to their water storage capabilities, reduced leaves (spines), and thick cuticles that minimize water loss. </p><p>Water lettuce, cotton, and shea butter plants are not suited to arid conditions.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26384",
+   "question": "<p>Which of these is a social insect?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Ant</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Butterfly&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Ladybug&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Grasshopper</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><strong>Ants</strong> are social insects that live in colonies with complex social structures involving division of labor, cooperation, and communication. </p><p>Butterflies, ladybugs, and grasshoppers are solitary or non-social insects.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26385",
+   "question": "<p>What is the structure and functional unit of the kidney?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Nephron&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Lobule&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Glomerulus C. Tubule</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Cortex</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;The nephron is the structural and functional unit of the kidney, responsible for filtering blood and forming urine. </p><p>Each nephron consists of components like the glomerulus and tubules, which work together to process waste and balance fluids.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26386",
+   "question": "<p style=\"letter-spacing: 0.4992px;\">Which of the following is responsible mainly for the transmission of nerve impulses?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cell body</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Myelin&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">sheath&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Axon&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Dendrites</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The axon is the part of a neuron responsible for transmitting nerve impulses away from the cell body to other neurons or muscle cells. </p><p>Myelin sheath insulates the axon, increasing the speed of impulse transmission, </p><p>while dendrites receive incoming signals, and the cell body processes information.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26387",
+   "question": "<p>What is the term for the process by which an organism's genetic information is altered by external factors?&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Mutation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Genetic drift</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Gene expression</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Heredity</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A mutation is a change in an organism's genetic material (DNA or RNA) caused by external factors such as radiation, chemicals, or viruses.</p><p> Mutations can lead to variations in traits and may be harmful, beneficial, or neutral. </p><p>Genetic drift, gene expression, and heredity are unrelated to direct alterations caused by external factors.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26388",
+   "question": "<p>Which of the following is responsible for regulating an organism's body temperature?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Hypothalamus</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pituitary gland</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Thyroid gland</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Adrenal gland</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The <strong>hypothalamus</strong>, located in the brain, is the key center for regulating body temperature through processes such as sweating, shivering, and adjusting blood flow.</p><p>It helps maintain homeostasis. </p><p>The thyroid gland regulates metabolism, the pituitary gland controls hormone secretion, and the adrenal gland produces stress-related hormones.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26389",
+   "question": "<p>What is the term for the process by which an organism's cells become specialized to perform specific functions?&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Differentiation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Mitosis&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Meiosis&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Morphogenesis</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><strong>Differentiation</strong> is the process by which cells develop specific structures and functions, such as muscle cells, nerve cells, or blood cells. </p><p>Mitosis and meiosis are types of cell division, and morphogenesis refers to the overall development of an organism’s form and structure.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26390",
+   "question": "<p>Which of the following types of biological molecules is responsible for storing genetic information?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Carbohydrate</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Proteins&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Lipids</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Nucleic acids</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><strong>Nucleic acids</strong> (DNA and RNA) are the molecules responsible for storing and transmitting genetic information. </p><p>DNA contains the instructions for protein synthesis, while RNA helps in the process of protein synthesis.</p><p> Carbohydrates, proteins, and lipids have other roles, such as energy storage, structural support, and insulation.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26391",
+   "question": "<p>Which of the following scientists is credited with the discovery of the theory of evolution through natural selection?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Carles Darwin&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Gregor Mendel</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Albert Einstein</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Louis Pasteur</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><strong>Charles Darwin</strong> is credited with the theory of evolution by natural selection, </p><p>which explains how species adapt and evolve over time based on environmental pressures.</p><p> Gregor Mendel studied heredity, Albert Einstein developed the theory of relativity, and Louis Pasteur worked on microbiology and vaccines.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26392",
+   "question": "<p>What is the term for the movement of molecules from an area of high concentration to an area of low concentration?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Diffusion</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Osmosis&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Active transport</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Passive transport&nbsp;</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><strong>Diffusion</strong> is the passive movement of molecules or particles from an area of higher concentration to an area of lower concentration, without requiring energy. </p><p>Osmosis is the diffusion of water, active transport requires energy, and passive transport includes diffusion but may involve other mechanisms.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26394",
+   "question": "<p>The process by which an organism maintains a fairly stable internal environment despite changes in the external environment is called</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Homeostasis</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Metabolism&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Photo synthesis</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Respiration</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><strong>Homeostasis</strong> refers to the regulation of an organism’s internal conditions (e.g., temperature, pH, and water balance) to maintain stability despite external environmental changes. </p><p>Metabolism, photosynthesis, and respiration are processes within cells, but they do not describe overall regulation.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_26395",
+   "question": "<p>Which of the following types of biological molecules are responsible for catalyzing biochemical reactions?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Carbohydrates</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Proteins&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Lipids&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Nucleic acids&nbsp;</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><strong>Proteins</strong>, specifically enzymes, are responsible for catalyzing biochemical reactions. </p><p>Enzymes speed up reactions by lowering activation energy. </p><p>Carbohydrates, lipids, and nucleic acids have other biological functions but do not act as catalysts.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

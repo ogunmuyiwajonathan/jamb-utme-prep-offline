@@ -1,0 +1,760 @@
+{
+ "subject": "physics",
+ "year": 2013,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 47,
+ "data": [
+  {
+   "id": "jambpro_physics_24090",
+   "question": "<p>When a brick is taken from the earth's surface to the moon, its mass</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">remains constant</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">reduces</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">increases</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">becomes zero</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;Mass is a fundamental property of matter that does not change regardless of the location or environment. </p><p>When a brick is taken from the earth's surface to the moon, its mass remains constant. </p><p>This is because mass is a measure of the amount of matter in an object, and this amount does not change as the brick is moved from one location to another.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24091",
+   "question": "<p>The pair of physical quantities that are scalar only are</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">volume and area</p>",
+    "b": "<p>&nbsp;moment and momentum<br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">length and displacement</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Impulse and time</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Volume and area are scalar quantities because they only have magnitude and no direction associated with them. </p><p>They describe the extent of space occupied by an object (volume) or the size of its surface (area), without specifying any particular direction. </p><p>Therefore, they are scalar quantities.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24092",
+   "question": "<p>A simple pendulum of length 0.4m has a period of 2s.</p><p> What is the period a similar pendulum of length 0.8m at the same place?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">8s</p>",
+    "b": "<p>4s</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2√2s</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">√2s</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>For a pendulum:</p><p>T ∝&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T₁ = 2 s</span></p><p>L₁ = 0.4 m</p><p>L₂ = 0.8 m</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T₂ / T₁ = √(L₂/L₁)</span></p><p>T₂ / 2 = √(0.8/0.4)</p><p>T₂ / 2 = √2</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T₂ = 2√2 s</span></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24093",
+   "question": "<p>Calculate the apparent weight loss of a man weighing 70kg in an elevator moving downwards with an acceleration of 1.5ms<sup>-2</sup>.</p><p>[g = 10ms<sup>-2</sup>]</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">686N</p>",
+    "b": "<p>595N</p>",
+    "c": "<p>581N</p>",
+    "d": "<p>105N</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Apparent weight loss = ma</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Use formula:</span></p><p>F=ma</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m = 70 kg</span></p><p>a = 1.5 m/s²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F = 70 × 1.5</span></p><p>F = 105 N</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24094",
+   "question": "<p>Calculate the work done when a force of 20N stretches a spring by 50mm.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0.5J</p>",
+    "b": "<p>1.5J</p>",
+    "c": "<p>2.0J</p>",
+    "d": "<p>2.5J</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Work done in stretching a spring:</p><p>W = ½Fe</p><p>F = 20 N</p><p>Extension, e = 50 mm = 0.05 m</p><p>W = ½ × 20 × 0.05</p><p>= 10 × 0.05</p><p>= 0.5 J</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24095",
+   "question": "<p>Two liquids X and Y having the same mass are supplied with the same quantity of heat. </p><p>If the temperature rise in X is twice that of Y, the ratio of specific heat capacity of X to that of Y is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2:1</p>",
+    "b": "<p>1:2</p>",
+    "c": "<p>4:1</p>",
+    "d": "<p>1:4</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24096",
+   "question": "<p>Steam from boiling water causes more damage on the skin than does boiling water because</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">water has a high specific heat</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">steam has latent heat of fusion</span><br></p>",
+    "c": "<p>the steam is at a higher temperature than the water<br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">steam brings heat more easily by convection</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Steam causes more damage than boiling water because it carries additional latent heat of vaporization.</p><p> When steam condenses on the skin, it releases this latent heat, causing more severe burns than boiling water.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24097",
+   "question": "<p>What will happen to the boiling point of pure water when it is heated in a place 30m below sea level?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;It will be more than 100<sup>o</sup>C</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;It will be last than 100<sup>o</sup>C</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;It will still be at 100<sup>o</sup>C</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;It will be fluctuating</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>At 30 meters below sea level, the pressure is higher than at sea level.</p><p>Higher pressure raises the boiling point of water, so it will boil at a temperature higher than 100°C.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24098",
+   "question": "<p>The rise or fall of a liquid in a narrow tube is because of the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">viscosity of the liquid</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">surface tension of the liquid</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">friction between the walls of the tube and the liquid</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">osmotic pressure of the liquid</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The rise or fall of a liquid in a narrow tube, known as capillary action, is primarily due to the surface tension of the liquid and the adhesive forces between the liquid and the tube's walls.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24099",
+   "question": "<p>The mechanism of heat transfer from one point to another through the vibration of the molecules of the medium is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">convection</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">conduction</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">radiation</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">diffusion</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;Conduction is the process of heat transfer through the vibration and collision of molecules within a substance.</p><p> This mechanism requires a medium and occurs through direct contact.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24100",
+   "question": "<p>A wave that travels through stretched strings is known as</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;electromagnetic wave</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">micro wave</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">mechanical wave</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">seismic wave</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;A wave that travels through stretched strings is a mechanical wave because it requires a medium (the string) to propagate through vibrations.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24101",
+   "question": "<p>A transverse wave and a longitudinal wave travelling in the same direction in a medium differ essentially in their</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Frequency</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Amplitude</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Direction of vibration of the particles of the medium</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Period of vibration of the particles of the medium</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In a transverse wave, particles of the medium vibrate perpendicular to the direction of wave propagation.</p><p> In a longitudinal wave, particles vibrate parallel to the direction of wave propagation.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24102",
+   "question": "<p>A ray of light passing through the centre of curvature of a concave mirror is reflected by the mirror at?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;0<sup>o</sup></p>",
+    "b": "<p>45<sup>o</sup></p>",
+    "c": "<p>90<sup>o</sup></p>",
+    "d": "<p>180<sup>o</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A ray of light passing through the center of curvature of a concave mirror reflects back along the same path. </p><p>The angle of reflection is 0° because it strikes the mirror perpendicularly and returns along the same path.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24103",
+   "question": "<p>What is the velocity of sound at 100<sup>o</sup>C if the velocity of sound at 0<sup>o</sup>C is 340ms<sup>-1</sup>?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;497m<sup>-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">440m<sup>-1</sup></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;397m<sup>-1</sup></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">240m<sup>-1</sup></span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Speed of sound is proportional to the square root of absolute temperature. v = 340 x sqrt(373/273) = 340 x 1.169 = 397 m/s. (The 0.6 m/s per degree rule is only a rough approximation for small temperature changes.)</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24104",
+   "question": "<p>Total internal reflection will not occur when light travels from</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">water to air</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">water into glass</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">glass to air</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">glass into water</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Total internal reflection occurs when light travels from a medium with a higher refractive index to a medium with a lower refractive index, and the angle of incidence is greater than the critical angle.</p><p>Water into glass (Total internal reflection will not occur because light is traveling from a medium with a lower refractive index to a medium with a higher refractive index).</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24105",
+   "question": "<p>The angle of deviation of light of various colours passing through a triangular prism increases in the order</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">red → green → blue</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">green → violet → blue</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">blue → red → green</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;blue → green → red</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The angle of deviation of light passing through a prism depends on the wavelength of the light, with shorter wavelengths (blue and violet) being deviated more than longer wavelengths (red).</p><p> The order of increasing angle of deviation from least to greatest is red, green, blue.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24106",
+   "question": "<p>Capacitors are used in the induction coil to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">control circuits</p>",
+    "b": "<p>prevent distortion of electric fields<br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">prevent electric sparks</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">dissipate energy</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Capacitors in an induction coil are used to prevent electric sparks.</p><p> They achieve this by storing electrical energy and then releasing it in a controlled manner, thereby smoothing out voltage spikes that could otherwise cause sparks.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24107",
+   "question": "<p>Which of the following obeys ohms laws?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Electrolytes</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Metals</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Diode&nbsp;</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Glass</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Ohm's law states that the current through a conductor between two points is directly proportional to the voltage across the two points, provided the temperature remains constant.</p><p>Metals are good conductors and follow Ohm's law within a certain range of conditions.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24108",
+   "question": "<p>When a charge moves through an electric circuit in the direction of an electric force, it</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">gains both potential and kinetic energy</p>",
+    "b": "<p>gains potential energy and lose kinetic energy</p>",
+    "c": "<p>loses potential energy and gains kinetic energy<br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;loses both potential and kinetic energy</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24109",
+   "question": "<p>To convert a galvanometer to a voltmeter, a</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;high resistance is connected to it in series</p>",
+    "b": "<p>high resistance is connected to it in parallel<br></p>",
+    "c": "<p>low resistance is connected to it in parallel<br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">low resistance is connected to it in series</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>To convert a galvanometer to a voltmeter, a high resistance (known as a multiplier) is connected in series with the galvanometer. </p><p>This allows the device to measure higher potential differences without being damaged by excessive current.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24110",
+   "question": "<p>Induced emfs are best explained using</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Ohm's law</p>",
+    "b": "<p>Faraday's law<br></p>",
+    "c": "<p>Colomb's law<br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Lenz's law</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Faraday's law of electromagnetic induction states that an emf is induced in a conductor when there is a change in the magnetic flux linked with the conductor. </p><p>It quantifies the induced emf as being directly proportional to the rate of change of magnetic flux. </p><p>Lenz's law, which is often considered alongside Faraday's law, gives the direction of the induced emf and current.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24111",
+   "question": "<p>In photo-emission, the number of photo-electrons ejected per second depends on the?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">frequency of the beam</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">work function of the metal</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">threshold frequency of the metal</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">intensity of the beam</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The intensity of the beam relates to the number of photons hitting the metal surface per unit time. </p><p>Higher intensity means more photons are available to eject more photo-electrons, assuming the photon energy is above the work function of the metal.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24112",
+   "question": "<p>If a current of 2.5A flows through an electrolyte for 3 hours and 1.8g of a substance is deposited, </p><p>what is the mass of the substance that will be deposited if a current of 4A flows through it for 4.8 hours?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2.4g</p>",
+    "b": "<p>3.2g</p>",
+    "c": "<p>4.6g</p>",
+    "d": "<p>4.8g</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use formula:</p><p>m₁ / m₂ = I₁t₁ / I₂t₂</p><p>m₁ = 1.8 g</p><p>I₁ = 2.5 A</p><p>t₁ = 3 h</p><p>I₂ = 4 A</p><p>t₂ = 4.8 h</p><p>m₂ = (1.8 × 4 × 4.8) / (2.5 × 3)</p><p>= 34.56 / 7.5</p><p>= 4.6 g</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24113",
+   "question": "<p>The particle nature of light is demonstrated by the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">photoelectric effect</p>",
+    "b": "<p>speed of light<br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">colours of light</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">diffraction of light</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The photoelectric effect demonstrates the particle nature of light because it shows that light can be thought of as being made up of particles called photons. </p><p>When light of a certain frequency hits a metal surface, it can eject electrons from the surface. </p><p>This phenomenon can only be explained if light behaves as particles that carry energy.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24114",
+   "question": "<p>The energy of a photo having a wavelength of 10<sup>-10</sup>m is</p><p>(h= 6.63 x 10<sup>-34</sup>Js, c =3.0 x 10<sup>8</sup>ms<sup>-1</sup>)</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;2.0 x 10 <sup>-15</sup>J</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;1.7 x 10<sup>-13</sup>J</span><br></p>",
+    "c": "<p>2.0 x 10 <sup>-12</sup>J<br></p>",
+    "d": "<p>1.7 x 10<sup>-12</sup>J<br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Use formula:</p><p>E = hc/λ</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">h = 6.63 × 10⁻³⁴ Js</span></p><p>c = 3.0 × 10⁸ ms⁻¹</p><p>λ = 10⁻¹⁰ m</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = (6.63 × 10⁻³⁴ × 3.0 × 10⁸) / 10⁻¹⁰</span></p><p>= 19.89 × 10⁻¹⁶</p><p>≈ 2.0 × 10⁻¹⁵ J</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24116",
+   "question": "<p>The&nbsp; coefficient of friction between two perfectly smooth surface is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">infinity</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">one</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">half</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">zero</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The coefficient of friction is a measure of how much force resists the motion between two surfaces in contact. </p><p>For perfectly smooth surfaces, there would be no irregularities to cause resistance, resulting in a coefficient of friction of zero.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24117",
+   "question": "<p>Food cook quicker in salt wait than pure water because of the effect of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;dissolved substances on the boiling point</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">atmospheric pressure on the boiling point</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">food nutrient on the thermal energy</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">salts on the thermal conductivity of water</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Dissolving substances like salt in water increases the boiling point of the water.</p><p>This means that salt water can reach a higher temperature than pure water before boiling, which allows food to cook faster.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24118",
+   "question": "<p>what effort will a machine of efficiency 90% apply to lift a load of 180N if its effort is twice as long as its load arm</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">80N</p>",
+    "b": "<p>90N</p>",
+    "c": "<p>100N</p>",
+    "d": "<p>120N</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Efficiency = (MA / VR) × 100</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Load = 180 N</span></p><p>Velocity ratio, VR = 2</p><p>Efficiency = 90%</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">MA = Load / Effort</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">90 = [(180 / E) / 2] × 100</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">90 = (18000 / 2E)</span></p><p>90 = 9000 / E</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = 9000 / 90</span></p><p>E = 100 N</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24119",
+   "question": "<p>The resultant of two forces is 50N. If the forces are perpendicular to each other and one of them makes an angle 0f 30<sup>o</sup> with the resultant, </p><p>find its magnitude.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;100.0N</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">57.7N</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">43.3N</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">25.0N</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The two forces and the resultant form a right-angled triangle.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Use cosine ratio:</span></p><p>cos30° = Force / Resultant</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cos30° = F / 50</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F = 50 × cos30°</span></p><p>= 50 × (√3 / 2)</p><p>= 25√3</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F ≈ 43.3 N</span></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24120",
+   "question": "<p>A train with an initial velocity of 20ms<sup>-1</sup> is subjected to a uniform deceleration of 2m<sup>-2</sup>.</p><p> The time required to bring the train to a complete halt is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">5s</p>",
+    "b": "<p>10s</p>",
+    "c": "<p>20s</p>",
+    "d": "<p>40s</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Use formula:</p><p>v = u + at</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v = 0 m/s</span></p><p>u = 20 m/s</p><p>a = -2 m/s²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0 = 20 + (-2 × t)</span></p><p>0 = 20 - 2t</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2t = 20</span></p><p>t = 10 s</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24121",
+   "question": "<p>A piece of cork floats in a liquid. What fraction of its volume will be immersed in the liquid?</p><p>[Density of the cork = 0.25 x 10<sup>3</sup>kgm<sup>-3</sup>, Density of the liquid = 1.25 x 10<sup>3</sup>kgm<sup>-3</sup>]</p>",
+   "option": {
+    "a": "<p>0.8</p>",
+    "b": "<p>0.5</p>",
+    "c": "<p>0.2</p>",
+    "d": "<p>0.1</p>"
+   },
+   "answer": "c",
+   "solution": "<p>For a floating object:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fraction immersed = Density of cork / Density of liquid</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fraction immersed = (0.25 × 10³) / (1.25 × 10³)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The 10³ cancels out:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0.25 / 1.25</span></p><p>= 0.2</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24122",
+   "question": "<p>An object is moving with a velocity of 5m<sup>-1</sup>. </p><p>At what height must a similar body be situated to have a potential energy equal in value with kinetic energy of the moving body?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">25.0m</p>",
+    "b": "<p>20.0m</p>",
+    "c": "<p>1.3m</p>",
+    "d": "<p>1.0m</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Kinetic energy = Potential energy</p><p>Velocity v = 5 m/s</p><p>g = 10 m/s²</p><p>½ × 5² = 10h</p><p>12.5 = 10h</p><p>h = 12.5 ÷ 10</p><p>h = 1.25 m ≈ 1.3 m</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24123",
+   "question": "<p>If a pump is capable of lifting 5000kg of water through a vertical height of 60m in 15 min.</p><p> the power of the pump is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2.2.5 x 10<sup>5</sup>js<sup>-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;2.5 x 10<sup>4</sup>js<sup>-1</sup></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">3.3 x 10<sup>3</sup>js<sup>-1</sup></span></p><p><span style=\"letter-spacing: 0.4992px;\"><sup><br></sup></span><br></p>",
+    "d": "<p>3.3 x 10<sup>2</sup>js<sup>-1</sup><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use formula:</p><p>P = mgh/t</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m = 5000 kg</span></p><p>g = 10 m/s²</p><p>h = 60 m</p><p>t = 15 min = 900 s</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (5000 × 10 × 60) / 900</span></p><p>= 3000000 / 900</p><p>= 3.3 × 10³ Js⁻¹</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24124",
+   "question": "<p>What volume of alcohol will have same mass as 4.2m<sup>-3</sup> of petrol?</p><p>Density of alcohol = 8.4 x 10<sup>2</sup> kgm<sup>-3</sup>, density of petrol =7.2x10<sup>2</sup> kgm<sup>-3</sup></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0.8m<sup>3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1.4m<sup>3</sup></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">3.6m<sup>3</sup></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">49.m</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sup><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use formula:</p><p>Density = Mass / Volume</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass of petrol:</span></p><p>m = ρV</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m = 7.2 × 10² × 4.2</span></p><p>= 3024 kg</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For alcohol:</span></p><p>V = m / ρ</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V = 3024 / (8.4 × 10²)</span></p><p>= 3024 / 840</p><p>= 3.6 m³</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24125",
+   "question": "<p>Calculate the length which corresponds to a temperature of 20<sup>o</sup>C</p><p> if the ice and steam points of an unguarded thermometer are 400 mm apart</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">20mm</p>",
+    "b": "<p>30mm</p>",
+    "c": "<p>60mm</p>",
+    "d": "<p>80mm</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Ice point = 0°C</p><p>Steam point = 100°C</p><p>Distance between them = 400 mm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For 20°C:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Length = (20 / 100) × 400</span></p><p>= 0.2 × 400</p><p>= 80 mm</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24126",
+   "question": "<p>A wire of length 100.0m at 30<sup>o</sup> has linear expansive of 2x10<sup>-5</sup>K<sup>-1</sup> </p><p>Calculate the length of the wire at a temperature of - 10<sup>o</sup>C</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">100.08m</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">100.04m</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;99.96m</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">99.92m</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Use formula:</p><p>L = Lo(1 + αΔT)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Lo = 100 m</span></p><p>α = 2 × 10^-5 K^-1</p><p>ΔT = -10 - 30 = -40°C</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L = 100[1 + (2 × 10^-5 × -40)]</span></p><p>= 100(1 - 0.0008)</p><p>= 100 × 0.9992</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L = 99.92 m</span></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24127",
+   "question": "<p>A gas at a pressure of 10<sup>5</sup>Nm<sup>-2</sup>expands from 0.6m<sup>-3</sup> to 1.2m<sup>3</sup> at constant temperature, the work done is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;7.0 x 10<sup>6</sup>J</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6.0 x 10<sup>6</sup>J</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">6.0 x 10<sup>5</sup>J</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">6.0 x 10<sup>4</sup>J</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Use formula:</p><p>Work done = Pressure × Change in volume</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = P(V₂ - V₁)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = 10⁵ Nm⁻²</span></p><p>V₁ = 0.6 m³</p><p>V₂ = 1.2 m³</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = 10⁵(1.2 - 0.6)</span></p><p>= 10⁵ × 0.6</p><p>= 6.0 × 10⁴ J</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24128",
+   "question": "<p>If a sonometer has a fundamental frequency of 450HZ, </p><p>what is the frequency of the fifth overtone?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2700Hz</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">456Hz</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">444Hz</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">75Hz</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Fifth overtone = 6th harmonic.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Use formula:</span></p><p>fₙ = nf</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f = 450 Hz</span></p><p>n = 6</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f₆ = 6 × 450</span></p><p>f₆ = 2700 Hz</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24129",
+   "question": "<p>A man 1.5m tall is standing 3m in front of a pinhole camera whose distance between the hole and the screen is 0.1m. </p><p>What is the height of the image of the man on the screen?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0.05m</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.15m</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.30m</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1.00m</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Use formula:</p><p>Image height / Object height = Image distance / Object distance</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Image height / 1.5 = 0.1 / 3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Image height = (1.5 × 0.1) / 3</span></p><p>= 0.15 / 3</p><p>= 0.05 m</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24130",
+   "question": "<p>If the linear magnification of the objective and eyepiece convex lenses of a compound microscope are 4 and 7 respectively.</p><p> Calculate the angular magnification of the microscope</p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>3</p>",
+    "c": "<p>11</p>",
+    "d": "<p>28</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Angular magnification of microscope = objective magnification × eyepiece magnification.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">M = 4 × 7</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">M = 28</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Angular magnification = 28</span></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24131",
+   "question": "<p>Calculate the force acting on an electron of charge 1.5 x 10<sup>-19</sup>C placed in an electric field of intensity 10<sup>5</sup>Vm<sup>-1</sup></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">1.5x10<sup>-11</sup>N</p>",
+    "b": "<p>1.5x10<sup>-12</sup>N<br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.5x10<sup>-13</sup>N</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1.5x10<sup>-14</sup></span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Use formula:</p><p>F = qE</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">q = 1.5×10⁻¹⁹ C</span></p><p>E = 10⁵ Vm⁻¹</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F = 1.5×10⁻¹⁹ × 10⁵</span></p><p>F = 1.5×10⁻¹⁴ N</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24132",
+   "question": "<p>A cell of emf 1.5V is connected in series with a 1Ω resistor and a current of 0.3A flows through the resistor. </p><p>Find the internal resistance of the cell</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">4.0Ω</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;3.0Ω</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.5Ω</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1.0Ω</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Use formula:</p><p>E = I(R + r)</p><p>E = 1.5 V</p><p>I = 0.3 A</p><p>R = 1 Ω</p><p>1.5 = 0.3(1 + r)</p><p>Divide by 0.3:</p><p>5 = 1 + r</p><p>r = 5 − 1</p><p>r = 4.0 Ω</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24133",
+   "question": "<p>A house has ten 40W and five 100W bulbs. </p><p>How much will it cost the owner of the house to keep them lit for 10 hours if the cost of a unit is 5N?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">N90</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">N50</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">N45</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">N5</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Power of 10 bulbs = 10 × 40 = 400 W</p><p>Power of 5 bulbs = 5 × 100 = 500 W</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total power = 400 + 500 = 900 W = 0.9 kW</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Energy used in 10 h = 0.9 × 10 = 9 kWh</span></p><p>Cost = 9 × 5 = ₦4</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24134",
+   "question": "<p>An electric device is rated 2000W, 250V. Calculate the maximum current it can take</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">9A</p>",
+    "b": "<p>8A</p>",
+    "c": "<p>7A</p>",
+    "d": "<p>6A</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Use formula:</p><p>P=VI</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = 2000 W</span></p><p>V = 250 V</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I = P / V</span></p><p>I = 2000 ÷ 250</p><p>I = 8 A</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24135",
+   "question": "<p>Calculate the energy of the third level of an atom if the ground state energy is - 24.8eV</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">-9.20eV</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">-8.20eV</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">-2.75eV</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">-1.75eV</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Energy of level n</p><p>Ground state energy E₁ = -24.8 eV</p><p>Third level means n = 3</p><p>E₃ = -24.8 / 3²</p><p>= -24.8 / 9</p><p>E₃ ≈ -2.75 eV</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24136",
+   "question": "<p>At what depth below the sea level would one experience a change of pressure equal to one atmosphere?</p><p>Density of sea water = 1013kg<sup>-3</sup>, one atmosphere=0.01x10<sup>5</sup>Nm<sup>-2</sup> g=10m/s</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0.1m</p>",
+    "b": "<p>1.0m</p>",
+    "c": "<p>10.0m</p>",
+    "d": "<p>100.0m</p>"
+   },
+   "answer": "c",
+   "solution": "<p>P = 1.01×10⁵ Nm⁻²</p><p>ρ = 1013 kgm⁻³</p><p>g = 10 m/s²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">h = P / ρg</span></p><p>h = (1.01×10⁵) ÷ (1013 × 10)</p><p>h ≈ 10.0 m</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28470",
+   "question": "<p>The property that is propagated in a travelling wave is&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Amplitude</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Energy</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Wavelength</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Frequency</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a wave travels, it carries energy from one place to another. </p><p>Think of ocean waves: as they move towards the shore, they have enough energy to move sand and pebbles.&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The amplitude, wavelength, and frequency are characteristics of the wave, but what it's actually propagating (or transferring) is energy.</span></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

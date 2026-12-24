@@ -1,0 +1,696 @@
+{
+ "subject": "government",
+ "year": 2003,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 43,
+ "data": [
+  {
+   "id": "jambpro_government_41406",
+   "question": "<p>In a parliamentary system, the functions of the head of state and the head of government are vested in</p>",
+   "option": {
+    "a": "<p>The inner cabinet</p>",
+    "b": "<p>An individual</p>",
+    "c": "<p>Two different individuals</p>",
+    "d": "<p>The ministerial council</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In a parliamentary system, the head of state is separate from the head of government.</p><p>So the roles are done by two different people.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41408",
+   "question": "<p>A collegial executive is a government in which power is vested in a</p>",
+   "option": {
+    "a": "<p>Monarch</p>",
+    "b": "<p>President</p>",
+    "c": "<p>Committee</p>",
+    "d": "<p>Parliament</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A collegial executive is one where executive power is held jointly by a group (a council or committee) rather than by one person. Switzerland's Federal Council of seven members is the classic example.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41410",
+   "question": "<p>The unrestrained power of the state over its citizens is underlined by</p>",
+   "option": {
+    "a": "<p>Sovereignty</p>",
+    "b": "<p>Nationalism</p>",
+    "c": "<p>Self-determination</p>",
+    "d": "<p>Patriotism</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Sovereignty means the state has supreme authority.</p><p>It shows the state can make and enforce laws within its territory.</p><p>So it explains the state’s highest power over its citizens.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41411",
+   "question": "<p>Removal by impeachment applies to the position of a</p>",
+   "option": {
+    "a": "<p>President</p>",
+    "b": "<p>Chief judge</p>",
+    "c": "<p>Prime minister</p>",
+    "d": "<p>Cabinet minister</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Impeachment is a special legal process used to remove a top executive from office.</p><p>It is common in a presidential system of government.</p><p>So it applies to the position of a president.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41412",
+   "question": "<p>Public opinion becomes politically relevant when it</p>",
+   "option": {
+    "a": "<p>Criticises people in power</p>",
+    "b": "<p>Influences the decision of government</p>",
+    "c": "<p>Aggregates views and interests</p>",
+    "d": "<p>Is in support of government</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Public opinion is what many people think about an issue.</p><p>It matters in politics when it affects what leaders do.</p><p>So it becomes relevant when it influences government decision</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41415",
+   "question": "<p>Constitutional disputes in states with written constitutions are resolved by</p>",
+   "option": {
+    "a": "<p>Ombudsman</p>",
+    "b": "<p>Judiciary</p>",
+    "c": "<p>Electorate</p>",
+    "d": "<p>Legislature</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Constitutional disputes are legal issues about what the constitution means.</p><p>Courts have the power to interpret the constitution.</p><p>So the judiciary resolves these disputes.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41416",
+   "question": "<p>Associations whose main interest is to influence public policies without having to capture power are</p>",
+   "option": {
+    "a": "<p>Communal groups</p>",
+    "b": "<p>Trade unions</p>",
+    "c": "<p>Political parties</p>",
+    "d": "<p>Pressure group</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Pressure groups try to affect government decisions.</p><p>They do this by lobbying, campaigns, and public awareness.</p><p>They do not need to win elections to do it.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41417",
+   "question": "<p>Election as a political process is significant because it</p>",
+   "option": {
+    "a": "<p>Is associated with campaigns for public office</p>",
+    "b": "<p>Facilitates the recall process</p>",
+    "c": "<p>Facilitates constitutional change of government</p>",
+    "d": "<p>Enables citizens to vote</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Elections allow leaders to be changed peacefully.</p><p>The change follows the rules in the constitution.</p><p>So elections help a constitutional change of government.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41419",
+   "question": "<p>Capitalism is a system of economic organization based on</p>",
+   "option": {
+    "a": "<p>A mixed economy that takes all interests into consideration</p>",
+    "b": "<p>Individual ownership of the means of production</p>",
+    "c": "<p>Very fair distribution of the means of production</p>",
+    "d": "<p>Trading among people who own and control their items of trade</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Capitalism allows private people to own businesses and property.</p><p>They can produce goods and services to make profit.</p><p>So it is based on individual ownership of the means of production.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41420",
+   "question": "<p>The best form of government for a heterogeneous society is a</p>",
+   "option": {
+    "a": "<p>Quasi-federal system</p>",
+    "b": "<p>Federal system</p>",
+    "c": "<p>Confederal system</p>",
+    "d": "<p>Unitary system</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A heterogeneous society has many different groups.</p><p>A federal system shares power between the central government and the regions.</p><p>This helps different groups feel included and represented.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41422",
+   "question": "<p>The independence of the Judiciary can be undermined through the</p>",
+   "option": {
+    "a": "<p>Politicization of the appointment of judges</p>",
+    "b": "<p>Appointment of the minister of justice as the Attorney-General</p>",
+    "c": "<p>Confirmation of the appointment of judges by the legislature</p>",
+    "d": "<p>Payment of the salaries of judicial officers by the government</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Judicial independence means judges should not be controlled by politicians.</p><p>If politicians choose judges mainly for party reasons, judges may feel pressured.</p><p>That pressure can affect fair judgment, so independence is undermined.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41425",
+   "question": "<p>The operation of the rule of law is undermined by the</p>",
+   "option": {
+    "a": "<p>Unfriendly attitude of pressure groups</p>",
+    "b": "<p>Existence of administrative tribunals and special immunities</p>",
+    "c": "<p>Conspiracy by the two-houses of the legislature to impeach the president</p>",
+    "d": "<p>Inability of the press to discharge its responsibilities</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Rule of law means everyone should be treated equally by the law.</p><p>Special immunities can place some people above the law.</p><p>Special tribunals can also create unfair treatment, so rule of law is undermined.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41428",
+   "question": "<p>What distinguishes a political party from other social institutions is the desire to</p>",
+   "option": {
+    "a": "<p>Influence the international community on local issues</p>",
+    "b": "<p>Promote the interest of party members</p>",
+    "c": "<p>Win elections and form a government</p>",
+    "d": "<p>Influence government policies in certain directions</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A political party wants to control government power.</p><p>It does this by contesting elections.</p><p>If it wins, it forms the government.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41431",
+   "question": "<p>The civil service embraces all workers in</p>",
+   "option": {
+    "a": "<p>All private corporations</p>",
+    "b": "<p>Publica and private companies</p>",
+    "c": "<p>Government ministries</p>",
+    "d": "<p>Public corporations</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The civil service is made up of government workers.</p><p>They work in ministries and government departments.</p><p>So it embraces all workers in government ministries.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41434",
+   "question": "<p>Socialism is a mode of production based on</p>",
+   "option": {
+    "a": "<p>State state ownership of the means of production</p>",
+    "b": "<p>Collective ownership of the means of production</p>",
+    "c": "<p>National ownership of the means of productions</p>",
+    "d": "<p>Mixed ownership of means of production</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Socialism focuses on shared control of major resources.</p><p>This ownership can be through the community or the state representing the people.</p><p>So it is based on collective ownership of the means of production.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41440",
+   "question": "<p>In the Pre-colonial Igbo society, the maintenance of peace and order was the function of the</p>",
+   "option": {
+    "a": "<p>Assembly of Ezes</p>",
+    "b": "<p>Clan elders</p>",
+    "c": "<p>Age-grades</p>",
+    "d": "<p>Assembly of title holders</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In pre-colonial Igbo society, age-grades helped to keep peace in the community.</p><p>They enforced rules and handled community security tasks.</p><p>So peace and order was mainly the function of the age-grades.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41446",
+   "question": "<p>One of the legacies of pre-colonial Nigeria destroyed by the British was the</p>",
+   "option": {
+    "a": "<p>Peace and harmony in the land</p>",
+    "b": "<p>indigenous cultures of the people&nbsp;</p>",
+    "c": "<p>Education of the local people</p>",
+    "d": "<p>Nation's farmlands</p>"
+   },
+   "answer": "b",
+   "solution": "<p>British colonial rule changed many local customs and traditional institutions.</p><p>Some indigenous practices were reduced or replaced with British systems.</p><p>So one major legacy that was destroyed was indigenous cultures of the people.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41454",
+   "question": "<p>The most important challenge facing the Fourth Republic is</p>",
+   "option": {
+    "a": "<p>The need to develop Nigeria culturally</p>",
+    "b": "<p>The successful conduct of the 2003 election</p>",
+    "c": "<p>How to develop Nigeria's social institutions</p>",
+    "d": "<p>How to deal with the military</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The Fourth Republic needed credible elections to stay stable.</p><p>If elections are not well conducted, people can lose trust in democracy.</p><p>So conducting the 2003 election successfully was seen as the key challenge.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41456",
+   "question": "<p>The expenditure of public funds by the executive in Nigeria is controlled by the</p>",
+   "option": {
+    "a": "<p>Judiciary</p>",
+    "b": "<p>Ministry of finance</p>",
+    "c": "<p>Legislature</p>",
+    "d": "<p>President</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The legislature controls public spending through approval of the budget.</p><p>It also checks how the executive uses public money.</p><p>This is done through oversight and public accounts checks.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41461",
+   "question": "<p>One of the reasons advanced for the overthrow of the Gowon Regime was its failure to</p>",
+   "option": {
+    "a": "<p>Honour the promise to hand over power</p>",
+    "b": "<p>Promote some officers by the armed forces</p>",
+    "c": "<p>Try politicians in detention</p>",
+    "d": "<p>Create new states</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Gowon government promised to return Nigeria to civilian rule.</p><p>Many people felt he was delaying that promise.</p><p>This failure was one major reason given for the overthrow.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41469",
+   "question": "<p>Nigeria's relations with Britain was at a very low ebb under the</p>",
+   "option": {
+    "a": "<p>Shagari Regime</p>",
+    "b": "<p>Buhari Regime</p>",
+    "c": "<p>Gowon Regime</p>",
+    "d": "<p>Babangida Regime</p>"
+   },
+   "answer": "b",
+   "solution": "<p>During this time, Nigeria and Britain had a serious diplomatic problem.</p><p>It was linked to the 1984 Dikko affair involving Umaru Dikko in London.</p><p>That incident made the relationship very tense, so it was at a very low ebb.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41470",
+   "question": "<p>The activities of Nigeria in the international community are primarily influenced by</p>",
+   "option": {
+    "a": "<p>Propaganda</p>",
+    "b": "<p>National interest</p>",
+    "c": "<p>Military power</p>",
+    "d": "<p>Diplomacy</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A country acts in ways that protect its goals and needs.</p><p>This includes security, economy, and citizens’ welfare.</p><p>Nigeria’s actions internationally are mainly guided by national interest.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41475",
+   "question": "<p>Nigeria's influence in OPEC is determined by the</p>",
+   "option": {
+    "a": "<p>Volume of her oil revenue</p>",
+    "b": "<p>Sizes of her refineries</p>",
+    "c": "<p>Accessibility of her oil fields</p>",
+    "d": "<p>Low sulphur content of her crude</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In OPEC, countries with more oil money usually have more weight.</p><p>Oil revenue shows how much oil a country sells and earns from it.</p><p>Nigeria’s influence is determined by the volume of her oil revenue.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41479",
+   "question": "<p>The majority of the OPEC members are from</p>",
+   "option": {
+    "a": "<p>Latin America</p>",
+    "b": "<p>The Middle East Countries&nbsp;</p>",
+    "c": "<p>Asia</p>",
+    "d": "<p>Africa</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Most OPEC members are in the Middle East.</p><p>Countries like Saudi Arabia, Iraq, Iran, Kuwait, and the UAE are there.</p><p>That region has many large oil producers.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41482",
+   "question": "<p>Nigeria's Non-Alignment Policy is constrained by her</p>",
+   "option": {
+    "a": "<p>Strong ties with Western powers</p>",
+    "b": "<p>Membership of the ECOWAS</p>",
+    "c": "<p>Afrocentric posture</p>",
+    "d": "<p>Membership of the UNO</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Non-alignment means not taking sides in big power blocs.</p><p>But Nigeria has had strong links with Western countries for trade and support.</p><p>That makes strict non-alignment harder to keep.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41483",
+   "question": "<p>Nigeria's high standing in the UN General Assembly is underscored by her</p>",
+   "option": {
+    "a": "<p>Military strenght</p>",
+    "b": "<p>Successes in UN elective offices</p>",
+    "c": "<p>Contribution to global peace</p>",
+    "d": "<p>Financial contributions</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Nigeria has been elected into important positions in the United Nations.</p><p>These positions show Nigeria’s active role in global affairs.</p><p>They reflect the confidence of other countries.</p><p>Other nations trust Nigeria’s leadership and contributions.</p><p>This also shows respect for Nigeria on the international stage.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41485",
+   "question": "<p>The ECOWAS Treaty was reviewed in 1991 to</p>",
+   "option": {
+    "a": "<p>Accomodate the interest of France</p>",
+    "b": "<p>Make it responsive to new challenges</p>",
+    "c": "<p>Accomodate extra sub-regional interests</p>",
+    "d": "<p>Mobilize ECOMOG</p>"
+   },
+   "answer": "c",
+   "solution": "<p>This means ECOWAS wanted to include more interests within the West African sub-region.</p><p>It was done to make the treaty fit better with what member states needed at that time.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48174",
+   "question": "<p>The headquarters of the International Court of Justice is in</p>",
+   "option": {
+    "a": "<p>Washington, D.C</p>",
+    "b": "<p>Paris</p>",
+    "c": "<p>London</p>",
+    "d": "<p>The Hague</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The International Court of Justice is the main court of the United Nations.</p><p>It handles legal disputes between countries.</p><p>It is located in The Hague.</p><p>The court helps maintain international law.</p><p>It promotes peaceful resolution of conflicts.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48176",
+   "question": "<p>The independent African countries that signed the OAU Charter on May 25th 1963 were</p>",
+   "option": {
+    "a": "<p>Togo and Sierra Leone</p>",
+    "b": "<p>Morocco and Angola</p>",
+    "c": "<p>Togo and Morocco</p>",
+    "d": "<p>Chad and Gambia</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Both countries were independent by May 25, 1963.</p><p>They were among the states that signed the Organisation of African Unity Charter in Addis Ababa.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48177",
+   "question": "<p>The tenure of the President of the UN Security Council is</p>",
+   "option": {
+    "a": "<p>Two years</p>",
+    "b": "<p>One month</p>",
+    "c": "<p>Six months</p>",
+    "d": "<p>One year</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The presidency of the United Nations Security Council rotates.</p><p>Each member takes it for one month at a time.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48179",
+   "question": "<p>The Arthur Richards Constitution was designed to last for</p>",
+   "option": {
+    "a": "<p>Nine years</p>",
+    "b": "<p>Five years</p>",
+    "c": "<p>Twelve years</p>",
+    "d": "<p>Six years</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Arthur Richards Constitution was planned to last for nine years.</p><p>It was introduced in the 1940s.</p><p>It was created for Nigeria during colonial rule.</p><p>The constitution aimed to improve administration.</p><p>It also tried to involve Nigerians in governance.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48180",
+   "question": "<p>Financial allocations to local governments by the federal or the state government to supplement the cost of a project is called</p>",
+   "option": {
+    "a": "<p>Revenue allocation</p>",
+    "b": "<p>Reimbursement</p>",
+    "c": "<p>Statutory allocation</p>",
+    "d": "<p>Matching grant</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A matching grant is money given to support a project.</p><p>It is meant to help the local government pay part of the cost.</p><p>The higher government gives the money to “match” what the local government will also contribute.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48181",
+   "question": "<p>The smooth operation of the civil service in Nigeria is mostly hampered by</p>",
+   "option": {
+    "a": "<p>Inadequate training of personnel</p>",
+    "b": "<p>Corruption and inefficiency</p>",
+    "c": "<p>Debt burden and redundancy</p>",
+    "d": "<p>Poor infrastructure</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Corruption makes public money and resources get wasted.</p><p>Inefficiency makes work slow and lowers the quality of services.</p><p>So the civil service does not run smoothly when these two are common.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48182",
+   "question": "<p>A problem of Nigeria federalism that was resolved by the supreme court between the federal government and littoral states centered on resource</p>",
+   "option": {
+    "a": "<p>Maximization</p>",
+    "b": "<p>Generation</p>",
+    "c": "<p>Derivation</p>",
+    "d": "<p>Control</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The case was about control of offshore oil resources.</p><p>The littoral states wanted greater rights over resources near their coasts.</p><p>They argued for more control over the oil.</p><p>The central issue was resource ownership and management.</p><p>This led to a dispute over resource control.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48183",
+   "question": "<p>The non-British colony which is a member of the Common wealth is</p>",
+   "option": {
+    "a": "<p>Rwanda</p>",
+    "b": "<p>Guinea-Bissau</p>",
+    "c": "<p>Mozambique</p>",
+    "d": "<p>Eritrea</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Mozambique was not a British colony.</p><p>It gained independence from Portugal.</p><p>It later joined the Commonwealth in 1995.</p><p>This shows that membership is not limited to former British colonies.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48184",
+   "question": "<p>In the First Republic, politics in the Northern region was dominated by the</p>",
+   "option": {
+    "a": "<p>NEPU</p>",
+    "b": "<p>UMBC</p>",
+    "c": "<p>NCNC</p>",
+    "d": "<p>NPC</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In the First Republic, the Northern Region was mainly controlled by the Northern People’s Congress.</p><p>It was the strongest political party in the North at that time.</p><p>It won most seats and formed the regional government.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48185",
+   "question": "<p>The dispute between Nigeria and Cameroon is over</p>",
+   "option": {
+    "a": "<p>Trade</p>",
+    "b": "<p>Exploration rights</p>",
+    "c": "<p>Territory</p>",
+    "d": "<p>Fishing rights</p>"
+   },
+   "answer": "c",
+   "solution": "<p>It was mainly about who owns the Bakassi Peninsula.</p><p>Both Nigeria and Cameroon claimed it as their land.</p><p>The dispute was over territory.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48186",
+   "question": "<p>The 1976 Reforms have been most beneficial to the</p>",
+   "option": {
+    "a": "<p>Nigerian police</p>",
+    "b": "<p>Federal government</p>",
+    "c": "<p>Local government</p>",
+    "d": "<p>Civil service</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The 1976 reforms strengthened local governments in Nigeria.</p><p>They gave local governments clearer powers and structure.</p><p>The reforms benefited local government the most.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48187",
+   "question": "<p>The 1979 Constitution established the</p>",
+   "option": {
+    "a": "<p>National Human Rights Commission</p>",
+    "b": "<p>National Population Commission</p>",
+    "c": "<p>Federal Road Safety Commission</p>",
+    "d": "<p>Federal Civil Defense Corps</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The 1979 Constitution of Nigeria provided for the National Population Commission.</p><p>The commission is responsible for population-related matters.</p><p>It collects and manages population data.</p><p>It also plans and conducts censuses.</p><p>This helps the government make informed decisions.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48188",
+   "question": "<p>The Bureau for Public Enterprises is charged with the responsibility for</p>",
+   "option": {
+    "a": "<p>Privatization and commercialization</p>",
+    "b": "<p>Generating revenue</p>",
+    "c": "<p>Eradicating poverty</p>",
+    "d": "<p>Providing Employment opportunities</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Bureau for Public Enterprises helps the government sell or reform public companies.</p><p>This process is called privatization and commercialization.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48189",
+   "question": "<p>The military Head of State during the Third Republic was</p>",
+   "option": {
+    "a": "<p>General Olusegun Obasanjo</p>",
+    "b": "<p>General Ibrahim Babangida</p>",
+    "c": "<p>General Murtala Muhammed</p>",
+    "d": "<p>General Sani Abacha</p>"
+   },
+   "answer": "b",
+   "solution": "<p>He was the military leader during the Third Republic transition period.</p><p>This period was mainly between 1992 and 1993.</p><p>The leader was Ibrahim Babangida.</p><p>He oversaw the transition to civilian rule.</p><p>The process later faced challenges and was not completed.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48190",
+   "question": "<p>The Eastern and Western regions of Nigeria achieved the status of self-government is</p>",
+   "option": {
+    "a": "<p>1959</p>",
+    "b": "<p>1957</p>",
+    "c": "<p>1950</p>",
+    "d": "<p>1955</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The Eastern and Western Regions got internal self-government in 1957.</p><p>This happened before the Northern Region got its own in 1959.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48191",
+   "question": "<p>The main constraint on Nigeria-Francophone West African cooperation is</p>",
+   "option": {
+    "a": "<p>Cultural differences</p>",
+    "b": "<p>Ideological differences</p>",
+    "c": "<p>Economic differences</p>",
+    "d": "<p>Poor road network</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Nigeria is mainly English-speaking.</p><p>Many Francophone West African countries are mainly French-speaking.</p><p>This language difference makes cooperation harder.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "government",
+   "section": ""
+  }
+ ]
+}

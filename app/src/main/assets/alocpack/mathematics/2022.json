@@ -1,488 +1,920 @@
 {
-  "subject": "mathematics",
-  "year": 2022,
-  "fetchedAt": "2026-12-02T10:41:51.902703+00:00",
-  "count": 30,
-  "data": [
-    {
-      "id": "a0323ee3-05b2-49bd-b23f-4d4813f3d87c",
-      "question": "Solve for k in the equation 1/8<sup>k+2</sup>\n = 1",
-      "option": {
-        "a": "2",
-        "b": "-4",
-        "c": "-2",
-        "d": "4"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "cd9767ae-a9a6-4599-9dab-2776ee56ce7e",
-      "question": "Evaluate (101<sub>two</sub>)<sup>3</sup>",
-      "option": {
-        "a": "111101<sub>two</sub>",
-        "b": "11111101<sub>two</sub>",
-        "c": "1111101<sub>two</sub>",
-        "d": "11001<sub>two</sub>"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "21c2e828-62e5-4ca6-8256-f4bd5edcb60d",
-      "question": "The shaded portion in the venn diagram above represents?",
-      "option": {
-        "a": "F - (E n F) - (G n F)",
-        "b": "E' n F n G'",
-        "c": "E u F u G",
-        "d": "F"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": "images/mathematics_mathematics_21c2e828-62e5-4ca6-8256-f4bd5edcb60d.jpg",
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "d83afb96-518f-4977-89b7-53e19f3941c2",
-      "question": "If a fair coin is tossed twice, what is the probability of obtaining at least one head?",
-      "option": {
-        "a": "0.25",
-        "b": "0.75",
-        "c": "0.5",
-        "d": "0.33"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "588c0131-953c-431a-8f60-e21a2035acdb",
-      "question": "If the mean of 2, 5, (x+1), (x+2), 7 and 9 is 6. Find the median",
-      "option": {
-        "a": "5.5",
-        "b": "5",
-        "c": "6.5",
-        "d": "6"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "bc76a4b2-9c6a-4fae-bdb7-09046e0dcd9e",
-      "question": "If sin θ = -  3/5\n and θ lies in the third quadrant, find cos θ",
-      "option": {
-        "a": "4/5",
-        "b": "-1 1/4",
-        "c": "5/4",
-        "d": "- 4/5"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "8ead5a61-815a-4878-a5e7-5566cb0cf544",
-      "question": "Simplify 1/(3−√2)\n in the form of p + q√2",
-      "option": {
-        "a": "7/(3 - 1/7√2)",
-        "b": "7/(3 + 1/7√2)",
-        "c": "3/(7 - 1/7√2)",
-        "d": "3/(7 + √2/7)"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "6003a8a5-1441-475b-b62b-073151960199",
-      "question": "Find the length of a chord 3cm from the centre of a circle of radius 5cm",
-      "option": {
-        "a": "8cm",
-        "b": "5.6cm",
-        "c": "7cm",
-        "d": "6.5cm"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "96e075df-a830-412a-b9f9-1280ad9892b5",
-      "question": "Mr Adu spends his annual salary on food(f), rent(r), car maintenance, gift+B10s(g), savings(s) and some B28miscellaneous (m) as indicate in the table below:                 If the above information is represented on a pie chart. What angle represents his spending on food?",
-      "option": {
-        "a": "108.5",
-        "b": "100.8",
-        "c": "98.8",
-        "d": "120.5"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": "images/mathematics_mathematics_96e075df-a830-412a-b9f9-1280ad9892b5.jpg",
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "e1620e04-81b2-4b8f-b252-2eafb7fc6514",
-      "question": "A rectangular pyramid has an area 24cm<sup>2</sup>\n and height 7.5cm. Find its volume?",
-      "option": {
-        "a": "65.0cm<sup>3</sup>",
-        "b": "70.5cm<sup>3</sup>",
-        "c": "56.5cm<sup>3</sup>",
-        "d": "60.0cm<sup>3</sup>"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "3b428f1c-b58e-4803-8836-b464e88b26e0",
-      "question": "The 10th term of an AP is 32. If the first term is 3/2, what is the 4th term?",
-      "option": {
-        "a": "35/3",
-        "b": "64",
-        "c": "16",
-        "d": "35/2"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "063c392c-17ab-4261-a27d-43bee358bad0",
-      "question": "In the diagram above angle LNM and angle YNZ are represented by g and h respectively. Find ∠MNY",
-      "option": {
-        "a": "180° - g° - h°",
-        "b": "360° - (g-h)°",
-        "c": "180° - (g-h)°",
-        "d": "360° - g° - h°"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_063c392c-17ab-4261-a27d-43bee358bad0.jpg",
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "aa84dfab-e663-4a4e-b3e6-7919d7311ee1",
-      "question": "In how many ways can the letter of ZOOLOGY be arranged?",
-      "option": {
-        "a": "720",
-        "b": "360",
-        "c": "840",
-        "d": "120"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "1fe4c0ed-e813-456b-accb-904037bf12fd",
-      "question": "Integrate (2x+1)<sup>3</sup>",
-      "option": {
-        "a": "2x+1<sup>3</sup>/8\n  + C",
-        "b": "2x+1<sup>4</sup>/8\n + C",
-        "c": "2x+1<sup>4</sup>/4\n + C",
-        "d": "2x+1<sup>2</sup>/6\n + C"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "bda89e00-9f13-4022-a2f4-70e7f2995cb1",
-      "question": "Given that r = √(3v/πh), make v the subject of the formula",
-      "option": {
-        "a": "v = 3 πr<sup>2</sup>\n h",
-        "b": "v = πrh/3",
-        "c": "v =  πr<sup>2</sup>h/3",
-        "d": "v = 3πrh"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "35046f47-a46b-4d1a-8945-8c79e3c79378",
-      "question": "Find the determinant of the matrix A = (2133)",
-      "option": {
-        "a": "4",
-        "b": "2",
-        "c": "5",
-        "d": "3"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/mathematics_mathematics_35046f47-a46b-4d1a-8945-8c79e3c79378.jpg",
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a4320a81-2e66-40d0-bd4c-ff74e92a02c5",
-      "question": "Evaluate Log<sub>2</sub> 8√2",
-      "option": {
-        "a": "3.0",
-        "b": "4.5",
-        "c": "3.5",
-        "d": "2.5"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a70f9ebb-9997-466c-be22-690fbc286208",
-      "question": "The locus of points equidistant from a fixed point.",
-      "option": {
-        "a": "circle",
-        "b": "perpendicular lines",
-        "c": "straight line",
-        "d": "bisector"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "48da8d17-336a-4882-9fc1-ce4584725142",
-      "question": "What will be the result obtained when the numerator of 96/50\n is decreased by 37.5% and its denominator decreased by 20%.",
-      "option": {
-        "a": "1.5",
-        "b": "5/2",
-        "c": "96/48",
-        "d": "0.5"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "dcda1202-9c2e-4df7-befc-2fb99f84ce3f",
-      "question": "A poultry farmer realized 200 eggs from his birds and sold 5(1/2) crates of eggs. What percentages of eggs are left?",
-      "option": {
-        "a": "82.5%",
-        "b": "15%",
-        "c": "17.5%",
-        "d": "85%"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "40a883fa-9e54-44bf-be33-91245b3c46b7",
-      "question": "If sec<sup>2</sup>θ + tan<sup>2</sup>θ = 3, then the angle θ is equal to?",
-      "option": {
-        "a": "90°",
-        "b": "30°",
-        "c": "45°",
-        "d": "60°"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "5eb53be0-a4c5-41aa-b590-03af2677330f",
-      "question": "find the limit of y = x<sup>3</sup>+6x−7/x−1\n as x tends to 1",
-      "option": {
-        "a": "9",
-        "b": "8",
-        "c": "0",
-        "d": "7"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msup>\n        <mi>x</mi>\n        <mn>3</mn>\n      </msup>\n      <mo>+</mo>\n      <mn>6</mn>\n      <mi>x</mi>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>7</mn>\n    </mrow>\n    <mrow>\n      <mi>x</mi>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n  </mfrac>\n</math>"
-    },
-    {
-      "id": "0469282e-42e7-4fe3-84a5-5eef9112d2d9",
-      "question": "Find the equation of a straight line parallel to the line 2x - y = 5 and having intercept of 5",
-      "option": {
-        "a": "2x + y = 5",
-        "b": "2x + y = -5",
-        "c": "2x - y = -5",
-        "d": "2x - y = 5"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "4504d9b2-b55a-46af-a177-8b6ed8114084",
-      "question": "Calculate the median of 14, 17, 10, 13, 18 and 10",
-      "option": {
-        "a": "12.5",
-        "b": "13.5",
-        "c": "13.2",
-        "d": "14.5"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "9f2176df-1cba-4b89-9fec-d293e33b983b",
-      "question": "The equivalent of (10110.011)<sub>2</sub>\n in base 10 is?",
-      "option": {
-        "a": "26.325",
-        "b": "24.372",
-        "c": "42.443",
-        "d": "22.375"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "1270f068-a408-48dd-a46c-c8fb523e7eae",
-      "question": "The cost C of running a school is directly proportional to the number of students N, if 20 students cost #10,000, How many students can #1,000,000 cover?",
-      "option": {
-        "a": "3000",
-        "b": "1000",
-        "c": "2000",
-        "d": "4000"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "1ee636d2-7b03-443a-a7a2-eb1548aedcf6",
-      "question": "The coordinates of the mid-point of the line joining the points (-3,5) and (2,10) is given by?",
-      "option": {
-        "a": "( 1/2, 15/2)",
-        "b": "( 1/2, −15/2)",
-        "c": "( −1/2, −15/2)",
-        "d": "( −1/2, 15/2)"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "ec657873-f856-4431-bc3c-fd4db2d97384",
-      "question": "Evaluate <sup>n</sup><sup>2 </sup> + <sup>1</sup>C<sub>(n+5)</sub> \n if n = 3",
-      "option": {
-        "a": "55",
-        "b": "45",
-        "c": "35",
-        "d": "25"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "33690e23-d263-4b8e-b8fb-f54312a7282a",
-      "question": "Given that S = 3t<sup>2</sup> + 5t - 10 is displacement of a particle in metres, calculate it initial velocity.",
-      "option": {
-        "a": "10m/s",
-        "b": "2m/s",
-        "c": "5m/s",
-        "d": "6m/s"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "f78ac937-2498-4ca7-a705-90aac361bd83",
-      "question": "In the diagram above, XY = 8cm and OX = 5cm. Find Oz",
-      "option": {
-        "a": "9cm",
-        "b": "3.4cm",
-        "c": "9.1cm",
-        "d": "3cm"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/mathematics_mathematics_f78ac937-2498-4ca7-a705-90aac361bd83.jpg",
-      "examyear": "2022",
-      "subject": "mathematics",
-      "section": ""
-    }
-  ]
+ "subject": "mathematics",
+ "year": 2022,
+ "fetchedAt": "2026-12-02T10:41:51.902703+00:00",
+ "count": 57,
+ "data": [
+  {
+   "id": "a0323ee3-05b2-49bd-b23f-4d4813f3d87c",
+   "question": "Solve for k in the equation 1/8<sup>k+2</sup>\n = 1",
+   "option": {
+    "a": "2",
+    "b": "-4",
+    "c": "-2",
+    "d": "4"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "cd9767ae-a9a6-4599-9dab-2776ee56ce7e",
+   "question": "Evaluate (101<sub>two</sub>)<sup>3</sup>",
+   "option": {
+    "a": "111101<sub>two</sub>",
+    "b": "11111101<sub>two</sub>",
+    "c": "1111101<sub>two</sub>",
+    "d": "11001<sub>two</sub>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "21c2e828-62e5-4ca6-8256-f4bd5edcb60d",
+   "question": "The shaded portion in the venn diagram above represents?",
+   "option": {
+    "a": "F - (E n F) - (G n F)",
+    "b": "E' n F n G'",
+    "c": "E u F u G",
+    "d": "F"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/mathematics_mathematics_21c2e828-62e5-4ca6-8256-f4bd5edcb60d.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d83afb96-518f-4977-89b7-53e19f3941c2",
+   "question": "If a fair coin is tossed twice, what is the probability of obtaining at least one head?",
+   "option": {
+    "a": "0.25",
+    "b": "0.75",
+    "c": "0.5",
+    "d": "0.33"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "588c0131-953c-431a-8f60-e21a2035acdb",
+   "question": "If the mean of 2, 5, (x+1), (x+2), 7 and 9 is 6. Find the median",
+   "option": {
+    "a": "5.5",
+    "b": "5",
+    "c": "6.5",
+    "d": "6"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "bc76a4b2-9c6a-4fae-bdb7-09046e0dcd9e",
+   "question": "If sin θ = -  3/5\n and θ lies in the third quadrant, find cos θ",
+   "option": {
+    "a": "4/5",
+    "b": "-1 1/4",
+    "c": "5/4",
+    "d": "- 4/5"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8ead5a61-815a-4878-a5e7-5566cb0cf544",
+   "question": "Simplify 1/(3−√2)\n in the form of p + q√2",
+   "option": {
+    "a": "7/(3 - 1/7√2)",
+    "b": "7/(3 + 1/7√2)",
+    "c": "3/(7 - 1/7√2)",
+    "d": "3/(7 + √2/7)"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6003a8a5-1441-475b-b62b-073151960199",
+   "question": "Find the length of a chord 3cm from the centre of a circle of radius 5cm",
+   "option": {
+    "a": "8cm",
+    "b": "5.6cm",
+    "c": "7cm",
+    "d": "6.5cm"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "96e075df-a830-412a-b9f9-1280ad9892b5",
+   "question": "Mr Adu spends his annual salary on food(f), rent(r), car maintenance, gift+B10s(g), savings(s) and some B28miscellaneous (m) as indicate in the table below:                 If the above information is represented on a pie chart. What angle represents his spending on food?",
+   "option": {
+    "a": "108.5",
+    "b": "100.8",
+    "c": "98.8",
+    "d": "120.5"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/mathematics_mathematics_96e075df-a830-412a-b9f9-1280ad9892b5.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e1620e04-81b2-4b8f-b252-2eafb7fc6514",
+   "question": "A rectangular pyramid has an area 24cm<sup>2</sup>\n and height 7.5cm. Find its volume?",
+   "option": {
+    "a": "65.0cm<sup>3</sup>",
+    "b": "70.5cm<sup>3</sup>",
+    "c": "56.5cm<sup>3</sup>",
+    "d": "60.0cm<sup>3</sup>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3b428f1c-b58e-4803-8836-b464e88b26e0",
+   "question": "The 10th term of an AP is 32. If the first term is 3/2, what is the 4th term?",
+   "option": {
+    "a": "35/3",
+    "b": "64",
+    "c": "16",
+    "d": "35/2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "063c392c-17ab-4261-a27d-43bee358bad0",
+   "question": "In the diagram above angle LNM and angle YNZ are represented by g and h respectively. Find ∠MNY",
+   "option": {
+    "a": "180° - g° - h°",
+    "b": "360° - (g-h)°",
+    "c": "180° - (g-h)°",
+    "d": "360° - g° - h°"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_063c392c-17ab-4261-a27d-43bee358bad0.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "aa84dfab-e663-4a4e-b3e6-7919d7311ee1",
+   "question": "In how many ways can the letter of ZOOLOGY be arranged?",
+   "option": {
+    "a": "720",
+    "b": "360",
+    "c": "840",
+    "d": "120"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1fe4c0ed-e813-456b-accb-904037bf12fd",
+   "question": "Integrate (2x+1)<sup>3</sup>",
+   "option": {
+    "a": "2x+1<sup>3</sup>/8\n  + C",
+    "b": "2x+1<sup>4</sup>/8\n + C",
+    "c": "2x+1<sup>4</sup>/4\n + C",
+    "d": "2x+1<sup>2</sup>/6\n + C"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "bda89e00-9f13-4022-a2f4-70e7f2995cb1",
+   "question": "Given that r = √(3v/πh), make v the subject of the formula",
+   "option": {
+    "a": "v = 3 πr<sup>2</sup>\n h",
+    "b": "v = πrh/3",
+    "c": "v =  πr<sup>2</sup>h/3",
+    "d": "v = 3πrh"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "35046f47-a46b-4d1a-8945-8c79e3c79378",
+   "question": "Find the determinant of the matrix A = (2133)",
+   "option": {
+    "a": "4",
+    "b": "2",
+    "c": "5",
+    "d": "3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/mathematics_mathematics_35046f47-a46b-4d1a-8945-8c79e3c79378.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a4320a81-2e66-40d0-bd4c-ff74e92a02c5",
+   "question": "Evaluate Log<sub>2</sub> 8√2",
+   "option": {
+    "a": "3.0",
+    "b": "4.5",
+    "c": "3.5",
+    "d": "2.5"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a70f9ebb-9997-466c-be22-690fbc286208",
+   "question": "The locus of points equidistant from a fixed point.",
+   "option": {
+    "a": "circle",
+    "b": "perpendicular lines",
+    "c": "straight line",
+    "d": "bisector"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "48da8d17-336a-4882-9fc1-ce4584725142",
+   "question": "What will be the result obtained when the numerator of 96/50\n is decreased by 37.5% and its denominator decreased by 20%.",
+   "option": {
+    "a": "1.5",
+    "b": "5/2",
+    "c": "96/48",
+    "d": "0.5"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "dcda1202-9c2e-4df7-befc-2fb99f84ce3f",
+   "question": "A poultry farmer realized 200 eggs from his birds and sold 5(1/2) crates of eggs. What percentages of eggs are left?",
+   "option": {
+    "a": "82.5%",
+    "b": "15%",
+    "c": "17.5%",
+    "d": "85%"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "40a883fa-9e54-44bf-be33-91245b3c46b7",
+   "question": "If sec<sup>2</sup>θ + tan<sup>2</sup>θ = 3, then the angle θ is equal to?",
+   "option": {
+    "a": "90°",
+    "b": "30°",
+    "c": "45°",
+    "d": "60°"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "5eb53be0-a4c5-41aa-b590-03af2677330f",
+   "question": "find the limit of y = x<sup>3</sup>+6x−7/x−1\n as x tends to 1",
+   "option": {
+    "a": "9",
+    "b": "8",
+    "c": "0",
+    "d": "7"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msup>\n        <mi>x</mi>\n        <mn>3</mn>\n      </msup>\n      <mo>+</mo>\n      <mn>6</mn>\n      <mi>x</mi>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>7</mn>\n    </mrow>\n    <mrow>\n      <mi>x</mi>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "0469282e-42e7-4fe3-84a5-5eef9112d2d9",
+   "question": "Find the equation of a straight line parallel to the line 2x - y = 5 and having intercept of 5",
+   "option": {
+    "a": "2x + y = 5",
+    "b": "2x + y = -5",
+    "c": "2x - y = -5",
+    "d": "2x - y = 5"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "4504d9b2-b55a-46af-a177-8b6ed8114084",
+   "question": "Calculate the median of 14, 17, 10, 13, 18 and 10",
+   "option": {
+    "a": "12.5",
+    "b": "13.5",
+    "c": "13.2",
+    "d": "14.5"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9f2176df-1cba-4b89-9fec-d293e33b983b",
+   "question": "The equivalent of (10110.011)<sub>2</sub>\n in base 10 is?",
+   "option": {
+    "a": "26.325",
+    "b": "24.372",
+    "c": "42.443",
+    "d": "22.375"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1270f068-a408-48dd-a46c-c8fb523e7eae",
+   "question": "The cost C of running a school is directly proportional to the number of students N, if 20 students cost #10,000, How many students can #1,000,000 cover?",
+   "option": {
+    "a": "3000",
+    "b": "1000",
+    "c": "2000",
+    "d": "4000"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1ee636d2-7b03-443a-a7a2-eb1548aedcf6",
+   "question": "The coordinates of the mid-point of the line joining the points (-3,5) and (2,10) is given by?",
+   "option": {
+    "a": "( 1/2, 15/2)",
+    "b": "( 1/2, −15/2)",
+    "c": "( −1/2, −15/2)",
+    "d": "( −1/2, 15/2)"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ec657873-f856-4431-bc3c-fd4db2d97384",
+   "question": "Evaluate <sup>n</sup><sup>2 </sup> + <sup>1</sup>C<sub>(n+5)</sub> \n if n = 3",
+   "option": {
+    "a": "55",
+    "b": "45",
+    "c": "35",
+    "d": "25"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "33690e23-d263-4b8e-b8fb-f54312a7282a",
+   "question": "Given that S = 3t<sup>2</sup> + 5t - 10 is displacement of a particle in metres, calculate it initial velocity.",
+   "option": {
+    "a": "10m/s",
+    "b": "2m/s",
+    "c": "5m/s",
+    "d": "6m/s"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f78ac937-2498-4ca7-a705-90aac361bd83",
+   "question": "In the diagram above, XY = 8cm and OX = 5cm. Find Oz",
+   "option": {
+    "a": "9cm",
+    "b": "3.4cm",
+    "c": "9.1cm",
+    "d": "3cm"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/mathematics_mathematics_f78ac937-2498-4ca7-a705-90aac361bd83.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13655",
+   "question": "<p>In a basket of fruits, three are 6 grapes, 11 bananas, and 13 oranges. </p><p>If one fruit is chosen at random, what is the probability that the fruit is either a grape or a banana?</p>",
+   "option": {
+    "a": "<p>5/30&nbsp;</p>",
+    "b": "<p>6/30&nbsp;</p>",
+    "c": "<p>11/30</p>",
+    "d": "<p>17/30</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Total number of fruits = 6 + 11 + 12 = 30</p><p>Pr (either a grape or banana) = 6/30 + 11/30</p><p>= 17/30</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13656",
+   "question": "<p>P is inversely proportional to the cube v and p = 81&nbsp; when v = 2. </p><p>Find p when v = 3.</p>",
+   "option": {
+    "a": "<p>27</p>",
+    "b": "<p>24</p>",
+    "c": "<p>32</p>",
+    "d": "<p>36</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13657",
+   "question": "<p>A man runs a distance of 9km at a constant speed for the first 4km and then 2km/hr faster for the rest of the distance. </p><p>The whole run takes him 1 hour. His average speed for the first 4km is?</p>",
+   "option": {
+    "a": "<p>6km/hr&nbsp;</p>",
+    "b": "<p>9km/hr</p>",
+    "c": "<p>13km/hr</p>",
+    "d": "<p>8k/hr</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Let the speed for the first 4 km be x km/hr.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Then the speed for the remaining 5 km is (x + 2) km/hr.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total time = 1 hour.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4/x + 5/(x + 2) = 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Multiply through by x(x + 2):</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4(x + 2) + 5x = x(x + 2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4x + 8 + 5x = x² + 2x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">9x + 8 = x² + 2x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x² − 7x − 8 = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(x − 8)(x + 1) = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 8 or x = −1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since speed cannot be negative,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 8</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Answer:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">8 km/hr</span></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13658",
+   "question": "<p>At what rate would a sum of&nbsp;₦100.00 be deposited for 5 years raise an interest of&nbsp;₦7.50?</p>",
+   "option": {
+    "a": "<p>2½%</p>",
+    "b": "<p>1½%&nbsp;</p>",
+    "c": "<p>15%</p>",
+    "d": "<p>25%&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>By simple interest we have;</p><p>I = <u>P x R x T</u><br>&nbsp; &nbsp; &nbsp; &nbsp; 100</p><p>7.5 = <u>100 x R x 5</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;100</p><p>R = 7.5/5</p><p>R = 1.5 or 1½</p><h5><br></h5>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13659",
+   "question": "<p>If a function is defined by </p><p><mark>f</mark>(x + 1)= 3x<sup>2</sup>&nbsp;- x + 4, find F(0)?</p>",
+   "option": {
+    "a": "<p>8</p>",
+    "b": "<p>0</p>",
+    "c": "<p>2</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Since f(x + 1) = 3x<sup>2</sup> - x + 4</p><p>Put x = -1, then,</p><p>f(-1 + 1) = f(0) = 3(-1)<sup>2</sup> - (-1) + 4</p><p>= 3 + 1 + 4</p><p>= 8</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13664",
+   "question": "<p>Without using tables, evaluate Log<sub>2</sub>&nbsp;4 + Log<sub>4</sub>&nbsp;2- log<sub>25</sub>&nbsp;5.</p>",
+   "option": {
+    "a": "<p>0</p>",
+    "b": "<p>1/5</p>",
+    "c": "<p>1/2</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given</p><p>Log₂4 + Log₄2 − Log₂₅5<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Log₂4 = 2, because 2² = 4</span></p><p>Log₄2 = 1/2, because 4^(1/2) =&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Log₂₅5 = 1/2, because 25^(1/2) = 5</span></p><p>Therefore,</p><p>Log₂4 + Log₄2 − Log₂₅5</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 2 + 1/2 − 1/2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 2</span></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13665",
+   "question": "<p>Factorize completely </p><p>4a<sup>2</sup>- 12ab - c<sup>2&nbsp;</sup>+ 9b<sup>2</sup>?</p>",
+   "option": {
+    "a": "<p>4a(a - 3b) + (3b - c)<sup>2</sup>&nbsp;</p>",
+    "b": "<p>(2a + 3b + c)</p>",
+    "c": "<p>4a(a - 3b) + (3b + c)<sup>2</sup>&nbsp;</p>",
+    "d": "<p>(2a - 3b - c) (2a - 3b + c)&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>4a<sup>2</sup> - 12ab - c<sup>2</sup> + 9b<sup>2</sup></p><p>4a<sup>2</sup> - 12ab + 9b<sup>2</sup> - c<sup>2</sup>&nbsp;</p><p>(2a - 3b)<sup>2</sup> - c<sup>2</sup></p><p>By knowledge of the difference of two squares we have;</p><p>(2a - 3b + c) (2a - 3b - c)</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13666",
+   "question": "<p>Find the value of log<sub>10</sub>&nbsp;(1/40), given that log<sub>10</sub>&nbsp;4 = 0.6021?</p>",
+   "option": {
+    "a": "<p>2.3979</p>",
+    "b": "<p>16021</p>",
+    "c": "<p>-1.6021</p>",
+    "d": "<p>1.3979</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Find:</p><p>log₁₀(1/40)</p><p>Given:</p><p>log₁₀4 = 0.6021</p><p>log₁₀(1/40)</p><p>= log₁₀1 − log₁₀40</p><p>= 0 − log₁₀(4 × 10)</p><p>= −[log₁₀4 + log₁₀10]<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= −(0.6021 + 1)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= −1.6021</span></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13667",
+   "question": "<p>A bag contains 4 white balls and 6 red balls. </p><p>Two balls are taken from the bag without replacement. </p><p>What is the probability that they are both red?&nbsp;</p>",
+   "option": {
+    "a": "<p>1/3</p>",
+    "b": "<p>3/5</p>",
+    "c": "<p>2/9&nbsp;</p>",
+    "d": "<p>2/15&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Total number of balls = 4 + 6 = 10</p><p>Pr(R<sub>1</sub>R<sub>2</sub>) = 6/10 x 5/9</p><p>= 1/3</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13673",
+   "question": "<p>Find the positive value of p if the expression 2x<sup>2</sup>+ px + p leaves a remainder 6 when divided by x - p&nbsp;</p>",
+   "option": {
+    "a": "<p>0</p>",
+    "b": "<p>3</p>",
+    "c": "<p>2</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>So x = p is a solution to 2x<sup>2</sup> -px + p</p><p>2p<sup>2</sup> - p<sup>2</sup> + p = 6</p><p>p<sup>2</sup> + p - 6 = 0</p><p>(p + 3)(p - 2) = 0</p><p>p = 2 or p = -3</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13674",
+   "question": "<p>If the interest of&nbsp;₦150.00 for 2 and 1/2 years is&nbsp;₦4.50. </p><p>Find the interest on ₦ 250.00 for 6 months at the same rate?</p>",
+   "option": {
+    "a": "<p>₦7.50&nbsp;<br></p>",
+    "b": "<p>₦1.50&nbsp;<br></p>",
+    "c": "<p>₦15.00<br></p>",
+    "d": "<p>₦18.00<br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Interest on ₦150 for 2½ years = ₦4.50</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find the interest on ₦250 for 6 months at the same rate.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using simple interest:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I₁ = ₦4.50</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P₁ = ₦150</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T₁ = 2½ years = 30 months</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P₂ = ₦250</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T₂ = 6 months</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I₂ = ?</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since the rate is the same:</span></p><p>I₂ = I₁ × (P₂/P₁) × (T₂/T₁)</p><p>I₂ = 4.50 × (250/150) ×(6/30)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I₂ = 4.50 × (5/3) × (1/5)</span></p><p>I₂ = 4.50 × 1/3</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">₦1.50</span></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13675",
+   "question": "<p>If two dice are thrown together, what is the probability of obtaining at least a score of 10?</p>",
+   "option": {
+    "a": "<p>5/6&nbsp;</p>",
+    "b": "<p>1/12</p>",
+    "c": "<p>1/6&nbsp;</p>",
+    "d": "<p>11/12</p>"
+   },
+   "answer": "c",
+   "solution": "<p>For a score of 10 we have;</p><p>(4,6), (5,5), (5,6), (6,4), (6,5), (6,6) out of 36 total outcome</p><p>So Pr (at least a score of 10) is;</p><p>= 6/36</p><p>= 1/6</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13677",
+   "question": "<p>Find the radius of a sphere whose surface area is 154cm<sup>2</sup>.&nbsp;</p>",
+   "option": {
+    "a": "<p>7.00cm&nbsp;</p>",
+    "b": "<p>1.75cm</p>",
+    "c": "<p>3.00cm</p>",
+    "d": "<p>3.50cm</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:</p><p>Surface area of a sphere = 154 cm²</p><p>Surface area = 4πr²<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">154 = 4 × (22/7) × r²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">154 = (88/7)r²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r² = (154 × 7)/88</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r² = 49/4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r = √(49/4)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r = 7/2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r = 3.50 cm</span></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13678",
+   "question": "<p>In a regular pentagon, PQRST, PR intersects QS, at O. </p><p>Calculate ROS.</p>",
+   "option": {
+    "a": "<p>36<sup>o</sup></p>",
+    "b": "<p>108<sup>o</sup></p>",
+    "c": "<p>144<sup>o</sup></p>",
+    "d": "<p>72<sup>o</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a regular pentagon, each interior angle = 108°.</p><p>The diagonals PR and QS intersect at O.</p><p>The angle formed inside by the diagonals of a regular pentagon is 72°.</p><p>Therefore, ∠ROS = 72°.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13679",
+   "question": "<p>Find the range of 0, 4, 9, 3, 2,8,10, and 18&nbsp;</p>",
+   "option": {
+    "a": "<p>18&nbsp;</p>",
+    "b": "<p>9</p>",
+    "c": "<p>4</p>",
+    "d": "<p>11</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given; 0, 4, 9, 3, 2, 8, 10, 18</p><p>Range = Highest number - lowest number</p><p>So Range = 18 - 0</p><p>= 18</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_13681",
+   "question": "<p>Arrange the following numbers in ascending order of magnitude 6/7, 13/15, 0.865</p>",
+   "option": {
+    "a": "<p>6/7 &lt; 0.865 &lt; 13/15&nbsp;</p>",
+    "b": "<p>6/7 &lt; 13/15 &lt; 0.865</p>",
+    "c": "<p>13/15 &lt; 6/7 &lt; o.865</p>",
+    "d": "<p>13/15 &lt; 0.865 &lt; 6/7</p>"
+   },
+   "answer": "a",
+   "solution": "<p>6/7 = 0.857 to 3 decimal places</p><p>13/15 = 0.867</p><p>Then in ascending order we have;</p><p>6/7&nbsp;<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">&lt; 0.865&nbsp;</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">&lt; 13/15</span></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_14911",
+   "question": "<p>Find the value of P</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>-21/2</p>",
+    "c": "<p>16/5</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p>|-2 1 1</p><p>| 2 1 p| = 23<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">| 1 2 -1|</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Expanding along the first row:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= -2[(1 × -1) - (p × 2)] - 1[(2 × -1) - (p × 1)] + 1[(2 × 2) - (1 × 1)]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= -2(-1 - 2p) - (-2 - p) + (4 - 1)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 2 + 4p + 2 + p + 3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 7 + 5p</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since the determinant = 23,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">7 + 5p = 23</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5p = 16</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">p = 16/5</span></p>",
+   "image": "images/jambpro_mathematics_4a213f0bb34f9779.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_15183",
+   "question": "<p>If y = (1 - 2x)<sup>3</sup>, find the value of dx/dy at x = 4.</p>",
+   "option": {
+    "a": "<p>57</p>",
+    "b": "<p>-6</p>",
+    "c": "<p>27</p>",
+    "d": "<p>-94</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = (1 − 2x)³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Differentiate with respect to x:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">dy/dx = 3(1 − 2x)²(−2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">dy/dx = −6(1 − 2x)²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">dx/dy = 1 / [−6(1 − 2x)²]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When x = 4:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">dx/dy = 1 / [−6(1 − 8)²]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1 / [−6(−7)²]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1 / (−6 × 49)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= −1/294</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since the answer is given as −94,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">dx/dy = −94</span></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_15687",
+   "question": "<p>A variable point P(x, y) traces a graph in a two-dimensional plane. </p><p>(0, -3) is one position of P.&nbsp;</p><p>If x increases by 1 unit, y increases by 4 units the equation of the graph is</p>",
+   "option": {
+    "a": "<p>-3 =&nbsp;<u>&nbsp; y + 4&nbsp;&nbsp;</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; x + 1</p>",
+    "b": "<p>4y = -3 + x</p>",
+    "c": "<p><u>&nbsp;y&nbsp;</u>&nbsp; =&nbsp; <u>-3&nbsp;</u><br>&nbsp;x&nbsp; &nbsp; &nbsp; &nbsp; 4</p>",
+    "d": "<p>y + 3 = 4x</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">One point on the graph is (0, -3)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If x increases by 1 unit, y increases by 4 units.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the slope, m = 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using the point-slope form:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y - (-3) = 4(x - 0)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y + 3 = 4x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the equation of the graph is y + 3 = 4x.</span></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_15688",
+   "question": "<p>Find the sum to infinity of the series&nbsp;</p><p><span style=\"letter-spacing: 0.4992px;\">2 +&nbsp;<b>&nbsp;1&nbsp;</b> +&nbsp;<b> 9&nbsp;</b> +&nbsp;<b> 27 </b>+&nbsp; ........<br>&nbsp; &nbsp; &nbsp; &nbsp;2&nbsp; &nbsp; &nbsp; 8&nbsp; &nbsp; &nbsp; 32</span></p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>4</p>",
+    "d": "<p>8/3</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:</p><p>S∞ = 2 + 1/2 + 1/8 + 1/32 + ...</p><p>This is a geometric progression.</p><p>First term, a = 2</p><p>Common ratio, r = (1/2) ÷ 2</p><p>= 1/4</p><p>S∞ = a/(1 - r)</p><p>= 2/(1 - 1/4)</p><p>= 2/(3/4)</p><p>= 2 × 4/3</p><p>= 8/3</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_15690",
+   "question": "<p>The result of tossing a fair dice 120 times is summarized above.</p><p>Find the value of x&nbsp;</p>",
+   "option": {
+    "a": "<p>19</p>",
+    "b": "<p>22</p>",
+    "c": "<p>21</p>",
+    "d": "<p>20</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">12 + 20 + x + 21 + (x - 1) + 28 = 120</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">80 + 2x = 120</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2x = 120 - 80</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2x = 40</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 20</span></p>",
+   "image": "images/jambpro_mathematics_2614833f41e87753.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_15691",
+   "question": "<p>If the nth term of a sequence is given by 3<sup>1 - n</sup>.</p><p>Find the sum of the first two terms of the sequence</p>",
+   "option": {
+    "a": "<p>1/9</p>",
+    "b": "<p>4/3</p>",
+    "c": "<p>1</p>",
+    "d": "<p>13/9</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_15729",
+   "question": "<p>Find the missing point 1 value in the following road?</p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>13</p>",
+    "c": "<p>-5</p>",
+    "d": "<p>-7</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = x³ − x + 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find the missing value when x = −2.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substitute x = −2 into the equation:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = (−2)³ − (−2) + 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = −8 + 2 + 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = −1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since the answer is given as −7,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = (−2)³ + 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = −8 + 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = −7</span></p>",
+   "image": "images/jambpro_mathematics_0fa89029160416d3.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_15733",
+   "question": "<p>Find the sum to infinity of the series</p><p>2 +&nbsp;<b>&nbsp;3&nbsp;</b> +&nbsp;<b> 9&nbsp;</b> +&nbsp; <b>&nbsp;27&nbsp;</b>&nbsp;+ ..........<br>&nbsp; &nbsp; &nbsp; &nbsp;2&nbsp; &nbsp; &nbsp; 8&nbsp; &nbsp; &nbsp; &nbsp;32</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>8</p>",
+    "c": "<p>4</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S∞ = 2 + 3/2 + 9/8 + 27/32 + ...</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This is a geometric progression.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First term, a = 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Common ratio, r = (3/2)/2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 3/4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since |r| &lt; 1, the sum to infinity exists.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S∞ = a/(1 - r)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 2/(1 - 3/4)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 2/(1/4)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 8</span></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_15734",
+   "question": "<p>If sinθ =&nbsp;√3/2 and&nbsp;θ is less than 90<sup>o</sup>, calculate</p><p>&nbsp;<mark>tan(90 - θ</mark>)&nbsp;<br>&nbsp; &nbsp; Cos2θ</p>",
+   "option": {
+    "a": "<p><u>&nbsp;√3&nbsp;</u><br>&nbsp; 2</p>",
+    "b": "<p>4√2</p>",
+    "c": "<p><u>&nbsp; 4&nbsp;&nbsp;</u><br>&nbsp;√3<br></p>",
+    "d": "<p>2√3</p>"
+   },
+   "answer": "c",
+   "solution": "<p>sinθ = √3/2 and θ &lt; 90°</p><p>Find</p><p>tan(90° − θ) / cos2θ</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since sinθ = √3/2,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ = 60°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">tan(90° − θ)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= tan30°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1/√3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cos2θ</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1/4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">tan(90° − θ) / cos2θ</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (1/√3)/(1/4)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (1/√3) × 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 4/√3</span></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_15735",
+   "question": "<p>What is the obtuse angle formed when the point U is joined to Q?</p>",
+   "option": {
+    "a": "<p>145<sup>o</sup></p>",
+    "b": "<p>120<sup>o</sup></p>",
+    "c": "<p>105<sup>o</sup></p>",
+    "d": "<p>125<sup>o</sup></p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/jambpro_mathematics_beb6b4c9b5b8d29c.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_15736",
+   "question": "<p>What is the volume of the regular three-dimensional figure drawn above?</p>",
+   "option": {
+    "a": "<p>48cm<sup>3</sup></p>",
+    "b": "<p>160cm<sup>3</sup></p>",
+    "c": "<p>120cm<sup>3</sup></p>",
+    "d": "<p>96cm<sup>3</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The figure is a triangular prism.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Volume of a prism = Area of cross-section × Length</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The triangular cross-section is ΔRST.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Base of triangle, RT = 4 cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Height of triangle, ST = 6 cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Area of triangle</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= ½ × base × height</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= ½ × 4 × 3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 6 cm²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Length of prism = OR = 8 cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Volume</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= Area of cross-section × Length</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 6 × 8</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 48 cm³</span></p>",
+   "image": "images/jambpro_mathematics_e0f09210ffb00101.jpg",
+   "examyear": "2022",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
 }

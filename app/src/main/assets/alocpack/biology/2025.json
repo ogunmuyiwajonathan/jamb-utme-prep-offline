@@ -1,0 +1,632 @@
+{
+ "subject": "biology",
+ "year": 2025,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 39,
+ "data": [
+  {
+   "id": "jambpro_biology_38683",
+   "question": "<p>Which of these is hereditary from parents to&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">offspring?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Phenotype</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Genotype</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Chromosomes</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Gene</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A gene is the actual hereditary unit passed from parents to offspring. It carries the instructions that determine traits. </p><p>Phenotype is the physical appearance, genotype is the gene combination, and chromosomes are structures that carry many genes,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">but the gene itself is the basic hereditary unit.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38684",
+   "question": "<p>&nbsp;The excretory organ of an earthworm is?&nbsp;</p>",
+   "option": {
+    "a": "<p>Malpighian tubule</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">Chromosomes</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Caustic&nbsp;<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">tubule</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Nephridium</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Earthworms remove waste from their bodies using nephridia, which are their excretory organs. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Malpighian tubules are found in insects, not earthworms, and the other options are not related to excretion.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38685",
+   "question": "<p>A plantation in arid land can survive if?</p>",
+   "option": {
+    "a": "<p>High temperature</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">High rainfall</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Low bushes</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">No trees</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Arid land is naturally very dry and lacks enough water for crops.</p><p> A plantation can only survive there if there is high rainfall (or enough water supply), because plants need moisture to grow. </p><p>High temperature, low bushes, or no trees do not help crops survive without water.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38686",
+   "question": "<p>The theory of heredity was proposed by?</p>",
+   "option": {
+    "a": "<p>Lamarck</p>",
+    "b": "<p>Theodore Schwann</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Charles Darwin</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Gregor Mendel</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><b>Gregor Mendel is </b>known as the <b>father of genetics </b>because he proposed the theory of heredity through his experiments with pea plants. </p><p>He discovered how traits are passed from parents to offspring. </p><p>Darwin and Lamarck focused on evolution, and Schwann worked on cell theory.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38688",
+   "question": "<p>Ascending evolutionary trend:</p>",
+   "option": {
+    "a": "<p>Algae →&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Conifers → Mosses → Ferns</span></p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ferns → Algae →&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Conifers → Mosses</span></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Algae → Mosses → Ferns →&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Conifers</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Mosses → Algae → Conifers → Ferns</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>This sequence shows plants arranged from the simplest to the most advanced forms.</p><p><b>Algae</b> are the simplest.</p><p><b>Mosses</b> are more developed but still non-vascular.</p><p><b>Ferns </b>have vascular tissues and are more advanced.</p><p><b>Conifers</b> are seed-producing plants and are the most advanced in this list.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38690",
+   "question": "<p>Plants whose fruits are dispersed by wind?</p>",
+   "option": {
+    "a": "<p>Caryopsis</p>",
+    "b": "<p>Schizocarp</p>",
+    "c": "<p>Cypsela</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Capsule</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A cypsela is a light, dry, one-seeded fruit produced by plants like sunflowers and dandelions. </p><p>It usually has hairy or feathery structures (pappus) that allow it to be carried easily by the wind.</p><p>The other fruit types are heavier and not adapted for wind dispersal.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38691",
+   "question": "<p>The repeating units of DNA molecules are made up of?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Phosphate</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Deoxyribose sugar&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Nitrogenous base</span>s</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Nucle</span><span style=\"letter-spacing: 0.4992px;\">otides</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>DNA is made up of repeating units called nucleotides.</p><p>Each nucleotide contains a phosphate group, a deoxyribose sugar, and a nitrogenous base.</p><p>The other options are only parts of a nucleotide, not the complete repeating unit.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38692",
+   "question": "<p>Macronutrients needed in plants include?</p>",
+   "option": {
+    "a": "<p>Iron</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Cobalt</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Boron</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Calcium</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Calcium is a macronutrient because plants need it in large amounts for cell wall formation and root development.</p><p>Iron, cobalt, and boron are micronutrients, needed only in small quantities, so they are not macronutrients.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38693",
+   "question": "<p>Example of saprophytic organisms:&nbsp;</p>",
+   "option": {
+    "a": "<p>Bladderwort&nbsp;</p>",
+    "b": "<p>Sundew</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Rhizopus</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Mistletoe</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Rhizopus (a type of bread mould) is saprophytic because it feeds on dead and decaying organic matter.</p><p>Bladderwort and sundew are insectivorous plants, while mistletoe is a parasitic plant, not saprophytic.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38694",
+   "question": "<p>Oxygen transported to all parts of body during blood circulation is used for?&nbsp;</p>",
+   "option": {
+    "a": "<p>Formation of carboxyl haemoglobin</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Growth and development of cells&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Removal of waste product</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Recycle of energy food</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Oxygen is carried to all parts of the body so that cells can oxidize (burn) food to release energy.</p><p>This process is called cellular respiration.</p><p>It is not for forming carboxyl-haemoglobin (that happens with carbon monoxide), not directly for growth, and not for waste removal.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38695",
+   "question": "<p>&nbsp;⁠Which of the following organs is NOT involved in excretion?&nbsp;</p>",
+   "option": {
+    "a": "<p>&nbsp;Kidney</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Liver</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Skin</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Pancreas</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The pancreas is not an excretory organ. Its main job is to produce digestive enzymes and hormones like insulin.</p><p>The kidney, liver, and skin all help remove metabolic waste from the body, so they are excretory organs.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38696",
+   "question": "<p>&nbsp;The primary excretory product in mammals is</p>",
+   "option": {
+    "a": "<p>&nbsp;Urea</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ammonia</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Uric acid</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Carbon dioxide</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Mammals mainly excrete urea, which is a less toxic form of nitrogen waste formed in the liver.</p><p>Ammonia is excreted by aquatic animals, uric acid by birds and reptiles, while carbon dioxide is removed by the lungs, but is not the primary nitrogenous waste.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38697",
+   "question": "<p>&nbsp;Which of the following is a function of the liver in excretion?</p>",
+   "option": {
+    "a": "<p>Production of urine</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Conversion of ammonia to urea&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Storage of glycogen</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Filtration of blood</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The liver helps in excretion by converting toxic ammonia into urea, which is then sent to the kidneys for removal.</p><p>The liver does not produce urine (kidneys do), storage of glycogen is not excretion, and filtration of blood is done mainly by the kidneys.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38698",
+   "question": "<p>&nbsp;The structural and functional unit of the kidney is</p>",
+   "option": {
+    "a": "<p>Nephron</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">Glomerulus</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Bowman's capsule</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Loop of Henle</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The nephron is the basic structural and functional unit of the kidney because it carries out all major processes of urine formation: filtration, reabsorption, and secretion.</p><p>The glomerulus, Bowman’s capsule, and Loop of Henle are parts of the nephron, not the whole functional unit.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38699",
+   "question": "<p>Ultrafiltration in the kidney occurs in the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Loop of Henle</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Proximal convoluted tubule</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Bowman's capsule</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Distal convoluted tubule</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Ultrafilteration happens in the Bowman's capsule, where blood is filtered under high pressure from the glomerulus. </p><p>Large molecules stay in the blood, while small molecules like water, glucose, and salts are filtered out to form filtrate. </p><p>The other parts handle reabsorption and secretion, not ultrafiltration.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38700",
+   "question": "<p>The hormone that regulates water reabsorption in the kidney is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Insulin</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Adrenaline</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Antidiuretic Hormone (ADH</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Thyroxine</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>ADH controls how much water the kidneys reabsorb.</p><p>When ADH levels are high, the kidneys reabsorb more water, making urine more concentrated.</p><p>Insulin controls blood sugar, adrenaline controls the fight-or-flight response, and thyroxine regulates metabolism.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38701",
+   "question": "<p>Which of the following is NOT a waste product excreted by the skin?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Urea</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Water</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Salts</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Glucose</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The skin excretes water, salts, and small amounts of urea through sweat.</p><p>Glucose is not excreted by the skin — it is normally kept in the blood for energy, not removed as waste.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38702",
+   "question": "<p>The main nitrogenous waste excreted by birds is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Urea&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ammonia</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Uric acid</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Amino acids</span></p>"
+   },
+   "answer": "c",
+   "solution": "<div>Birds excrete uric acid, which is a less toxic, water-saving form of nitrogenous waste.</div><div>This helps them conserve water and remain light for flight.</div><div>Urea is mainly excreted by mammals, and ammonia by aquatic animals.</div>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38703",
+   "question": "<p>The process by which the kidneys regulate the body's water content is called</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Osmoregulation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Thermoregulation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Dialysis</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Filtration</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Osmoregulation is the process by which the kidneys control the amount of water and salts in the body to maintain a stable internal environment.</p><p>Thermoregulation controls body temperature, dialysis is an artificial kidney process, and filtration is only one step in urine formation, not the whole water-regulation process.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38704",
+   "question": "<p>Which part of the nephron is responsible for selective reabsorption?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Glomerulus&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Loop of Henle</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Proximal convoluted tubule</span></p>",
+    "d": "<p>Collecting duct</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Selective reabsorption mainly occurs in the proximal convoluted tubule, where useful substances like glucose, amino acids, salts, and most water are reabsorbed back into the bloodstream.</p><p>The glomerulus filters blood, the Loop of Henle concentrates urine, and the collecting duct regulates final water reabsorption.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38705",
+   "question": "<p>The main function of the loop of Henle is to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Filter blood&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Concentrate urine&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Secrete hormones</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Store urine</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The Loop of Henle helps the kidney concentrate urine by reabsorbing water and salts.</p><p>It creates a salt gradient in the medulla, which allows the body to conserve water.</p><p>It does not filter blood (glomerulus does), secrete hormones, or store urine (bladder does).</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38706",
+   "question": "<p>Which of the following conditions results from the failure of the kidneys to produce urine?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Diabetes mellitus</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Anuria&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Diuresis&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Glycosuria</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Anuria means the kidneys fail to produce urine or produce extremely little (&lt;100 ml/day).</p><p>Diabetes mellitus involves high blood sugar, diuresis means increased urine production, and glycosuria is glucose in urine.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38707",
+   "question": "<p>The dark color of urine may be due to the presence of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Bilirubin&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Glucose&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Amino acids</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Fatty acids</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Bilirubin, a pigment formed from the breakdown of red blood cells, can make urine dark yellow or brown when present in high amounts.</p><p>Glucose, amino acids, and fatty acids do not cause dark urine.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38708",
+   "question": "<p>The process of artificial filtering of blood in kidney failure patients is called</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Osmoregulation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Dialysis&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Reabsorption&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Secretion</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Dialysis is the artificial process of filtering the blood when the kidneys can no longer do it.</p><p>It removes waste products and excess water, performing the job of the kidneys.</p><p>Osmoregulation is water balance, reabsorption, and secretion are normal kidney processes.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38710",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The presence of glucose in urine is called</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Uremia</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Glycosuria</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Hematuria</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Proteinuria</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Glycosuria means glucose in the urine, usually seen in diabetes when blood sugar is too high.</p><p>Uremia is excess urea in the blood, hematuria is blood in urine, and proteinuria is protein in urine.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38711",
+   "question": "<p>Which of the following is NOT part of the urinary system?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Ureter</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Bladder</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Urethra</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Pancreas</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The pancreas is not part of the urinary system. It helps with digestion and blood sugar control.</p><p>The ureter, bladder, and urethra are all parts of the urinary system that transport, store, and release urine.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38712",
+   "question": "<p>The main excretory organ in insects is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Kidney&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Malpighian tubule</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Nephridia&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Live</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Insects excrete waste using Malpighian tubules, which remove nitrogenous wastes from the blood.</p><p>Kidneys are found in mammals, nephridia in earthworms, and the liver is not the main excretory organ in insects.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38713",
+   "question": "<p>The term \"excretion\" refers to the removal of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Undigested food&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Metabolic waste products</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Excess water only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Hormones</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Excretion is the removal of metabolic wastes—substances produced inside the body during chemical reactions (like urea, carbon dioxide, and salts).</p><p>Undigested food is removed as egestion, not excretion, and hormones and water alone are not the definition of excretion.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38714",
+   "question": "<p>Which of the following animals excretes urea?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Fish&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Bird&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Frog&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Insect</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Adult frogs excrete urea, just like mammals.</p><p>Fish mainly excrete ammonia, birds excrete uric acid, and insects also excrete uric acid, not urea.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38715",
+   "question": "<p>The biome characterized by tall grasses and scattered trees is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Tropical forest</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Mangrove&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Guinea Savanna&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Desert</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Guinea Savanna is known for tall grasses with scattered trees.</p><p>Tropical forests have dense trees, mangroves grow in waterlogged coastal areas, and deserts have very few plants.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38717",
+   "question": "<p>The trees in mangrove swamp have</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Broad leaves</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Thick cuticle</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Deep tap roots&nbsp;</span></p>",
+    "d": "<p>Aerial roots</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Mangrove trees grow in waterlogged, muddy areas with very little oxygen in the soil.</p><p>To survive, they develop aerial roots (also called pneumatophores) that stick out above the water to absorb oxygen.</p><p>The other options do not help them survive in swampy, low-oxygen environments.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38718",
+   "question": "<p>How is carbon dioxide returned to the atmosphere?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Transpiration&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Respiration&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Decomposition&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Photosynthesis</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Carbon dioxide is mainly returned to the atmosphere through respiration, where animals, plants, and microorganisms release CO</span><sub style=\"letter-spacing: 0.0312rem;\">2&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">as they break down food for energy.</span></p><p>Decomposition also releases CO<sub>2</sub>, but respiration is the primary and most direct source.</p><p>Transpiration releases water vapor, and photosynthesis uses (not releases) CO<sub>2</sub>.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38719",
+   "question": "<p>The leaf of a fern is called</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Sori&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">True leaves</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Fronds&nbsp;</span></p>",
+    "d": "<p>&nbsp;False leaves</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The leaves of ferns are called fronds.</p><p>They are large, divided leaves typical of fern plants.</p><p>Sori are the small spore-producing clusters found on the underside of the fronds, not the leaf itself.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38720",
+   "question": "<p>The pentadactyl evidence of evolution is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Molecular record&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Physiological record&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Comparative Anatomy</span></p>",
+    "d": "<p>None of the above</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The pentadactyl limb (five-fingered limb structure) found in humans, birds, bats, and whales is evidence of comparative anatomy, showing that different organisms share a common ancestor.</p><p>Molecular and physiological records involve chemicals and body functions, not limb structure.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38721",
+   "question": "<p>The correction of hypermetropia is using</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Concave lens</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Convex lens&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Bifocal lens</span></p>",
+    "d": "<p>Biconcave lens</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Hypermetropia (long-sightedness) occurs when the eye cannot focus on near objects because images form behind the retina.</p><p>A convex lens converges light rays so that the image forms correctly on the retina, allowing near objects to be seen clearly.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38722",
+   "question": "<p>Sexual reproduction in Spirogyra is by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Budding&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Conjugation&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Fission&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Sporulation</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Spirogyra reproduces sexually through conjugation, where two filaments connect and exchange genetic material.</p><p>Budding and fission occur in simple organisms like yeast and bacteria, while sporulation is for spore formation, not sexual reproduction.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38728",
+   "question": "<p>An example of discontinuous variation is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Height&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Eye colour&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Blood group&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Size</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Discontinuous variation shows clear-cut categories with no intermediate forms. Blood group (A, B, AB, O) fits into fixed categories, unlike height or size, which vary continuously.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38729",
+   "question": "<p>A test cross between a carrier of albinism (Aa) and an albino (aa) will result in probability of albino offspring being</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">¼&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">½</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A carrier of albinism has genotype Aa, and an albino has genotype aa.</p><p>Cross: Aa × aa gives two possible offspring genotypes: Aa and aa.</p><p>Half (½) of the offspring will be aa (albino).</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_38730",
+   "question": "<p>The alternate form of a gene is called</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Chromosome</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Allele&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Variation&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Alternate type</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Alleles are the different or alternate forms of a gene that occupy the same position (locus) on a chromosome.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

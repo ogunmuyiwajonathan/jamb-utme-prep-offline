@@ -1,0 +1,808 @@
+{
+ "subject": "government",
+ "year": 2009,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 50,
+ "data": [
+  {
+   "id": "jambpro_government_40895",
+   "question": "<p>The Inspector General of Police is appointed by the executive on the advice of the</p>",
+   "option": {
+    "a": "<p>Nigerian Police Council</p>",
+    "b": "<p>Police Service Commission</p>",
+    "c": "<p>House of Representatives</p>",
+    "d": "<p>Senate of the Federal Republic</p>"
+   },
+   "answer": "a",
+   "solution": "<p>By Section 215(1)(a) of the 1999 Constitution (as amended).</p><p>The President appoints the Inspector-General of Police on the advice of the Nigerian Police Council.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40897",
+   "question": "<p>A major problem associated with the Nigerian federalism is</p>",
+   "option": {
+    "a": "<p>Ethnic conflicts</p>",
+    "b": "<p>Environmental pollution</p>",
+    "c": "<p>Boundary disputes</p>",
+    "d": "<p>Fiscal allocation</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A big problem in Nigerian federalism is how money is shared between the federal, state, and local governments. </p><p>People often argue about who should get more and whether the sharing is fair.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40898",
+   "question": "<p>The six African members of the Nigerian Council were nominated by the</p>",
+   "option": {
+    "a": "<p>Queen</p>",
+    "b": "<p>District officers</p>",
+    "c": "<p>Natives</p>",
+    "d": "<p>Governors</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The six African members of the Nigerian Council were not elected by the people then. </p><p>They were chosen (nominated) by the governors, who controlled the system during colonial rule.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40899",
+   "question": "<p>In the Second Republic, the total membership of each House of Assembly was determined by the</p>",
+   "option": {
+    "a": "<p>Electoral commission</p>",
+    "b": "<p>Political parties</p>",
+    "c": "<p>Constitution</p>",
+    "d": "<p>Electorate</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In the Second Republic, the Constitution clearly stated how each state House of Assembly should be made up.</p><p>It also state how many members it should have. </p><p>So it wasn’t left for parties or voters to decide.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40901",
+   "question": "<p>Privatization and commercialization programmes in Nigeria have</p>",
+   "option": {
+    "a": "<p>Increased public utilities</p>",
+    "b": "<p>De-emphasized government ownership</p>",
+    "c": "<p>Reduced government revenue</p>",
+    "d": "<p>Encouraged corruption</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Privatization and commercialization are meant to reduce how much the government owns and controls businesses. </p><p>Instead, more of those services or companies are handled by private people/organizations to improve efficiency.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40903",
+   "question": "<p>The fear of domination in the public service led to the</p>",
+   "option": {
+    "a": "<p>Adoption of population as a formula for revenue allocation</p>",
+    "b": "<p>Establishment of the Civil Service Commission</p>",
+    "c": "<p>Introduction of rotational presidency</p>",
+    "d": "<p>Establishment of the Federal Character Commission</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The fear was that one group or region might dominate government jobs and decision-making.</p><p>The Federal Character Commission was created to make public service appointments more balanced and fair across states and ethnic groups.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40905",
+   "question": "<p>The immediate cause of the 1966 military coup d'etat in Nigeria was</p>",
+   "option": {
+    "a": "<p>Nepotism</p>",
+    "b": "<p>Political instability</p>",
+    "c": "<p>Military ambition</p>",
+    "d": "<p>Corruption</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Before the 1966 coup, Nigeria had serious political crisis, violence, and problems from the 1964/65 elections.</p><p>That unstable situation was the main “immediate” reason the military used to justify taking over.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40906",
+   "question": "<p>The exclusive list is reserved for legislation by the</p>",
+   "option": {
+    "a": "<p>Regional government</p>",
+    "b": "<p>State government</p>",
+    "c": "<p>Local government</p>",
+    "d": "<p>Federal government</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Exclusive Legislative List contains matters that only the Federal Government is allowed to make laws on.</p><p>States and local governments cannot legislate on those items.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40907",
+   "question": "<p>The participation of Nigerians in the Second World War created in the nationalists the awareness that the</p>",
+   "option": {
+    "a": "<p>Africans were superior</p>",
+    "b": "<p>Africans were more qualified to rule</p>",
+    "c": "<p>Europeans were not superior</p>",
+    "d": "<p>Europeans were less tactful in warfare</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When Nigerians fought in World War II, they saw that Europeans could be defeated and were not “special” or unbeatable.</p><p>That experience helped nationalists believe Nigerians could govern themselves.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40910",
+   "question": "<p>Which of the following mostly militates against the efficiency and productivity of public corporations in Nigeria?</p>",
+   "option": {
+    "a": "<p>Incessant interference by government</p>",
+    "b": "<p>The management teams are always appointed at will</p>",
+    "c": "<p>Boards are often non-professionals</p>",
+    "d": "<p>Members of the management team are always at loggerheads</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Public corporations often don’t work well because government keeps interfering in their decisions and operations.</p><p>When leaders can’t run things independently, work slows down and productivity drops.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40911",
+   "question": "<p>The power to nominate members of the judiciary at the federal level under the 1999 Constitution is vested in the</p>",
+   "option": {
+    "a": "<p>Federal Judicial Service Commission</p>",
+    "b": "<p>Supreme Court</p>",
+    "c": "<p>National Judicial Council</p>",
+    "d": "<p>National Bar Association</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Under the 1999 Constitution, </p><p>The National Judicial Council (NJC) is the body that recommends (nominates) people for major judicial appointments at the federal level.</p><p>Then the President makes the appointment based on that recommendation.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40912",
+   "question": "<p>Prior to 1976, the local government system practiced in Northern Nigeria was</p>",
+   "option": {
+    "a": "<p>Chief-and-council</p>",
+    "b": "<p>Chief-in-council</p>",
+    "c": "<p>Prefectorial</p>",
+    "d": "<p>Council</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Before 1976, Northern Nigeria mainly used the prefectorial local government system.</p><p>Government-appointed officials had strong control over local administration.</p><p>These officials were responsible for enforcing policies at the local level.</p><p>The system was more centralized than based on elected local councils.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40913",
+   "question": "<p>In the segmented Tiv society, governance was usually confined to</p>",
+   "option": {
+    "a": "<p>Age grade</p>",
+    "b": "<p>Chiefdom</p>",
+    "c": "<p>Family</p>",
+    "d": "<p>Clan</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Tiv are a “segmented” society, meaning they were organized in separate groups without a central king.</p><p>So, governance was mostly handled within the clan level.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40915",
+   "question": "<p>Which of the following influenced nationalist activities in Nigeria?</p>",
+   "option": {
+    "a": "<p>Indian Congress Party</p>",
+    "b": "<p>Negro Diaspora Congress</p>",
+    "c": "<p>Pan-Africa Congress</p>",
+    "d": "<p>National Congress of British West Africa</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Pan-African Congress brought Africans and people of African origin together to discuss freedom and self-rule.</p><p>Its ideas encouraged Nigerian nationalists to push harder for independence.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40917",
+   "question": "<p>The party that did not control any state in the Second Republic was</p>",
+   "option": {
+    "a": "<p>NAP</p>",
+    "b": "<p>PRP</p>",
+    "c": "<p>NPP</p>",
+    "d": "<p>GNPP</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the Second Republic, the NAP (National Advance Party) did not win enough votes to control any state government.</p><p>Other parties like NPN, UPN, NPP, PRP, and GNPP won governorships in at least one state.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40918",
+   "question": "<p>Pacification refers to a process through which some areas in Nigeria were acquired by</p>",
+   "option": {
+    "a": "<p>Military conquest</p>",
+    "b": "<p>Gunboat diplomacy</p>",
+    "c": "<p>Signing of treaties</p>",
+    "d": "<p>Peaceful negotiations</p>"
+   },
+   "answer": "a",
+   "solution": "<p>“Pacification” was the colonial method of using force to crush resistance and take control of areas.</p><p>So it mainly means acquisition through military conquest.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40920",
+   "question": "<p>Counter-trade was introduced by the government led by</p>",
+   "option": {
+    "a": "<p>Abdusalami Abubakar</p>",
+    "b": "<p>Olusegun Obasanjo</p>",
+    "c": "<p>Muhammadu Buhari</p>",
+    "d": "<p>Ibrahim Babangida</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Counter-trade (trade by barter) was introduced during Buhari’s military government, starting around December 1984.</p><p>This is because Nigeria had a serious foreign-exchange shortage.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40922",
+   "question": "<p>A major limitation of the Commonwealth is that it lacks</p>",
+   "option": {
+    "a": "<p>The power to set formal rules to govern the affairs of member nations</p>",
+    "b": "<p>An organizational structure and a definite identity</p>",
+    "c": "<p>Enough funds to run its affairs</p>",
+    "d": "<p>The power to compel the member nations to comply with its decisions</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Commonwealth mainly gives advice and encourages cooperation.</p><p>But it cannot force any member country to obey.</p><p>So, members can ignore decisions without serious punishment.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40923",
+   "question": "<p>Which of the following countries has withdrawn her membership of the ECOWAS</p>",
+   "option": {
+    "a": "<p>Senegal</p>",
+    "b": "<p>Mauritania</p>",
+    "c": "<p>Guinea Bissau</p>",
+    "d": "<p>Burkina Faso</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Mauritania officially left ECOWAS in December 2000, so it is the standard correct option in this type of question.</p><p>Burkina Faso later withdrew along with Mali and Niger in January 2025, but exams that ask this usually expect Mauritania.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40925",
+   "question": "<p>In the Igbo political system, the most senior member of the council of elders is the</p>",
+   "option": {
+    "a": "<p>Okpara</p>",
+    "b": "<p>Obi</p>",
+    "c": "<p>Eze</p>",
+    "d": "<p>Ofo</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In many Igbo communities, the Ofo is the symbol of authority and seniority.</p><p>So, the most senior elder in the council is the one who holds the Ofo.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40926",
+   "question": "<p>Which of the following is a major threat to OPEC?</p>",
+   "option": {
+    "a": "<p>Persistence of war in the Middle East</p>",
+    "b": "<p>The discovery of crude oil in more countries</p>",
+    "c": "<p>Antagonism by the major world powers</p>",
+    "d": "<p>Development of viable alternatives to crude</p>"
+   },
+   "answer": "d",
+   "solution": "<p>If countries find strong alternatives like solar, wind, or electric power, they will need less crude oil.</p><p>That reduces demand for OPEC oil, which is a big threat to the organization.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40927",
+   "question": "<p>The AU's right to intervene in a member country in crisis portrays it as</p>",
+   "option": {
+    "a": "<p>An international organization</p>",
+    "b": "<p>A regional organization</p>",
+    "c": "<p>A supranational organization</p>",
+    "d": "<p>A continental organization</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A supranational organization is one that can act above a member country in certain serious situations.</p><p>So, the AU’s right to intervene in a crisis shows it has some power beyond just giving advice.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40928",
+   "question": "<p>The permanent membership of the UN Security Council is</p>",
+   "option": {
+    "a": "<p>Ten</p>",
+    "b": "<p>Fifteen</p>",
+    "c": "<p>Five</p>",
+    "d": "<p>Eleven</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The UN Security Council has 5 permanent members (often called the “P5”).</p><p>They are the countries that always have seats and can use veto power.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40929",
+   "question": "<p>An advantage of flexible constitution is that it allows for</p>",
+   "option": {
+    "a": "<p>Political awareness</p>",
+    "b": "<p>Constitutional stability</p>",
+    "c": "<p>Reduction of ambiguities</p>",
+    "d": "<p>Ease of amendment</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A flexible constitution is easier to change when new needs come up.</p><p>So it allows laws in the constitution to be amended without too much difficulty.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40930",
+   "question": "<p>Power refers to</p>",
+   "option": {
+    "a": "<p>Ability to impose one's will upon others</p>",
+    "b": "<p>Legal nature of a constitution</p>",
+    "c": "<p>Duties political parties demand of their registered members</p>",
+    "d": "<p>Duties an individual imposes on himself</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Power is the ability or capacity to impose one's will on others and make them act in a way they otherwise would not, if necessary by the use of sanctions or force.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40931",
+   "question": "<p>Prorogation is the bringing of a session of a parliament to an end through</p>",
+   "option": {
+    "a": "<p>Royal proclamation</p>",
+    "b": "<p>Final reading</p>",
+    "c": "<p>Guillotine</p>",
+    "d": "<p>Impeachment</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Prorogation means ending a session of parliament by an official authority, not by voting through all the normal steps.</p><p>Traditionally, it is done through a royal proclamation (or the head of state’s formal.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40932",
+   "question": "<p>The right of all eligible citizens to vote and be voted for is referred to as</p>",
+   "option": {
+    "a": "<p>Gender equality</p>",
+    "b": "<p>Political mandate</p>",
+    "c": "<p>Restricted franchise</p>",
+    "d": "<p>Universal suffrage</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Universal suffrage means all eligible adult citizens have the right to vote.</p><p>It also includes the right to contest elections, as long as the person meets the requirements.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40934",
+   "question": "<p>Values beliefs and orientation of a political system are internalized through</p>",
+   "option": {
+    "a": "<p>Political culture</p>",
+    "b": "<p>Political socialization</p>",
+    "c": "<p>Political developement</p>",
+    "d": "<p>Political power</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Political socialization is how people learn political values and attitudes from family, school, religion, friends, and the media.</p><p>That’s how the beliefs and orientation of a political system become part of people’s thinking.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40935",
+   "question": "<p>In a cabinet system, the legislature comprises of the</p>",
+   "option": {
+    "a": "<p>Prime minister and members of the parliament</p>",
+    "b": "<p>Prime minister and members of the jury</p>",
+    "c": "<p>Prime minister and ministers</p>",
+    "d": "<p>President and ministers</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a cabinet (parliamentary) system, the Prime Minister is part of the legislature because he comes from the parliament.</p><p>So the legislature is made up of the Prime Minister and the members of parliament.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40936",
+   "question": "<p>Occupational pressure groups pursue their objectives mainly by</p>",
+   "option": {
+    "a": "<p>Issuing ultimatums and embarking on strikes</p>",
+    "b": "<p>Alienating the government</p>",
+    "c": "<p>Embarking on guerrilla warfare</p>",
+    "d": "<p>Contesting elections</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Occupational pressure groups (like labour unions) usually use threats of strikes, protests, and negotiations to push their demands.</p><p>They don’t normally fight wars or contest elections as their main method.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40939",
+   "question": "<p>The committee that scrutinizes budget proposals in the legislature is the</p>",
+   "option": {
+    "a": "<p>Rules and Business Committee</p>",
+    "b": "<p>Public Accounts Committee</p>",
+    "c": "<p>Finance Committee</p>",
+    "d": "<p>Appropriation Committee</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Appropriation Committee looks closely at the government’s budget plans and how money will be shared among ministries.</p><p>It helps the legislature check and approve budget proposals properly.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40940",
+   "question": "<p>Democracy is a system of government that is</p>",
+   "option": {
+    "a": "<p>Constituted by the will of the majority of the citizens</p>",
+    "b": "<p>Imposed on the majority of the citizens</p>",
+    "c": "<p>Designed to favour the elite</p>",
+    "d": "<p>Put in place to favour the party caucus</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Democracy means the people choose their leaders and policies through voting and participation.</p><p>So it is based on what the majority of citizens want, not force or elite control</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40942",
+   "question": "<p>Collective ownership of property is associated with</p>",
+   "option": {
+    "a": "<p>Feudalism</p>",
+    "b": "<p>Communism</p>",
+    "c": "<p>Mercantilism</p>",
+    "d": "<p>Capitalism</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In communism, property and major resources are owned by the community or the state, not mainly by private individuals.</p><p>The idea is that wealth should be shared more equally</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40945",
+   "question": "<p>The agency responsible for investigating allegations of maladministration in the civil service is the</p>",
+   "option": {
+    "a": "<p>Federal Civil Service Commission</p>",
+    "b": "<p>Code of Conduct Bureau</p>",
+    "c": "<p>Public Complaints Commission</p>",
+    "d": "<p>Federal Character Commission</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Public Complaints Commission is an ombudsman.</p><p>It receives and investigates complaints about unfair treatment in public offices.</p><p>It handles cases of maladministration in the civil service.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40946",
+   "question": "<p>A political entity that possesses independence is a</p>",
+   "option": {
+    "a": "<p>Community</p>",
+    "b": "<p>Nation</p>",
+    "c": "<p>Society</p>",
+    "d": "<p>State</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A state is a political entity with its own government, territory, population, and full independence (so it controls itself).</p><p>A nation or community may share culture, but they may not be independent.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40948",
+   "question": "<p>The principle that advocates strict adherence to the fundamental laws of a country is</p>",
+   "option": {
+    "a": "<p>Constitutionalism</p>",
+    "b": "<p>Individual responsibility</p>",
+    "c": "<p>Absolutism</p>",
+    "d": "<p>Collective responsibility</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Constitutionalism means government and citizens must obey the constitution and the basic laws of the country.</p><p>It supports rule of law and prevents leaders from acting anyhow.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40951",
+   "question": "<p>One advantage of the unitary system over the federal system is the</p>",
+   "option": {
+    "a": "<p>Bureaucratic nature</p>",
+    "b": "<p>Cost effectiveness</p>",
+    "c": "<p>Small membership</p>",
+    "d": "<p>Ratification of appointments</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In a unitary system, power is centralized.</p><p>There are no many levels of government doing the same work, which reduces duplication. </p><p>Because there are fewer separate governments to fund (compared to federalism), it is usually cheaper to run and manage.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40953",
+   "question": "<p>Nigeria teamed up with other developing countries to assert a neutral posture under the platform of</p>",
+   "option": {
+    "a": "<p>Nationalist Movement</p>",
+    "b": "<p>Pan-African Movement</p>",
+    "c": "<p>Non-aligned Movement</p>",
+    "d": "<p>Negritude Movement</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Non-aligned Movement is a group of countries that chose not to side fully with major power blocs.</p><p>It helped developing countries maintain a neutral posture in global politics.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40954",
+   "question": "<p>Nigeria's membership of the UN complements her foreign policy in the area of</p>",
+   "option": {
+    "a": "<p>Bilateral diplomacy</p>",
+    "b": "<p>Regional diplomacy</p>",
+    "c": "<p>Sub-regional diplomacy</p>",
+    "d": "<p>Multilateral diplomacy</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The United Nations is a global organization where many countries relate together at the same time.</p><p>So Nigeria’s membership supports foreign policy through multilateral diplomacy.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40955",
+   "question": "<p>The set of policies on the basis of which countries interact with one another is called</p>",
+   "option": {
+    "a": "<p>Constructive engagement policy</p>",
+    "b": "<p>Socio-economic policy</p>",
+    "c": "<p>National policy</p>",
+    "d": "<p>Foreign policy</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Foreign policy is the set of plans and actions a country uses in dealing with other countries.</p><p>It guides diplomacy, cooperation, and conflict management internationally.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40956",
+   "question": "<p>Nigeria's commitment to the liberation of Africa could best be seen in her policy towards</p>",
+   "option": {
+    "a": "<p>Namibia and Mozambique</p>",
+    "b": "<p>The Congo and Zimbabwe</p>",
+    "c": "<p>Sierra Leone and Chad</p>",
+    "d": "<p>South Africa and Angola</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Nigeria strongly supported the anti-apartheid struggle in South Africa.</p><p>Nigeria also backed liberation movements in Angola.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40958",
+   "question": "<p>A state with a hegemonic political party is one in which</p>",
+   "option": {
+    "a": "<p>There is one dominant party</p>",
+    "b": "<p>There is no opposition party</p>",
+    "c": "<p>There is only one party</p>",
+    "d": "<p>Other parties are officially recognized</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A hegemonic party system allows other parties to exist.</p><p>However, one party remains overwhelmingly dominant in power and elections.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40959",
+   "question": "<p>In order to dispense justice impartially, the judiciary primarily needs</p>",
+   "option": {
+    "a": "<p>Discipline</p>",
+    "b": "<p>Logistics</p>",
+    "c": "<p>Motivation</p>",
+    "d": "<p>Independence</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The judiciary must be free from control or pressure by the executive or legislature.</p><p>This freedom helps judges make fair decisions based only on the law.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40961",
+   "question": "<p>Citizenship of a state by descent requires that</p>",
+   "option": {
+    "a": "<p>One is born and bred in the state</p>",
+    "b": "<p>One's mother was born in the state</p>",
+    "c": "<p>One's grand parents were citizens of the state</p>",
+    "d": "<p>One is domiciled in that state</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Citizenship by descent is gained through family lineage.</p><p>It is based on the nationality of one’s parents.</p><p>It is not determined by place of birth or residence.</p><p>This means citizenship comes from blood relationship rather than location.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40962",
+   "question": "<p>The consciousness of a common identity of a people is called</p>",
+   "option": {
+    "a": "<p>Nationalism</p>",
+    "b": "<p>Integration</p>",
+    "c": "<p>indoctrination</p>",
+    "d": "<p>Emancipation</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Nationalism is the feeling of shared identity and unity among a people.</p><p>It is based on common history, culture, language, or territory.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40963",
+   "question": "<p>The executive checks the excesses of the legislature through</p>",
+   "option": {
+    "a": "<p>Assent to bills</p>",
+    "b": "<p>The use of veto power</p>",
+    "c": "<p>The ratification of treaties</p>",
+    "d": "<p>Issuance of orders</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Veto power allows the executive to reject a bill passed by the legislature.</p><p>This prevents the legislature from passing laws without executive restraint.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40966",
+   "question": "<p>A prominent feature of a presidential system of government is</p>",
+   "option": {
+    "a": "<p>Dual executive</p>",
+    "b": "<p>Vote of no confidence</p>",
+    "c": "<p>The rule of law</p>",
+    "d": "<p>Separation of powers</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A presidential system clearly separates the executive, legislature, and judiciary.</p><p>Dual executive and vote of no confidence are features linked more to parliamentary systems.</p><p>While rule of law applies to many systems.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40967",
+   "question": "<p>Fascism as an ideology facilitates</p>",
+   "option": {
+    "a": "<p>Totalitarianism</p>",
+    "b": "<p>Socialism</p>",
+    "c": "<p>Communalism</p>",
+    "d": "<p>Liberalism</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Fascism supports strong central control and one-party rule.</p><p>This often leads to totalitarian leadership with limited freedoms.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40968",
+   "question": "<p>A form of government in which the nobles rule for the benefit of all is</p>",
+   "option": {
+    "a": "<p>Monarchy</p>",
+    "b": "<p>Gerontocracy</p>",
+    "c": "<p>Aristocracy</p>",
+    "d": "<p>Plutocracy</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Aristocracy is a system where nobles or the privileged class rule, often claimed to be for the common good.</p><p>Monarchy is rule by a king or queen, gerontocracy is rule by the elderly, and plutocracy is rule by the rich.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_40969",
+   "question": "<p>Which of the following is a duty of an electoral commission</p>",
+   "option": {
+    "a": "<p>Registeration of political parties</p>",
+    "b": "<p>Creation of political parties</p>",
+    "c": "<p>Establishment of electoral tribunals</p>",
+    "d": "<p>Inauguration of the parliament</p>"
+   },
+   "answer": "a",
+   "solution": "<p>An electoral commission registers political parties and regulates election activities.</p><p>It does not create political parties, set up tribunals, or inaugurate parliament.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "government",
+   "section": ""
+  }
+ ]
+}

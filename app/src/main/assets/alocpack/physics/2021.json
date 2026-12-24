@@ -2,7 +2,7 @@
  "subject": "physics",
  "year": 2021,
  "fetchedAt": "2026-12-02T10:50:28.494712+00:00",
- "count": 40,
+ "count": 64,
  "data": [
   {
    "id": "d4db46b5-8929-4e27-b7ae-a001e1f472b8",
@@ -639,6 +639,390 @@
    },
    "answer": "a",
    "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_540",
+   "question": "A pair of physical quantities consisting of vectors only are",
+   "option": {
+    "a": "Acceleration and speed",
+    "b": "Velocity and distance",
+    "c": "Displacement and torque",
+    "d": "Momentum and power"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoListParagraph\">A vector quantity has both magnitude and direction,\r\ndisplacement is the distance moved in a specified direction, and torque is the\r\nturning effect brought about by a couple.</p><p class=\"MsoListParagraph\">Both quantities have directions making\r\nthem vector quantities.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_545",
+   "question": "The instruments used by the designers to obtain different colour patterns is called",
+   "option": {
+    "a": "Episcope",
+    "b": "Kaleidoscope",
+    "c": "Periscope",
+    "d": "Sextant"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraph\">A kaleidoscope is an optical instrument consisting of\r\ntwo or more reflecting surfaces. </p><p class=\"MsoListParagraph\">These surfaces are tilted towards each other\r\nat a certain angle to obtain symmetrical patterns when viewed from the other\r\nend. </p><p class=\"MsoListParagraph\">The tube with reflecting surfaces consists of colored pieces of glass. </p><p class=\"MsoListParagraph\">By\r\nrotating the tube, symmetrical images are created.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_546",
+   "question": "<p>I mass\r\n</p><p>II Density </p><p>\r\nIII Temperature </p><p>\r\nIV Nature of substance </p><p>\r\nwhich of the above affects diffusion?</p>",
+   "option": {
+    "a": "I , II and IV only",
+    "b": "II,III and IV only",
+    "c": "I,II,III and IV",
+    "d": "I and II only"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraph\">Rates of diffusion of a substance generally depend on\r\ndensity temp. and nature of substances II,III, and IV<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_548",
+   "question": "An object placed at the bottom of a well full clear water appears closer to the surface due to",
+   "option": {
+    "a": "Diffraction",
+    "b": "Reflection",
+    "c": "Refraction",
+    "d": "Polarization"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_550",
+   "question": "<p>I. Density of the liquid </p><p>\r\nII. Acceleration due to gravity </p><p>\r\nIII. Type of container of the liquid </p><p>\r\nIV. The constituents of the liquid </p><p>\r\nWhich of the above conditions will NOT  Affect the pressure of fluids ?</p>",
+   "option": {
+    "a": "I and III only",
+    "b": "II and III only",
+    "c": "III and IV only",
+    "d": "I and II only"
+   },
+   "answer": "c",
+   "solution": "<p>Pressure in a fluid is given by P = hpg.</p><p>∴ fluid pressure depends on the height of the liquid column, h, the density of liquid p, and acceleration of free fall g. it is therefore independent of the type of container and constituents of the liquid.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_551",
+   "question": "The thermometer whose reading is indicated by a change in colour of its thermometric property is the",
+   "option": {
+    "a": "Bi metallic strip thermometer",
+    "b": "Thermocouple",
+    "c": "Platinum resistant thermometer",
+    "d": "Optical pyrometer"
+   },
+   "answer": "d",
+   "solution": "<p>A pyrometer is an instrument for measuring high temperatures.</p><p>The optical pyrometer is one in which the luminous radiation from the hot body is compared with that from a known source.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_553",
+   "question": "Calculate the position of an object placed in front of a convex mirror having focal length of 12cm such that an image is formed 6cm away from the mirror",
+   "option": {
+    "a": "4.0cm",
+    "b": "3.0cm",
+    "c": "12.0cm",
+    "d": "9.0cm"
+   },
+   "answer": "c",
+   "solution": "<p>F = -12 cm, v = - 6 cm</p><p>1/v + 1/u =1/f</p><p>1/-6 + 1/u = 1/-12</p><p>1/u = 1/-12 + 1/6 = (1 + 2)/12 = 1/12</p><p>∴ u = 12 cm</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_554",
+   "question": "<p>An object is weighed at different locations on the earth.</p><p>What will be right observation ?</p>",
+   "option": {
+    "a": "Both the mass and weight vary",
+    "b": "The weight is constant while the mass varies",
+    "c": "The mass is constant while the weight varies",
+    "d": "Both the mass and the weight are constant"
+   },
+   "answer": "c",
+   "solution": "<p>According to Newton’s law of universal gravity, an object’s weight is proportional to the square of its mean distance (also called inverse square law). </p><p>This is why an object placed near the equator will be lighter than one placed near the pole. </p><p>The mass is constant while the weight varies.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_556",
+   "question": "The accurate measurement of the relative density of a substance in its powdered from is done with a beam balance and",
+   "option": {
+    "a": "An eureka can",
+    "b": "A density bottle",
+    "c": "A pipette",
+    "d": "A burette"
+   },
+   "answer": "b",
+   "solution": "<p>Since relative density = mass of a substance</p><p>The Mass of an equal volume of water relative density bottle should be used to determine the mass of the substance, and the mass of an equal volume of water by filling the bottle with the powder and water respectively and weighing with the beam balance</p><div><br></div>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_557",
+   "question": "<p>In Faraday's law of electrolysis, a graph of mass deposited against the quantity of electricity is plotted. </p><p>The slopes of the graph gives</p>",
+   "option": {
+    "a": "The current flowing",
+    "b": "The charged released",
+    "c": "The electrochemical equivalent",
+    "d": "The energy released"
+   },
+   "answer": "c",
+   "solution": "<p>In Faraday's law of electrolysis</p><p>M = It = Q</p><p>Where M is the mass of the substance deposit. </p><p>Q is the quantity of charge. </p><p>A graph of m against Q is a straight line passing through the origin with a slope equal to the electrochemical equivalent. Z</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_558",
+   "question": "Two inductors of inductances 5MH and 15MH  are connected in series and a current of 5 A flow through them. The total energy stored in the inductors is",
+   "option": {
+    "a": "0.25 J",
+    "b": "50.0J",
+    "c": "62.5J",
+    "d": "500.0J"
+   },
+   "answer": "a",
+   "solution": "<p>Total inductance, L = L1 + L2 = m</p><p>15 + 5 = 20mH = (20)H/1000</p><p>1 = 5A</p><p>The energy of the inductor, (1)/2 L I2</p><p>= (1)/2 X (20)/1000 X 5-2</p><p>= 0.25 J</p><div><br></div>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_561",
+   "question": "When the human eye is loses its power of accommodation, the defect is known as",
+   "option": {
+    "a": "Astigmatism",
+    "b": "Long sightedness",
+    "c": "Presbyopia",
+    "d": "Short sightedness"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoListParagraph\">Presbyopia is the gradual loss of your eye’s ability\r\nto focus on nearby objects. It’s a natural, often annoying part of aging.\r\n</p><p class=\"MsoListParagraph\">Presbyopia usually becomes noticeable in your early to mid-40s and continues to\r\nworsen until around age 65.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2412",
+   "question": "<p>Two spheres of masses 5.0 kg and 10.0kg are 0.3 m apart.</p><p>Calculate the force of attraction between them.</p>",
+   "option": {
+    "a": "<p>3.71 x 10<sup>-8</sup> N</p>",
+    "b": "<p>3.57 x 10<sup>-2</sup> N</p>",
+    "c": "<p>4.00 x 10<sup>2</sup> N&nbsp;</p>",
+    "d": "<p>3.50 x 10<sup>-10</sup> N</p>"
+   },
+   "answer": "a",
+   "solution": "<p>[G = 6.67 X 10–¹¹Nm² Kg²]</p><p>The force of attraction between the two spheres is given by&nbsp;</p><p>F (GM1 M2)/r² = (6.67 X 10–¹¹ X 5 X&nbsp; 10 ) /(0.3)²</p><p>= 3.71 X 10<sup>-8</sup>N.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2413",
+   "question": "<p>The values of x, y and z respectively in the expression&nbsp; M<sup>x</sup> L<sup>y</sup> T<sup>z</sup>&nbsp; for the universal gravitational constant G are&nbsp;</p>",
+   "option": {
+    "a": "<p>2,-3,-2</p>",
+    "b": "<p>-1, 3,-2</p>",
+    "c": "<p>-1,2, -3</p>",
+    "d": "<p>-2,-1,3</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">F ∝ <u>M1M2</u><br><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;r²</span></p><p class=\"MsoListParagraphCxSpFirst\"><span style=\"text-indent: -0.25in; font-size: 0.875rem; letter-spacing: 0.0312rem; font-family: Wingdings;\">ð<span style=\"font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 7pt; line-height: normal; font-family: &quot;Times New Roman&quot;;\">&nbsp;\r\n</span></span><span style=\"text-indent: -0.25in; font-size: 0.875rem; letter-spacing: 0.0312rem;\">F =&nbsp;<u> GM1M2</u><br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem; text-indent: -0.25in;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;r²</span></p><p class=\"MsoListParagraphCxSpMiddle\">Where F is the force of attraction<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">M1 and M2 are masses of the two bodies, r\r\nis the distance between them, and G is the universal gravitational constant</p><p class=\"MsoListParagraphCxSpMiddle\">∴ G =&nbsp;<u>&nbsp; &nbsp; Fr²&nbsp; &nbsp;<br></u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;M1M2</span></p><p class=\"MsoListParagraphCxSpMiddle\">∴ dimension for force, F = ML = MLT<sup>-2</sup><o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; T.T</p><p class=\"MsoListParagraphCxSpMiddle\"><span style=\"letter-spacing: 0.4992px;\">The dimension for G =&nbsp;</span></p><p class=\"MsoListParagraphCxSpMiddle\">&nbsp;&nbsp;<u> MLT<sup>-2</sup>L<sup>2</sup>&nbsp;</u> &nbsp; &nbsp; =&nbsp; &nbsp;<u> &nbsp; L³T<sup>-2</sup></u><br><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp; MM&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; M</span></p><p class=\"MsoListParagraphCxSpMiddle\"><o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\"><o:p>&nbsp;</o:p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; = M<sup>-1</sup>L<sup>3</sup>T<sup>-2</sup></span></p><p class=\"MsoListParagraphCxSpMiddle\"><o:p></o:p></p><p>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n</p><p class=\"MsoListParagraphCxSpLast\">In comparison with MxLyTz, the values for x,\r\ny and z = -1, 3, -2<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2414",
+   "question": "<p>If a load of mass 10N stretches a cord by 1.2cm, what is the total work done ?</p>",
+   "option": {
+    "a": "<p>6.0 x 10<sup>-2</sup> J</p>",
+    "b": "<p>7.6 x 10<sup>-2</sup> J</p>",
+    "c": "<p>1.8 x 10<sup>-2</sup> J</p>",
+    "d": "<p>6.6 x 10<sup>-2</sup> J</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Extension x = 1.2 cm = 0.012 m</p><p>Work done = ½ × F × x</p><p>= ½ × 10 × 0.012</p><p>= 5 × 0.012</p><p>= 0.06 J</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7315",
+   "question": "<p>In the circuit diagram of a transistor above the terminals P, Q and R represent&nbsp;</p>",
+   "option": {
+    "a": "<p>COLLECTOR, EMITTER and BASE&nbsp;</p>",
+    "b": "<p>EMITTER, BASE and COLLECTOR&nbsp;</p>",
+    "c": "<p>BASE, EMITTER and COLLECTOR&nbsp;</p>",
+    "d": "<p>BASE, COLLECTOR and EMITTER&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The fig above shows a conventional transistor, showing the three basic features, the Base, the Emitter, and the collector. </p><p>Thus comparing this with the figure in the question implies that P = Emitter, Q = Base, and R = collector<br></p>",
+   "image": "images/jambpro_physics_e95c38777b67e922.png",
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7317",
+   "question": "<p>From the diagram above, the inductive reactance and the resistance R are respectively&nbsp;</p>",
+   "option": {
+    "a": "<p>10Ω and 50Ω</p>",
+    "b": "<p>20Ω and 50Ω</p>",
+    "c": "<p>25Ω and 51Ω</p>",
+    "d": "<p>50Ω and 45Ω</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The inductive reactance is given as</p><p>Xl = 2πfl</p><p>= 2 x 50/π x 0.1</p><p>= 10Ω</p><p>Again from ohms law,</p><p>R = V/I = 75/1.5 = 50Ω</p><p>∴ Thus the inductive reactance and the resistance are respectively 10Ω, 50Ω</p>",
+   "image": "images/jambpro_physics_012e5991cc8ea8ef.png",
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7318",
+   "question": "<p>The diagram above shows plank RS pivoted at its centre of gravity O and is equilibrium with the weights P and Q. </p><p>If a weight 2P is added to P, the plank will be in equilibrium again by&nbsp;</p>",
+   "option": {
+    "a": "<p>Moving Q nearer to O&nbsp;</p>",
+    "b": "<p>Moving P nearer to O&nbsp;</p>",
+    "c": "<p>Adding a weight Q to Q&nbsp;</p>",
+    "d": "<p>Moving P further away from O&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>If 2P is added to P, the beam will bend at the R side. </p><p>So to keep it in equilibrium, P should be moved nearer to 0<br></p>",
+   "image": "images/jambpro_physics_1dd237a598d11ed9.png",
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7319",
+   "question": "<p>The diagram above is the heating curve for a solid, QR&nbsp; is&nbsp;</p>",
+   "option": {
+    "a": "<p>Melting region&nbsp;</p>",
+    "b": "<p>Boiling region&nbsp;</p>",
+    "c": "<p>Sublimation region&nbsp;</p>",
+    "d": "<p>Evaporating process&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoListParagraph\">At the melting point, there is no change in temperature<o:p></o:p></p>",
+   "image": "images/jambpro_physics_0f019c2173ea5fa8.png",
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7320",
+   "question": "<p>The two resistors in the circuit above are 3 &Omega; and 6 &Omega; in parallel, and the current from the cell is 4 A. Calculate the e.m.f of the cell if its internal resistance is negligible&nbsp;</p>",
+   "option": {
+    "a": "<p>12V&nbsp;</p>",
+    "b": "<p>8V</p>",
+    "c": "<p>2V</p>",
+    "d": "<p>36V</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">1/R = 1/R1 + 1/R2 = 1/3 + 1/6<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">= 3/6<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">∴ R = 6/3 = 2<o:p></o:p></p><p>\r\n\r\n\r\n\r\n\r\n\r\n</p><p class=\"MsoListParagraphCxSpLast\">E = I(R + r) = 4(2 + 0) = 8v<o:p></o:p></p>",
+   "image": "images/jambpro_physics_ea17e89acc134f54.png",
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7322",
+   "question": "<p>In the circuit above, three resistors, 2Ω, 4Ω, and 12Ω are connected in parallel and a 12V battery is connected across the combination. </p><p>The current flowing&nbsp; the 12Ω resistor is&nbsp;</p>",
+   "option": {
+    "a": "<p>3.2 A&nbsp;</p>",
+    "b": "<p>9.6 A&nbsp;</p>",
+    "c": "<p>14.4 A&nbsp;</p>",
+    "d": "<p>1.0 A&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>4 parallel arrangement of capacitors, different currents pass through them,&nbsp;&nbsp;</p><p>&nbsp; I=V/R</p><p>V=12V, R=12Ω</p><p>I = 12/12 </p><p>= 1.0A</p>",
+   "image": "images/jambpro_physics_af290a3ff0738ae0.jpg",
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7323",
+   "question": "<p>During the nuclear reactions described by&nbsp;<br><sup>&nbsp; 235</sup><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\"><sub>92</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W&nbsp;→ <sup>235</sup>&nbsp;</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\"><sub>93</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">X&nbsp;&nbsp;→ <sup>231</sup><sub>91</sub>Y, respectively&nbsp;</span></p><p>&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">β and&nbsp;</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">β</span><br></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">β&nbsp;</span><span style=\"letter-spacing: 0.4992px;\">and&nbsp;</span>α<br></p>",
+    "c": "<p>&nbsp;α<span style=\"letter-spacing: 0.4992px;\">&nbsp;and&nbsp;</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">β</span><br></p>",
+    "d": "<p>&nbsp;α and &nbsp;α&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">The decay process illustrated above shows\r\nthat the lost β -particle decays to the X by increasing its atomic number (\r\nfrom 92 to 93) and leaving mass no. unaffected. </p><p class=\"MsoListParagraphCxSpFirst\">Thereafter, x decayed by\r\n-α emission to give Y, by decreasing the mass no. by 2 ( from 93 to 91).<o:p></o:p></p><p>\r\n\r\n</p><p class=\"MsoListParagraphCxSpLast\">Thus, the emission is β and α particles\r\nrespectively<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7337",
+   "question": "<p>If a body of mass 5kg is thrown vertically upwards with velocity u, at what weight will the potential energy equal to the kinetic energy?</p>",
+   "option": {
+    "a": "<p>h =&nbsp;u<sup style=\"\">2</sup>/g&nbsp;</p>",
+    "b": "<p>h = u<sup style=\"\">2</sup>/4g&nbsp;</p>",
+    "c": "<p>h = 2u<sup style=\"\">2</sup>/g</p>",
+    "d": "<p>h = u<sup style=\"\">2</sup>&nbsp;/2g</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Total energy = 1/2 mu^2. Where PE = KE, each is half of that, 1/4 mu^2. So mgh = 1/4 mu^2, giving h = u^2/4g.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_14088",
+   "question": "<p>If a body of mass 5kg is thrown vertically upward with velocity u, at what height will the potential energy equal to the kinetic energy?</p>",
+   "option": {
+    "a": "<p>h = u<sup>2</sup>/g</p>",
+    "b": "<p>h = u<sup>2</sup>/4g</p>",
+    "c": "<p>h = 2u<sup>2</sup>/g</p>",
+    "d": "<p>h = u<sup>2</sup>/2g</p>"
+   },
+   "answer": "b",
+   "solution": "<p>From V² = U² + 2as</p><p>O = U² – 2gH, since at maximum height H, the final velocity, v = O.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When K.E = P.E</span></p><p>∴ H = (U)²/2g</p><p>Halfway is the height / 2</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PE = KE at (1)/2 H = (U)²/2g x (1/2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> = U²/ 4g</span></p>",
    "image": null,
    "examyear": "2021",
    "subject": "physics",

@@ -3,11 +3,17 @@ package com.example.ui.screens
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.imeNestedScroll
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
@@ -23,33 +29,58 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.listSaver
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.input.TextFieldValue
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import com.example.data.model.JambSubject
 
 /** Shown once on first launch; also reused by Settings for profile edits. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun OnboardingScreen(
     initialName: String = "",
     initialTarget: Int = 280,
     initialSubjects: List<String> = JambSubject.DEFAULT_FOUR,
     onSave: (String, Int, List<String>) -> Unit,
+    /**
+     * Whether this screen lifts itself above the keyboard. Keep `true` for the standalone
+     * first-launch route; pass `false` when the host already applies IME padding (the
+     * Settings route sits inside MainActivity's root Row, which owns `imePadding()`), so
+     * the editor is never padded twice.
+     */
+    applyImePadding: Boolean = true,
     modifier: Modifier = Modifier
 ) {
-    var name by remember { mutableStateOf(TextFieldValue(initialName)) }
-    var target by remember { mutableIntStateOf(initialTarget.coerceIn(160, 400)) }
-    var subjects by remember { mutableStateOf(initialSubjects.toSet()) }
+    var name by rememberSaveable { mutableStateOf(initialName) }
+    var target by rememberSaveable { mutableIntStateOf(initialTarget.coerceIn(160, 400)) }
+    var subjects by rememberSaveable(
+        stateSaver = listSaver<Set<String>, String>(
+            save = { it.toList() },
+            restore = { it.toSet() }
+        )
+    ) { mutableStateOf(initialSubjects.toSet()) }
+    val focusManager = LocalFocusManager.current
+    val imeModifier = if (applyImePadding) {
+        // Standalone first-launch route: outside the app Scaffold, so it lifts itself
+        // above the keyboard and lets the form scroll while typing.
+        Modifier
+            .imePadding()
+            .imeNestedScroll()
+    } else {
+        // Host already lifts content above the keyboard; adding imePadding here again
+        // would offset the form by 2x keyboard height.
+        Modifier
+    }
 
-    val scienceSubjects = listOf(
-        JambSubject.MATHEMATICS,
-        JambSubject.PHYSICS,
-        JambSubject.BIOLOGY,
-        JambSubject.CHEMISTRY
-    )
+    val electiveSubjects = JambSubject.entries.filter { it != JambSubject.ENGLISH }
+    val selectedElectiveCount = electiveSubjects.count { subjects.contains(it.slug) }
+    // English is locked in as the 4th subject, so exactly 3 electives are required;
+    // the preferences layer only persists a full 4-subject UTME combination.
+    val canSave = selectedElectiveCount == 3
 
     Scaffold(
         modifier = modifier.fillMaxSize(),
@@ -59,6 +90,8 @@ fun OnboardingScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
+                .consumeWindowInsets(innerPadding)
+                .then(imeModifier)
                 .verticalScroll(rememberScrollState())
                 .padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(20.dp)
@@ -89,11 +122,14 @@ fun OnboardingScreen(
                 ) {
                     OutlinedTextField(
                         value = name,
-                        onValueChange = { name = it },
+                        onValueChange = { if (it.length <= 40) name = it },
                         label = { Text("What should we call you?") },
                         placeholder = { Text("First name or nickname") },
                         singleLine = true,
-                        modifier = Modifier.fillMaxWidth()
+                        keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
+                        keyboardActions = KeyboardActions(onDone = { focusManager.clearFocus() }),
+                        modifier = Modifier.fillMaxWidth(),
+                        shape = RoundedCornerShape(12.dp)
                     )
 
                     Text(
@@ -128,12 +164,12 @@ fun OnboardingScreen(
                     verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     Text(
-                        text = "Your 4-Subject Combination",
+                        text = "Your UTME Subject Combination",
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.onSurface
                     )
                     Text(
-                        text = "Use of English is locked in. Pick 3 science subjects.",
+                        text = "Use of English is locked in. Pick any 3 electives.",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -148,14 +184,14 @@ fun OnboardingScreen(
                             modifier = Modifier.padding(12.dp)
                         )
                     }
-                    scienceSubjects.forEach { subject ->
+                    electiveSubjects.forEach { subject ->
                         val selected = subjects.contains(subject.slug)
                         OutlinedButton(
                             onClick = {
-                                subjects = if (selected) {
-                                    if (subjects.size > 1) subjects - subject.slug else subjects
-                                } else {
-                                    if (subjects.size < 4) subjects + subject.slug else subjects
+                                subjects = when {
+                                    selected -> subjects - subject.slug
+                                    selectedElectiveCount < 3 -> subjects + subject.slug
+                                    else -> subjects
                                 }
                             },
                             modifier = Modifier.fillMaxWidth(),
@@ -167,19 +203,35 @@ fun OnboardingScreen(
                             Text(if (selected) "✓ ${subject.displayName}" else subject.displayName)
                         }
                     }
+                    val remaining = (3 - selectedElectiveCount).coerceAtLeast(0)
+                    Text(
+                        text = when {
+                            canSave -> "✓ 3 of 3 electives selected. Tap one to swap it out."
+                            remaining == 1 -> "Select 1 more elective subject to continue."
+                            else -> "Select $remaining more elective subjects to continue."
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = if (canSave) {
+                            MaterialTheme.colorScheme.primary
+                        } else {
+                            MaterialTheme.colorScheme.onSurfaceVariant
+                        }
+                    )
                 }
             }
 
             Button(
                 onClick = {
-                    val finalName = name.text.trim().ifBlank { "Student" }
-                    val finalSubjects = (setOf(JambSubject.ENGLISH.slug) + subjects).take(4)
-                    onSave(finalName, target, finalSubjects)
+                    val finalName = name.trim().ifBlank { "Student" }
+                    val pickedElectives = electiveSubjects
+                        .filter { subjects.contains(it.slug) }
+                        .map { it.slug }
+                    onSave(finalName, target, listOf(JambSubject.ENGLISH.slug) + pickedElectives)
                 },
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(bottom = 24.dp),
-                enabled = subjects.size <= 4
+                enabled = canSave
             ) {
                 Text("Start Preparing")
             }

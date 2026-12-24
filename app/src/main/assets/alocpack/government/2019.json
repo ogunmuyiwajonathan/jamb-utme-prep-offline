@@ -1,0 +1,680 @@
+{
+ "subject": "government",
+ "year": 2019,
+ "fetchedAt": "2026-12-22T22:12:08.145704+00:00",
+ "count": 42,
+ "data": [
+  {
+   "id": "901d316c-fa6b-4e80-b06d-b5d22e18808c",
+   "question": "In a democratic system _______",
+   "option": {
+    "a": "Majority Vote",
+    "b": "Legal Sovereignty shouldn't be unquestionable",
+    "c": "Electoral college is always necessary",
+    "d": "Minority vote but majority rule"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "dd2a14e2-fa39-4e12-b3d6-b3ef9914a6ec",
+   "question": "That type of sovereignty that thrives on legitimacy is__________",
+   "option": {
+    "a": "external sovereignty",
+    "b": "vested on any form of government",
+    "c": "legal sovereignty",
+    "d": "within the people's mandate"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "e92a30cc-220d-4ec2-916d-7a0b394b1c4f",
+   "question": "The right of a citizen to seek redress means the right to________",
+   "option": {
+    "a": "fair hearing",
+    "b": "free access to legal materials",
+    "c": "seek an appeal under another judgement",
+    "d": "exercise his political liberty"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "58b7fa2a-501a-4596-aa99-62c85517bc9c",
+   "question": "An order compelling a lower court or public corporation to perform in accordance with legitimacy is called_________",
+   "option": {
+    "a": "the writ of mandamus",
+    "b": "the great writ",
+    "c": "the writ of ombudsman",
+    "d": "none of the above"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "0379117b-3619-43b7-836d-3196cda0e9e5",
+   "question": "A form of government which has its slogan to be 'ruling of the best' is__________",
+   "option": {
+    "a": "democracy",
+    "b": "aristocracy",
+    "c": "timocracy",
+    "d": "plutocracy"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "2764fe69-d7fe-41f3-b50e-572502e67c34",
+   "question": "Deconcentration of power means the_______",
+   "option": {
+    "a": "sharing of powers among tiers of government",
+    "b": "creation of semi autonomous units to govern other parts of a state",
+    "c": "process of setting strategies or policies for the subsidiary territories in the state by putting recognized personnel in place",
+    "d": "act of delegating powers and authority to component units that exist in a state"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "46ad5608-648e-4178-a144-877c2d529027",
+   "question": "The concept of the independence of the judiciary means that________",
+   "option": {
+    "a": "The judiciary must not attempt to meddle into legislative and executive affairs",
+    "b": "The powers of the courts can not be subjected of executive re-assessment",
+    "c": "The sanctity of the office of the Judges and Justices must be preserved without prejudice",
+    "d": "All means of legislative or executive influence on judicial decision making must be disabled"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "34df4f84-7470-4814-a377-901cb28b5d8a",
+   "question": "The political party serves as________",
+   "option": {
+    "a": "A platform upon which the rights and liberties of the people can be attained",
+    "b": "The group aggregating the interest of all in the state",
+    "c": "A platform for rebelling against military rule",
+    "d": "A platform for interest representation"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "5ab2d2d8-6d68-47d0-935f-b9a3760adeb2",
+   "question": "A party can be said to have national outlook if________",
+   "option": {
+    "a": "it is ethnic based but has branches all over the state",
+    "b": "its membership cut across ethnic boundaries",
+    "c": "it is registered by the electoral commission as a national party",
+    "d": "it is headed by individuals who are famous within and without the country"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "7e960b33-8995-47a1-a1ba-140c7188b9ff",
+   "question": "Argumentation, negotiation and deliberation on the subject matter of a bill begins at the_______",
+   "option": {
+    "a": "third stage",
+    "b": "first reading",
+    "c": "committee stage",
+    "d": "second reading"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "4eed32c1-8a20-4549-ac7e-40d8d3da81e9",
+   "question": "A vote of no confidence means______",
+   "option": {
+    "a": "the same as impeachment in a presidential system",
+    "b": "the ability of the head of state to dissolve the parliament when collective responsibility fails to hold",
+    "c": "the act of showing disapproval to the prime minister having breached the collective responsibility doctrine",
+    "d": "the disapproval with dismissal in effect, the ministers and its head"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "4da170ef-2611-4a5e-a572-9317cca16a42",
+   "question": "A cabinet reshuffle takes place......",
+   "option": {
+    "a": "only when a motion of no confidence is passed",
+    "b": "when dissolution is held",
+    "c": "when prorogation and collective responsibility have their way",
+    "d": "when the shadow cabinet fails in its effectiveness"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "5795a994-2565-45c1-a3f3-12cc0c7de426",
+   "question": "Popular political participation means________",
+   "option": {
+    "a": "having majority of the people partaking in politics",
+    "b": "having a good number of voters in the electoral process",
+    "c": "the aggregate efforts of more than half of the citizens to partake in public debate and politics",
+    "d": "the sum total of all activities exerted by the majority with enthusiasm actively involving in all aspects of their political sphere"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "5bac1aea-0ecc-4bf8-8941-f9e19a1cfca0",
+   "question": "The area from which one or more members or representatives are elected in public offices is called the electoral ........",
+   "option": {
+    "a": "College",
+    "b": "Constituency",
+    "c": "Ward",
+    "d": "District"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "abdb0fe5-610d-4279-b295-f3e99770c8fb",
+   "question": "Citizenship by naturalization________",
+   "option": {
+    "a": "is the same as citizenship by marriage and registeration",
+    "b": "refers to the process of attaining citizenship through honorary means",
+    "c": "is the act of a non-citizen having satisfied the constitutional criteria becoming a legal member of a state",
+    "d": "is the medium by which an alien through the judiciary receives certification and attains citizenship by birth"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "85c96f2f-87d1-4ac7-88d4-f9bf79a4390b",
+   "question": "The last measure used by the pressure groups issuing a condition to be satisfied within a stipulated time is called_______",
+   "option": {
+    "a": "Lobbying",
+    "b": "Ultimatum",
+    "c": "Dialogue",
+    "d": "Strike"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "ae65b4ee-8b1c-407b-9b92-9812e000db10",
+   "question": "Generally, a political party with only manifestoes without fulfilment is a/an _____",
+   "option": {
+    "a": "conservative party",
+    "b": "elitist party",
+    "c": "theocratic party",
+    "d": "republican party"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "5d4ca5a8-399c-4870-854f-5cf977ce4e51",
+   "question": "A form of government organized by a council of military officers is called______",
+   "option": {
+    "a": "Militocracy",
+    "b": "Stratocracy",
+    "c": "Military Junta",
+    "d": "Mobocracy"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "0e277309-6b02-43e0-9ddb-55aff6a0376e",
+   "question": "The non-stratified society in the pre-colonial era was that of the ........ where decisions were made________",
+   "option": {
+    "a": "Yoruba, by the Oyomesi",
+    "b": "Igbo, by consensus",
+    "c": "Hausa/Fulani, by the Emir",
+    "d": "Igbo, by the Okpara"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "6ac34c71-67cb-473e-bec6-8ed13d288b91",
+   "question": "The Hausa/Fulani Empire as a result of its heterogeneous population adopted_________",
+   "option": {
+    "a": "A unitary system where full concentration of power prevailed",
+    "b": "A federal structure where powers were decentralized although autocratic",
+    "c": "A quasi federal structure with devolution",
+    "d": "A partial federal set up with deconcentration"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "bf206e1b-cc7f-4813-a1a9-9411e97d25b0",
+   "question": "Twelve States creation is a known achievement of the ... Regime",
+   "option": {
+    "a": "Abdulsalam Abubakar's",
+    "b": "Ibrahim Babaginda's",
+    "c": "Yakubu Gowon's",
+    "d": "Murtala Mohammed's"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "e4a0ee64-4d55-41bc-8f42-41eef96d801f",
+   "question": "The basis of the Nigerian foreign policy thrust particularly during the Independence Constitution era was ... in nature",
+   "option": {
+    "a": "afrocentric",
+    "b": "eurocentric",
+    "c": "neo-colonialistic",
+    "d": "anti-apartheid"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "5d0b3180-6998-4fc2-bf13-8f7d7fc1e883",
+   "question": "The Brussel conference in 1889/90 was based on______",
+   "option": {
+    "a": "putting an end to slave trade",
+    "b": "the scramble for Africa",
+    "c": "furthering the decision on colonialism as previously discussed in the Berlin conference",
+    "d": "deciding on how to penetrate Africa for economic adventurism"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "e2aefca5-103f-426e-8e9d-d6f38c98d11e",
+   "question": "According to Lewis Samuel, '________ is identified with pure conquest and unequivocal exploitation...'",
+   "option": {
+    "a": "Neo colonialism",
+    "b": "Progressive Imperialism",
+    "c": "Regressive Imperialism",
+    "d": "Colonialism"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "467636e0-2dbb-44e3-834a-0af706ad0f43",
+   "question": "One of the major defects of the Nigerian council which necessitated its replacement was that....",
+   "option": {
+    "a": "the meetings of the council were poorly attended",
+    "b": "the council could only make law for the southern protectorate",
+    "c": "the executive council was powerful than it",
+    "d": "the council was unrepresentative"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "74847f60-c170-41fb-b1ca-38e44fa8138e",
+   "question": "An important provision of the 1946 constitution was that it ........",
+   "option": {
+    "a": "conceived federalism for Nigeria",
+    "b": "introduced federalism in Nigeria",
+    "c": "introduced official majority in the legislative council for the 1st time",
+    "d": "for the 1st time, introduced the office of the head of government at the regional level"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "1accb0ec-0755-4f71-b30f-809603213d0e",
+   "question": "In the all-Nigerian constitutional conference of 1950_______",
+   "option": {
+    "a": "all official members of the legislative council participated",
+    "b": "it was resolved that the Nigerians federation be organized on ethnic basis",
+    "c": "it was concluded that a quasi-federal structure should be developed for colonial Nigeria",
+    "d": "all unofficial members of the legislative council participated"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "25ba042d-8f9a-4992-a338-ac348dc3734c",
+   "question": "Implementations of the target programmes of the government is the primary duty of the _____ a part of the _____",
+   "option": {
+    "a": "Courts; Judiciary",
+    "b": "Public Service; Civil Service",
+    "c": "Civil Service; Public Service",
+    "d": "Ministers; Ministry of Works"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "fc2556a0-b56a-4897-bd68-76f2e6a297fe",
+   "question": "The most recent target plans and agenda of the United Nations are known as the______",
+   "option": {
+    "a": "Resolution 2020",
+    "b": "Millenium Development Goals",
+    "c": "Agenda 2063",
+    "d": "Sustainable Development Goals"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "6e6419be-160c-47e5-96a4-f8052902c036",
+   "question": "The federal judge under the 1963 constitution could be removed by the______",
+   "option": {
+    "a": "2/3 majority of the National Assembly",
+    "b": "Federal Judicial Service Commission",
+    "c": "Nigerian Judicial Council",
+    "d": "Executive president"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "e20a8fba-b8b3-488a-afb3-92b537a91e2c",
+   "question": "Under the 1999 constitution, the Chief Law Officer and the Supreme Court Judge respectively are the_______",
+   "option": {
+    "a": "Chief Justice, Chief Judge",
+    "b": "Minister of Justice, Chief Judge",
+    "c": "Attorney-General, Chief Justice",
+    "d": "Chief Registrar of the Supreme Court, Chief Justice"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "f0ddfe8e-7634-4afd-a54b-f226c3c05f68",
+   "question": "Which of the following was not responsible for the coalition between A. G and N. C. N. C.?",
+   "option": {
+    "a": "The kano riot of 1953",
+    "b": "Awolowo's faction seeking to get N. P. C. out of power as opposed to Akintola's option",
+    "c": "contest for the federal election of 1964",
+    "d": "Akintola's faction which broke out of A. G. to form UPP"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "cbab43de-5d42-43a9-a865-2f823c9f97b6",
+   "question": "In the 4th republic, the political parties were______",
+   "option": {
+    "a": "NAP, PDP and APGA",
+    "b": "PDP, APP, AD",
+    "c": "UPGA, NNA, CAN",
+    "d": "PDP, APGA, AD"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "2381ddd3-f935-43ba-89e5-8c3490a9d025",
+   "question": "The Economic and Financials Crime Commission (EFCC) scope and nature of duty may not extend to_______",
+   "option": {
+    "a": "arresting suspects of cyber crime and online fraud",
+    "b": "arresting the giver and the taker in a corruption case",
+    "c": "conducting trials and punishing persons involved in corruption matters",
+    "d": "investigating cases of substance and drug abuse intersecting with money laundering"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "80597d62-f89c-461f-99d3-7136f6bab3e6",
+   "question": "The Green Revolution programme was the effected manifesto of the ........ in 1979",
+   "option": {
+    "a": "UPN",
+    "b": "NPN",
+    "c": "NPP",
+    "d": "GNPP"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "52caa0b4-94ae-460f-bdd1-df6801998394",
+   "question": "Nigeria's federalism is often considered a flaw along the standard test of the Classical federalism ideology labelled along with_______",
+   "option": {
+    "a": "Abraham Lincoln",
+    "b": "K.C Wheare",
+    "c": "Thomas Hobbes",
+    "d": "Aristotle"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "8626b7aa-1055-42bb-8b2f-5a566b4ec637",
+   "question": "The most representative organ of the united nations is the_______",
+   "option": {
+    "a": "General Assembly",
+    "b": "Security Council",
+    "c": "Economic and Social Council",
+    "d": "International Court of Justice"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "6523e3ff-60fa-4aef-8025-8fbf9158c32e",
+   "question": "Executive Council of the African Union makes decision by_______",
+   "option": {
+    "a": "1/3 majority vote",
+    "b": "discretion",
+    "c": "consensus",
+    "d": "the veto of the General Secretariat"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "d0ed249b-e56f-4b28-baa9-6a5ca0574e14",
+   "question": "Amendment of the U. N. O. charter is the duty of the ........",
+   "option": {
+    "a": "Security Council",
+    "b": "Secretariat",
+    "c": "General Assembly",
+    "d": "Trusteeship Councils"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "82ff2050-8f27-459b-87ca-f37e93dd3770",
+   "question": "The fact that the office of the Chairman is rotational in ECOWAS makes it a perfect example of a/an ........",
+   "option": {
+    "a": "Cartel",
+    "b": "Confederacy",
+    "c": "Economic and Egalitarian political mergers",
+    "d": "Collegiate"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_297",
+   "question": "<p>When a state is subject to no other authority, it is</p>",
+   "option": {
+    "a": "<p>Powerful</p>",
+    "b": "<p>Legitimate</p>",
+    "c": "<p>Federal</p>",
+    "d": "<p>Unitary</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A sovereign state has full power to govern itself.</p><p>It is not controlled by any other authority.</p><p>It makes its own laws and decisions.</p><p>Legitimacy means the state is accepted as rightful authority.</p><p>It is recognized both inside and outside the country.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_298",
+   "question": "<p>Ombudsman as an institution in Nigeria is known as the</p>",
+   "option": {
+    "a": "<p>Public complaint commission</p>",
+    "b": "<p>Code of conduct bureau</p>",
+    "c": "<p>Public service commission</p>",
+    "d": "<p>Political bureau</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The ombudsman investigates complaints against public officers.</p><p>It deals with injustice and unfair treatment.</p><p>It is also called the Public Complaints Commission.</p><p>It was created in October 1975 under Murtala Mohammed.</p><p>It helps to ensure fairness in government.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "government",
+   "section": "<p><br></p>"
+  }
+ ]
+}

@@ -1,648 +1,1256 @@
 {
-  "subject": "physics",
-  "year": 2023,
-  "fetchedAt": "2026-12-02T10:50:56.614274+00:00",
-  "count": 40,
-  "data": [
-    {
-      "id": "6ff1183c-add8-4938-827a-b842c4cb9ed7",
-      "question": "The property of wave shown in the diagram above is?",
-      "option": {
-        "a": "Diffraction",
-        "b": "Refraction",
-        "c": "Polarisation",
-        "d": "Interference"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/physics_physics_6ff1183c-add8-4938-827a-b842c4cb9ed7.png",
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "cc7362b7-3668-4ee5-8e66-eabad0acffc1",
-      "question": "Which of the following statements regarding the application of electrical conduction via gases is/are correct?\nElectrical conduction in gas is applied in:\n(i) The identification of gases\n(ii) Lighting/fluorescent tubes\n(iii) Neon signs/Advertising industry\n(iv) Cathode ray oscilloscope/T.V. tubes",
-      "option": {
-        "a": "(i), (iii) and (iv) only",
-        "b": "(i), (ii), (iii) and (iv)",
-        "c": "(ii), (iii) and (iv) only",
-        "d": "(i), (ii) and (iii) only"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "a3b9f710-bc7f-4007-add5-8bfc26dba2d4",
-      "question": "Find the tension in the two cords shown in the figure above. Neglect the mass of the cords, and assume that the angle is 38° and the mass m is 220 kg\n[Take g = 9.8 ms⁻²]",
-      "option": {
-        "a": "T₁ = 2864 N, T₂= 3612 N",
-        "b": "T₁= 3612 N, T₂ = 2864 N",
-        "c": "T₁= 3502 N, T₂= 2760 N",
-        "d": "T₁ = 2760 N, T₂ = 3502 N"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/physics_physics_a3b9f710-bc7f-4007-add5-8bfc26dba2d4.png",
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "79277273-7505-47cf-a2e3-a408667086d1",
-      "question": "A missile is launched with a speed of 75 ms-1 at an angle of 22° above the surface of a warship. Find the horizontal range achieved by the missile. Ignore the effects of air resistance.\n\n[Take g = 10 ms⁻²]",
-      "option": {
-        "a": "195",
-        "b": "271 m",
-        "c": "391 m",
-        "d": "136 m"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "6f5a8df2-287f-485c-842a-22b3ae693b9f",
-      "question": "On a particular hot day, the temperature is 40°C and the partial pressure of water vapor in the air is 38.8 mmHg. What is the relative humidity?",
-      "option": {
-        "a": "70",
-        "b": "62",
-        "c": "80",
-        "d": "42"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/physics_physics_6f5a8df2-287f-485c-842a-22b3ae693b9f.png",
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "fbce119f-7826-4777-a4a0-414085886bea",
-      "question": "Calculate the absolute pressure at the bottom of a lake at a depth of 32.8 m. Assume the density of the water is 1 × 10³ kgm⁻³ and the air above is at a pressure of 101.3 kPa. [Take g = 9.8 ms⁻²]",
-      "option": {
-        "a": "422.7 kPa",
-        "b": "220.14 kPa",
-        "c": "464.53 kPa",
-        "d": "321.74 kPa"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "d25b6113-9203-4907-85f9-70c87ea26335",
-      "question": "The terminals of a battery of emf 24.0 V and internal resistance of 1.0 Ω is connected to an external resistor 5.0 Ω. Find the terminal p.d.",
-      "option": {
-        "a": "18.0V",
-        "b": "12.0V",
-        "c": "16.0V",
-        "d": "20.0V"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "b56e2f7b-dd6a-4dde-ac53-de0a0ce60267",
-      "question": "A lorry accelerates uniformly in a straight line with acceleration of 4ms⁻² and covers a distance of 250 m in a time interval of 10 s. How far will it travel in the next 10 s?",
-      "option": {
-        "a": "650 m",
-        "b": "900 m",
-        "c": "800 m",
-        "d": "250 m"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "6ab2121b-f57a-4876-b326-6c1705470953",
-      "question": "The half life of a radioactive material is 12 days. Calculate the decay constant.",
-      "option": {
-        "a": "0.8663 day⁻¹",
-        "b": "0.04331 day⁻¹",
-        "c": "0.17325 day⁻¹",
-        "d": "0.05775 day⁻¹"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "756d1cb8-715a-4397-a9cf-304bb343c1c5",
-      "question": "The number of holes in an intrinsic semiconductor",
-      "option": {
-        "a": "s not equal to the number of free electrons",
-        "b": "is greater than the number of free electrons",
-        "c": "is equal to the number of free electrons",
-        "d": "is less than the number of free electrons"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "866ddc5e-6b63-411f-96d5-0270a44f93a9",
-      "question": "Name the type of equilibrium for each position of the ball",
-      "option": {
-        "a": "A - unstable, B - neutral, C - stable",
-        "b": "A - stable, B - neutral, C - unstable",
-        "c": "A - stable, B - unstable, C - neutral",
-        "d": "A - unstable, B - stable, C - neutral"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/physics_physics_866ddc5e-6b63-411f-96d5-0270a44f93a9.jpg",
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "01f47840-7ba2-4840-bc25-31a520193d7d",
-      "question": "Rainbow formation is as a result of the combination of which of the following phenomena?\n(i) Reflection\n(ii) Dispersion\n(iii) Total internal reflection\n(iv) Refraction",
-      "option": {
-        "a": "(ii) and (iv) only",
-        "b": "(i), (iii) and (iv) only",
-        "c": "(ii), (iii) and (iv) only",
-        "d": "(i), (ii) and (iv) only"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "679fd34c-9fa8-47c0-939e-89c363af6d63",
-      "question": "The surface temperature of a swimming pool on a warm day is 25ºC and the temperature at the bottom is 15ºC. If the swimming pool has a surface area of 620 m² and a depth of 1.5m. Find the rate at which energy is transferred by conduction from the surface to the bottom of the swimming pool. [Thermal conductivity of water (k) = 0.6071 Wm⁻¹K⁻¹]",
-      "option": {
-        "a": "2.5 kW",
-        "b": "250 kW",
-        "c": "300 kW",
-        "d": "3.0 kW"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "6ff687c1-2dcb-4682-b0f1-c0bfea87269a",
-      "question": "Which process is responsible for production of energy in stars?",
-      "option": {
-        "a": "Nuclear reaction",
-        "b": "Nuclear fission",
-        "c": "Nuclear fusion",
-        "d": "Radioactive decay"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "0f86261f-03ef-469a-a8c2-8a81cface83d",
-      "question": "How much net work is required to accelerate a 1200 kg car from 10ms⁻¹ to 15ms⁻¹",
-      "option": {
-        "a": "1.95×10⁵ J",
-        "b": "1.35×10⁴ J",
-        "c": "7.5×10⁴ J",
-        "d": "6.0×10⁴ J"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "3fb6fc78-c527-4201-bae4-5bcd3194becb",
-      "question": "A wire of radius 0.2 mm is extended by 0.5% of its length when supported by a load of 1.5 kg. Determine the Young's modulus for the material of the wire. [Take g = 10 ms⁻²]",
-      "option": {
-        "a": "2.4×10¹⁰ (Nm⁻²)",
-        "b": "1.5×10¹⁰ (Nm⁻²)",
-        "c": "2.4×10⁹ (Nm⁻²)",
-        "d": "1.3×10¹⁰ (Nm⁻²)"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "a837df5c-e241-46bf-b542-711acfcd671d",
-      "question": "A man swung an object of mass 2 kg in a circular path with a rope 1.2 m long. If the object was swung at 120 rev/min, find the tension in the rope.",
-      "option": {
-        "a": "400",
-        "b": "288",
-        "c": "240",
-        "d": "379"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "c9db0a6b-80bc-4e72-830e-68b9f2dc2d34",
-      "question": "A 200 kg load is raised using a 110 m long lever as shown in the diagram above. The load is 10m from the pivot P. If the efficiency of the lever is 80%, find the effort E required to lift the load. [Take g = 10ms⁻²]",
-      "option": {
-        "a": "250 N",
-        "b": "300 N",
-        "c": "450 N",
-        "d": "200 N"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/physics_physics_c9db0a6b-80bc-4e72-830e-68b9f2dc2d34.jpg",
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "2a6a1d28-ebb5-4fe2-abd9-e50a7df5517f",
-      "question": "An air bubble of radius 4.5 cm initially at a depth of 12 m below the water surface rises to the surface. If the atmospheric pressure is equal to 10.34 m of water, the radius of the bubble just before it reaches the water surface is",
-      "option": {
-        "a": "6.43 cm",
-        "b": "8.24 cm",
-        "c": "4.26 cm",
-        "d": "5.82 cm"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "4b648b1e-f6f1-4ded-9d78-252f75917c47",
-      "question": "A parallel plate capacitor separated by an air gap is made of 0.8m² tin plates and 20 mm apart. It is connected to 120 V battery. What is the charge on each plate? Take εo = 8.85×10⁻¹²Fm⁻¹",
-      "option": {
-        "a": "3.54nC",
-        "b": "42.5nC",
-        "c": "35.4nC",
-        "d": "4.25nC"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "91e91854-0b79-4b9c-a425-56758b56ab3c",
-      "question": "What is the amount of heat required to raise the temperature of a 0.02 kg of ice cube from −10°C to 10°C ? [specific latent heat of fusion of ice = 3.34 x 10⁵ Jkg⁻¹, Specific heat capacity of water = 4200 Jkg⁻¹ k⁻¹, Specific heat capacity of ice = 2100 Jkg⁻¹ k⁻¹]",
-      "option": {
-        "a": "6680 J",
-        "b": "1680 J",
-        "c": "7520 J",
-        "d": "7940 J"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "7d053008-89aa-4bad-a363-a6574017726b",
-      "question": "Which of the following thermometers measures temperature from the thermal radiation emitted by objects?",
-      "option": {
-        "a": "Pyrometer thermometer",
-        "b": "Platinum resistance thermometer",
-        "c": "Thermocouple thermometer",
-        "d": "Constant pressure gas thermometer"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "99c77ab8-a22b-4418-92f0-816597673fa8",
-      "question": "A 400 N box is being pushed across a level floor at a constant speed by a force P of 100 N at an angle of 30.0° to the horizontal, as shown in the the diagram below. What is the coefficient of kinetic friction between the box and the floor?",
-      "option": {
-        "a": "0.19",
-        "b": "0.24",
-        "c": "0.4",
-        "d": "0.22"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/physics_physics_99c77ab8-a22b-4418-92f0-816597673fa8.png",
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "e62f288a-4bfc-4809-aff2-71ad41252a09",
-      "question": "Light of wavelength 589 nm in vacuum passes through a piece of fused quartz of index of refraction n = 1.458. What is the frequency of the light in fused quartz? [Speed of light c = 3.00×10⁸ms⁻¹]",
-      "option": {
-        "a": "5.09×10¹⁵Hz",
-        "b": "5.09×10¹⁴ Hz",
-        "c": "1.77×10¹⁵ Hz",
-        "d": "1.77×10¹⁴ Hz"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "aaee079e-6882-4f97-8233-bb80555d014a",
-      "question": "A simple pendulum, has a period of 5.77 seconds. When the pendulum is shortened by 3 m, the period is 4.60 seconds. Calculate the new length of the pendulum",
-      "option": {
-        "a": "5.23 m",
-        "b": "6.42 m",
-        "c": "4.87 m",
-        "d": "7.26 m"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "56a876d7-89fb-417c-b815-f5be6980dbee",
-      "question": "Three forces with magnitudes 16 N, 12 N and 21 N are shown in the diagram below. Determine the magnitude of their resultant force and angle with the x-axis",
-      "option": {
-        "a": "7.63N,61°",
-        "b": "8.71N,61°",
-        "c": "7.63N,29°",
-        "d": "8.71N,29°"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": "images/physics_physics_56a876d7-89fb-417c-b815-f5be6980dbee.png",
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "15fda0b7-de03-4ba7-931f-b10d97ce1570",
-      "question": "A travelling wave of amplitude 0.80 m has a frequency of 16 Hz and a wave speed of 20 ms⁻¹. Calculate the wave number of the wave.",
-      "option": {
-        "a": "3",
-        "b": "4",
-        "c": "5",
-        "d": "2"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "b744edcb-813c-4a6f-bbed-73658965d63f",
-      "question": "The near point of a patient's eye is 50.0 cm. What power (in diopters) must a corrective lens have to enable the eye to see clearly an object 25.0 cm away?",
-      "option": {
-        "a": "2 diopters",
-        "b": "2.5 diopters",
-        "c": "0.5 diopters",
-        "d": "3 diopters"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "d830bf6d-f155-48cd-8403-66adc72041d4",
-      "question": "Which of the following is/are not true about the heat capacity of a substance? (i) It is an intensive property (ii) Its S.I unit is jK⁻¹ (iii) It is an extensive property (iv) Its S.I unit is jkg⁻¹",
-      "option": {
-        "a": "(i) and (iii) only",
-        "b": "(i), (ii) and (iv) only",
-        "c": "(i) and (iv) only",
-        "d": "(ii) and (iii) only"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "6c96bbe1-cdc1-4565-9d60-d8e5ea4bd96c",
-      "question": "The pinhole camera works on",
-      "option": {
-        "a": "the principle of the reversibility of light",
-        "b": "the principle of the rectilinear propagation of light",
-        "c": "Huygen’s principle",
-        "d": "the principle of total internal reflection of light"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "6a440e00-e037-423f-aee3-ca00b5cf644f",
-      "question": "A step-down transformer is used on a 2.2 kV line to deliver 110 V. How many turns are on the primary windings if the secondary has 25 turns?",
-      "option": {
-        "a": "20",
-        "b": "250",
-        "c": "200",
-        "d": "500"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "64af10b2-73d1-4a7c-b314-cb2902205177",
-      "question": "A block of mass 0.5 kg is suspended at the 40 cm mark of a light metre rule AB that is pivoted at point E, the 90 cm mark, and is kept at equilibrium by a string attached at point D, the 60 cm mark, as shown in the figure above. Find the tension T in the string. [Take g = 10ms⁻²]",
-      "option": {
-        "a": "16.67N",
-        "b": "15.67N",
-        "c": "14.67N",
-        "d": "18.67N"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/physics_physics_64af10b2-73d1-4a7c-b314-cb2902205177.png",
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "8d82c08c-a768-47f3-ad79-ea0a8ef6d81e",
-      "question": "A 35 kΩ is connected in series with a resistance of 40 kΩ. What resistance R must be connected in parallel with the combination so that the equivalent resistance is equal to 25 kΩ?",
-      "option": {
-        "a": "40 kΩ",
-        "b": "37.5 kΩ",
-        "c": "45.5 kΩ",
-        "d": "30 kΩ"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "058960b8-be04-407a-91d3-f0b04815075f",
-      "question": "A piano wire 50 cm long has a total mass of 10 g and its stretched with a tension of 800 N. Find the frequency of the wire when it sounds its third overtone note.",
-      "option": {
-        "a": "800 Hz",
-        "b": "600 Hz",
-        "c": "400 Hz",
-        "d": "200 Hz"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "ee6dffb0-f6f6-4226-8f15-0ca7fc88510c",
-      "question": "An object is placed 35 cm away from a convex mirror with a focal length of magnitude 15 cm. What is the location of the image?",
-      "option": {
-        "a": "26.25 cm behind the mirror",
-        "b": "10.5 cm behind the mirror",
-        "c": "26.25 cm in front of the mirror",
-        "d": "10.5 cm in front of the mirror"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "d0662124-322c-4818-91df-ad1ff9b123e8",
-      "question": "A relative density bottle has a mass of 19 g when empty. When it is completely filled with water, its mass is 66 g. What will be its mass if completely filled with alcohol of relative density 0.8?",
-      "option": {
-        "a": "47 g",
-        "b": "52.8 g",
-        "c": "37.6 g",
-        "d": "56.6 g"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "9baafe0b-0e10-4393-ad57-b6e775a30e93",
-      "question": "How much work is done against the gravitational force on a 3.0 kg object when it is carried from the ground floor to the roof of a building, a vertical climb of 240 m?",
-      "option": {
-        "a": "7.2 kJ",
-        "b": "4.6 kJ",
-        "c": "6.8 kJ",
-        "d": "8.4 kJ"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "ccfc6d7b-674d-4e0f-a66b-ec26c90e0248",
-      "question": "A beam of light travelling in water is incident on a glass which is immersed in the water. The incident beam makes an angle of 40° with the normal. Calculate the angle of refraction in the glass. [Refractive index of water = 1.33, Refractive index of glass = 1.5]",
-      "option": {
-        "a": "29.36°",
-        "b": "25.37°",
-        "c": "37.21°",
-        "d": "34.75°"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "951e84a8-b481-45b7-8084-e302dad2170e",
-      "question": "An open-tube mercury manometer is used to measure the pressure in a gas tank. When the atmospheric pressure is 101,325 Pa, what is the absolute pressure in Pa in the tank if the height of the mercury in the open tube is 25 cm higher. density of mercury = 13600kg/m³, g=9.8m/s²",
-      "option": {
-        "a": "108,986 Pa",
-        "b": "165,238 Pa",
-        "c": "122,364 Pa",
-        "d": "134,645 Pa"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "2904ebab-f741-4d1e-a424-18a1446ec111",
-      "question": "The sensitivity of a thermometer is",
-      "option": {
-        "a": "All of the above",
-        "b": "how quickly a temperature change can be detected",
-        "c": "the difference between the maximum and the minimum temperature",
-        "d": "the smallest temperature change that can be detected or measured"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "physics",
-      "section": ""
-    }
-  ]
+ "subject": "physics",
+ "year": 2023,
+ "fetchedAt": "2026-12-02T10:50:56.614274+00:00",
+ "count": 78,
+ "data": [
+  {
+   "id": "6ff1183c-add8-4938-827a-b842c4cb9ed7",
+   "question": "The property of wave shown in the diagram above is?",
+   "option": {
+    "a": "Diffraction",
+    "b": "Refraction",
+    "c": "Polarisation",
+    "d": "Interference"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/physics_physics_6ff1183c-add8-4938-827a-b842c4cb9ed7.png",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "cc7362b7-3668-4ee5-8e66-eabad0acffc1",
+   "question": "Which of the following statements regarding the application of electrical conduction via gases is/are correct?\nElectrical conduction in gas is applied in:\n(i) The identification of gases\n(ii) Lighting/fluorescent tubes\n(iii) Neon signs/Advertising industry\n(iv) Cathode ray oscilloscope/T.V. tubes",
+   "option": {
+    "a": "(i), (iii) and (iv) only",
+    "b": "(i), (ii), (iii) and (iv)",
+    "c": "(ii), (iii) and (iv) only",
+    "d": "(i), (ii) and (iii) only"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a3b9f710-bc7f-4007-add5-8bfc26dba2d4",
+   "question": "Find the tension in the two cords shown in the figure above. Neglect the mass of the cords, and assume that the angle is 38° and the mass m is 220 kg\n[Take g = 9.8 ms⁻²]",
+   "option": {
+    "a": "T₁ = 2864 N, T₂= 3612 N",
+    "b": "T₁= 3612 N, T₂ = 2864 N",
+    "c": "T₁= 3502 N, T₂= 2760 N",
+    "d": "T₁ = 2760 N, T₂ = 3502 N"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/physics_physics_a3b9f710-bc7f-4007-add5-8bfc26dba2d4.png",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "79277273-7505-47cf-a2e3-a408667086d1",
+   "question": "A missile is launched with a speed of 75 ms-1 at an angle of 22° above the surface of a warship. Find the horizontal range achieved by the missile. Ignore the effects of air resistance.\n\n[Take g = 10 ms⁻²]",
+   "option": {
+    "a": "195",
+    "b": "271 m",
+    "c": "391 m",
+    "d": "136 m"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6f5a8df2-287f-485c-842a-22b3ae693b9f",
+   "question": "On a particular hot day, the temperature is 40°C and the partial pressure of water vapor in the air is 38.8 mmHg. What is the relative humidity?",
+   "option": {
+    "a": "70",
+    "b": "62",
+    "c": "80",
+    "d": "42"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/physics_physics_6f5a8df2-287f-485c-842a-22b3ae693b9f.png",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "fbce119f-7826-4777-a4a0-414085886bea",
+   "question": "Calculate the absolute pressure at the bottom of a lake at a depth of 32.8 m. Assume the density of the water is 1 × 10³ kgm⁻³ and the air above is at a pressure of 101.3 kPa. [Take g = 9.8 ms⁻²]",
+   "option": {
+    "a": "422.7 kPa",
+    "b": "220.14 kPa",
+    "c": "464.53 kPa",
+    "d": "321.74 kPa"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d25b6113-9203-4907-85f9-70c87ea26335",
+   "question": "The terminals of a battery of emf 24.0 V and internal resistance of 1.0 Ω is connected to an external resistor 5.0 Ω. Find the terminal p.d.",
+   "option": {
+    "a": "18.0V",
+    "b": "12.0V",
+    "c": "16.0V",
+    "d": "20.0V"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b56e2f7b-dd6a-4dde-ac53-de0a0ce60267",
+   "question": "A lorry accelerates uniformly in a straight line with acceleration of 4ms⁻² and covers a distance of 250 m in a time interval of 10 s. How far will it travel in the next 10 s?",
+   "option": {
+    "a": "650 m",
+    "b": "900 m",
+    "c": "800 m",
+    "d": "250 m"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6ab2121b-f57a-4876-b326-6c1705470953",
+   "question": "The half life of a radioactive material is 12 days. Calculate the decay constant.",
+   "option": {
+    "a": "0.8663 day⁻¹",
+    "b": "0.04331 day⁻¹",
+    "c": "0.17325 day⁻¹",
+    "d": "0.05775 day⁻¹"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "756d1cb8-715a-4397-a9cf-304bb343c1c5",
+   "question": "The number of holes in an intrinsic semiconductor",
+   "option": {
+    "a": "s not equal to the number of free electrons",
+    "b": "is greater than the number of free electrons",
+    "c": "is equal to the number of free electrons",
+    "d": "is less than the number of free electrons"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "866ddc5e-6b63-411f-96d5-0270a44f93a9",
+   "question": "Name the type of equilibrium for each position of the ball",
+   "option": {
+    "a": "A - unstable, B - neutral, C - stable",
+    "b": "A - stable, B - neutral, C - unstable",
+    "c": "A - stable, B - unstable, C - neutral",
+    "d": "A - unstable, B - stable, C - neutral"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/physics_physics_866ddc5e-6b63-411f-96d5-0270a44f93a9.jpg",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "01f47840-7ba2-4840-bc25-31a520193d7d",
+   "question": "Rainbow formation is as a result of the combination of which of the following phenomena?\n(i) Reflection\n(ii) Dispersion\n(iii) Total internal reflection\n(iv) Refraction",
+   "option": {
+    "a": "(ii) and (iv) only",
+    "b": "(i), (iii) and (iv) only",
+    "c": "(ii), (iii) and (iv) only",
+    "d": "(i), (ii) and (iv) only"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "679fd34c-9fa8-47c0-939e-89c363af6d63",
+   "question": "The surface temperature of a swimming pool on a warm day is 25ºC and the temperature at the bottom is 15ºC. If the swimming pool has a surface area of 620 m² and a depth of 1.5m. Find the rate at which energy is transferred by conduction from the surface to the bottom of the swimming pool. [Thermal conductivity of water (k) = 0.6071 Wm⁻¹K⁻¹]",
+   "option": {
+    "a": "2.5 kW",
+    "b": "250 kW",
+    "c": "300 kW",
+    "d": "3.0 kW"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6ff687c1-2dcb-4682-b0f1-c0bfea87269a",
+   "question": "Which process is responsible for production of energy in stars?",
+   "option": {
+    "a": "Nuclear reaction",
+    "b": "Nuclear fission",
+    "c": "Nuclear fusion",
+    "d": "Radioactive decay"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "0f86261f-03ef-469a-a8c2-8a81cface83d",
+   "question": "How much net work is required to accelerate a 1200 kg car from 10ms⁻¹ to 15ms⁻¹",
+   "option": {
+    "a": "1.95×10⁵ J",
+    "b": "1.35×10⁴ J",
+    "c": "7.5×10⁴ J",
+    "d": "6.0×10⁴ J"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "3fb6fc78-c527-4201-bae4-5bcd3194becb",
+   "question": "A wire of radius 0.2 mm is extended by 0.5% of its length when supported by a load of 1.5 kg. Determine the Young's modulus for the material of the wire. [Take g = 10 ms⁻²]",
+   "option": {
+    "a": "2.4×10¹⁰ (Nm⁻²)",
+    "b": "1.5×10¹⁰ (Nm⁻²)",
+    "c": "2.4×10⁹ (Nm⁻²)",
+    "d": "1.3×10¹⁰ (Nm⁻²)"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a837df5c-e241-46bf-b542-711acfcd671d",
+   "question": "A man swung an object of mass 2 kg in a circular path with a rope 1.2 m long. If the object was swung at 120 rev/min, find the tension in the rope.",
+   "option": {
+    "a": "400",
+    "b": "288",
+    "c": "240",
+    "d": "379"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "c9db0a6b-80bc-4e72-830e-68b9f2dc2d34",
+   "question": "A 200 kg load is raised using a 110 m long lever as shown in the diagram above. The load is 10m from the pivot P. If the efficiency of the lever is 80%, find the effort E required to lift the load. [Take g = 10ms⁻²]",
+   "option": {
+    "a": "250 N",
+    "b": "300 N",
+    "c": "450 N",
+    "d": "200 N"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/physics_physics_c9db0a6b-80bc-4e72-830e-68b9f2dc2d34.jpg",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "2a6a1d28-ebb5-4fe2-abd9-e50a7df5517f",
+   "question": "An air bubble of radius 4.5 cm initially at a depth of 12 m below the water surface rises to the surface. If the atmospheric pressure is equal to 10.34 m of water, the radius of the bubble just before it reaches the water surface is",
+   "option": {
+    "a": "6.43 cm",
+    "b": "8.24 cm",
+    "c": "4.26 cm",
+    "d": "5.82 cm"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4b648b1e-f6f1-4ded-9d78-252f75917c47",
+   "question": "A parallel plate capacitor separated by an air gap is made of 0.8m² tin plates and 20 mm apart. It is connected to 120 V battery. What is the charge on each plate? Take εo = 8.85×10⁻¹²Fm⁻¹",
+   "option": {
+    "a": "3.54nC",
+    "b": "42.5nC",
+    "c": "35.4nC",
+    "d": "4.25nC"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "91e91854-0b79-4b9c-a425-56758b56ab3c",
+   "question": "What is the amount of heat required to raise the temperature of a 0.02 kg of ice cube from −10°C to 10°C ? [specific latent heat of fusion of ice = 3.34 x 10⁵ Jkg⁻¹, Specific heat capacity of water = 4200 Jkg⁻¹ k⁻¹, Specific heat capacity of ice = 2100 Jkg⁻¹ k⁻¹]",
+   "option": {
+    "a": "6680 J",
+    "b": "1680 J",
+    "c": "7520 J",
+    "d": "7940 J"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7d053008-89aa-4bad-a363-a6574017726b",
+   "question": "Which of the following thermometers measures temperature from the thermal radiation emitted by objects?",
+   "option": {
+    "a": "Pyrometer thermometer",
+    "b": "Platinum resistance thermometer",
+    "c": "Thermocouple thermometer",
+    "d": "Constant pressure gas thermometer"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "99c77ab8-a22b-4418-92f0-816597673fa8",
+   "question": "A 400 N box is being pushed across a level floor at a constant speed by a force P of 100 N at an angle of 30.0° to the horizontal, as shown in the the diagram below. What is the coefficient of kinetic friction between the box and the floor?",
+   "option": {
+    "a": "0.19",
+    "b": "0.24",
+    "c": "0.4",
+    "d": "0.22"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/physics_physics_99c77ab8-a22b-4418-92f0-816597673fa8.png",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e62f288a-4bfc-4809-aff2-71ad41252a09",
+   "question": "Light of wavelength 589 nm in vacuum passes through a piece of fused quartz of index of refraction n = 1.458. What is the frequency of the light in fused quartz? [Speed of light c = 3.00×10⁸ms⁻¹]",
+   "option": {
+    "a": "5.09×10¹⁵Hz",
+    "b": "5.09×10¹⁴ Hz",
+    "c": "1.77×10¹⁵ Hz",
+    "d": "1.77×10¹⁴ Hz"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "aaee079e-6882-4f97-8233-bb80555d014a",
+   "question": "A simple pendulum, has a period of 5.77 seconds. When the pendulum is shortened by 3 m, the period is 4.60 seconds. Calculate the new length of the pendulum",
+   "option": {
+    "a": "5.23 m",
+    "b": "6.42 m",
+    "c": "4.87 m",
+    "d": "7.26 m"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "56a876d7-89fb-417c-b815-f5be6980dbee",
+   "question": "Three forces with magnitudes 16 N, 12 N and 21 N are shown in the diagram below. Determine the magnitude of their resultant force and angle with the x-axis",
+   "option": {
+    "a": "7.63N,61°",
+    "b": "8.71N,61°",
+    "c": "7.63N,29°",
+    "d": "8.71N,29°"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/physics_physics_56a876d7-89fb-417c-b815-f5be6980dbee.png",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "15fda0b7-de03-4ba7-931f-b10d97ce1570",
+   "question": "A travelling wave of amplitude 0.80 m has a frequency of 16 Hz and a wave speed of 20 ms⁻¹. Calculate the wave number of the wave.",
+   "option": {
+    "a": "3",
+    "b": "4",
+    "c": "5",
+    "d": "2"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "b744edcb-813c-4a6f-bbed-73658965d63f",
+   "question": "The near point of a patient's eye is 50.0 cm. What power (in diopters) must a corrective lens have to enable the eye to see clearly an object 25.0 cm away?",
+   "option": {
+    "a": "2 diopters",
+    "b": "2.5 diopters",
+    "c": "0.5 diopters",
+    "d": "3 diopters"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d830bf6d-f155-48cd-8403-66adc72041d4",
+   "question": "Which of the following is/are not true about the heat capacity of a substance? (i) It is an intensive property (ii) Its S.I unit is jK⁻¹ (iii) It is an extensive property (iv) Its S.I unit is jkg⁻¹",
+   "option": {
+    "a": "(i) and (iii) only",
+    "b": "(i), (ii) and (iv) only",
+    "c": "(i) and (iv) only",
+    "d": "(ii) and (iii) only"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6c96bbe1-cdc1-4565-9d60-d8e5ea4bd96c",
+   "question": "The pinhole camera works on",
+   "option": {
+    "a": "the principle of the reversibility of light",
+    "b": "the principle of the rectilinear propagation of light",
+    "c": "Huygen’s principle",
+    "d": "the principle of total internal reflection of light"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "6a440e00-e037-423f-aee3-ca00b5cf644f",
+   "question": "A step-down transformer is used on a 2.2 kV line to deliver 110 V. How many turns are on the primary windings if the secondary has 25 turns?",
+   "option": {
+    "a": "20",
+    "b": "250",
+    "c": "200",
+    "d": "500"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "64af10b2-73d1-4a7c-b314-cb2902205177",
+   "question": "A block of mass 0.5 kg is suspended at the 40 cm mark of a light metre rule AB that is pivoted at point E, the 90 cm mark, and is kept at equilibrium by a string attached at point D, the 60 cm mark, as shown in the figure above. Find the tension T in the string. [Take g = 10ms⁻²]",
+   "option": {
+    "a": "16.67N",
+    "b": "15.67N",
+    "c": "14.67N",
+    "d": "18.67N"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/physics_physics_64af10b2-73d1-4a7c-b314-cb2902205177.png",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "8d82c08c-a768-47f3-ad79-ea0a8ef6d81e",
+   "question": "A 35 kΩ is connected in series with a resistance of 40 kΩ. What resistance R must be connected in parallel with the combination so that the equivalent resistance is equal to 25 kΩ?",
+   "option": {
+    "a": "40 kΩ",
+    "b": "37.5 kΩ",
+    "c": "45.5 kΩ",
+    "d": "30 kΩ"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "058960b8-be04-407a-91d3-f0b04815075f",
+   "question": "A piano wire 50 cm long has a total mass of 10 g and its stretched with a tension of 800 N. Find the frequency of the wire when it sounds its third overtone note.",
+   "option": {
+    "a": "800 Hz",
+    "b": "600 Hz",
+    "c": "400 Hz",
+    "d": "200 Hz"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "ee6dffb0-f6f6-4226-8f15-0ca7fc88510c",
+   "question": "An object is placed 35 cm away from a convex mirror with a focal length of magnitude 15 cm. What is the location of the image?",
+   "option": {
+    "a": "26.25 cm behind the mirror",
+    "b": "10.5 cm behind the mirror",
+    "c": "26.25 cm in front of the mirror",
+    "d": "10.5 cm in front of the mirror"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d0662124-322c-4818-91df-ad1ff9b123e8",
+   "question": "A relative density bottle has a mass of 19 g when empty. When it is completely filled with water, its mass is 66 g. What will be its mass if completely filled with alcohol of relative density 0.8?",
+   "option": {
+    "a": "47 g",
+    "b": "52.8 g",
+    "c": "37.6 g",
+    "d": "56.6 g"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9baafe0b-0e10-4393-ad57-b6e775a30e93",
+   "question": "How much work is done against the gravitational force on a 3.0 kg object when it is carried from the ground floor to the roof of a building, a vertical climb of 240 m?",
+   "option": {
+    "a": "7.2 kJ",
+    "b": "4.6 kJ",
+    "c": "6.8 kJ",
+    "d": "8.4 kJ"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "ccfc6d7b-674d-4e0f-a66b-ec26c90e0248",
+   "question": "A beam of light travelling in water is incident on a glass which is immersed in the water. The incident beam makes an angle of 40° with the normal. Calculate the angle of refraction in the glass. [Refractive index of water = 1.33, Refractive index of glass = 1.5]",
+   "option": {
+    "a": "29.36°",
+    "b": "25.37°",
+    "c": "37.21°",
+    "d": "34.75°"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "951e84a8-b481-45b7-8084-e302dad2170e",
+   "question": "An open-tube mercury manometer is used to measure the pressure in a gas tank. When the atmospheric pressure is 101,325 Pa, what is the absolute pressure in Pa in the tank if the height of the mercury in the open tube is 25 cm higher. density of mercury = 13600kg/m³, g=9.8m/s²",
+   "option": {
+    "a": "108,986 Pa",
+    "b": "165,238 Pa",
+    "c": "122,364 Pa",
+    "d": "134,645 Pa"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "2904ebab-f741-4d1e-a424-18a1446ec111",
+   "question": "The sensitivity of a thermometer is",
+   "option": {
+    "a": "All of the above",
+    "b": "how quickly a temperature change can be detected",
+    "c": "the difference between the maximum and the minimum temperature",
+    "d": "the smallest temperature change that can be detected or measured"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20944",
+   "question": "<p>Which of the following quantities is a scaler?</p>",
+   "option": {
+    "a": "<p>Displacement</p>",
+    "b": "<p>Weight</p>",
+    "c": "<p>Mass</p>",
+    "d": "<p>Tension</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Mass is a scalar quantity because it has magnitude but no direction.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20945",
+   "question": "<p>I. Momentum</p><p>II. Electrical potential</p><p>III. Torque</p><p>IV. Kinetic energy</p><p>Which of the following combinations entirely consists of vector quantities?</p>",
+   "option": {
+    "a": "<p>I and II</p>",
+    "b": "<p>I and III</p>",
+    "c": "<p>II and III</p>",
+    "d": "<p>II and IV</p>"
+   },
+   "answer": "b",
+   "solution": "<p>I. Momentum is a vector quantity because it has both magnitude and direction (it is the product of mass and velocity, which is a vector).</p><p>III. Torque is also a vector quantity because it represents a force causing a rotation and has both magnitude and direction (it's the cross product of the radius vector and force vector).</p><p>II. Electrical potential is a scalar quantity because it only has magnitude and no direction.</p><p>IV. Kinetic energy is a scalar quantity because it is defined by the magnitude of the velocity squared and the mass, and does not have direction.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20946",
+   "question": "<p>The two motion types exhibited by a rolling car tyre down an inclined plane are?</p>",
+   "option": {
+    "a": "<p>Rotational and oscillatory&nbsp;</p>",
+    "b": "<p>Rotational and random&nbsp;</p>",
+    "c": "<p>Translational and rotational</p>",
+    "d": "<p>Translational and oscillatory&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A rolling tire moves down the incline translating its position in space (moving down the slope) while simultaneously rotating around its axis.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20947",
+   "question": "<p>A particle slows down from a velocity of 10ms<sup>-1</sup> at 2ms<sup>-2</sup> to come to rest after 4seconds. The displacement of the particle in the last second of the motion is&nbsp;</p>",
+   "option": {
+    "a": "<p>3m</p>",
+    "b": "<p>9m</p>",
+    "c": "<p>21m</p>",
+    "d": "<p>24m</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Initial velocity (u) = 10 m/s</p><p>Deceleration (a) = -2 m/s²</p><p>Time to come to rest (t) = 4 seconds</p><p>Final velocity (v) after 3 seconds: v = u + at = 10 + (-2)(3) = 4 m/s</p><p>Using the equation of motion for the last second (from t = 3s to t = 4s), the displacement (s) in the last second when the velocity is decreasing from 4 m/s to 0 m/s with a deceleration of 2 m/s²:</p><p>s = ut + (1/2)at²</p><p>s = 4(1) + 1/2(-2)(1)²</p><p>s = 4 - 1</p><p>s = 3 m</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20948",
+   "question": "<p>Determine the acceleration(in ms<sup>-2</sup>) between two points on V - T graph, which have coordinates (5s, 10ms<sup>-1</sup>) and (15s, 25ms<sup>-1</sup>)</p>",
+   "option": {
+    "a": "<p>1.0</p>",
+    "b": "<p>1.5</p>",
+    "c": "<p>2.5</p>",
+    "d": "<p>3.0</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The acceleration can be found by calculating the change in velocity divided by</p><p> the change in time from the given points on the V-T (velocity-time) graph.</p><p>Change in velocity (Δv)</p><p> = final velocity - initial velocity</p><p> = 25 ms<sup>-1</sup> - 10 ms<sup>-1</sup></p><p>= 15 ms<sup>-1</sup></p><p>Change in time (Δt)</p><p> = final time - initial time </p><p>= 15&nbsp; - 5&nbsp; = 10 s</p><p>Acceleration (a) = Δv / Δt </p><p>= 15 / 10&nbsp;</p><p> = 1.5 ms<sup>-2</sup></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20949",
+   "question": "<p>The centre of gravity of a uniform metre rule is at the&nbsp;</p>",
+   "option": {
+    "a": "<p>100.0cm mark</p>",
+    "b": "<p>99.9cm mark</p>",
+    "c": "<p>50.0cm mark</p>",
+    "d": "<p>0.0cm mark</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A uniform meter rule has its center of gravity at its midpoint because the weight is evenly distributed along its length. </p><p>Thus, for a 1-meter rule (100 cm), the center of gravity is at the 50 cm mark.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20950",
+   "question": "<p>I. Constituents of the liquid</p><p>II. Type of containing vessel</p><p>III. Density of the liquid</p><p>IV. Acceleration due to gravity.</p><p>Which of these factors will affect the pressure of a liquid?</p>",
+   "option": {
+    "a": "<p>I and II</p>",
+    "b": "<p>II and III</p>",
+    "c": "<p>I and III</p>",
+    "d": "<p>III and IV</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Pressure at a point in a liquid is given by the equation P = ρgh, where ρ is the density of the liquid (III), g is the acceleration due to gravity (IV), and h is the height of the liquid above the point. </p><p>The type of liquid (I) implicitly affects the pressure through its density, but it is not a direct factor when density is already given. </p><p>The shape of the containing vessel (II) does not affect the pressure at a given depth; the pressure depends only on the depth, not on the vessel shape.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20952",
+   "question": "<p>At 4<sup>o</sup>C, the density of a fixed mass of water is</p>",
+   "option": {
+    "a": "<p>The same</p>",
+    "b": "<p>Maximum&nbsp;</p>",
+    "c": "<p>Minimum</p>",
+    "d": "<p>Zero</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Water is most dense at 4°C, so a fixed mass of water will occupy the least volume at this temperature.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20953",
+   "question": "<p>The heat from the sun reaches us mainly by the process of&nbsp;</p>",
+   "option": {
+    "a": "<p>Radiation&nbsp;</p>",
+    "b": "<p>Convention&nbsp;</p>",
+    "c": "<p>Conduction&nbsp;</p>",
+    "d": "<p>Reflection&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Heat from the sun travels through the vacuum of space to Earth by electromagnetic waves, a process known as radiation, since convection and conduction require a medium to travel through.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20954",
+   "question": "<p>The force of attraction between the surface of clean glass and water molecules is called</p>",
+   "option": {
+    "a": "<p>Cohension&nbsp;</p>",
+    "b": "<p>Friction</p>",
+    "c": "<p>Viscosity</p>",
+    "d": "<p>Adhesion</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Adhesion is the force of attraction between different kinds of molecules, such as water molecules and glass molecules. </p><p>This attraction causes water to spread out over the glass surface.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20957",
+   "question": "<p>If the equation, P<sup>x</sup>V<sup>y</sup>T<sup>z</sup> = k (where k is a constant) represents the general gas law,</p><p> then the values of x, y, and z respectively are&nbsp;</p>",
+   "option": {
+    "a": "<p>1, 1 and 1</p>",
+    "b": "<p>-1, 1 and 1</p>",
+    "c": "<p>1, -1, and 1</p>",
+    "d": "<p>1, 1 and -1&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>General gas law is PV/T = constant.</p><p>Compare with PxVyTz = k.</p><p>So x = 1 and y = 1.</p><p>T is in denominator,</p><p> so z = -1.</p><p>Values are 1, 1, -1</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20960",
+   "question": "<p>A liquid is trapped in a glass tube by means of a mercury column and heated in a water bath. If the pressure exerted by the liquid vapour is equal to the external atmospheric temperature, then the temperature of the liquid is called</p>",
+   "option": {
+    "a": "<p>Absolute temperature</p>",
+    "b": "<p>Room temperature</p>",
+    "c": "<p>Freezing point</p>",
+    "d": "<p>Boiling point</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When the pressure exerted by the vapor of a liquid equals the external atmospheric pressure, the liquid is at its boiling point. </p><p>This is the temperature at which the liquid transitions to a gas.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20962",
+   "question": "<p>The product, pressure x volume has the same unit as&nbsp;</p>",
+   "option": {
+    "a": "<p>Power</p>",
+    "b": "<p>Force</p>",
+    "c": "<p>Density</p>",
+    "d": "<p>Work</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20963",
+   "question": "<p>A coin and a feather are dropped simultaneously from the same height above the ground. Neglecting air resistance, which of the following statements is true?</p>",
+   "option": {
+    "a": "<p>The coin will reach the ground first</p>",
+    "b": "<p>The coin will fall steadily while the feather will be blown away by the wind</p>",
+    "c": "<p>The feather will reach the ground first</p>",
+    "d": "<p>The coin and the feather will both reach the ground at the same time</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Neglecting air resistance, all objects fall at the same rate due to gravity, regardless of their mass.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20964",
+   "question": "<p>Calculate the energy stored in a spring of original length 25.5cm, which is extended by 4.5cm by a 200N force.</p>",
+   "option": {
+    "a": "<p>3.5J</p>",
+    "b": "<p>4.5J</p>",
+    "c": "<p>5.3J</p>",
+    "d": "<p>6.5J</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20966",
+   "question": "<p>Sound wave is&nbsp;</p>",
+   "option": {
+    "a": "<p>A transverse wave</p>",
+    "b": "<p>An electromagnetic wave</p>",
+    "c": "<p>A longitudinal wave</p>",
+    "d": "<p>Both mechanical and longitudinal wave&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sound waves are mechanical because they require a medium to travel through, like air, water, or solids. </p><p>They are longitudinal because the particles of the medium move parallel to the direction of wave propagation (the particles move back and forth in the same direction of the wave).<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20998",
+   "question": "<p>A water wave of frequency 5Hz travels a distance of 20m in 4s. What is the distance between two successive troughs of the wave?</p>",
+   "option": {
+    "a": "<p>0.5m</p>",
+    "b": "<p>1.0m</p>",
+    "c": "<p>1.5m</p>",
+    "d": "<p>2.0m</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_20999",
+   "question": "<p>A uniform rod of length 100cm balances at the 36cm mark when a body of mass 42g is suspended at the 6cm mark. The weight of the rod is&nbsp;</p><p>[take g = 10ms<sup>-2</sup>]</p>",
+   "option": {
+    "a": "<p>0.9N</p>",
+    "b": "<p>4.2N</p>",
+    "c": "<p>36.0N</p>",
+    "d": "<p>90.0N</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Take moments about 36 cm.</p><p>Weight of rod acts at 50 cm.</p><p>Distance for rod =</p><p> 50 − 36 = 14 cm.</p><p>Distance for 42 g mass = 36 − 6 </p><p>= 30 cm.</p><p>0.042 × 10 × 30 </p><p>= W × 14</p><p> → W = 0.9 N</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21000",
+   "question": "<p>The following waves <mark>Do NOT</mark> require a material medium for transmission <mark>EXCEPT</mark></p>",
+   "option": {
+    "a": "<p>Radio waves</p>",
+    "b": "<p>X-rays</p>",
+    "c": "<p>Visible light</p>",
+    "d": "<p>Sound waves</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sound waves require a material medium like air, water, or solids to travel through, while radio waves, X-rays, and visible light are all electromagnetic waves that can travel through a vacuum, such as space.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21001",
+   "question": "<p>The volume of a fixed mass of an ideal gas decreases steadily as pressure increases at constant temperature. The gas obeys</p>",
+   "option": {
+    "a": "<p>Charles' law</p>",
+    "b": "<p>Boyle's law</p>",
+    "c": "<p>Pressure law</p>",
+    "d": "<p>Dalton's law</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Boyle's law states that for a fixed mass of an ideal gas at constant temperature, the volume of the gas is inversely proportional to its pressure. </p><p>This means that if the pressure increases, the volume decreases, as long as the temperature remains constant.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21003",
+   "question": "<p>At what distance from the pole of a concave mirror of radius of curvature 24cm must an illuminated object be placed to produce a virtual image three times the size of the object?</p>",
+   "option": {
+    "a": "<p>4.0cm</p>",
+    "b": "<p>8.0cm</p>",
+    "c": "<p>12.0cm</p>",
+    "d": "<p>16.0cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Radius R = 24 cm, </p><p>so f = R/2 = 12 cm.</p><p>Virtual image means magnification m = +3.</p><p>For mirrors, m = v/u, </p><p>so v = 3u.</p><p>Use 1/f</p><p> = 1/u - 1/v.</p><p>1/12 = 1/u - 1/3u</p><p> = 2/3u, </p><p>so u = 8 cm.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21004",
+   "question": "<p>Calculate the velocity ratio of a screw jack of pitch 4.4mm. If the length of the tommy bar of the jack is 84cm. [take π = 22/7]</p>",
+   "option": {
+    "a": "<p>60</p>",
+    "b": "<p>600</p>",
+    "c": "<p>1200</p>",
+    "d": "<p>12000</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21008",
+   "question": "<p>What is the velocity of light in water of refraction index 4/3 ? [velocity of light in air = 3.0 x 10<sup>8 </sup>ms<sup>-1</sup>]</p>",
+   "option": {
+    "a": "<p>2.25 x 10<sup>8</sup>ms<sup>-1</sup></p>",
+    "b": "<p>2.50 x 10<sup>8</sup>ms<sup>-1</sup></p>",
+    "c": "<p>500 x 10<sup>8</sup>ms<sup>-1</sup></p>",
+    "d": "<p>900 x 10<sup>8</sup>ms<sup>-1</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21009",
+   "question": "<p>A boy standing d meters away from a wall makes a loud sound. If he receives the echo t seconds later, determine the velocity, v of sound in air.</p>",
+   "option": {
+    "a": "<p><u>&nbsp;d</u><sup>2</sup>&nbsp;= v<br>&nbsp;t</p>",
+    "b": "<p><u>&nbsp;2d&nbsp;</u>&nbsp; = v<br>&nbsp; t</p>",
+    "c": "<p><u>&nbsp;d&nbsp;</u>&nbsp;= v<br>&nbsp;t</p>",
+    "d": "<p><u>&nbsp;d&nbsp; </u>&nbsp;= v<br>&nbsp;2t</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When the boy makes a sound, it travels to the wall and back, covering a total distance of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2d (to the wall and back). The time taken for this round trip is&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">t seconds. Therefore, the velocity&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v of sound is calculated by dividing the total distance traveled by the time taken, </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">which gives&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v =<u>&nbsp; 2d&nbsp;<br></u>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; t</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21010",
+   "question": "<p>I. Upright</p><p>II. Diminished</p><p>III. Formed between F and C</p><p>IV. Virtual</p><p>Which of the following combinations entirely consists of characteristics of images formed by diverging lenses?</p>",
+   "option": {
+    "a": "<p>I and II only</p>",
+    "b": "<p>I, II and III only</p>",
+    "c": "<p>I, III and IV only</p>",
+    "d": "<p>I, II, III and IV</p>"
+   },
+   "answer": "c",
+   "solution": "<p>I.<b> Upright:</b> Diverging lenses always produce upright images.</p><p>II. <b>Diminished: </b>This is characteristic of converging lenses, not diverging lenses. Diverging lenses produce smaller (diminished) images.</p><p>III. <b>Formed between F and C:</b> For diverging lenses, the image is formed between the focal point (F) and the lens, not between F and C (C represents the center of curvature, which is relevant for converging lenses).</p><p>IV. <b>Virtual: </b>Diverging lenses always produce virtual images, as the light rays diverge and do not actually converge to form the image.</p><p>Therefore, I, III, and IV describe characteristics of images formed by diverging lenses.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21011",
+   "question": "<p>An object weighs 30.0N in air and 20.0N when immersed in a liquid of density 9.0 x 10<sup>2</sup>kgm<sup>-3</sup>.</p><p> Calculate the volume of the liquid displaced.</p>",
+   "option": {
+    "a": "<p>1.0 x 10<sup>3</sup>m<sup>3</sup></p>",
+    "b": "<p>2.0 x 10<sup>3</sup>m<sup>3</sup></p>",
+    "c": "<p>1.0 x 10<sup>-3</sup>m<sup>3</sup></p>",
+    "d": "<p>2.0 x 10<sup>-3</sup>m<sup>3</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Loss in weight = 30 − 20</p><p> = 10 N</p><p>Upthrust = ρgV</p><p>10 = 9.0 × 10² × 10 × V</p><p>10 = 9000V</p><p>V = 10 / 9000</p><p> = 1.0 × 10⁻³ m³</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21012",
+   "question": "<p>A wire of fixed length vibrates with a frequency of 160Hz when the tension in the string is 256N. What is the new frequency of vibration when the tension is reduced to 196N?</p>",
+   "option": {
+    "a": "<p>216Hz</p>",
+    "b": "<p>192Hz</p>",
+    "c": "<p>150Hz</p>",
+    "d": "<p>140Hz</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21013",
+   "question": "<p>Two identical cells each of e.m.f 1.5v and internal resistance of 1.0Ω are connected in parallel. </p><p>The net EMF and effective internal resistance, respectively, are&nbsp;</p>",
+   "option": {
+    "a": "<p>1.5v, 0.5Ω</p>",
+    "b": "<p>1.5v, 2.0Ω<br></p>",
+    "c": "<p>3.0v, 0.5Ω<br></p>",
+    "d": "<p>3.0v, 2.0Ω<br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>EMF stays the same in parallel.</p><p>So net EMF = 1.5 V.</p><p>Internal resistance divides in parallel.</p><p>r = (1 × 1) / (1 + 1).</p><p>Effective resistance = 0.5 Ω</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21014",
+   "question": "<p>A household electrical appliance is marked 240v, 4A. What is the cost of operating the appliance for 30days if PHCN charges 50kobo per kilowatt hour?</p>",
+   "option": {
+    "a": "<p>₦345.00</p>",
+    "b": "<p>₦345.60</p>",
+    "c": "<p>₦435.00&nbsp;</p>",
+    "d": "<p>₦435.60</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21022",
+   "question": "<p>A particle carrying a charge of 2.0 x 10<sup>-3</sup>C enters a magnetic field with velocity 4.0 x 10<sup>2</sup>ms<sup>-1</sup>, at the right angle to the field. If the force exerted on the particle is 3.6 x 10<sup>-3</sup>N, determine the magnitude of the field strength.</p>",
+   "option": {
+    "a": "<p>4.0 x 10<sup>-3</sup>T</p>",
+    "b": "<p>4.5 x 10<sup>-3</sup>T</p>",
+    "c": "<p>5.4 x 10<sup>3</sup>T</p>",
+    "d": "<p>4.5 x 10<sup>3</sup>T</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The force&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F exerted on a charged particle moving in a magnetic field is given by the equation&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F = qvB, where&nbsp;</span></p><p>q is the charge,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v is the velocity, and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">B is the magnetic field strength.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">q = 2.0 × 10</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span></p><p>v = 4.0 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m/s</span></p><p>F = 3.6 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N</span></p><p></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21023",
+   "question": "<p>The instantaneous value of the current in an AC circuit is given as I = 10sinwt. What is the r.m.s value of the current?</p>",
+   "option": {
+    "a": "<p>5A</p>",
+    "b": "<p>5√2</p>",
+    "c": "<p>10A</p>",
+    "d": "<p>10√2A</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21024",
+   "question": "<p>Calculate the power rating of an electrical device which has a resistance of 20Ω and draws a maximum current of 10A.</p>",
+   "option": {
+    "a": "<p>1000W</p>",
+    "b": "<p>2000W</p>",
+    "c": "<p>2500W</p>",
+    "d": "<p>3000W</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The power rating of the electrical device can be calculated using the formula P = I²R, where P is the power, I is the current, and R is the resistance.</span></p><p>Given I = 10A and R = 20Ω, the power P is:</p><p>P = (10A)² x 20Ω = 100A² x 20Ω = 2000W</p><p>So, the answer is B 2000W.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21025",
+   "question": "<p>Determine the capacitive reactance of the A.C circuit shown above.</p>",
+   "option": {
+    "a": "<p>100<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω</span></p>",
+    "b": "<p>200Ω</p>",
+    "c": "<p>250<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω</span></p>",
+    "d": "<p>500<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_physics_1ece930be3b4a317.jpg",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21026",
+   "question": "<p>A radioactive substance has a half-life of 3 seconds. Calculate the decay constant.</p>",
+   "option": {
+    "a": "<p>0.437s<sup>-1</sup></p>",
+    "b": "<p>0.433s<sup>-1</sup></p>",
+    "c": "<p>0.347s<sup>-1</sup></p>",
+    "d": "<p>0.231s<sup>-1</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Use λ = 0.693 / T₁/₂</p><p>T₁/₂ = 3 s</p><p>λ = 0.693 ÷ 3</p><p>= 0.231 s⁻¹</p><p>Decay constant = 0.231 s⁻¹</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21028",
+   "question": "<p>What is the effective resistance of the system of resistors shown in the diagram above?&nbsp;</p>",
+   "option": {
+    "a": "<p>1.5<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω</span></p>",
+    "b": "<p>2.0<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω</span></p>",
+    "c": "<p>3.0<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω</span></p>",
+    "d": "<p>9.5<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_physics_88ae7199fbedd63e.jpg",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21029",
+   "question": "<p>In the circuit diagram, the current through the 3 resistor is I<sub>1</sub> while that through the 6 resistor is I<sub>2</sub>.</p><p>Calculate I<sub>1</sub> + I<sub>2</sub></p>",
+   "option": {
+    "a": "<p>3.0A</p>",
+    "b": "<p>4.0A</p>",
+    "c": "<p>5.0A</p>",
+    "d": "<p>6.0A</p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_physics_1b6f3002c598d781.jpg",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21030",
+   "question": "<p>Which section of the v-t graph above indicates zero acceleration?</p>",
+   "option": {
+    "a": "<p>OP</p>",
+    "b": "<p>PQ</p>",
+    "c": "<p>QR</p>",
+    "d": "<p>RS</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/jambpro_physics_8178e1ae9da3e3f4.jpg",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_21031",
+   "question": "The ball P shown in the diagram above is in a state of",
+   "option": {
+    "a": "<p>Stable equilibrium</p>",
+    "b": "<p>Neutral equilibrium</p>",
+    "c": "<p>Unstable equilibrium</p>",
+    "d": "<p>Dynamic equilibrium</p>"
+   },
+   "answer": "a",
+   "solution": "<p>P sits at the lowest point of a curved surface. Push it a little either way and it rolls back to where it was, so it is in stable equilibrium. On top of a hump it would roll away (unstable); on a flat surface it would stay wherever it was put (neutral).</p>",
+   "image": "images/jambpro_physics_eb71521967ae38d9.jpg",
+   "examyear": "2023",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
 }

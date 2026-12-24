@@ -1,0 +1,712 @@
+{
+ "subject": "chemistry",
+ "year": 2007,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 44,
+ "data": [
+  {
+   "id": "jambpro_chemistry_41857",
+   "question": "<p>Trioxonitrate (V) acid is not used for preparing hydrogen gas from metals because it</p>",
+   "option": {
+    "a": "<p>Is strongly oxidizing</p>",
+    "b": "<p>Is volatile</p>",
+    "c": "<p>Renders the metal passive</p>",
+    "d": "<p>Forms a layer of oxide on the metal</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Trioxonitrate (V) acid (nitric acid) is not used to prepare hydrogen from metals because it is a strong oxidizing agent. </p><p>Instead of releasing H₂, it oxidizes the metal and produces nitrogen oxides.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41860",
+   "question": "<p>A solution which on treatment with hydrochloric acid produces a colourless, odourless gas which turns lime water milky is most likely to be a?</p>",
+   "option": {
+    "a": "<p>Trioxonitrate (V)</p>",
+    "b": "<p>Chloride</p>",
+    "c": "<p>Trioxocarbonate (IV)</p>",
+    "d": "<p>Hydroxide</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A trioxocarbonate (IV) salt reacts with hydrochloric acid to release carbon dioxide.</p><p>Which is colourless, odourless, and turns lime water milky. </p><p>Other salts like chlorides or hydroxides do not produce CO₂ when treated with HCl.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41861",
+   "question": "<p>The soft solder used for welding and plumbing is alloy of?</p>",
+   "option": {
+    "a": "<p>Lead and tin</p>",
+    "b": "<p>Iron and tin</p>",
+    "c": "<p>Lead and zinc</p>",
+    "d": "<p>Iron and zinc</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Soft solder is made from lead and tin because this alloy melts at a low temperature.</p><p>Making it easy to join metal parts without damaging them. </p><p>Other metal combinations either melt too high or are unsuitable for plumbing and delicate welding.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41865",
+   "question": "<p>Cu<sup>2</sup>+<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(aq) + 4NH<sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) ↔ [Cu(NH<sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)<sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]<sup>2</sup>+</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(aq)</span></p><p>In the reaction above, what is the effect of precipitating Cu<sup>2</sup>+<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(aq) as CuS(s)?</span></p>",
+   "option": {
+    "a": "<p>&nbsp;NH3(g) concentration will decrease</p>",
+    "b": "<p>More NH3(g)</p>",
+    "c": "<p>&nbsp;The equilibrium will shift to the right</p>",
+    "d": "<p>There will be no effect</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Precipitating Cu²⁺ as CuS removes Cu²⁺ ions from the solution, lowering their concentration. </p><p>According to Le Châtelier’s principle, the equilibrium shifts to the right to produce more [Cu(NH₃)₄]²⁺ and partially counter the loss of Cu²⁺.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41867",
+   "question": "<p>Which of the following sets of metals dissolves in dilute HCl?</p>",
+   "option": {
+    "a": "<p>Fe, Sn and Cu</p>",
+    "b": "<p>Mg, Fe and Cu</p>",
+    "c": "<p>&nbsp;Mg, Sn and Fe</p>",
+    "d": "<p>Cu, Mg and Sn</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Magnesium, tin, and iron all react with dilute hydrochloric acid to produce hydrogen gas.</p><p>Whereas copper does not react because it is less reactive than hydrogen. </p><p>Therefore, any set containing copper will not fully dissolve in dilute HCl.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41869",
+   "question": "<p>H<sub>4</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PO<sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(aq) + H<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O(l) ↔ H<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PO<sup>4</sup>−</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(aq) + H<sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O+</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(aq) ΔH = -13kJ at 298K</span></p><p>In the reaction above, an increase in temperature would</p>",
+   "option": {
+    "a": "<p>Slow down the reverse reaction</p>",
+    "b": "<p>Have no effect on the reaction</p>",
+    "c": "<p>Favour the reverse reaction</p>",
+    "d": "<p>Favour the forward reaction</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The reaction is exothermic (ΔH = –13 kJ), so increasing the temperature adds heat to the system.</p><p> According to Le Châtelier’s principle, the equilibrium will shift to absorb the extra heat.</p><p>Favouring the endothermic reverse reaction.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41871",
+   "question": "<p>What happens when zinc rod is immersed in copper (II) tetraoxosulphate (VI) solution?</p>",
+   "option": {
+    "a": "<p>The blue colour of the solution disappears</p>",
+    "b": "<p>&nbsp;Electrons flow from copper to zinc</p>",
+    "c": "<p>&nbsp;The zinc rod remain undissolved</p>",
+    "d": "<p>&nbsp;The copper generate more copper ions</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Zinc is more reactive than copper, so it displaces copper from copper(II) sulfate solution.</p><p>Forming zinc sulfate and depositing copper metal. As the Cu²⁺ ions are removed, the blue color of the solution fades.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41873",
+   "question": "<p>C<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H<sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) + H<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) → C<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H<sub>6</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g)&nbsp; ΔH = -137kJ mol-1</span></p><p>The reaction represented above is</p>",
+   "option": {
+    "a": "<p>Exothermic</p>",
+    "b": "<p>Spontaneous</p>",
+    "c": "<p>Endothermic</p>",
+    "d": "<p>In equilibrium</p>"
+   },
+   "answer": "a",
+   "solution": "<p>This is because ΔH is negative (−137 kJ mol⁻¹), the reaction releases heat to the surroundings.</p><p>Reactions that release heat are called exothermic.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41890",
+   "question": "<p>The salt formed from strong acid and a strong base is?</p>",
+   "option": {
+    "a": "<p>Complex</p>",
+    "b": "<p>Neutral</p>",
+    "c": "<p>Basic</p>",
+    "d": "<p>Acidic</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A strong acid and a strong base completely neutralize each other.</p><p>Their salt does not affect the pH of water, so the solution is neutral (pH 7).</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41915",
+   "question": "<p>Calculate the mass of chlorine gas which occupies a volume of 1.12dm3 at s.t.p</p><p>[Cl = 35.5, molar volume of gas at s.t.p = 22.4 dm3</p>",
+   "option": {
+    "a": "<p>15.50 g</p>",
+    "b": "<p>7.10 g</p>",
+    "c": "<p>&nbsp;3.55 g</p>",
+    "d": "<p>1.80 g</p><div><br></div>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Calculate moles of Cl₂</p><p></p><p>Step 2: Calculate mass</p><p>mass = moles × molar mass = 0.05 × (35.5 × 2) = 0.05 × 71 = 3.55 g</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41918",
+   "question": "<p>Which experiment led to the measurement of the charge on an electron?</p>",
+   "option": {
+    "a": "<p>Mass spectrometric experiment</p>",
+    "b": "<p>&nbsp;Oil-drop experiment</p>",
+    "c": "<p>Scattering α - particles</p>",
+    "d": "<p>Discharge-tube experiment</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Millikan’s oil-drop experiment measured how tiny charged oil droplets moved in an electric field.</p><p>By balancing gravitational and electric forces, he determined the charge of a single electron.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41939",
+   "question": "<p>Which of the following decrease when a given mass of gas is compressed to half its initial volume?</p>",
+   "option": {
+    "a": "<p>Atomic radius of each</p>",
+    "b": "<p>Average intermolecular distance</p>",
+    "c": "<p>Frequency of collisions</p>",
+    "d": "<p>Number of molecules presents</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a gas is compressed to half its volume:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The molecules are closer together, so the average intermolecular distance decreases.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The number of molecules remains the same.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The frequency of collisions actually increases.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41944",
+   "question": "<p>The elements that belong to the third period of the periodic table are?</p>",
+   "option": {
+    "a": "<p>Li, Be, Al and P</p>",
+    "b": "<p>Na, P, O and Cl</p>",
+    "c": "<p>&nbsp;B, C, N and O</p>",
+    "d": "<p>Na, Mg, S and Ar</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The third period of the periodic table contains elements with atomic numbers 11 to 18:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Na (11), Mg (12), Al (13), Si (14), P (15), S (16), Cl (17), Ar (18)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the options, the elements that all belong to the third period are:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Na, Mg, S and Ar</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41957",
+   "question": "<p>A mixture of petrol and water can be separated through?</p>",
+   "option": {
+    "a": "<p>Centrifugation</p>",
+    "b": "<p>Distillation</p>",
+    "c": "<p>The use of separating funnel</p>",
+    "d": "<p>The use of filter paper</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Petrol and water are immiscible liquids, so they form separate layers.</p><p>They can be separated easily using a separating funnel.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41959",
+   "question": "<p>Which of the following represents an aromatic compound?</p>",
+   "option": {
+    "a": "<p>C<sub>6</sub>H<sub>5</sub>OH</p>",
+    "b": "<p>&nbsp;C<sub>6</sub>H<sub>12</sub></p>",
+    "c": "<p>C<sub>6</sub>H<sub>9</sub>OH</p>",
+    "d": "<p>C<sub>6</sub>H<sub>8</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>An aromatic compound contains a benzene ring (C₆H₆) or its derivatives.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C₆H₅OH is phenol, which has a benzene ring → aromatic.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The others are alkanes, alkenes, or non-aromatic alcohols.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41968",
+   "question": "<p>CH<sub>3</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cl + KCN → CH<sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CN + KCl</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the reaction above, the cyanide is</span></p>",
+   "option": {
+    "a": "<p>Hydrophobic</p>",
+    "b": "<p>&nbsp;Hydrophilic</p>",
+    "c": "<p>Nucleophilic</p>",
+    "d": "<p>Electrophilic</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In the reaction:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH₃CH₂Cl + KCN → CH₃CH₂CN + KCl</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The cyanide ion (CN⁻) donates a pair of electrons to carbon, attacking the carbon atom.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A species that donates electrons to an electron-deficient center is called nucleophilic.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42033",
+   "question": "<p>When sodium atom form the ion Na+,</p>",
+   "option": {
+    "a": "<p>It gains one proton</p>",
+    "b": "<p>It achieves a noble gas configuration</p>",
+    "c": "<p>Its atomic number increases</p>",
+    "d": "<p>It gains one electron</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a sodium atom forms Na⁺, it loses one electron to achieve a stable noble gas configuration (like neon).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It does not gain a proton; atomic number stays the same.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It loses, not gains, an electron.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48670",
+   "question": "<p>The hydrocarbon used in the production of styrene is?</p>",
+   "option": {
+    "a": "<p>Ethyne</p>",
+    "b": "<p>Propyne</p>",
+    "c": "<p>&nbsp;Ethane</p>",
+    "d": "<p>Ethene</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The production of styrene involves first making ethylbenzene via alkylation of benzene with ethene (ethylene).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">And then dehydrogenating ethylbenzene to styrene.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Key point: The hydrocarbon that reacts with benzene is ethene (C2H4), an alkene.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48671",
+   "question": "<p>A supersaturated solution is said to contain?</p>",
+   "option": {
+    "a": "<p>More solute than it can dissolve at that temperature in the presence of undissolved solute</p>",
+    "b": "<p>As much solute as it can dissolve at that temperature in the presence of undissolved solute</p>",
+    "c": "<p>As much solute as it can dissolve at that temperature</p>",
+    "d": "<p>More solute than it can dissolve at that temperature</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A supersaturated solution contains more solute than can normally dissolve at that temperature.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">But all the solute is temporarily dissolved (no undissolved solute is present).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Saturated → as much solute as can dissolve</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Supersaturated → more than the normal solubility</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48672",
+   "question": "<p>Copper and silver metals are commonly used as coin because they are?</p>",
+   "option": {
+    "a": "<p>Easily reduced</p>",
+    "b": "<p>Not easily reduced</p>",
+    "c": "<p>Easily oxidized</p>",
+    "d": "<p>Not easily oxidized</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Copper and silver are used for coins because they resist corrosion and tarnishing,</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Meaning they do not easily react with air or water. Their low tendency to oxidize ensures the coins remain shiny and durable over time.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48673",
+   "question": "<p>When temporary hard water is boiled for sometime in a kettle, the inner surface of the kettle becomes coated with a deposit of?</p>",
+   "option": {
+    "a": "<p>Calcium tetraoxosulphate(VI)</p>",
+    "b": "<p>Calcium trioxocarbonate (IV)</p>",
+    "c": "<p>Calcium hydrogentrioxocarbonate (IV)</p>",
+    "d": "<p>Aluminium trioxocarbonate (IV)</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Temporary hard water contains calcium hydrogencarbonate.</p><p>Boiling breaks it down.</p><p>Calcium trioxocarbonate (IV) is formed.</p><p>This solid settles on the kettle.</p><p>The deposit is called limescale.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48674",
+   "question": "<p>If the electron configuration of an element is 1S2<sup>2</sup>S2<sup>2</sup>P<sup>5</sup>, how many unpaired electron are there?</p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>8</p>",
+    "c": "<p>1</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The element has 5 electrons in its 2p orbital, which can hold 6 electrons in total.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since one spot is empty, there is 1 unpaired electron.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48675",
+   "question": "<p>The IUPAC nomenclature of compound CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>2</sub>CH<sub>3</sub> is</p>",
+   "option": {
+    "a": "<p>Propyl ethanoate</p>",
+    "b": "<p>Ethyl butanoate</p>",
+    "c": "<p>Ethyl propanoate</p>",
+    "d": "<p>Methyl butanoate</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Identify the ester parts</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">An ester has the general formula: R–COO–R', where:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R–COO comes from the acid → the parent name ends with -oate</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R' comes from the alcohol → the prefix is the alkyl group</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Here:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH3CH2–C(=O)– → from propanoic acid → propanoate</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">–O–CH2CH3 → ethyl group</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Combine the names</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Alkyl part from alcohol: ethyl</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Acid part: propanoate</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Name: ethyl propanoate</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48676",
+   "question": "<p>The conversion of open chain alkanes into cycloalkanes and aromatic compounds is called?</p>",
+   "option": {
+    "a": "<p>Cracking</p>",
+    "b": "<p>Reforming</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Isomerization</span></p>",
+    "d": "<p>&nbsp;Polymerization</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Reforming converts straight-chain alkanes into branched, cyclic, or aromatic compounds to increase fuel quality.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Other processes like cracking or isomerization do not produce aromatic or cyclic hydrocarbons.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48677",
+   "question": "<p>The oxidation state of oxygen in tetraoxosulphate (VI) acid is</p>",
+   "option": {
+    "a": "<p>-4</p>",
+    "b": "<p>-2</p>",
+    "c": "<p>+4</p>",
+    "d": "<p>-8</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Tetraoxosulphate (VI) acid is H₂SO₄.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In H₂SO₄, oxygen usually has an oxidation state of −2 (except in peroxides).</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48679",
+   "question": "<p>If chlorine is bubbled into water and the resulting yellowish-green solution is exposed to bright sunlight for a while.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The solution will decompose giving out</span></p>",
+   "option": {
+    "a": "<p>Oxygen and leaving behind aqueous hydrochloric acid</p>",
+    "b": "<p>Chlorine and oxygen</p>",
+    "c": "<p>Oxygen, hydrogen and chlorine</p>",
+    "d": "<p>Oxygen, thereby producing hypochlorous acid</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When chlorine is dissolved in water, it forms a mixture of hydrochloric acid (HCl) and hypochlorous acid (HClO).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">On exposure to bright sunlight, this solution decomposes, releasing oxygen gas and regenerating chlorine.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48682",
+   "question": "<p>How many structural isomers of chlorobutane are possible?</p>",
+   "option": {
+    "a": "<p>4</p>",
+    "b": "<p>3</p>",
+    "c": "<p>2</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "a",
+   "solution": "<p>C4H9Cl has four structural isomers: 1-chlorobutane, 2-chlorobutane, 1-chloro-2-methylpropane and 2-chloro-2-methylpropane.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48686",
+   "question": "<p>How long would it take to deposit 0.08g of copper from CuCl2</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">solution by passing a current of 0.5A?</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[Cu = 64, 1F = 96500 C mol-1]</span></p>",
+   "option": {
+    "a": "<p>6 mins</p>",
+    "b": "<p>8 mins</p>",
+    "c": "<p>24 mins</p>",
+    "d": "<p>48 mins</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Step 1: Find charge needed</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Moles of Cu = 0.08/64 = 0.00125 mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cu²⁺ needs 2e⁻, so electrons = 0.00125 × 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> = 0.0025 mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Charge Q = 0.0025 × 96500 = 241.25 C</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Find time</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48688",
+   "question": "<p>The presence of nitrogen in air is to slow down?</p>",
+   "option": {
+    "a": "<p>Respiration and combustion</p>",
+    "b": "<p>Combustion and corrosion</p>",
+    "c": "<p>Corrosion and respiration</p>",
+    "d": "<p>Respiration and transpiration</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Nitrogen is inert and makes up about 78% of air, so it dilutes oxygen and slows down processes that require oxygen.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Like combustion and corrosion.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48691",
+   "question": "<p>Which of the following compounds is the best possible anti-knock agent for petrol?</p>",
+   "option": {
+    "a": "<p>(CH<sub>3</sub>)<sub>2</sub>CH - CH(CH<sub>3</sub>)CH<sub>2</sub>CH<sub>3</sub></p>",
+    "b": "<p>CH<sub>3</sub>CH<sub>2</sub>(CH<sub>3</sub>)CHCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub></p>",
+    "c": "<p>&nbsp;CH<sub>2</sub>CH<sub>2</sub>(CH<sub>3</sub>)CHCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub></p>",
+    "d": "<p>(CH<sub>3</sub>)<sub>3</sub>C - CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Branched hydrocarbons reduce engine knocking.</p><p>This compound is highly branched.</p><p>Branched chains burn more smoothly.</p><p>This improves fuel performance.</p><p>It acts as a good anti-knock agent.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48694",
+   "question": "<p>Smog usually occurs over cities which?</p>",
+   "option": {
+    "a": "<p>Burn a lot of fossil fuels</p>",
+    "b": "<p>Have very few plants</p>",
+    "c": "<p>Are surrounded by water</p>",
+    "d": "<p>Are overpopulated</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Smog forms when pollutants like smoke and sulfur dioxide mix with fog, and this is most common in cities that burn a lot of fossil fuels.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fewer plants, water, or population alone do not directly cause smog.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48697",
+   "question": "<p>A good drying agent should be?</p>",
+   "option": {
+    "a": "<p>Deliquescent</p>",
+    "b": "<p>Effervescent</p>",
+    "c": "<p>Hygroscopic</p>",
+    "d": "<p>Efflorescent</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A good drying agent is a substance that readily absorbs water from other substances or the air, which is called being hygroscopic.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Deliquescent → absorbs so much water it dissolves itself</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Effervescent → releases gas</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Efflorescent → loses water of crystallization</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48700",
+   "question": "<p>What is the volume of oxygen required to burn complete 45 cm<sup>3</sup></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">of methane at s.t.p?</span></p>",
+   "option": {
+    "a": "<p>135.0 cm<sup>3</sup></p>",
+    "b": "<p>180.0 cm<sup>3</sup></p>",
+    "c": "<p>45.0 cm<sup>3</sup></p>",
+    "d": "<p>90.0 cm3</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The combustion of methane is:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH4​+2O2​→CO2​+2H2​O</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1 volume of CH₄ reacts with 2 volumes of O₂.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given CH₄ = 45 cm³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O₂ required=45×2=90 cm³</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48703",
+   "question": "<p>Certain useful waxes are composed mainly of?</p>",
+   "option": {
+    "a": "<p>Amino acids</p>",
+    "b": "<p>Glycerols</p>",
+    "c": "<p>Alkanols</p>",
+    "d": "<p>Alkanoates</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Waxes are made of long-chain fatty acids and long-chain alcohols joined together by ester bonds.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">These esters are called alkanoates, which give waxes their hardness and water</span></p><p>resistance.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Other options like amino acids, glycerols, or simple alcohols do not form the main structure of waxes.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48707",
+   "question": "<p>Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>(aq) + 2HCl(aq) → 2NaCl(aq) + H<sub>2</sub>O(l)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which of the following would introduce the greatest increase in the rate of the chemical reaction above?</span></p>",
+   "option": {
+    "a": "<p>An increase in temperature and decrease in the concentration of the reactant</p>",
+    "b": "<p>A decrease in the volume and increase in the pressure of the reactant</p>",
+    "c": "<p>A decrease in the temperature and an increase in the concentration of the reactant</p>",
+    "d": "<p>An increase in temperature and an increase in the concentration of the reactant</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Increasing the temperature provides particles with more kinetic energy, causing more frequent and energetic collisions.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">While increasing the concentration raises the number of reacting particles. Together, these factors maximize the rate of the reaction.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48710",
+   "question": "<p>Calculate the number of moles of HCl present in 20cm3 of a 0.75M solution of the acid</p>",
+   "option": {
+    "a": "<p>0.015 mole</p>",
+    "b": "<p>0.038 mole</p>",
+    "c": "<p>3.800 moles</p>",
+    "d": "<p>1.500 moles</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Convert volume to dm³ first:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20 cm³ = 0.020 dm³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now use:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">moles = M × V</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0.75 × 0.020 = 0.015 mol</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48712",
+   "question": "<p>MnO<sub>2</sub>(s) + xHCl(aq) → MnCl<sub>2</sub>(aq) + yH<sub>2</sub>O(l) + zCl<sub>2</sub>(g)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the equation above, what are the values of x, y and z respectively</span></p>",
+   "option": {
+    "a": "<p>&nbsp;2, 1, 2</p>",
+    "b": "<p>4, 1, 2</p>",
+    "c": "<p>4, 2, 1</p>",
+    "d": "<p>1, 2, 1</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Balance Mn and O</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1 Mn on both sides&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">MnO₂ has 2 O → produces 2 H₂O</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y=2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Balance Cl and H</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H from HCl = 4 H in 2 H₂O + 2 Cl in MnCl₂ → total H = 4, Cl = 4 in products (2 in MnCl₂ + 2 in Cl₂)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x=4,&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">z=1</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48714",
+   "question": "<p>A metal X forms two bromides with the formulae XBr2 and XBr3.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What type of bonding exists between X and bromine in the bromide?</span></p>",
+   "option": {
+    "a": "<p>Ionic bonding</p>",
+    "b": "<p>Metallic bonding</p>",
+    "c": "<p>Dative bonding</p>",
+    "d": "<p>Covalent bonding</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Since the metal X forms XBr₂ and XBr₃, it can show variable oxidation states and bonds with bromine, a non-metal.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Bonding between a metal and a non-metal like bromine in such compounds is usually covalent rather than purely ionic.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48715",
+   "question": "<p>Which of the following alkanes has the highest boiling point?</p>",
+   "option": {
+    "a": "<p>Pentane</p>",
+    "b": "<p>Ethane</p>",
+    "c": "<p>&nbsp;Propane</p>",
+    "d": "<p>&nbsp;Methane</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Pentane has the highest boiling point because it is the largest molecule among the options.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So it has the strongest van der Waals forces.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Smaller alkanes like methane or ethane have weaker intermolecular forces and boil at lower temperatures.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48718",
+   "question": "<p>Dissolving some pellets of NaOH in water would result in</p>",
+   "option": {
+    "a": "<p>A decrease in the free energy of the solution</p>",
+    "b": "<p>A decrease in the entropy of the solution</p>",
+    "c": "<p>A lowering of the temperature of the solution</p>",
+    "d": "<p>An increase in the entropy of the solution</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When NaOH dissolves in water, it dissociates into Na⁺ and OH⁻ ions, increasing the number of particles in solution.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This increases disorder, so entropy increases.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48720",
+   "question": "<p>What weight of NaCl is needed to make 2.0 dm<sup>3</sup> of a 1.5M solution?</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[Na = 23, Cl = 35.5]</span></p>",
+   "option": {
+    "a": "<p>116 g</p>",
+    "b": "<p>175 g</p>",
+    "c": "<p>87 g</p>",
+    "d": "<p>58 g</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Step 1: Recall the formular</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass (g) = Molarity (M) × Volume (L) × Molar mass (g/mol)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molarity M = 1.5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Volume V = 2.0 dm³ = 2.0 L</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of NaCl = Na + Cl = 23 + 35.5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> = 58.5 g/mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Calculate mass</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass = 1.5 × 2.0 × 58.5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step by step :</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1.5 × 2.0 = 3.0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3.0 × 58.5 = 175.5g</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3: Round appropriately</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass ≈ 175g</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48722",
+   "question": "<p>How many electrons are in the L shell of <sup>31</sup><sub>15</sub>P?</p>",
+   "option": {
+    "a": "<p>5</p>",
+    "b": "<p>8</p>",
+    "c": "<p>18</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Phosphorus has 15 electrons in total. Its second shell (L shell) contains the 2s and 2p electrons, which add up to 8 electrons.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L shell = second shell → contains 2s² + 2p⁶ = 8 electrons</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48723",
+   "question": "<p>When calcium oxide is heated with carbon, the oxide will?</p>",
+   "option": {
+    "a": "<p>Be converted to carbide</p>",
+    "b": "<p>Be converted to the trioxocarbonate (IV) salt</p>",
+    "c": "<p>Decompose to the metal</p>",
+    "d": "<p>Melt, producing carbon (IV) oxide</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When calcium oxide is heated with carbon, carbon reduces the oxide to form calcium metal.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This happens because carbon is a stronger reducing agent and removes the oxygen from CaO,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> producing carbon monoxide.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48726",
+   "question": "<p>The reaction that takes place in Daniell's cell is ?</p>",
+   "option": {
+    "a": "<p>Direct combination</p>",
+    "b": "<p>Redox</p>",
+    "c": "<p>Double decomposition</p>",
+    "d": "<p>Neutralization</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In a Daniell cell, zinc is oxidized to Zn²⁺ at the anode while copper ions are reduced to</p><p> copper metal at the cathode.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This simultaneous oxidation and reduction makes the reaction a classic redox reaction.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

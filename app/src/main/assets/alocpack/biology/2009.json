@@ -2,7 +2,7 @@
  "subject": "biology",
  "year": 2009,
  "fetchedAt": "2026-12-02T11:04:06.255188+00:00",
- "count": 39,
+ "count": 62,
  "data": [
   {
    "id": "ee6d6cb6-4525-4933-9670-94f8c2c98dc8",
@@ -623,6 +623,374 @@
    },
    "answer": "a",
    "solution": "",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39066",
+   "question": "<p>Alternation of asexual modes of reproduction is found in</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Blue-green algae</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Euglena</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Fern</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Maize</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Ferns show alternation of generations, meaning they switch between:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">a sexual phase (gametophyte)</span></p><p>an asexual/spore-producing phase (sporophyte)</p><p>This alternation is a key feature of pteridophytes like ferns.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39067",
+   "question": "<p>The first terrestrial vertebrates evolved from</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pisces</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Reptilia</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Amphibia</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Mammalia</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The first vertebrates to successfully move from water to land were the early amphibians.</p><p> They evolved from fish (lobe-finned fishes) and developed limbs and lungs that allowed them to live both in water and on land, making them the first true terrestrial vertebrates.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39069",
+   "question": "<p>A blue-green alga is not a protophyte because</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">It is aquatic</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Its cells are prokaryotic</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">It cannot move</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">It is not a green plant</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Blue-green algae (cyanobacteria) are not true protophytes because they are prokaryotes; they lack a true nucleus and membrane-bound organelles. </p><p>Protophytes, on the other hand, are eukaryotic.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39070",
+   "question": "<p>The structure labelled X is for</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Attachment</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Feeding</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Seeing</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Breathing</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The diagram shows a tapeworm (a parasitic flatworm).</p><p>Structure X is pointing to the suckers on the scolex (head).</p><p>These suckers are not for feeding or seeing—tapeworms absorb food through their body surface and they have no eyes.</p><p>The suckers are used to attach firmly to the intestinal wall of the host.</p>",
+   "image": "images/jambpro_biology_562212038e30c2c5.jpg",
+   "examyear": "2009",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39071",
+   "question": "<p>The habitat of the organism is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Slow-moving streams and marshes</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The stomach of large mammals</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Under leaf litter on forest floor</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The small intestine of large vertebrates</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The organism shown is a tapeworm, a parasitic flatworm. </p><p>Tapeworms live inside the small intestine of vertebrates (including humans, dogs, cattle, etc.)</p><p>where they attach using suckers and absorb nutrients directly from the host’s digested food.</p>",
+   "image": "images/jambpro_biology_562212038e30c2c5.jpg",
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39074",
+   "question": "<p>A characteristic exhibited by all living organisms is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Sexual reproduction</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Aerobic respiration</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The ability to move from one place to another</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The ability to remove unwanted substances</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Not all living organisms reproduce sexually, and not all carry out aerobic respiration. Many organisms (like plants) also do not move from place to place.</p><p>However, all living organisms must remove waste products from their bodies to survive — this process is called excretion.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39078",
+   "question": "<p>Which of the following describes the sequence of blood flow from the heart to a tissue?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Heart → artery → arteriole → tissue</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Heart → vein → venule → tissue</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Heart → venule → vein →tissue</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Heart → arteriole → artery → tissue</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Blood leaves the heart through arteries, which branch into smaller arterioles, and then deliver blood to the tissues through capillaries. T</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">his is the correct direction of blood flow away from the heart.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39085",
+   "question": "<p>The association between bacteria residing in the caecum and the ruminant is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Parasitism</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Predation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Saprophytism</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Mutualism</span></p>"
+   },
+   "answer": "d",
+   "solution": "<div>Bacteria in the caecum of ruminants help digest cellulose, which the animal cannot break down on its own.</div><div>In return, the bacteria get food and a safe place to live.</div><div>Both organisms benefit; this makes the relationship mutualistic.</div>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39086",
+   "question": "<p>A marine protozoan is likely to have no contractile vacuole, mainly because the cytoplasm is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Isotonic to seawater</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Hypotonic to seawater</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Hypertonic to seawater</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Impervious to seawater</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Marine protozoans usually do not have contractile vacuoles because their cytoplasm has nearly the same salt concentration as seawater (isotonic).</p><p>Therefore, water does not rush into the cell, so there is no need for a contractile vacuole to pump out excess water.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39087",
+   "question": "<p>In freshwater marshes and swamps, the most important abiotic factor that organisms have to adapt to is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Nature of substratum</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">High salinity</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">High temperature</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Low pH</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Freshwater marshes and swamps have waterlogged, muddy, unstable soil.</p><p>Organisms must adapt to:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">soft, oxygen-poor substratum,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">difficulty in anchoring, and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">poor aeration.</span></p><p>This makes the nature of the substratum the most important abiotic factor for survival.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39088",
+   "question": "<p>Which of the following biomass could be characterized by very low rainfall, cold nights, hot days and fast blooming plants?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Northern Guinea savanna</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Southern Guinea savanna</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Tropical desert</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Montane forest</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Tropical deserts experience:</p><p>Very low rainfall,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hot days, and cold nights (large temperature fluctuations),&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fast-blooming plants that complete their life cycle quickly after rare rains.</span></p><p>These features match desert ecosystems, not savanna or montane forests.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39094",
+   "question": "<p>A woman with the ability to roll her tongue (Tt) marries a man who cannot roll his tongue (tt). What is the probability feach of their children being a tongue roller?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">100%</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">75%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">50%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">25%</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cross: Tt × tt</span></p><p>Gametes:</p><p>Woman → T or t</p><p>Man → t only</p><p>Offspring:</p><p>Tt (roller)</p><p>tt (non-roller)</p><p>So, half (50%) of the children will have Tt genotype and will be tongue rollers.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39095",
+   "question": "<p>A health condition that is known to have resulted from gene mutation is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Heamophilia</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Colour blindness</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Sickle-cell anaemia</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Anaemia</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Sickle-cell anaemia is caused by a mutation in the gene that codes for the haemoglobin protein, leading to abnormal sickle-shaped red blood cells.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39102",
+   "question": "<p>The structure that controls loss of water vapour during transpiration is labelled</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">III</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">IV</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Label IV points to the stoma (guard cells).</p><p>Stomata open and close to regulate the loss of water vapour during transpiration.</p><p>Thus, the structure that controls transpiration is IV.</p>",
+   "image": "images/jambpro_biology_8244dbde5be850f2.jpg",
+   "examyear": "2009",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39104",
+   "question": "<p>Emulsification of fats takes place in the part labelled</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Il</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">III</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">IV</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Emulsification of fats is carried out by bile, which is released into the duodenum (the first part of the small intestine).</p><p>In the diagram, label IV represents the duodenum, where fats are emulsified to aid digestion.</p>",
+   "image": "images/jambpro_biology_67d4214836dc5afb.jpg",
+   "examyear": "2009",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39105",
+   "question": "<p>The content of the part labelled Ill is usually</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Neutral</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Alkaline</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Acidic</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Saline</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Label III represents the stomach.</p><p>The stomach contains hydrochloric acid (HCl), making its contents strongly acidic to help digestion and kill germs.</p>",
+   "image": "images/jambpro_biology_67d4214836dc5afb.jpg",
+   "examyear": "2009",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39106",
+   "question": "<p>The male sex cells are contained in the part labelled</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I</span></p>",
+    "b": "<p>II</p>",
+    "c": "<p>III</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Label I is pointing to the anther, which is the part of the stamen that produces pollen grains.</p><p>Pollen grains contain the male sex cells (male gametes) in flowering plants.</p>",
+   "image": "images/jambpro_biology_8f3b2b32cfc8a2b4.jpg",
+   "examyear": "2009",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39107",
+   "question": "<p>The likely pollinating agent of the flower is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Wind</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Water</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Insect</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Man</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The flower shown has:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Large, colourful petals,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A stigma positioned to receive pollen from visiting animals,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Anthers not exposed for wind dispersal.</span></p><p>These features are typical of insect-pollinated flowers, which attract insects for pollination.</p>",
+   "image": "images/jambpro_biology_8f3b2b32cfc8a2b4.jpg",
+   "examyear": "2009",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39108",
+   "question": "<p>The eye defect illustrated is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Myopia</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Hypermetropia</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Astigmatism</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Cataract</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the diagram, light rays focus in front of the retina, which is the hallmark of myopia.</p><p>The second image shows correction using a concave lens, which scatters the light rays so they focus properly on the retina.</p>",
+   "image": "images/jambpro_biology_67fa192343a6c2be.jpg",
+   "examyear": "2009",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39109",
+   "question": "<p>The function of the correcting lens is to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Diverge incoming rays</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Converge incoming rays</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Reflect incoming rays</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Screen incoming rays</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Myopia (short-sightedness) is corrected with a concave lens, which diverges incoming light rays so they focus on the retina instead of in front of it.</p>",
+   "image": "images/jambpro_biology_67fa192343a6c2be.jpg",
+   "examyear": "2009",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39110",
+   "question": "<p>The zone of physiological stress is represented by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">l and II</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Il only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">lI and III</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I and III</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Zone II is the optimal zone, where the species thrives best.</p><p>Zones I and III are the zones of physiological stress, where the organism can survive but not thrive, and the population size is low.</p>",
+   "image": "images/jambpro_biology_63b6da83f0b3ca27.jpg",
+   "examyear": "2009",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39112",
+   "question": "<p>I. Onchocerciasis Il. Schistosomiasis Ill. Salmonellosis IV. Meningitis</p><p>Which of the diseases listed above are associated with water?</p>",
+   "option": {
+    "a": "<span style=\"color: rgb(235, 237, 242); letter-spacing: 0.4992px;\">I and II only</span>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II, Ill, and IV</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I, ll and Il</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">II and IV</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Onchocerciasis (River blindness) is associated with fast-flowing rivers, where the blackfly breeds.</p><p>Schistosomiasis is associated with ponds, streams, and stagnant water, where the snail host lives.</p><p>Salmonellosis is food-borne (not water-specific).</p><p>Meningitis is airborne or due to infection, not water-related.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39237",
+   "question": "<p>Mass of a crucible = 10g. Mass of a crucible and soil before heating = 29g. Mass of a crucible and soil after heating = 18g.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the information above, determine the percentage of water in the given soil sample</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">20%</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">25%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">40%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">58%</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Mass of soil before heating = 29 − 10 = 19 g</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass of dry soil after heating = 18 − 10 = 8 g</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass of water lost = 19 − 8 = 11 g</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Percentage of water = (11 ÷ 19) × 100 = 57.9%</span></p>",
    "image": null,
    "examyear": "2009",
    "subject": "biology",

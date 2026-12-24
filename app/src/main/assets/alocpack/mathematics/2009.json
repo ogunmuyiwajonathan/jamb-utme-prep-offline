@@ -1,0 +1,760 @@
+{
+ "subject": "mathematics",
+ "year": 2009,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 47,
+ "data": [
+  {
+   "id": "jambpro_mathematics_43266",
+   "question": "<p>If 55<sub>x</sub>+ 52<sub>x</sub>= 77<sub>10</sub></p><p>Find X</p>",
+   "option": {
+    "a": "<p>5</p>",
+    "b": "<p>6</p>",
+    "c": "<p>7</p>",
+    "d": "<p>10</p>"
+   },
+   "answer": "c",
+   "solution": "<p>5 ×&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x<sup>1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ 5 ×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ 5 ×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x<sup>1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ 2 ×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 77</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(change all&nbsp; to base 10)</span></p><p>5x + 5 + 5x + 2 = 77</p><p>10x + 7 = 77</p><p>10x = 77 - 7</p><p>10x = 70</p><p>x = 70/10</p><p>x = 7</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43293",
+   "question": "<p>A man bought a second-hand photocopying machine for N34,000. He serviced it at a cost of N2,000 and then sold it at a profit of 15%.</p><p> What was the selling price?</p>",
+   "option": {
+    "a": "<p>N37,550</p>",
+    "b": "<p>&nbsp;N40,400</p>",
+    "c": "<p>&nbsp;N41,400</p>",
+    "d": "<p>&nbsp;N42,400</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Find total cost price</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Purchase price = N34,000</span></p><p>Servicing cost = N2,000</p><p>Total cost price = 34,000 + 2,000 = 36,000</p><p>Step 2: Find 15% profit</p><p></p><p>Step 3: Add profit to cost price</p><p>36,000 + 5,400 = 41,400</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43296",
+   "question": "<p>A student spent 1/5 of his allowance on books, 1/2 of remainder on food and kept the rest for contingencies. What fraction was kept?</p>",
+   "option": {
+    "a": "<p>7/15</p>",
+    "b": "<p>8/15</p>",
+    "c": "<p>2/5</p>",
+    "d": "<p>4/5</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Let the total allowance be 1.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Amount spent on books</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Remaining:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 2: Amount spent on food</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">He spent 1/2 of the remainder:</span></p><p></p><p>Step 3: Fraction kept</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Remaining after food:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43311",
+   "question": "<p>If log<sub>10</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;2 = 0.3010 and log<sub>10</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">7 = 0.8451, evaluate log<sub>10</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">280</span></p>",
+   "option": {
+    "a": "<p>3.4471</p>",
+    "b": "<p>&nbsp;2.4471</p>",
+    "c": "<p>1.4471</p>",
+    "d": "<p>1.4071</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Step 1: Express 280 in prime factors</p><p>280 = 28 × 10</p><p>28 =4 × 7 = 2<sup>2</sup>× 7</p><p>280 = 2<sup>2</sup>× 7 × 10</p><p>Step 2: Apply logarithm laws</p><p>log280 = log(2<sup>2</sup>× 7 × 10)</p><p>&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 2 log 2 + log 7 + log 10</span></p><p>We know&nbsp;</p><p>log10 = 1</p><p>Substitute values</p><p>=2(0.3010) + 0.8451 + 1</p><p>=0.6020 + 0.8451 + 1</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=2.4471</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43322",
+   "question": "<p>If x = {n<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ 1 : n is a positive integer and 1 ≤</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;n ≤</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;5},</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Y = {5n:n is a positive integer and 1 ≤</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;n ≤</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;5}, find x ∩</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y.</span></p>",
+   "option": {
+    "a": "<p>{5,10}</p>",
+    "b": "<p>{5, 10, 15}</p>",
+    "c": "<p>{2, 5, 10}</p>",
+    "d": "<p>{5, 10, 15, 20}</p>"
+   },
+   "answer": "a",
+   "solution": "<p>X = {n(^2\\)+1:n is a positive integer and 1 ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;n ≤</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;5}</span></p><p>Implies X = {2, 5, 10, 17, 26} i.e. put n= 1, 2, 3, 4 and 5</p><p>Y = {5n:n is a positive integer and 1 ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;n ≤</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;5}</span></p><p>Put X = 1, 2, 3, 4, and 5</p><p>Y = {5, 10, 15, 20, 25}</p><p>X ∩</p><p>Y = {2, 5, 10, 17, 26} ∩</p><p>{5, 10, 15, 20, 25}</p><p>= {5, 10}</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43329",
+   "question": "<p>I.S∩T∩W=S II. S ∪ T ∪ W = W</p><p>III. T ∩ W = S</p><p>If S⊂T⊂W, which of the above statements are true?</p>",
+   "option": {
+    "a": "<p>&nbsp;I and II</p>",
+    "b": "<p>I and III</p>",
+    "c": "<p>II and III</p>",
+    "d": "<p>I, II and III</p>"
+   },
+   "answer": "a",
+   "solution": "<p>If S ⊂<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T ⊂</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S ∩</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;T ∩&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = S is true since S ∩</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;T = S and S ∩&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = S.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S ∪</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T ∪&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = W is also true. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S ∪&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T = T and T ∪&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = W.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">However, to say that T ∩&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = S is not very true mathematically. Instead, it is safe to say S ⊂</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(T ∩</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;W).</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43338",
+   "question": "<p>If P</p>",
+   "option": {
+    "a": "<p>p<sup>2</sup>t/s<sup>3</sup></p>",
+    "b": "<p>P<sup>3</sup>t/s<sup>3</sup></p>",
+    "c": "<p>P<sup>3</sup>t/s<sup>2</sup></p>",
+    "d": "<p>P<sup>t</sup>/s<sup>3</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 1: Remove the square root</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Square both sides:</span></p><p>p<sup>2</sup>=rs<sup>3</sup>t</p><p>Step 2: Solve for r</p><p><br></p>",
+   "image": "images/jambpro_mathematics_b28b53466d86b673.png",
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43341",
+   "question": "<p>A polynomial in x whose roots are 4/3 and -3/5 is?</p>",
+   "option": {
+    "a": "<p>15x<sup>2</sup>- 11x – 12</p>",
+    "b": "<p>&nbsp;15x<sup>2</sup> + 11x – 12</p>",
+    "c": "<p>12x<sup>2</sup> - x – 12</p>",
+    "d": "<p>12x<sup>2</sup> + 11x – 15</p>"
+   },
+   "answer": "a",
+   "solution": "<p>If 4/3 and -3/5 are roots of a polynomial</p><p>Simply x = 4/3 and - 3/5</p><p>3x = 4 and 5x = -3</p><p>Therefore 3x-4 = 0 and 5x+3 = 0 are factors</p><p>(3x-4)(5x+3) = 0 product of the factors</p><p>15x2 + 9x – 20x – 12 = 0 By expansion</p><p>15x2 - 11x – 12 = 0</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43349",
+   "question": "<p>Which of the following equations represent the graph above?</p>",
+   "option": {
+    "a": "<p>&nbsp;y = 2+7x+4x<sup>2</sup></p>",
+    "b": "<p>&nbsp;y = 2-7x+4x<sup>2</sup></p>",
+    "c": "<p>y = 2+7x-4x<sup>2</sup></p>",
+    "d": "<p>&nbsp;y = 2-7x-4x<sup>2</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Observations from the graph:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The parabola opens downward (since it curves down).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The vertex is at point&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A, which is above the x-axis, so the y-coordinate of the vertex is positive.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The parabola is symmetric about the vertical line through the vertex.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The vertex lies above the x-axis, meaning the constant term (y-intercept) is positive.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The parabola crosses the x-axis somewhere between -3 and 0 on the left and somewhere positive on the right.</span></p><p>x = -2 and x = 1/4</p><p>x = -2 and 4x = 1</p><p>x+2 and 4x-1</p><p>(x+2)(4x-1) = 0</p><p>4x2 - x + 8x -2 = 0</p><p>4x2 + 7x – 2 = 0 but y intercept is positive. Multiply the equation by -1</p><p>-4x2 - 7x + 2 = 0</p><p></p><p>Therefore y = 2 – 7x – 4x2</p>",
+   "image": "images/jambpro_mathematics_02753a9fc7d1b744.png",
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_mathematics_43351",
+   "question": "<p>W is directly proportional to U. If W = 5 when U = 3, find U when W = 2/7</p>",
+   "option": {
+    "a": "<p>6/35</p>",
+    "b": "<p>10/21</p>",
+    "c": "<p>21/10</p>",
+    "d": "<p>35/6</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 1: Find&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">k</span></p><p>Given&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W=5 when&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">U=3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 2: Find&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">U when&nbsp;</span></p><p>W=2/7</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Use the relation :</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Solve for U :</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43354",
+   "question": "<p>Determine the value of x for which (x<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 1) &gt; 0?</span></p>",
+   "option": {
+    "a": "<p>&nbsp;x &lt; -1 or x &gt; 1</p>",
+    "b": "<p>-1 &lt; x &lt; 1</p>",
+    "c": "<p>&nbsp;x &gt; 0</p>",
+    "d": "<p>x &lt; -1</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 2: Analyze when the product is positive</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A product of two factors is positive if both are positive or both are negative.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Both positive:</span></p><p>x − 1 &gt; 0 and x + 1 &gt; 0</p><p>𝑥&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&gt;&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&gt;&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This reduces to:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&gt;&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Both negative:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&lt;&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&lt;&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0</span></p><p>x &lt; 1 and x &lt; − 1</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This reduces to:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x &lt; − 1</span></p><p></p><p>Step 3: Combine the two conditions</p><p>x &lt; − 1 or x &gt; 1</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43362",
+   "question": "<p>Find the range of values of x for which 3x - 7 ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;0 and x + 5 &gt; 0?</span></p>",
+   "option": {
+    "a": "<p>-5 &lt; x &lt; 7/3</p>",
+    "b": "<p>-5 ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;x ≤ 7/3</span></p>",
+    "c": "<p>&nbsp;-5 &lt; x ≤ 7/3</p>",
+    "d": "<p>&nbsp;-5 ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;x &lt; 7/3</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>3x - 7 ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0 and x + 5 &gt; 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>3x ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">7 and x &gt; -5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x ≤</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;7/3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore Range -5 &lt; x ≤</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;7/3</span></p><p><br></p><p>&nbsp;</p><div><br></div>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43364",
+   "question": "<p>The sum of the first n terms of the arithmetic progression 5, 11, 17, 23, 29, 35, ... is?</p>",
+   "option": {
+    "a": "<p>&nbsp;n(3n - 0.5)</p>",
+    "b": "<p>&nbsp;n(3n + 2)</p>",
+    "c": "<p>&nbsp;n(3n + 2.5)</p>",
+    "d": "<p>&nbsp;n(3n + 5)</p>"
+   },
+   "answer": "b",
+   "solution": "<p>a = 5, d = 6, n = n</p><p>Sn = n/2(2a + (n-1)d)</p><p>= n/2(2(5) + (n-1)6)</p><p>= n/2(10 + 6n-6)</p><p>= n/2(6n+4)</p><p>= 6n2/2 + 4n/2</p><p>= 32 + 2n</p><p>= n(3n + 2)</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43370",
+   "question": "<p>Find to infinity, the sum of the sequence 1</p>",
+   "option": {
+    "a": "<p>10</p>",
+    "b": "<p>9</p>",
+    "c": "<p>10/9</p>",
+    "d": "<p>9/10</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 1: Check the common ratio&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the sequence, the first term is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">a = 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The ratio between terms is :&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r = 910</span></p><p>Step 2: Check if the infinite sum exists</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The sum to infinity of a geometric series exists only if&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&lt;1.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Here,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∣</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑟</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∣</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">910</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">≫</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1</span></p><p>Step 3: Likely typo or misinterpretation</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given the options, it seems the actual ratio might be&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">9/10 = 0.9 instead of 910.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Assuming the sequence is:</span></p><p></p><p>Then:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First term&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">a=1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Common ratio&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r=9/10</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 4: Sum to infinity for&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∣r∣ &lt; 1</span></p><p><br></p>",
+   "image": "images/jambpro_mathematics_cc437c6efbd17621.png",
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43376",
+   "question": "<p>If m * n = n - (m+2) for any real number m and n find the value of 3*(-5)?</p>",
+   "option": {
+    "a": "<p>-6</p>",
+    "b": "<p>-8</p>",
+    "c": "<p>-10</p>",
+    "d": "<p>-12</p>"
+   },
+   "answer": "c",
+   "solution": "<p>We are given a binary operation:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m ∗ n = n − (m+2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">We need to compute&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 ∗ (−5).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Substitute&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m = 3 and&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n = −5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3∗(−5)=(−5)−(3+2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=−5−5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=−10</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43386",
+   "question": "<p>A binary operation ⊗ defined on the set of integers is such that m⊗n = m + n + mn for all integers m and n.Find the inverse of -5 under this operation, if the identity element is 0?</p>",
+   "option": {
+    "a": "<p>-5/4</p>",
+    "b": "<p>-5/6</p>",
+    "c": "<p>Zero</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 1: Recall the definition of inverse</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The inverse&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x of&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m satisfies:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m ⊗ x = 0</span></p><p>Step 2: Set up the equation</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−5 ⊗ x = − 5 + x + (−5) x = 0</span></p><p>−5 + x − 5x = 0</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−5 − 4x = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3: Solve for x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43392",
+   "question": "<p>Answer the question using the diagram before</p>",
+   "option": {
+    "a": "<p>-50</p>",
+    "b": "<p>-22</p>",
+    "c": "<p>22</p>",
+    "d": "<p>50</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Q =&nbsp;</p><p>|Q| = 9x4 - (-2 x -7)</p><p>= 36 - 14</p><p>= 22</p>",
+   "image": "images/jambpro_mathematics_089d7b44a4435657.png",
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43398",
+   "question": "<p>Answer the question using the diagram below</p>",
+   "option": {
+    "a": "<p>-5</p>",
+    "b": "<p>-2</p>",
+    "c": "<p>2</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "d",
+   "solution": "<p>P =&nbsp;&nbsp;evaluate x if |P| = -10</p><p>(x+3)(x-1) - {(x+1)(x+2)} = -10</p><p>x2 - x + 3x - 3 - {x2 + 2x + x + 2} = -10</p><p>x2 + 2x - 3 - {x2 + 3x + 2} = -10</p><p>-x - 5 = -10</p><p>-5 + 10 = x</p><p>5 = x</p><p>Therefore x = 5</p>",
+   "image": "images/jambpro_mathematics_8aa5f06081dec7ef.png",
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43405",
+   "question": "<p>Find the acute angle between the straight lines y = x and y = √3x</p>",
+   "option": {
+    "a": "<p>15<sup>0</sup></p>",
+    "b": "<p>30<span style=\"font-size: 10.5px;\"><sup>0</sup></span></p>",
+    "c": "<p>45<sup>0</sup></p>",
+    "d": "<p>60<sup>0</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 1: Recall the formula for the angle between two lines</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If two lines have slopes&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚<sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m<sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, the angle&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ between them is given by:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 3: Apply the formula</p><p></p><p></p><p>Recognize the angle</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43406",
+   "question": "<p>A regular polygon has 150º as the size of each interior angle. How many sides does it have?</p>",
+   "option": {
+    "a": "<p>12</p>",
+    "b": "<p>10</p>",
+    "c": "<p>9</p>",
+    "d": "<p>8</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Sum of interior angles of a polygon = each interior ∠ x n</p><p>(n-2)180 = 150 x n</p><p>180n - 360 = 150n</p><p>180n-150n = 360</p><p>30n = 360</p><p>n = 360/30</p><p>n = 12 sides</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43408",
+   "question": "<p>In the figure below , TS//XY and XY = TY, ∠STZ = 34°, ∠TXY = 47°, find the angle marked n?</p>",
+   "option": {
+    "a": "<p>47<sup>0</sup></p>",
+    "b": "<p>52<sup>0</sup></p>",
+    "c": "<p>56<sup>0</sup></p>",
+    "d": "<p>99<sup>0</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>In Δ TYX</p><p>XY = TY ∴y =47° base ∠s of ISCΔ</p><p>But y+x+34+47 = 180 interior</p><p>opposite ∠s are supplementary</p><p>47 + x + 34 + 47 = 180</p><p>x + 128= 180</p><p>x = 180- 128</p><p>x = 52°</p>",
+   "image": "images/jambpro_mathematics_ed773892c0862d87.png",
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43415",
+   "question": "<p>If the hypotenuse of a right-angled isosceles triangle is 2cm. What is the area of the triangle?</p>",
+   "option": {
+    "a": "<p>&nbsp;1/√2 cm<sup>2</sup></p>",
+    "b": "<p>1 cm<sup>2</sup></p>",
+    "c": "<p>&nbsp;√2 cm<sup>2</sup></p>",
+    "d": "<p>2√2 cm<sup>2</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>X<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ x<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 2<sup>2</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2x<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 4</span></p><p>x<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 4/2</span></p><p>x<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 2</span></p><p>x = +/-√2</p><p>Area of Δ = 1/2bh</p><p>= 1/2 x √2 x √2</p><p>= 2/2</p><p>= 1 cm<sup>2</sup></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43420",
+   "question": "<p>A chord drawn 5 cm away from the center of a circle of radius 13 cm. Calculate the length of the chord?</p>",
+   "option": {
+    "a": "<p>7cm</p>",
+    "b": "<p>9cm</p>",
+    "c": "<p>12cm</p>",
+    "d": "<p>24cm</p>"
+   },
+   "answer": "d",
+   "solution": "<p>x<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ 52</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 132</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ 25 = 169</span></p><p>x<sup>2</sup>&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 144</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = √ 144&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 12</span></p><p>Length of the chord AB = 2x</p><p>2×<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">12= 24cm</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43431",
+   "question": "<p>Find the radius of a sphere whose surface area is 154 cm<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">?</span></p>",
+   "option": {
+    "a": "<p>7.00 cm</p>",
+    "b": "<p>3.50 cm</p>",
+    "c": "<p>&nbsp;3.00 cm</p>",
+    "d": "<p>&nbsp;1.75 cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Step 1: Plug in the surface area</p><p>4<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜋</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑟<sup>2&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">154</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Take&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">π = 3.14:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4(3.14)r<sup>2&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 154</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">12.56r<sup>2&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 154</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2 : solve for r<sup>2</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup><br></sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3 : solve for r</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43435",
+   "question": "<p>Find the locus of a particle which moves in the first quadrant so that it is equidistant from the lines x = 0 and y = 0 (where k is a constant)?</p>",
+   "option": {
+    "a": "<p>&nbsp;x + y = 0</p>",
+    "b": "<p>&nbsp;x - y = 0</p>",
+    "c": "<p>x + y + k = 0</p>",
+    "d": "<p>&nbsp;x - y - k = 0</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Distance from&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x=0 is&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">from&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y=0 is&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑦</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Equidistant condition:&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x=y.</span></p><p>In first quadrant, both&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x,y&gt;0.</span></p><p>So the locus:&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x−y=0.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43439",
+   "question": "<p>What is the locus of the mid-point of all the chords of length 6cm with circle of radius 5cm and with center O?</p>",
+   "option": {
+    "a": "<p>A circle of radius 4 cm and the center 0</p>",
+    "b": "<p>The perpendicular bisector of the chords</p>",
+    "c": "<p>&nbsp;A straight line passing through 0</p>",
+    "d": "<p>A circle of radius 6 cm and with center 0</p>"
+   },
+   "answer": "a",
+   "solution": "<p>x<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ 33</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 52</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ 9 = 25</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 25 – 9</span></p><p>x<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 16</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = √ 16&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 4 cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore: The locus is a circle of radius 4 cm with the center O</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43443",
+   "question": "<p>What is the value of p if the gradient of the line joining (-1,p) and (p, 4) is 2/3<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">?</span></p>",
+   "option": {
+    "a": "<p>-2</p>",
+    "b": "<p>-1</p>",
+    "c": "<p>1</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Gradient formula :</p><p></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For points&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(−1,p) and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(p,4)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Cross-multiply:</p><p>3(4−p) = 2(p+1)</p><p>12 − 3p = 2p + 2</p><p>10 = 5p ⇒ p = 2</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43445",
+   "question": "<p>What is the value of r if the distance between the point (4,2) and (1,r) is 3 units?</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A(4,2) and B(1,r), AB = 3 units</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 = √ (x2- x1)2 + (y2-y1)2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 = √ (4-1)2 + (2-r)2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 = √ 32 + (2-r)2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 = √ 9 + 4 – 4r + r2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 = √ r2 - 4r + 13</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">9 = r2 - 4r + 13 By squaring both sides</span></p><p>r2 - 4r + 4 = 0</p><p>(r-2)(r-2) = 0</p><p>r = 2</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43447",
+   "question": "<p>If y = 3 cos 4x, dy/dx equals?</p>",
+   "option": {
+    "a": "<p>&nbsp;6 sin 8x</p>",
+    "b": "<p>&nbsp;-24 sin 4x</p>",
+    "c": "<p>12 sin 4x</p>",
+    "d": "<p>-12 sin 4x</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Differentiate:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y=3cos4x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using the chain rule:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43455",
+   "question": "<p>Find the value of sin 45° - cos 30°</p>",
+   "option": {
+    "a": "<p>2+√3/4</p>",
+    "b": "<p>√2+√3/4</p>",
+    "c": "<p>√2+√3/2</p>",
+    "d": "<p>√2-√3/2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Use exact trig values?</p><p></p><p>Therefore :</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43465",
+   "question": "<p>A cliff on the bank of a river is 300 meter high. if the angle of depression of a point on the opposite side of the river is 60º, find the width of the river?</p>",
+   "option": {
+    "a": "<p>&nbsp;100m</p>",
+    "b": "<p>75√3 m</p>",
+    "c": "<p>100√3m</p>",
+    "d": "<p>&nbsp;200√3m</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Angle of depression = angle of elevation = 60°</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Height of cliff = 300 m</span></p><p>Let width of river =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using tangent:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Rationalize</p><p><br></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43467",
+   "question": "<p>If s = (2 + 3t)(5t - 4), find ds/dt when t = 4/5<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;secs</span></p>",
+   "option": {
+    "a": "<p>0 units per sec</p>",
+    "b": "<p>&nbsp;15 units per sec</p>",
+    "c": "<p>22 unit per sec</p>",
+    "d": "<p>&nbsp;26 units per sec</p>"
+   },
+   "answer": "c",
+   "solution": "<p>x = (2+3t)(5t-4)</p><p>Let u = 2+3t therefore du/dt<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 3</span></p><p>and v = 5t-4 therefore dv/dt<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 5</span></p><p>dx/dt = Vdu/dt<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ Udv/dt</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (5t-4)3 + (2+3t)5</span></p><p>= 15t - 12 + 10 + 15t</p><p>= 30t - 2</p><p>= 30 x 4/5<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 2</span></p><p>= 24 - 2</p><p>= 22</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43473",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The distance traveled by a particle from a fixed point is given as s = (t<sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- t<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- t + 5)cm.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> Find the minimum distance that the particle can cover from the fixed point?</span></p>",
+   "option": {
+    "a": "<p>2.3 cm</p>",
+    "b": "<p>4.0 cm</p>",
+    "c": "<p>&nbsp;5.2 cm</p>",
+    "d": "<p>6.0 cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>S = t<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">- t<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- t + 5</span></p><p>ds/dt = 3t<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 2t - 1</span></p><p>As ds = 0</p><p>3t<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">- 2t - 1 = 0</span></p><p>(3t+1)(t-1) = 0</p><p>Therefore t = 1 or -1/3</p><p>At min pt t = 1</p><p>S = t<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- t<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">- t + 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">put t = 1</span></p><p>= 1<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- \\1(^2\\) - 1 + 5</span></p><p>= 1 - 1 - 1 + 5</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 4</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43476",
+   "question": "<p>Evaluate ∫sec<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ dθ?</span></p>",
+   "option": {
+    "a": "<p>&nbsp;sec θ tan θ + k</p>",
+    "b": "<p>&nbsp;tan θ + k</p>",
+    "c": "<p>&nbsp;2sec θ + k</p>",
+    "d": "<p>sec θ + k</p>"
+   },
+   "answer": "b",
+   "solution": "<p>∫sec2θ dθ = ∫ 1/cos2 dθ</p><p>∫(cos)-2 dθ,</p><p>let u = cos θ</p><p>∴∫u-2 = 1/u + c</p><p>∫cos θ = sin θ + c</p><p>∫sec-2θ = 1/u sin θ + c</p><p>= (sinθ / cosθ) + c</p><p>= Tan θ + c</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43479",
+   "question": "<p>The distribution above shows the number of days a group of 260 students were absent from school in a particular term. </p><p>How many students were absent for at least four days in the term?</p>",
+   "option": {
+    "a": "<p>180</p>",
+    "b": "<p>120</p>",
+    "c": "<p>110</p>",
+    "d": "<p>40</p>"
+   },
+   "answer": "b",
+   "solution": "<p>20 + 2x + 60 + 40 + x + 50 = 260</p><p>170 + 3x = 260</p><p>3x = 260 - 170</p><p>3x = 90</p><p>x = 90/3 = 30</p><p>At least 4 days</p><p>4 days = 40</p><p>5 days = 30</p><p>6 days = 50</p><p>Total = 120</p>",
+   "image": "images/jambpro_mathematics_60465f5c74c71a83.png",
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43481",
+   "question": "<p>The pie chart above represents 400 fruits on display in a grocery store. How many apples are in the store?</p>",
+   "option": {
+    "a": "<p>45</p>",
+    "b": "<p>50</p>",
+    "c": "<p>60</p>",
+    "d": "<p>75</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Sectorial angle of apple</p><p>100 + 100 + 115 + x = 30<sup>0</sup></p><p>315 + x = 360</p><p>x = 360 - 315</p><p>x = 45<sup>0</sup></p><p>360o represents 400</p><p>1o represents 400 / 360</p><p>45<sup>0</sup> represents (400/360) x (45/1)</p><p>= 50 apples</p>",
+   "image": "images/jambpro_mathematics_3d0f1129c8ae20b6.png",
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43482",
+   "question": "<p>The probability of a student passing any examination is 2/3. If the students takes three examination, what is the probability that he will not pass any of them?</p>",
+   "option": {
+    "a": "<p>&nbsp;2/3</p>",
+    "b": "<p>4/9</p>",
+    "c": "<p>8/27</p>",
+    "d": "<p>1/27</p>"
+   },
+   "answer": "d",
+   "solution": "<p>P(pass) = 2/3</p><p>P(not pass) = 1 - 2/3 = 1/3</p><p>P(not passing any of the 3 Exams) = 1/3 x 1/3 x 1/3</p><p>= 1/27</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43483",
+   "question": "<p>5, 8, 6 and k occur with frequency 3, 2, 4, and 1 respectively and have a mean of 5.7. Find the value of k?</p>",
+   "option": {
+    "a": "<p>4</p>",
+    "b": "<p>3</p>",
+    "c": "<p>2</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "c",
+   "solution": "<p>We use the weighted mean formula:</p><p></p><p>Step 1: Total frequency</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 + 2 + 4 + 1 = 10</span></p><p>Step 2: Total sum using mean</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5.7 × 10 = 57</span></p><p>Step 3: Known weighted sum</p><p>(5×3)+(8×2)+(6×4)+(k×1)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">15+16+24+k</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">55+k</span></p><p>Step 4: Solve for&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑘</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">55+k=57</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">k=2</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43484",
+   "question": "<p>What is the mean deviation of x, 2x, x+1 and 3x. If their mean is 2?</p>",
+   "option": {
+    "a": "<p>0.5</p>",
+    "b": "<p>1.0</p>",
+    "c": "<p>1.5</p>",
+    "d": "<p>2.0</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find X</span></p><p></p><p><br></p><p>List the numbers :&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1,2,2,3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find deviations from mean (2):</span></p><p>∣1−2∣ = 1,∣2−2∣ = 0,∣2−2∣ = 0,∣3−2∣ = 1</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mean deviation :</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43485",
+   "question": "<p>In how many ways can a delegation of 3 be chosen from 5 men and 3 women. If at least 1 man and 1 woman must be included?</p>",
+   "option": {
+    "a": "<p>15</p>",
+    "b": "<p>28</p>",
+    "c": "<p>30</p>",
+    "d": "<p>45</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Break into cases</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">We can have:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2 men and 1 woman</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1 man and 2 women</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Count each case</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Case 1: 2 men and 1 woman</span></p><p>(5/2<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) × (3/1</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) = 10×3 = 30</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Case 2: 1 man and 2 women</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5/</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3/</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">15</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) × (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) = 5×3 = 15</span></p><p>Step 3: Add both cases</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">30 + 15=&nbsp; 45</span></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43486",
+   "question": "<p>In how many ways can 9 people be seated if 3 chairs are available?</p>",
+   "option": {
+    "a": "<p>720</p>",
+    "b": "<p>504</p>",
+    "c": "<p>336</p>",
+    "d": "<p>210</p>"
+   },
+   "answer": "b",
+   "solution": "<p>This is a permutation problem because:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">There are 9 people</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Only 3 chairs</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Order matters (different seating arrangements count separately)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So we calculate:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43487",
+   "question": "<p>The table above shows the distribution of marks of students in a test. Find the probability of passing the test if the pass mark is 5?</p>",
+   "option": {
+    "a": "<p>3/5</p>",
+    "b": "<p>2/5</p>",
+    "c": "<p>7/20</p>",
+    "d": "<p>1/5</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Total numbers of students = 20</p><p></p><p>Pr(passing) = 12/20</p><p>=3/5</p>",
+   "image": "images/jambpro_mathematics_aae4e8b634a61607.png",
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43488",
+   "question": "<p>What value of x will make the function x(4 - x) a maximum?</p>",
+   "option": {
+    "a": "<p>4</p>",
+    "b": "<p>3</p>",
+    "c": "<p>2</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "c",
+   "solution": "<p>x(4 - x)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4x - x2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">dy/dx</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 4 - 2x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">dy/dx</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2x = 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 42</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 2</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43489",
+   "question": "<p>The histogram above represents the number of candidates that sat for Mathematics examination in a school.</p><p> How many candidate scored more than 50 marks?</p>",
+   "option": {
+    "a": "<p>80</p>",
+    "b": "<p>95</p>",
+    "c": "<p>100</p>",
+    "d": "<p>115</p>"
+   },
+   "answer": "d",
+   "solution": "<p>From the histogram, the class intervals appear to be:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10–20</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20–30</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">30–40</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">40–50</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">50–60</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">60–70</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">70–80</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">80–90</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">90–100</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">We are asked for candidates who scored more than 50 marks, so we add the frequencies for:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">50–60</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">60–70</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">70–80</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">80–90</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">90–100</span></p><p>Reading the bar heights from the histogram:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">50–60 → 35</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">60–70 → 40</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">70–80 → 25</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">80–90 → 10</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">90–100 → 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now add them:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">35+40+25+10+5=115</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Reading the bar heights from the histogram:</span></p>",
+   "image": "images/jambpro_mathematics_f9635c0fb740c5d6.png",
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_mathematics_43490",
+   "question": "<p>The cumulative frequency curve above shows the distribution of the scores of 50 students in an examination. Find the 36th percentile scores?</p>",
+   "option": {
+    "a": "<p>18%</p>",
+    "b": "<p>&nbsp;28%</p>",
+    "c": "<p>&nbsp;36%</p>",
+    "d": "<p>50%</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Step 1: Find the position</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">There are 50 students.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>So we locate the 18th student on the cumulative frequency axis.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Read from the ogive</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the curve, the score corresponding to the cumulative frequency of 18 is approximately 28.</span></p>",
+   "image": "images/jambpro_mathematics_6f56b8968fcf5d31.png",
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43494",
+   "question": "<p>In a particular year, the exchange rate of naira (N) varies directly with the Dollars{$}. If N1122 is equivalent to $8, find the Naira equivalent of $36</p>",
+   "option": {
+    "a": "<p>N8976</p>",
+    "b": "<p>N5049</p>",
+    "c": "<p>&nbsp;N140.25</p>",
+    "d": "<p>N31.17</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1122 naira = 8 dollars</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First, find the value of 1 dollar:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>So,</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1 dollar = 140.25 naira</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now find the value of 36 dollars:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">36 × 140.25 = 5049</span></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43497",
+   "question": "<p>Find the value to which N3000.00 will amount in 5 years at 6% per annum simple interest?</p>",
+   "option": {
+    "a": "<p>&nbsp;N3,900.00</p>",
+    "b": "<p>&nbsp;N3,750.00</p>",
+    "c": "<p>N3,600.00</p>",
+    "d": "<p>N3,300</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Use the simple interest formula :&nbsp;</span></p><p></p><p>Where:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P=3000</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R=6%</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T=5 years</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Calculate Simple Interest</span></p><p></p><p>Step 2: Find the Amount</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Amount = P+SI = 3000+900 = 3900</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

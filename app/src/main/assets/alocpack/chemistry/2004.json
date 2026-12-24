@@ -1,0 +1,728 @@
+{
+ "subject": "chemistry",
+ "year": 2004,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 45,
+ "data": [
+  {
+   "id": "jambpro_chemistry_42244",
+   "question": "<p>A chemical reaction is always associated with</p>",
+   "option": {
+    "a": "<p>An increase in the composition of one of the substance</p>",
+    "b": "<p>A&nbsp;change in the volume of the reactants</p>",
+    "c": "<p>A&nbsp;change in the nature of the reactants</p>",
+    "d": "<p>The formation of new substance</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A chemical reaction involves the rearrangement of atoms to form new substances with different properties from the reactants.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42245",
+   "question": "<p>If a solution contains 4.9g of tetraoxosulphate (VI) acid, calculate the amount of copper (II) oxide that will react with it</p><p>[Cu = 64, O = 16, S = 32, H = 1]</p>",
+   "option": {
+    "a": "<p>0.8g</p>",
+    "b": "<p>4.0g</p>",
+    "c": "<p>40.0g</p>",
+    "d": "<p>80.0g</p>"
+   },
+   "answer": "b",
+   "solution": "<p>To calculate the amount of copper (II) oxide that will react with tetraoxosulphate (VI) acid, we need to use stoichiometry.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First, write the balanced chemical equation for the reaction between copper (II) oxide (CuO) and tetraoxosulphate (VI) acid (H₂SO₄):</span></p><p>CuO+H₂SO₄→CuSO₄+H₂O</p><p>Calculate the molar mass of tetraoxosulphate (VI) acid (H₂SO₄):</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of H₂SO₄=(2×1)+(1×32)+(4×16)=2+32+64=98g/mol</span></p><p>Calculate the number of moles of H₂SO₄ in 4.9g:</p><p></p><p>From the balanced equation, 1 mole of H₂SO₄ reacts with 1 mole of CuO. Therefore, 0.05 moles of H₂SO₄ will react with 0.05 moles of CuO.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the mass of CuO needed:</span></p><p>Molar mass of CuO=64+16=80g/mol</p><p>Mass of CuO = 0.05mol × 80g/mol = 4.0g</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42246",
+   "question": "<p>What volume of gas is evolved at S.t.p if 2g of calcium trioxocarbonate (IV) is added to a solution of hydrochloric acid?</p><p>[Ca = 40, C = 12, O = 16, Cl = 35.5, H = 1 Molar volume of a gas at s.t.p = 22.4 dm<sup>3</sup></p>",
+   "option": {
+    "a": "<p>112 cm<sup>3</sup></p>",
+    "b": "<p>224 cm<sup>3</sup></p>",
+    "c": "<p>448 cm<sup>3</sup></p>",
+    "d": "<p>2240 cm<sup>3</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The reaction between calcium trioxocarbonate (IV) and hydrochloric acid can be represented by the following equation:</p><p>CaCO₃+2HCl→CaCl₂+H₂O+CO₂</p><p>This shows that 1 mole of calcium trioxocarbonate (CaCO₃) produces 1 mole of carbon dioxide (CO₂) gas.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the molar mass of calcium trioxocarbonate (CaCO₃):</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of CaCO₃ =&nbsp;</span>40+12+(3×16)=40+12+48=100g/mol</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the number of moles of CaCO₃ in 2g:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Since 1 mole of CaCO₃ produces 1 mole of CO₂ gas, the moles of CO₂ gas produced are also 0.02 mol.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now, calculate the volume of CO₂ gas at standard temperature and pressure (S.T.P) using the molar volume</span></p><p>Volume of CO₂=Moles of CO₂ × Molar volume</p><p>Volume of CO₂=0.02mol×22.4dm³/mol=0.448dm³=448cm³</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42248",
+   "question": "<p>It is difficult to achieve an orderly arrangement of the molecules of a gas because they?</p>",
+   "option": {
+    "a": "<p>Have no definite shape</p>",
+    "b": "<p>Have little force of attraction between them</p>",
+    "c": "<p>Can collide with one another in the container</p>",
+    "d": "<p>Are too small in size</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In gases, the molecules are far apart and move freely, with very little force of attraction between them. This lack of strong intermolecular forces makes it difficult for the molecules to arrange themselves in an orderly fashion.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42249",
+   "question": "<p>A given volume of methane diffuses in 20s. How long will it take the same volume of sulphur (IV) oxide to diffuse under the same conditions?</p><p>[C = 12, H = 1, S = 32, O = 16</p>",
+   "option": {
+    "a": "<p>5s</p>",
+    "b": "<p>20s</p>",
+    "c": "<p>40s</p>",
+    "d": "<p>60s</p>"
+   },
+   "answer": "c",
+   "solution": "<p>To solve this, we use Graham's law of diffusion, which states that the rate of diffusion of a gas is inversely proportional to the square root of its molar mass.</p><p></p><p>Gas 1 be methane (CH₄),</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Gas 2 be sulfur dioxide (SO₂).</span></p><p>Step 1: Calculate the molar masses</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of methane (CH₄):</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">12+(4×1)=16g/mol</span></p><p>Molar mass of sulfur dioxide (SO₂):</p><p>32+(2×16)=64g/mol</p><p>Step 2: Apply Graham's law</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The ratio of the rates of diffusion is</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>This means methane diffuses twice as fast as sulfur dioxide.Step 3: Calculate the time for sulfur dioxide to diffuse</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since methane takes 20 seconds, and sulfur dioxide diffuses at half the rate of methane, it will take:</span></p><p>Time for SO₂=20×2=40seconds</p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42251",
+   "question": "<p>The shape of s-orbitals is</p>",
+   "option": {
+    "a": "<p>Spherical</p>",
+    "b": "<p>Elliptical</p>",
+    "c": "<p>Spiral</p>",
+    "d": "<p>Circular</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The shape of s-orbitals is spherical, meaning they have a symmetrical shape around the nucleus of an atom</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42252",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>226</sup><sub>88</sub>Ra → <sup>X</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">86</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Rn + α - particle</span></p><p>What is the value of x in the nuclear reaction above?</p>",
+   "option": {
+    "a": "<p>220</p>",
+    "b": "<p>222</p>",
+    "c": "<p>226</p>",
+    "d": "<p>227</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The nuclear reaction is:</p><p></p><p>An alpha particle (α) has a mass number of 4 and an atomic number of 2, i.e., <sup>4</sup><sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">He.</span></p><p>To solve for&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, let's balance the mass number and atomic number.</span></p><p>Step 1: Balance the mass numbers</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass number on the left side:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">226 (for Ra)</span></p><p>Mass number on the right side:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass number of x+4(from α)</span></p><p>226=Mass number of x+4</p><p>Solving for the mass number of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥</span></p><p>Mass number of x=226−4=222</p><p>Step 2: Balance the atomic numbers</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Atomic number on the left side:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">88 (for Ra)</span></p><p>88=Atomic number of x+2</p><p>Solving for the atomic number of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥</span></p><p>Atomic number of x = 88−2 = 86</p><p>So,&nbsp;</p><p>𝑥</p><p>x has a mass number of 222 and an atomic number of 86, which corresponds to radon (<sup>222</sup><sub>86</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Rn).</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42253",
+   "question": "<p>The property of chlorine which causes hydrogen chloride to be more ionic than the chlorine molecules is its</p>",
+   "option": {
+    "a": "<p>Electrovalency</p>",
+    "b": "<p>Electron affinity</p>",
+    "c": "<p>Electropositivity</p>",
+    "d": "<p>Electronegativity</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Chlorine's electronegativity is the property that causes hydrogen chloride (HCl) to be more ionic. Electronegativity is the tendency of an atom to attract electrons towards itself when it forms a bond. Chlorine's high electronegativity causes it to pull the bonding electron pair more strongly towards itself in HCl, making the bond more ionic in nature.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42254",
+   "question": "<p>Chlorine consisting of two isotopes of mass number 35 and 37 in the ratio 3:1 has an atomic mass of 35.5. Calculate the relative abundance of the isotopes of mass number 37</p>",
+   "option": {
+    "a": "<p>20</p>",
+    "b": "<p>25</p>",
+    "c": "<p>60</p>",
+    "d": "<p>75</p>"
+   },
+   "answer": "b",
+   "solution": "<p>To calculate the relative abundance of the isotopes of chlorine with mass numbers 35 and 37, we use the given atomic mass and the ratio of the isotopes.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Let:</span></p><p>x be the relative abundance of chlorine-37 (<sup>37</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cl),</span></p><p>The relative abundance of chlorine-35 (<sup>35</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cl) is 3x since the ratio of <sup>35</sup>CL to <sup>37</sup>CL is 3:1.</span></p><p>The average atomic mass of chlorine is 35.5, and the formula for the atomic mass in terms of the isotopes' abundances is:</p><p></p><p>Substitute the values:</p><p></p><p>Now, simplify and solve for&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥</span></p><p></p><p>Since both sides of the equation are equal, it verifies that the values are correct. To find&nbsp;</p><p>𝑥</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;calculate the relative abundance of chlorine-37. Since the ratio of chlorine-35 to chlorine-37 is 3:1, the relative abundance of chlorine-37 is&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">25%.</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42255",
+   "question": "<p>Which of the following mixture of gases is likely to burn in flame?</p>",
+   "option": {
+    "a": "<p>Neon and hydrogen</p>",
+    "b": "<p>Nitrogen and helium</p>",
+    "c": "<p>Helium and neon</p>",
+    "d": "<p>Neon and nitrogen</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Hydrogen is a highly flammable gas and can burn in the presence of oxygen or even in the presence of certain gases, such as neon, under specific conditions. Neon, on the other hand, is inert and does not react or burn itself, but the combination of hydrogen with oxygen (often present in air) can result in combustion.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The other pairs (nitrogen and helium, helium and neon, and neon and nitrogen) consist of inert gases that do not support combustion</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42256",
+   "question": "<p>Hardness of water is caused by the presence of ions of</p>",
+   "option": {
+    "a": "<p>Magnesium and silver</p>",
+    "b": "<p>Calcium and magnesium</p>",
+    "c": "<p>Sodium and potassium</p>",
+    "d": "<p>Calcium and sodium</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Hardness of water is primarily caused by the presence of dissolved ions of calcium (Ca²⁺) and magnesium (Mg²⁺). These ions form insoluble salts, such as calcium carbonate, when combined with other compounds in water, leading to the characteristic hardness.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42257",
+   "question": "<p>Pollution of underground water by metal ions is very likely in the soil that has high</p>",
+   "option": {
+    "a": "<p>Acidity</p>",
+    "b": "<p>Alkalinity</p>",
+    "c": "<p>Chloride content</p>",
+    "d": "<p>Nitrate content</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Pollution of underground water by metal ions is more likely to occur in soil with high acidity. Acidic conditions can increase the solubility of metal ions, such as lead, cadmium, and mercury, which can then leach into groundwater.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42258",
+   "question": "<p>A carcinogenic substance is</p>",
+   "option": {
+    "a": "<p>Asbestos dust</p>",
+    "b": "<p>Sawdust</p>",
+    "c": "<p>Nitrogen (II) oxide</p>",
+    "d": "<p>Carbon (II) oxide</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Asbestos dust is a known carcinogenic substance. Prolonged exposure to asbestos fibers can lead to serious health issues, including lung cancer and mesothelioma.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42259",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The solubility in moldm<sup>-3&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">of 20g of CuSO<sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;dissolved in 100g of water at 180<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C is</span></p><p>[Cu = 64, S = 32, O =16]</p>",
+   "option": {
+    "a": "<p>0.13</p>",
+    "b": "<p>0.25</p>",
+    "c": "<p>1.25</p>",
+    "d": "<p>2.00</p>"
+   },
+   "answer": "c",
+   "solution": "<p>To calculate the solubility in mol/dm³, we need to follow these steps:</p><p>Step 1: Calculate the molar mass of CuSO₄.</p><p>Molar mass of CuSO₄ = 64+32+(4×16)=64+32+64=160g/mol</p><p>Step 2: Calculate the number of moles of CuSO₄ in 20g.</p><p></p><p>Step 3: Convert the mass of water to volume in dm³.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The density of water at 18°C is approximately 1 g/cm³. So, 100g of water is equivalent to 100 cm³, or 0.1 dm³.</span></p><p>Step 4: Calculate the solubility.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Solubility in mol/dm³ is calculated as the number of moles of solute divided by the volume of solvent (in dm³).</span></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42260",
+   "question": "<p>Calcium tetraoxosulphate (VI) dissolves in water only sparingly to form a</p>",
+   "option": {
+    "a": "<p>Solution</p>",
+    "b": "<p>Suspension</p>",
+    "c": "<p>Precipitate</p>",
+    "d": "<p>Colloid</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Calcium tetraoxosulphate (VI) (CaSO₄) dissolves sparingly in water, meaning it only dissolves to a small extent, and the undissolved particles remain suspended in the water. This results in a suspension, where solid particles are dispersed in the liquid but are not fully dissolved.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42261",
+   "question": "<p>Which of the following compound is a normal salt?</p>",
+   "option": {
+    "a": "<p>&nbsp;NaHS</p>",
+    "b": "<p>NaHSO<sub>4</sub></p>",
+    "c": "<p>NaHCO<sub>3</sub></p>",
+    "d": "<p>Na<sub>2</sub>CO<sub>3</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A normal salt is formed when the hydrogen ions in an acid are completely replaced by metal ions. Among the given options, Na₂CO₃ (sodium carbonate) is a normal salt because it is formed by the complete replacement of the hydrogen ions in carbonic acid (H₂CO₃) with sodium ions.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42262",
+   "question": "<p>What volume of 0.5 mol dm<sup>-3&nbsp;</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;H<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO<sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;will exactly neutralize 20cm3</span></p><p>&nbsp;of 0.1 mol dm<sup>-3&nbsp;</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NaOH solution?</span></p>",
+   "option": {
+    "a": "<p>&nbsp;2.0 cm<sup>3</sup></p>",
+    "b": "<p>&nbsp;5.0 cm<sup>3</sup></p>",
+    "c": "<p>&nbsp;6.8 cm<sup>3</sup></p>",
+    "d": "<p>8.3 cm<sup>3</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>To solve this problem, we need to use the concept of neutralization in acid-base reactions.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The balanced equation for the neutralization of NaOH by H₂SO₄ is:</span></p><p>H<sub>2</sub>SO<sub>4</sub>​+2NaOH→Na2​SO<sub>4</sub>​+2H<sub>2</sub>O</p><p>Step 1: Calculate the number of moles of NaOH.</p><p>Number of moles of NaOH = concentration × volume</p><p>Moles of NaOH=0.1mol/dm³×0.020dm³=0.002mol</p><p>Step 2: Use the mole ratio to find the moles of H₂SO₄ required.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the balanced equation, 1 mole of H₂SO₄ reacts with 2 moles of NaOH. Therefore, the number of moles of H₂SO₄ required is half the number of moles of NaOH.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 3: Calculate the volume of 0.5 mol/dm³ H₂SO₄ required.</p><p></p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42263",
+   "question": "<p>The oxidation state of chlorine in HClO<sub>4</sub></p><p>&nbsp;is</p>",
+   "option": {
+    "a": "<p>-5</p>",
+    "b": "<p>-1</p>",
+    "c": "<p>+1</p>",
+    "d": "<p>+7</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The sum of the oxidation states of all elements in a neutral compound is 0.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In HClO₄, hydrogen (H) has an oxidation state of +1, and oxygen (O) has an oxidation state of -2.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Let the oxidation state of chlorine be&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxidation state of H+ Oxidation state of Cl + 4× (Oxidation state of O)=0</span></p><p>(+1)+x+4×(−2) = 0</p><p>1+x−8=0</p><p>x=+7</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42264",
+   "question": "<p>ZnO(s) + CO(g) → Zn(s) + CO2<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g)</span></p><p>In the reaction above, Zinc has been</p>",
+   "option": {
+    "a": "<p>Decomposed</p>",
+    "b": "<p>Displaced</p>",
+    "c": "<p>Oxidized</p>",
+    "d": "<p>Reduced</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Zinc oxide (ZnO) reacts with carbon monoxide (CO) to form zinc (Zn) and carbon dioxide (CO₂).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Zinc starts in the +2 oxidation state in ZnO (Zn²⁺) and ends up in the 0 oxidation state in Zn (Zn⁰).</span></p><p>Since zinc is going from a higher oxidation state (+2) to a lower oxidation state (0), it has gained electrons, which means it has been reduced.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42265",
+   "question": "<p>Which of the following acts as both reducing and oxidizing agent?</p>",
+   "option": {
+    "a": "<p>H<sub>2</sub></p>",
+    "b": "<p>&nbsp;SO<sub>2</sub></p>",
+    "c": "<p>H<sub>2</sub>S</p>",
+    "d": "<p>CO<sub>2</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Hydrogen sulfide (H₂S) acts as both a reducing agent and an oxidizing agent, depending on the reaction it is involved in.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">As a reducing agent, H₂S can donate electrons (e.g., it can reduce oxygen or other compounds).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">As an oxidizing agent, it can also be oxidized to sulfur (S) or sulfate (SO₄²⁻), where it itself undergoes a loss of electrons.</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42266",
+   "question": "<p><br></p><p>In the electrolysis of brine, the anode is</p>",
+   "option": {
+    "a": "<p>Platinum</p>",
+    "b": "<p>Copper</p>",
+    "c": "<p>Zinc</p>",
+    "d": "<p>Carbon</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In the electrolysis of brine (a solution of sodium chloride, NaCl, in water), the anode is typically made of carbon. This is because at the anode, chlorine gas (Cl₂) is produced through oxidation of chloride ions (Cl⁻):</p><p>2Cl−→Cl2​(g)+2e−</p><p>Carbon electrodes are commonly used in this process due to their ability to withstand the corrosive environment and high temperatures.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42267",
+   "question": "<p>The mass of silver deposited when a current of 10A is passed through a solution of silver salt for 4830s is</p><p>[Ag = 108, 1F = 96500 Cmol-1]</p>",
+   "option": {
+    "a": "<p>108.0g</p>",
+    "b": "<p>54.0g</p>",
+    "c": "<p>27.0g</p>",
+    "d": "<p>13.5g</p>"
+   },
+   "answer": "b",
+   "solution": "<p>To calculate the mass of silver deposited during electrolysis, we can use the formula:</p><p></p><p>Step 1: Calculate the total charge passed through the solution</p><p>Charge=I × t =10A×4830s=48300C</p><p>Step 2: Calculate the moles of silver deposited</p><p></p><p>Step 3: Calculate the mass of silver deposited</p><p>Mass of Ag=Moles of Ag × M=0.500mol×108g/mol=54.0g</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42268",
+   "question": "<p>2CO(g) + O<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) → 2CO</span><sub style=\"letter-spacing: 0.0312rem;\">2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given that ΔH[CO]is -110.4 kJmol-1 and ΔH[CO</span><sub style=\"letter-spacing: 0.0312rem;\">2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">] is -393.0 kJmol-1, the energy change for the reaction above is</span></p>",
+   "option": {
+    "a": "<p>-503.7 kJ</p>",
+    "b": "<p>-282.6 kJ</p>",
+    "c": "<p>+282.6 kJ</p>",
+    "d": "<p>&nbsp;+503.7 kJ</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To calculate the energy change (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔH) for the reaction, we can use the formula:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>2CO(g)+O<sub>2</sub>(g)→2CO<sub>2</sub>​(g)</p><p>Step 1: Write down the enthalpy values for each substance:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[CO]=−110.4kJ/mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[CO<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]=−393.0kJ/mol</span></p><p>Step 2: Calculate the total enthalpy of the products and reactants:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Products: 2CO</span><sub style=\"letter-spacing: 0.0312rem;\">2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;</span></p><p>Total ΔHproducts​=2×(−393.0)=−786.0kJ/mol</p><p>Reactants:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2CO+1O<sub>2</sub>&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total ΔHreactants​=2×(−110.4)+1×0=−220.8kJ/mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3: Calculate the energy change for the reaction:</span></p><p>ΔHreaction​=Total ΔHproducts​−Total ΔHreactants​</p><p>ΔHreaction​=−786.0−(−220.8)=−786.0+220.8=−565.2kJ/mol</p><div><br></div><p></p><p><span style=\"white-space: normal;\"><span style=\"white-space:pre\">\t</span>​</span></p><div><br></div>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42269",
+   "question": "<p>Which of the following hydrogen halides has the highest entropy value?</p>",
+   "option": {
+    "a": "<p>HF</p>",
+    "b": "<p>HCI</p>",
+    "c": "<p>HBr</p>",
+    "d": "<p>HI</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Entropy generally increases with the size of the molecule, as larger molecules have more available energy states and thus more disorder.</p><p>HI (hydrogen iodide) has the largest molecule and the weakest intermolecular forces (due to larger size and lower electronegativity of iodine), leading to the highest entropy.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42270",
+   "question": "<p>N<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O</span><sub style=\"letter-spacing: 0.0312rem;\">4</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,(g) ↔ 2NO</span><sub style=\"letter-spacing: 0.0312rem;\">2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the endothermic reaction above, more product formation will be favoured by</span></p>",
+   "option": {
+    "a": "<p>A&nbsp;&nbsp;constant volume</p>",
+    "b": "<p>An increase in pressure</p>",
+    "c": "<p>A&nbsp;decrease in pressure</p>",
+    "d": "<p>A&nbsp;decrease in volume</p>"
+   },
+   "answer": "c",
+   "solution": "<p>This reaction involves the following equilibrium:</p><p>N<sub>2</sub>O<sub>4</sub>​(g)⇌2NO<sub>2</sub>(g)</p><p>The reaction is endothermic, meaning heat is absorbed as the reaction moves towards the right (more NO₂ is formed).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When the pressure is decreased, the system will shift towards the side with more moles of gas, as this will increase pressure and counteract the decrease in pressure (Le Chatelier's Principle).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In this case, there are 1 mole of N₂O₄ on the left and 2 moles of NO₂ on the right. So, decreasing pressure favors the formation of more NO₂ (the side with more moles of gas).</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42271",
+   "question": "<p>Which of the following shows little or no net reaction when the volume of the system is decreased?</p>",
+   "option": {
+    "a": "<p>H<sub>2</sub>(g) + I<sub>2</sub>(g) ↔ 2HI(g)</p>",
+    "b": "<p>2NO<sub>2</sub>(g) ↔ N<sub>2</sub>O<sub>4</sub>(g)</p>",
+    "c": "<p>PCl<sub>5</sub>(g) ↔ PCl<sub>3</sub>(g) + Cl<sub>2</sub>(g)</p>",
+    "d": "<p>O<sub>3</sub>(g) ↔ 3O<sub>2</sub>(g)</p>"
+   },
+   "answer": "a",
+   "solution": "<p>There are 2 moles of gas on the left side (H₂ and I₂) and 2 moles of gas on the right side (2HI). Since both sides have the same number of moles of gas, a decrease in volume will not significantly shift the equilibrium, resulting in little or no net reaction.</p><p>When the volume of a system is decreased, according to Le Chatelier's Principle, the system will shift towards the side with fewer moles of gas to counteract the change.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42272",
+   "question": "<p>The allotrope of carbon used in the decolourization of sugar is</p>",
+   "option": {
+    "a": "<p>Graphite</p>",
+    "b": "<p>Soot</p>",
+    "c": "<p>Charcoal</p>",
+    "d": "<p>Lampblack</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Charcoal is the allotrope of carbon commonly used in the decolorization of sugar. It is used in the process of activated charcoal filtration, where it adsorbs impurities and colorants, helping to purify the sugar by removing unwanted substances.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42273",
+   "question": "<p>Which of the following gases can be collected by the method of downward delivery</p>",
+   "option": {
+    "a": "<p>Chlorine</p>",
+    "b": "<p>Oxygen</p>",
+    "c": "<p>Ammonia</p>",
+    "d": "<p>Hydrogen</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Chlorine is denser than air, so it can be collected by the method of downward delivery. In this method, the gas is collected in an inverted container, and since chlorine is heavier than air, it will sink and accumulate at the bottom.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42274",
+   "question": "<p>When steam is passed over red-hot carbon, the substances produced are</p>",
+   "option": {
+    "a": "<p>Hydrogen and trioxocarbonate (IV) acid</p>",
+    "b": "<p>Hydrogen, oxygen and carbon (IV) oxide</p>",
+    "c": "<p>Hydrogen and carbon (II) oxide</p>",
+    "d": "<p>&nbsp;Hydrogen and carbon (IV) oxide</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When steam (H₂O) is passed over red-hot carbon (C), a reaction called the steam-carbon reaction occurs:</p><p>C(s)+H2​O(g)→CO(g)+H2​(g)</p><p>This reaction produces carbon monoxide (CO) and hydrogen (H₂). The reaction occurs at high temperatures (red-hot carbon), and no carbon dioxide (CO₂) is produced in this specific reaction</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42275",
+   "question": "<p>Sulphur (IV) oxide bleaches by</p>",
+   "option": {
+    "a": "<p>Reduction</p>",
+    "b": "<p>Oxidation</p>",
+    "c": "<p>Hydration</p>",
+    "d": "<p>Adsorption</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Sulfur dioxide (SO₂) acts as a reducing agent in bleaching. It decolorizes substances by reducing the colored compounds, breaking them down into colorless forms. This is why sulfur dioxide is used in the bleaching of certain materials like paper and in the preservation of dried fruits.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42276",
+   "question": "<p>Carbon is tetravalent because</p>",
+   "option": {
+    "a": "<p>The electrons in both the 2s and 2p orbitals are equivalent</p>",
+    "b": "<p>The electrons in all the orbitals of carbon are equivalent</p>",
+    "c": "<p>&nbsp;The 2s and 2p atomic orbitals hybridize</p>",
+    "d": "<p>All the atomic orbitals of carbon hybridize</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Carbon is tetravalent because its 2s and 2p atomic orbitals hybridize to form four equivalent sp³ hybrid orbitals. These four orbitals allow carbon to form four covalent bonds, which is why carbon can bond with four other atoms, making it tetravalent. This hybridization explains carbon's ability to form stable bonds in compounds like methane (CH₄).</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42278",
+   "question": "<p>Alloys are best prepared by</p>",
+   "option": {
+    "a": "<p>Electroplating</p>",
+    "b": "<p>Arc-welding</p>",
+    "c": "<p>Reducing and mixture of their metallic oxide</p>",
+    "d": "<p>Cooling a molten mixture of the metals</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Alloys are best prepared by cooling a molten mixture of metals. This method involves melting the constituent metals and then allowing them to solidify together, forming a solid alloy with properties that are typically different from those of the individual metals.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42279",
+   "question": "<p>Transition metals possess variable oxidation states because they have</p>",
+   "option": {
+    "a": "<p>Electrons in the d orbitals</p>",
+    "b": "<p>Electron in the s orbitals</p>",
+    "c": "<p>A variable number of electrons in the p orbitals</p>",
+    "d": "<p>Partially filled p orbitals</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Transition metals possess variable oxidation states because they have electrons in their d orbitals that can be lost or shared in chemical reactions. These d-electrons are relatively close in energy to the s-electrons, allowing transition metals to easily form different oxidation states depending on how many electrons are involved in bonding. This gives them the ability to exhibit a wide range of oxidation states.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42280",
+   "question": "<p>Sodium metal is always kept under oil because it</p>",
+   "option": {
+    "a": "<p>Readily reacts with water</p>",
+    "b": "<p>&nbsp;Is reduced by atmospheric nitrogen</p>",
+    "c": "<p>Reacts vigorously on exposure to air</p>",
+    "d": "<p>Reacts with oxygen and carbon (IV) oxide</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Sodium metal is kept under oil because it reacts vigorously with water. When sodium comes into contact with water, it reacts to form sodium hydroxide (NaOH) and hydrogen gas (H₂), which can be explosive. The oil helps prevent this reaction by keeping sodium away from moisture in the air.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42281",
+   "question": "<p>Oxyacetylene flame is used for iron-welding because it</p>",
+   "option": {
+    "a": "<p>Makes the iron metals solidify very quickly</p>",
+    "b": "<p>Combines with oxygen to give a pop sound</p>",
+    "c": "<p>Evolves a lot of heat when burnt</p>",
+    "d": "<p>&nbsp;Dissociates to produce carbon (IV) oxide and oxygen</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Oxyacetylene flame is used for iron-welding because it produces a very high temperature when acetylene (C₂H₂) is burned in oxygen. This high temperature (about 3,200°C) is ideal for welding metals like iron, as it is hot enough to melt the metal and allow for fusion during the welding process.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42282",
+   "question": "<p>The alkyl group can be represented by the general formula</p>",
+   "option": {
+    "a": "<p>CnH2n+1</p>",
+    "b": "<p>&nbsp;CnH2n</p>",
+    "c": "<p>CnH2n+2</p>",
+    "d": "<p>&nbsp;CnH2n-2</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The alkyl group is derived from an alkane by removing one hydrogen atom, and it follows the general formula CnH2n+1. For example, the methyl group (CH₃) is derived from methane (CH₄), and the ethyl group (C₂H₅) is derived from ethane (C₂H₆).</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42283",
+   "question": "<p>An isomer of C<sub>5</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H<sub>12</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is</span></p>",
+   "option": {
+    "a": "<p>&nbsp;Butane</p>",
+    "b": "<p>&nbsp;2 – methylbutane</p>",
+    "c": "<p>2 – methylpropane</p>",
+    "d": "<p>2 – ethylbutane</p>"
+   },
+   "answer": "b",
+   "solution": "<p>An isomer of C₅H₁₂ (pentane) refers to a compound with the same molecular formula but a different structural arrangement of atoms. 2-methylbutane is an isomer of pentane, where a methyl group (-CH₃) is attached to the second carbon of a butane chain.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42284",
+   "question": "<p>A characteristic of the alkane family is</p>",
+   "option": {
+    "a": "<p>Addition reaction</p>",
+    "b": "<p>Elimination reaction</p>",
+    "c": "<p>Substitution reaction</p>",
+    "d": "<p>Neutralization reaction</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Alkanes are characterized by undergoing substitution reactions, particularly in the presence of halogens. In a substitution reaction, one of the hydrogen atoms in the alkane is replaced by a halogen atom. For example, when methane (CH₄) reacts with chlorine (Cl₂) under ultraviolet light, a hydrogen atom in methane is replaced by a chlorine atom to form chloromethane (CH₃Cl).</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42285",
+   "question": "<p>Which of these reagents can confirm the presence of a triple bond?</p>",
+   "option": {
+    "a": "<p>Bromine water</p>",
+    "b": "<p>Acidified KMnO<sub>4</sub></p>",
+    "c": "<p>Copper (I) chloride</p>",
+    "d": "<p>&nbsp;Bromine gas</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Bromine gas (Br₂) can confirm the presence of a triple bond because it undergoes an addition reaction with alkynes (compounds containing a triple bond). When bromine gas is added to an alkyne, the brown color of bromine disappears as it reacts with the triple bond, forming a dihaloalkene. This reaction is characteristic of alkynes and is used to confirm the presence of a triple bond.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42286",
+   "question": "<p>Vulcanization involves the removal of</p>",
+   "option": {
+    "a": "<p>A&nbsp;monomer</p>",
+    "b": "<p>The single bond</p>",
+    "c": "<p>The double bond</p>",
+    "d": "<p>A&nbsp;polymer</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Vulcanization is the process of chemically cross-linking polymer chains, often by adding sulfur, to increase the strength, elasticity, and durability of materials like rubber. In vulcanization, the double bonds in the polymer chains are broken and form cross-links, transforming the material into a more stable and elastic form.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42287",
+   "question": "<p>CH<sub>3</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">COOH(g) → CH<sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) + CO<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The reaction above is</span></p>",
+   "option": {
+    "a": "<p>Carboxylation</p>",
+    "b": "<p>Decarboxylation</p>",
+    "c": "<p>Acidification</p>",
+    "d": "<p>&nbsp;Esterification</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The reaction shown is a decarboxylation reaction, where a carboxyl group (-COOH) is removed from the molecule as carbon dioxide (CO₂). In this case, acetic acid (CH₃COOH) breaks down to form methane (CH₄) and carbon dioxide (CO₂). This type of reaction involves the loss of a CO₂ molecule from a carboxylic acid.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42288",
+   "question": "<p>C<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H<sub>5</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">OH(aq) → Y</span></p><p>If the above reaction takes place in conc. H2<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO<sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;at 180<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C, Y represents</span></p>",
+   "option": {
+    "a": "<p>CH<sub>4</sub></p>",
+    "b": "<p>&nbsp;C<sub>2</sub>H<sub>5</sub>COOH</p>",
+    "c": "<p>&nbsp;C<sub>2</sub>H<sub>4</sub></p>",
+    "d": "<p>&nbsp;CH<sub>3</sub>OCH<sub>3</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The reaction involves ethanol (C₂H₅OH) in concentrated sulfuric acid (H₂SO₄) at 180°C.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">At this temperature, concentrated H₂SO₄ acts as a dehydrating agent, promoting the elimination of water from ethanol, leading to the formation of ethene (C₂H₄).</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42289",
+   "question": "<p>Alkanol + Alkanoic acid&nbsp; ⇌&nbsp; Ester + Water</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The reverse reaction above is known as</span></p>",
+   "option": {
+    "a": "<p>Hydrolysis</p>",
+    "b": "<p>Saponification</p>",
+    "c": "<p>&nbsp;Hydration</p>",
+    "d": "<p>Fermentation</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The reverse reaction of esterification, where an ester reacts with water to form an alcohol and an acid, is known as hydrolysis.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42291",
+   "question": "<p>In the experiment above, X is a mixture of nitrogen, carbon (IV) oxide and</p>",
+   "option": {
+    "a": "<p>Water</p>",
+    "b": "<p>Impurities</p>",
+    "c": "<p>Inert gas</p>",
+    "d": "<p>Oxygen</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Air is a mixture of gases. These gases comprises mainly nitrogen, oxygen, carbon(IV) oxide, noble gases, and water vapour.&nbsp;&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the experiment, the alkaline pyrogallol has already absorbed the oxygen, while the anhydrous calcium chloride being a drying agent has also absorbed the moisture content (water vapour) leaving behind Nitrogen, Carbon(IV) oxide and noble or inert gases.</span></p>",
+   "image": "images/jambpro_chemistry_eb2271c33782ec0e.png",
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42292",
+   "question": "<p>The IUPAC nomenclature of the compound above is</p>",
+   "option": {
+    "a": "<p>2-ethylpentane</p>",
+    "b": "<p>3,4-dimethylhexane</p>",
+    "c": "<p>&nbsp;2,3-dimethylhexane</p>",
+    "d": "<p>2-ethylhexane</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The longest Carbon chain is a straight chain 6 C atoms ⇒ parent name is hexane<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,there are two methyl, CH</span><sub style=\"letter-spacing: 0.0312rem;\">3</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;substituents on C-2 and C-3 ⇒ 2,3 - dimethyl</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, merge both the substituent as well as the parent name together ⇒ 2,3 - dimethylhexane</span></p>",
+   "image": "images/jambpro_chemistry_5f6b72801a35faa9.png",
+   "examyear": "2004",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

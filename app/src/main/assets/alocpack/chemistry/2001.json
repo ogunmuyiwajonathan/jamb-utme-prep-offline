@@ -1,0 +1,744 @@
+{
+ "subject": "chemistry",
+ "year": 2001,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 46,
+ "data": [
+  {
+   "id": "jambpro_chemistry_42943",
+   "question": "<p>A particle that contains 9 protons, 10 neutrons and 10 electrons is a?</p>",
+   "option": {
+    "a": "<p>&nbsp;Negative ion</p>",
+    "b": "<p>Positive ion</p>",
+    "c": "<p>Neutral atom of non-metal</p>",
+    "d": "<p>Neutral atom of a metal</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A particle with:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">9 protons → Atomic number 9 (this is fluorine)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10 electrons → 1 more electron than protons</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When electrons exceed protons, the particle has a net negative charge.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So this particle is a negative ion (specifically F⁻).</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42944",
+   "question": "<p>Cancerous growths are cured by exposure to?</p>",
+   "option": {
+    "a": "<p>γ - rays</p>",
+    "b": "<p>β - rays</p>",
+    "c": "<p>&nbsp;α - rays</p>",
+    "d": "<p>Infrared rays</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Cancerous growths are treated using radiation therapy.</p><p>Gamma (γ) rays are used because they have very high penetrating power.</p><p>They can reach deep tissues and destroy cancer cells effectively.</p><p>Alpha and beta rays do not penetrate deeply enough for most treatments.</p><p>Therefore, cancerous growths are cured by exposure to gamma rays.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42945",
+   "question": "<p>Millikan's contributions to the development of atomic theory is the determination of?</p>",
+   "option": {
+    "a": "<p>Charge on electron</p>",
+    "b": "<p>Positive rays</p>",
+    "c": "<p>Charge to mass ratio</p>",
+    "d": "<p>Cathode rays</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Robert A. Millikan made an important contribution to atomic theory.</p><p>He performed the famous oil-drop experiment.</p><p>Through this experiment, he determined the charge on the electron.</p><p>His work helped scientists better understand atomic structure.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42946",
+   "question": "<p>Four elements W, X, Y and Z have atomic number 2,6,16 and 20 respectively. Which of these elements is a metal?</p>",
+   "option": {
+    "a": "<p>X</p>",
+    "b": "<p>W</p>",
+    "c": "<p>Z</p>",
+    "d": "<p>Y</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Element W has atomic number 2, which is helium, a non-metal.</p><p>Element X has atomic number 6, which is carbon, also a non-metal.</p><p>Element Y has atomic number 16, which is sulfur, a non-metal.</p><p>Element Z has atomic number 20, which is calcium, a metal.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42947",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which of the following statements is correct about the average kinetic energy of the molecules of a gas?</span></p>",
+   "option": {
+    "a": "<p>It increase with increase in pressure</p>",
+    "b": "<p>It increase at constant temperature</p>",
+    "c": "<p>It increase with increase in temperature</p>",
+    "d": "<p>It increase with increase in volume</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The average kinetic energy of gas molecules depends only on temperature.</p><p>It does not depend directly on pressure or volume.</p><p>When the temperature increases, the molecules move faster.</p><p>Faster motion means greater average kinetic energy.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42948",
+   "question": "<p>The pollution from petroleum spillage in rivers and lakes can best be dispersed by?</p>",
+   "option": {
+    "a": "<p>&nbsp;Pouring detergents</p>",
+    "b": "<p>Passing of ships through the area</p>",
+    "c": "<p>Pouring organic solvents</p>",
+    "d": "<p>&nbsp;Evaporation</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Petroleum spills form a layer on the surface of water.</p><p>To disperse the oil, substances that break it into tiny droplets are used.</p><p>Detergents act as dispersing agents and help spread the oil so microorganisms can break it down more easily.</p><p>Passing ships or evaporation will not effectively remove the oil, and organic solvents may cause more pollution.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42949",
+   "question": "<p>Deliquescent substances are used for?</p>",
+   "option": {
+    "a": "<p>&nbsp;Cooling</p>",
+    "b": "<p>&nbsp;Wetting</p>",
+    "c": "<p>Melting</p>",
+    "d": "<p>Drying</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Deliquescent substances absorb moisture from the air.</p><p>They can take in enough water vapor to dissolve in it.</p><p>Because of this property, they are used to remove moisture from surroundings.</p><p>This makes them useful as drying agents.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42950",
+   "question": "<p>Pure solvents are obtained by?</p>",
+   "option": {
+    "a": "<p>&nbsp;Distillation</p>",
+    "b": "<p>&nbsp;Condensation</p>",
+    "c": "<p>Extraction</p>",
+    "d": "<p>Evaporation</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Pure solvents are obtained by distillation.</p><p>Distillation separates substances based on differences in boiling points.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The solvent vaporizes and is then condensed back into a pure liquid.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Condensation alone does not separate mixtures.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Extraction is used to separate components using a solvent, not to purify the solvent itself.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42951",
+   "question": "<p>Environmental pollution is worsened by the release from automobile exhausts of?</p>",
+   "option": {
+    "a": "<p>Water vapour</p>",
+    "b": "<p>Steam</p>",
+    "c": "<p>&nbsp;Smoke</p>",
+    "d": "<p>Heavy metals</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Automobile exhausts release several harmful substances, but the main contributors to environmental pollution are smoke and toxic gases.</p><p>Smoke contains carbon particles and unburnt hydrocarbons that pollute the air.</p><p>Water vapor and steam are not pollutants, and heavy metals are less common in typical exhausts.</p><p>These pollutants contribute to smog, respiratory problems, and acid rain.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42952",
+   "question": "<p>The chemical used for coagulation in water purification is?</p>",
+   "option": {
+    "a": "<p>&nbsp;Aluminium tetraoxosulphate (VI)</p>",
+    "b": "<p>&nbsp;Copper tetraoxosulphate (VI)</p>",
+    "c": "<p>&nbsp;Sodium tetraoxosulphate (VI)</p>",
+    "d": "<p>&nbsp;Calcium tetraoxosulphate (VI)</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In water purification, coagulation is used to remove suspended particles.</p><p>The most commonly used chemical for this purpose is aluminium tetraoxosulphate(VI), also known as alum.</p><p>It helps the tiny suspended particles to clump together and settle out of water.</p><p>Other sulfates like copper, sodium, or calcium are not used for coagulation in water treatment.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42953",
+   "question": "<p>Phosphorus is stored under water to prevent it from?</p>",
+   "option": {
+    "a": "<p>Dehydrating</p>",
+    "b": "<p>&nbsp;Becoming inert</p>",
+    "c": "<p>&nbsp;Smelling</p>",
+    "d": "<p>Catching fire</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Phosphorus, especially white phosphorus, is highly reactive with air.</p><p>When exposed to oxygen, it can ignite spontaneously even at room temperature.</p><p>Storing it under water prevents contact with air.</p><p>This stops it from catching fire accidentally.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42954",
+   "question": "<p><br></p><p>P(g) + Q(g) ↔ 3R(s) + S(g) ΔH is negative</p><p>Which of the following will increase the yield of R?</p>",
+   "option": {
+    "a": "<p>&nbsp;Using a larger close vessel</p>",
+    "b": "<p>Increasing the temperature</p>",
+    "c": "<p>Removing some S</p>",
+    "d": "<p>Adding a positive catalyst</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The reaction is P(g) + Q(g) ↔ 3R(s) + S(g) and is exothermic.</p><p>Increasing the temperature would shift the equilibrium toward the reactants, reducing R.</p><p>Using a larger vessel does not favor the formation of R.</p><p>Removing some S, the product gas, shifts the equilibrium toward the products.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42955",
+   "question": "<p>A metal M displaces zinc from zinc chloride solution. This shows that?</p>",
+   "option": {
+    "a": "<p>&nbsp;M is more electronegative than zinc</p>",
+    "b": "<p>&nbsp;Zinc is above hydrogen in the series</p>",
+    "c": "<p>&nbsp;M is more electropositive than zinc</p>",
+    "d": "<p>Electrons flow from zinc to M</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A metal M displaces zinc from zinc chloride solution.</p><p>This means M is more reactive than zinc.</p><p>A more reactive metal is more electropositive.</p><p>Electronegativity is not involved in this displacement.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42956",
+   "question": "<p>Which of the following best explains the increase in the rate of a chemical reaction as the temperature rises?</p>",
+   "option": {
+    "a": "<p>The bonds in the reacting molecules are more readily broken</p>",
+    "b": "<p>The molecular collisions become more violent</p>",
+    "c": "<p>A lower proportion of the molecules has the necessary minimum energy to react</p>",
+    "d": "<p>The collision frequency of the molecules increase</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The rate of a chemical reaction increases when the temperature rises.</p><p>This happens because molecules move faster at higher temperatures.</p><p>Faster movement makes collisions between molecules more violent.</p><p>More violent collisions help break bonds and overcome activation energy.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42957",
+   "question": "<p>Ethanoic acid is?</p>",
+   "option": {
+    "a": "<p>Tribasic</p>",
+    "b": "<p>Unionizeable</p>",
+    "c": "<p>Monobasic</p>",
+    "d": "<p>Dibasic</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Ethanoic acid (CH₃COOH) has one acidic hydrogen atom in its carboxyl group (-COOH).</p><p>Since it can donate only one proton (H⁺) per molecule, it is classified as monobasic.</p><p>It is not dibasic or tribasic, which would have 2 or 3 acidic hydrogens.</p><p>“Unionizable” is incorrect because it does ionize in water.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42958",
+   "question": "<p>C(s) + 2S(g) → CS<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔH = +89 kJ mol-1</span></p><p>The chemical equation above implies that</p>",
+   "option": {
+    "a": "<p>Each of carbon and sulphur has 89 kJ of energy</p>",
+    "b": "<p>Both carbon and sulphur contribute 89 kJ of energy</p>",
+    "c": "<p>&nbsp;89 kJ of energy is released</p>",
+    "d": "<p>89 kJ of energy is absorbed</p><div><br></div>"
+   },
+   "answer": "d",
+   "solution": "<p>The reaction is:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C(s) + 2S(g) → CS₂(g), ΔH = +89 kJ mol⁻¹</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The positive ΔH indicates that the reaction is endothermic.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Endothermic reactions absorb energy from the surroundings.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It does not release energy, and the 89 kJ is for the reaction as a whole, not per atom.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42959",
+   "question": "<p>2SO<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) + O<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) ↔ 2SO<sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g)</span></p><p>ΔH = -189 kJ mol-1</p><p>The equilibrium constant for the reaction above is increased by?</p>",
+   "option": {
+    "a": "<p>Decreasing the temperature of the system</p>",
+    "b": "<p>Decrease the pressure of the system</p>",
+    "c": "<p>&nbsp;The addition of a catalyst to the system</p>",
+    "d": "<p>&nbsp;Increasing the surface area of the vessel</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The reaction 2SO₂(g) + O₂(g) ↔ 2SO₃(g) is exothermic with ΔH = -189 kJ mol⁻¹.</p><p>For exothermic reactions, decreasing the temperature favors the formation of products.</p><p>This shifts the equilibrium toward SO₃ and increases the equilibrium constant.</p><p>Decreasing pressure, adding a catalyst, or increasing surface area do not increase the equilibrium constant.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42960",
+   "question": "<p><br></p><p>3Cu(s) + 8HNO<sub>3</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(aq)&nbsp; → 3Cu(NO<sub>3)2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(aq) + 4H<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O(l) + 2NO(g)</span></p><p>In the equation above, copper is</p>",
+   "option": {
+    "a": "<p>An electron acceptor</p>",
+    "b": "<p>A&nbsp;base</p>",
+    "c": "<p>An oxidizing agent</p>",
+    "d": "<p>A&nbsp;reducing agent</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In the reaction, 3Cu(s) + 8HNO₃(aq) → 3Cu(NO₃)₂(aq) + 4H₂O(l) + 2NO(g), copper starts with an oxidation state of 0.</p><p>It changes to +2 in Cu(NO₃)₂, meaning it loses electrons.</p><p>Losing electrons is called oxidation.</p><p>A substance that is oxidized acts as a reducing agent.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42962",
+   "question": "<p>As the concentration of an electrolyte reduces, the conductivity?</p>",
+   "option": {
+    "a": "<p>Reduces to zero</p>",
+    "b": "<p>Decreases</p>",
+    "c": "<p>Increases</p>",
+    "d": "<p>Is unaffected</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The conductivity of an electrolyte depends on the number of ions in solution.</p><p>As the concentration decreases, there are fewer ions to carry charge.</p><p>Fewer ions mean lower conductivity.</p><p>It does not drop to zero unless the solution becomes pure solvent.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42963",
+   "question": "<p>Fermentation is the?</p>",
+   "option": {
+    "a": "<p>Breaking down of carbohydrate to glucose</p>",
+    "b": "<p>Conversion of sugar to alcohol in the presence of yeast</p>",
+    "c": "<p>Breaking down of sugar to carbohydrate</p>",
+    "d": "<p>Conversion of alcohol to sugar in the presence of yeast</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Fermentation is a biological process in which sugars are converted into alcohol and carbon dioxide.</p><p>Yeast acts as a biological catalyst in this process.</p><p>It does not break carbohydrates into glucose or convert alcohol into sugar.</p><p>The main product is ethanol (alcohol) from sugar.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42965",
+   "question": "<p>The main impurity in iron ore during the extraction of iron is?</p>",
+   "option": {
+    "a": "<p>Silicon (IV) oxide</p>",
+    "b": "<p>Carbon (IV) oxide</p>",
+    "c": "<p>&nbsp;Calcium trioxosilicate</p>",
+    "d": "<p>&nbsp;Sulphur (II) oxide</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The main impurity in iron ore is silicon dioxide (SiO₂).</p><p>During extraction of iron in a blast furnace, this impurity must be removed.</p><p>Lime (CaO) is added to react with SiO₂ and form slag (CaSiO₃).</p><p>The slag floats on molten iron and is removed easily.</p><p>Therefore, the correct answer is A, Silicon (IV) oxide.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42966",
+   "question": "<p>During the vulcanization of rubber, sulphur is added to?</p>",
+   "option": {
+    "a": "<p>Break down rubber polymer</p>",
+    "b": "<p>Lengthen the chain of rubber</p>",
+    "c": "<p>&nbsp;Bind rubber molecules together</p>",
+    "d": "<p>Act as a catalyst</p>"
+   },
+   "answer": "c",
+   "solution": "<p>During vulcanization, sulphur is added to rubber.</p><p>The sulphur forms cross-links between rubber polymer chains.</p><p>These cross-links make the rubber stronger, more elastic, and heat-resistant.</p><p>It does not break the polymer or act as a catalyst.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42967",
+   "question": "<p>Catalytic hydrogenation of benzene produces?</p>",
+   "option": {
+    "a": "<p>Oil</p>",
+    "b": "<p>Cyclohexene</p>",
+    "c": "<p>Cyclohexane</p>",
+    "d": "<p>&nbsp;Margarine</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Catalytic hydrogenation of benzene adds hydrogen (H₂) to the benzene ring in the presence of a catalyst (like Ni or Pt).</p><p>This saturates the ring, converting benzene into cyclohexane.</p><p>Cyclohexene is formed if only one double bond is hydrogenated, which does not happen in complete hydrogenation.</p><p>Oil and margarine are unrelated products.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42968",
+   "question": "<p>A trihydric alkanol is?</p>",
+   "option": {
+    "a": "<p>Glycerol</p>",
+    "b": "<p>&nbsp;Phenol</p>",
+    "c": "<p>&nbsp;Glycol</p>",
+    "d": "<p>Ethanol</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A trihydric alkanol is an alcohol that contains three hydroxyl (-OH) groups.</p><p>Glycerol (C₃H₅(OH)₃) has three -OH groups, so it is trihydric.</p><p>Phenol has only one -OH group attached to a benzene ring.</p><p>Glycol is dihydric (two -OH groups), and ethanol is monohydric (one -OH group).</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42969",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When chlorine Is passed into water and the resulting solution exposed to sunlight, the product formed are</span></p>",
+   "option": {
+    "a": "<p>Chlorine gas and hydrogen</p>",
+    "b": "<p>Oxygen and oxochlorate (I) acid</p>",
+    "c": "<p>Chlorine gas and oxochlorate (I) acid</p>",
+    "d": "<p>Hydrochloric acid and oxygen</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When chlorine is passed into water, it reacts to form hydrochloric acid (HCl) and hypochlorous acid (HClO).</p><p>The reaction is: Cl₂ + H₂O → HCl + HClO.</p><p>When this solution is exposed to sunlight, hypochlorous acid decomposes.</p><p>The decomposition produces oxygen (O₂) and more hydrochloric acid.</p><p>Therefore, the products formed are hydrochloric acid and oxygen, making D the correct answer.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42971",
+   "question": "<p>The pair of organic compounds that are isomers is?</p>",
+   "option": {
+    "a": "<p>&nbsp;Benzene and methylbenzene</p>",
+    "b": "<p>&nbsp;Trichloromethane and tetrachloromethane</p>",
+    "c": "<p>&nbsp;Ethanol and propane</p>",
+    "d": "<p>&nbsp;But-1-ene and but-2-ene</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Isomers are compounds with the same molecular formula but different structures. </p><p>Benzene (C₆H₆) and methylbenzene (C₇H₈) have different formulas, so they are not isomers. </p><p>Trichloromethane (CHCl₃) and tetrachloromethane (CCl₄) also differ in molecular formula. </p><p>Ethanol (C₂H₆O) and propane (C₃H₈) have different formulas as well. </p><p>Only but-1-ene and but-2-ene share the formula C₄H₈ but differ in the position of the double bond, making them isomers.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42972",
+   "question": "<p>A burning candle produces water and?</p>",
+   "option": {
+    "a": "<p>&nbsp;Carbon (II) oxide</p>",
+    "b": "<p>Carbon (IV) oxide</p>",
+    "c": "<p>Oxygen</p>",
+    "d": "<p>Hydrogen</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a candle burns, its wax reacts with oxygen in the air. </p><p>This is called combustion. The hydrogen in the wax combines with oxygen to form water (H₂O). </p><p>The carbon in the wax combines with oxygen to form carbon dioxide (CO₂), also called carbon (IV) oxide. </p><p>So, a burning candle produces water and carbon (IV) oxide.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42976",
+   "question": "<p>The gas that can best be collected by downward displacement of air is?</p>",
+   "option": {
+    "a": "<p>&nbsp;Chlorine</p>",
+    "b": "<p>Sulphur (IV) oxide</p>",
+    "c": "<p>Ammonia</p>",
+    "d": "<p>Carbon (IV) oxide</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Downward displacement of air is used to collect gases that are:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Lighter than air (less dense than air)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Usually very soluble in water (so they cannot be collected over water)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Let’s analyze the options:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Chlorine (Cl₂) – Heavier than air → collected by upward displacement of air.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sulphur (IV) oxide (SO₂) – Heavier than air → collected by upward displacement of air.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ammonia (NH₃) – Lighter than air → best collected by downward displacement of air.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Carbon (IV) oxide (CO₂) – Heavier than air → collected by upward displacement of air.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since ammonia is less dense than air, it pushes air downward during collection</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42978",
+   "question": "<p>Which of the following metals burn with brick red flame?</p>",
+   "option": {
+    "a": "<p>Pb</p>",
+    "b": "<p>Ca</p>",
+    "c": "<p>&nbsp;Na</p>",
+    "d": "<p>Mg</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Explanation (Flame Test Colors):</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Different metals produce characteristic colors in a flame:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Pb (Lead) – No distinct brick-red flame color.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ca (Calcium) – Brick-red (orange-red) flame&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Na (Sodium) – Bright yellow flame.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mg (Magnesium) – Burns with a bright white flame.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42980",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which of the following represent hybridization in ethyne?</span></p>",
+   "option": {
+    "a": "<p>Sp<sup>2</sup></p>",
+    "b": "<p>Sp<sup>2</sup>d</p>",
+    "c": "<p>Sp<sup>3</sup></p>",
+    "d": "<p>Sp</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Ethyne (C₂H₂) contains a triple bond between the two carbon atoms.</p><p>Each carbon atom forms two sigma (σ) bonds—one with hydrogen and one with the other carbon.</p><p>This means each carbon has two regions of electron density and a linear shape with a bond angle of 180°.</p><p>Therefore, the hybridization of carbon in ethyne is sp.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42982",
+   "question": "<p>When sodium reacts with water, the resulting solution is?</p>",
+   "option": {
+    "a": "<p>Weakly acidic</p>",
+    "b": "<p>Neutral</p>",
+    "c": "<p>&nbsp;Acidic</p>",
+    "d": "<p>Alkaline</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When sodium reacts with water, it forms sodium hydroxide (NaOH) and hydrogen gas.</p><p>Sodium hydroxide is a strong base.</p><p>This makes the resulting solution basic in nature.</p><p>Therefore, the solution formed is alkaline.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42984",
+   "question": "<p>Which of the following gases contains the least number of atoms at s.t.p?</p>",
+   "option": {
+    "a": "<p>1 mole of butane</p>",
+    "b": "<p>&nbsp;3 mole of ozone</p>",
+    "c": "<p>&nbsp;4 mole of chlorine</p>",
+    "d": "<p>7 mole of argon</p>"
+   },
+   "answer": "d",
+   "solution": "<p>At s.t.p., one mole of any gas contains the same number of molecules.</p><p>To find the least number of atoms, we calculate the total moles of atoms in each option.</p><p>One mole of butane (C₄H₁₀) contains 14 atoms per molecule, giving 14 moles of atoms.</p><p>Three moles of ozone (O₃) contain 3 atoms per molecule, giving 9 moles of atoms.</p><p>Four moles of chlorine (Cl₂) contain 2 atoms per molecule, giving 8 moles of atoms.</p><p>Seven moles of argon (Ar) contain 1 atom per molecule, giving 7 moles of atoms.</p><p>Therefore, 7 moles of argon contain the least number of atoms.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43005",
+   "question": "<p>What mass of water is produced when 8.0g of hydrogen reacts with excess oxygen?</p><p>[H = 1, O = 16]</p>",
+   "option": {
+    "a": "<p>36.0g</p>",
+    "b": "<p>&nbsp;8.0g</p>",
+    "c": "<p>&nbsp;72.0g</p>",
+    "d": "<p>&nbsp;16.0g</p>"
+   },
+   "answer": "c",
+   "solution": "<p>First, write the balanced equation:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐻<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑂<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">→</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐻<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of hydrogen gas (H₂) =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑔</span></p><p>Molar mass of water (H₂O) =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2(1) + 16 = 18g.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the equation:</span></p><p>2 moles of H₂ (4 g) produce 2 moles of H₂O (36 g).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If 4 g of hydrogen produces 36 g of water, then 8 g (which is double) will produce:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">36 × 2 = 72g</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43007",
+   "question": "<p>An oxide XO<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;has a vapour density of 32. What is the atomic mass of X?</span></p>",
+   "option": {
+    "a": "<p>32</p>",
+    "b": "<p>20</p>",
+    "c": "<p>14</p>",
+    "d": "<p>12</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxide formula: XO₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Vapour density (VD) = 32</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Calculate the molar mass (M) from vapour density</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Molar mass = 2 × Vapour density = 2 × 32 = 64</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Express molar mass in terms of atomic mass of X</span></p><p>Step 2: Express molar mass in terms of atomic mass of X</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of XO₂ = Atomic mass of X + 2 × Atomic mass of O</span></p><p>Oxygen atomic mass = 16</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">64=Atomic mass of X+2×16</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">64=Atomic mass of X+32</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3: Solve for atomic mass of X</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Atomic mass of X=64−32=32</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43011",
+   "question": "<p>25cm<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;of a gas X contains Z molecules at 15<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C and 75 mmHg. How many molecules will 25cm<sup>3</sup></span></p><p>&nbsp;of another gas Y contain at the same temperature and pressure?</p>",
+   "option": {
+    "a": "<p>2Y</p>",
+    "b": "<p>2Z</p>",
+    "c": "<p>Z</p>",
+    "d": "<p>Y</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Since both gases X and Y have the same volume (25 cm³), temperature (150°C), </p><p>And pressure (75 mmHg), according to Avogadro's law, they contain the same number of molecules.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, 25 cm³ of gas Y will contain the same number of molecules as gas X, which is Z.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43014",
+   "question": "<p>What is the decrease in volume of air when pyrogallol is shaken with 30.00cm<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">of air ?</span></p>",
+   "option": {
+    "a": "<p>&nbsp;15.00cm<sup>3</sup></p>",
+    "b": "<p>&nbsp;6.30cm<sup>3</sup></p>",
+    "c": "<p>0.63cm<sup>3</sup></p>",
+    "d": "<p>&nbsp;0.06cm<sup>3</sup></p><div><br></div>"
+   },
+   "answer": "b",
+   "solution": "<p>The question involves pyrogallol, which is a chemical used to absorb oxygen from air.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Air contains approximately 21% oxygen by volume.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When 30.00 cm³ of air is shaken with pyrogallol, the oxygen is absorbed</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">so the volume decrease corresponds to the volume of oxygen in that air.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate decrease in volume:</span></p><p>Volume of oxygen = 21% × 30.00 cm3 = 0.21 × 30.00 = 6.30 cm3</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43017",
+   "question": "<p>In which of the following reactions does reduction takes place?</p>",
+   "option": {
+    "a": "<p>Fe<sup>2</sup>+ - e<sup>-</sup> → Fe<sup>3+</sup></p>",
+    "b": "<p>2O<sup>2-</sup> →O<sub>2</sub> + 4<sup>-</sup></p>",
+    "c": "<p>&nbsp;Cr – 2e<sup>-</sup> → Cr<sup>2+</sup></p>",
+    "d": "<p>&nbsp;2H<span style=\"font-size: 10.5px;\"><sup>+</sup></span> + 2e<sup>_</sup> → H<sub>2</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Reduction is the gain of electrons in a chemical reaction.</p><p>In option A, Fe²⁺ loses an electron to become Fe³⁺, which is oxidation.</p><p>In option B, O²⁻ ions lose electrons to form O₂, also oxidation.</p><p>In option C, Cr loses two electrons to form Cr²⁺, again oxidation.</p><p>Only in option D, 2H⁺ gains 2 electrons to form H₂, which is reduction.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43025",
+   "question": "<p>What current in amperes will deposit 2.7g of aluminium in 2 hours?</p><p>[Al = 27, F = 96 500 C mol-1]</p>",
+   "option": {
+    "a": "<p>32</p>",
+    "b": "<p>8</p>",
+    "c": "<p>4</p>",
+    "d": "<p>16</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Write the reaction for aluminium deposition&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Al<sup>3+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ 3e<sup>_</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">→Al</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This means 3 moles of electrons deposit 1 mole of Al.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Calculate moles of Al</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 3: Calculate moles of electrons required</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Moles of e⁻ = 3 × 0.1 = 0.3 mol</span></p><p>Step 4: Calculate total charge (Q)</p><p>Q = moles of e⁻ × F = 0.3 × 96,500 = 28,950 C</p><p>Step 5: Calculate current (I)</p><p></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Time&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">t=2 hours=2×3600=7200 s</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43033",
+   "question": "<p>What is responsible for metallic bonding?</p>",
+   "option": {
+    "a": "<p>&nbsp;Sharing of electrons between the metal atoms</p>",
+    "b": "<p>Attraction between the atomic nuclei and cloud of electrons</p>",
+    "c": "<p>Transfer of electrons from one atom to another</p>",
+    "d": "<p>&nbsp;Attraction between positive and negative ions</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Metallic bonding occurs in metals, where atoms release some of their electrons to form a “sea of delocalized electrons”.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The metal nuclei (positive ions) are held together by the electrostatic attraction to this sea of delocalized electrons.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It is not a simple sharing like in covalent bonds (A), nor a complete transfer like in ionic bonds (C), </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">And it’s different from the attraction between ions in ionic compounds (D).</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43034",
+   "question": "<p>Which of the following compounds is covalent?</p>",
+   "option": {
+    "a": "<p>CaCI<sub>2</sub></p>",
+    "b": "<p>MgO</p>",
+    "c": "<p>NaN</p>",
+    "d": "<p>CH<sub>4</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Covalent compounds form when atoms share electrons, usually between nonmetals.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH₄ (methane) is made of carbon and hydrogen, both nonmetals, sharing electrons.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The others are ionic compounds:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CaCl₂ → calcium (metal) + chlorine (nonmetal) → ionic</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">MgO → magnesium (metal) + oxygen (nonmetal) → ionic</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NaN → sodium (metal) + nitrogen (nonmetal) → ionic</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So, CH₄ is the clear example of a covalent compound.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43035",
+   "question": "<p>Which of the following features of a human skeleton can be determined by carbon-dating?</p>",
+   "option": {
+    "a": "<p>Height</p>",
+    "b": "<p>Mass</p>",
+    "c": "<p>&nbsp;Age</p>",
+    "d": "<p>Race</p><div><br></div>"
+   },
+   "answer": "c",
+   "solution": "<p>Carbon-dating (radiocarbon dating) measures the amount of carbon-14 remaining in organic material.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since carbon-14 decays at a known rate over time, scientists can estimate how long ago the organism died.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It cannot determine height, mass, or race, because those are physical or genetic traits, not related to radioactive decay.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43039",
+   "question": "<p>Which of the following statements about ideal gases is/are correct?</p><p> 1. The cohesive forces between their particles are negligible </p><p>ll. They have no definite volume but occupy the volume of their containers</p><p> III. They are not compressible </p><p>IV. Their particles collide with loss of energy</p>",
+   "option": {
+    "a": "<p>&nbsp;l only</p>",
+    "b": "<p>&nbsp;l and ll only</p>",
+    "c": "<p>&nbsp;l, ll and lll only</p>",
+    "d": "<p>&nbsp;l, ll, lll, and IV</p>"
+   },
+   "answer": "b",
+   "solution": "<p>I. The cohesive forces between their particles are negligible → True.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ideal gases are assumed to have no intermolecular attraction, which is why they move freely.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">II. They have no definite volume but occupy the volume of their container → True.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Gas particles spread out to fill the container, so they don’t have a fixed shape or volume.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">III. They are not compressible → False.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Gases are highly compressible, which is why they can be squeezed into smaller volumes.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">IV. Their particles collide with loss of energy → False.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ideal gas particles undergo elastic collisions, meaning no kinetic energy is lost during collisions.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So only statements I and II are correct.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43044",
+   "question": "<p>Which of the following pairs of reagents react to produce hydrogen?</p>",
+   "option": {
+    "a": "<p>&nbsp;Zinc and concentrated trioxonitrate (V) acid</p>",
+    "b": "<p>Water and calcium dicarbide</p>",
+    "c": "<p>Copper and dilute hydrochloric acid</p>",
+    "d": "<p>&nbsp;Magnesium and dilute tetraoxosulphate (VI) acid</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Hydrogen gas is produced when a reactive metal reacts with an acid.</p><p> Magnesium is reactive enough to displace hydrogen from dilute sulfuric acid.</p><p> Zinc with concentrated nitric acid does not produce hydrogen because nitric acid is an oxidizing acid. </p><p>Copper does not react with dilute hydrochloric acid because it is less reactive than hydrogen. </p><p>Water and calcium carbide produce acetylene gas, not hydrogen. </p><p>Only magnesium with dilute sulfuric acid safely produces hydrogen.</p><p><br></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43052",
+   "question": "<p></p><p>Use the graph above to answer this question.If the gas is cooled, at what temperature will it start to condense?</p>",
+   "option": {
+    "a": "<p>125<sup>0</sup>C</p>",
+    "b": "<p>150<sup>0</sup>C</p>",
+    "c": "<p>175<sup>0</sup>C</p>",
+    "d": "<p>&nbsp;250<sup>0</sup>C</p>"
+   },
+   "answer": "b",
+   "solution": "<p>To determine the temperature at which the gas will start to condense from the graph, </p><p>There's need to identify the point where the temperature stops increasing and remains constant </p><p>During the condensation process (the flat or plateau region in a heating curve).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Looking at the graph, the temperature levels off around 150°C before continuing to rise again.</span></p>",
+   "image": "images/jambpro_chemistry_6520088cfde6f74f.png",
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43061",
+   "question": "<p>A mixture of calcium chloride and calcium trioxocarbonate (IV) in water can be separated by?</p>",
+   "option": {
+    "a": "<p>Evaporation</p>",
+    "b": "<p>Sublimation</p>",
+    "c": "<p>Distillation</p>",
+    "d": "<p>Filtration</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Calcium chloride (CaCl₂) dissolves in water, forming a solution.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calcium carbonate (CaCO₃) does not dissolve in water; it remains as a solid.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Filtration separates an insoluble solid from a liquid, so the solid calcium carbonate can be collected while the calcium chloride stays in solution.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Evaporation would remove water but not separate the solid from the dissolved salt.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sublimation only works for solids that turn directly into gas, which neither of these does.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Distillation separates liquids, not solids from solutions.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Filtration is the simplest and correct method here.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_43064",
+   "question": "<p>Which of the following would dissolve in warm dilute H2SO4 without effervescence, to give a blue solution?</p>",
+   "option": {
+    "a": "<p>Copper turnings</p>",
+    "b": "<p>&nbsp;Copper (ll) trioxocarbonate (IV)</p>",
+    "c": "<p>Copper (ll) oxide</p>",
+    "d": "<p>Copper alloy</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Copper (II) oxide is a basic oxide that reacts with warm dilute sulfuric acid. </p><p>This produces a blue solution of copper (II) sulfate. </p><p>Copper turnings do not react with dilute sulfuric acid under normal conditions.</p><p> Copper (II) carbonate reacts with acid with effervescence, releasing gas. </p><p>Copper alloys may not dissolve cleanly or give a blue solution.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

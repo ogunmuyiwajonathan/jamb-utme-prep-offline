@@ -1,0 +1,792 @@
+{
+ "subject": "physics",
+ "year": 2001,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 49,
+ "data": [
+  {
+   "id": "jambpro_physics_41343",
+   "question": "<p>The height at which the atmosphere ceases to exist is about 80km. If the atmospheric pressure on the ground level is 760mmHg, the pressure at a height of 20km above the ground level is</p>",
+   "option": {
+    "a": "<p>380mmHg</p>",
+    "b": "<p>&nbsp;570mmHg</p>",
+    "c": "<p>&nbsp;190mmHg</p>",
+    "d": "<p>480mmHg</p>"
+   },
+   "answer": "b",
+   "solution": "<p>We assume atmospheric pressure decreases uniformly with height (a common exam approximation).</p><p>Given:</p><p>Atmosphere ends at 80 km</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Pressure at ground (0 km) = 760 mmHg</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find pressure at 20 km</span></p><p>If pressure decreases linearly:</p><p></p><p>Pressure drop at 20 km</p><p>9.5 × 20 = 190 mmHg</p><p>Pressure at 20 km:</p><p>760 − 190 = 570 mmHg</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41355",
+   "question": "<p>A stone of mass 1kg is dropped from a height of 10m above the ground and falls freely under gravity. Its kinetic energy 5m above the ground is then equal to</p>",
+   "option": {
+    "a": "<p>Its kinetic energy on the ground<span style=\"font-size: 0.875rem; background-color: rgb(14, 23, 38);\"></span></p>",
+    "b": "<p>Twice its initial potential energy</p>",
+    "c": "<p>Its initial potential energy</p>",
+    "d": "<p>Half its initial potential energy</p>"
+   },
+   "answer": "d",
+   "solution": "<p>We solve this using conservation of mechanical energy.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Initial height = 10 m</span></p><p>Mass = 1 kg</p><p>Acceleration due to gravity = g</p><p>Step 1: Initial Energy (at 10 m)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">At the top:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Kinetic Energy (KE) = 0 (since it is dropped)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Potential Energy (PE) = mgh =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1 × g × 10 = 10g</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So total mechanical energy = 10g</span></p><p>Step 2: At 5 m above the ground</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Potential Energy at 5 m:</span></p><p>PE = 1 × g × 5 = 5g</p><p>Since total energy remains 10g</p><p>KE = 10g − 5g = 5g</p><p>Step 3: Compare with Initial Potential Energy</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Initial Potential Energy = 10g</span></p><p>Kinetic Energy at 5 m = 5g</p><p></p><p>So the kinetic energy at 5 m is half its initial potential energy.</p><p><br></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41359",
+   "question": "<p>If a spherical metal bob of radius 3cm is fully immersed in a cylinder containing water and the water level rises by 1cm.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">what is the radius of the cylinder?</span></p>",
+   "option": {
+    "a": "<p>12cm</p>",
+    "b": "<p>1cm</p>",
+    "c": "<p>3cm</p>",
+    "d": "<p>6cm</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Volume of spherical bob:</p><p>V = ⁴/₃πr³</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r = 3 cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V = ⁴/₃ × π × 3³</span></p><p>= 36π cm³</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Rise in water level = 1 cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Volume displaced in cylinder:</span></p><p>V = πR²h</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">36π = πR² × 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R² = 36</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R = 6 cm</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41364",
+   "question": "<p>The resultant of two forces acting on an object is maximum if the angle between them is</p><p><br></p><p><br></p>",
+   "option": {
+    "a": "<p>45<sup>0</sup></p>",
+    "b": "<p>0<sup>0</sup></p>",
+    "c": "<p>90<sup>0</sup></p>",
+    "d": "<p>180<sup>0</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The magnitude of the resultant R of two forces F1 and F2&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">separated by angle&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ is given by:</span></p><p></p><h3 data-start=\"180\" data-end=\"209\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The value of&nbsp;</span></h3><p data-start=\"211\" data-end=\"253\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>R</mi></mrow><annotation encoding=\"application/x-tex\">R</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">R</span></span></span></span> depends on <strong data-start=\"243\" data-end=\"252\">cos θ</strong>.</p><p data-start=\"211\" data-end=\"253\">To get maximum resultant</p><p data-start=\"211\" data-end=\"253\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The maximum value of </span><strong data-start=\"278\" data-end=\"291\" style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cos θ = 1</strong></p><p data-start=\"211\" data-end=\"253\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This happens when </span><strong data-start=\"312\" data-end=\"322\" style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ = 0°</strong></p><p data-start=\"211\" data-end=\"253\"><b>R = F1 + F2</b></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41369",
+   "question": "<p>I. The earth is not spherical but elliptical in shape</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">II. Variation in latitude and longitude</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">III. Rotation of the earth on its axis</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">IV. Variation in the density of the earth</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">On which combination of the above does the weight of an object vary on the earth's surface?</span></p>",
+   "option": {
+    "a": "<p>&nbsp;I, II, III and IV</p>",
+    "b": "<p>III and IV only</p>",
+    "c": "<p>&nbsp;I, II and III only</p>",
+    "d": "<p>&nbsp;I and II only</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The weight of an object depends on the acceleration due to gravity (g), which varies at different places on Earth because of several factors:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Earth is elliptical (oblate spheroid)</span></p><p>The Earth is not perfectly spherical; it is slightly flattened at the poles and bulged at the equator.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The equatorial radius is larger than the polar radius.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since gravity decreases with increasing distance from the center, weight is slightly less at the equator than at the poles.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Variation in latitude and longitude</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Latitude affects weight mainly because of Earth’s shape and rotation.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Longitude can also affect weight slightly due to uneven mass distribution and local geological structures.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Rotation of the Earth on its axis</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Earth’s rotation produces a centrifugal force.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This force is maximum at the equator and zero at the poles.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It reduces the effective weight at the equator.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Variation in the density of the Earth</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Different regions have different underground densities (mountains, mineral deposits, ocean trenches).</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41371",
+   "question": "<p>The efficiency of a machine is always less than 100% because the</p>",
+   "option": {
+    "a": "<p>Work output is always greater than the work input</p>",
+    "b": "<p>Load lifted is always greater than the effort applied</p>",
+    "c": "<p>Effort applied is always greater than the load lifted</p>",
+    "d": "<p>Velocity ratio is always greater than the mechanical advantage</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Efficiency of a machine is given by</p><p></p><p>In real machines:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Some energy is always lost due to friction, heat, sound, etc.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Because of these losses, the Mechanical Advantage (MA) is always less than the Velocity Ratio (VR).</span></p><p>MA&lt; VR</p><p></p><p>Which means efficiency is always less than 100%.</p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41374",
+   "question": "<p>Which of the following consists entirely of vector quantities?</p>",
+   "option": {
+    "a": "<p>Velocity, displacement and reaction</p>",
+    "b": "<p>Tension, magnetic flux and mass</p>",
+    "c": "<p>Displacement, impulse and power</p>",
+    "d": "<p>Work, pressure and moment</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Velocity, displacement and reaction</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Velocity → Vector (has magnitude and direction)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Displacement → Vector</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Reaction (force) → Vector</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41377",
+   "question": "<p>Ice cubes are added to a glass of warm water. The glass and water are cooled by</p>",
+   "option": {
+    "a": "<p>Conduction only</p>",
+    "b": "<p>Convection only</p>",
+    "c": "<p>Conduction and convection</p>",
+    "d": "<p>Convection and radiation</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When you drop ice cubes into warm water, heat must move from the warm water to the colder ice. Heat always flows from a region of higher temperature to a region of lower temperature.</p><p>The water near the ice becomes cooler.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cooler water becomes denser and sinks.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Warmer water from below rises to replace it.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This movement sets up convection currents.</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41380",
+   "question": "<p>A ray of light strikes a plane mirror at an angle of incidence of 35°. If the mirror is rotated through 10°, through what angle is the reflected ray rotated?</p>",
+   "option": {
+    "a": "<p>70°</p>",
+    "b": "<p>45°</p>",
+    "c": "<p>25°</p>",
+    "d": "<p>&nbsp;20°</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Angle of incidence&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">i = Angle of reflection r</span></p><p>When a plane mirror is rotated, the reflected ray rotates twice the angle of mirror rotation.</p><p>If a plane mirror is rotated by&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ, the reflected ray rotates by:</span></p><p>Reflected ray rotation = 2 × θ</p><p>&nbsp;θ = 10<sup>0</sup></p><p>Reflected ray rotation=2×10<sup>0</sup>=20</p><p>The initial angle of incidence (35°) is irrelevant for calculating how much the reflected ray rotates.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Only the rotation of the mirror matters.</span></p><p>Angle through which reflected ray rotates=20<sup>0</sup></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41381",
+   "question": "<p>The terrestrial telescope has one extra lens more than the astronomical telescope. The extra lens is for</p>",
+   "option": {
+    "a": "<p>Improving the sharpness</p>",
+    "b": "<p>Creating an inverted image</p>",
+    "c": "<p>Magnification of the image</p>",
+    "d": "<p>Erection of the image</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Astronomical Telescope</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Has two lenses: objective lens and eyepiece.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Forms a real, inverted image of distant objects.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For astronomical observations, an inverted image is acceptable (we don’t need it upright in the sky).</span></p><p>Terrestrial Telescope</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Designed for use on Earth, e.g., bird-watching or landscapes.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Needs the image to be upright.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hence, it has one extra lens called the erecting lens (or a set of prisms) that turns the inverted image right side up.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41386",
+   "question": "<p>The driving mirror of a car has a radius of curvature of 1m. </p><p>A vehicle behind the car is 4m from the mirror. </p><p>Find the image distance behind the mirror.</p>",
+   "option": {
+    "a": "<p>&nbsp;8/7</p>",
+    "b": "<p>4/9</p>",
+    "c": "<p>9/2</p>",
+    "d": "<p>&nbsp;4/7</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Radius of curvature of the mirror:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R=1m</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Object distance (vehicle behind mirror)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">u=4m</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mirror type: convex mirror (driving mirrors are convex)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">STEP 1&nbsp;</span>Mirror formula</p><p></p><p>where&nbsp;</p><p>𝑓<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= focal length,&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v = image distance,&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">u = object distance.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">STEP 2&nbsp;</span>Focal length of mirror</p><p></p><p>For a convex mirror, the focal length is positive in the mirror formula (sign convention: real in front, virtual behind, convex mirrors form virtual images).</p><p>a convex mirror, object distance&nbsp;</p><p>𝑢</p><p>u is taken as negative (since object is in front of mirror, following the Cartesian convention)</p><p>u = -4m, f = 0.5m</p><p>STEP 3 Apply mirror formula</p><p><br></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41392",
+   "question": "<p>The pressure of a given mass of a gas changes from 300Nm<sup>-2</sup></p><p>&nbsp;to 120Nm<sup>-2</sup></p><p>&nbsp;while the temperature drops from 127°C to -73°C. The ratio of the final volume to the initial volume is</p>",
+   "option": {
+    "a": "<p>2 : 5</p>",
+    "b": "<p>&nbsp;5 : 4</p>",
+    "c": "<p>4 : 5</p>",
+    "d": "<p>5 : 2</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Using the gas law:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P₁V₁ / T₁ = P₂V₂ / T₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P₁ = 300 Nm⁻²</span></p><p>P₂ = 120 Nm⁻²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T₁ = 127 + 273 = 400 K</span></p><p>T₂ = −73 + 273 = 200 K</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V₂ / V₁ = (P₁T₂) / (P₂T₁)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V₂ / V₁ = (300 × 200) / (120 × 400)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V₂ / V₁ = 60000 / 48000</span></p><p>= 5 / 4</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41397",
+   "question": "<p>The thermometric substance of an absolute thermometer is</p>",
+   "option": {
+    "a": "<p>Alcohol</p>",
+    "b": "<p>Mercury</p>",
+    "c": "<p>Helium</p>",
+    "d": "<p>Platinum</p>"
+   },
+   "answer": "c",
+   "solution": "<p>An absolute thermometer measures temperature based on absolute zero (0 K).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Absolute temperature scale (Kelvin) is based on thermodynamic principles, not on expansion of liquids.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The thermometric substance used must behave ideally over a very wide temperature range.</span></p><p>Helium gas is used because:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It behaves nearly as an ideal gas at low pressures.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Its pressure or volume changes linearly with temperature, even near very low temperatures.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Allows measurement very close to absolute zero (0 K).</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41402",
+   "question": "<p>A plane sound wave of frequency 85.5Hz and velocity 342ms<sup>-1</sup> is reflected from a vertical wall.</p><p> At what distance from the wall does the wave have antinode?</p>",
+   "option": {
+    "a": "<p>2m</p>",
+    "b": "<p>4m</p>",
+    "c": "<p>1m</p>",
+    "d": "<p>3m</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Wave velocity:</p><p>v = fλ</p><p>v = 342 ms⁻¹</p><p>f = 85.5 Hz</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">λ = 342 / 85.5</span></p><p>= 4 m</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Distance between a node and adjacent antinode:</span></p><p>= λ / 4</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 4 / 4</span></p><p>= 1 m</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41404",
+   "question": "<p>A string is fastened tightly between two walls 24cm apart. The wavelength of the second overtone is</p>",
+   "option": {
+    "a": "<p>24cm</p>",
+    "b": "<p>16cm</p>",
+    "c": "<p>12cm</p>",
+    "d": "<p>8cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>For a string fixed at both ends, the allowed wavelengths are given by:</p><p></p><p>𝐿</p><p>L = length of the string (distance between the walls)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n = number of the harmonic (1 = fundamental, 2 = first overtone, 3 = second overtone,</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem; white-space: pre;\">\t</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">λn&nbsp;= wavelength of the&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n-th harmonic</span></p><p>Step 2: Identify the string length and overtone number</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Distance between walls:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L=24cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">We are asked for the second overtone</span></p><p>Fundamental frequency<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First overtone →</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n=2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Second overtone →</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n=3</span></p><p>Step 3: Calculate the wavelength</p><p><br></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41405",
+   "question": "<p>A gas with initial volume of 2 X 10<sup>-6</sup>m<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is allowed to expand to</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> six times its initial value at constant pressure of 2 x 10<sup>5</sup>Nm<sup>-2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;The work done is?</span></p>",
+   "option": {
+    "a": "<p>2.0J</p>",
+    "b": "<p>4. 0 J</p>",
+    "c": "<p>12.0 J</p>",
+    "d": "<p>2.4 J</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Work done at constant pressure:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = PΔV</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Initial volume, V₁ = 2 × 10⁻⁶ m³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Final volume, V₂ = 6V₁</span></p><p>= 6 × 2 × 10⁻⁶</p><p>= 12 × 10⁻⁶ m³</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Change in volume:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔV = V₂ − V₁</span></p><p>= 12 × 10⁻⁶ − 2 × 10⁻⁶</p><p>= 10 × 10⁻⁶ m³</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Pressure, P = 2 × 10⁵ Nm⁻²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = 2 × 10⁵ × 10 × 10⁻⁶</span></p><p>= 2.0 J</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41418",
+   "question": "<p>A cell of internal resistance r supplies current to a 6.0Ω resistor and its efficiency is 75%. Find the value of r.</p><p><br></p>",
+   "option": {
+    "a": "<p>4.5Ω</p>",
+    "b": "<p>1.0Ω</p>",
+    "c": "<p>8.0Ω</p>",
+    "d": "<p>&nbsp;2.0Ω</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Load resistor:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R=6.0Ω</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Efficiency:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">η=75%=0.75</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Internal resistance:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r=?</span></p><p>Step 1: Efficiency formula</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The efficiency of a cell is:</span></p><p></p><p>The power delivered to the load&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R is</span></p><p>P<sub>R</sub>​= I<sup>2</sup>R</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The total power supplied by the cell is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P</span><sub style=\"letter-spacing: 0.0312rem;\">total</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​=I</span><sup style=\"letter-spacing: 0.0312rem;\">2&nbsp;</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(R+r)</span></p><p>So efficiency is:</p><p></p><p>Step 2: Solve for&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑟</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Multiply both sides by&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">6+r</span></p><p>0.75(6+r)=6</p><p>4.5+0.75r=6</p><p>0.75r=6−4.5</p><p>0.75r=1.5</p><p><br></p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41423",
+   "question": "<p>A resistance R is connected across the terminal of an electric cell of internal resistance 2Ω and the voltage was reduced to 3/5 of its nominal value.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The value of R is</span></p>",
+   "option": {
+    "a": "<p>3 Ω</p>",
+    "b": "<p>&nbsp;2 Ω</p>",
+    "c": "<p>1 Ω</p>",
+    "d": "<p>6 Ω</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Let emf of the cell = E</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Internal resistance, r = 2 Ω</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Terminal voltage:</span></p><p>V = ER / (R + r)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p>V = 3/5 E</p><p>So:</p><p>ER / (R + 2) = 3E / 5</p><p>Cancel E:</p><p>R / (R + 2) = 3 / 5</p><p>5R = 3(R + 2)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5R = 3R + 6</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2R = 6</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R = 3 Ω</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41426",
+   "question": "<p>A student is at a height 4m above the ground during a thunderstorm.</p><p>Given that the potential difference between the thundercloud and the ground is 10<sup>7</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V, the electric field created by the storm is</span></p>",
+   "option": {
+    "a": "<p>&nbsp;2.0 x 10<sup>6</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;NC<sup>-1</sup></span></p>",
+    "b": "<p>2.5 x 10<sup>6</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NC<sup>-1</sup></span></p>",
+    "c": "<p>&nbsp;1.0 x 10<sup>7</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;NC<sup>-1</sup></span></p>",
+    "d": "<p>&nbsp;4.0 x 10<sup>7</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NC<sup>-1</sup></span></p><div><br></div>"
+   },
+   "answer": "b",
+   "solution": "<p>Height above the ground:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">h=4m</span></p><p>Potential difference between cloud and ground:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V=10<sup>7</sup>V</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(I assume you meant 10<sup>7</sup>V&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is typical for thunderstorms; if it’s really 10<sup>7</sup>7 V it’s tiny)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Electric field:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E=?</span></p><p>Step 1: Relation between electric field and potential difference</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The electric field&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E is related to the potential difference&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V and separation&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">d by:</span></p><p></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41433",
+   "question": "<p>A working electric motor takes a current of 1.5 A when the p.d across it is 250V.</p><p> If its efficiency is 80%, the power output is</p>",
+   "option": {
+    "a": "<p>300.0W</p>",
+    "b": "<p>469.0W</p>",
+    "c": "<p>&nbsp;133.0W</p>",
+    "d": "<p>4.8W</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Input power:</span></p><p>P = VI</p><p>P = 250 × 1.5</p><p>= 375 W</p><p>Efficiency:</p><p>η = Output power / Input power × 100</p><p>80 = Output / 375 × 100</p><p>Output = (80 × 375) / 100</p><p>= 300 W</p><p></p><p>Therefore, the power output is 300.0 W</p><p><br></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41435",
+   "question": "<p>The cost of running five 60 W lamps and four 100 W lamps for 20 hours if electrical energy cost #10.00 per kwh is</p>",
+   "option": {
+    "a": "<p>280.00</p>",
+    "b": "<p>160.00</p>",
+    "c": "<p>120.00</p>",
+    "d": "<p>140.00</p>"
+   },
+   "answer": "d",
+   "solution": "<p>5 lamps of 60 W each → total&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=5×60=300W</span></p><p>4 lamps of 100 W each → total&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=4×100=400W</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total power: P</span><sub style=\"letter-spacing: 0.0312rem;\">Total</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=300+400=700W=0.7kW</span></p><p>Time t= 20h</p><p>cost per kWh: #10.00</p><p>Step 1: Calculate energy consumed in kWh</p><p>E = Ptotal ​× t</p><p>E =0.7 × 20</p><p>E = 14kWh</p><p>Step 2: Calculate total cost</p><p>Cost= E × rate</p><p>cost = 14&nbsp;× 10</p><p>Cost = 140</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41439",
+   "question": "<p>In a Daniel cell, the depolarizer, positive and negative electrodes are respectively</p>",
+   "option": {
+    "a": "<p>Copper sulphate, copper and zinc</p>",
+    "b": "<p>Manganese dioxide, carbon and zinc</p>",
+    "c": "<p>Sulphuric acid, lead oxide and lead</p>",
+    "d": "<p>Potassium hydroxide, nickel and iron.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Daniel cell is one of the classical electrochemical cells.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It consists of:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Positive electrode (cathode): Copper (Cu)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Negative electrode (anode): Zinc (Zn)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Electrolytes:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Zinc sulfate (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ZnSO<sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) around the zinc electrode</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Copper sulfate (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CuSO<sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) around the copper electrode</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Here, the depolarizer is generally the solution at the cathode, which is copper sulfate, because it accepts electrons as Cu²⁺ is reduced to Cu.</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41443",
+   "question": "<p>When a piece of rectangular glass block is inserted between two parallel capacitor,at constant plate area and distance of separation, the capacitance of the capacitor will</p>",
+   "option": {
+    "a": "<p>Increase</p>",
+    "b": "<p>DecreaseD</p>",
+    "c": "<p>Decrease then increase</p>",
+    "d": "<p>Remain constant</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Capacitance formula: C =&nbsp;&nbsp;𝜀A / d</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Glass is a dielectric →&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜀</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;increases</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C depends directly on&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜀</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;→ C increases</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41445",
+   "question": "<p>The ratio of electrostatic force FE<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;to gravitational force FG</span></p><p>&nbsp;between two protons each of charge e and mass m, at a distance d is</p>",
+   "option": {
+    "a": "<p>e/4πε<sub>0</sub>Gm</p>",
+    "b": "<p>e<sup>2</sup>&nbsp;/Gm<sup>2</sup></p>",
+    "c": "<p>Gm<sup>2</sup><span style=\"font-size: 10.5px;\">&nbsp;/4πε<sub>0</sub>Gm</span></p>",
+    "d": "<p>e<sup>2</sup>/4πε<sub>0</sub>Gm</p>"
+   },
+   "answer": "d",
+   "solution": "<p>F_E / F_G = e² / 4πϵ₀Gm²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Electrostatic force:</span></p><p>F_E = e² / 4πϵ₀d²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Gravitational force:</span></p><p>F_G = Gm² / d²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Taking the ratio:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F_E / F_G = [e² / 4πϵ₀d²] ÷ [Gm² / d²]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The d² cancels out.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F_E / F_G = e² / 4πϵ₀Gm²</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41449",
+   "question": "<p>A cell can supply current of 0.4 A and 0.2 A through a 4.0Ω and 10.0Ω resistors respectively.</p><p>This internal resistance of the cell is</p>",
+   "option": {
+    "a": "<p>2.0Ω</p>",
+    "b": "<p>1.0Ω</p>",
+    "c": "<p>2.5Ω</p>",
+    "d": "<p>1.5Ω</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Using:</p><p>E = I(R + r)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First case:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = 0.4(4 + r) …… (1)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Second case:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = 0.2(10 + r) …… (2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Equate both equations:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.4(4 + r) = 0.2(10 + r)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1.6 + 0.4r = 2 + 0.2r</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.2r = 0.4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r = 2.0 Ω</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41452",
+   "question": "<p>The particles emitted when 3919K decay to 3919K<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is</span></p>",
+   "option": {
+    "a": "<p>Gamma</p>",
+    "b": "<p>Beta</p>",
+    "c": "<p>Electron</p>",
+    "d": "<p>Alpha</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Atomic number&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Z=19 → stays the same</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass number&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A=39 → stays the same</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Gamma ray (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝛾</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) → energy emission, no change in Z or A</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41455",
+   "question": "<p>I. Low pressure.</p><p>II. High pressure.</p><p>III. High p.d.</p><p>IV. Low p.d.</p><p>Which combination of the above is true of the conduction of electricity through gases?</p>",
+   "option": {
+    "a": "<p>&nbsp;I and IV only</p>",
+    "b": "<p>&nbsp;I and III only</p>",
+    "c": "<p>II&nbsp;and IV only</p>",
+    "d": "<p>&nbsp;II and III only</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Pressure of gas:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">At low pressure, gas molecules are farther apart → easier for free electrons or ions to accelerate → conduction occurs</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">At high pressure, molecules are too close → collisions prevent current → conduction is harder</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;So low pressure is favorable.</span></p><p>Potential difference (p.d.):</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A high potential difference is needed to accelerate electrons enough to ionize gas molecules → causes conduction (ionization)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Low potential difference → insufficient energy → no conduction</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41459",
+   "question": "<p>The current through a resistor in an a.c circuit is given as 2 sin wt. Determine the d.c. equivalent of the current</p>",
+   "option": {
+    "a": "<p>1A/√2</p>",
+    "b": "<p>√2A</p>",
+    "c": "<p>2A</p>",
+    "d": "<p>2√2A</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given</p><p>i(t) = 2 sin&nbsp;ωt (AC current)</p><p>We are asked to find the DC equivalent (i.e., rms current or average power equivalent for DC)</p><p>Step 1: Recall DC equivalent of AC</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The DC equivalent current is the RMS (root-mean-square) value of the AC current</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41462",
+   "question": "<p>The primary coil of a transformer has N turns and is connected to a 120 V a.c. power line. If the secondary coils has 1 000 turns and a terminal voltage of 1 200 volts, what is the value of N?</p>",
+   "option": {
+    "a": "<p>120</p>",
+    "b": "<p>100</p>",
+    "c": "<p>1000</p>",
+    "d": "<p>1200</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Primary voltage: V<sub>p</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=120V</span></p><p>Secondary voltage: V<sub>8</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=1200V</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Secondary turns:N</span><sub style=\"letter-spacing: 0.0312rem;\">8</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=1000</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Primary turns :N<sub>P</sub>= ?</span></p><p>For an ideal transformer:</p><p></p><p>Solve for N<sub>p</sub></p><p><sub><br></sub></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41464",
+   "question": "<p>Which of the following metals will provide the greatest shield against ionizing radiation</p>",
+   "option": {
+    "a": "<p>&nbsp;Iron</p>",
+    "b": "<p>Manganese</p>",
+    "c": "<p>Alminium</p>",
+    "d": "<p>Lead</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The effectiveness of a material in shielding gamma rays or X-rays depends on:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">High atomic number (Z)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">High density</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Metals with higher Z and density absorb radiation better.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41468",
+   "question": "<p>The process of energy production in the sun is</p>",
+   "option": {
+    "a": "<p>Nuclear fission</p>",
+    "b": "<p>Nuclear fussion</p>",
+    "c": "<p>Electron collision</p>",
+    "d": "<p>Radioactive decayEXPLA</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Fusion is the process of combining light nuclei (like hydrogen) to form a heavier nucleus (like helium).</p><p>The mass of helium nucleus is slightly less than the total mass of 4 hydrogens.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This “missing mass” is converted into energy according to Einstein’s equation&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = mc<sup>2</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This energy is released as light and heat, which reaches Earth</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41471",
+   "question": "<p>At reasonance, the phase angle in an a.c. circuit is</p>",
+   "option": {
+    "a": "<p>90<sup>0</sup></p>",
+    "b": "<p>60<sup>0</sup></p>",
+    "c": "<p>0<sup>0</sup></p>",
+    "d": "<p>180<sup>0</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Recall resonance in an AC circuit</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For a series RLC circuit:</span></p><p></p><p>X<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= inductive reactance</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">X</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= capacitive reactance</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Resonance occurs when:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">X<sub>L</sub> = X<sub>C</sub></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Z = R</span></p><p>Step 2: Phase angle at resonance</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Phase angle&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ϕ between voltage and current:</span></p><p></p><p>At resonance X<sub>L</sub> = C</p><p>tanϕ =0 ⟹ ϕ = 0<sup>0</sup></p><p>This means voltage and current are in phase at resonance.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41476",
+   "question": "<p>The force on a current carrying conductor in a magnetic field is greatest when the</p>",
+   "option": {
+    "a": "<p>Conductor makes an angle of 60° with the field</p>",
+    "b": "<p>Force is independent of the angles between the fields and the conductor</p>",
+    "c": "<p>Conductor is parallel with the field</p>",
+    "d": "<p>Conductor is at right angle with the field</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Recall the formula</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The magnetic force on a straight current-carrying conductor is:</span></p><p>F = BILsinθ</p><p>B = magnetic flux density</p><p>I = current</p><p>L = length of conductor in the fieldθ = angle between the conductor and the magnetic field</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: When is the force greatest?</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sinθ is maximum</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ=90<sup>0</sup></span></p><p>the force is greatest when the conductor is perpendicular to the field</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41477",
+   "question": "<p>A transistor function mainly as a</p>",
+   "option": {
+    "a": "<p>Switch and amplifier</p>",
+    "b": "<p>Rectifier and an amplifier</p>",
+    "c": "<p>Charge storer and an amplifier</p>",
+    "d": "<p>Charge storer and a switch</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A transistor is a semiconductor device with three terminals: emitter, base, and collector. Main functions of a transistor</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Amplifier:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A small input current at the base controls a larger current between collector and emitter → amplifies signals.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Switch:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">By turning the base current on or off, the transistor can switch the larger collector-emitter current → acts as an electronic switch</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41481",
+   "question": "<p>Energy losses through eddy currents are reduced by using</p>",
+   "option": {
+    "a": "<p>Low resistance wires</p>",
+    "b": "<p>Insulated soft iron wires</p>",
+    "c": "<p>Few turns of wires</p>",
+    "d": "<p>High resistance wires</p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;what causes eddy currents</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Eddy currents are circulating currents induced in the core of a transformer or motor when the magnetic field changes.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">These currents produce I²R losses → waste energy in the form of heat.</span></p><p>How to reduce eddy currents</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Make the core of laminated sheets instead of solid metal → reduces the area in which currents can circulate.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Use insulated layers of soft iron → prevents large loops of eddy currents.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Increasing resistance of the core reduces eddy current magnitude.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41487",
+   "question": "<p>A capacitor of 20 x 10<sup>-12</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F and an inductor are joined in series. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The value of the inductance that will give the circuit a resonance frequency of 200 kHz is</span></p>",
+   "option": {
+    "a": "<p>1 / 16H</p>",
+    "b": "<p>1 /8H</p>",
+    "c": "<p>1 / 64H</p>",
+    "d": "<p>1/32H</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Resonance frequency:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f = 1 / 2π√LC</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f = 200 kHz</span></p><p>= 2 × 10⁵ Hz</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C = 20 × 10⁻¹² F</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Squaring both sides:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f² = 1 / 4π²LC</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L = 1 / 4π²f²C</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L = 1 / [4 × (22/7)² × (2 × 10⁵)² × 20 × 10⁻¹²]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L ≈ 1 / 32 H</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41489",
+   "question": "<p>The magnetic force on a charged particle moving with velocity v is</p>",
+   "option": {
+    "a": "<p>Proportional to both the magnitude of the charge and the velocity v</p>",
+    "b": "<p>Independent of the magnitude of the charge</p>",
+    "c": "<p>Proportional to the velocity v only</p>",
+    "d": "<p>Proportional to the magnitude of the charge only</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The magnetic force on a charge is given by</p><p>F = qVB Sinθ,</p><p>thus the force is proportional to both the magnitude by the charge (q) and the velocity (V)</p><p>(i/e F α qV)</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41493",
+   "question": "<p>In the diagram above, which of the simple pendula will resonate with P when set into oscillation</p>",
+   "option": {
+    "a": "<p>T</p>",
+    "b": "<p>U</p>",
+    "c": "<p>R and T</p>",
+    "d": "<p>Q and R</p>"
+   },
+   "answer": "d",
+   "solution": "<p>For resonance of simple pendulums, remember this key rule:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A pendulum will resonate with another pendulum if they have the same length.</span></p><p>The time period of a simple pendulum is:</p><p></p><p>T depends only on length&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L (and gravity&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑔</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It does NOT depend on mass</span></p><p>If two pendulums have the same length, they have the same natural frequency</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When one oscillates, the other will resonate</span></p>",
+   "image": "images/jambpro_physics_52f10118ec2f36af.png",
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41496",
+   "question": "<p>The diagram above is a block and tackle pulley system in which an effort of 80N is use to lift a load of 240N. </p><p>The efficiency of the machine is</p>",
+   "option": {
+    "a": "<p>60%</p>",
+    "b": "<p>50%</p>",
+    "c": "<p>40%</p>",
+    "d": "<p>33%</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Effort&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E=80 N</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Load&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L=240 N</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Calculate Mechanical Advantage (MA)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Determine Velocity Ratio (VR)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For a typical block and tackle system with 4 supporting ropes,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">VR=4</span></p><p>Step 3: Calculate Efficiency</p><p>Since 75% is not in the options, the question likely assumes a VR = 5 (a common exam setup for this load/effort pair).</p><p>Step 3: Calculate Efficiency</p><p><br></p><p><br></p><p><br></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": "images/jambpro_physics_948b0a57c52aec46.png",
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41512",
+   "question": "<p>If ray travelling in air is incident on a transparent medium as shown in the diagram, the refractive index of the medium is given as</p>",
+   "option": {
+    "a": "<p>cosα / sinβ</p>",
+    "b": "<p>&nbsp;sinα / sinβ</p>",
+    "c": "<p>&nbsp;cosβ / sinα</p>",
+    "d": "<p>&nbsp;sinβ / sinα</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Angles in Snell’s law are always measured from the normal, not from the surface.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the diagram (as typically shown in such problems):</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">α is the angle between the incident ray and the surface</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">β is the angle between the refracted ray and the normal</span></p><p>i = 90<sup>0&nbsp;</sup>−α</p><p>sin i = sin (90∘−α) = cosα</p><p>Thus refractive index:</p><p><br></p>",
+   "image": "images/jambpro_physics_10aab7d44124e582.jpg",
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41515",
+   "question": "<p>In the diagram above , the current I is</p>",
+   "option": {
+    "a": "<p>3/8</p>",
+    "b": "<p>9/11</p>",
+    "c": "<p>11/9</p>",
+    "d": "<p>8/3</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p>For parallel of 5Ω and 10Ω</p><p></p><p></p><p></p><p><br></p>",
+   "image": "images/jambpro_physics_e9002300b5cd10ad.png",
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41520",
+   "question": "<p>The diagram above shows two capacitors P and Q of capacitance 2μF and 4μF respectively connected to a d.c source. The ratio of energy stored in P to Q is</p>",
+   "option": {
+    "a": "<p>&nbsp;4:1</p>",
+    "b": "<p>&nbsp;2:1</p>",
+    "c": "<p>&nbsp;1:4</p>",
+    "d": "<p>&nbsp;1:2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>To find the ratio of energy stored, we use the energy formula for a capacitor:</p><p></p><p>key point depends on how the capacitors are connected.</p><p>If Connected in Parallel (most common case)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In parallel:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Both capacitors have the same voltage</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Energy&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E∝C (since&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V is the same)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": "images/jambpro_physics_6b53d958c7d268c3.png",
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41527",
+   "question": "<p>The diagram above shows the capacitors C<sub>1</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, C<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;and C<sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2μF, 6μF and 3μF respectively.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> The potential difference across C<sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, C<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;and C<sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">respectively are</span></p>",
+   "option": {
+    "a": "<p>4V, 6V and 2V</p>",
+    "b": "<p>2V, 6V and 4V</p>",
+    "c": "<p>6V, 4V and 2V</p>",
+    "d": "<p>6V, 2V and 4V</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Key Rule for Series Capacitors</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Same charge (Q) flows on all capacitors.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Voltage divides inversely proportional to capacitance.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>So smaller capacitance → larger voltage.</p><p>Step 2: Find Equivalent Capacitance</p><p></p><p>Common denominator = 6:</p><p></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3: Find Total Charge</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q= Ceq​V =1 × 12=12μC</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since they are in series:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q1​ = Q2 ​=Q3​ = 12μC</span></p><p>Step 4: Find Individual Voltages</p><p></p><p>For C<sub>1&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=2μF:</span></p><p></p><p>For C<sub>2</sub> =&nbsp;6μF:</p><p></p><p>For C<sub>3</sub> =3μF:</p>",
+   "image": "images/jambpro_physics_73a1518b7ef8d2e1.png",
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41531",
+   "question": "<p>The diagram above shows a closed side 0.5m in a uniform electric field E in the direction shown by the arrows. What is the flux Φ for the box?</p>",
+   "option": {
+    "a": "<p>0.5 E</p>",
+    "b": "<p>2.0E</p>",
+    "c": "<p>0.2 E&nbsp;</p>",
+    "d": "<p>0.0E</p>"
+   },
+   "answer": "d",
+   "solution": "<p>This is a closed cube placed in a uniform electric field.</p><p>Key Concept: Gauss’s Law</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The total electric flux through a closed surface is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>If no charge is enclosed inside the box, then:</p><p>Q<sub>enclosed</sub>​=0</p>",
+   "image": "images/jambpro_physics_cfc401a638c10153.png",
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41537",
+   "question": "<p>In the circuit diagram above , the ammeter reads a current of 3A when R is 5Ω and 6A when R is 2Ω. </p><p>Determine the value of x</p>",
+   "option": {
+    "a": "<p>8Ω</p>",
+    "b": "<p>&nbsp;2Ω</p>",
+    "c": "<p>10Ω</p>",
+    "d": "<p>4Ω</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The resistors are connected in parallel.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When R = 5 Ω, total current = 3 A</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Equivalent resistance:</span></p><p>Rp = RX / (R + X)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 = E / [5X / (5 + X)]</span></p><p>E = 15X / (5 + X) …… (1)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When R = 2 Ω, current = 6 A</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">6 = E / [2X / (2 + X)]</span></p><p>E = 12X / (2 + X) …… (2)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Equating (1) and (2):</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">15X / (5 + X) = 12X / (2 + X)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">15(2 + X) = 12(5 + X)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">30 + 15X = 60 + 12X</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3X = 30</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">X = 10 Ω</span></p>",
+   "image": "images/jambpro_physics_e86c54979a688889.jpg",
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41542",
+   "question": "<p>In the diagram above, determine the r.m.s current</p>",
+   "option": {
+    "a": "<p>31A</p>",
+    "b": "<p>48A</p>",
+    "c": "<p>60A</p>",
+    "d": "<p>80A</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Supply voltage = 240 V r.m.s</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Resistor&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑅&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ω</span></p><p>R=4Ω<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Inductive reactance&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑋<sub>L</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=3Ω</span></p><p>Since this is an R–L series circuit, the impedance is:</p><p></p><p>Step 1: Calculate Impedance</p><p>Z =&nbsp;√4<sup>2</sup>&nbsp;+ 3<sup>2&nbsp;</sup></p><p>Z =&nbsp;&nbsp;√ 16 + 9</p><p>Z =&nbsp;√25</p><p>Z = 5</p><p>Step 2: Calculate r.m.s Current</p><p></p><p>I = 48A</p>",
+   "image": "images/jambpro_physics_0b22b2950efd8682.png",
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41548",
+   "question": "<p>Find the frequencies of the first three harmonics of a piano string of length 1.5m, if the velocity of the wave on the string is 120ms<sup>-1</sup></p>",
+   "option": {
+    "a": "<p>40Hz, 80Hz, 120Hz</p>",
+    "b": "<p>80Hz, 160Hz, 240Hz</p>",
+    "c": "<p>&nbsp;180Hz, 360Hz, 540Hz</p>",
+    "d": "<p>369Hz, 180Hz, 90Hz</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Length of string<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L=1.5m</span></p><p>Wave velocity&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v=120m/s</span></p><p>Step 1: Fundamental frequency (first harmonic)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The fundamental frequency f</span><sub style=\"letter-spacing: 0.0312rem;\">1</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;for a string fixed at both ends is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 2: Higher harmonics</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The frequencies of the harmonics are integer multiples of the fundamental:</span></p><p>fn​ = nf<sub>1</sub></p><p>Second harmonic&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑓<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=2×40=80Hz</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Third harmonic&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑓<sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 3 ×40=120Hz</span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41552",
+   "question": "<p>A bread toaster uses a current of 4A when plugged in a 240V line. it takes 1 minute to toast slices of bread. what is the energy consumed by the toaster</p>",
+   "option": {
+    "a": "<p>5.76 x 10<sup>4</sup>J</p>",
+    "b": "<p>1.60 x 10<sup>4</sup>J</p>",
+    "c": "<p>&nbsp;3.60 x 10<sup>3</sup>J</p>",
+    "d": "<p>1.60 x 10<sup>2</sup>J</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Current&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I=4A</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Voltage</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V=240V</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Time&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">t=1 minute=60 seconds</span></p><p>Step 1: Calculate Power&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P</span></p><p>P = VI = 240 × 4 = 960 Watts</p><p>Step 2: Calculate Energy E</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Energy is power multiplied by time:</span></p><p>E = Pt = 960 × 60 = 57,600 Joules</p><p>Step 3: Express in scientific notation</p><p>57,600= 5.76 × 10<sup>4</sup>J</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41554",
+   "question": "<p>What is the angle of dip at the magnetic equator</p>",
+   "option": {
+    "a": "<p>45<sup>0</sup></p>",
+    "b": "<p>0<sup>0</sup></p>",
+    "c": "<p>90<sup>O</sup></p>",
+    "d": "<p>180<sup>0</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The angle of dip (or magnetic inclination) is the angle made by the Earth's magnetic field with the horizontal at any point.</p><p>At the <strong data-start=\"146\" data-end=\"166\">magnetic equator</strong>:</p><p>The magnetic field is horizontal.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the angle of dip is: 0<sup>0</sup></span></p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

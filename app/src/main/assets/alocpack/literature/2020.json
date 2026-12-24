@@ -1,0 +1,936 @@
+{
+ "subject": "literature",
+ "year": 2020,
+ "fetchedAt": "2026-12-22T22:10:46.818338+00:00",
+ "count": 58,
+ "data": [
+  {
+   "id": "394122eb-96d6-41c2-b9a2-848eb89eda7a",
+   "question": "Midsummer Night's Dream is what type of play?",
+   "option": {
+    "a": "Tragedy",
+    "b": "Farce",
+    "c": "Comedy",
+    "d": "Tragic-comedy"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "d9d13fcd-44df-4ba5-b9f2-ec2e6e67f01e",
+   "question": "One of the following terms applies to the discussion of both tragedy and comedy",
+   "option": {
+    "a": "Climax",
+    "b": "Happy-ending",
+    "c": "Tragic hero",
+    "d": "Alliteration"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "e3c1f06d-170b-49d5-aad9-b02e2de2e7cc",
+   "question": "Maya Angelou's \"Caged Bird\" is referred to as an allegory because",
+   "option": {
+    "a": "It teaches moral",
+    "b": "It is a fable",
+    "c": "It is metaphorical",
+    "d": "It is a short poem"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "216e71df-a1ac-4424-87db-e8fc5b006154",
+   "question": "Why did Nii in Unexpected Joy at Dawn decide to come back to Nigeria?",
+   "option": {
+    "a": "He has missed home",
+    "b": "He is the only son",
+    "c": "He as offered a job",
+    "d": "He came to rejig his life"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "09fca573-f677-4040-b0d3-90d7d9f963ea",
+   "question": "The dominant feeling in Leopold Sedar Senghor's \"Black woman\" is",
+   "option": {
+    "a": "Joy and satisfaction",
+    "b": "Nostalgia",
+    "c": "Sadness and hatred",
+    "d": "Despair"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "f3e4b9dd-c045-4dcf-9d76-fb3a21a6fd5f",
+   "question": "A play is dram because",
+   "option": {
+    "a": "It is written in verse",
+    "b": "It can be acted on stage",
+    "c": "It contains characters",
+    "d": "It does not contain any story"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "15986be0-342a-45a6-8111-7dff1983b82c",
+   "question": "In D.H Lawrence's \"BAT\", the line \"hang themselves up like an old rag\" indicates the poet's _____________ of bats",
+   "option": {
+    "a": "Love",
+    "b": "Hatred",
+    "c": "Kindness",
+    "d": "Acceptance"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "5c653917-ac8b-406e-877b-ded05668cbcb",
+   "question": "In Adah's view, the white society in the novel is one in which",
+   "option": {
+    "a": "There is communal feeling",
+    "b": "Neighourliness is lacking",
+    "c": "Neighbours live happily",
+    "d": "Members are unfriendly"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "Question 10 to 12 are based on Emily Bronte's Wuthering Heights"
+  },
+  {
+   "id": "98075391-97e8-4025-99ae-a54353cf22ca",
+   "question": "To raise the readers anxiety about the story, the author sometimes",
+   "option": {
+    "a": "Stops the main story to narrate other events",
+    "b": "Creates a lot of funny episodes",
+    "c": "Puts too many difficulties in Adah's way",
+    "d": "Shows that Francis is weak"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "c1c7a018-1716-4137-9ec0-b0e7af71a85a",
+   "question": "Why did Catherine refuse to marry Heathcliff?",
+   "option": {
+    "a": "Heathcliff is of a low class",
+    "b": "Heathcliff is blind",
+    "c": "Heathcliff is not educated",
+    "d": "Heathcliff is her cousin"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "e66b21be-25b9-4b3d-a595-342606331e3f",
+   "question": "\"I could not picture a father treating a dying child as tyrannically and wickedly as I afterwards learnt Heathcliff had treated him\" Who said that?",
+   "option": {
+    "a": "Edgar Linton",
+    "b": "Hindley",
+    "c": "Heathcliff",
+    "d": "Nelly"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "ee9536e0-404c-40b7-a380-abe80dd29bb5",
+   "question": "One of the universal themes of the novel is",
+   "option": {
+    "a": "Vengeance",
+    "b": "Property and inheritance",
+    "c": "Religious hypocrisy",
+    "d": "Marriage"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "dcf4abf7-9321-41e6-8bd7-fdb70c24596e",
+   "question": "The theme of a literary work is the",
+   "option": {
+    "a": "Dominant pre-occupation of the work",
+    "b": "Interesting issues raised in the work",
+    "c": "Different views on a particular topic",
+    "d": "Psychological issues in the work"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "e9a91f34-5c71-482d-88b5-eb79a611950c",
+   "question": "The use of first person singular in the book indicates",
+   "option": {
+    "a": "Omniscient point of view",
+    "b": "Flash back narrative technique",
+    "c": "Foreshadowing narrative technique",
+    "d": "Participant point of view"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "Ralph Ellison's \"Invisible Man\""
+  },
+  {
+   "id": "c7ec0f5e-a509-425f-8d8d-4ff33eac4539",
+   "question": "Invisible man refers directly to the identity of which character?",
+   "option": {
+    "a": "The narrator",
+    "b": "Dr. Bledsoe",
+    "c": "The narrator",
+    "d": "Norton"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "ade0eb1b-5f18-4b38-8d5f-7e07b95a1df6",
+   "question": "What do the gold coins that boys must scramble for at the battle royal turnout to be?",
+   "option": {
+    "a": "Chocolate candies",
+    "b": "Wooden coins",
+    "c": "Brass pocket token",
+    "d": "Pennies"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "6f7f51da-3215-47c7-b47d-d471cd9a418b",
+   "question": "Where is the narrator asked to give his high school graduation speech?",
+   "option": {
+    "a": "Town hall",
+    "b": "Leading men's fraternity",
+    "c": "Town's most expensive restaurant",
+    "d": "Ballroom of the leading hotel"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "d51306e2-1420-4c02-935b-40c49703b450",
+   "question": "Who must the narrator fight one on one at the battle royal?",
+   "option": {
+    "a": "Tatlock",
+    "b": "Jack",
+    "c": "The M.C",
+    "d": "His friend"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "60201d69-07a3-43fd-a039-3ca070e50432",
+   "question": "Whose words \"keep the Nigger boy running\"?",
+   "option": {
+    "a": "Tatlock",
+    "b": "His father",
+    "c": "His grandfather",
+    "d": "Mr. Norton"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "5fdea133-51bf-4200-9af4-06947736a982",
+   "question": "What is the name of the brothel/gambling joint to which the narrator brings Mr. Norton?",
+   "option": {
+    "a": "Golden Day",
+    "b": "Golden Hour",
+    "c": "Happy Day",
+    "d": "Halley's place"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "e4a460fc-2091-4687-b65a-8aed1c3a0b1b",
+   "question": "The author's thematic concern is",
+   "option": {
+    "a": "Overcoming deception to reach the truth",
+    "b": "The ability to rise above defeat",
+    "c": "Relationship between the blacks and whites",
+    "d": "Actualising one's dreams"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "9df8161a-b56c-4160-bcab-64508c71b283",
+   "question": "The image in the quotation above depicts the speaker's",
+   "option": {
+    "a": "Hatred",
+    "b": "Desperation",
+    "c": "Love",
+    "d": "Disregard"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "Questions 22 to 26 are based on William Shakespeare's A Midsummer Night's Dream. \"Ay me, for ought that I could ever read, Could ever hear by tale or history, The course of true love. Never did run smooth…\""
+  },
+  {
+   "id": "606671bb-0395-491f-9f22-c57a9f3cb1bf",
+   "question": "\"Lord, what fools these mortals be!\" In the line above, the character is",
+   "option": {
+    "a": "Expressing the behaviour of the lovers",
+    "b": "Expressing the love between two lovers",
+    "c": "Expressing the exaggerated silliness of the lovers behaviour",
+    "d": "Expressing the gift of God in their lives"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "99568883-d69f-41bb-905b-63b2ffaa5e9e",
+   "question": "The traditional verse form of speech as dialogue in Midsummer Night's Dream is used to symbolize the",
+   "option": {
+    "a": "Impressiveness of the characters",
+    "b": "Intense feelings of the characters",
+    "c": "Traditionalist of the play",
+    "d": "Function of poetry in the play"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "b0b1ad7e-63ce-4a2b-9c8a-2e7b59a72394",
+   "question": "Duke's statement above the Hippolyta means that he",
+   "option": {
+    "a": "Make trouble to see Hippolyta",
+    "b": "Jump the fence to see Hippolyta",
+    "c": "Should be injured by Hippolyta",
+    "d": "Will win the love of Hippolyta"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "Duke Theseus; \"Hippoluta, I woo'd thee with my sword. And won thy love doing thee injuries, but I will wed thee in another key, with pomp, with triumph, and with reveling.\""
+  },
+  {
+   "id": "4b68d9c0-6d0d-4c3c-ab5a-f3a302855a7b",
+   "question": "A Midsummer Night's Dream is preoccupied with the juxtaposition of",
+   "option": {
+    "a": "Death and disappointment",
+    "b": "Love and hate",
+    "c": "Appearance and reality",
+    "d": "Love and death"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "295fc25a-f8b0-457c-945c-8597183de63a",
+   "question": "In Augustino Neto's \"The Grieved Land's dramatic and emotive intensity is derived from the employment of\"",
+   "option": {
+    "a": "Reception",
+    "b": "Double rhymes",
+    "c": "Assonance",
+    "d": "End rhymes"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "Questions 27 to 33 are based on selected poems from the list of approved African and Non-African poems"
+  },
+  {
+   "id": "e589c161-586e-49ad-b225-88298392f56b",
+   "question": "What is the central theme in Niyi Osadare's \"The Leader and the Led\"?",
+   "option": {
+    "a": "Power tussle",
+    "b": "Hypocrisy",
+    "c": "Leadership",
+    "d": "Followership"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "0cecbee8-428a-494e-85a6-35fe60cdef6f",
+   "question": "The rhyming pattern in the last stanza of Lade Wosornu's \"Raider of the Treasure Trove\" makes the stanza",
+   "option": {
+    "a": "An octave",
+    "b": "A quatrain",
+    "c": "A couplet",
+    "d": "A sestet"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "886c91fc-cf45-4e4c-af10-26f300f7eb3c",
+   "question": "The theme of beauty and strength in \"Black Woman\" by Leopold Sedar Senghor's is a",
+   "option": {
+    "a": "Dramatic poem",
+    "b": "Narrative poem",
+    "c": "Short poem",
+    "d": "Negritude poem"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "f8c0b70b-5080-4cde-9008-a559a4243159",
+   "question": "Oumar Farouk Sesay's \"The Song of the Women of my Land\" portrays a society that is",
+   "option": {
+    "a": "Tough with women in olden days African society",
+    "b": "Hunted by the evil land",
+    "c": "Gripped with fear",
+    "d": "Unstable"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "6c4fbc78-d1b5-4671-8d9a-53abae4868a2",
+   "question": "In \"Raider of the Treasure Trove\" by Lade Wosornu, \"the gems of your dreams in line 2, the poet is describing the",
+   "option": {
+    "a": "The cost of anger in man's life",
+    "b": "Homily to eschew anger",
+    "c": "The value of life",
+    "d": "A man's purpose being the reason for his life"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "a690e1f5-8d10-4a05-a186-8e4197dd6d02",
+   "question": "From the tone of Onu Kingsley Chibuike's \"A government Driver on his Retirement\", words such as \"booze\". \"boomed\" make it",
+   "option": {
+    "a": "Happy",
+    "b": "Sorrowful",
+    "c": "Indifferent",
+    "d": "Joyful"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "79f82734-4ff5-48e8-9006-10326f0cfd6d",
+   "question": "The most important concepts in poetry are",
+   "option": {
+    "a": "Strong and action",
+    "b": "Plot and rhythm",
+    "c": "Rhythm and imagery",
+    "d": "Plot and character"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "Questions 34 to 40 are based on General Literary Principles"
+  },
+  {
+   "id": "d81a29e3-b2b3-4705-b9e0-11507e636c5c",
+   "question": "The literary device which anticipates that an event will take place is best described as",
+   "option": {
+    "a": "Foreshadowing",
+    "b": "Rising action",
+    "c": "Flashback",
+    "d": "Parody"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "46402824-1329-44ae-8d36-9155cc8aa6ea",
+   "question": "The flat character in a literary work",
+   "option": {
+    "a": "Is the same as the round character",
+    "b": "Cannot be found in an allegory",
+    "c": "Is capable of growing",
+    "d": "Always embodies a quality"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "e116dd41-b4db-47d1-9afe-5843e15073fe",
+   "question": "The overwhelming pride that destroys the tragic hero is called",
+   "option": {
+    "a": "Tragedy",
+    "b": "Nemesis",
+    "c": "Catheris",
+    "d": "Hubris"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "55036a14-3d32-4dba-824a-efb79f52c5f5",
+   "question": "A farce refers to a drama that has elements of the",
+   "option": {
+    "a": "Serious",
+    "b": "Satiric",
+    "c": "Comic",
+    "d": "Tragic"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "5858be71-9830-44fd-b79f-d4e38ec92962",
+   "question": "Catharsis is experienced",
+   "option": {
+    "a": "After one has written a play",
+    "b": "When a play is still being staged",
+    "c": "Before watching a play",
+    "d": "After watching a play"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "d0490329-5f3b-4859-bd21-aab902b58cb0",
+   "question": "An extended fictional narrative which is realistic is known as a",
+   "option": {
+    "a": "Diary",
+    "b": "Novel",
+    "c": "Novella",
+    "d": "Short story"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "jambpro_literature_188",
+   "question": "<p>One of the following terms applies to thee discussion of both tragedy and comedy</p>",
+   "option": {
+    "a": "<p>Climax</p>",
+    "b": "<p>Happy ending</p>",
+    "c": "<p>Tragic hero</p>",
+    "d": "<p>Alliteration</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A climax is the highest point of tension or action in a literary work.</p><p>Both tragedy and comedy contain climaxes because every plot develops towards an important turning point.</p><p>Climax is therefore the term that applies to both tragedy and comedy.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_190",
+   "question": "<p>Why did Nii in Uexpected Joy At Dawn decide to come back to Nigeria?</p>",
+   "option": {
+    "a": "<p>Because of the harsh economic&nbsp;</p>",
+    "b": "<p>He is the only son</p>",
+    "c": "<p>He was offered a job</p>",
+    "d": "<p>He came to regret his life</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Nii returns to Nigeria because he wants to rebuild and reorganize his life.</p><p>He feels disappointed and frustrated with the difficulties he faced abroad.</p><p>His return reflects the search for a fresh beginning and personal stability.</p><p>The novel presents migration as something that may not always lead to success or fulfillment.</p><p>Nii’s decision is therefore connected to his desire to reshape his future.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "jambpro_literature_191",
+   "question": "<p>The dominant feeling in LEOPOLD SENGHOR in 'black woman' is</p>",
+   "option": {
+    "a": "<p>Joy and satisfaction</p>",
+    "b": "<p>Nostalgia</p>",
+    "c": "<p>Sadness and hatred</p>",
+    "d": "<p>Despair</p>"
+   },
+   "answer": "a",
+   "solution": "<p>he poet expresses admiration and deep appreciation for the beauty of the African woman.</p><p>The tone of the poem is warm, proud, affectionate, and celebratory.</p><p>Senghor praises both the physical beauty and inner strength of black womanhood.</p><p>There is no atmosphere of sorrow or hatred in the poem.</p><p>The dominant emotional feeling is therefore joy and satisfaction.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "jambpro_literature_193",
+   "question": "<p>In D.H Lawrence's 'Bat' the line 'hang themselves up like an old rag' indicates the poets________for bats</p>",
+   "option": {
+    "a": "<p>Love</p>",
+    "b": "<p>Hatred</p>",
+    "c": "<p>Kindness</p>",
+    "d": "<p>Acceptance</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The comparison of bats to “an old rag” presents them in an unpleasant and unattractive manner.</p><p>The poet describes the bats with disgust and discomfort throughout the poem.</p><p>Such negative imagery reveals his dislike and fear of the creatures.</p><p>The language used does not suggest admiration or acceptance.</p><p>The line therefore indicates the poet’s hatred for bats.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": ""
+  },
+  {
+   "id": "jambpro_literature_197",
+   "question": "<p>Who said this?</p>",
+   "option": {
+    "a": "<p>Edgar Linton</p>",
+    "b": "<p>Hindley</p>",
+    "c": "<p>Heathcliff</p>",
+    "d": "<p>Nelly</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Nelly Dean serves as one of the major narrators in the novel.</p><p>She carefully observes the cruel and harsh behavior of Heathcliff towards others.</p><p>The statement reflects her shock at the way Heathcliff treated his sickly son, Linton.</p><p>Her narration often helps readers understand the emotional suffering experienced by different characters.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>'I could not picture a father treating a dying child as tyrannically and wickedly as I afterward learned Heathcliff had treated him '</p>"
+  },
+  {
+   "id": "jambpro_literature_202",
+   "question": "<p>What do the gold coins boys must scramble for at the battle royal turnout to be?</p>",
+   "option": {
+    "a": "<p>Chocolate candies</p>",
+    "b": "<p>Wooden coins</p>",
+    "c": "<p>Brass pocket token</p>",
+    "d": "<p>Pennies</p>"
+   },
+   "answer": "c",
+   "solution": "<p>During the battle royal scene, the boys believe they are struggling for valuable gold coins.</p><p>Later, they discover that the supposed coins are only worthless brass pocket tokens.</p><p>This incident symbolizes deception, humiliation, and the false promises given to Black people in society.</p><p>The scene also exposes the cruelty and mockery hidden beneath the entertainment provided by the white men.</p><p>The brass tokens therefore represent fake rewards and broken expectations.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "The question is based on Ralph Ellison's Invisible Man."
+  },
+  {
+   "id": "jambpro_literature_206",
+   "question": "<p>What is the name of the Brothel/gambling joint to which to narrator brings Mr. Norton?</p>",
+   "option": {
+    "a": "<p>Golden day</p>",
+    "b": "<p>Golden hour</p>",
+    "c": "<p>Happy day</p>",
+    "d": "<p>Halley 's place</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Golden Day is a bar, brothel, and gambling house visited by the narrator and Mr. Norton.</p><p>The place is filled with chaos, drunkenness, and mentally unstable veterans.</p><p>This scene exposes hidden truths about race, society, and hypocrisy.</p><p>Mr. Norton becomes shocked by the strange and disturbing environment he encounters there.</p><p>The Golden Day therefore serves as an important symbolic setting in the novel.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "The question is based on Ralph Ellison's Invisible Man."
+  },
+  {
+   "id": "jambpro_literature_208",
+   "question": "<p>The image in the quotation depicts the speakers</p>",
+   "option": {
+    "a": "<p>Hatred</p>",
+    "b": "<p>Desperation</p>",
+    "c": "<p>Love</p>",
+    "d": "<p>Disregard</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The quotation expresses the difficulties and challenges lovers often experience.</p><p>The speaker reflects on how true love is rarely free from problems and obstacles.</p><p>Despite the difficulties, the statement still shows strong emotional attachment and affection.</p><p>Love is presented as powerful but often troubled by external forces.</p><p>The image in the quotation therefore mainly depicts love.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>'Ay me, for aught that I could ever read,</p><p>Could ever hear by tale or story,</p><p>The course of true love never did run smooth ...'</p>"
+  },
+  {
+   "id": "jambpro_literature_209",
+   "question": "<p>'Lord, what fools these mortals be!'</p><p> In the line, the character is</p>",
+   "option": {
+    "a": "<p>Expressing the behaviour of the lovers</p>",
+    "b": "<p>Expressing the love between two lovers</p>",
+    "c": "<p>Expressing the exaggerated silliness of the lovers behaviors</p>",
+    "d": "<p>Expressing the gift of God in their lives</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The statement is made by Puck while observing the confusion among the lovers.</p><p>Their actions become irrational because of magical interference and emotional confusion.</p><p>Puck laughs at how foolish human beings can behave when controlled by love and jealousy.</p><p>The line adds humor and mockery to the play’s comic atmosphere.</p><p>It therefore emphasizes the exaggerated silliness of the lovers’ behaviour.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "This question is based on A Midsummer Night's Dream by William Shakespeare.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_literature_210",
+   "question": "<p>The traditional verse form of speech as dialogue in Midsummer Nights Dream is used to symbolize the</p>",
+   "option": {
+    "a": "<p>Impressiveness of the character</p>",
+    "b": "<p>Intense of feeling of the character</p>",
+    "c": "<p>Traditionally of the play</p>",
+    "d": "<p>Function of the poetry in  the play</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Shakespeare often uses verse when characters express deep emotions or serious thoughts.</p><p>The poetic language helps to reveal strong feelings such as love, confusion, passion, and admiration.</p><p>Verse also gives the dialogue musical beauty and emotional richness.</p><p>In contrast, prose is usually used for ordinary or comic conversations.</p><p>The verse form therefore symbolizes the intense feelings of the characters.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "The question is based on A Midsummer Night’s Dream by William Shakespeare.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_literature_211",
+   "question": "<p>Duke's statement the Hippolyta means that he</p>",
+   "option": {
+    "a": "<p>Make trouble to see Hippolyta</p>",
+    "b": "<p>Jump the fence to see Hippolyta</p>",
+    "c": "<p>Should be injured by Hippolyta</p>",
+    "d": "<p>Will win the love of Hippolyta</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Theseus explains that although he conquered Hippolyta through war, he intends to marry her peacefully and honorably.</p><p>He promises a joyful marriage filled with celebration instead of conflict.</p><p>The speech reflects his desire to gain her affection and acceptance.</p><p>It also introduces the theme of love and union at the beginning of the play.</p><p>The statement therefore means that he will win Hippolyta’s love.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>Duke Theseus,</p><p>'Hippolyta, I woo'd thee with my sword</p><p>And won thy love doing injuries,</p><p>But I wed thee in another key,</p><p>With pomp with triumph and with reveling'</p>"
+  },
+  {
+   "id": "jambpro_literature_213",
+   "question": "<p>In Augustino Neto's 'The grieved lands 'dramatic and emotive intensity is derived from the employment  of</p>",
+   "option": {
+    "a": "<p>Repetition</p>",
+    "b": "<p>Double rhymes</p>",
+    "c": "<p>Assonance</p>",
+    "d": "<p>End rhymes</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the poem, repeated words and expressions are used to increase emotional force and seriousness.</p><p>The repetition helps to emphasize the suffering, pain, and destruction experienced in Africa during colonial oppression.</p><p>By constantly repeating certain ideas, the poet creates a strong emotional effect in the mind of the reader.</p><p>This technique also gives the poem a musical and forceful rhythm which strengthens its dramatic quality.</p><p>The poet uses repetition mainly to make the message unforgettable and emotionally powerful.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_214",
+   "question": "<p>What is the central theme in Niyi osundare's ' The leader and the led '</p>",
+   "option": {
+    "a": "<p>Power tussle</p>",
+    "b": "<p>Hypocrisy</p>",
+    "c": "<p>Leadership</p>",
+    "d": "<p>Followership</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The poem mainly discusses the nature of leadership and the relationship between leaders and followers.</p><p>Through the conversation between the lion and the lamb, the poet examines how power should be used wisely and responsibly.</p><p>The lion represents harsh and oppressive leadership, while the lamb represents peaceful and humane leadership.</p><p>The poem suggests that good leadership should protect and guide people instead of ruling through fear and violence.</p><p>Leadership is therefore the major idea around which the entire poem is built.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "The question is based on selected African and Non African Poems."
+  },
+  {
+   "id": "jambpro_literature_215",
+   "question": "<p>The rhyming pattern in the last stanza of Lade Worsornu 's \"Raider of the treasure troove \"makes the stanza</p>",
+   "option": {
+    "a": "<p>An octave</p>",
+    "b": "<p>A quatrain</p>",
+    "c": "<p>A couplet</p>",
+    "d": "<p>A sestet</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A couplet is a stanza made up of two lines, usually with the same rhyme pattern.</p><p>The last stanza of the poem contains only two lines linked together by rhyme.</p><p>This short closing structure helps to emphasize the poet’s final message strongly and clearly.</p><p>Poets often use couplets to create a memorable and forceful ending.</p><p>The stanza is therefore described as a couplet.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non African Poems."
+  },
+  {
+   "id": "jambpro_literature_216",
+   "question": "<p>The theme of beauty and strength in \"black woman \"by Leopord Senghor's is a</p>",
+   "option": {
+    "a": "<p>Dramatic poem</p>",
+    "b": "<p>Narrative poem</p>",
+    "c": "<p>Short poem</p>",
+    "d": "<p>Negritude poem</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The poem celebrates the beauty, dignity, and strength of the African woman and African culture.</p><p>Negritude poetry was a movement that promoted black identity, pride, and African heritage.</p><p>Senghor uses rich and affectionate descriptions to praise the physical and inner beauty of black women.</p><p>The poem also rejects colonial ideas that looked down on African culture and identity.</p><p>For this reason, the poem is classified as a Negritude poem.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_217",
+   "question": "<p>Oumar Farouk Sesay 's \"The song of women of my land \"portrays a society that is</p>",
+   "option": {
+    "a": "<p>Tough with women in olden days African society</p>",
+    "b": "<p>Hunted by the evil land</p>",
+    "c": "<p>Gripped with fear</p>",
+    "d": "<p>Unstable</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The poem presents women as hardworking individuals who suffer silently while supporting their families and society.</p><p>Their songs reflect pain, sacrifice, endurance, and the harsh conditions they faced in traditional African society.</p><p>The poet remembers how women carried heavy responsibilities without receiving appreciation or comfort.</p><p>Through emotional language and vivid memories, the poem exposes the difficult experiences of women in the past.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_218",
+   "question": "<p>In \"raider of the treasure trove \"by Lade Worsonu:\" the gems of your dreams in line 2\"  the poets is describing the</p>",
+   "option": {
+    "a": "<p>The cost of anger in man's life</p>",
+    "b": "<p>Homily to eschew anger</p>",
+    "c": "<p>The value of life</p>",
+    "d": "<p>A man's purpose being the reason for his life</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The expression “the gems of your dreams” refers to a person’s ambitions, goals, and meaningful purpose in life.</p><p>The poet advises people to protect these dreams from destructive emotions such as anger and hatred.</p><p>The “gems” symbolize valuable aspirations that give direction and meaning to human existence.</p><p>Throughout the poem, self-control is presented as necessary for achieving one’s purpose successfully.</p><p>The line therefore emphasizes that a person’s dreams and purpose are central to his or her life.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_219",
+   "question": "<p>From the tone of Onu Chibuike's \"A government Driver on his retirement \"words such as 'booze \" \"boomed\" make it</p>",
+   "option": {
+    "a": "<p>Happy</p>",
+    "b": "<p>Sorrowful</p>",
+    "c": "<p>Indifferent</p>",
+    "d": "<p>Joyful</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The poem reflects deeply on the careless and reckless lifestyle of the retired driver.</p><p>Words like “booze” and “boomed” help to create an atmosphere of regret, destruction, and sadness.</p><p>The speaker realizes too late that his unhealthy habits have wasted much of his life and opportunities.</p><p>Instead of celebration, the tone of the poem becomes reflective and mournful as the driver faces old age and weakness.</p><p>The overall emotional feeling created in the poem is therefore sorrowful.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "literature",
+   "section": "The question is based on selected African and Non African Poems."
+  }
+ ]
+}

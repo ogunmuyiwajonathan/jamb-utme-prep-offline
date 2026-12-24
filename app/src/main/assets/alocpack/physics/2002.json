@@ -1,0 +1,760 @@
+{
+ "subject": "physics",
+ "year": 2002,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 47,
+ "data": [
+  {
+   "id": "jambpro_physics_41256",
+   "question": "<p>A copper cube weighs 0.25 N in air, 0.17N when completely immersed in paraffin oil and 0.15 N when completely immersed in water.</p><p>The ratio of upthrust in oil to upthrust in water is</p>",
+   "option": {
+    "a": "<p>3 : 5</p>",
+    "b": "<p>4 :5</p>",
+    "c": "<p>7:10</p>",
+    "d": "<p>13 : 10</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Step 1: Upthrust in paraffin oil</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Weight in air = 0.25 N</span></p><p>Weight in oil = 0.17 N</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Upthrust in oil&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.25&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.1&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0.08 N</span></p><p>Step 2: Upthrust in water</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Weight in air = 0.25 N</span></p><p>Weight in water = 0.15 N</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Upthrust in water=0.25−0.15=0.10 N</span></p><p>Step 3: Ratio of upthrust (oil : water)</p><p>0.08&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.10</span></p><p></p><p>Divide both by 0.02:</p><p>4 : 5</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41257",
+   "question": "<p>A wheel and axle is used to raise a load of 500 N by the application of an effort of 250 N.</p><p> If the radii of the wheel and the axle are 0.4 cm and 0.1 cm respectively, the efficiency of the machine is</p>",
+   "option": {
+    "a": "<p>20 %</p>",
+    "b": "<p>40 %</p>",
+    "c": "<p>&nbsp;50 %</p>",
+    "d": "<p>&nbsp;60 %</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Mechanical advantage:</p><p>MA = Load / Effort</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">MA = 500 / 250</span></p><p>= 2</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Velocity ratio:</span></p><p>VR = Radius of wheel / Radius of axle</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">VR = 0.4 / 0.1</span></p><p>= 4</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Efficiency:</span></p><p>η = MA / VR × 100</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">η = 2 / 4 × 100</span></p><p>= 50%</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41258",
+   "question": "<p>The hydrostatic blood pressure difference between the head and the feet of a boy standing straight is 1.65 x 104 Nm<sup>-2</sup>. Find the height of the boy.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[ Density of blood = 1.1 x 103 kgm</span><sup style=\"letter-spacing: 0.0312rem;\">-3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, g = 10ms</span><sup style=\"letter-spacing: 0.0312rem;\">-2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p>0.5 m</p>",
+    "b": "<p>0.6 m</p>",
+    "c": "<p>1.5 m</p>",
+    "d": "<p>2.0 m</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use the hydrostatic pressure formula:</p><p>ΔP=ρgh</p><p>Where:</p><p>ΔP=1.65×104Nm<sup>-2</sup></p><p>ρ=1.1×10<sup>3</sup>&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">kg m<sup>-3</sup></span></p><p>g=10m s<sup>-2</sup></p><p>Step 1: Substitute values</p><p>1.65 × 10<sup>4</sup>=(1.1 × 10<sup>3</sup>)(10)(h)</p><p>1.65 × 10<sup>4</sup>=1.1 × 10<sup>4</sup>× h</p><p>Ste<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">p 2: Solve for&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ℎ</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41259",
+   "question": "<p>A body weighing 80N stands in an elevator that is about to move. </p><p>The force exerted by floor on the body as the elevator moves upward with an acceleration of 5 ms<sup>-2</sup> is [g = 10ms<sup>-2</sup>]</p>",
+   "option": {
+    "a": "<p>40 N</p>",
+    "b": "<p>80 N</p>",
+    "c": "<p>120 N</p>",
+    "d": "<p>160 N</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Weight of the body,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W=80 N</span></p><p>Since&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W=mg</span></p><p></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When the elevator accelerates upward, the apparent weight (normal reaction&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R) is:</span></p><p>R= m( g + a)</p><p>Given&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">a=5 ms<sup>-2</sup></span></p><p>R = 8(10 + 5)</p><p>R=8 × 15</p><p>R = 120N</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41260",
+   "question": "<p>If the distance between two suspended masses 10kg each is tripled, the gravitational force of attraction between them is reduced by</p>",
+   "option": {
+    "a": "<p>One half</p>",
+    "b": "<p>One third</p>",
+    "c": "<p>One quarter</p>",
+    "d": "<p>One ninth</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Gravitational force between two masses is given by Newton’s law:</p><p></p><p>This shows that force is inversely proportional to the square of the distance:</p><p></p><p>If the distance is tripled:</p><p>r→3r</p><p>New force:</p><p></p><p>So the gravitational force becomes one ninth of the original force.</p><p><br></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_physics_41261",
+   "question": "<p>Two force each of 10N acts on a body, one towards the north and the other towards the east.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The magnitude and the direction of the resultant force are</span></p>",
+   "option": {
+    "a": "<p>20N, 45°E</p>",
+    "b": "<p>20N, 45°W</p>",
+    "c": "<p>10√2N, 45°W</p>",
+    "d": "<p>10√2N, 45°E</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The two forces are:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10 N north</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10 N east</span></p><p>These forces are perpendicular to each other</p><p>Step 1: Magnitude of the resultant</p><p>Use Pythagoras theorem</p><p></p><p>Step 2: Direction of the resultant</p><p></p><p>Since the force is between north and east, the direction is 45° East of North (NE direction).</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41262",
+   "question": "<p>A particle in circular motion performs 30 oscillation in 6 seconds. Its angular velocity is</p>",
+   "option": {
+    "a": "<p>5 rad s<sup>-1</sup></p>",
+    "b": "<p>6 rad s<sup>-1</sup></p>",
+    "c": "<p>5π rad s<sup>-1</sup></p>",
+    "d": "<p>&nbsp;10π rad s<sup>-1</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Find frequency</p><p></p><p>Step 2: Angular velocity</p><p>ω = 2 πf</p><p>ω = 2π × 5</p><p>ω = 10π rad s<sup>-1</sup></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41263",
+   "question": "<p>The effect of a particle in a fluid attaining its terminal velocity is that the</p>",
+   "option": {
+    "a": "<p>Acceleration is maximum</p>",
+    "b": "<p>Weight is equal to the retarding force</p>",
+    "c": "<p>Buoyancy force is equal to the to the viscous ratardid force</p>",
+    "d": "<p>Buoyancy force is more than the weight of the fluid displaced</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a particle falls through a fluid, three forces act on it:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Weight (W) downward</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Buoyant force (Upthrust, U) upward</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Viscous (retarding) force (Fᵥ) upward</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">As the particle speeds up, the viscous force increases until it balances the motion.</span></p><p>At terminal velocity:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Net force = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Acceleration = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Downward force = Upward forces</span></p><p>W = U + F<sub>V</sub></p><p>This means the weight of the particle is equal to the total retarding force (buoyancy + viscous force).</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41264",
+   "question": "<p>A coin place below a rectangular glass block of thickness 9cm and refractive index 1.5 is viewed vertically above the block. The apparent displacement of the coin is</p>",
+   "option": {
+    "a": "<p>3 cm</p>",
+    "b": "<p>5 cm</p>",
+    "c": "<p>6 cm</p>",
+    "d": "<p>8 cm</p>"
+   },
+   "answer": "a",
+   "solution": "<p>For a glass block viewed normally:</p><p></p><p>Given:</p><p>Real depth&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=9 cm</span></p><p>Refractive index&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n=1.5</span></p><p>Step 1: Calculate apparent depth</p><p></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Apparent displacement</span></p><p>Displacement = Real depth − Apparent depth</p><p>= 9 - 6</p><p>= 3cm</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41265",
+   "question": "<p>The radiator of a motor car is cooled by</p>",
+   "option": {
+    "a": "<p>Radiation</p>",
+    "b": "<p>Conduction</p>",
+    "c": "<p>Convection</p>",
+    "d": "<p>Radiation and conduction</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A motor car radiator primarily removes heat from the engine by moving air over its surface, which carries heat away from the coolant. This process is heat transfer by fluid motion, i.e., convection.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41266",
+   "question": "<p>I. Temperature.</p><p>II. Density of air molecules</p><p>III. Pressure</p><p>IV. Pitch</p><p>Which of the above will affect the velocity of sound in the air</p>",
+   "option": {
+    "a": "<p>I and II only</p>",
+    "b": "<p>&nbsp;II and IV only</p>",
+    "c": "<p>&nbsp;I,II and IV only</p>",
+    "d": "<p>I,II,III and IV</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The velocity of sound in air depends on the elastic properties of the medium and its density. For air:</p><p></p><p>But in ideal gas,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ρ∝P/T. This means at constant temperature, pressure and density change proportionally, so sound speed depends mainly on temperature.</span></p><p>Pitch does not affect the speed of sound.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41267",
+   "question": "<p>Which of the following is a characteristics of stationary waves?</p>",
+   "option": {
+    "a": "<p>They are formed by two identical waves travelling in opposite directions</p>",
+    "b": "<p>They can be transverse or longitudinal</p>",
+    "c": "<p>The distance between two successive nodes is one wavelength</p>",
+    "d": "<p>The antinode is a point of minimum displacement</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Formation: They are formed when two identical waves travel in opposite directions and interfere.</p><p>Type: They can be transverse or longitudinal depending on the medium.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41268",
+   "question": "<p>To produce an enlarged and erect image with a concave mirror, the object must be positioned</p>",
+   "option": {
+    "a": "<p>At the principal focus</p>",
+    "b": "<p>Beyond the centre of curvature</p>",
+    "c": "<p>Between the principal focus and the centre of the curvature</p>",
+    "d": "<p>Between the principal focus and the pole</p>"
+   },
+   "answer": "d",
+   "solution": "<p>For a concave mirror, the nature of the image depends on the object's position:</p><p>The question asks for enlarged and erect → this happens when the object is between the principal focus and the pole</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41269",
+   "question": "<p>The property that is propagated in a traveling wave is</p>",
+   "option": {
+    "a": "<p>Frequency</p>",
+    "b": "<p>Amplitude</p>",
+    "c": "<p>Energy</p>",
+    "d": "<p>Wave lenght</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A traveling wave carries something from one point to another, without the medium itself traveling</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41270",
+   "question": "<p>Which of the following eye defects can be corrected using a cylindrical lens.</p>",
+   "option": {
+    "a": "<p>Myopia</p>",
+    "b": "<p>Astigmatism</p>",
+    "c": "<p>Presbyopia</p>",
+    "d": "<p>Chromatic abiration</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A cylindrical lens is used to correct irregular curvature of the cornea or lens, which causes light to focus unevenly in different meridians of the eye. This condition is called astigmatism.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Myopia (nearsightedness): corrected by concave lens</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Presbyopia (age-related long-sightedness): corrected by convex lens</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Chromatic aberration: a lens defect, not an eye defect</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41272",
+   "question": "<p>If tension is maintained on a stretched string of length 0.6m, such that its fundamental frequency of 220Hz is excited, determine the velocity of the transverse wave in the string.</p>",
+   "option": {
+    "a": "<p>528 ms<sup>-1</sup></p>",
+    "b": "<p>264 ms<sup>-1</sup></p>",
+    "c": "<p>132 ms<sup>-1</sup></p>",
+    "d": "<p>66 ms<sup>-1</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>For a string fixed at both ends, the fundamental frequency is given by:</p><p></p><p>f<span style=\"font-size: 10.5px;\"><sub>1</sub></span>​= 220Hz</p><p>L=0.6m</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑣&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= velocity of the transverse wave</span></p><p>v = 2Lf<sub>1</sub></p><p>​v = 2 ×0.6 × 220</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v = 1.2 × 220</span></p><p>v = 264m/s</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41273",
+   "question": "<p>A concave mirror of radius of curvature 40 cm forms a real image twice as large as the object.&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The object distance is</span></p>",
+   "option": {
+    "a": "<p>&nbsp;10 cm</p>",
+    "b": "<p>30 cm</p>",
+    "c": "<p>40 cm</p>",
+    "d": "<p>60 cm</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Radius of curvature, R = 40 cm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Focal length:</span></p><p>f = R / 2</p><p>= 40 / 2</p><p>= 20 cm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Magnification for real image:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m = v / u = 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So:</span></p><p>v = 2u</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mirror formula:</span></p><p>1/f = 1/u + 1/v</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1/20 = 1/u + 1/2u</span></p><p>= 3/2u</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2u = 60</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">u = 30 cm</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41274",
+   "question": "<p>Water is a poor thermometric liquid because it</p>",
+   "option": {
+    "a": "<p>Is opaque</p>",
+    "b": "<p>Is a poor conductor</p>",
+    "c": "<p>Wets glass</p>",
+    "d": "<p>Has low vapour pressure</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A thermometric liquid should not stick to the walls of the thermometer; it should expand and contract freely with temperature changes.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Water wets glass, meaning it adheres to the glass surface. This causes capillary action, where the water climbs slightly along the walls, giving an inaccurate reading.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mercury, on the other hand, does not wet glass, which is why it is commonly used in thermometers.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41275",
+   "question": "<p>A&nbsp;ray of light which strikes a glass slab from air at normal incidence passes through the slab</p>",
+   "option": {
+    "a": "<p>Undeviated and undisplaced at a lower speed</p>",
+    "b": "<p>Deviated and undisplaced at a lower speed</p>",
+    "c": "<p>Deviated and displaced at a lower speed</p>",
+    "d": "<p>Undeviated and displaced at a faster speed</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Normal incidence means the light ray strikes the surface perpendicularly (at 0° angle to the normal).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">At normal incidence, refraction does not cause bending, because the angle of incidence is 0°, so the ray continues straight through.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Inside the glass slab, light slows down due to the higher refractive index of glass compared to air.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Because the ray travels straight and doesn’t hit at an angle, it is not displaced sideways — it passes straight through.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41276",
+   "question": "<p>Blowing air over a liquid aids evaporation by</p>",
+   "option": {
+    "a": "<p>Increasing its surface area</p>",
+    "b": "<p>Decreasing its vapour pressure</p>",
+    "c": "<p>Increasing its temperature</p>",
+    "d": "<p>Decreasing its density</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Evaporation occurs when molecules at the surface of a liquid escape into the air. The rate of evaporation depends on the vapor pressure difference between the liquid surface and the surrounding air.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When you blow air over a liquid, the air carries away the vapor molecules above the surface.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This reduces the vapor pressure immediately above the liquid, preventing saturation and allowing more molecules to escape.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It doesn’t directly increase surface area or temperature (unless the air is hot), and density isn’t the controlling factor here.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So, moving air enhances evaporation by lowering the vapor pressure above the liquid.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41277",
+   "question": "<p>The phenomenon that makes sound persist when its source has been removed is known as</p>",
+   "option": {
+    "a": "<p>Acoustic vibration</p>",
+    "b": "<p>Rarefaction</p>",
+    "c": "<p>Echo</p>",
+    "d": "<p>Reverberation</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Reverberation is the persistence of sound in a space after the original sound is produced, caused by multiple reflections from walls, ceilings, and other surfaces.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Unlike an echo, which is a distinct reflected sound heard separately after a delay, reverberation is a continuous fading sound.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41278",
+   "question": "<p>The pressure of 3 moles of an ideal gas at a temperature of 27°C having a volume of 10<sup>-3</sup>m<sup>3</sup>is</p>",
+   "option": {
+    "a": "<p>2.49 x 10<sup>5</sup>-2</p>",
+    "b": "<p>7.47 x 10<sup>5</sup>-2</p>",
+    "c": "<p>&nbsp;2.49 x 10<sup>6</sup>-2</p>",
+    "d": "<p>7.47 x 10<sup>6</sup>-2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The ideal gas equation is</p><p>PV = nRT</p><p>P = pressure (Pa)&nbsp;</p><p>V = volume (10<sup>-3</sup>m<sup>3</sup>)</p><p>n = moles (3 moles)</p><p>R = gas constant(<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">8.314J/mol\\cdotpK)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T = temperature in Kelvin</span></p><p>Step 1: Convert temperature to Kelvin</p><p>T= 27°C + 273 = 300K</p><p>Step 2: Solve for pressure</p><p></p><p></p><p>p =&nbsp;7.47×10<sup>6</sup>Pa</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41301",
+   "question": "<p>Vibration in a stretched spring cannot be polarized because they are</p>",
+   "option": {
+    "a": "<p>Stationary waves</p>",
+    "b": "<p>Transverse waves</p>",
+    "c": "<p>Longitudinal waves</p>",
+    "d": "<p>Mechanical waves</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Vibrations in a stretched spring (like a slinky) are longitudinal waves.</p><p> In longitudinal waves, the particles of the medium vibrate parallel to the direction of wave propagation.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Polarization is a property of transverse waves only, where particles vibrate perpendicular to the direction of propagation. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since longitudinal waves vibrate along the same direction as the wave travels, they cannot be polarized.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41302",
+   "question": "<p>The diagram above shows the force-extension curve of a piece of wire. The energy stored when the wire is stretched from E to F is?</p>",
+   "option": {
+    "a": "<p>7.5 x 10<sup>-3&nbsp;</sup>J</p>",
+    "b": "<p>2.5 x 10<sup>-3</sup>J</p>",
+    "c": "<p>&nbsp;1.5 x 10<sup>-2</sup>J</p>",
+    "d": "<p>7.5 x 10<sup>-1</sup>J</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Energy stored in a stretched wire is the area under the force-extension graph.</p><p>For a straight-line graph:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Energy = ½ × Base × Height</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the graph:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Base = Extension = 3 × 10⁻³ m</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Height = Force = 5 N</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Energy = ½ × 3 × 10⁻³ × 5</span></p><p>= 7.5 × 10⁻³ J</p>",
+   "image": "images/jambpro_physics_33724a98de4d9623.png",
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41303",
+   "question": "<p>The diagram above shows the force (F) acting on an object through a distance (x). The work done on this object is expressed as</p>",
+   "option": {
+    "a": "<p>Fx J</p>",
+    "b": "<p>Fx/2 J</p>",
+    "c": "<p>&nbsp;Fx2 J</p>",
+    "d": "<p>F/x J</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_physics_133c1c28f20e8521.png",
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41304",
+   "question": "<p>Calculate the refractive index of the material for the glass prism in the diagram above</p>",
+   "option": {
+    "a": "<p>√2/2</p>",
+    "b": "<p>4/3</p>",
+    "c": "<p>√2</p>",
+    "d": "<p>3/2</p>"
+   },
+   "answer": "c",
+   "solution": "<p>For a prism:</p><p>n = sin[(A + D) / 2] / sin(A / 2)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A = 60°</span></p><p>D = 30°</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n = sin[(60 + 30) / 2] / sin(60 / 2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n = sin45° / sin30°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n = (1/√2) / (1/2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n = √2</span></p>",
+   "image": "images/jambpro_physics_b7d10aeb9e5a9890.png",
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41305",
+   "question": "<p>From the diagram above, determine the value of the resistance X</p>",
+   "option": {
+    "a": "<p>6Ω</p>",
+    "b": "<p>&nbsp; 9Ω</p>",
+    "c": "<p>12Ω</p>",
+    "d": "<p>15Ω</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p><p></p><p>The&nbsp;circuit consists of a series resistor</p><p></p><p>The formula for two resistors in parallel</p><p><br></p>",
+   "image": "images/jambpro_physics_fc00490fdfdb2f4e.png",
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41306",
+   "question": "<p>The energy stored in a capacitor of capacitance 10μF carrying a charge of 100μC</p>",
+   "option": {
+    "a": "<p>5 x 10<sup>4</sup> J</p>",
+    "b": "<p>4 x 10<sup>2</sup> J</p>",
+    "c": "<p>4 x 10<sup>-3</sup> J</p>",
+    "d": "<p>&nbsp;5 x 10<sup>-4</sup> J</p>"
+   },
+   "answer": "d",
+   "solution": "<p>We use the energy formula for a capacitor:</p><p></p><p><br></p><p>Q = 100μC = 100 × 10<sup>-6</sup>= 1×10<sup>-4</sup>C</p><p><br></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41307",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When connected to a mains of 250V, the fuse rating in the plug of an electric device of 1 KW is</span></p>",
+   "option": {
+    "a": "<p>2A</p>",
+    "b": "<p>3A</p>",
+    "c": "<p>4A</p>",
+    "d": "<p>5A&nbsp; &nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>To find the fuse rating, use the power formula</p><p>P= V × I</p><p>P=1000 W (since 1 kW = 1000 W)</p><p>V = 250V</p><p>Step 1: Calculate the current</p><p></p><p>A fuse should be rated slightly above the normal operating current, but from the given options, 4 A is the correct value.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41308",
+   "question": "<p>The eye controls the amount of light reaching the retina by adjusting the</p>",
+   "option": {
+    "a": "<p>Cornea</p>",
+    "b": "<p>Iris</p>",
+    "c": "<p>Retina</p>",
+    "d": "<p>Optic nerve</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The amount of light reaching the retina is controlled by the iris.</p><p>The iris is the colored part of the eye.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It adjusts the size of the pupil</span></p><p>In bright light → pupil becomes smaller (less light enters).</p><p>In dim light → pupil becomes larger (more light enters).</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41309",
+   "question": "<p>An electric iron is rated 1000W, 230V</p><p>What is the resistance of its elements?</p>",
+   "option": {
+    "a": "<p>51.9Ω</p>",
+    "b": "<p>52.9Ω</p>",
+    "c": "<p>55.9Ω</p>",
+    "d": "<p>57.6Ω</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Power, P = 1000 W</p><p>Voltage, V = 230 V</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For an electric heater:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = V² / R</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R = V² / P</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R = 230² / 1000</span></p><p>= 52900 / 1000</p><p>= 52.9 Ω</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41310",
+   "question": "<p>The electric field between two - point charges is shown in the diagram above.</p><p> What types of charges are at X and Y?</p>",
+   "option": {
+    "a": "<p>&nbsp;Both X and Y are negative</p>",
+    "b": "<p>Both X and Y are positive</p>",
+    "c": "<p>&nbsp;X is positive and Y is negative</p>",
+    "d": "<p>&nbsp;X is negative and Y is positive</p>"
+   },
+   "answer": "b",
+   "solution": "<p>To determine the types of charges at X and Y, use the basic rule of electric field lines:</p><p>Electric field lines originate from positive charges.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Electric field lines terminate on negative charges.</span></p><p>If the field lines are leaving X and entering Y, then</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;X is positive and Y is negative.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the field lines are leaving both charges, both are positive.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the field lines are entering both charges, both are negative.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the lines go from Y to X, then</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Y is positive and X is negative.</span></p>",
+   "image": "images/jambpro_physics_d587ee9314d6af83.png",
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41311",
+   "question": "<p>The electromagnetic wave that can produce a heating effect on the environment is</p>",
+   "option": {
+    "a": "<p>X-rays</p>",
+    "b": "<p>Ultraviolet rays</p>",
+    "c": "<p>&nbsp;Infrared rays</p>",
+    "d": "<p>Gamma rays</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The electromagnetic wave mainly responsible for producing a heating effect in the environment is infrared radiation.</p><p>Infrared rays are emitted by the Sun and warm the Earth.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;They are felt as heat when they are absorbed by objects.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Remote controls and heat lamps also use infrared radiation.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41312",
+   "question": "<p>An electric cell with nominal voltage E has a resistance of 3Ω connected across it.</p><p> If the voltage falls to 0.6E, the internal resistance of the cell is</p>",
+   "option": {
+    "a": "<p>1Ω</p>",
+    "b": "<p>2Ω</p>",
+    "c": "<p>3Ω</p>",
+    "d": "<p>&nbsp;4Ω</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a cell supplies current, the terminal voltage V</p><p>V = E -&nbsp;Ir</p><p></p><p>E = emf of the cell</p><p>r = internal resistance</p><p>R=3Ω (external resistance)</p><p>V=0.6E</p><p>Step 1: Find the current</p><p></p><p>Rearrange</p><p>E−0.6E = 0.2Er</p><p>0.4E = 0.2Er</p><p>Divide both sides by&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.2E:</span></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41313",
+   "question": "<p>What particle is X in the reaction above?</p>",
+   "option": {
+    "a": "<p>&nbsp;Alpha</p>",
+    "b": "<p>&nbsp;Beta</p>",
+    "c": "<p>&nbsp;Neurons</p>",
+    "d": "<p>&nbsp;Gamma</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A neutron:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Has mass number 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Has atomic number 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Causes the mass number of a nucleus to decrease by 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Does not change the atomic number</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": "images/jambpro_physics_3fd50184f7c5e707.png",
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41314",
+   "question": "<p>Pure silicon can be converted to a p-type by adding a controlled amount of</p>",
+   "option": {
+    "a": "<p>Trivalent atoms</p>",
+    "b": "<p>Tetravalent atoms</p>",
+    "c": "<p>Pentavalent atoms</p>",
+    "d": "<p>Hexavalent atoms</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To convert pure silicon into a p-type semiconductor, we use acceptor impurities.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Silicon is naturally tetravalent (4 valence electrons).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">To make it p-type, we add atoms with 3 valence electrons.</span></p><p>Trivalent atoms (like boron or aluminium) have 3 valence electrons.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When added to silicon, one bond is incomplete.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This creates a “hole” (positive charge carrier).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Conduction then mainly occurs due to holes.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41315",
+   "question": "<p>The energy associated with the photon of a radio transmission at 3 x 10<sup>5</sup> Hz is</p><p>[h = 6.63 x 10<sup>-34</sup>Js]</p>",
+   "option": {
+    "a": "<p>2.00 x 10<sup>-28</sup>J</p>",
+    "b": "<p>1.30 x 10<sup>-28</sup>J</p>",
+    "c": "<p>2.00 x 10<sup>-29</sup>J</p>",
+    "d": "<p>1.30 x 10<sup>-29</sup>J</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Energy of a photon:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = hf</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">h = 6.63 × 10⁻³⁴ Js</span></p><p>f = 3 × 10⁵ Hz</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = 6.63 × 10⁻³⁴ × 3 × 10⁵</span></p><p>= 19.89 × 10⁻²⁹</p><p>= 1.989 × 10⁻²⁸ J</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">≈ 2.00 × 10⁻²⁸ J</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41316",
+   "question": "<p>The percentage of the original nuclei of the sample of a radioactive substance left after 5 half - lives is</p>",
+   "option": {
+    "a": "<p>8%</p>",
+    "b": "<p>5%</p>",
+    "c": "<p>3%</p>",
+    "d": "<p>1%</p>"
+   },
+   "answer": "c",
+   "solution": "<p>After each half-life, half of the substance remains.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Remaining fraction after n half-lives:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Remaining fraction = (1/2)ⁿ</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For 5 half-lives:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Remaining fraction = (1/2)⁵</span></p><p>= 1/32</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Percentage remaining:</span></p><p>= (1/32) × 100</p><p>= 3.125%</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">≈ 3%</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41317",
+   "question": "<p>From the generating station to each substation power is transmitted at a very high voltage so as to reduce</p>",
+   "option": {
+    "a": "<p>Hysteresis loss</p>",
+    "b": "<p>Eddy current loss</p>",
+    "c": "<p>Magnetic flux leakage</p>",
+    "d": "<p>Heating in the coils</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When power is transmitted at very high voltage, the main goal is to reduce power loss in the transmission lines.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The power loss in a conductor is given by</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P =&nbsp;</span>I<sup>2</sup>R</p><p>By increasing the voltage, the current&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐼</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;decreases for the same power.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Lower current means less heating in the wires, because heating loss depends on&nbsp;I</span><sup style=\"letter-spacing: 0.0312rem;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41318",
+   "question": "<p>The particle that is responsible for the nuclear fission in a nuclear reactor is</p>",
+   "option": {
+    "a": "<p>Neutron</p>",
+    "b": "<p>Proton</p>",
+    "c": "<p>Electron</p>",
+    "d": "<p>Photon</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The particle that initiates nuclear fission in a nuclear reactor is the neutron</p><p>In fission, a heavy nucleus (like uranium-235) splits into smaller nuclei when it absorbs a neutron.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This splitting releases energy and more neutrons, which can continue the chain reaction.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41320",
+   "question": "<p>The carbon-granules microphone works on the principle of change in</p>",
+   "option": {
+    "a": "<p>Inductance</p>",
+    "b": "<p>Resistance</p>",
+    "c": "<p>Capacitance</p>",
+    "d": "<p>Voltage</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A carbon-granules microphone works on the principle that sound waves change the resistance of carbon granules.</p><p>The microphone has carbon granules between two metal plates.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When sound waves hit the diaphragm, it compresses and decompresses the granules.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This changes their resistance, which in turn modulates the current through the microphone, producing an electrical signal corresponding to the sound.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41321",
+   "question": "<p>At what frequency would a capacitor of 2.5μF used in the radio circuit have a reactance of 250Ω</p>",
+   "option": {
+    "a": "<p>&nbsp;π / 800<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Hz</span></p>",
+    "b": "<p>800 / π<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Hz</span></p>",
+    "c": "<p>200π Hz</p>",
+    "d": "<p>2000π Hz</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Capacitive reactance:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Xc = 1 / 2πfC</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Xc = 250 Ω</span></p><p>C = 2.5 μF</p><p>= 2.5 × 10⁻⁶ F</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">250 = 1 / (2πf × 2.5 × 10⁻⁶)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2πf × 2.5 × 10⁻⁶ = 1 / 250</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2πf = 1 / (250 × 2.5 × 10⁻⁶)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2πf = 1600</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f = 1600 / 2π</span></p><p>≈ 254.6 Hz</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">≈ 200π Hz</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41322",
+   "question": "<p>A current of 0.5 A flowing 3h Deposits 2g of metal during electrolysis. T</p><p>he quantity of the same metal that would be deposited by the currents of 1.5A flowing in 1h is</p>",
+   "option": {
+    "a": "<p>2g</p>",
+    "b": "<p>6g</p>",
+    "c": "<p>10g</p>",
+    "d": "<p>18g</p>"
+   },
+   "answer": "a",
+   "solution": "<p>We can solve this using Faraday’s laws of electrolysis, which say:</p><p>Mass deposited ∝ I ⋅ t</p><p>Where</p><p>𝐼<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= current (A)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑡</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= time (s or h, as long as consistent)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Find proportionality constant</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p>I<span style=\"font-size: 10.5px;\"><sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=0.5A</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">t<sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=3h</span></p><p>m<sub>1</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=2g</span></p><p>The new current and time:</p><p>I<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=1.5A</span></p><p>t<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=1h</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 2: Substitute values</p><p><br></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41323",
+   "question": "<p>Which of the following statements is true of the properties of a moving coil galvanometer?</p>",
+   "option": {
+    "a": "<p>The coil has a small area</p>",
+    "b": "<p>There are strong hair springs to gives a large control panel</p>",
+    "c": "<p>There is a strong permanent magnet to give high magnetic flux</p>",
+    "d": "<p>&nbsp;It has a small number of turns of coil</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A moving coil galvanometer is a device used to detect small currents. Its key properties include:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A light coil to reduce inertia.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Many turns of fine wire to increase sensitivity.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A strong, uniform magnetic field from a permanent magnet.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A soft suspension (usually thin hair springs) to provide restoring torque without adding much stiffness.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41324",
+   "question": "<p>A bead travelling on a straight line wire is brought to rest at 0.2 by friction. If the mass of the bead is 0.01kg and the coefficient of friction between the bead and the wire is 0.1, determine the work done by the friction</p><p>[g = 10ms<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p>2 x 10<sup>-4</sup></p>",
+    "b": "<p>2 x 10<sup>-3</sup></p>",
+    "c": "<p>2 x 10<sup>-1</sup></p>",
+    "d": "<p>2 x 10<sup>2</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p>Mass of bead:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m=0.01kg</span></p><p>Coefficient of friction:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">μ=0.1</span></p><p>Distance travelled:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">s=0.2m</span></p><p>Gravitational acceleration:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">g=10m/s²</span></p><p>We are asked for work done by friction, which is</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W=F</span><span style=\"font-size: 10.5px;\"><sub>friction</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​⋅s</span></p><p>Step 1: Find frictional force</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Frictional force on the bead along a horizontal wire is:</span></p><p>F<span style=\"font-size: 10.5px;\">friction</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​=μ⋅m⋅g</span></p><p>F<span style=\"font-size: 10.5px;\">friction</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​=0.1⋅0.01⋅10</span></p><p>Step 2: Work done by friction</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = F⋅s = 0.01 ⋅ 0.2</span></p><p>0.01⋅0.2 = 0.002J</p><p>Step 3: Express in standard form</p><p>0.002=2×10<sup>-3</sup>J</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41325",
+   "question": "<p>If the total force acting on a particle is zero, the linear moment</p>",
+   "option": {
+    "a": "<p>&nbsp;Increase</p>",
+    "b": "<p>Decrease</p>",
+    "c": "<p>Be Constant</p>",
+    "d": "<p>Increase then decrease</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Force = rate of change of momentum. If the total force is zero, momentum does not change, so linear momentum stays constant (conservation of linear momentum).</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41326",
+   "question": "<p>The colours seen on soap bubbles are due to</p>",
+   "option": {
+    "a": "<p>&nbsp;Diffraction</p>",
+    "b": "<p>&nbsp;Refraction</p>",
+    "c": "<p>Dispersion</p>",
+    "d": "<p>Interference</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The beautiful colors on soap bubbles come from the interaction of light waves reflecting from the front and back surfaces of the thin soap film. </p><p>This causes certain wavelengths to reinforce or cancel each other, producing the rainbow-like patterns.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This phenomenon is called thin film interference.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

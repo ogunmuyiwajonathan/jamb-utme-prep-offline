@@ -1,0 +1,776 @@
+{
+ "subject": "chemistry",
+ "year": 2010,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 48,
+ "data": [
+  {
+   "id": "jambpro_chemistry_27996",
+   "question": "<p>Which of the following is an example of a mixture</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Common salt</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Blood</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Sand</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Washing soda</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A mixture contains two or more substances physically combined but not chemically bonded.</p><p>Blood consists of plasma, red blood cells, white blood cells, and platelets, making it a mixture.</p><p>Common salt (A) and washing soda (D) are pure compounds with fixed chemical compositions.</p><p>Sand (C) could also be a mixture, but blood is a more typical example as it is heterogeneous at the microscopic level.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27997",
+   "question": "<p>Calculate the percentage by mass of nitrogen in calcium trioxonitrate (V)</p><p>[Ca = 40, N = 14, O = 16]</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">8.5%</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">13.1%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">17.1%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">27.6%</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Ca(NO<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span></p><p>Molar mass:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ca = 40,</span></p><p>N = 14 × 2 = 28,</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O = 16 × 6 = 96,</span></p><p>Total molar mass =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">40 + 28 + 96 = 164g/mol.</span></p><p></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27998",
+   "question": "<p>The droplets of water observed around a bottle of milk taken out of the refrigerator is due to the fact that the?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">water vapour in the air around the bottle gains some energy from the bottle</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">temperature of the milk drops as it loses heat into the surroundings</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">saturated vapour pressure of the milk is equal to the atmospheric pressure</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">water vapour in the air around the bottle loses some of its energy to the bottle</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The bottle is cold due to refrigeration.</p><p>When warm air comes into contact with the cold bottle, the water vapour in the air loses energy and condenses into liquid droplets.</p><p>This process is condensation, where gas turns into liquid when cooled.</p><p>Options A and B describe unrelated energy changes, and C refers to the equilibrium condition, not relevant here.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27999",
+   "question": "<p>The volume of a given gas is V cm<sup>3</sup> P mm Hg. </p><p>What is the new volume of the gas if the pressure is reduced to half at constant temperature?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">4 V cm<sup>3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2 V cm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">V/2 cm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">V cm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Boyle's Law: At constant temperature, pressure and volume of a gas are inversely proportional:</p><p><span class=\"base\"><span class=\"mord\"><span class=\"mord mathnormal\">P</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">1</span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mord\"><span class=\"mord mathnormal\">V</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">1&nbsp;</span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">P</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mord\"><span class=\"mord mathnormal\">V</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span></span></p><p>Given&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>1</sup>/</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, the new volume:</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28000",
+   "question": "<p>Moving from left to right across a period, the general rise in the first ionization energy can be attributed to the?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">decrease in nuclear charge</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">increase in nuclear charge</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">decrease in screening effect</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">increase in screening effect</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>First ionization energy is the energy required to remove the outermost electron from an atom.</p><p>Across a period, the number of protons in the nucleus increases, resulting in a higher nuclear charge.</p><p>The increased nuclear charge attracts the electrons more strongly, making it harder to remove an electron.</p><p>Although shielding remains relatively constant across a period, the stronger nuclear pull outweighs this effect.</p><p>As a result, ionization energy generally increases across a period.</p><p>This trend continues until the noble gases, which have the highest ionization energies in each period due to their stable configurations.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28001",
+   "question": "<p>How many unpaired electron(s) are there in the nitrogen sub-levels?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">3</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2</span></p>",
+    "c": "<p>1</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">none</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Nitrogen has an atomic number of 7, which means its electron configuration is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1s</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2s</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2p</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p>The&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2p sublevel has three electrons.</span></p><p>Each&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">p-orbital can hold a maximum of two electrons, but according to Hund's rule, electrons occupy separate orbitals before pairing.</span></p><p>This means the three&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">p-orbitals each have one unpaired electron.</span></p><p>Therefore, nitrogen has three unpaired electrons in its&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2p sub-level.</span></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28002",
+   "question": "<p>The stability of the noble gases is due to the fact that they?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">have no electron in their outermost shells</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">have duplet or octet electron configurations</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">belong to group zero of the periodic table</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">are volatile in nature</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Noble gases are stable because they have a full outermost electron shell, achieving the duplet rule (for helium) or octet rule (for other noble gases like neon and argon).</p><p>A full outer shell means they have no tendency to gain, lose, or share electrons, making them chemically inert.</p><p>Option A is incorrect because they do have electrons in their outermost shells.</p><p>Option C is true (they belong to group zero), but it does not explain their stability.</p><p>Option D is irrelevant because volatility does not determine stability.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28003",
+   "question": "<p>The maximum number of electrons in the L shell of an atom is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">8</span></p>",
+    "c": "<p>18</p>",
+    "d": "<p>32</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The L shell is the second energy level of an atom (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n = 2).</span></p><p>The maximum number of electrons in a shell is determined by the formula&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2n</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p>For the L shell,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n = 2, so the maximum number of electrons is&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2(2)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 8.</span></p><p>This is consistent with the electron configuration of elements like oxygen and neon</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28004",
+   "question": "<p>Elements in the same period in the periodic table have the same?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">number of shells</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">atomic number</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">chemical properties</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">physical properties</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A period in the periodic table represents elements with the same principal quantum number (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑛</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">), corresponding to the number of electron shells.</span></p><p>For example, elements in Period 2 (like lithium, beryllium, and oxygen) all have two electron shells.</p><p>Option B is incorrect because the atomic number increases across a period.</p><p>Options C and D are incorrect because chemical and physical properties vary across a period.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28005",
+   "question": "<p>12D + 13T → 24He + 01n + energy</p><p>The reaction above illustrates?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">alpha decay</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">artificial transmutation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">nuclear fussion</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">nuclear fission</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Nuclear fusion occurs when two light nuclei (like deuterium&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">D and tritium&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T) combine to form a heavier nucleus (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>4</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">He) and release energy.</span></p><p>The given equation shows deuterium and tritium combining to form helium and a neutron (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>0</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n).</span></p><p>This process powers stars and releases significant energy because of the mass-to-energy conversion (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = mc</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">).</span></p><p>Option A (alpha decay) is incorrect because alpha decay involves the emission of an alpha particle (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>4</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;He) from a heavier nucleus.</span></p><p>Option B (artificial transmutation) refers to a nucleus being altered by particle bombardment, which is not happening here.</p><p>Option D (nuclear fission) is incorrect because fission involves splitting a heavy nucleus into lighter nuclei.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28006",
+   "question": "<p>A noble gas with a high power of fog penetration used in aerodrome beacons is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">krypton</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">argon</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">helium</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">neon</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Neon is a noble gas commonly used in lighted signs and beacons due to its high visibility and ability to penetrate fog effectively.</p><p>It emits bright light when an electric current passes through it, making it ideal for aerodrome beacons where visibility in adverse weather is crucial.</p><p>Argon and krypton are used in different lighting applications but are less effective in penetrating fog.</p><p>Helium, while also a noble gas, is mainly used for its low density in balloons and as a coolant in superconductors.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28007",
+   "question": "<p>Permanent hardness of water can be removed by?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">filtration</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">adding slaked lime</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">adding caustic soda</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">boiling</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Permanent hardness is caused by the presence of dissolved calcium and magnesium salts, such as sulfates and chlorides.</p><p>Adding caustic soda (sodium hydroxide) precipitates these ions, forming insoluble hydroxides that can be removed.</p><p>Filtration and boiling are ineffective for permanent hardness as the ions remain in solution.</p><p>Adding slaked lime is used for temporary hardness, which involves bicarbonates.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28008",
+   "question": "<p>Substance employed as drying agents are usually?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">amphoteric</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">hygroscopic</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">efflorescent</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">acidic</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Hygroscopic substances can absorb moisture from their surroundings, making them effective drying agents.</p><p>Examples include calcium chloride and silica gel, which are widely used in laboratory and industrial settings.</p><p>Amphoteric substances exhibit both acidic and basic properties but are unrelated to drying.</p><p>Efflorescent substances lose water to the atmosphere, opposite of hygroscopic properties.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28009",
+   "question": "<p>Calculate the solubility in mol dm-3 of 40g of CuSO4 dissolved in 100g of water at 120°C?</p><p>[Cu = 64, S = 32, O = 16]</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">4.00</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2.50</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.40</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.25</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Molar mass of CuSO4 = 64 + 32 + 64 = 160, so 40 g = 0.25 mol in 100 g of water. Per 1000 g (about 1 dm3) of water that is 0.25 x 10 = 2.5 mol dm-3.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28010",
+   "question": "<p>Coffee stains can best be removed by?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Kerosine</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">turpentine</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">a solution of borax in water</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">ammonia solution</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Borax (sodium borate) is an alkaline compound that effectively removes acidic stains like coffee by neutralizing them.</p><p>When dissolved in water, borax creates a mildly alkaline solution that breaks down the tannins in coffee stains.</p><p>Kerosine and turpentine are solvents used for grease or paint but are ineffective for coffee.</p><p>Ammonia solution is also alkaline, but borax is specifically suited for organic stains due to its additional cleaning properties.</p><p>Borax is also safer and more commonly available as a household cleaner compared to ammonia.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28011",
+   "question": "<p>Carbon (II) oxide is considered dangerous if inhaled mainly because it?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">can cause injury to the nervous system</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">competes with oxygen in the blood</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">competes with carbon (IV) oxide in the blood</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">can cause lung cancer</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Carbon (II) oxide (CO), also known as carbon monoxide, is dangerous when inhaled because it binds strongly to hemoglobin in the blood, forming carboxyhemoglobin. </p><p>This binding is much stronger than that of oxygen, preventing oxygen from effectively binding to hemoglobin. </p><p>As a result, tissues and organs are deprived of oxygen, leading to hypoxia, which can cause severe damage or death.</p><p> Unlike carbon dioxide, which is a natural by-product of respiration, carbon monoxide disrupts oxygen delivery and utilization in the body. </p><p>This explains why CO poisoning is a medical emergency requiring immediate intervention.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28012",
+   "question": "<p>The acid that is used to remove rust is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">boric</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">hydrochloric</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">trioxonitrate (V)</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">tetraoxosulphate (VI)</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Hydrochloric acid (HCl) is commonly used to remove rust from metal surfaces.</p><p> Rust, which is primarily iron (III) oxide (Fe₂O₃), reacts with hydrochloric acid to form soluble iron (III) chloride (FeCl₃) and water. </p><p>The reaction effectively removes rust by dissolving it into a liquid form that can be easily wiped away. </p><p>Other acids, such as boric or tetraoxosulphate (VI) acids, are not typically used for rust removal due to their weaker reactivity or specific industrial uses. </p><p>Hydrochloric acid's strong acidity and ability to dissolve oxides make it the best option for this purpose.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28013",
+   "question": "<p>Calculate the volume of 0.5 mol dm<sup>-3</sup> H<sub>2</sub>So<sub>4</sub> that is neutralized by 25 cm<sup>3</sup> of 0.1 mol dm<sup>-3</sup> NaOH?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">5.0 cm<sup>3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2.5 cm<sup>3</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.4 cm<sup>3</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.1 cm<sup>3</sup></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28014",
+   "question": "<p>The colour of methyl orange in alkaline medium is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">yellow</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">pink</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">orange</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">red</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Methyl orange is a pH indicator that changes color depending on the acidity or alkalinity of the solution. </p><p>In acidic medium, it appears red, while in alkaline medium, it turns yellow. </p><p>This occurs due to the changes in the structure of the indicator molecule in response to pH.</p><p> In neutral solutions, methyl orange exhibits an orange color, a transition between its acidic and alkaline forms.</p><p> Its clear and distinct color changes make it suitable for titrations, particularly in identifying strong acid-weak base reactions. </p><p>Therefore, in an alkaline solution, the color observed is yellow.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28015",
+   "question": "<p>Which of the following salts is slightly soluble in water?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">AgCl</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">CaSO<sub>4</sub></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Na<sub>2</sub>CO<sub>3</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">PbCl<sub>2</sub></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Calcium sulfate (CaSO<sub>4</sub>) is slightly soluble in water. </p><p>While most salts of alkali and alkaline earth metals are highly soluble, CaSO<span style=\"font-size: 10.5px;\">4</span>&nbsp;exhibits limited solubility due to its lattice energy and the hydration energy of calcium and sulfate ions. </p><p>This solubility is sufficient for the salt to dissolve to some extent, making it slightly soluble compared to salts like Na<sub>2</sub>CO<sub>3</sub>, which are fully soluble, or AgCl and PbCl<sub>2</sub>, which are mostly insoluble. </p><p>The slight solubility of CaSO<sub>4</sub> allows it to form saturated solutions, commonly observed in gypsum and plaster of Paris. </p><p>This characteristic is exploited in industries and natural processes.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28016",
+   "question": "<p>6AgNO<sub>4(aq)&nbsp;</sub>+ PH<sub>3(g)&nbsp;</sub>+ 3H<sub>2</sub>O<sub>(l)</sub></p><p>&nbsp;→ 6Ag<sub>(s) </sub>+ H<sub>3</sub>PO<sub>3(g)&nbsp;</sub>+ 6HNO<sub>3(aq)</sub></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the above reaction, the reducing agent is?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">HNO<sub>3(aq)</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">H<sub>2</sub>O<sub>(l)</sub></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">PH<sub>3(g)</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">AgNO<sub>3(aq)</sub></span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A reducing agent donates electrons in a chemical reaction, leading to its own oxidation.</p><p>In this reaction, PH₃ (phosphine) is oxidized to H₃PO₃, meaning it loses electrons.</p><p>Silver ions (Ag⁺) in AgNO₃ are reduced to silver metal (Ag), gaining electrons.</p><p>Water (H₂O) and HNO₃ act as spectator species and do not participate in redox changes.</p><p>Therefore, PH₃ acts as the reducing agent since it donates electrons during the reaction.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28017",
+   "question": "<p>The IUPAC nomenclature of the compound LiAlH<sub>4</sub> is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">lithiumtetrahydridoaluminate (III)</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">aluminium tetrahydrido lithium</span></p>",
+    "c": "<p>tetrahydrido lithium aluminate (III)</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">lithium aluminium hydride</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>LiAlH<sub>4 </sub>is commonly known as lithium aluminium hydride.</p><p>It consists of lithium (Li), aluminium (Al), and hydrogen (H), with the hydride ions acting as ligands to aluminium.</p><p>The term \"tetrahydridoaluminate (III)\" does not apply here because it is not a coordination complex.</p><p>Lithium aluminium hydride is a well-known reducing agent in organic chemistry.</p><p>Hence, \"lithium aluminium hydride\" accurately represents its structure and chemical composition.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28018",
+   "question": "<p>Iron can be protected from corrosion by coating the surface with?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">gold</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">silver</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">copper</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">zinc</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Zinc protects iron by sacrificial protection, a process where zinc corrodes preferentially, saving the iron.</p><p>This occurs because zinc is more reactive than iron, making it a better reducing agent.</p><p>This method is called galvanization and is widely used for iron and steel surfaces.</p><p>Coating with gold, silver, or copper does not provide sacrificial protection as they are less reactive than iron.</p><p>Zinc forms a protective oxide layer, further preventing corrosion.</p><p>Thus, zinc is the most effective choice for protecting iron from corrosion.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28020",
+   "question": "<p>In which of the following is the entropy change positive?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Thermal dissociation of ammonium chloride</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Reaction between an acid and a base</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Addition of concentrated acid to water</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Dissolution of sodium metal in water</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Entropy measures the disorder or randomness of a system.</p><p>In the thermal dissociation of ammonium chloride (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cl → NH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ HCl), a solid dissociates into gases, greatly increasing randomness.</span></p><p>In a reaction between an acid and a base, water is formed, which decreases entropy due to increased order.</p><p>Adding concentrated acid to water also decreases entropy because of the exothermic nature and structured hydration shells around ions.</p><p>Dissolution of sodium metal in water leads to the formation of an organized solution, which may not significantly increase entropy.</p><p>Only the dissociation of ammonium chloride clearly results in a positive entropy change due to the production of gaseous products.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28021",
+   "question": "<p>If a reaction is exothermic and there is a great disorder, it means that?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">the reaction is static</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">the reaction is in a state of equilibrium</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">there will be a large increase in free energy</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">there will be a large decrease in free energy</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Gibbs free energy change (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔG) is given by&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔG = ΔH − TΔS, where:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔH: Enthalpy change (negative for exothermic reactions),</span></p><p>TΔS: Temperature times entropy change (positive for increased disorder).</p><p>For an exothermic reaction (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔH&lt;0) with great disorder (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔS&gt;0),&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">TΔS will further decrease&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔG.</span></p><p>This results in a large negative&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔG, signifying a spontaneous reaction with a large decrease in free energy.</span></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28022",
+   "question": "<p>In the preparation of oxygen by heating KClO<sub>3</sub> in the presence of MnO<sub>2</sub>, only moderate heat is needed because the catalyst acts by?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">lowering the pressure of the reaction</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">increasing the surface area of the reactant</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">increase the rate of the reaction</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">lowering the energy barrier of the reaction</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A catalyst works by lowering the activation energy of a reaction, making it easier for reactants to convert into products.</p><p>MnO<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>&nbsp;</sub>serves as a catalyst here, reducing the energy required to decompose&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">KClO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, thus allowing the reaction to occur at moderate temperatures.</span></p><p>The catalyst does not affect the reactants' surface area or the reaction pressure directly.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28023",
+   "question": "<p>2H<sub>2(g)</sub> + O<sub>2(g)</sub> ⇌ 2H<sub>2</sub>O<sub>(g)</sub> ΔH = -ve</p><p>what happens to the equilibrium constant of the reaction above if the temperature is increased?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">it is unaffected</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">it becomes zero</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">it decrease</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">it increase</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>For an exothermic reaction (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔH &lt; 0), increasing the temperature shifts the equilibrium position towards the reactants (Le Chatelier's Principle).</span></p><p>As temperature increases, the equilibrium constant (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">K) decreases for exothermic reactions because the forward reaction is less favored.</span></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28024",
+   "question": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">To a solution of an unknown compound, a little dilute tetraoxosulphate (VI) acid was added with some freshly prepared iron (II) tetraoxosulphate (VI) solution.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The brown ring observed after the addition of a stream of concentrated tetraoxosulphate (VI) acid confirmed the presence of?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">CO<sub>3</sub><sup>2−</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Cl-</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">SO<sub>3</sub><sup>2−</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">NO<sub>3</sub><sup>2−</sup></span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The brown ring test is a confirmatory test for nitrates (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">).</span></p><p>When a nitrate solution is treated with dilute&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;and freshly prepared&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">FeSO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>,</sub> a brown ring forms at the interface upon adding concentrated&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p>This reaction indicates the presence of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; ions. Other anions like&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cl</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, or&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−</span></sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; do not produce this characteristic test result.</span></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28025",
+   "question": "<p>The graph above demonstrate the effect of?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">surface area on the rate of reaction</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">catalyst on the rate of reaction</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">pressure on the rate reaction</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">concentration on the rate of reaction</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The graph illustrates how the reaction progresses with powdered marble and marble chips.</p><p>The powdered marble, having a larger surface area, reacts faster, reaching the endpoint earlier (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">t</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) compared to marble chips (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">t</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">), which have a smaller surface area.</span></p><p>This demonstrates that an increase in surface area accelerates the rate of reaction by providing more area for reactant particles to collide and react.</p><p>The graph does not involve catalysts, pressure, or concentration, making surface area the primary factor shown.</p>",
+   "image": "images/jambpro_chemistry_1bb7b85e54e8d72b.png",
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28026",
+   "question": "<p>Which of the following is used in rocket fuels?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">HNO<sub>3</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">CH<sub>3</sub>COOH</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">H<sub>2</sub>SO<sub>4</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">HCl</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>HNO₃ is commonly used as an oxidizer in rocket fuels because of its strong oxidizing properties.</p><p>Oxidizers provide the necessary oxygen for the fuel to burn, especially in the oxygen-deprived environment of space.</p><p>Hypergolic fuels, which ignite spontaneously upon contact, often use HNO₃ in combination with hydrazine derivatives.</p><p>CH₃COOH, H₂SO₄, and HCl are not typically used in rocket fuels as they lack the required properties for combustion or oxidizing capacity in this context.</p><p>H₂SO₄ is more commonly used in batteries, while HCl and CH₃COOH have applications in industrial and chemical processes but not in rocketry.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28027",
+   "question": "<p>A constituent common to bronze and solder is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">lead</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">silver</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">copper</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">tin</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Tin is a key component in both bronze and solder, giving them their desired properties.</p><p>Bronze is an alloy of copper and tin, which makes it resistant to corrosion and stronger than pure copper.</p><p>Solder typically contains tin and lead, where tin ensures strong adhesion and low melting points for joining metals.</p><p>Copper is also present in bronze but is not common in solder, while lead and silver are not components of bronze.</p><p>Tin's versatility and ability to form alloys make it essential in both applications.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28028",
+   "question": "<p>When iron is exposed to moist air, it gradually rusts. </p><p>This is due to the formation of?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">hydrate iron (III) oxide</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">anhydrous iron (III) oxide</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">anhydrous iron (II) oxide</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">hydrate iron (II) oxide</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Rusting of iron occurs when iron reacts with oxygen and moisture, leading to the formation of hydrated iron (III) oxide (Fe₂O₃·xH₂O).</p><p>This compound gives rust its characteristic reddish-brown appearance.</p><p>The process involves oxidation of iron (Fe) to iron (III) ions (Fe³⁺) and a reaction with water.</p><p>Anhydrous iron oxides, either Fe₂O₃ or FeO, do not form in moist conditions.</p><p>Hydrated iron (II) oxide (FeO·xH₂O) is not stable under atmospheric conditions and is not responsible for rust.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28029",
+   "question": "<p>A compound gives an orange-red color to non-luminous flame. </p><p>This compound is likely to contain?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Na+</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ca<sup>2+</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Fe<sup>3+</sup></span></p>",
+    "d": "<p>Fe<sup>2+</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Calcium compounds give an orange-red color to flames due to the excitation of calcium ions under heat.</p><p>Sodium ions (Na⁺) produce a yellow flame, distinct from calcium.</p><p>Iron ions (Fe³⁺ and Fe²⁺) typically do not give a flame color that matches the description.</p><p>Flame tests are used to identify metal ions based on their characteristic colors, and calcium's orange-red flame is a key diagnostic feature.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28030",
+   "question": "<p>Stainless steel is used for making?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">magnets</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">tools</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">coins and medals</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">moving parts of clocks</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Stainless steel is a durable and corrosion-resistant alloy, making it ideal for tools that require strength and longevity.</p><p>It contains iron, chromium, and often nickel, with chromium forming a passive layer of oxide that prevents rust.</p><p>While stainless steel is also used in coins and medals, the focus is primarily on tools due to its strength and resistance to wear.</p><p>Magnets are usually made from specialized magnetic alloys, not stainless steel.</p><p>Stainless steel's applications extend to various industries, but tools benefit significantly from its mechanical properties and resistance to environmental degradation.</p><p>For moving parts of clocks, stainless steel is rarely used as lightweight materials are preferred.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28031",
+   "question": "<p>The residual solids from the fractional distillation of petroleum are used as?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;coatings of pipes</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">raw materials for the cracking process</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">fuel for the driving tractors</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">fuel for jet engines</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The residual solids from the fractional distillation of petroleum, such as bitumen and asphalt, are heavy, viscous materials.</p><p>These substances are commonly used as coatings for pipes to prevent corrosion and to provide water-resistant properties.</p><p>Bitumen is widely used in road construction and in protective coatings due to its high durability and adhesive properties.</p><p>Residual solids are not suitable for use as raw materials for cracking because cracking typically involves lighter fractions of petroleum, like naphtha or gas oil.</p><p>They are also not used as fuels for tractors or jet engines because these require lighter, more refined fuel types like diesel or kerosene.</p><p>The heavy nature of the residual solids makes them ideal for industrial applications like coating and waterproofing.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28032",
+   "question": "<p>Which of the following is used as fuel in miners' lamp?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Ethanal</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ethyne</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Ethene</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Ethane</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Ethyne, also known as acetylene, is commonly used as a fuel in miners' lamps because it produces a bright and steady flame when burned.</p><p>Miners' lamps were designed to provide light in underground mines, where a reliable and portable fuel source was essential.</p><p>The combustion of ethyne generates sufficient heat and light, making it suitable for this purpose.</p><p>Ethanal (acetaldehyde), ethene, and ethane are not used in miners' lamps because they are either less stable, less efficient for combustion, or do not produce the desired light intensity.</p><p>Ethyne is particularly useful because it ignites easily and burns cleanly in a controlled environment.</p><p>Its availability and effectiveness in producing light contributed to its historical use in this application.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28033",
+   "question": "<p>Benzene reacts with hydrogen in the presence of nickel catalyst at 180ºC to give?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">xylene</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">toluene</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">cyclopentane</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">cyclohexane</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Benzene reacts with hydrogen in the presence of a nickel catalyst under high temperature (180°C) and pressure in a process called hydrogenation.</p><p>During this reaction, the benzene ring (C₆H₆) is fully saturated, and all the double bonds in the aromatic ring are converted to single bonds, resulting in cyclohexane (C₆H₁₂).</p><p></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28035",
+   "question": "<p>Which of the following organic compounds is very soluble in water?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">CH<sub>3</sub>COOH</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>2</sub>H<sub>2</sub></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>2</sub>H<sub>4</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub></span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Water solubility is determined by the ability to form hydrogen bonds with water molecules.</p><p>CH<sub>3</sub>COOH (acetic acid) has a polar carboxyl group (-COOH) that interacts strongly with water.</p><p>Nonpolar hydrocarbons like C<sub>2</sub>H<sub>2</sub> and C<sub>2</sub>H<sub>4</sub>are hydrophobic and do not dissolve well in water.</p><p>CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> (ethyl acetate) is only slightly polar, making it less soluble than CH<sub>3</sub>COOH.</p><p>Acetic acid is completely miscible with water due to hydrogen bonding, making it the best choice.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28036",
+   "question": "<p>Which of the following is used to hasten the ripening of fruit?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Ethene</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ethanol</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Ethyne</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Ethane</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Ethene (C<sub>2</sub>H<sub>4</sub>) is a plant hormone and plays a significant role in the ripening of fruits.</p><p>It acts as a signaling molecule that triggers the enzymatic breakdown of cell walls, conversion of starches to sugars, and other ripening processes.</p><p>Ethanol (C<sub>2</sub>H<sub>5</sub>OH) is not used for ripening but can act as a solvent or disinfectant.</p><p>Ethyne (C<sub>2</sub>H<sub>2</sub>) and ethane (C<sub>2</sub>H<sub>6</sub>) are hydrocarbons with no role in fruit ripening.</p><p>Farmers and fruit distributors sometimes use ethene gas to uniformly ripen fruits like bananas and tomatoes.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28037",
+   "question": "<p>The final products of the reaction between methane and chlorine in the presence of ultraviolet light are hydrogen chloride and?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">tricloromethane</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">dichloromethane</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">tetrachloromethane</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">chloromethane</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Methane reacts with chlorine in a substitution reaction under ultraviolet light.</p><p>This reaction produces intermediate products like chloromethane, dichloromethane, and trichloromethane before forming tetrachloromethane (CCl<sub>4</sub>) as the final product.</p><p>The reaction stops when all hydrogen atoms in methane are replaced by chlorine atoms.</p><p>The reaction proceeds as:</p><p>CH<sub>4</sub> → CH<sub>3</sub>Cl → CH<sub>2</sub>Cl<sub>2</sub> → CHCl<sub>3</sub> → CCl<sub>4</sub>.</p><p>Hydrogen chloride (HCl) is also formed as a byproduct during each step.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28038",
+   "question": "<p>The correct order of increasing boiling points of the following compounds C<sub>3</sub>H<sub>7</sub>OH, C<sub>7</sub>H<sub>16</sub> and C<sub>4</sub>H<sub>10</sub> is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">C<sub>3</sub>H<sub>7</sub>OH → C<sub>4</sub>H<sub>10</sub> → C<sub>7</sub>H<sub>10</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>4</sub>H<sub>10</sub> → C<sub>7</sub>H<sub>16</sub> → C<sub>3</sub>H<sub>7</sub>OH</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>7</sub>H<sub>16</sub> → C<sub>3</sub>H<sub>7</sub>OH → C<sub>4</sub>H<sub>10</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>4</sub>H<sub>10</sub> → C<sub>3</sub>H<sub>7</sub>OH → C<sub>7</sub>H<sub>16</sub></span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Boiling points depend on molecular size, intermolecular forces, and polarity.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">C</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">4</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">H</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">10&nbsp;</sub>(butane) is nonpolar with weak van der Waals forces, giving it the lowest boiling point.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">C</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">3</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">H</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">7</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">OH</span>&nbsp;(propanol) has a hydroxyl (-OH) group capable of hydrogen bonding, leading to a higher boiling point than butane.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">C</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">7</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">H</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">16</sub>&nbsp;(heptane) has a larger molecular size, creating stronger van der Waals forces, and hence has the highest boiling point.</p><p>The order of boiling points is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">C</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">4</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">H</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">10</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;→ C</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">3</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">H</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">7</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">OH → C</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">7</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">H</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">16</sub></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28039",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">One of the major uses of alkane is?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">as domestic and industrial fuel</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">in the hydrogenation of oils</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">in the textile industries</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">in the production of plastics</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Alkanes are saturated hydrocarbons, with methane (CH₄) and propane (C₃H₈) commonly used as fuels.</p><p>They release large amounts of energy during combustion, making them ideal for heating and cooking.</p><p>Hydrogenation of oils (option B) involves alkenes, not alkanes.</p><p>Alkanes have limited applications in textiles (option C) and are not primary materials for plastic production (option D).</p><p>Liquefied petroleum gas (LPG) and natural gas are examples of alkanes used as fuels.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28040",
+   "question": "<p>The haloalkanes used in dry-cleaning industries are?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">trichloromethane and tetrachloromethane</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">chloroethene and dichloroethene</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">trichloroethene and tetrachloroethene</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">chloroethane and dichloroethene</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Trichloroethene (C<sub>2</sub>HCl<sub>3</sub>) and tetrachloroethene (C<sub>2</sub>Cl<sub>4</sub>) are widely used as solvents in the dry-cleaning industry due to their non-flammability and ability to dissolve grease and oils.</p><p>These haloalkanes are effective in removing stains from fabrics without damaging the material.</p><p>Trichloromethane and tetrachloromethane (option A) have different uses, such as in refrigerants or fire extinguishers.</p><p>Chloroethene and dichloroethene (option B) are primarily used in the production of polymers, such as PVC.</p><p>Dry-cleaning solvents need properties like low toxicity and high cleaning efficiency, which trichloroethene and tetrachloroethene provide.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28041",
+   "question": "<p>Two hydrocarbons X and Y were treated with bromine water. </p><p>X decolorised the solution and Y did not not.</p><p> Which class of compound does Y belong?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Benzene</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Alkynes</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Alkenes</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Alkanes</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Bromine water is used to test for unsaturation in hydrocarbons.</p><p>Compounds that decolorize bromine water contain double (alkenes) or triple bonds (alkynes).</p><p>X decolorizes bromine water, so it is likely an alkene or alkyne.</p><p>Y does not react with bromine water, which indicates it is a saturated hydrocarbon (alkane).</p><p>Benzene does not decolorize bromine water under normal conditions unless a catalyst is present, but alkanes are the most likely to be inert.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28042",
+   "question": "<p>The compound that is used as an anesthetic is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">CCl<sub>4</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">CHCl<sub>3</sub></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">CH<sub>2</sub>Cl<sub>2</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">CH<sub>3</sub>Cl</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>CHCl<sub>3</sub> (chloroform) has historically been used as an anesthetic due to its ability to depress the central nervous system.</p><p>It is no longer widely used due to safety concerns but is still associated with anesthesia in historical contexts.</p><p>CCl<sub>4</sub> (tetrachloromethane) is used as a solvent, not an anesthetic.</p><p>CH<sub>2</sub>Cl<sub>2</sub> (dichloromethane) is primarily used as a solvent.</p><p>CH<sub>3</sub>Cl (methyl chloride) is a refrigerant, not an anesthetic.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28043",
+   "question": "<p>In the diagram above, the purpose of the asbestos to?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">absorb impurities</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">catalyze the reaction</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">solidify the gas</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">dry the gas</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The asbestos is platinized, meaning it is coated with platinum.</p><p>Platinum acts as a catalyst to accelerate the reaction between sulfur(IV) oxide (SO<sub>2</sub>) and oxygen to form sulfur(VI) oxide (SO<sub>3</sub>) during the Contact Process.</p><p>This step is crucial for the production of sulfuric acid.</p><p>The asbestos itself provides a support structure for the catalyst.</p><p>It is not used to absorb impurities, dry gases, or solidify the gas in this setup.</p>",
+   "image": "images/jambpro_chemistry_957d7c3537b5b9eb.jpg",
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28044",
+   "question": "<p>In the diagram above, the gas produced is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">NO</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">NO<sub>2</sub></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">N<sub>2</sub>O</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">N<sub>2</sub>O<sub>4</sub></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The reaction involves copper turnings reacting with trioxonitrate(V) acid (HNO<sub>3</sub>), a classic reaction in which nitrogen oxides are released.</p><p>Concentrated HNO₃ produces nitrogen dioxide (NO<sub>2</sub>), a reddish-brown gas.</p><p>The balanced equation for the reaction is:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4Cu + 8HNO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>&nbsp;</sub>→ 4Cu(NO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ 2NO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ 4H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O</span></p><p>NO (nitric oxide) is colorless and formed in reactions with dilute HNO<sub>3</sub>, not concentrated acid.</p><p>N<sub>2</sub>O and N<sub>2</sub>O<sub>4</sub> are not produced under these conditions.</p>",
+   "image": "images/jambpro_chemistry_de40b34d304acc60.jpg",
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48373",
+   "question": "<p>What quantity of aluminum is deposited when a current of 10A is passed through a solution of an aluminum salt for 1930s?</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[Al = 27, F = 96500 C mol<sup>-1</sup>]</span></p>",
+   "option": {
+    "a": "<p>0.2g</p>",
+    "b": "<p>1.8g</p>",
+    "c": "<p>5.4g</p>",
+    "d": "<p>14.2g</p>"
+   },
+   "answer": "b",
+   "solution": "<p>To calculate the mass of aluminum deposited, use Faraday's laws of electrolysis:</p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  }
+ ]
+}

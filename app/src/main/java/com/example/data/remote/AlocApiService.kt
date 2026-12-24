@@ -3,45 +3,23 @@ package com.example.data.remote
 import android.os.Build
 import com.example.data.local.QuestionEntity
 import com.example.data.model.QuestionSource
-import okhttp3.OkHttpClient
-import okhttp3.ResponseBody
-import okhttp3.logging.HttpLoggingInterceptor
 import org.json.JSONArray
 import org.json.JSONObject
-import retrofit2.Response
-import retrofit2.Retrofit
-import retrofit2.http.GET
-import retrofit2.http.Header
-import retrofit2.http.Query
-import kotlinx.coroutines.delay
-import java.io.IOException
 import java.time.LocalDate
 import java.util.Calendar
-import java.util.concurrent.TimeUnit
 
 object AlocSyllabusPolicy {
-    const val DEFAULT_CALLS_PER_SUBJECT = 6
+    /**
+     * Rolling span while the device clock is below [FIXED_MAX_YEAR]. Once the
+     * clock reaches the 2025 ceiling the window pins to 2015..2025 (11 years),
+     * so raising the ceiling to the 2025 UTME keeps the 2015 bundled cells
+     * inside the window instead of purging them.
+     */
     const val WINDOW_YEARS_SPAN = 10
 
     /** JAMB UTME splits: Use of English = 60 items, every other subject = 40. */
     const val FULL_UTME_ENGLISH_COUNT = 60
     const val FULL_UTME_ELECTIVE_COUNT = 40
-
-    /** Pause between API calls so a fast loop does not trip ALOC rate limiting. */
-    const val REQUEST_THROTTLE_MS = 300L
-
-    /** Attempts for a single call on transient network failures. */
-    const val NETWORK_RETRY_ATTEMPTS = 3
-
-    /** How many times we will re-query to top a subject/year up to its quota. */
-    const val MAX_TOP_UP_CALLS = 3
-
-    fun targetCountFor(subjectSlug: String): Int =
-        if (subjectSlug.equals("english", ignoreCase = true)) {
-            FULL_UTME_ENGLISH_COUNT
-        } else {
-            FULL_UTME_ELECTIVE_COUNT
-        }
 
     /**
      * Collapses runs of whitespace so ALOC HTML arrives readable instead of
@@ -50,9 +28,12 @@ object AlocSyllabusPolicy {
     fun normalizeText(raw: String): String =
         raw.replace(Regex("[ \\t\\x0B\\f\\r]+"), " ").trim()
 
-    /** The offline pack is pinned to the ten years JAMB has actually published. */
+    /**
+     * The offline pack is pinned to the years JAMB has published, now
+     * 2015..2025 (2025 UTME included) with legacy biology/English earlier.
+     */
     const val FIXED_MIN_YEAR = 2015
-    const val FIXED_MAX_YEAR = 2024
+    const val FIXED_MAX_YEAR = 2025
     /**
      * The bundled biology pack stops at 2012 because ALOC's current API has no
      * biology rows in the 2015+ window. Bundled biology years are kept as legacy
@@ -69,6 +50,9 @@ object AlocSyllabusPolicy {
      */
     const val BUNDLED_ENGLISH_MIN_YEAR = 2013
 
+    /** Exam year whose genuine novel questions stay outside the retired-novel filter. */
+    const val EXEMPT_ENGLISH_NOVEL_YEAR = 2013
+
     fun currentYear(): Int {
         val deviceYear = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             LocalDate.now().year
@@ -79,16 +63,24 @@ object AlocSyllabusPolicy {
     }
 
     /**
-     * Inclusive lower bound. For the pinned window this is exactly 2015, so ten
-     * years (2015..2024) survive cleanup; a device clock past 2024 cannot
-     * silently drop the oldest bundled year.
+     * Inclusive lower bound. Below the 2025 ceiling it rolls ten years back
+     * from the device clock; at or past the ceiling it pins to [FIXED_MIN_YEAR]
+     * (2015), so the 2015 bundled cells survive cleanup on a 2025+ device clock.
      */
     fun minAllowedYear(referenceYear: Int = currentYear()): Int =
         if (referenceYear >= FIXED_MAX_YEAR) FIXED_MIN_YEAR
         else referenceYear - WINDOW_YEARS_SPAN + 1
 
+    /**
+     * Effective newest year for the rolling window. The offline pack is pinned
+     * to 2015..2025, so a reference year beyond [FIXED_MAX_YEAR] clamps down to
+     * 2025 instead of fetching future years ALOC has not published.
+     */
+    fun windowMaxYear(referenceYear: Int = currentYear()): Int =
+        minOf(referenceYear, FIXED_MAX_YEAR)
+
     fun rollingYearsDescending(referenceYear: Int = currentYear()): List<Int> =
-        (referenceYear downTo minAllowedYear(referenceYear)).toList()
+        (windowMaxYear(referenceYear) downTo minAllowedYear(referenceYear)).toList()
 
     fun parseExamYear(rawYear: String?): Int? {
         if (rawYear.isNullOrBlank()) return null
@@ -129,9 +121,14 @@ object AlocSyllabusPolicy {
         questionHtml: String,
         section: String = "",
         options: List<String> = emptyList(),
-        explanation: String = ""
+        explanation: String = "",
+        examYear: Int? = null
     ): Boolean {
         if (!subjectSlug.equals("english", ignoreCase = true)) return false
+        // The genuine 2013 English questions on Chukwuemeka Ike's 'The Potter's
+        // Wheel' are kept; only exam-year 2013 is exempt from the retired-novel
+        // filter, and every other year keeps filtering as before.
+        if (examYear == EXEMPT_ENGLISH_NOVEL_YEAR) return false
         val combined = buildString {
             append(questionHtml).append(' ')
             append(section).append(' ')
@@ -151,205 +148,14 @@ data class AlocYearBatch(
     val filteredOutCount: Int
 )
 
-class AlocFetchException(
-    val isLimitOrAuthError: Boolean,
-    message: String
-) : IllegalStateException(message)
+/** Parses bundled ALOC response JSON into local question rows. */
+class AlocApiClient {
 
-interface AlocRetrofitService {
-    // Base URL already includes /api/v2/ so the path is just the resource.
-    @GET("m")
-    suspend fun fetchMultipleQuestions(
-        @Header("AccessToken") accessToken: String,
-        @Header("Accept") accept: String = "application/json",
-        @Query("subject") subject: String,
-        @Query("type") type: String = "utme",
-        @Query("year") year: Int? = null
-    ): Response<ResponseBody>
-}
-
-open class AlocApiClient {
-
-    private val okHttpClient: OkHttpClient by lazy {
-        val logging = HttpLoggingInterceptor().apply {
-            level = HttpLoggingInterceptor.Level.BASIC
-        }
-        OkHttpClient.Builder()
-            .connectTimeout(20, TimeUnit.SECONDS)
-            .readTimeout(30, TimeUnit.SECONDS)
-            .addInterceptor(logging)
-            .build()
-    }
-
-    private val api: AlocRetrofitService by lazy {
-        Retrofit.Builder()
-            .baseUrl("https://questions.aloc.com.ng/api/v2/")
-            .client(okHttpClient)
-            .build()
-            .create(AlocRetrofitService::class.java)
-    }
-
-    open suspend fun fetchQuestionsForYear(
-        accessToken: String,
-        subjectSlug: String,
-        year: Int?,
-        minYear: Int = AlocSyllabusPolicy.minAllowedYear(),
-        targetCount: Int = AlocSyllabusPolicy.targetCountFor(subjectSlug)
-    ): Result<AlocYearBatch> {
-        val cleanToken = accessToken.trim()
-        if (cleanToken.isEmpty()) {
-            return Result.failure(
-                AlocFetchException(
-                    isLimitOrAuthError = true,
-                    message = "Please enter your ALOC AccessToken in Settings first."
-                )
-            )
-        }
-
-        val target = targetCount
-            .takeIf { it > 0 }
-            ?: AlocSyllabusPolicy.targetCountFor(subjectSlug)
-
-        // ALOC can hand back a partial page per call. Re-query and merge by the
-        // upstream id until English holds 60 unique items and others hold 40.
-        val merged = LinkedHashMap<String, QuestionEntity>()
-        var filteredOut = 0
-        var calls = 0
-
-        while (merged.size < target && calls < AlocSyllabusPolicy.MAX_TOP_UP_CALLS) {
-            if (calls > 0) delay(AlocSyllabusPolicy.REQUEST_THROTTLE_MS)
-            calls++
-
-            val batch = executeWithRetry(cleanToken, subjectSlug, year, minYear)
-                ?: return Result.failure(
-                    AlocFetchException(
-                        isLimitOrAuthError = false,
-                        message = "Network error while contacting questions.aloc.com.ng."
-                    )
-                )
-
-            if (batch.isFailure) {
-                val err = batch.exceptionOrNull()
-                if (calls > 1 && err is AlocFetchException && err.isLimitOrAuthError) {
-                    // Keep what we already have instead of losing a good download.
-                    break
-                }
-                return Result.failure(err ?: IllegalStateException("ALOC request failed."))
-            }
-
-            val value = batch.getOrNull() ?: break
-            filteredOut += value.filteredOutCount
-            if (value.questions.isEmpty()) break
-
-            value.questions.forEach { question ->
-                if (!merged.containsKey(question.id)) merged[question.id] = question
-            }
-        }
-
-        return Result.success(
-            AlocYearBatch(
-                questions = merged.values.take(target).toList(),
-                filteredOutCount = filteredOut
-            )
-        )
-    }
-
-    /**
-     * Runs one ALOC call, retrying transient network failures with a short
-     * backoff. Returns null when every attempt failed; auth/credit failures
-     * and HTTP error statuses come back as failed results.
-     */
-    private suspend fun executeWithRetry(
-        token: String,
-        subjectSlug: String,
-        year: Int?,
-        minYear: Int
-    ): Result<AlocYearBatch>? {
-        var lastNetworkError: IOException? = null
-
-        repeat(AlocSyllabusPolicy.NETWORK_RETRY_ATTEMPTS) { attempt ->
-            if (attempt > 0) delay(AlocSyllabusPolicy.REQUEST_THROTTLE_MS * (attempt + 1L))
-            try {
-                val response = api.fetchMultipleQuestions(
-                    accessToken = token,
-                    subject = mapSubjectForAloc(subjectSlug),
-                    type = "utme",
-                    year = year
-                )
-
-                if (!response.isSuccessful) {
-                    when (response.code()) {
-                        // Year not uploaded yet; treat as empty rather than an error.
-                        404 -> return Result.success(AlocYearBatch(emptyList(), 0))
-                        401, 403 -> return Result.failure(
-                            AlocFetchException(
-                                true,
-                                "Invalid or expired ALOC AccessToken (HTTP ${response.code()}). Swap in a new ALOC key and tap Resume Sync."
-                            )
-                        )
-                        429 -> return Result.failure(
-                            AlocFetchException(
-                                true,
-                                "ALOC key credit/rate limit reached (HTTP 429). Swap in another ALOC key and tap Resume Sync."
-                            )
-                        )
-                        else -> lastNetworkError = IOException("ALOC server error (HTTP ${response.code()}).")
-                    }
-                    return@repeat
-                }
-
-                val rawBody = response.body()?.string().orEmpty()
-                if (rawBody.isBlank()) {
-                    return Result.success(AlocYearBatch(emptyList(), 0))
-                }
-
-                return Result.success(
-                    parseAlocResponse(
-                        rawJson = rawBody,
-                        subjectSlug = subjectSlug,
-                        requestedYear = year,
-                        minYear = minYear
-                    )
-                )
-            } catch (io: IOException) {
-                lastNetworkError = io
-            }
-        }
-
-        // Out of attempts on a socket failure — let the caller decide.
-        return if (lastNetworkError == null) null
-        else Result.failure(
-            AlocFetchException(
-                false,
-                lastNetworkError.localizedMessage
-                    ?: "Network error while contacting questions.aloc.com.ng."
-            )
-        )
-    }
-
-    suspend fun fetchQuestionsForSubject(
-        accessToken: String,
-        subjectSlug: String,
-        minYear: Int = AlocSyllabusPolicy.minAllowedYear()
-    ): Result<List<QuestionEntity>> {
-        return fetchQuestionsForYear(
-            accessToken = accessToken,
-            subjectSlug = subjectSlug,
-            year = null,
-            minYear = minYear
-        ).mapCatching { batch ->
-            if (batch.questions.isEmpty()) {
-                throw IllegalStateException("No recent UTME questions (>= $minYear) found in ALOC response for $subjectSlug.")
-            }
-            batch.questions
-        }
-    }
-
-    /** Strict whitelist — only JAMB's five core subjects are ever queried. */
-    private val ALLOWED_SUBJECT_SLUGS = setOf("english", "mathematics", "physics", "biology", "chemistry")
-
-    private fun mapSubjectForAloc(slug: String): String =
-        slug.lowercase().takeIf { it in ALLOWED_SUBJECT_SLUGS } ?: "english"
+    /** Strict whitelist — the eight JAMB subjects the app supports. */
+    private val ALLOWED_SUBJECT_SLUGS = setOf(
+        "english", "mathematics", "physics", "biology", "chemistry",
+        "crk", "government", "literature"
+    )
 
     /**
      * ALOC echoes a human-readable subject back on each item. Map it onto one of
@@ -362,11 +168,15 @@ open class AlocApiClient {
         val normalized = rawSubject.lowercase().replace(Regex("[^a-z]"), "")
         if (normalized.isEmpty()) return fallback
         val resolved = when {
+            // Check Literature before English: ALOC labels it "Literature in English".
+            normalized.contains("literature") || normalized.contains("literary") -> "literature"
             normalized.contains("english") -> "english"
             normalized.contains("math") -> "mathematics"
             normalized.contains("phys") -> "physics"
             normalized.contains("chem") -> "chemistry"
             normalized.contains("biol") -> "biology"
+            normalized.contains("crk") || normalized.contains("christian") -> "crk"
+            normalized.contains("government") || normalized.contains("govt") -> "government"
             else -> fallback
         }
         return resolved.takeIf { it in ALLOWED_SUBJECT_SLUGS } ?: fallback
@@ -423,7 +233,8 @@ open class AlocApiClient {
                     questionHtml = questionText,
                     section = section,
                     options = listOf(optA, optB, optC, optD),
-                    explanation = explanation
+                    explanation = explanation,
+                    examYear = parsedYear
                 )
             ) {
                 filteredOut++

@@ -18,15 +18,17 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.HelpOutline
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.BrightnessAuto
 import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.CloudDownload
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.HelpOutline
-import androidx.compose.material.icons.filled.Key
 import androidx.compose.material.icons.filled.LightMode
 import androidx.compose.material.icons.filled.Palette
 import android.Manifest
@@ -45,6 +47,7 @@ import androidx.compose.material3.ExposedDropdownMenuBox
 import androidx.compose.material3.ExposedDropdownMenuDefaults
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
+import androidx.compose.material3.InputChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.MenuAnchorType
 import androidx.compose.material3.OutlinedButton
@@ -64,29 +67,28 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
+import com.example.data.local.UserPreferencesRepository
 import com.example.data.model.AiProvider
 import com.example.data.model.AiProviderConfig
-import com.example.data.model.AlocSyncCheckpoint
 import com.example.data.model.CourseRequirements
 import com.example.data.model.JambSubject
 import com.example.data.model.ThemeMode
 import com.example.data.model.UiState
-import com.example.data.remote.AlocSyllabusPolicy
-import com.example.ui.components.AlocSyncProgressIndicator
-import com.example.ui.components.SubjectSyncProgressGrid
-import com.example.ui.components.resolveSubjectSyncStates
+import com.example.data.reminder.ReminderTime
+import com.example.data.update.UpdateState
+import com.example.data.update.hasPendingUpdateAction
 import com.example.ui.theme.NaijaPrepThemeTokens
-import com.example.ui.viewmodel.AlocDownloadState
 import com.example.ui.viewmodel.HubUiState
 
 @OptIn(ExperimentalLayoutApi::class, ExperimentalMaterial3Api::class)
 @Composable
 fun SettingsScreen(
     hubState: HubUiState,
-    alocDownloadState: AlocDownloadState,
     aiTestState: UiState<String>,
     builtInAiTestState: UiState<String> = UiState.Idle,
     onTestBuiltInAi: () -> Unit = {},
@@ -94,15 +96,11 @@ fun SettingsScreen(
     onSetUseCustomAiKeys: (Boolean) -> Unit = {},
     onSelectThemeMode: (ThemeMode) -> Unit,
     onUpdateSubjects: (List<String>) -> Unit,
-    onSaveAlocToken: (String) -> Unit,
-    onDownloadOfflinePack: (String) -> Unit,
-    onResetAlocCheckpoint: () -> Unit,
     onSaveAiConfig: (AiProviderConfig) -> Unit,
     onTestAiConfig: (AiProviderConfig) -> Unit,
     onResetAiTestState: () -> Unit,
-    onDownloadAllSubjects: (String) -> Unit,
     onSaveStudentProfile: (String, Int, List<String>) -> Unit,
-    onSaveReminderSettings: (Boolean, Int, Int) -> Unit,
+    onSaveReminderSettings: (UserPreferencesRepository.ReminderSettings) -> Unit,
     onTestNotification: () -> Unit,
     updateState: com.example.data.update.UpdateState = com.example.data.update.UpdateState.Idle,
     onCheckUpdate: () -> Unit = {},
@@ -110,8 +108,6 @@ fun SettingsScreen(
     modifier: Modifier = Modifier
 ) {
     val semantic = NaijaPrepThemeTokens.semantic
-    var tokenInput by remember(hubState.alocToken) { mutableStateOf(hubState.alocToken) }
-    var showTokenPlain by remember { mutableStateOf(false) }
     var draftSubjects by remember(hubState.selectedSubjects) { mutableStateOf(hubState.selectedSubjects) }
     var subjectHint by remember { mutableStateOf<String?>(null) }
 
@@ -129,14 +125,38 @@ fun SettingsScreen(
     var showOpenrouterKeyPlain by remember { mutableStateOf(false) }
     var providerDropdownExpanded by remember { mutableStateOf(false) }
     var aiSavedBanner by remember { mutableStateOf(false) }
-    var showAlocHelpDialog by remember { mutableStateOf(false) }
     var showProfileEditor by remember { mutableStateOf(false) }
-    var remindersEnabled by remember(hubState.remindersEnabled) { mutableStateOf(hubState.remindersEnabled) }
-    var reminderHour by remember(hubState.reminderHour) { mutableStateOf(hubState.reminderHour) }
-    var reminderMinute by remember(hubState.reminderMinute) { mutableStateOf(hubState.reminderMinute) }
+    var reminderSettings by remember(hubState.reminderSettings) {
+        mutableStateOf(hubState.reminderSettings)
+    }
+    var customTimeInput by remember { mutableStateOf("") }
+    var customTimeError by remember { mutableStateOf<String?>(null) }
+    fun updateReminderSettings(updated: UserPreferencesRepository.ReminderSettings) {
+        reminderSettings = updated
+        onSaveReminderSettings(updated)
+    }
+    fun submitCustomTime() {
+        val raw = customTimeInput.trim()
+        val parsed = if (raw.isEmpty()) null else ReminderTime.parse(raw)
+        if (parsed == null) {
+            customTimeError = "Enter a time in 24-hour HH:mm format, like 07:45."
+            return
+        }
+        val normalized = parsed.normalized()
+        val nextTimes = (reminderSettings.times + normalized)
+            .distinct()
+            .sortedBy { it.minuteOfDay }
+        updateReminderSettings(reminderSettings.copy(times = nextTimes))
+        customTimeInput = ""
+        customTimeError = null
+    }
     val notificationPermission = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestPermission()
-    ) { granted -> if (granted) remindersEnabled = true }
+    ) { granted ->
+        if (granted) {
+            updateReminderSettings(reminderSettings.copy(enabled = true))
+        }
+    }
 
     LaunchedEffect(hubState.selectedSubjects) {
         draftSubjects = hubState.selectedSubjects
@@ -156,12 +176,12 @@ fun SettingsScreen(
             item {
                 Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text(
-                        text = "Settings & Offline Sync",
+                        text = "Settings",
                         style = MaterialTheme.typography.headlineMedium,
                         color = MaterialTheme.colorScheme.onBackground
                     )
                     Text(
-                        text = "Customize theme appearance, 4 UTME subjects, offline question bank, and AI Tutor.",
+                        text = "Customize theme appearance, your UTME subject combination, offline question bank, and AI Tutor.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -191,20 +211,29 @@ fun SettingsScreen(
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
-                        if (updateState is com.example.data.update.UpdateState.Available) {
+                        if (updateState.hasPendingUpdateAction()) {
+                            val (banner, actionLabel) = when (updateState) {
+                                is UpdateState.Available ->
+                                    "New Update Available: v${updateState.version}" to "Open Update"
+                                is UpdateState.Downloading ->
+                                    "Downloading update: ${(updateState.progress * 100).toInt()}%" to "View Download"
+                                is UpdateState.ReadyToInstall ->
+                                    "Update downloaded — ready to install" to "Install Update"
+                                else -> "" to "Open Update"
+                            }
                             Surface(
                                 color = MaterialTheme.colorScheme.primaryContainer,
                                 shape = RoundedCornerShape(10.dp)
                             ) {
                                 Text(
-                                    "New Update Available: v${updateState.version}",
+                                    banner,
                                     style = MaterialTheme.typography.bodyMedium,
                                     color = MaterialTheme.colorScheme.onPrimaryContainer,
                                     modifier = Modifier.padding(12.dp)
                                 )
                             }
                             Button(onClick = onOpenUpdate, modifier = Modifier.fillMaxWidth()) {
-                                Text("Open Update")
+                                Text(actionLabel)
                             }
                         }
                         OutlinedButton(onClick = onCheckUpdate, modifier = Modifier.fillMaxWidth()) {
@@ -237,43 +266,243 @@ fun SettingsScreen(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.SpaceBetween
                         ) {
-                            Text("Enable Reminders", style = MaterialTheme.typography.bodyMedium)
+                            Text(
+                                "Enable Reminders",
+                                style = MaterialTheme.typography.bodyMedium,
+                                modifier = Modifier.weight(1f)
+                            )
                             Switch(
-                                checked = remindersEnabled,
+                                checked = reminderSettings.enabled,
                                 onCheckedChange = { checked ->
                                     if (checked && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                                         notificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
                                     } else {
-                                        remindersEnabled = checked
-                                        onSaveReminderSettings(checked, reminderHour, reminderMinute)
+                                        updateReminderSettings(reminderSettings.copy(enabled = checked))
                                     }
                                 }
                             )
                         }
-                        Text("Preferred reminder time", style = MaterialTheme.typography.labelMedium)
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.spacedBy(6.dp)
-                        ) {
-                            listOf(7 to 0, 16 to 30, 18 to 30, 19 to 30).forEach { (h, m) ->
-                                val selected = h == reminderHour && m == reminderMinute
-                                OutlinedButton(
-                                    onClick = {
-                                        reminderHour = h
-                                        reminderMinute = m
-                                        onSaveReminderSettings(remindersEnabled, h, m)
-                                    },
-                                    modifier = Modifier.weight(1f),
-                                    contentPadding = PaddingValues(2.dp)
-                                ) {
-                                    Text(
-                                        "%02d:%02d".format(h, m),
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = if (selected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface
+                        Text("Reminder times", style = MaterialTheme.typography.labelMedium)
+                        val selectedTimes = reminderSettings.times.sortedBy { it.minuteOfDay }
+                        if (selectedTimes.isEmpty()) {
+                            Text(
+                                "No reminder times selected. Tap a preset below to add one.",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        } else {
+                            FlowRow(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalArrangement = Arrangement.spacedBy(4.dp)
+                            ) {
+                                selectedTimes.forEach { time ->
+                                    InputChip(
+                                        selected = false,
+                                        onClick = {
+                                            updateReminderSettings(
+                                                reminderSettings.copy(
+                                                    times = reminderSettings.times.filterNot { it == time }
+                                                )
+                                            )
+                                        },
+                                        label = { Text(time.format()) },
+                                        trailingIcon = {
+                                            Icon(
+                                                imageVector = Icons.Default.Close,
+                                                contentDescription = "Remove ${time.format()}",
+                                                modifier = Modifier.size(16.dp)
+                                            )
+                                        }
                                     )
                                 }
                             }
                         }
+                        Text("Custom reminder time", style = MaterialTheme.typography.labelMedium)
+                        val customTimeErrorText = customTimeError
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.Top,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            OutlinedTextField(
+                                value = customTimeInput,
+                                onValueChange = { value ->
+                                    customTimeInput = value
+                                    if (customTimeError != null) customTimeError = null
+                                },
+                                label = { Text("Custom time (HH:mm)") },
+                                placeholder = { Text("e.g. 07:45") },
+                                singleLine = true,
+                                isError = customTimeErrorText != null,
+                                supportingText = if (customTimeErrorText != null) {
+                                    {
+                                        Text(
+                                            text = customTimeErrorText,
+                                            color = MaterialTheme.colorScheme.error
+                                        )
+                                    }
+                                } else {
+                                    null
+                                },
+                                keyboardOptions = KeyboardOptions(
+                                    keyboardType = KeyboardType.Text,
+                                    imeAction = ImeAction.Done
+                                ),
+                                keyboardActions = KeyboardActions(
+                                    onDone = { submitCustomTime() }
+                                ),
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("custom_reminder_time_input")
+                            )
+                            Button(
+                                onClick = { submitCustomTime() },
+                                modifier = Modifier
+                                    .padding(top = 8.dp)
+                                    .testTag("add_custom_reminder_time")
+                            ) {
+                                Text("Add time")
+                            }
+                        }
+                        Text("Add or remove preset times", style = MaterialTheme.typography.labelMedium)
+                        FlowRow(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalArrangement = Arrangement.spacedBy(4.dp)
+                        ) {
+                            ReminderTime.PRESETS.forEach { time ->
+                                val selected = time in reminderSettings.times
+                                FilterChip(
+                                    selected = selected,
+                                    onClick = {
+                                        val nextTimes = if (selected) {
+                                            reminderSettings.times.filterNot { it == time }
+                                        } else {
+                                            (reminderSettings.times + time)
+                                                .distinct()
+                                                .sortedBy { it.minuteOfDay }
+                                        }
+                                        updateReminderSettings(
+                                            reminderSettings.copy(times = nextTimes)
+                                        )
+                                    },
+                                    label = { Text(time.format()) },
+                                    leadingIcon = if (selected) {
+                                        {
+                                            Icon(
+                                                imageVector = Icons.Default.Check,
+                                                contentDescription = "Selected",
+                                                modifier = Modifier.size(16.dp)
+                                            )
+                                        }
+                                    } else {
+                                        null
+                                    }
+                                )
+                            }
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Text(
+                                "Follow-up nudges",
+                                style = MaterialTheme.typography.bodyMedium,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Switch(
+                                checked = reminderSettings.followUpEnabled,
+                                onCheckedChange = { checked ->
+                                    updateReminderSettings(
+                                        reminderSettings.copy(followUpEnabled = checked)
+                                    )
+                                }
+                            )
+                        }
+                        if (reminderSettings.followUpEnabled) {
+                            Text("Follow-up interval", style = MaterialTheme.typography.labelMedium)
+                            FlowRow(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalArrangement = Arrangement.spacedBy(4.dp)
+                            ) {
+                                listOf(15, 30, 60).forEach { minutes ->
+                                    FilterChip(
+                                        selected = reminderSettings.followUpIntervalMinutes == minutes,
+                                        onClick = {
+                                            updateReminderSettings(
+                                                reminderSettings.copy(followUpIntervalMinutes = minutes)
+                                            )
+                                        },
+                                        label = { Text("$minutes min") }
+                                    )
+                                }
+                            }
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Text(
+                                "Quiet hours (21:00\u201307:00)",
+                                style = MaterialTheme.typography.bodyMedium,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Switch(
+                                checked = reminderSettings.quietHoursEnabled,
+                                onCheckedChange = { checked ->
+                                    updateReminderSettings(
+                                        reminderSettings.copy(quietHoursEnabled = checked)
+                                    )
+                                }
+                            )
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Text(
+                                "Inactivity nudge (after ${reminderSettings.inactivityHours}h)",
+                                style = MaterialTheme.typography.bodyMedium,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Switch(
+                                checked = reminderSettings.inactivityNudgeEnabled,
+                                onCheckedChange = { checked ->
+                                    updateReminderSettings(
+                                        reminderSettings.copy(inactivityNudgeEnabled = checked)
+                                    )
+                                }
+                            )
+                        }
+                        if (reminderSettings.inactivityNudgeEnabled) {
+                            Text("Inactivity period", style = MaterialTheme.typography.labelMedium)
+                            FlowRow(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalArrangement = Arrangement.spacedBy(4.dp)
+                            ) {
+                                listOf(12, 24, 48, 72).forEach { hours ->
+                                    FilterChip(
+                                        selected = reminderSettings.inactivityHours == hours,
+                                        onClick = {
+                                            updateReminderSettings(
+                                                reminderSettings.copy(inactivityHours = hours)
+                                            )
+                                        },
+                                        label = { Text("${hours}h") }
+                                    )
+                                }
+                            }
+                        }
+                        Text(
+                            "Follow-ups stop once today's JAMB sprint is done or you tap Done for Today. Quiet hours block reminders overnight.",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
                         OutlinedButton(
                             onClick = onTestNotification,
                             modifier = Modifier.fillMaxWidth()
@@ -580,7 +809,7 @@ fun SettingsScreen(
                 }
             }
 
-            // 4-Subject Picker Card
+            // UTME Subject Combination Picker Card
             item {
                 Card(
                     shape = RoundedCornerShape(18.dp),
@@ -600,7 +829,7 @@ fun SettingsScreen(
                         ) {
                             Column {
                                 Text(
-                                    text = "4-Subject Combination",
+                                    text = "UTME Subject Combination",
                                     style = MaterialTheme.typography.titleMedium,
                                     color = MaterialTheme.colorScheme.onSurface
                                 )
@@ -616,7 +845,7 @@ fun SettingsScreen(
                                         val clean = JambSubject.ensureEnglishCompulsory(draftSubjects)
                                         onUpdateSubjects(clean)
                                         draftSubjects = clean
-                                        subjectHint = "Saved 4-subject combination."
+                                        subjectHint = "Saved subject combination."
                                     },
                                     modifier = Modifier.testTag("save_subjects_button")
                                 ) {
@@ -744,7 +973,7 @@ fun SettingsScreen(
                                     color = MaterialTheme.colorScheme.onSurface
                                 )
                                 Text(
-                                    text = "${tuple?.totalCount ?: 0} total (${tuple?.alocCount ?: 0} ALOC)",
+                                    text = "${tuple?.totalCount ?: 0} questions",
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
@@ -768,7 +997,10 @@ fun SettingsScreen(
                 onSaveStudentProfile(name, target, subjects)
                 onUpdateSubjects(subjects)
                 showProfileEditor = false
-            }
+            },
+            // This editor renders inside MainActivity's root Row, which already applies
+            // imePadding(); let the host lift it above the keyboard instead of padding twice.
+            applyImePadding = false
         )
     }
 }

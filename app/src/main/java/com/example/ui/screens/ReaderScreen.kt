@@ -5,6 +5,7 @@ import android.graphics.Bitmap
 import android.graphics.pdf.PdfRenderer
 import android.net.Uri
 import android.os.ParcelFileDescriptor
+import android.util.Log
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
@@ -77,6 +78,7 @@ fun ReaderScreen(
     val context = LocalContext.current
     var selectedPdfUri by remember { mutableStateOf<Uri?>(null) }
     var selectedPdfName by remember { mutableStateOf<String?>(null) }
+    var importNotice by remember { mutableStateOf<String?>(null) }
     var showAssetPdfReader by remember { mutableStateOf(false) }
     var showCleanTextReader by remember { mutableStateOf(false) }
     // The 18.7 MB novel PDF is intentionally not bundled to keep the APK slim;
@@ -99,12 +101,23 @@ fun ReaderScreen(
         contract = ActivityResultContracts.OpenDocument()
     ) { uri: Uri? ->
         uri?.let {
-            try {
+            // Keep read access across app restarts. Some providers refuse a persistable
+            // grant; the PDF still opens for this session, so say so instead of failing silently.
+            val accessPersisted = try {
                 context.contentResolver.takePersistableUriPermission(
                     it,
                     Intent.FLAG_GRANT_READ_URI_PERMISSION
                 )
-            } catch (_: Exception) {}
+                true
+            } catch (e: Exception) {
+                Log.w(READER_TAG, "takePersistableUriPermission failed (${e.javaClass.simpleName})", e)
+                false
+            }
+            importNotice = if (accessPersisted) {
+                null
+            } else {
+                "This PDF opens now, but you may need to choose it again after restarting the app."
+            }
             selectedPdfUri = it
             val cursor = context.contentResolver.query(it, null, null, null, null)
             cursor?.use { c ->
@@ -368,6 +381,14 @@ fun ReaderScreen(
                                     }
                                 }
                             }
+
+                            importNotice?.let { notice ->
+                                Text(
+                                    text = notice,
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.error
+                                )
+                            }
                         }
                     }
                 }
@@ -407,9 +428,9 @@ fun AssetPdfViewerScreen(
                     pdfUri != null -> {
                         context.contentResolver.openInputStream(pdfUri)?.use { input ->
                             FileOutputStream(file).use { output -> input.copyTo(output) }
-                        } ?: error("Could not open the selected PDF.")
+                        } ?: throw PdfLoadFailure("Could not read the selected PDF. Try choosing the file again.")
                     }
-                    else -> error("No PDF available. Import a PDF from your device first.")
+                    else -> throw PdfLoadFailure("No PDF available. Import a PDF from your device first.")
                 }
                 val pfd = ParcelFileDescriptor.open(file, ParcelFileDescriptor.MODE_READ_ONLY)
                 val renderer = PdfRenderer(pfd)
@@ -417,8 +438,12 @@ fun AssetPdfViewerScreen(
                 pdfRenderer = renderer
                 pageCount = renderer.pageCount.coerceAtLeast(1)
                 loadError = null
+            } catch (e: PdfLoadFailure) {
+                // Our own plain-language message; system exception text never reaches the UI.
+                loadError = e.message ?: "Could not open this PDF."
             } catch (e: Exception) {
-                loadError = "Could not open this PDF. ${e.message ?: "Try choosing the file again."}"
+                Log.w(READER_TAG, "Failed to open PDF source (${e.javaClass.simpleName})", e)
+                loadError = "Could not open this PDF. Try choosing the file again."
             }
         }
     }
@@ -429,25 +454,37 @@ fun AssetPdfViewerScreen(
             try {
                 val safeIdx = currentPageIndex.coerceIn(0, renderer.pageCount - 1)
                 val page = renderer.openPage(safeIdx)
-                val scale = (1600f / page.width.coerceAtLeast(1)).coerceIn(0.5f, 2f)
-                val width = (page.width * scale).toInt().coerceAtLeast(1)
-                val height = (page.height * scale).toInt().coerceAtLeast(1)
-                val bmp = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
-                page.render(bmp, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
-                page.close()
-                pdfBitmap = bmp
+                try {
+                    val scale = (1600f / page.width.coerceAtLeast(1)).coerceIn(0.5f, 2f)
+                    val width = (page.width * scale).toInt().coerceAtLeast(1)
+                    val height = (page.height * scale).toInt().coerceAtLeast(1)
+                    val bmp = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
+                    page.render(bmp, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
+                    pdfBitmap = bmp
+                } finally {
+                    // Always release the native page, even when rendering throws.
+                    page.close()
+                }
             } catch (e: Exception) {
-                loadError = e.message ?: "Could not render this page."
+                Log.w(READER_TAG, "Failed to render PDF page ${currentPageIndex + 1} (${e.javaClass.simpleName})", e)
+                loadError = "Could not display this page. Try the next or previous page, or reopen the PDF."
             }
         }
     }
 
     DisposableEffect(Unit) {
         onDispose {
+            // Close each handle on its own so one failure never leaks the other.
             try {
                 pdfRenderer?.close()
+            } catch (e: Exception) {
+                Log.w(READER_TAG, "Failed to close PDF renderer (${e.javaClass.simpleName})", e)
+            }
+            try {
                 parcelFileDescriptor?.close()
-            } catch (_: Exception) {}
+            } catch (e: Exception) {
+                Log.w(READER_TAG, "Failed to close PDF file descriptor (${e.javaClass.simpleName})", e)
+            }
         }
     }
 
@@ -526,7 +563,7 @@ fun AssetPdfViewerScreen(
                         modifier = Modifier.padding(24.dp)
                     ) {
                         Text(
-                            text = "Could not open PDF",
+                            text = "Could not display PDF",
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.error
                         )
@@ -556,3 +593,8 @@ fun AssetPdfViewerScreen(
         }
     }
 }
+
+private const val READER_TAG = "StudyReader"
+
+/** Expected load failure carrying a plain-language message we wrote ourselves. */
+private class PdfLoadFailure(message: String) : Exception(message)

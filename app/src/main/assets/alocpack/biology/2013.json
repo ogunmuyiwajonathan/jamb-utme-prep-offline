@@ -1,0 +1,792 @@
+{
+ "subject": "biology",
+ "year": 2013,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 49,
+ "data": [
+  {
+   "id": "jambpro_biology_22275",
+   "question": "<p>The process in which complex substances are broken down into simpler ones is referred to as&nbsp;</p>",
+   "option": {
+    "a": "Catabolism",
+    "b": "<p>Metabolism</p>",
+    "c": "<p>Tropism</p>",
+    "d": "<p>Anabolism</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Catabolism is the part of metabolism that involves the breakdown of complex molecules into simpler ones. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This process releases energy that the body uses to perform various functions, such as muscle contraction, cell repair, and temperature regulation. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It contrasts with anabolism, which involves the building up of complex molecules from simpler ones, typically consuming energy in the process.</span></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22276",
+   "question": "<p>The organ which is sensitive to light in <mark>Euglena</mark> is the&nbsp;</p>",
+   "option": {
+    "a": "<p>Flagellum</p>",
+    "b": "<p>Chloroplast</p>",
+    "c": "<p>Eyespot</p>",
+    "d": "<p>Gullet</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Euglena, a single-celled organism, uses an eyespot as a light-sensitive organ to detect light. </p><p>This organ is crucial for phototaxis, the ability to move towards or away from light sources. </p><p>The eyespot is composed of pigmented bodies that help the organism determine the intensity and direction of light, </p><p>thereby guiding its movements towards optimal light conditions for photosynthesis.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22277",
+   "question": "<p>The organelles present in the cells that are actively respiring and photosynthesizing are&nbsp;</p>",
+   "option": {
+    "a": "<p>Golgi apparatus and endoplasmic reticulum</p>",
+    "b": "<p>Nucleus and centrioles</p>",
+    "c": "<p>Mitochondria and chloroplast</p>",
+    "d": "<p>Lysosomes and ribosomes</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Mitochondria are known as the \"powerhouses\" of the cell.</p><p> They are responsible for cellular respiration, a process that breaks down nutrients to release energy in the form of ATP (adenosine triphosphate). </p><p>This is crucial for all cells, especially those that are actively respiring.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Chloroplasts are specific to plant cells and some algae and are the sites of photosynthesis.</span></p><p>This process converts light energy into chemical energy stored in glucose,</p><p> a sugar molecule, and also produces oxygen from carbon dioxide and water.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22278",
+   "question": "<p><mark>Taenia solium</mark> can be found in&nbsp;</p>",
+   "option": {
+    "a": "<p>Goat</p>",
+    "b": "<p>Dog</p>",
+    "c": "<p>Pig</p>",
+    "d": "<p>Cow</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Taenia solium, commonly known as the pork tapeworm, primarily infects pigs as intermediate hosts. </p><p>Humans can become definitive hosts by consuming undercooked pork containing cysticerci (larvae of T. solium).&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22280",
+   "question": "<p>Which of the following describes a characteristic of anthropods</p>",
+   "option": {
+    "a": "<p>The organism has a pair of jointed appendages</p>",
+    "b": "<p>The body is no divided into a number of segments</p>",
+    "c": "<p>The body is covered by chitin</p>",
+    "d": "<p>The Organism finds it easy to grow freely</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Arthropods are characterized by having jointed limbs, which is a fundamental aspect of their biology. </p><p>This includes creatures like insects, spiders, and crustaceans. Their limbs are crucial for movement, feeding, and other activities.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22281",
+   "question": "<p>Which of the following distinguishes a butterfly from a moth</p>",
+   "option": {
+    "a": "<p>Both are active during the day</p>",
+    "b": "<p>They have similar antennae</p>",
+    "c": "<p>The abdomen of a moth is fatter than that of a butterfly</p>",
+    "d": "<p>The wings of a butterfly rest horizontally but that of a moth rest vertically</p>"
+   },
+   "answer": "d",
+   "solution": "<p>One of the key distinguishing features between butterflies and moths is the positioning of their wings when at rest. </p><p>Butterflies typically rest with their wings held upright over their backs, while moths rest with their wings spread out flat or slightly tented over their bodies.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22282",
+   "question": "<p>Which of the following types of feathers is used for flight in bird?</p>",
+   "option": {
+    "a": "<p>Filoplume</p>",
+    "b": "<p>Covert</p>",
+    "c": "<p>Down</p>",
+    "d": "<p>Quill</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Quill feathers, also known as flight feathers, are specifically designed for flight in birds. </p><p>These feathers are strong, with a stiff central shaft capable of providing the necessary lift and thrust required for flying. </p><p> are typically found on the wings and tail of the bird, where they play a crucial role in flight dynamics, including steering, propulsion, and balance.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22283",
+   "question": "<p>The plants that grow in deserts or very dry areas are referred to as&nbsp;</p>",
+   "option": {
+    "a": "<p>Hydrophytes</p>",
+    "b": "<p>Epiphytes</p>",
+    "c": "<p>Xerophytes</p>",
+    "d": "<p>Mesophytes</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Xerophytes are plants that are adapted to grow in deserts or very dry areas. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They have developed various features to survive in harsh, arid conditions where water is scarce. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">These adaptations may include thick, waxy cuticles to reduce water loss, deep root systems to access underground water, and the ability to store water in their leaves or stems.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> Examples of xerophytes include cacti and succulents.</span><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22284",
+   "question": "<p>Which of the following is the simplest living organisms?</p>",
+   "option": {
+    "a": "<p>Virus</p>",
+    "b": "<p>Amoeba</p>",
+    "c": "<p>Chlamydomonas</p>",
+    "d": "<p>Paramecium</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Viruses are generally considered at the edge of living and non-living because they lack many of the cellular structures and metabolic processes found in cells. </p><p>They cannot reproduce on their own and must infect a host cell to replicate. </p><p>Their simplicity and dependence on host cells make them the simplest in comparison to the other options.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22285",
+   "question": "<p>Proboscis is a structure that mostly found in</p>",
+   "option": {
+    "a": "<p>Tapeworms</p>",
+    "b": "<p>Amphibians</p>",
+    "c": "<p>Molluscs</p>",
+    "d": "<p>Insects</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A proboscis is a long, tube-like mouthpart used primarily for feeding and is typically associated with insects. </p><p>This structure is especially well-known in butterflies and moths (Lepidoptera), where it is used to suck nectar from flowers.</p><p> Insects such as mosquitoes also possess a proboscis, which they use to pierce the skin of their hosts and suck blood.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22286",
+   "question": "<p>The structural adaptation of desert plants for water conservation is&nbsp;</p>",
+   "option": {
+    "a": "<p>Spongy mesophyll</p>",
+    "b": "<p>Spiny leaves</p>",
+    "c": "<p>Prominent stomata in leaves</p>",
+    "d": "<p>Broad leaves with numerous stomata</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Desert plants, often referred to as xerophytes, have evolved various structural adaptations to minimize water loss in their arid environment.</p><p> One of these adaptations is the transformation of leaves into spines.</p><p> Spiny leaves reduce the surface area available for evaporation, thereby conserving water.</p><p> Additionally, spines can also help to deter herbivores, further protecting the plant's limited water resources.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22288",
+   "question": "<p>The long and sharp clawed feet of birds is in an adaptation</p>",
+   "option": {
+    "a": "<p>Scooping mud</p>",
+    "b": "<p>Tearing&nbsp;flesh</p>",
+    "c": "<p>Grasping prey</p>",
+    "d": "<p>Crushing seeds</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Birds with long and sharp clawed feet, like raptors (hawks, eagles, and owls), use these features primarily for grasping and holding onto their prey. </p><p>The sharp claws, known as talons, are perfectly adapted for catching and securing animals, which is essential for these predators to capture and subdue their food before eating. </p><p>This adaptation allows them to effectively hunt, making them efficient predators in their environments.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22289",
+   "question": "<p>During the manufacture of food by plants, which of the following organisms use energy from the sun?</p>",
+   "option": {
+    "a": "<p>Sulfur bacteria</p>",
+    "b": "<p>Nitrosomonas sp.</p>",
+    "c": "<p>Nitrobacter sp.</p>",
+    "d": "<p>Anabaena</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;Anabaena is a genus of filamentous cyanobacteria, which are known for their ability to perform photosynthesis.</p><p> They use sunlight to convert carbon dioxide and water into glucose and oxygen, thereby using the energy from the sun directly.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22290",
+   "question": "<p>Movement of minerals and chemical compounds within a plant occurs during</p>",
+   "option": {
+    "a": "<p>Translocation</p>",
+    "b": "<p>Transpiration</p>",
+    "c": "<p>Diffusion</p>",
+    "d": "<p>Osmosis</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Translocation refers to the movement of nutrients, including minerals and other chemical compounds, through the phloem of a plant.</p><p> This process is primarily responsible for distributing the sugars produced during photosynthesis from the leaves (where they are made) to other parts of the plant, </p><p>such as stems, roots, and developing fruits. </p><p>While translocation specifically involves the transport of organic compounds</p><p>it is also essential for the distribution of various minerals that plants uptake from the soil and require for various functions.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22291",
+   "question": "<p>The enzymes that is present in the saliva is</p>",
+   "option": {
+    "a": "<p>Lipase</p>",
+    "b": "<p>Pepsin</p>",
+    "c": "<p>Ptyalin</p>",
+    "d": "<p>Rennin</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Ptyalin, also known as salivary amylase, is an enzyme present in human saliva.</p><p>Its primary function is to initiate the digestion of starches by breaking them down into simpler sugars like maltose.</p><p> This process begins in the mouth, where chewing and the moistening action of saliva mix ptyalin with food</p><p> thus starting the digestion process before the food even reaches the stomach.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22292",
+   "question": "<p>Plants that have special devices for trapping and digesting insects are&nbsp;</p>",
+   "option": {
+    "a": "<p>Symbiotic</p>",
+    "b": "<p>Parasitic</p>",
+    "c": "<p>Saprophytic</p>",
+    "d": "<p>Carnivorous</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Carnivorous plants have developed specialized structures to trap and digest insects and other small animals. </p><p>This adaptation allows them to obtain nutrients, especially nitrogen, </p><p>from their prey because they often live in environments where the soil is poor in these nutrients.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">These plants use various mechanisms such as sticky surfaces, snapping traps, and pitfall traps to capture their prey.</span></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22294",
+   "question": "<p>The process of transforming the chemical energy of cellular fuels in high energy bonds of ATP in plants is&nbsp;</p>",
+   "option": {
+    "a": "<p>Photosynthesis</p>",
+    "b": "<p>Photolysis</p>",
+    "c": "<p>Respiration</p>",
+    "d": "<p>Autotrophism</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Respiration is the process by which cells convert the chemical energy stored in cellular fuels (like glucose) into a form that cells can use, </p><p>primarily the high-energy molecule ATP (adenosine triphosphate).</p><p> This process occurs in both plants and animals. In plants, respiration occurs alongside photosynthesis but serves a different role.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22295",
+   "question": "<p>Fungi are refer to as heterotrophs because they&nbsp;</p>",
+   "option": {
+    "a": "<p>Lack chlorophyll</p>",
+    "b": "<p>Have mycelium</p>",
+    "c": "<p>Lack roots</p>",
+    "d": "<p>Are filamentous</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Fungi are referred to as heterotrophs because they lack chlorophyll, which means they are unable to perform photosynthesis. </p><p>Unlike plants that can synthesize their own food through photosynthesis, fungi must obtain their nutrients from external sources.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They do this by absorbing nutrients from organic matter in their environment, which can include soil, living organisms, or decaying material.</span></p><p>This dependence on external sources of food is characteristic of heterotrophs.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22297",
+   "question": "<p>An example of a parasitic protozoan is</p>",
+   "option": {
+    "a": "<p>Plasmodium</p>",
+    "b": "<p>Euglena</p>",
+    "c": "<p>Chlamydomonas</p>",
+    "d": "<p>Paramecium</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Plasmodium is a genus of parasitic protozoa that is known for causing malaria in humans.</p><p>It is transmitted through the bites of infected female Anopheles mosquitoes.</p><p> Once inside the human body, the Plasmodium parasites multiply within the liver and then infect red blood cells, leading to the symptoms of malaria.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22298",
+   "question": "<p>Which blood cells are involve in the immune response of vertebrates?</p>",
+   "option": {
+    "a": "<p>Lymphocytes</p>",
+    "b": "<p>Erythrocytes</p>",
+    "c": "<p>Monocytes</p>",
+    "d": "<p>Phagocytes</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Lymphocytes are a type of white blood cell that play a central role in the immune response of vertebrates. </p><p>They are involved in identifying and eliminating pathogens such as viruses, bacteria, and other foreign agents.</p><p> Lymphocytes are classified into two main types: B cells, which are responsible for antibody production, and T cells, which help regulate immune responses and directly kill infected host cells.</p><p> These functions are crucial for the body's ability to mount a defense against infections and diseases.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22299",
+   "question": "<p>The blood circulatory system of vertebrates consists of</p>",
+   "option": {
+    "a": "<p>Heart, aorta, capillaries and veins</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Heart, aorta, arteries and veins</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Heart, vena cava, arteries and veins</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Heart, arteries, capillaries and veins</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Heart: The muscle that pumps blood throughout the body.</p><p>Arteries: Vessels that carry oxygen-rich blood away from the heart to the tissues.</p><p>Capillaries: Tiny vessels where the exchange of oxygen, nutrients, and waste products occurs between blood and tissues.</p><p>Veins: Vessels that carry oxygen-poor blood back towards the heart.</p><p>This combination covers the complete circuit of the blood flow in vertebrates from the heart, through the body, and back to the heart.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22300",
+   "question": "<p>A plant tissue that carries water and mineral salts is the&nbsp;</p>",
+   "option": {
+    "a": "<p>Xylem</p>",
+    "b": "<p>Cortex</p>",
+    "c": "<p>Phloem</p>",
+    "d": "<p>Cambium</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Xylem is the plant tissue responsible for the transport of water and mineral salts from the roots to other parts of the plant. </p><p>This is facilitated by the tissue's structure, which includes vessels and tracheids that form a network of tubes extending throughout the plant.</p><p> Xylem also plays a crucial role in providing structural support to the plant.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22301",
+   "question": "<p>Which of the following helps in the clotting of blood?</p>",
+   "option": {
+    "a": "<p>White blood cells</p>",
+    "b": "<p>Plasma</p>",
+    "c": "<p>Platelets</p>",
+    "d": "<p>Red Blood cells</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Platelets, also known as thrombocytes, are small cell fragments in the blood that play a crucial role in blood clotting. </p><p>A blood vessel is injured, platelets quickly gather at the site of the damage and form a temporary plug to help stop bleeding.</p><p>They also release chemicals that activate the clotting process,</p><p> which involves a series of reactions leading to the formation of a fibrin clot that seals the wound more permanently. </p><p>This process is essential for preventing excessive blood loss and helping the body to heal.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22302",
+   "question": "<p>Which of the following forms about 55% of the volume of blood in man?</p>",
+   "option": {
+    "a": "<p>Platelets<br></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Plasma</span><br></p>",
+    "c": "<p>Erythrocytes</p>",
+    "d": "<p>Leucocytes</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Blood is primarily composed of two main components: plasma and cellular elements.</p><p> Plasma, the liquid portion of blood, makes up about 55% of its total volume.</p><p> It is a straw-colored fluid that consists mainly of water, along with proteins, nutrients, metabolic waste products, and other substances.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22304",
+   "question": "<p>The part of the mammalian skin involved in the excretion is the</p>",
+   "option": {
+    "a": "<p>Malpighian layer</p>",
+    "b": "<p>Sebaceous gland</p>",
+    "c": "<p>Horny layer</p>",
+    "d": "<p>Sweat gland</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sweat glands are specialized exocrine glands found in the dermis of the skin, which are primarily involved in the excretion of sweat. </p><p>Sweat consists of water, salts, and other small molecules, which helps in thermoregulation and removal of waste products from the body. </p><p>This makes the sweat glands a key part of the excretory system in mammals.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22305",
+   "question": "<p>Which of the following is a waste product of an insect?</p>",
+   "option": {
+    "a": "<p>Uric acid</p>",
+    "b": "<p>Sweat</p>",
+    "c": "<p>Mucillage</p>",
+    "d": "<p>Alkaloids</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Uric acid is a waste product produced by insects as part of their nitrogen metabolism. </p><p>Insects, like many other arthropods, excrete nitrogenous waste primarily in the form of uric acid due to their terrestrial lifestyles. </p><p>This compound allows them to conserve water, </p><p>as uric acid is relatively non-toxic and can be excreted as a paste or powder, </p><p>minimizing water loss compared to more aqueous forms of waste.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22306",
+   "question": "<p>The main structure in vertebrates that supports and protects the body is the&nbsp;</p>",
+   "option": {
+    "a": "<p>Ligament</p>",
+    "b": "<p>Muscle</p>",
+    "c": "<p>Joint</p>",
+    "d": "<p>Skeleton</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The skeleton is the main structure in vertebrates that supports and protects the body. </p><p>It provides the rigid framework necessary to support the body's weight and maintain its shape.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22307",
+   "question": "<p>The chitin is the exoskeleton of many arthropods is strengthened by&nbsp;</p>",
+   "option": {
+    "a": "<p>Proteins</p>",
+    "b": "<p>Calcium compounds</p>",
+    "c": "<p>Organic salts</p>",
+    "d": "<p>Lipids</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Chitin is a long-chain polymer of a glucose derivative</p><p>which is a common component of the exoskeletons of arthropods, such as insects, spiders, and crustaceans.</p><p> It provides structure and protection. To strengthen the exoskeleton, chitin is often bound with proteins. </p><p>This combination forms a composite material that enhances both flexibility and strength</p><p> essential for the protective and structural functions of the exoskeleton in various physical environments.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22308",
+   "question": "<p>The transfer of pollen grains from the anther to a receptive stigma is&nbsp;</p>",
+   "option": {
+    "a": "<p>Placentation</p>",
+    "b": "<p>Pollination</p>",
+    "c": "<p>Fertilization</p>",
+    "d": "<p>Propagation</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Pollination is the process of transferring pollen grains from the male structure of a flower (the anther) to the female structure (the receptive stigma).</p><p> This step is crucial for fertilization to occur, which will lead to the production of seeds.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22309",
+   "question": "<p>The male reproductive organ of a flower is the</p>",
+   "option": {
+    "a": "<p>Stamen</p>",
+    "b": "<p>Petal</p>",
+    "c": "<p>Sepal</p>",
+    "d": "<p>Carpel</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The stamen is the male reproductive part of a flower and consists of two main components: the anther and the filament.</p><p> The anther produces pollen, which is the male gamete</p><p>and the filament holds the anther in position to effectively disperse pollen for fertilization.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22310",
+   "question": "<p>The gland that is found just below the hypothalamus is the&nbsp;</p>",
+   "option": {
+    "a": "Adrenal",
+    "b": "<p>Pituitary</p>",
+    "c": "<p>Thyroid</p>",
+    "d": "<p>Parathyroid</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The pituitary gland is a small, pea-sized gland located at the base of the brain, just below the hypothalamus. </p><p>It is often referred to as the \"master gland\" because it produces hormones that regulate many key functions of the body,</p><p> including growth, blood pressure, and reproduction.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The hypothalamus controls the pituitary gland by sending it signals to either release or inhibit hormone production.</span></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22311",
+   "question": "<p>The most important plant hormone is&nbsp;</p>",
+   "option": {
+    "a": "<p>Abscisic acid</p>",
+    "b": "<p>Auxin</p>",
+    "c": "<p>Gibberellin</p>",
+    "d": "<p>Cytokinin</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Auxin is considered one of the most important plant hormones because,</p><p> it plays a pivotal role in the coordination of many growth and behavioral processes in the plant's life cycle. </p><p>Auxin is crucial for the regulation of cell elongation, which is essential for plant growth.</p><p> It also significantly influences other processes such as embryonic development, the growth of roots and shoots, and the bending of plants towards light (phototropism).</p><p>This hormone's broad and crucial role in plant development and growth makes it a key player in plant physiology.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22312",
+   "question": "<p>The sensory cell that responds to dim light is referred to as the</p>",
+   "option": {
+    "a": "<p>Lens</p>",
+    "b": "<p>Rod</p>",
+    "c": "<p>Iris</p>",
+    "d": "<p>Cone</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Rods are a type of photoreceptor cell in the retina of the eye that are extremely sensitive to light. </p><p>They are responsible for vision at low light levels (scotopic vision).<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22313",
+   "question": "<p>The absence of anti-diuretic hormones in humans results in</p>",
+   "option": {
+    "a": "<p>Drastic dehydration</p>",
+    "b": "<p>Eliminating dehydration</p>",
+    "c": "<p>Increasing dehydration</p>",
+    "d": "<p>Decreasing dehydration</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Anti-diuretic hormone (ADH), also known as vasopressin, plays a crucial role in regulating the body's water balance.</p><p>It works by promoting water reabsorption in the kidneys, which leads to the concentration of urine. </p><p>This process helps retain water in the body, thus maintaining hydration.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the absence of ADH, the kidneys do not reabsorb water effectively, resulting in the production of large quantities of very dilute urine.</span></p><p> This can lead to a rapid loss of water from the body, resulting in dehydration. </p><p>Therefore, the absence of anti-diuretic hormones typically leads to drastic dehydration, not the elimination or reduction of dehydration.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22314",
+   "question": "<p>Oestrogen is a hormone that is synthesized in the&nbsp;</p>",
+   "option": {
+    "a": "<p>Testes</p>",
+    "b": "<p>Anterior pituitary</p>",
+    "c": "<p>Adrenal cortex</p>",
+    "d": "<p>Ovaries</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Oestrogen is a hormone primarily synthesized in the ovaries</p><p>although small amounts are also produced in other tissues such as the adrenal glands and fat cells.</p><p> In females, oestrogen plays a key role in the development and regulation of the female reproductive system</p><p>as well as influencing secondary sexual characteristics.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22315",
+   "question": "<p>The eye defect caused by the development of the cloudy areas in the lenses is&nbsp;</p>",
+   "option": {
+    "a": "<p>Glaucoma</p>",
+    "b": "<p>Cataract</p>",
+    "c": "<p>Astigmatism</p>",
+    "d": "<p>Presbyopia</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Cataract refers to the clouding of the lens in the eye, which leads to blurry vision. </p><p>This clouding typically develops slowly and can affect one or both eyes. </p><p>It's a common condition associated with aging but can also occur due to injury, certain medications, or medical conditions like diabetes.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22316",
+   "question": "<p>A pollutant that is biodegradable is&nbsp;</p>",
+   "option": {
+    "a": "<p>Heavy metals</p>",
+    "b": "<p>Cellophane</p>",
+    "c": "<p>Sewage</p>",
+    "d": "<p>Crude oil</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Biodegradable pollutants are substances that can be broken down by living organisms over time</p><p> Sewage, which contains organic matter like human waste, is biodegradable because</p><p> bacteria and other microorganisms in the environment can decompose it into simpler, non-harmful substances through natural processes.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22317",
+   "question": "<p>A tropical disease caused by <mark>Trypanosoma</mark> is&nbsp;</p>",
+   "option": {
+    "a": "<p>River blindness</p>",
+    "b": "<p>Yellow fever</p>",
+    "c": "<p>Malaria</p>",
+    "d": "<p>Sleeping sickness</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sleeping sickness, also known as African trypanosomiasis, is caused by the parasite Trypanosoma brucei. </p><p>It is transmitted to humans through the bite of the tsetse fly. </p><p>The disease affects the central nervous system</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">leading to symptoms such as disruptions in sleep patterns, neurological problems, and in severe cases, coma and death if left untreated.</span></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22318",
+   "question": "<p>The solid part of the ecosystem is referred to as the</p>",
+   "option": {
+    "a": "<p>Hydrosphere</p>",
+    "b": "<p>Biosphere</p>",
+    "c": "<p>Lithosphere</p>",
+    "d": "<p>Atmosphere</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The lithosphere refers to the solid part of the Earth, including the crust and the uppermost part of the mantle.</p><p> It is where landforms, such as mountains, valleys, and plains, are found.</p><p> The lithosphere plays a crucial role in the Earth's ecosystems as it provides habitats for</p><p> various organisms and influences the distribution of life on the planet.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22319",
+   "question": "<p>Which of the followng is caused by <mark>Treponema pallidium </mark>?</p>",
+   "option": {
+    "a": "<p>Leprosy</p>",
+    "b": "<p>Tuberculosis</p>",
+    "c": "<p>Syphilis</p>",
+    "d": "<p>Gonorrhea</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Treponema pallidum is the bacterium responsible for causing syphilis, a sexually transmitted infection.</p><p> It can lead to various stages of disease if left untreated, including primary, secondary, latent, and tertiary stages, </p><p>each with its own set of symptoms and potential complications. </p><p>Syphilis can affect multiple organ systems and is typically transmitted through sexual contact.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22320",
+   "question": "<p>To which blood group do universal recipients belong ?</p>",
+   "option": {
+    "a": "<p>A.</p>",
+    "b": "<p>O.</p>",
+    "c": "<p>AB.</p>",
+    "d": "<p>B.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The universal recipients belong to blood group AB.</p><p> In the ABO blood group system, individuals with blood type AB can receive blood from any blood type without experiencing a transfusion reaction. </p><p>This is because their red blood cells have both A and B antigens on their surface,</p><p> making them compatible with all blood types.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22321",
+   "question": "<p>The clumping together of red blood cells is&nbsp;</p>",
+   "option": {
+    "a": "<p>Fusion</p>",
+    "b": "<p>Transfusion</p>",
+    "c": "<p>Compatibility</p>",
+    "d": "<p>Agglutination</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Agglutination refers to the clumping together of red blood cells due to the interaction between antibodies and antigens on the surface of the cells.</p><p>This process can occur when incompatible blood types are mixed, leading to potentially serious complications such as blockage of blood vessels and organ damage.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22322",
+   "question": "<p>Physiological adaptation to very dry conditions in animals demonstrates</p>",
+   "option": {
+    "a": "<p>Xeromorphism</p>",
+    "b": "<p>Hibernation</p>",
+    "c": "<p>Aestivation</p>",
+    "d": "<p>Rejuvenation</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Xeromorphism refers to the physiological or morphological adaptations of plants and animals to survive in very dry conditions. </p><p>In animals, these adaptations can include mechanisms to conserve water, </p><p>such as reduced water loss through specialized skin structures or behavioral adaptations like seeking shade or burrowing underground to avoid dehydration.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22323",
+   "question": "<p>One adaptation of <mark>Cactus opuntia</mark> to conserve water is the reduction of</p>",
+   "option": {
+    "a": "<p>Stem to leaves</p>",
+    "b": "<p>Leaves to spine</p>",
+    "c": "<p>Flower size</p>",
+    "d": "<p>Internodes</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Cactus opuntia, commonly known as prickly pear cactus, has adapted to conserve water in arid environments. </p><p>One way it does this is by reducing its leaves to spines. </p><p>By minimizing the surface area of leaves, the plant reduces water loss through transpiration. </p><p>Spines also help to shade the plant's surface, reducing direct exposure to sunlight and thus minimizing water loss through evaporation. </p><p>adaptation allows the cactus to thrive in dry conditions by conserving precious water resources.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22324",
+   "question": "<p>Which of the following structures is adapted for feeding in a bird of prey ?</p>",
+   "option": {
+    "a": "<p>Smooth beaks and strong claws</p>",
+    "b": "<p>Big beaks and strong feet</p>",
+    "c": "<p>Pointed beaks and strong claws</p>",
+    "d": "<p>Hooked beak and sharp claws</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Birds of prey, such as eagles, hawks, and falcons, have evolved specialized adaptations for hunting and feeding on other animals. </p><p>A hooked beak, known as a \"talon,\" allows them to tear into their prey effectively, </p><p>while sharp claws, or talons, help them grasp and immobilize their prey during the hunt.</p><p> These adaptations are crucial for catching and consuming their prey efficiently.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22325",
+   "question": "<p>The special pigment for color change in chameleon is&nbsp;</p>",
+   "option": {
+    "a": "<p>Caratenoid</p>",
+    "b": "<p>Chromatin</p>",
+    "c": "<p>Chromatophore</p>",
+    "d": "<p>Melanin</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Chromatophores are specialized pigment-containing cells found in the skin of chameleons and other animals like cephalopods (e.g., octopuses and squids). </p><p>These cells can expand or contract to control the dispersion of pigments, resulting in color changes. </p><p>This ability helps chameleons to camouflage themselves or communicate with others,</p><p> making them highly adaptable to their environment.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22326",
+   "question": "<p>The behavioral adaptation in social insects could best be described as?</p>",
+   "option": {
+    "a": "<p>Saprophytism</p>",
+    "b": "<p>Parasitism</p>",
+    "c": "<p>Commensalism</p>",
+    "d": "<p>Symbiosis</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Social insects, such as ants, bees, and termites, exhibit symbiotic relationships within their colonies. </p><p>Symbiosis refers to the interaction between two different organisms living in close physical proximity, where at least one organism benefits.</p><p> In the case of social insects, they work together in a highly organized manner within their colonies, </p><p>with different individuals fulfilling various roles for the benefit of the entire group. </p><p>This cooperative behavior is a key aspect of their adaptation to their social environment.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_24999",
+   "question": "<p>The structure labelled II is the</p><div><br></div>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">spermathecal pore</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">cocoon</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">clitellum</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">chaetea</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In the diagram, the structure labeled II is the clitellum.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The clitellum is a thickened, glandular section of the body wall in certain annelids</span></p><p> such as earthworms, that secretes a viscid sac in which eggs are deposited.</p>",
+   "image": "images/jambpro_biology_a3afaebb14a1af42.jpg",
+   "examyear": "2013",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_25000",
+   "question": "<p>The organism is found in soils rich in</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">mud</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">humus</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">clay</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">sand</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The organism depicted, which appears to be an earthworm, is typically found in soils rich in humus. </p><p>Humus is composed of decomposed plant and animal material</p><p>providing a nutrient rich environment that earthworms thrive in.</p>",
+   "image": "images/jambpro_biology_a3afaebb14a1af42.jpg",
+   "examyear": "2013",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  }
+ ]
+}

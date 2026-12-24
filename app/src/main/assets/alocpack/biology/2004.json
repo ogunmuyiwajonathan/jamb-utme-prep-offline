@@ -2,7 +2,7 @@
  "subject": "biology",
  "year": 2004,
  "fetchedAt": "2026-12-02T11:03:09.765878+00:00",
- "count": 40,
+ "count": 63,
  "data": [
   {
    "id": "9596ec0f-c568-41e4-854c-ce99fa3b525e",
@@ -643,6 +643,374 @@
    "examyear": "2004",
    "subject": "biology",
    "section": ""
+  },
+  {
+   "id": "jambpro_biology_39846",
+   "question": "<p>The endoplasmic reticulum is represented by the part labelled</p>",
+   "option": {
+    "a": "<p>I</p>",
+    "b": "<p>II</p>",
+    "c": "<p>III</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The endoplasmic reticulum appears as a network of membranes (tubules/sacs) near the nucleus. </p><p>In the diagram, this structure is labelled III.</p>",
+   "image": "images/jambpro_biology_6e5d5be78cf4ba64.gif",
+   "examyear": "2004",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39847",
+   "question": "<p>The part labelled II is responsible for</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Photosynthesis</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Respiration</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Protein synthesis</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Excretion</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The part labelled II is a mitochondrion (oval with inner folds/cristae), and it is the site of cellular respiration where energy (ATP) is produced.</p>",
+   "image": "images/jambpro_biology_6e5d5be78cf4ba64.gif",
+   "examyear": "2004",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39848",
+   "question": "<p>The rods in the retina of the eyes are examples of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cells</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Tissues</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Organs</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Systems</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Rods are specialized photoreceptor cells in the retina that detect light (especially in dim conditions).</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39850",
+   "question": "<p>A plant-like feature in <mark>Euglena</mark> is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pellicle</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pigment spot</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Large spot</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Gullet</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><i>Euglena </i>has a pigment spot (eyespot) that helps it detect light and move towards it for photosynthesis (a plant-like trait).</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39854",
+   "question": "<p>The function of the long-winged reproductives of the termite colony is to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Disperse the population</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Feed the young</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Participate in swarming</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Protect the young</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The long-winged reproductives (alates) fly out to start new colonies, helping the termites spread/disperse to new areas.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39857",
+   "question": "<p>The gall bladder of mammals has a duct connected to the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Liver</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Duodenum</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Small intestine</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Pancreas</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The gall bladder drains bile through the bile duct, which opens into the duodenum (the first part of the small intestine).</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39858",
+   "question": "<p>All living cells require water because it</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Is a medium for all metabolic reactions</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Is a medium that neutralizes the acids in cells</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Is the main source of energy for the cell</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Prevents the development of diseases in cells</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Water acts as the solvent/medium where cell chemicals dissolve and metabolic reactions (like enzyme actions) take place.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39860",
+   "question": "<p>Yam is used in this setup because it</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Is a permeable to the salt solution</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Is a plant material</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Acts as a storage organ</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Acts as a semi-permeable membrane</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The yam tissue allows water to pass through but restricts large solute particles, so it behaves like a semipermeable membrane for osmosis.</p>",
+   "image": "images/jambpro_biology_2bc6849e9c8d62d2.gif",
+   "examyear": "2004",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39861",
+   "question": "<p>Which of the following results is to be expected if the setup is left for several hours?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Decrease in the size of the yam</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Movement of the salt solution into the water</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Decrease in the volume of water inside the yam</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Movement of water from the salt solution into the yam</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The salt solution outside is more concentrated than the water inside the hollow yam</p><p>So water moves out by osmosis through the yam (semi-permeable membrane), causing the water level inside to fall.</p>",
+   "image": "images/jambpro_biology_2bc6849e9c8d62d2.gif",
+   "examyear": "2004",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39865",
+   "question": "<p>The sweat gland is the structure labelled</p>",
+   "option": {
+    "a": "<p>I</p>",
+    "b": "<p>II</p>",
+    "c": "<p>III</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The sweat gland is the coiled tubular structure found deep in the skin (dermis). </p><p>In the diagram, this coiled gland is labelled IV.</p>",
+   "image": "images/jambpro_biology_6eb1a05c66aab7b2.gif",
+   "examyear": "2004",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39866",
+   "question": "<p>The function of the part labelled III is to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Contract to pull the hair erect</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Conduct nervous impulses</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Carry blood and nitrogenous waste</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Produce oil for the skin</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The part labelled III is the arrector pili muscle. </p><p>When it contracts, it pulls the hair upright (causing “goose bumps”).</p>",
+   "image": "images/jambpro_biology_6eb1a05c66aab7b2.gif",
+   "examyear": "2004",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39867",
+   "question": "<p>The type of reproduction that is common to both Hydra and yeast</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Conjugation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Binary fission</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Grafting</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Budding</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Both Hydra and yeast reproduce asexually by budding, where a small outgrowth forms and later separates into a new individual.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39872",
+   "question": "<p>The two keys cation involved in the action potential of nervous transmissions are</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Na<sup><span style=\"font-size: 10.5px;\">+</span>&nbsp;</sup>and Fe<sup>2+</sup></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Mg<sup>2+</sup> and K<sup>+</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">N<sup>a+</sup> and K<sup>+</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Fe<sup>2+</sup> and Mg<sup>2+</sup></span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>An action potential happens because Na<sup>+</sup> rushes into the neuron (depolarization) and then K<sup>+</sup> rushes out (repolarization).</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39874",
+   "question": "<p>From the table above, high relative humidity will be expected in zones</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I and III</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I and IV</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">II and III</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">II and IV</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>High relative humidity is expected where rainfall is very high, and the temperature is not extremely high. </p><p>Zones II (2000 mm) and III (2200 mm) have the highest rainfall, so they will have the highest humidity.</p>",
+   "image": "images/jambpro_biology_db01d8db69f54af2.jpg",
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39876",
+   "question": "<p>The association between termites and the cellulose - digesting protozoans in their guts is an example of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Saprophytism</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Mutualism</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Parasitism</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Commensalism</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The protozoans help termites digest cellulose, while termites provide the protozoans food and a safe habitat in the gut </p><p>so both benefit.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39878",
+   "question": "<p>One of the adaptations of reptiles to water loss is the presence of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Keratinous scale</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Claws on limbs</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Long tails</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Long sticky tongues</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Reptiles have dry, keratinized scales that reduce evaporation from the skin</p><p>This helps to prevent water loss.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39883",
+   "question": "<p>Paternity dispute can most accurately be resolved through the use of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Finger printing</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Blood group typing</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">DNA analysis</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Tongue-rolling</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>DNA analysis compares genetic markers between the child and the alleged father and is the most accurate method for resolving paternity.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39884",
+   "question": "<p>In a Mendelian cross of red and white varieties of the four o'clock plants</p><p>The F<sub>1 </sub>generation expresses incomplete dominance by having flowers that are ?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">White</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Red</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Pink</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Multicoloured</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In incomplete dominance, the heterozygote shows an intermediate trait</p><p>So red × white four o’clock flowers produce pink F<sub>1</sub> flowers.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39888",
+   "question": "<p>Plants survive hot, dry conditions by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Storing water in large parenchyma cells</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Producing numerous leaves</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Having numerous stomata</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Having evergreen leaves</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In hot, dry areas, many plants (xerophytes) survive by storing water in large, fleshy parenchyma cells</p><p>This is also called (succulent tissues).</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39890",
+   "question": "<p>The spots and stripes of the leopard and tiger are examples of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cryptic colouration</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Warning colouration</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Disruptive colouration</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Counter shading</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Spots and stripes break up the animal’s outline and help it blend into grasses/forest shadows,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">making it harder to detect </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This is disruptive colouration.</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39892",
+   "question": "<p>The process of pollination involves the transfer of pollen from</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">II to III</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">IV to I</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I to II</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">III to IV</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Pollination is the transfer of pollen grains from the anther to the stigma.</p><p> In the diagram, I represents the anther (pollen source) and II represents the stigma (receiving surface).</p>",
+   "image": "images/jambpro_biology_afb8494670f09b3d.jpg",
+   "examyear": "2004",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39894",
+   "question": "<p>The bones labelled II are called</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Lumbar vertebrae</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Thoracic vertebrae</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Cervical vertebrae</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Sacral vertebrae</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The region labelled II is at the posterior end of the backbone, just before the tail</p><p>This where vertebrae are fused to support and attach to the pelvic girdle</p><p>That fused set is the sacral vertebrae.</p>",
+   "image": "images/jambpro_biology_b8b975cdd2f3cbf6.jpg",
+   "examyear": "2004",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39895",
+   "question": "<p>The type of joint between adjacent bones in the part labelled II is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Hinge joint</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ball and socket joint</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Suture joint</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Sliding joint</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Adjacent vertebrae (in that region) are joined by intervertebral joints that allow slight movement/gliding</p><p>so they are best described as sliding joints.</p>",
+   "image": "images/jambpro_biology_b8b975cdd2f3cbf6.jpg",
+   "examyear": "2004",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
   }
  ]
 }

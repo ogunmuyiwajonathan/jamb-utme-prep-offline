@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -33,10 +34,13 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -53,18 +57,28 @@ fun NovelReaderScreen(
     onBack: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    var readerFontSize by remember { mutableStateOf(16) }
-    var readerTone by remember { mutableStateOf("Light") }
+    var readerFontSize by rememberSaveable { mutableIntStateOf(18) }
+    var readerTone by rememberSaveable { mutableStateOf("Light") }
     val readerBackground = when (readerTone) {
         "Sepia" -> MaterialTheme.colorScheme.surfaceVariant
         "Dark" -> MaterialTheme.colorScheme.inverseSurface
         else -> MaterialTheme.colorScheme.background
+    }
+    val readerContent = if (readerTone == "Dark") {
+        MaterialTheme.colorScheme.inverseOnSurface
+    } else {
+        MaterialTheme.colorScheme.onBackground
     }
     Scaffold(
         containerColor = readerBackground,
         topBar = {
             TopAppBar(
                 title = { Text("The Lekki Headmaster (Full Reader)") },
+                colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = readerBackground,
+                    titleContentColor = readerContent,
+                    navigationIconContentColor = readerContent
+                ),
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back")
@@ -99,7 +113,7 @@ fun NovelReaderScreen(
                             listOf(14, 16, 18, 20).forEach { size ->
                                 OutlinedButton(
                                     onClick = { readerFontSize = size },
-                                    modifier = Modifier.weight(1f),
+                                    modifier = Modifier.weight(1f).heightIn(min = 48.dp),
                                     contentPadding = PaddingValues(2.dp)
                                 ) {
                                     Text(
@@ -114,7 +128,7 @@ fun NovelReaderScreen(
                             listOf("Light", "Sepia", "Dark").forEach { tone ->
                                 OutlinedButton(
                                     onClick = { readerTone = tone },
-                                    modifier = Modifier.weight(1f),
+                                    modifier = Modifier.weight(1f).heightIn(min = 48.dp),
                                     contentPadding = PaddingValues(2.dp)
                                 ) {
                                     Text(
@@ -125,11 +139,18 @@ fun NovelReaderScreen(
                                 }
                             }
                         }
+                        Text(
+                            text = "Preview: The story continued long after the lamps went out.",
+                            style = MaterialTheme.typography.bodyLarge.copy(
+                                fontSize = readerFontSize.sp,
+                                lineHeight = (readerFontSize * 1.6).sp
+                            ),
+                            color = MaterialTheme.colorScheme.onSurface,
+                            maxLines = 2
+                        )
                     }
                 }
             }
-
-            // Header Banner Card
             item {
                 Card(
                     shape = RoundedCornerShape(20.dp),
@@ -313,14 +334,20 @@ private fun NovelSectionCard(
                     color = MaterialTheme.colorScheme.onSurface
                 )
             }
-            Text(
-                text = com.example.ui.components.formatQuestionHtml(content).text,
-                style = MaterialTheme.typography.bodyMedium.copy(
-                    fontSize = bodyFontSize.sp,
-                    lineHeight = (bodyFontSize * 1.6).sp
-                ),
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                content.split('\n')
+                    .filter { it.isNotBlank() }
+                    .forEach { line ->
+                        Text(
+                            text = com.example.ui.components.formatQuestionHtml(line).text,
+                            style = MaterialTheme.typography.bodyMedium.copy(
+                                fontSize = bodyFontSize.sp,
+                                lineHeight = (bodyFontSize * 1.6).sp
+                            ),
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+            }
         }
     }
 }

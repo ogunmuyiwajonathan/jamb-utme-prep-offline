@@ -26,6 +26,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.data.local.QuestionEntity
 import com.example.ui.theme.AnsweredGreen
+import com.example.ui.theme.ExamGreenOnPrimary
 import com.example.ui.theme.FlaggedAmber
 import com.example.ui.theme.JetBrainsMonoFontFamily
 import com.example.ui.theme.NaijaPrepThemeTokens
@@ -69,7 +70,6 @@ fun QuestionNavigationGrid(
                 ) {
                     GridLegendItem(color = AnsweredGreen, label = "Answered")
                     GridLegendItem(color = FlaggedAmber, label = "Flagged")
-                    GridLegendItem(color = MaterialTheme.colorScheme.surface, label = "Unanswered", hasBorder = true)
                 }
             }
 
@@ -88,17 +88,21 @@ fun QuestionNavigationGrid(
                     val bgColor: Color
                     val textColor: Color
                     val borderColor: Color
+                    // Content colour on the solid AnsweredGreen / WrongCrimson status fills.
+                    // Those fills are identical in light and dark, so the palette's white
+                    // "on primary" token is the correct pairing in both themes.
+                    val onStatusFill = ExamGreenOnPrimary
 
                     if (isSubmitted || (isPracticeMode && isAnswered)) {
                         when {
                             isRight -> {
                                 bgColor = AnsweredGreen
-                                textColor = Color.White
+                                textColor = onStatusFill
                                 borderColor = if (isCurrent) MaterialTheme.colorScheme.onSurface else AnsweredGreen
                             }
                             isAnswered -> {
                                 bgColor = WrongCrimson
-                                textColor = Color.White
+                                textColor = onStatusFill
                                 borderColor = if (isCurrent) MaterialTheme.colorScheme.onSurface else WrongCrimson
                             }
                             else -> {
@@ -117,7 +121,7 @@ fun QuestionNavigationGrid(
                             }
                             isAnswered -> {
                                 bgColor = AnsweredGreen
-                                textColor = Color.White
+                                textColor = onStatusFill
                                 borderColor = if (isCurrent) MaterialTheme.colorScheme.onSurface else AnsweredGreen
                             }
                             else -> {
@@ -157,8 +161,7 @@ fun QuestionNavigationGrid(
 @Composable
 private fun GridLegendItem(
     color: Color,
-    label: String,
-    hasBorder: Boolean = false
+    label: String
 ) {
     Row(
         verticalAlignment = Alignment.CenterVertically,
@@ -168,21 +171,7 @@ private fun GridLegendItem(
             modifier = Modifier
                 .size(10.dp)
                 .background(color, RoundedCornerShape(3.dp))
-                .let {
-                    if (hasBorder) {
-                        it.background(color, RoundedCornerShape(3.dp))
-                    } else it
-                }
-        ) {
-            if (hasBorder) {
-                Surface(
-                    modifier = Modifier.size(10.dp),
-                    shape = RoundedCornerShape(3.dp),
-                    color = color,
-                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
-                ) {}
-            }
-        }
+        )
         Text(
             text = label,
             style = MaterialTheme.typography.labelSmall,

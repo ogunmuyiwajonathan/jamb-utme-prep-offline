@@ -1,0 +1,680 @@
+{
+ "subject": "chemistry",
+ "year": 2012,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 42,
+ "data": [
+  {
+   "id": "jambpro_chemistry_24228",
+   "question": "<p>Which of the following methods can be used to obtain pure water from a mixture of sand, water and methanoic acid?</p>",
+   "option": {
+    "a": "<p>Neutralization with NaOH followed by filtration</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Neutralization with NaOH followed by distillation</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;Fractional distillation</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Filtration followed by distillation</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>This approach efficiently removes the solid component (sand) and then distills the water, potentially leaving behind most of the methanoic acid, depending on the specifics of the distillation technique used.</p><p> This method assumes careful control of the distillation parameters to maximize the separation despite the close boiling points.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24229",
+   "question": "<p>I. Evaporation. </p><p>II. Sublimation. </p><p>III. Diffusion. </p><p>IV. Brownian motion.</p><p>Which of the above can correctly be listed as evidences for the particulate nature of matter?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">I and III only</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II and IV only</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">I, II and III only</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I, II, III and IV</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>All four processes (evaporation, sublimation, diffusion, and Brownian motion) demonstrate the particulate nature of matter. </p><p>Evaporation and sublimation show that particles can transition from solid or liquid to gas, indicating independent particle movement. </p><p>Diffusion illustrates how particles move from areas of high concentration to low concentration, and Brownian motion (random particle movement) provides direct evidence of particles in constant motion.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24230",
+   "question": "<p>If the elements X and Y have atomic numbers 11 and 17 respectively, what type of bond can they form?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Dative</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Covalent</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Ionic</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Metallic</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Sodium (Na) loses an electron to become Na+, and chlorine (Cl) gains an electron to become Cl−. </p><p>The transfer of electrons and the resultant opposite charges lead to the formation of an ionic bond between Na+ and Cl−.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24231",
+   "question": "<p>A hydrogen atom which has lost an electron contains</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">one proton only</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;one neutron only</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">one proton and one neutron</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">one proton, one electron and one neutron</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A hydrogen atom normally has one proton and one electron.</p><p> If it loses its electron, it becomes a hydrogen ion (proton), consisting of only one proton.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24232",
+   "question": "<p>The electronic configuration of Mg<sup>2+</sup> is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">ls<sup>2</sup>2s<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\"><sup>2</sup>2P<sup>6</sup>3s<sup>2</sup>3P<sup>2</sup></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Is<sup>2</sup>2s<sup>2</sup>2P<sup>6</sup></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">ls<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">ls<sup>2</sup>2s<sup>2</sup>2P<sup>4</sup></span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The electronic configuration of magnesium (Mg) is&nbsp;1s<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2s</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2p</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>6</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3s</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup>&nbsp;</span>. </p><p>When it loses two electrons to form&nbsp;Mg<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2+</sup>&nbsp;</span>, it loses the two electrons in the&nbsp;3s orbital,&nbsp;resulting in&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1s</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;2s</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;2p</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>6</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24233",
+   "question": "<p>Group VII elements are</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">monoatomic</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">good oxidizing agents</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">highly electropositive</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">electron donors</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Group VII, or the halogens, are known for being highly electronegative and good oxidizing agents.</p><p> They readily gain electrons to form negative ions.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24234",
+   "question": "<p>Which of the following is used to study the arrangement of particles in crystal lattices?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Alpha-particles</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Beta-particles</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Gamma-rays</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">X-rays</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>X-rays are used to study the arrangement of particles in crystal lattices because they can penetrate solids and are diffracted by the regular arrays of atoms or molecules in crystals, producing patterns that can be used to determine the structures.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24235",
+   "question": "<p>I. It has a varied composition from one place to another. </p><p>II. it constituents can be separated by physical means</p><p>III. It contains unreactive noble gases</p><p>Which of the above shows that air is a mixture?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">I and II only</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II and III only</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I and III only</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I, II and III</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Air is considered a mixture, and this is shown by the following characteristics:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I. It has a varied composition from one place to another — TRUE</span></p><p>Mixtures do not have fixed composition.</p><p>The percentage of gases in air (like oxygen, nitrogen, CO₂, water vapor) varies depending on location and environmental conditions.</p><p>II. Its constituents can be separated by physical means — TRUE</p><p>Mixtures can be separated physically.</p><p>Air components can be separated by methods like fractional distillation of liquid air (a physical separation method).</p><p>III. It contains unreactive noble gases — NOT an indication of being a mixture</p><p>This is simply a property of air, not a defining characteristic of mixtures.</p><p>The presence of noble gases does not prove air is a mixture.</p><p>Therefore, the statements that show air is a mixture are:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;I and II only</span></p><p>So the correct option is A.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24236",
+   "question": "<p>The chemicals used to soften hard water involves the addition of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">insoluble sodium compounds which from soluble solutions of calcium and magnesium</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;soluble sodium compounds which from soluble solutions of calcium and magnesium ions</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">soluble sodium compounds which from insoluble precipitates of calcium and magnesium ions</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">insoluble precipitates of calcium and magnesium ions</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Adding soluble sodium compounds to hard water replaces the calcium and magnesium ions in the water with sodium ions. </p><p>The calcium and magnesium form insoluble precipitates, which can be removed by filtration, thus softening the water.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24237",
+   "question": "<p>Chlorination of water for town supply is carried out to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">make the water colourless</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">remove germs from the water</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;make the water tasteful</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">remove odour from the water</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Chlorination is primarily used to disinfect water by killing bacteria and other pathogens to prevent the spread of waterborne diseases.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24238",
+   "question": "<p>The solubilities of different solutes in a given solvent can be compared by</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">plotting their solubility curves on separate axes</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">plotting their solubility curves on the same axes</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">plotting some of the solubility curves on the x-axis and others on the y-axis</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">plotting their solubility curves on the x-axis only</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Comparing the solubilities of different solutes in a given solvent is best done by plotting their solubility curves on the same axes. </p><p>This allows for direct comparison of how solubility varies with temperature or other conditions for different substances on the same graph.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24239",
+   "question": "<p>Which of the following pollutants is associated with brain damage?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;Carbon (ll) oxide</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Radioactive fallout</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Biodegradable waste</span><br></p>",
+    "d": "<p>Sulphus (lV) oxide<br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Radioactive fallout can contain various radioactive substances, which when absorbed by the human body, can lead to brain damage along with other health issues. </p><p>This is due to the ionizing radiation which can damage brain cells directly or cause changes at the cellular level.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24240",
+   "question": "<p>Which of the following will produce a solution with pH less than 7 at equivalent point?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;HNO<sub>3</sub> +NaOH</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">H<sub>2</sub>SO<sub>4</sub> + KOH</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">HCL +Mg (OH)<sub>2</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">HNO<sub>3</sub> + KOH</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Hydrochloric acid (HCl) is a strong acid and magnesium hydroxide (Mg(OH)2) is a weak base. </p><p>When a strong acid reacts with a weak base, the resulting solution is acidic, meaning the pH will be less than 7 at the equivalence point.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24241",
+   "question": "<p>The number of hydroxonium ions produced by one molecule of an acid in aqueous solution is its</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">basicity</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">acid strength</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">pH</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">concentration</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The basicity of an acid refers to the number of hydroxonium ions (H3O+) produced by one molecule of the acid in aqueous solution. </p><p>It indicates how many replaceable hydrogen ions are present in a molecule of the acid.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24242",
+   "question": "<p>A major factor considered in selecting a suitable method for preparing a simple salt is its</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Crystalline from</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">melting point</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;reactivity with dilute acids</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;solubility in water</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>When preparing a simple salt, solubility in water is a crucial factor as it determines how well the salt can be purified from a solution by crystallization.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24243",
+   "question": "<p>The oxidation number of boron in NaBH 4 is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">-3</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;-1</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;+1</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">+3</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In NaBH4, Na is +1 and hydrogen is present as hydride, -1. So +1 + x + 4(-1) = 0, giving x = +3 for boron.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24244",
+   "question": "<p>Na<sub>2</sub>O<sub>2(s)</sub>+H<sub>2</sub>O<sub>(1)</sub>&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">→ NaOH<sub>(s)</sub>+O<sub>2(g)</sub></span></p><p>The substance that is oxidized in the reaction above is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Na<sub>2</sub>O<sub>2(s)</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">NaOH<sub>(aq)</sub></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">H2O<sub>(1)</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;O<sub>2(g)</sub></span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the reaction Na<sub>2</sub>O<sub>2</sub> (sodium peroxide) + H<sub>2</sub>O → NaOH (sodium hydroxide) + O<sub>2</sub>, the substance being oxidized is sodium peroxide (Na<sub>2</sub>O<sub>2</sub>). </p><p>Oxidation involves the loss of electrons, and here, oxygen in Na<sub>2</sub>O<sub>2 </sub>changes from a -1 oxidation state (in Na<sub>2</sub>O<sub>2</sub>) to 0 in O<sub>2</sub>, indicating that it has lost electrons.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24245",
+   "question": "<p>A metal M displaces zinc from ZnCl solution</p><p>This shows that</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">electrons flow from zinc to M</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">M is more electropositive than zinc</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">M is more electronegative than zinc</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;zinc is more electropositive than M</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>If a metal M displaces zinc from ZnCl2 solution, it means that M is more electropositive (or less electronegative) than zinc. </p><p>Being more electropositive means that M has a greater tendency to lose electrons compared to zinc, allowing it to replace zinc in the compound by taking up the position in the ionic lattice.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24246",
+   "question": "<p>An increase in entropy can best be illustrated by</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;mixing of gases</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">freezing of water</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">the condensation of vapour</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">solidifying candle wax</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;Entropy is a measure of the randomness or disorder within a system.</p><p> When gases mix, their molecules disperse into a more random and disordered state, increasing the entropy of the system. </p><p>This makes mixing of gases the best illustration of an increase in entropy among the options given.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24247",
+   "question": "<p>The highest rate of production of carbon (lV) oxide can be achieved using</p>",
+   "option": {
+    "a": "<p>0.05 mol -3HCI and 5g powdered CaCO<sub>3</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;0.05 mol -3HCI and 5g lump CaCO<sub>3</sub></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.10 mol -3HCI and 5g powdered CaCO<sub>3</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.025 mol -3HCI and 5g powdered CaCO<sub>3</sub></span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The rate of a chemical reaction depends on the concentration of reactants and the surface area of solids involved in the reaction.</p><p>Using a higher concentration of HCl (0.10 mol vs. 0.05 mol or 0.025 mol) and powdered CaCO3 (which has a greater surface area than lump CaCO3) increases the rate at which the reaction occurs, thus maximizing the production rate of CO2 (carbon (IV) oxide).<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24248",
+   "question": "<p>A piece of filter paper moistened with lead (ii) ethanoate solution turns black when the paper is dropped into a gas likely to be</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">sulphur(IV) oxide</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">hydrogen chloride</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sulphur(VI) oxide</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">hydrogen sulphide</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Lead (II) ethanoate reacts with hydrogen sulphide gas (H2S) to form lead sulphide (PbS), which is a black precipitate. </p><p>This reaction is used as a test for the presence of hydrogen sulphide in the air.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24249",
+   "question": "<p>Which of the following gases has a characteristic pungent smell, turns red litmus paper blue and forms dense white fumes with hydrogen chloride gas?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;N<sub>2</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">N<sub>2</sub>O</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">CI<sub>2</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">NH<sub>3</sub></span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Ammonia (NH3) is known for its pungent smell and alkaline properties, which can turn red litmus paper blue.</p><p> It also reacts with hydrogen chloride (HCl) gas to form ammonium chloride (NH4Cl), which appears as dense white fumes.</p><p> This reaction is a classic demonstration of the formation of a solid salt from the reaction of two gases.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24250",
+   "question": "<p>Commercial bleaching can be carried out using</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">sulphur (IV) oxide and ammonia</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">hydrogen sulphide and chlorine</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">chlorine and sulphur (IV) oxide</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">ammonia and chlorine</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Chlorine is a strong bleaching agent used in large scale commercial applications.</p><p> It can react with sulfur dioxide (sulphur IV oxide) to form products that are effective in bleaching.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24251",
+   "question": "<p>Mineral acids are usually added to commercial hydrogen peroxide to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">oxidize it</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">decompose it</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">minimize its decomposition</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">reduce it to water and oxygen</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Mineral acids such as sulfuric acid or phosphoric acid are often added to hydrogen peroxide to stabilize it. </p><p>This minimizes its decomposition, allowing it to retain its effectiveness as an oxidizing agent over time.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24252",
+   "question": "<p>Which of the following compounds will burn with a brick-red colour in a non-luminous Bunsen flame?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;LiCI</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">NaCl</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">CaCl<sub>2</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">MgCl<sub>2</sub></span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Calcium compounds, such as calcium chloride, impart a brick-red color to a flame. </p><p>This is a characteristic flame test color for calcium.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24253",
+   "question": "<p>The purest form of iron which contains only about 0.1% carbon is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;pig iron</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">wrought iron</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">cast iron</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">iron pyrite</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Wrought iron is the purest form of iron available commercially and contains the least amount of carbon, typically around 0.1%.</p><p> It is known for its ductility and malleability.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24254",
+   "question": "<p>A common characteristic between zinc and the other transition elements is the ability to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">have variable oxidation states</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">from complex ions</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">act as a catalyst</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">from coloured ions</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Zinc, like many other transition elements, can form complex ions. </p><p>These are compounds where zinc is at the center of a coordination complex with other molecules or ions surrounding it. </p><p>While zinc typically shows less variability in oxidation states and less coloration in its compounds compared to other transition metals, its ability to form complex ions is notable and aligns it with the general behavior of transition metals. </p><p>This characteristic is more universally applicable to zinc and other transition elements compared to the options regarding variable oxidation states and colored ions.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24255",
+   "question": "<p>Which of the following metals is the least reactive?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Pb</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Sn</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Hg</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Au</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Gold (Au) is the least reactive metal among the options given. </p><p>It is well known for its stability and resistance to corrosion and oxidation, which makes it valuable for use in jewelry and electronics.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24256",
+   "question": "<p>Geometric isomerism can exist in</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">hex-3-ene</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">hexane</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">prop-l-ene</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3-methyl but -l-ene</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Hex-3-ene is capable of displaying geometric isomerism.</p><p> It contains a double bond at the third carbon, and each carbon of the double bond has two different groups attached, allowing for cis and trans configurations.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24257",
+   "question": "<p>Alkanals can be distinguished from alkanones by the reaction with</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">sudan lll stain</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">starch iodide paper</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">lithium tetrahydrido aluminate (lll)</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">fehling's solution</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Fehling's solution is used to distinguish aldehydes (alkanals) from ketones (alkanones). </p><p>Aldehydes will react with Fehling's solution to form a red precipitate, while ketones do not react under the same conditions.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24258",
+   "question": "<p>The isomers of C<sub>3</sub>H<sub>8</sub>O a<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">r</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">e</span></p>",
+   "option": {
+    "a": "<p>1 - propanol and 2 - propanol</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1 - propanol and 1 - propanol</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2 - propanol and 2 - propanone</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2 - propanol and 1 - propanol</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The isomers of C<sub>3</sub>H<sub>8</sub>O include 1-propanol (a primary alcohol) and 2-propanol (a secondary alcohol). </p><p>These are structural isomers, meaning they have the same molecular formula but different structures or arrangements of atoms.&nbsp;</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24259",
+   "question": "<p>Carbohydrates are large molecules with the molecular formula C<sub>x</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(H<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O)<sub>y</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">. In which of the following pairs is x not equal to y?</span></p>",
+   "option": {
+    "a": "<p>glucose and starch</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">maltose and starch</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sucrose and fructose</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">galactose and starch</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In the case of sucrose and fructose, the molecular formulae are different in terms of the ratio of carbon to water molecules. </p><p>Sucrose is a disaccharide composed of glucose and fructose (C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>), where the formula does not follow the C<sub>x</sub>(H<sub>2</sub>O)y pattern exactly because of the loss of a water molecule during the formation.</p><p> Fructose alone follows the formula C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, showing a direct correspondence between carbon and water molecules, but in combination as sucrose, x does not equal y.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24260",
+   "question": "<p>The saponification of an alkanoate to produce soap and alkanol involves</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">dehydration</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">esterification</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">hydrolysis</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">oxidation</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Saponification is the reaction of a fat or oil with a base to form soap.</p><p> This process involves the hydrolysis of ester bonds in the fat/oil molecules, which breaks down into glycerol (alkanol) and soap (a salt of the fatty acid).<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24261",
+   "question": "<p>2 - methyl propan -2- ol is an example of a</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">primary alkanol</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">secondary alkanol</span><br></p>",
+    "c": "<p>t<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">ertiary alkanol</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">quartenary alkanol</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>2-methylpropan-2-ol (also known as isobutanol) has the OH group bonded to a carbon atom that is itself directly bonded to three other carbon atoms, making it a tertiary alcohol.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24262",
+   "question": "<p>Ethanol reacts with concentrated tetraoxosulphate (V) acid at a temperature above 170<sup>o</sup>C to form</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">ethanone</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ethene</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">ethyne</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">ethanal</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>When ethanol is heated with concentrated sulfuric acid (tetraoxosulphate V), it dehydrates to form ethene. </p><p>This is a dehydration reaction, a common chemical reaction involving the loss of a water molecule from the reacting molecule.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24263",
+   "question": "<p>An example of oxidation - reduction enzyme is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">amylase</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">protease</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">lipase</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">dehydrogenase</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Dehydrogenases are a class of enzymes that catalyze the removal of hydrogen atoms from a substrate, involving electron transfer and thus are involved in oxidation-reduction (redox) reactions.</p><p> They are crucial in various metabolic processes, unlike amylase, protease, and lipase, which do not typically participate in redox reactions.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24375",
+   "question": "<p>50 cm<sup>3</sup>&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">of gas was collected over water at 10ºC and 765 mm Hg. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the volume of the gas at s.t.p. if the saturated vapour pressure of water at 10ºC is 5mm Hg</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">49.19 cm<sup>3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">48.87 cm</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\"><sup>3</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">48.55 cm<sup>3</sup></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">48.23 cm<sup>3</sup></span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24378",
+   "question": "<p>CO<sub>(g) </sub>+ H<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O<sub>(g)</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">→ CO<sub>2(g)</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ H<sub>2(g)</sub></span></p><p>Calculate the standard heat change of the reaction above, if the standard enthalpies of formation of CO<sub>2(g)</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, H<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O<sub>(g)</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;and CO<sub>(g)</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;in kJmol<sup>−1</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">are - 394, -242 and - 110 respectively.</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">+ 262 KJ mol <sup>-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;- 262 KJ mol <sup>-1</sup></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;+ 42 KJ mol <sup>-1</sup></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;- 42 KJ mol <sup>-1</sup></span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>dH = sum dHf(products) - sum dHf(reactants) = (-394 + 0) - (-110 + -242) = -394 + 352 = -42 kJ/mol.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24379",
+   "question": "<p>A compound contains 40.0% C, 6.7% H 53.3% O. If the molecular mass of the compound is 180, its molecular formula is [C =12, H =1,O]</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">CH<sub>2</sub>O</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>3</sub>H<sub>6</sub>O<sub>3</sub></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;C<sub>6</sub>H<sub>6</sub>O<sub>3</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></span><br></p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48376",
+   "question": "<p>2H2(g) + O2(g) → 2H2 O(g)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the reaction above, what volume of hydrogen would be left over when 300 cm<sup>3</sup> of oxygen and 1000 cm<sup>3</sup> of hydrogen are exploded in a sealed tube?</span></p>",
+   "option": {
+    "a": "<p>200cm<sup>3</sup></p>",
+    "b": "<p>400cm<sup>3</sup></p>",
+    "c": "<p>600cm<sup>3</sup></p>",
+    "d": "<p>700cm<sup>3</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>From the equation:</p><p>2H₂ + O₂ → 2H₂O</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ratio of H₂ : O₂ = 2 : 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So 1 volume of O₂ reacts with 2 volumes of H₂.</span></p><p>For 300 cm³ of O₂, hydrogen needed = 2 × 300 = 600 cm³.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given hydrogen = 1000 cm³.</span></p><p>Leftover hydrogen = 1000 − 600 = 400 cm³.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48377",
+   "question": "<p>What number of moles of Cu<sup>2+</sup> will be deposited by 360 coulombs of electricity?</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[f = 96500 C mol -1]</span></p>",
+   "option": {
+    "a": "<p>5.36 x 10<sup>-4</sup> mole</p>",
+    "b": "<p>1. 87 x 10 10<sup>-3</sup> mole</p>",
+    "c": "<p>9. 35 x 10<sup>-4</sup> mole</p>",
+    "d": "<p>3. 73 x 10<sup>-3</sup> mole</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Use Faraday’s law:</p><p>moles of electrons = Q / F</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 360 / 96500 ≈ 3.73 × 10⁻³ mol e⁻</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For Cu²⁺:</span></p><p>Cu²⁺ + 2e⁻ → Cu</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So 2 moles of electrons deposit 1 mole of Cu²⁺.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Moles of Cu²⁺ = (3.73 × 10⁻³) ÷ 2 ≈ 1.87 × 10⁻³ mol</span></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48378",
+   "question": "<p>How many atoms are present in 6.0g of magnesium?</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[mg=24, NA=6.02<sup>23</sup>×10</span><span style=\"letter-spacing: 0.0312rem;\"><span style=\"font-size: 0.875rem;\">&nbsp;mol<sup>-1</sup>]</span></span></p>",
+   "option": {
+    "a": "<p>1.20×10<sup>22</sup></p>",
+    "b": "<p>2.41×10<sup>23</sup></p>",
+    "c": "<p>1.51×10<sup>23</sup></p>",
+    "d": "<p>3.02×10<sup>23</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Moles of Mg = mass ÷ molar mass = 6 ÷ 24 = 0.25 mol.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Number of atoms = moles × Avogadro’s number.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0.25 × 6.02 × 10²³</span></p><p>= 1.505 × 10²³ ≈ 1.51 × 10²³</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

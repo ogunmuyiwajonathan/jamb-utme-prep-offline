@@ -2,7 +2,7 @@
  "subject": "biology",
  "year": 2005,
  "fetchedAt": "2026-12-02T11:03:22.484805+00:00",
- "count": 38,
+ "count": 68,
  "data": [
   {
    "id": "4fadc560-dd04-46d2-8ac7-4d6e8b9503e1",
@@ -607,6 +607,486 @@
    },
    "answer": "c",
    "solution": "",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39798",
+   "question": "<p>The hyphal wall of fungi is rigid owing to the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cell wall</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Lignin</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Cellulose</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Chitin</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The hyphal wall of fungi is rigid because it contains chitin, a strong structural polysaccharide that provides strength and support.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39800",
+   "question": "<p>An example of a radially symmetric organism is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Planera</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Hydra</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Tape worm</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Round worm</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Hydra has radial symmetry, meaning its body parts are arranged around a central axis. </p><p>The others are bilaterally symmetric.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39802",
+   "question": "<p>I. Rattus rattus II. Agama agama III. Bufo regularis IV. Tilipia zilli</p><p>The order of evolutionary advancement to the above vertebrates is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I, II, III, IV</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I, IV, III, II</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">II, III, IV, I</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">IV, III, II, I</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Evolutionary advancement in vertebrates follows this order:</p><p>Fish → Amphibians → Reptiles → Mammals.</p><p>So, Tilapia (IV) → Bufo (III) → Agama (II) → Rattus (I).</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39803",
+   "question": "<p>From the diagram above, the angle between the parts labelled II and III is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Bud</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Node</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Internode</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Axil</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The axil is the angle between a leaf (III) and the stem (II), where an axillary bud is usually found.</p>",
+   "image": "images/jambpro_biology_74df836d8b17d931.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39804",
+   "question": "<p>The part of the plant where photosynthesis is least likely to take place is</p>",
+   "option": {
+    "a": "<p>I</p>",
+    "b": "<p>II</p>",
+    "c": "<p>III</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Label IV represents the root, which is underground and lacks chlorophyll</p><p>So photosynthesis does not occur there.</p>",
+   "image": "images/jambpro_biology_74df836d8b17d931.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39806",
+   "question": "<p>The blackfly is a vector of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Malaria</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Trypanosomiasis</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Onchocerciasis</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Yellow fever</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The blackfly (Simulium species) transmits Onchocerca volvulus, the parasite that causes onchocerciasis (river blindness).</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39809",
+   "question": "<p>In the root vascular system, the stele is directly surrounded by the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pericycle</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Cortex</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Endodermis</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Parenchyma</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In roots, the endodermis is the innermost layer of the cortex, and it directly surrounds the stele (vascular cylinder).</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39810",
+   "question": "<p>From the diagram above, the part labelled IV represents the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Colon</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ileum</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Caecum</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Duodenum</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Label IV points to the duodenum, the first part of the small intestine</p><p>This curves around the pancreas and receives bile and pancreatic juice for digestion.</p>",
+   "image": "images/jambpro_biology_e0d6727ccb47a6c7.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39811",
+   "question": "<p>From the diagram above, the bile is stored in the part labelled</p>",
+   "option": {
+    "a": "<p>I</p>",
+    "b": "<p>II</p>",
+    "c": "<p>III</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Bile is stored in the gall bladder, and in the diagram the gall bladder is labelled II (the small sac under the liver).</p>",
+   "image": "images/jambpro_biology_e0d6727ccb47a6c7.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39812",
+   "question": "<p>The only vein that carries pure oxygenated blood is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Renal vein</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pulmonary vein&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Hepatic vein</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Sciatic vein</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The pulmonary vein carries oxygenated blood from the lungs to the left atrium.</p><p>Most other veins carry deoxygenated blood.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39814",
+   "question": "<p>The mammalian lung is made air-tight by the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pleural cavity</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Mucous membrane</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Pleural membrane</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Diaphragm</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The pleural membrane surrounds the lungs and seals them within the chest, helping keep them airtight and allowing smooth movement during breathing.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39815",
+   "question": "<p>A test tube containing yeast in a glucose solution containing alkaline pyrogallol. </p><p>The bubbles of carbon (IV) oxide produced indicate that the yeast cells are</p>",
+   "option": {
+    "a": "<p>Respiring in the absence of oxygen</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Liberating oxygen on their own</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Living and consuming oxygen</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Being killed by the alcohol produced</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Alkaline pyrogallol absorbs oxygen, so no oxygen is available in the test tube. </p><p>The release of carbon (IV) oxide bubbles shows the yeast is carrying out anaerobic respiration (fermentation).</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39820",
+   "question": "<p>From the diagram above, the structure labelled I originates from the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Liver</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Kidney</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Small intestine</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Stomach</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The structure labelled I is the ureter, and it originates from the kidney, carrying urine from the kidney to the urinary bladder.</p>",
+   "image": "images/jambpro_biology_9306ce2c29837e07.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39821",
+   "question": "<p>From the diagram above , Birth control by vasectomy is achieved by severing the structure labelled</p>",
+   "option": {
+    "a": "<p>I</p>",
+    "b": "<p>II</p>",
+    "c": "<p>III</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Vasectomy is done by cutting the vas deferens (sperm duct) so sperm cannot pass from the testes to the urethra.</p><p> In the diagram, the vas deferens is labelled III.</p>",
+   "image": "images/jambpro_biology_9306ce2c29837e07.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39822",
+   "question": "<p>The main function of the structure labelled I is to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Store food for the young plant</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pull the young shoot above the ground</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Store water for the seedling</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Protect the young plumule</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The labelled I is the hooked part of the young shoot (hypocotyl/plumule hook).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It bends as the seedling pushes through the soil, shielding the delicate plumule from damage.</span></p>",
+   "image": "images/jambpro_biology_50c5d90e81156162.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39823",
+   "question": "<p>The type of germination illustrated is termed</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Hypogeal</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Epicotyl</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Epigeal</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Hypocotyl</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In epigeal germination, the hypocotyl elongates and lifts the cotyledons above the soil surface, as shown in the diagram.</p>",
+   "image": "images/jambpro_biology_50c5d90e81156162.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39824",
+   "question": "<p>From the diagram above, the structure labelled I is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Incus</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Malleus</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Hammer</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Stapes</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The structure labelled I is the malleus (hammer), the ossicle attached to the eardrum.</p><p>This transmits sound vibrations to the incus.</p>",
+   "image": "images/jambpro_biology_d9c9d2901456c9bd.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39825",
+   "question": "<p>A function of the part labelled II is to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Equalize pressure on both sides of the tympanum</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Conduct sound waves to the brain</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Help the animal maintain balance or posture</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Transform sound waves into electric impulses</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The part labelled II is the cochlea.</p><p> It contains sensory cells (organ of Corti) that convert sound vibrations into nerve (electrical) impulses.</p>",
+   "image": "images/jambpro_biology_d9c9d2901456c9bd.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39827",
+   "question": "<p>From the diagram above, the optimal temperature for breeding cockroaches is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">15<span style=\"font-size: 10.5px;\"><sup>O</sup></span>C</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">19<sup>o</sup>C</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">24<sup>o</sup>C</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">33<sup>o</sup>C</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>At 24°C, the graph shows the highest increase in the number of cockroaches over time,</p><p>This means breeding is most successful at this temperature.</p>",
+   "image": "images/jambpro_biology_cff37b65f4f98b9d.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39829",
+   "question": "<p>Evaporation and transpiration are respectively represented by the components labelled</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I and II</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II and III</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">III and IV</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">IV and I</span></p>"
+   },
+   "answer": "a",
+   "solution": "<ul><li>I shows evaporation (water vapour rising from the ocean into the atmosphere).</li><li>II shows transpiration (water vapour released from plant leaves into the atmosphere).</li></ul>",
+   "image": "images/jambpro_biology_984f5d70fbfd8ac8.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39830",
+   "question": "<p>The main reservoir of water in the circle is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cloud</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Groundwater</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Plant</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Ocean</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The ocean holds the largest amount of water on Earth, so it is the main reservoir in the water cycle.</p>",
+   "image": "images/jambpro_biology_984f5d70fbfd8ac8.jpg",
+   "examyear": "2005",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39831",
+   "question": "<p>The Mambila plateau is a unique Nigerian biome located in</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Plateau state</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Borno state</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Taraba state</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Benue state</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Mambilla Plateau is located in Taraba State (around Sardauna LGA, near the Cameroon border).</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39833",
+   "question": "<p>The population density of Tridex in an abandoned square farm land of side 200 m was found to be 5 plants per m<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The population size of the plant on the farm is</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">10</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">1000</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">40000</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">200000</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Area of the farm = 2<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">00 × 200</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 40,000m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span></p><p>Population size = density × area </p><p>=&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5 × 40,000</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=200,000 plants.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39834",
+   "question": "<p>Secondary succession is much faster than primary succession because</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pioneer colonizers are more in number</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Soil is already present</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Secondary seres require less nutrients</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Species competition is increased</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Secondary succession is faster because soil (with nutrients, microorganisms, and seeds) already exists, unlike primary succession, where soil must first form.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39836",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The importance of practising crop rotation in agriculture is to</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Maintain soil fertility</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Improve the nutritional value of crops</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Control soil erosion</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Ensure the growth of crops</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Crop rotation prevents the soil from being exhausted of the same nutrients and can include legumes that add nitrogen, helping to maintain soil fertility.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39839",
+   "question": "<p>Which of the following is the best explanation for a child who is phenotypically short and born to two tall parents</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">The father possesses a gene for shortness</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The mother possesses a gene for shortness</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Nature makes the child short</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Both parents possess the gene for shortness</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The tall parents can be heterozygous (Tt)—they look tall but carry a recessive shortness (t) gene. </p><p>If the child inherits tt, the child will be short.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39840",
+   "question": "<p>A yellow maize is crossed with a white maize, and the first filial generation produce yellow maize only. </p><p>The white trait is said to exhibit ?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Dominance</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Recessiveness</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Codominance</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Incomplete dominance</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Since all the F<sub>1 </sub>offspring are yellow, the yellow trait is dominant.</p><p> Therefore, the white trait is recessive and does not show in the first filial generation.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39843",
+   "question": "<p>When an animal has a dark-coloured dorsal surface and a light-colouration ventral surface, this is an adaptation called</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Concealment colouration</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Countershading</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Colour blending</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Disruptive colouration</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Countershading means the back (dorsal side) is darker and the belly (ventral side) is lighter, helping the animal blend in when viewed from above or below.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39844",
+   "question": "<p>The only caste in the termite colony whose members can feed themselves is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Reproductives</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Workers</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Nymphs</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Soldiers</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Workers can feed themselves and also feed the soldiers, nymphs, and reproductives</p><p> because those other castes depend on them for food.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39845",
+   "question": "<p>An evidence of a common ancestral for fishes, amphibians, reptiles, birds, and mammals is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Possession of wings by birds and bats</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Cold-bloodedness of fishes, amphibians, and reptiles</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Presence of gill clefts in vertebrate embryos</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Possession of scales by fish and reptiles</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Gill clefts appear in the embryos of many vertebrates.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">showing a shared developmental pattern evidence that they evolved from a common ancestor.</span></p>",
    "image": null,
    "examyear": "2005",
    "subject": "biology",

@@ -1,0 +1,776 @@
+{
+ "subject": "chemistry",
+ "year": 2002,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 48,
+ "data": [
+  {
+   "id": "jambpro_chemistry_42728",
+   "question": "<p>A compound contains 31.91% potassium, 28.93% chlorine and the rest oxygen. What is the chemical formula of the compound?</p><p>[K = 39, Cl = 35.5, O = 16]</p>",
+   "option": {
+    "a": "<p>KClO<sub>4</sub></p>",
+    "b": "<p>&nbsp;KClO</p>",
+    "c": "<p>KClO<sub>2</sub></p>",
+    "d": "<p>KClO<sub>3</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Convert % to moles</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxygen % = 100 − (31.91 + 28.93) = 39.16%</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 2: Simplest ratio</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Divide by smallest (0.815):</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">K : Cl : O</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1 : 1 : 3&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Formula = KClO₃</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42740",
+   "question": "<p>The formula CH<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O for ethanoic acid is regarded as its</span></p>",
+   "option": {
+    "a": "<p>Molecular formula</p>",
+    "b": "<p>General formula</p>",
+    "c": "<p>&nbsp;Empirical formula</p>",
+    "d": "<p>Structural formula</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The formula CH₂O for ethanoic acid (actual molecular formula C₂H₄O₂) represents its empirical formula.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ethanoic acid has:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molecular formula: C₂H₄O₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Simplest whole-number ratio of atoms: CH₂O</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42743",
+   "question": "<p>A little quantity of trichloromethane (b.pt 60<sup>0</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C) was added to a large quantity of ethanol (b.pt 78<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C). </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The most probable boiling point of the resultant mixture is from</span></p>",
+   "option": {
+    "a": "<p>69<sup>0</sup>C - 70<sup>0</sup>C</p>",
+    "b": "<p>70<sup>0</sup>C – 74<sup>0</sup>C</p>",
+    "c": "<p>&nbsp;82<sup>0</sup>C – 84<sup>0</sup>C</p>",
+    "d": "<p>60<sup>0</sup>C – 78<sup>0</sup>C</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A small quantity of trichloromethane (boiling point 60°C) added to a large quantity of ethanol (boiling point 78°C) </p><p>will produce a mixture whose boiling point is:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Closer to the boiling point of the major component (ethanol).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Slightly lower than 78°C because trichloromethane has a lower boiling point.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the boiling point will lie between 70°C and 74°C, since it must be:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Lower than 78°C</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Not as low as 60°C (because only a small amount was added)</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42744",
+   "question": "<p>The chromatography separation of ink is based on the ability of the components to?</p>",
+   "option": {
+    "a": "<p>React with solvent</p>",
+    "b": "<p>React with each other</p>",
+    "c": "<p>Dissolve in each other in the column</p>",
+    "d": "<p>Move at different speeds in the column</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Chromatography works because different components of a mixture have different attractions to the stationary and mobile phases.</p><p>Some components dissolve more in the solvent and move faster with it.</p><p>Others stick more strongly to the stationary phase and move more slowly.</p><p>Because they move at different speeds, they separate from one another.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42747",
+   "question": "<p>In the reaction E+F ↔ G+H, the backward reaction is favoured if the concentration of?</p>",
+   "option": {
+    "a": "<p>&nbsp;F is increased</p>",
+    "b": "<p>&nbsp;E is increased</p>",
+    "c": "<p>&nbsp;E is reduced</p>",
+    "d": "<p>G is reduced</p>"
+   },
+   "answer": "c",
+   "solution": "<p>For the reaction E + F ↔ G + H, according to Le Chatelier’s principle:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Increasing reactants (E or F) favors the forward reaction.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Increasing products (G or H) favors the backward reaction.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Reducing reactants shifts the equilibrium to produce more reactants (backward direction).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If E is reduced, the system shifts backward to replace E.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42751",
+   "question": "<p>What amount of mercury would be liberated if the same quantity of electricity that liberates 0.65g of zinc is applied?</p>",
+   "option": {
+    "a": "<p>2.01g</p>",
+    "b": "<p>1.00g</p>",
+    "c": "<p>&nbsp;4.02g</p>",
+    "d": "<p>8.04g</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Use Faraday’s laws of electrolysis:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For the same quantity of electricity, the mass liberated is proportional to the equivalent mass.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>For:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Zinc (Zn²⁺): Atomic mass = 65, Valency = 2</span></p><p>Equivalent mass = 65 ÷ 2 = 32.5</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mercury (Hg²⁺): Atomic mass = 201, Valency = 2</span></p><p>Equivalent mass = 201 ÷ 2 = 100.5</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now compare:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42755",
+   "question": "<p>Which of the following equations show that a reaction is in equilibrium?</p>",
+   "option": {
+    "a": "<p>&nbsp;ΔG &lt; O</p>",
+    "b": "<p>ΔG = ΔH – TΔS</p>",
+    "c": "<p>ΔG &gt; O</p>",
+    "d": "<p>&nbsp;ΔG = O</p>"
+   },
+   "answer": "d",
+   "solution": "<p>At equilibrium, a reaction has no net change because the forward and reverse reaction rates are equal. </p><p>ΔG represents the Gibbs free energy change, which measures spontaneity. </p><p>When ΔG &lt; 0, the reaction proceeds forward spontaneously; when ΔG &gt; 0, it favors the reverse. </p><p>Only when ΔG = 0 is the system stable, meaning it is at equilibrium.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42760",
+   "question": "<p>PCl5(g) ↔ PCl3(g) + Cl2(g)</p><p>In the reaction above, a decrease in pressure will?</p>",
+   "option": {
+    "a": "<p>Decelerate the reaction</p>",
+    "b": "<p>&nbsp;Increase the yield of PCl<sub>3</sub></p>",
+    "c": "<p>Increase the yield of PCl<sub>5</sub></p>",
+    "d": "<p>&nbsp;Accelerate the reaction</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The reaction has 1 mole of PCl5 on the left and 2 moles of gas on the right. </p><p>Decreasing pressure favors the side with more gas to restore balance, according to Le Chatelier’s Principle. </p><p>Therefore, the equilibrium shifts toward the products, PCl3 and Cl2. This increases the yield of PCl3.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42767",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When H<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S is passed into a solution of iron (III) chloride, the solution turns</span></p>",
+   "option": {
+    "a": "<p>Pale green</p>",
+    "b": "<p>Pale red</p>",
+    "c": "<p>&nbsp;Brown</p>",
+    "d": "<p>Colourless</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When H₂S is passed into a solution of iron(III) chloride, it provides S²⁻ ions in solution. </p><p>These sulfide ions react with Fe³⁺ ions from FeCl₃. </p><p>The reaction forms iron(III) sulfide (Fe₂S₃). Iron(III) sulfide is insoluble in water and appears as a brown precipitate. </p><p>Therefore, the solution turns brown.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42770",
+   "question": "<p>The Arrhenius equation expresses the relationship between the speed of a reaction and its?</p>",
+   "option": {
+    "a": "<p>Molecular collision</p>",
+    "b": "<p>&nbsp;Heat of reaction</p>",
+    "c": "<p>&nbsp;Catalyst</p>",
+    "d": "<p>Activation energy</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Arrhenius equation is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">k=Ae<sup>_Ea/rt</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, where&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E<sub>a&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Is the activation energy. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It shows how the reaction rate depends on temperature and the energy barrier. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A higher activation energy means fewer molecules can react, slowing the reaction. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the equation relates the speed of a reaction to its activation energy.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42771",
+   "question": "<p>When dissolved in water, NaOH flakes show?</p>",
+   "option": {
+    "a": "<p>&nbsp;An endothermic change</p>",
+    "b": "<p>An exothermic change</p>",
+    "c": "<p>&nbsp;A slow reaction</p>",
+    "d": "<p>A rapid reaction</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When NaOH flakes dissolve in water:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The process releases a lot of heat because hydration of Na⁺ and OH⁻ ions is highly exothermic.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The dissolution is therefore accompanied by an exothermic change.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42772",
+   "question": "<p>Cu<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S(s) + O<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) → 2CU(s) + SO<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g)</span></p><p>What is the change in the oxidation number of copper in the reaction above?</p>",
+   "option": {
+    "a": "<p>+1 to 0</p>",
+    "b": "<p>&nbsp;0 to +2</p>",
+    "c": "<p>&nbsp;+2 to +1</p>",
+    "d": "<p>&nbsp;0 to +1</p><div><br></div>"
+   },
+   "answer": "a",
+   "solution": "<p>In Cu₂S, each copper atom has an oxidation number of +1.</p><p> In elemental copper (Cu), the oxidation number is 0. </p><p>During the reaction, copper gains electrons and is reduced. </p><p>Therefore, the change in oxidation number of copper is from +1 to 0.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42773",
+   "question": "<p>The product of the electrolysis of dilute sodium hydroxide using platinum electrodes are?</p>",
+   "option": {
+    "a": "<p>Hydrogen and oxygen gases</p>",
+    "b": "<p>Water and hydrogen gas</p>",
+    "c": "<p>Water and sodium metal</p>",
+    "d": "<p>Sodium metal and oxygen gas</p>"
+   },
+   "answer": "a",
+   "solution": "<p>During electrolysis of dilute NaOH, water undergoes reactions at the electrodes.</p><p> At the cathode, water is reduced to hydrogen gas.</p><p> At the anode, hydroxide ions are oxidized to oxygen gas. </p><p>Sodium metal is not formed because it reacts immediately with water, so the products are hydrogen and oxygen gases.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42774",
+   "question": "<p>The solubility of a salt of molar mass 101g at 20<sup>0</sup>C is 0.34 mol dm<sup>_3</sup>. </p><p>If 3.40g of the salt is dissolved completely in 250cm3 of water in a beaker, the resulting solution is</p>",
+   "option": {
+    "a": "<p>&nbsp;A suspension</p>",
+    "b": "<p>Saturated</p>",
+    "c": "<p>Unsaturated</p>",
+    "d": "<p>Supersaturated</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Let's solve this step by step.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of salt = 101 g/mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Solubility at 20°C = 0.34 mol/dm³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass of salt dissolved = 3.40 g</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Volume of water = 250 cm³ = 0.250 dm³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Convert mass to moles</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 2: Calculate concentration in solution</p><p></p><p>Step 3: Compare with solubility</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Solubility = 0.34 mol/dm³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Actual concentration = 0.135 mol/dm³ &lt; 0.34 mol/dm³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since the concentration is less than the solubility, the solution is unsaturated.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42775",
+   "question": "<p>Tetraoxosulphate (VI) acid burns the skin by?</p>",
+   "option": {
+    "a": "<p>&nbsp;Hydrolysis</p>",
+    "b": "<p>&nbsp;Hydration</p>",
+    "c": "<p>&nbsp;Heating</p>",
+    "d": "<p>Dehydration</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Tetraoxosulphate(VI) acid (H₂SO₄) is a strong dehydrating agent.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It removes water from organic compounds like sugars and skin cells.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This removal of water causes charring and burns on the skin.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So, the burning effect is due to its dehydrating action.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42776",
+   "question": "<p>When a salt loses its water of crystallization to the atmosphere on exposure, the process is said to be?</p>",
+   "option": {
+    "a": "<p>&nbsp;Efflorescence</p>",
+    "b": "<p>Deliquescence</p>",
+    "c": "<p>&nbsp;Effervescence</p>",
+    "d": "<p>Fluorescence</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Efflorescence happens when a hydrated salt loses its water of crystallization to the air.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The water inside the crystal is loosely held and can escape easily. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">As a result, the salt appears dry or powdery on the surface. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This process does not involve chemical change; it is purely physical. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Examples of salts that show efflorescence are Na₂CO₃·10H₂O and CuSO₄·5H₂O.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42777",
+   "question": "<p>Three drops of a 1.0 mol dm<sup>-3</sup> solution of NaOH are added to 20 cm3 of a solution of pH 8.4. The pH of the resulting solution will?</p>",
+   "option": {
+    "a": "<p>&nbsp;Close to that of pure water</p>",
+    "b": "<p>Unaltered</p>",
+    "c": "<p>&nbsp;Greater than 8.4</p>",
+    "d": "<p>Less than 8.4</p><div><br></div>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Compare moles</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20 cm³ = 0.020 dm³.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Moles of OH⁻ added: each drop ≈ 0.05 cm³ (typical), so 3 drops ≈ 0.15 cm³ = 0.00015 dm³.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Moles of OH⁻ added = 1.0 × 0.00015 ≈ 1.5 × 10⁻⁴ mol.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Moles of OH⁻ in original solution</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">pH = 8.4 → pOH = 14 − 8.4 = 5.6</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[OH⁻] = 10⁻⁵.⁶ ≈ 2.51 × 10⁻⁶ mol/dm³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Moles in 0.020 dm³ = 2.51 × 10⁻⁶ × 0.020 ≈ 5.02 × 10⁻⁸ mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3: Compare effect</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Added OH⁻ (1.5 × 10⁻⁴ mol) ≫ original OH⁻ (5.02 × 10⁻⁸ mol)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The added NaOH dominates, so the solution becomes more basic.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42778",
+   "question": "<p>The substance least considered as a source of environmental pollution is?</p>",
+   "option": {
+    "a": "<p>&nbsp;Lead compounds</p>",
+    "b": "<p>Organophosphorous compounds</p>",
+    "c": "<p>Silicate minerals</p>",
+    "d": "<p>&nbsp;Uranium</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Lead compounds, organophosphorus compounds, and uranium are toxic and can contaminate air, water, and soil. </p><p>These substances can accumulate in living organisms, causing health hazards. </p><p>Silicate minerals, on the other hand, are chemically stable and naturally abundant in the environment. </p><p>They do not release harmful chemicals under normal conditions. </p><p>Therefore, silicate minerals are considered the least harmful and least likely to cause environmental pollution.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42779",
+   "question": "<p>The furring of kettles is caused by the presence in the water of?</p>",
+   "option": {
+    "a": "<p>&nbsp;Calcium tetraoxosulphate (VI)</p>",
+    "b": "<p>Calcium hydrogentrioxocarbonate (IV)</p>",
+    "c": "<p>&nbsp;Calcium hydroxide</p>",
+    "d": "<p>Calcium trioxocarbonate (IV)</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Furring of kettles happens due to hard water containing calcium bicarbonate.</p><p> The chemical name of calcium bicarbonate is calcium hydrogentrioxocarbonate (IV), Ca(HCO₃)₂. </p><p>When the water is heated, Ca(HCO₃)₂ decomposes into insoluble calcium carbonate (CaCO₃), water, and carbon dioxide.</p><p> The CaCO₃ forms a white, crusty deposit inside the kettle. This deposit is what is commonly called furring.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42780",
+   "question": "<p>The property which makes alcohol soluble in water is the?</p>",
+   "option": {
+    "a": "<p>Boiling point</p>",
+    "b": "<p>Hydrogen bonding</p>",
+    "c": "<p>Ionic character</p>",
+    "d": "<p>Covalent nature</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Alcohols dissolve in water because they have a hydroxyl (–OH) group.</p><p> The –OH group can form hydrogen bonds with water molecules. </p><p>These hydrogen bonds allow the alcohol and water molecules to mix well. </p><p>Longer hydrocarbon chains reduce solubility because they are nonpolar and repel water. </p><p>Therefore, hydrogen bonding is the main reason alcohols are soluble in water.</p><p><br></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42781",
+   "question": "<p>Steam changes the colour of anhydrous cobalt (II) chloride from?</p>",
+   "option": {
+    "a": "<p>Blue to pink</p>",
+    "b": "<p>White to red</p>",
+    "c": "<p>White to green</p>",
+    "d": "<p>Blue to white</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Anhydrous cobalt(II) chloride (CoCl₂) is naturally blue in color. </p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When it comes into contact with steam or moisture, it absorbs water. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This forms the hydrated compound CoCl₂·6H₂O. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The hydrated cobalt(II) chloride is pink in color.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> Therefore, steam changes its color from blue to pink.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42782",
+   "question": "<p>The gas that gives brown colouration in brown ring test is?</p>",
+   "option": {
+    "a": "<p>NO</p>",
+    "b": "<p>&nbsp;CO<sub>2</sub></p>",
+    "c": "<p>NO<sub>2</sub></p>",
+    "d": "<p>CO</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The brown ring test is used to detect nitrates (NO₃⁻) in a solution. </p><p>In the test, nitric acid and iron(II) sulfate are added to the sample. </p><p>This produces a complex in which NO₂ gas is involved.</p><p> The complex forms a characteristic brown ring at the junction of the two liquids.</p><p> Therefore, the brown color in the test is due to the presence of NO₂.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42783",
+   "question": "<p>Ethanol can easily be produced by?</p>",
+   "option": {
+    "a": "<p>Fermentation of starch</p>",
+    "b": "<p>Distillation of starch solution</p>",
+    "c": "<p>Catalytic oxidation of methane</p>",
+    "d": "<p>Destructive distillation of wood</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Ethanol is mainly produced by fermenting sugars obtained from starch-rich materials like sugarcane or maize.</p><p> Enzymes such as amylase convert starch into glucose. </p><p>Yeast then ferments the glucose to produce ethanol and carbon dioxide. </p><p>This process is called alcoholic fermentation and is simple and efficient.</p><p> Other methods like distillation of starch or oxidation of methane do not produce ethanol effectively.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42784",
+   "question": "<p>Which of the following gives a precipitate when treated with NaOH solution?</p>",
+   "option": {
+    "a": "<p>&nbsp;AlCl<sub>3</sub></p>",
+    "b": "<p>&nbsp;NH<sub>4</sub>CL</p>",
+    "c": "<p>&nbsp;CH<sub>3</sub>COONa</p>",
+    "d": "<p>Na<sub>2</sub>CO<sub>3</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>AlCl₃ is a salt of a weak base (Al(OH)₃) and a strong acid (HCl). </p><p>When it reacts with NaOH, it forms aluminum hydroxide (Al(OH)₃), which is insoluble in water. </p><p>This results in a white precipitate. </p><p>Other salts like NH₄Cl, CH₃COONa, and Na₂CO₃ either dissolve or produce gas instead of a solid.</p><p> Therefore, AlCl₃ is the only one that gives a precipitate with NaOH.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42785",
+   "question": "<p>An example of element that can catenate is?</p>",
+   "option": {
+    "a": "<p>Bromine</p>",
+    "b": "<p>Nitrogen</p>",
+    "c": "<p>Chlorine</p>",
+    "d": "<p>Carbon</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Catenation is the ability of an element to form chains by bonding with itself. </p><p>Carbon shows strong catenation, forming long chains, rings, and branched structures.</p><p> This is possible because carbon–carbon bonds are very stable.</p><p> Elements like bromine, chlorine, and nitrogen do not form long chains easily. </p><p>Therefore, carbon is the best example of an element that can catenate.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42843",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The reaction of an alkene with hydrogen in the presence of catalyst is</span></p>",
+   "option": {
+    "a": "<p>A substitution reaction&nbsp;</p>",
+    "b": "<p>An oxidation reaction</p>",
+    "c": "<p>A nucleophilic reaction</p><p><br></p>",
+    "d": "<p>An addition reaction</p>"
+   },
+   "answer": "d",
+   "solution": "<p>It is an addition reaction because hydrogen (H₂) is added across the carbon–carbon double bond of the alkene.</p><p>The double bond breaks and each carbon atom forms a new single bond with a hydrogen atom.</p><p>No atoms are removed or replaced, so it is not a substitution reaction.</p><p>The overall molecule becomes more saturated as the double bond changes to a single bond.</p><p>Therefore, the reaction is classified as an addition reaction.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42844",
+   "question": "<p>The number of isomers formed by C<sub>6</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H<sub>14</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is</span></p>",
+   "option": {
+    "a": "<p>4</p>",
+    "b": "<p>5</p>",
+    "c": "<p>2</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The molecular formula C₆H₁₄ corresponds to hexane, an alkane.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hexane has 5 structural (chain) isomers:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n-Hexane</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2-Methylpentane</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3-Methylpentane</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2,2-Dimethylbutane</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2,3-Dimethylbutane</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42845",
+   "question": "<p>Which of these pairs are synthetic and natural macromolecules respectively?</p>",
+   "option": {
+    "a": "<p>Haemoglobin and nylon, creatine and polyethylene</p>",
+    "b": "<p>Nylon and polyethlene, creatine and Haemoglobin</p>",
+    "c": "<p>&nbsp;Nylon and creatine, polyethylene and haemoglobin</p>",
+    "d": "<p>&nbsp;Creatine and Polyethylene, nylon and haemoglobin</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Nylon and polyethylene are synthetic because they are artificially produced in factories through chemical polymerization processes.</p><p>Nylon and Polyethylene do not occur naturally and are made from petrochemical raw materials.</p><p>Creatine and haemoglobin are natural because they are produced by living organisms.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Creatine is found naturally in muscles, and Haemoglobin is a protein present in red blood cells.</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42846",
+   "question": "<p>Ordinary glass is manufactured from silica, CaCO3 and?</p>",
+   "option": {
+    "a": "<p>Na<sub>2</sub>CO<sub>3</sub></p>",
+    "b": "<p>K<sub>2</sub>CO<sub>3</sub></p>",
+    "c": "<p>&nbsp;K<sub>2</sub>SO<sub>4</sub></p>",
+    "d": "<p>NaHCO<sub>3</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Ordinary glass is mainly made from silica (SiO₂), which has a very high melting point.</p><p> Sodium carbonate (Na₂CO₃) is added to lower the melting temperature of silica, making the mixture easier to melt. </p><p>Calcium carbonate (CaCO₃) is included to make the glass hard and chemically stable. </p><p>When heated, Na₂CO₃ and CaCO₃ decompose to form oxides that combine with silica to form glass. </p><p>Therefore, Na₂CO₃ is used in the manufacture of ordinary (soda-lime) glass.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42847",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A red precipitate of copper (I) carbide is formed when ammonium solution of copper (I) chloride is introduced into</span></p>",
+   "option": {
+    "a": "<p>&nbsp;CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub></p>",
+    "b": "<p>&nbsp;CH<sub>2</sub> = CH - CH<sub>2</sub>CH<sub>3</sub></p>",
+    "c": "<p>&nbsp;HC≡CH</p>",
+    "d": "<p>CH<sub>3</sub> - C = C - CH<sub>3</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Ammoniacal copper(I) chloride reacts only with terminal alkynes that contain an acidic hydrogen atom. </p><p>Ethyne (HC≡CH) has hydrogen directly attached to the triple-bonded carbon, making it acidic. </p><p>This hydrogen is replaced by copper(I) ion to form a red precipitate of copper(I) acetylide. </p><p>Alkanes and alkenes do not react because they lack a triple bond. </p><p>Internal alkynes also do not give the precipitate because they do not have acidic hydrogen.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42849",
+   "question": "<p>The most important use of hydrogen is in the?</p>",
+   "option": {
+    "a": "<p>Manufacture of ammonia</p>",
+    "b": "<p>Manufacture of methyl alcohol</p>",
+    "c": "<p>Manufacture of ethyl alcohol</p>",
+    "d": "<p>Hydrogenation of oils</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The most important use of hydrogen is in the manufacture of ammonia.</p><p> In the Haber process, hydrogen reacts with nitrogen under high temperature and pressure to form ammonia (NH₃). </p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ammonia is a key ingredient for making nitrogen fertilizers, which are essential for agriculture. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Although hydrogen is also used in making methanol and in hydrogenating oils, these uses are smaller in scale.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> Therefore, ammonia production is the major industrial application of hydrogen.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42850",
+   "question": "<p>which of the following polymers is suitable for packaging and electrical insulation?</p>",
+   "option": {
+    "a": "<p>Polyamide</p>",
+    "b": "<p>Polyethene</p>",
+    "c": "<p>Polycarbonate</p>",
+    "d": "<p>Polystyrene</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Polyethene (polyethylene) is a polymer widely used for packaging because it is lightweight and resistant to moisture and chemicals. </p><p>It can be easily molded into films, bottles, and containers.</p><p> Polyethene is also an excellent electrical insulator, making it useful for coating wires and cables.</p><p> Other polymers like polyamide, polycarbonate, and polystyrene are not as versatile for both packaging and insulation.</p><p> Therefore, polyethene is the most suitable polymer for these applications.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42851",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hydrogen is readily released when dilute hydrochloric acid reacts with</span></p>",
+   "option": {
+    "a": "<p>&nbsp;Cu</p>",
+    "b": "<p>Na</p>",
+    "c": "<p>Au</p>",
+    "d": "<p>Ag</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Sodium (Na) readily reacts with dilute hydrochloric acid to release hydrogen gas because it is very reactive. </p><p>Metals like copper (Cu), silver (Ag), and gold (Au) are less reactive than hydrogen, so they do not react with HCl.</p><p> The reaction of sodium with HCl forms sodium chloride and hydrogen:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2Na + 2HCl→2NaCl +</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><sub style=\"letter-spacing: 0.0312rem;\">2</sub></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Copper, silver, and gold are below hydrogen in the reactivity series, so no hydrogen is produced with them. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, sodium is the metal that reacts readily with dilute hydrochloric acid.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42852",
+   "question": "<p>The intermediate product formed when ethanol is progressively oxidized to ethanoic acid with potassium heptaoxodichromate (IV) is?</p>",
+   "option": {
+    "a": "<p>Butanal</p>",
+    "b": "<p>Ethanal</p>",
+    "c": "<p>Methanal</p>",
+    "d": "<p>Propanal</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When ethanol (CH₃CH₂OH) is oxidized with potassium heptaoxodichromate(VI), it first loses hydrogen to form an aldehyde. </p><p>The aldehyde formed in this case is ethanal (CH₃CHO). This aldehyde is the intermediate product before further oxidation. </p><p>On continued oxidation, ethanal is converted into ethanoic acid (CH₃COOH).</p><p> Compounds like butanal, methanal, and propanal are incorrect because they have different carbon chain lengths and are not derived from ethanol.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42853",
+   "question": "<p>A rock sample was added to cold dilute HNO3. </p><p>The gas evolved was passed into a solution of acidified K2Cr2O7 and the solution turned green. The sample contains</p>",
+   "option": {
+    "a": "<p>&nbsp;Cl<sup>_</sup></p>",
+    "b": "<p>&nbsp;NO<sub>3</sub><sup>_</sup></p>",
+    "c": "<p>&nbsp;SO<sub>3</sub><sup>2_</sup></p>",
+    "d": "<p>SO<sub>4</sub><sup>2_</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When the rock is treated with cold dilute HNO₃, a gas is evolved.</p><p> This gas is SO₂, which comes from the reaction of SO₃²⁻ in the rock with acid. </p><p>Passing the gas into acidified K₂Cr₂O₇ turns the solution green, showing that SO₂ reduces Cr₂O₇²⁻ (orange) to Cr³⁺ (green).</p><p> Other ions like Cl⁻, NO₃⁻, and SO₄²⁻ do not produce a reducing gas under these conditions. </p><p>Therefore, the rock sample contains SO₃²⁻.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42854",
+   "question": "<p>Which of the following statement is true of a proton?</p>",
+   "option": {
+    "a": "<p>The mass of a proton is 1840 times the mass of electron</p>",
+    "b": "<p>The total mass of the protons in a particular nucleus is always half the nuclear size</p>",
+    "c": "<p>The mass of a proton is one - twelfth the molar mass of carbon</p>",
+    "d": "<p>&nbsp;The mass of a proton is 1.0008g</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A proton has a mass of approximately 1.672 × 10⁻²⁷ kg, while an electron has a mass of about 9.109 × 10⁻³¹ kg. </p><p>Dividing the proton’s mass by the electron’s mass gives roughly 1840. </p><p>Other statements are incorrect: the mass of protons is not related to half the nuclear size. </p><p>The proton’s mass is close to 1 atomic mass unit, not one-twelfth the mass of carbon exactly. Its mass is nowhere near 1 gram.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42855",
+   "question": "<p>Which of the following chloride would exhibit the least ionic character?</p>",
+   "option": {
+    "a": "<p>MgCl<sub>2</sub></p>",
+    "b": "<p>CaCl<sub>2</sub></p>",
+    "c": "<p>&nbsp;LiCl</p>",
+    "d": "<p>AlCl<sub>3</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The ionic character of a compound depends on the cation’s size and charge according to Fajan’s rules.</p><p> A small, highly charged cation polarizes the anion, increasing covalent character and reducing ionic character.</p><p> In AlCl₃, Al³⁺ is small and has a high charge, so it strongly polarizes Cl⁻.</p><p> Compounds like MgCl₂, CaCl₂, and LiCl have lower cation charges or larger sizes, making them more ionic. </p><p>Therefore, AlCl₃ exhibits the least ionic character.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42856",
+   "question": "<p>A fixed mass of gas has a volume of 92cm<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">at 3ºC. What will be its volume at 18ºC if the pressure remains constant?</span></p>",
+   "option": {
+    "a": "<p>&nbsp;15.3cm<sup>3</sup></p>",
+    "b": "<p>&nbsp;87.3cm<sup>3</sup></p>",
+    "c": "<p>&nbsp;552.0cm<sup>3</sup></p>",
+    "d": "<p>97.0cm<sup>3</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>We can solve this in 4 clear steps using Charles’s Law:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Convert temperatures to Kelvin:</span></p><p>T1 ​= 3 + 273 = 276K, T2 ​= 18 + 273 = 291K</p><p>Write Charles’s Law formula:</p><p></p><p>Substitute values:</p><p></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate:</span></p><p>V2 ​≈ 92 × 1.05435 ≈ 97.0cm<sup>3</sup></p><p><br></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42857",
+   "question": "<p>The processes which return carbon (IV) oxide to the atmosphere include?</p>",
+   "option": {
+    "a": "<p>Respiration, decay and combustion</p>",
+    "b": "<p>Photosynthesis, respiration and transpiration</p>",
+    "c": "<p>Ozone depletion, combustion and decay</p>",
+    "d": "<p>Photosynthesis, decay and respiration</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Carbon (IV) oxide (CO₂) is returned to the atmosphere by processes that produce it. </p><p>Respiration in animals and plants releases CO₂ when glucose is broken down for energy.</p><p> Decay of dead plants and animals by microorganisms also releases CO₂. </p><p>Combustion of fossil fuels and biomass adds more CO₂ to the air. </p><p>Processes like photosynthesis and transpiration remove CO₂, so the correct processes are respiration, decay, and combustion.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42858",
+   "question": "<p>The postulate of Dalton's atomic theory which still holds is that?</p>",
+   "option": {
+    "a": "<p>Atoms can neither be created nor destroyed</p>",
+    "b": "<p>The particles of the same element are exactly alike</p>",
+    "c": "<p>Particles of different elements combine in simple whole number ratio</p>",
+    "d": "<p>All elements are made of small indivisible particles</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Dalton’s atomic theory proposed several ideas about atoms. </p><p>Some of his postulates, like atoms being indivisible or identical for the same element, are now known to be incorrect. </p><p>Atoms can be divided into protons, neutrons, and electrons, and isotopes show variation in mass. </p><p>However, his postulate that particles of different elements combine in simple whole-number ratios still holds true. </p><p>This principle is the foundation of chemical formulas and stoichiometry.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42859",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>14</sup><sub>6</sub>C → X + β</span></p><p>X in the equation above represents</p>",
+   "option": {
+    "a": "<p><sup>12</sup><sub>6</sub>C</p>",
+    "b": "<p><sup>12</sup><sub>5</sub>B</p>",
+    "c": "<p><sup>14</sup><sub>7</sub>N</p>",
+    "d": "<p><sup>13</sup><sub>6 C</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The given reaction is <sup>14</sup><sub>6&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">→&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑋&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝛽</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;A beta particle (β) is an electron emitted when a neutron in the nucleus changes into a proton. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">During this process, the mass number stays the same (A = 14), but the atomic number increases by 1 (Z = 6 → 7). </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The element with atomic number 7 is nitrogen (N). Therefore, the product&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">X is ¹⁴N.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42860",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If 0.75 mole of cyclopropane and 0.66 mole of oxygen are mixed in vessel with a total pressure of 0.7 atmosphere.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What is the partial pressure of oxygen in the mixture</span></p>",
+   "option": {
+    "a": "<p>0.44 atmosphere</p>",
+    "b": "<p>0.22 atmosphere</p>",
+    "c": "<p>&nbsp;0.55 atmosphere</p>",
+    "d": "<p>&nbsp;0.33 atmosphere</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Calculate the mole fraction of oxygen</p><p></p><p>Step 2: Calculate the partial pressure using Dalton’s law</p><p>PO₂ ​= XO₂ ​⋅ Ptotal ​= 0.468 × 0.7 ≈ 0.33atm</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42861",
+   "question": "<p>If the relative molecular mass of an element is not a whole number, it can be deduced that the element is?</p>",
+   "option": {
+    "a": "<p>Naturally radioactive</p>",
+    "b": "<p>Abundant in nature</p>",
+    "c": "<p>A transition metal</p>",
+    "d": "<p>An isotopic mixture</p>"
+   },
+   "answer": "d",
+   "solution": "<p>If the relative atomic mass of an element is not a whole number, it indicates the element exists as an isotopic mixture.</p><p> This is because the atomic mass is a weighted average of all its naturally occurring isotopes. </p><p>Each isotope has a slightly different mass, so the average usually becomes non-integer.</p><p> Radioactivity, abundance, or being a transition metal does not directly cause a non-whole number mass. </p><p>Therefore, a non-integer relative atomic mass is a clear sign of multiple isotopes.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42862",
+   "question": "<p>The atomic number of chlorine is 17. What is the number of electrons in a chloride ion?</p>",
+   "option": {
+    "a": "<p>16</p>",
+    "b": "<p>17</p>",
+    "c": "<p>18</p>",
+    "d": "<p>19</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Chlorine has an atomic number of 17, which means it has 17 protons and, in its neutral state, 17 electrons.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A chloride ion (Cl⁻) forms when chlorine gains one electron to complete its outer shell.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Adding this extra electron gives it 17 + 1 = 18 electrons.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So, a chloride ion has 18 electrons.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42864",
+   "question": "<p>If two metallic ions of the same concentration migrate to a graphite cathode.</p><p>The one that would be preferentially discharged is the one that has the.</p>",
+   "option": {
+    "a": "<p>Smaller mass</p>",
+    "b": "<p>Lower electrical charge</p>",
+    "c": "<p>Greater stability in solution</p>",
+    "d": "<p>Stronger tendency to accept electrons</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When two metallic ions of the same concentration reach a graphite cathode,</p><p>The one with a stronger tendency to accept electrons is discharged first.</p><p> This is because cations at the cathode undergo reduction by gaining electrons.</p><p> The ion that is more easily reduced has a higher reduction potential. </p><p>Mass, charge, or stability in solution do not directly determine which ion is discharged first. </p><p>Therefore, the ion most likely to accept electrons will be preferentially deposited.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42866",
+   "question": "<p>When concentrated sodium chloride solution is electrolysed using inert electrodes the products are?</p>",
+   "option": {
+    "a": "<p>Oxygen and hydrogen</p>",
+    "b": "<p>Hydrogen and oxygen</p>",
+    "c": "<p>Sodium and oxygen</p>",
+    "d": "<p>Sodium hydroxide, hydrogen and chlorine</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When concentrated sodium chloride solution is electrolyzed using inert electrodes,</p><p>The products are sodium hydroxide, hydrogen, and chlorine. </p><p>At the cathode, water is reduced to produce hydrogen gas and hydroxide ions. </p><p>At the anode, chloride ions are oxidized to form chlorine gas.</p><p> The hydroxide ions in solution combine with sodium ions to form sodium hydroxide.</p><p> Therefore, the overall products are NaOH in solution, H₂ gas, and Cl₂ gas.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42868",
+   "question": "<p>Which of the following processes takes place during the production of margarine from vegetable oils?</p>",
+   "option": {
+    "a": "<p>&nbsp;Esterification</p>",
+    "b": "<p>Hydrolysis</p>",
+    "c": "<p>Hydrogenation</p>",
+    "d": "<p>Saponification</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The production of margarine from vegetable oils involves hydrogenation. </p><p>Vegetable oils are mostly unsaturated fats with double bonds in their carbon chains. </p><p>Hydrogenation adds hydrogen to these double bonds, converting them into saturated fats.</p><p> This process raises the melting point, making the oils solid or semi-solid at room temperature. </p><p>Therefore, hydrogenation is the key process in making margarine from vegetable oils.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42871",
+   "question": "<p>Which of the following statements about soapless detergents is correct? They</p>",
+   "option": {
+    "a": "<p>Lather readily with hard water</p>",
+    "b": "<p>Increase the surface tension of water</p>",
+    "c": "<p>Cause hydrolysis of salts in water</p>",
+    "d": "<p>From a curdy precipitate with soft water</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Soapless detergents are synthetic cleaning agents that behave like soap. </p><p>They lather easily in hard water because they do not form insoluble salts with calcium or magnesium ions. </p><p>Unlike soap, they reduce the surface tension of water instead of increasing it.</p><p> They do not cause hydrolysis of salts in water. </p><p>Therefore, their main advantage is that they work well in both hard and soft water.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  }
+ ]
+}

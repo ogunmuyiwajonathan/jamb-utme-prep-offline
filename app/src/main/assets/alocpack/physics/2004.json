@@ -1,0 +1,776 @@
+{
+ "subject": "physics",
+ "year": 2004,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 48,
+ "data": [
+  {
+   "id": "jambpro_physics_40902",
+   "question": "<p>A generator manufacturing company was contracted to produce an a.c dynamo but inadvertently produced a d.c dynamo. </p><p>To correct this error, the?</p>",
+   "option": {
+    "a": "<p>Armature coil should be made of silver</p>",
+    "b": "<p>Commutator should be replaced with slip ring</p>",
+    "c": "<p>Commutator should be replaced with split rings</p>",
+    "d": "<p>Armature coil should be made of aluminum</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A D.C. generator uses a commutator to convert the alternating current produced in the armature into direct current.</p><p>To obtain alternating current (A.C.), the commutator must be replaced with slip rings,</p><p> which allow the current to remain alternating.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40909",
+   "question": "<p>A radioisotope has a decay constant of 10<sup>-7</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">s</span><sup style=\"letter-spacing: 0.0312rem;\">-1</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">. The average life of the radioisotope is?</span></p>",
+   "option": {
+    "a": "<p>1.00 x 10<sup>7</sup>s</p>",
+    "b": "<p>6.93 x 10<sup>6</sup>s</p>",
+    "c": "<p>&nbsp;1.00 x 10<sup>-7</sup>s</p>",
+    "d": "<p>&nbsp;6.93 x 10<sup>7</sup>s</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The average life (mean life) of a radioactive substance is given by:</p><p></p><p>Given&nbsp;</p><p></p><p>The correct answer = 1.00 × 10⁷ s</p><p>&nbsp;</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40916",
+   "question": "<p>An a.c circuit of e.m.f 12V has a resistor of resistance 8Ω connected in series to an inductor of inductive reactance 16Ω.</p><p>And a capacitor capacitive reactance 10Ω. The current flow in the circuit is.</p>",
+   "option": {
+    "a": "<p>1.4A</p>",
+    "b": "<p>1.2A</p>",
+    "c": "<p>12.0A</p><div><br></div>",
+    "d": "<p>14.0A</p>"
+   },
+   "answer": "b",
+   "solution": "<p>For a series RLC circuit, the impedance is:</p><p></p><p></p><p>Now using Ohm’s law:</p><p></p><p>Correct answer = 1.2A</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40921",
+   "question": "<p>For semi conductor to have negative temperature coefficient of resistance implies that?</p>",
+   "option": {
+    "a": "<p>Their resistance decrease with temperature</p>",
+    "b": "<p>The resistance increase with temperature</p>",
+    "c": "<p>Their resistance is constantly changing with temperature</p>",
+    "d": "<p>They have electrons and holes at high temperature</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A negative temperature coefficient means resistance decreases as temperature increases.</p><p>In semiconductors, higher temperature produces more charge carriers</p><p>which increases conductivity and therefore lowers resistance.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40937",
+   "question": "<p>X rays can be used in the study of crystal structure because they?</p>",
+   "option": {
+    "a": "<p>Have a very long-reaching wavelength</p>",
+    "b": "<p>Have extremely short wavelength</p>",
+    "c": "<p>Are invisible</p>",
+    "d": "<p>&nbsp;Are very fast</p><div><br></div>"
+   },
+   "answer": "b",
+   "solution": "<p>X-rays have extremely short wavelengths, about the same size as the distance between atoms in a crystal. </p><p>This allows them to be diffracted by the crystal lattice, making it possible to determine the crystal structure.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40941",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A moving coil galvanometer has a full-scale deflection of 3A equivalent to 30o deflection.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> The sensitivity of the instrument is?</span></p>",
+   "option": {
+    "a": "<p>33.0</p>",
+    "b": "<p>0.1</p>",
+    "c": "<p>90.0</p>",
+    "d": "<p>10.0</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sensitivity of a moving coil galvanometer is defined as deflection per unit current.</p><p>Given:</p><p>Full-scale deflection = 30°</p><p>Current = 3 A</p><p>Sensitivity =</p><p>&nbsp;</p><p>Correct answer = 10.0</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40943",
+   "question": "<p>The particle and wave nature of matter are demonstrated in the equation?</p>",
+   "option": {
+    "a": "<p>λ = hc/E</p>",
+    "b": "<p>&nbsp;λ = h/P</p>",
+    "c": "<p>&nbsp;λ = c/f</p>",
+    "d": "<p>&nbsp;λ = 2 d sin θ</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The equation means that every movi<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ng particle, like an electron, has a wavelength that depends on how fast it is moving. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This shows that matter can behave both like a particle and like a wave.</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40947",
+   "question": "<p>In a reverse biased junction diode, current flows in by?</p>",
+   "option": {
+    "a": "<p>Positive holes alone</p>",
+    "b": "<p>Majority carriers</p>",
+    "c": "<p>Electron alone</p>",
+    "d": "<p>Minority carriers</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a reverse-biased diode, the majority carriers are pulled away from the junction.</p><p>So only the minority carriers (electrons in p-type and holes in n-type) move across the junction, producing a very small current.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40950",
+   "question": "<p>In a tuned radio receiver R, L, C series circuit for resonance, the inductive and capacitive reactance XL and XC respectively are related as?</p>",
+   "option": {
+    "a": "<p>&nbsp;X<sub>L</sub> = XC</p>",
+    "b": "<p>X<sub>L</sub> = 1/2XC</p>",
+    "c": "<p>X<sub>L</sub> = 1/XC</p>",
+    "d": "<p>&nbsp;X<sub>L</sub> = 2XC</p>"
+   },
+   "answer": "a",
+   "solution": "<p>At resonance in a series RLC circuit, the “push” from the inductor (inductive reactance) exactly cancels the “push” from the capacitor (capacitive reactance).</p><p> This means a<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">t resonance in a series RLC circuit, the “push” from the inductor (inductive reactance) </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">exactly cancels the “push” from the capacitor (capacitive reactance).</span></p><p>This means X<sub>L&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">equals X</span><sub style=\"letter-spacing: 0.0312rem;\">C&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">allowing the current to flow freely with only the resistance limiting it.</span></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40960",
+   "question": "<p>The binding energy of helium<span style=\"white-space:pre\">\t</span>4<sub>2</sub>He is</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[Atomic mass of proton = 1.00783U,</span></p><p>Atomic mass of neutron = 1.00867U]</p>",
+   "option": {
+    "a": "<p>4.033U</p>",
+    "b": "<p>2.017U</p>",
+    "c": "<p>0.033U</p>",
+    "d": "<p>0.330U</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Find the mass defect</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The mass defect&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Δm is:</span></p><p>(Zm<sub>P</sub>​+Nm<sub>N</sub>​)−m<sub>nucleus&nbsp;</sub></p><p>Δm = [2(1.00783) + 2(1.00867)] − 4.0026</p><p>Δm = [2.01566+2.01734] − 4.0026</p><p>Δm = 4.033−4.0026 = 0.0304u ≈ 0.033u&nbsp;</p><p>Step 2: Convert mass defect to energy</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1 u ≈ 931 MeV, so binding energy:</span></p><p>Eb ​= 0.033 × 931 ≈ 30.7MeV</p><p>So the mass defect in atomic mass units is =&nbsp;0.033U</p><p><br></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40965",
+   "question": "<p>Fluorescent tubes produces light by the?</p>",
+   "option": {
+    "a": "<p>Excitation of gas molecules</p>",
+    "b": "<p>Conduction of solar energy</p>",
+    "c": "<p>Refraction of light by gas molecules</p>",
+    "d": "<p>Thermal agitation of electron in the tubes</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a fluorescent tube, electric current excites the gas (usually mercury vapor), causing it to emit ultraviolet light.</p><p>Which then makes the phosphor coating on the tube glow, producing visible light.</p><p><br></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40971",
+   "question": "<p>The energy stored in an inductor of inductance 5mH when a current of 6A flows through it is?</p>",
+   "option": {
+    "a": "<p><b>&nbsp;9.0&nbsp;</b><b style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x 10<sup>-3</sup>J</b></p>",
+    "b": "<p>&nbsp;9.0 x 10<sup>-2</sup>J</p>",
+    "c": "<p>1.4 x 10<sup>-2</sup>J</p>",
+    "d": "<p>1.8 x 10<sup>-3</sup>J</p>"
+   },
+   "answer": "b",
+   "solution": "<p>E = 1/2 L I^2 = 1/2 x 5 x 10^-3 x 6^2 = 0.5 x 5 x 10^-3 x 36 = 0.09 J = 9.0 x 10^-2 J.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40972",
+   "question": "<p>Which of the following is an electrolyte?</p>",
+   "option": {
+    "a": "<p>Paraffin</p>",
+    "b": "<p>&nbsp;Sugar solution</p>",
+    "c": "<p>Grape fruit</p>",
+    "d": "<p>&nbsp;Alcohol</p>"
+   },
+   "answer": "c",
+   "solution": "<p>An electrolyte is a substance that produces ions in solution and can conduct electricity. </p><p>Grapefruit contains acids and salts that ionize in water, making it a natural electrolyte, while paraffin, sugar solution, and alcohol do not produce ions.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40980",
+   "question": "<p>A steady current of 2A flows in a coil of emf 12V for 0.4s. A back emf of 3V was induced during this period. </p><p>The stored energy in the loop that can be utilized is?</p>",
+   "option": {
+    "a": "<p>9.6J</p>",
+    "b": "<p>2.4J</p>",
+    "c": "<p>12.0J</p>",
+    "d": "<p>7.2J</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Energy suppli<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ed by the source :&nbsp;</span></p><p>Wtotal​ = IVt = 2×12 × 0.4 = 9.6J</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Energy lost to back EMF:</span></p><p>Wlost ​ =IVback​t = 2×3 × 0.4 = 2.4J</p><p>Energy stored in the coil<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">:</span></p><p>W<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">stored&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 9.6 − 2.4 = 7.2J</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40984",
+   "question": "<p>The instrument used for securing a large number of similar charges by induction is called?</p>",
+   "option": {
+    "a": "<p>Electrophorus</p>",
+    "b": "<p>Capacitor</p>",
+    "c": "<p>Proof-plane</p>",
+    "d": "<p>Electroscope</p>"
+   },
+   "answer": "a",
+   "solution": "<p>An electrophorus is a device used to generate and transfer a large number of similar electric charges by electrostatic induction.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40992",
+   "question": "<p>If 16mA of current flows through a conductor in one second, the number of electron transported per seconds is</p><p>[1 electronic charge = 1.6 x 10<sup>-19</sup><span style=\"font-size: 10.5px;\">C]</span></p><p><span style=\"font-size: 10.5px;\"><br></span></p>",
+   "option": {
+    "a": "<p>1.00 x 10<sup>20</sup></p>",
+    "b": "<p>&nbsp;2.56 x 10<sup>-18</sup></p>",
+    "c": "<p>&nbsp;2.56 x <sup>-17</sup></p>",
+    "d": "<p>1.00 x 10<sup>17</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The total charge&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q transported is :&nbsp;&nbsp;</span></p><p>Q = I⋅t</p><p>Given :</p><p><font color=\"#ebedf2\" style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;𝐼&nbsp;</font><font color=\"#ebedf2\" style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</font><font color=\"#ebedf2\" style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">16</font><font color=\"#ebedf2\" style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">mA&nbsp;</font><font color=\"#ebedf2\" style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</font><font color=\"#ebedf2\" style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">16&nbsp;</font><font color=\"#ebedf2\" style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</font><font color=\"#ebedf2\" style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10<sup>-3</sup></font><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑡</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">s</span></p><p>Q = 16 × 10<sup>-3</sup>× 1 = 0.016C</p><p>Step 2: Find the number of electrons</p><p></p><p>Correct answer =&nbsp;1.00 × 10¹⁷</p><p><br></p><div></div>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40998",
+   "question": "<p>Electrical appliances at home are normally earthed so that?</p>",
+   "option": {
+    "a": "<p>The appliances are maintained at a lower p.d than the earth</p>",
+    "b": "<p>Both the a.c and d.c sources can be used</p>",
+    "c": "<p>A&nbsp;person touching the appliances is safe from electric shock</p>",
+    "d": "<p>The appliances are maintained at a higher p.d than the earth</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Earthing provides a low-resistance path for any leakage current to flow directly to the ground.</p><p>Preventing electric shock to anyone who touches the appliance.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41021",
+   "question": "<p>Given three capacitors 0.3μF, 0.5μF and 0.2μF, the joint capacitance when arranged to give minimum capacitance is?</p>",
+   "option": {
+    "a": "<p>0.1μF</p>",
+    "b": "<p>&nbsp;0.3μF</p>",
+    "c": "<p>1.0μF</p>",
+    "d": "<p>0.5μF</p>"
+   },
+   "answer": "a",
+   "solution": "<p>For minimum capacitance, capacitors are connected in series.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1/C = 1/0.3 + 1/0.5 + 1/0.2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1/C = 3.33 + 2 + 5</span></p><p>= 10.33</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C = 1 / 10.33</span></p><p>≈ 0.097 μF</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">≈ 0.1 μF</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41026",
+   "question": "<p>To protect a material from the influnce of an external magnetic field, the materials should be kept?</p>",
+   "option": {
+    "a": "<p>&nbsp;Square steel ring</p>",
+    "b": "<p>Triangular zinc ring</p>",
+    "c": "<p>Soft iron ring</p>",
+    "d": "<p>Loop of copper wire</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A soft iron ring can redirect magnetic lines of force around a material (magnetic shielding).</p><p>This is because it is highly permeable, protecting the material from the influence of an external magnetic field.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41031",
+   "question": "<p>If the angle between two vector P and Q is Oo, the vectors are said to?</p>",
+   "option": {
+    "a": "<p>Intersect at the angle 45<sup>0</sup></p>",
+    "b": "<p>Intersect at the angle 60<sup>0</sup></p>",
+    "c": "<p>Be parallel</p>",
+    "d": "<p>Be perpendicular</p>"
+   },
+   "answer": "c",
+   "solution": "<p>If the angle between two vectors is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, they point in the same direction, which means the vectors are parallel.</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41033",
+   "question": "<p>A body of mass 4kg is acted on by a constant force of 12N for 3 seconds. </p><p>The kinetic energy gained by the body at the end of the time is?</p>",
+   "option": {
+    "a": "<p>144J</p>",
+    "b": "<p>162J</p>",
+    "c": "<p>81J</p>",
+    "d": "<p>72J</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Mass, m = 4 kg</p><p>Force, F = 12 N</p><p>Time, t = 3 s</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Acceleration, a = F / m</span></p><p>= 12 / 4</p><p>= 3 ms⁻²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Velocity gained:</span></p><p>v = u + at</p><p>= 0 + (3 × 3)</p><p>= 9 ms⁻¹</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Kinetic energy:</span></p><p>KE = ½mv²</p><p>= ½ × 4 × 9²</p><p>= 2 × 81</p><p>= 162 J</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41039",
+   "question": "<p>A machine whose efficiency is 60% has a velocity ratio of 5.</p><p> If a force of 500N is applied to lift a load P, what is the magnitude of P?</p>",
+   "option": {
+    "a": "<p>1500N</p>",
+    "b": "<p>500N</p>",
+    "c": "<p>4166N</p>",
+    "d": "<p>750N</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Efficiency:</p><p>η = MA / VR × 100</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">60 = MA / 5 × 100</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">60 / 100 = MA / 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.6 = MA / 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">MA = 0.6 × 5</span></p><p>= 3</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mechanical advantage:</span></p><p>MA = Load / Effort</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 = P / 500</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = 3 × 500</span></p><p>= 1500 N</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41043",
+   "question": "<p>I. Jet propelled aircraft</p><p>II. Rocket propulsion</p><p>III. The recoil of a gun</p><p>IV. A person walking</p><p>Which of the above is based on Newton's third law of motion</p>",
+   "option": {
+    "a": "<p>&nbsp;I and II only</p>",
+    "b": "<p>I, II, III, and IV only</p>",
+    "c": "<p>I and III only</p>",
+    "d": "<p>&nbsp;I, II and III only</p>"
+   },
+   "answer": "b",
+   "solution": "<p>All four—jet aircraft, rockets, gun recoil, and walking—work on Newton’s third law, where every action has an equal and opposite reaction. </p><p>In each case, pushing something backward produces a forward motion in the object or person.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41044",
+   "question": "<p>In a hydraulic press , a force of 40N is applied on the effort piston of area 0.4m2. </p><p>If the force exerted on the load piston is 400N, the area of the large piston is.</p>",
+   "option": {
+    "a": "<p>4m<sup>2</sup></p>",
+    "b": "<p>8m<sup>2</sup></p>",
+    "c": "<p>2m<sup>2</sup></p>",
+    "d": "<p>1m<sup>2</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a hydraulic press:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F₁ / A₁ = F₂ / A₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F₁ = 40 N</span></p><p>A₁ = 0.4 m²</p><p>F₂ = 400 N</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">40 / 0.4 = 400 / A₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">100 = 400 / A₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A₂ = 400 / 100</span></p><p>= 4 m²</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41045",
+   "question": "<p>A 100kg box is pushed along a road with force of 500N. If the box moves with a uniform velocity.</p><p>The coefficient of friction between the box and the road is?</p>",
+   "option": {
+    "a": "<p>0.4</p>",
+    "b": "<p>1.0</p>",
+    "c": "<p>0.8</p>",
+    "d": "<p>0.5</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Here:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐹<sub>applied&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">500</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">100</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> </span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">kg</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m = 100kg →&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐹<sub>normal</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑔&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">100</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">9.8&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">980</span></p><p>Step 2: Solve for&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜇</span></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41046",
+   "question": "<p>As the pressure of a fluid increases, its viscosity?</p>",
+   "option": {
+    "a": "<p>Decreases</p>",
+    "b": "<p>Increases</p>",
+    "c": "<p>Increases then decreases</p>",
+    "d": "<p>Remain constant</p>"
+   },
+   "answer": "b",
+   "solution": "<p>For most fluids, increasing the pressure makes the molecules pack closer, which resists flow more, so the viscosity increases.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41047",
+   "question": "<p>The earth is four times the size of the moon and the acceleration due to gravity on the earth is 80 times that on the moon.</p><p> The ratio of the mass of the moon to that of the earth is?</p><div><br></div>",
+   "option": {
+    "a": "<p>1.80</p>",
+    "b": "<p>&nbsp;1:320</p>",
+    "c": "<p>1:1280</p>",
+    "d": "<p>1.4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Gravity formula:&nbsp;</p><p></p><p>Ratio:</p><p></p><p>𝑀<sub>E&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1280</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑀<sub>M&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;→&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑀<sub>M&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑀<sub>E&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">:</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1280</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41048",
+   "question": "<p>In which of the following material media will sound travel fastest?</p>",
+   "option": {
+    "a": "<p>Oil</p>",
+    "b": "<p>Metal</p>",
+    "c": "<p>Gas</p>",
+    "d": "<p>Water</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Sound travels fastest in solids because their particles are tightly packed</p><p>so vibrations pass quickly from one particle to another. </p><p>In gases and liquids, particles are farther apart, so sound travels more slowly.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41049",
+   "question": "<p>What types of mirror are capable of producing parallel beams of light such as those arising from the headlamps of a car?</p>",
+   "option": {
+    "a": "<p>Parabolic mirrors</p>",
+    "b": "<p>Plane mirrors</p>",
+    "c": "<p>Cylindrical mirrors</p>",
+    "d": "<p>&nbsp;Spherical mirrors</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A parabolic mirror reflects light from a source placed at its focus into parallel rays. </p><p>This is why car headlamps use parabolic mirrors to produce a strong, focused beam.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41050",
+   "question": "<p>What happens to the rays in a parallel beam of light?</p>",
+   "option": {
+    "a": "<p>They diverge as they travel</p>",
+    "b": "<p>They intersect</p>",
+    "c": "<p>They converge as they travel</p>",
+    "d": "<p>&nbsp;They meet at infinity</p><div><br></div>"
+   },
+   "answer": "d",
+   "solution": "<p>In a parallel beam of light, the rays remain the same distance apart as they travel. </p><p>They do not meet, but are considered to meet at infinity.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41051",
+   "question": "<p>A ray of light makes an angle of 35<sup>0</sup>with a plane mirror. What is the angle of reflection?</p>",
+   "option": {
+    "a": "<p>&nbsp;35<sup>0</sup></p>",
+    "b": "<p>55<sup>0</sup></p>",
+    "c": "<p>70<sup>0</sup></p>",
+    "d": "<p>65<sup>0</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Angles are measured from the normal (not the mirror surface), we subtract 35° from 90° to get 55°, which is the angle of reflection.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41052",
+   "question": "<p>A person can focus an object only when it lies within 200cm from him. </p><p>Which spectacles should be used to increase his maximum distance of distinct vision infinity</p>",
+   "option": {
+    "a": "<p>Convex lens</p>",
+    "b": "<p>Binoculars</p>",
+    "c": "<p>Concave lens</p>",
+    "d": "<p>Plane glasses</p>"
+   },
+   "answer": "c",
+   "solution": "<p>If a person can see clearly only up to 200 cm, he is short-sighted (myopic).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Myopia is corrected using a concave lens, which helps form the image of distant objects on the retina.</span></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41053",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The pitch of a sound note depends on?</span></p>",
+   "option": {
+    "a": "<p>Timbre</p>",
+    "b": "<p>Frequency</p>",
+    "c": "<p>Harmonics</p>",
+    "d": "<p>Quality</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Pitch depends on the frequency of the sound — higher frequency means higher pitch.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41054",
+   "question": "<p>If u is the object distance and v the image distance.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which of the following expressions gives the linear magnification produced by a convex lens of focal length f?</span></p>",
+   "option": {
+    "a": "<p>u/f - f</p><div><br></div>",
+    "b": "<p>&nbsp;u/v + f</p>",
+    "c": "<p>&nbsp;v/f + 1</p>",
+    "d": "<p>&nbsp;v/f - 1</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Lens formula :</p><p></p><p>Linear magnification<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">;</span></p><p></p><p>Correct answer :</p><p><br></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41055",
+   "question": "<p>When left in a freezer, a bottle full of water cracks on freezing into ice because of the?</p>",
+   "option": {
+    "a": "<p>&nbsp;Increase in the volume of water</p>",
+    "b": "<p>Contraction of the bottle</p>",
+    "c": "<p>Expansion of the bottle</p>",
+    "d": "<p><b>Decrease in the volume of&nbsp;</b><b style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">water</b></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Water expands when it freezes, and this expansion exerts pressure on the bottle, causing it to crack.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41056",
+   "question": "<p>The change in volume when 450kg of ice is completely melted is [density of ice = 900 kgm<sup>-3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, density of water = 1000 kgm</span><sup style=\"letter-spacing: 0.0312rem;\">-3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p>0.50m<sup>3</sup></p>",
+    "b": "<p>&nbsp;0.45m<sup>3</sup></p>",
+    "c": "<p>0.05m<sup>3</sup></p>",
+    "d": "<p>&nbsp;4.50m<sup>3</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Find the volume of ice</p><p></p><p>Step 2: Find the volume of water</p><p></p><p>Step 3: Change in volume</p><p><br></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41057",
+   "question": "<p>Tea pots are often silver-coated to prevent heat loss by?</p><p><br></p>",
+   "option": {
+    "a": "<p>Conduction only</p>",
+    "b": "<p>Convention only</p>",
+    "c": "<p>&nbsp;Convection and conduction</p>",
+    "d": "<p>Radiation only</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Silver coating reflects infrared radiation, reducing heat loss by radiation.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41067",
+   "question": "<p>A 50W electric heater is used to heat a metal block of mass 5kg. </p><p>If in 10 minutes a temperature rise of 12oC is achieved.</p><p>The specific heat capacity of the metal is?</p>",
+   "option": {
+    "a": "<p>400 J kg-1K<sup>-1</sup></p>",
+    "b": "<p>500 J kg-1K<sup>-1</sup></p>",
+    "c": "<p>390 J kg-1K<sup>-1</sup></p>",
+    "d": "<p>&nbsp;130 J kg-1K<sup>-1</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Power, P = 50 W</p><p>Time, t = 10 minutes = 600s</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Heat supplied:</span></p><p>Q = Pt</p><p>= 50 × 600</p><p>= 30000 J</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass, m = 5 kg</span></p><p>Temperature rise, θ = 12°C</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Specific heat capacity:</span></p><p>c = Q / mθ</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">c = 30000 / (5 × 12)</span></p><p>= 30000 / 60</p><p>= 500 Jkg⁻¹K⁻¹</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41068",
+   "question": "<p>Metal rods of length 20m each are laid end to end to form a bridge at 25oC. </p><p>What gap will be provided between consecutive rails for the bridge to withstand 75oC?</p><p>[Linear expansivity of the material = 2.0 x 10-5K-1</p>",
+   "option": {
+    "a": "<p>0.20m</p>",
+    "b": "<p>0.22m</p>",
+    "c": "<p>0.25m</p>",
+    "d": "<p>0.02m</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Formula for linear expansion :&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Δ</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐿&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝛼</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐿</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Δ</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑇</span></p><p>ΔL = (2.0×10<sup>-5</sup>) × 20×50</p><p>ΔL = 2.0×10<sup>-5</sup>× 1000</p><p>ΔL = 2.0×10<sup>-2</sup></p><p>ΔL = 0.02 m</p><p>The gap required between consecutive rails is : 0.02</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41070",
+   "question": "<p>Transverse waves can be distinguished from longitudinal waves using the characteristic of?</p>",
+   "option": {
+    "a": "<p>Diffraction</p>",
+    "b": "<p>Refraction</p>",
+    "c": "<p>Polarization</p>",
+    "d": "<p>Reflection</p><div><br></div>"
+   },
+   "answer": "c",
+   "solution": "<p>Only transverse waves can be polarized because their vibrations occur perpendicular to the direction of propagation, allowing restriction to one plane.</p><p> Longitudinal waves vibrate parallel to the direction of travel, so they cannot be polarized.</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41087",
+   "question": "<p>A man exerts a pressure of 2.8 x 10<sup>3</sup>Nm<sup>-2</sup> on the ground and has 4 x 10-<sup>2</sup>m<sup>2</sup> of his feet in contact with the ground. </p><p>The weight of the man is?</p>",
+   "option": {
+    "a": "<p>&nbsp;102N</p>",
+    "b": "<p>70N</p>",
+    "c": "<p>140N</p>",
+    "d": "<p>112N</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Using the formula :</p><p></p><p>F = PA</p><p>Substitute Values :</p><p>F = (2.8 × 103) (4 × 10−2)</p><p>F = 11.2 × 10</p><p>F = 112 N</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41101",
+   "question": "<p>Calculate the angle of minimum deviation for a ray which is refracted through an equiangular prism of refractive index 1.4</p>",
+   "option": {
+    "a": "<p>60<sup>0</sup></p>",
+    "b": "<p>29<sup>0</sup></p>",
+    "c": "<p>99<sup>0</sup></p>",
+    "d": "<p>90<sup>0</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>For an equiangular prism:</p><p>Angle of prism, A = 60°</p><p>Formula:</p><p>n = sin[(A + D)/2] / sin(A/2)</p><p>1.4 = sin[(60 + D)/2] / sin30°</p><p>sin30° = 0.5</p><p>1.4 = sin[(60 + D)/2] / 0.5</p><p>sin[(60 + D)/2] = 0.7</p><p>(60 + D)/2 = 44.4°</p><p>60 + D = 88.8°</p><p>D = 88.8 − 60</p><p>≈ 29°</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41103",
+   "question": "<p>A cell whose internal resistance is 0.5Ω delivers a current of 4A to an external resistor,</p><p>The loss voltage of the cell is?</p>",
+   "option": {
+    "a": "<p>1.250V</p>",
+    "b": "<p>&nbsp;2.000V</p>",
+    "c": "<p>8.000V</p>",
+    "d": "<p>&nbsp;0.125V</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Loss voltage = Current × Internal resistance</p><p>V<sub>loss</sub>​= Ir</p><p>= 4 × 0.5</p><p>= 2.0 V</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41113",
+   "question": "<p>If a force of 50N stretches a wire from 20m to 20.01m.</p><p>what is the amount of force required to stretch the same material from 20m to 20.05m?</p>",
+   "option": {
+    "a": "<p>250N</p>",
+    "b": "<p>200N</p>",
+    "c": "<p>100N</p>",
+    "d": "<p>50N</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Extension produced by 50 N:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20.01 − 20.00 = 0.01 m</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">New extension:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20.05 − 20.00 = 0.05 m</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From Hooke’s law:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Force ∝ Extension</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F₂ / 50 = 0.05 / 0.01</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F₂ / 50 = 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F₂ = 50 × 5</span></p><p>= 250 N</p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41403",
+   "question": "<p></p><p>The diagram above shows forces 4N, 6N, 10N and 8N which act at a point O in the directions indicated. the net horizontal force is?</p>",
+   "option": {
+    "a": "<p>13N</p>",
+    "b": "<p>17N</p>",
+    "c": "<p>√3N</p>",
+    "d": "<p>7√3N</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Horizontal components: 10 N to the right, 8cos60 = 4 N right, 6cos60 = 3 N right, and 4 N to the left. Net = 10 + 4 + 3 - 4 = 13 N.</p>",
+   "image": "images/jambpro_physics_be76b136235786d1.png",
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41409",
+   "question": "<p></p><p>The refractive index of the medium M in the diagram above is?</p>",
+   "option": {
+    "a": "<p>&nbsp;1/√3</p>",
+    "b": "<p>&nbsp;2√3</p>",
+    "c": "<p>&nbsp;√3</p>",
+    "d": "<p>&nbsp;2/√3</p>"
+   },
+   "answer": "c",
+   "solution": "<p>To find the refractive index&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">of a medium, we use Snell’s law:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Where:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I = angle of incidence in air</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r = angle of refraction in the medium</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the diagram shows typical values, for example:</span></p><p>I = 60<sup>0</sup>, r = 30<sup>0</sup></p><p><sup><br></sup></p><p><sup><br></sup></p>",
+   "image": "images/jambpro_physics_0175325fc14207de.png",
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41413",
+   "question": "<p></p><p>The phase difference between waves P and q in the diagram above is?</p>",
+   "option": {
+    "a": "<p>2π</p>",
+    "b": "<p>π</p>",
+    "c": "<p>π/4</p>",
+    "d": "<p>π/2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Wave Q reaches its peak a quarter of a wavelength after P.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A quarter wavelength shift corresponds to a phase difference of:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": "images/jambpro_physics_a8c1ed6d71226509.png",
+   "examyear": "2004",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41637",
+   "question": "<p>When temperature of a liquid increases, its surface tension</p><p><br></p>",
+   "option": {
+    "a": "<p>Decreases</p>",
+    "b": "<p>Increases</p>",
+    "c": "<p>&nbsp;Remain Constant</p>",
+    "d": "<p>Increases then decreases</p>"
+   },
+   "answer": "a",
+   "solution": "<p>As the temperature of a liquid increases, </p><p>the kinetic energy of its molecules increases, </p><p>weakening the intermolecular forces at the surface, so the surface tension decreases.</p><p><br></p>",
+   "image": null,
+   "examyear": "2004",
+   "subject": "physics",
+   "section": "<p><br></p>"
+  }
+ ]
+}

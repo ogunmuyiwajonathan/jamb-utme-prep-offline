@@ -1,0 +1,792 @@
+{
+ "subject": "physics",
+ "year": 2010,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 49,
+ "data": [
+  {
+   "id": "jambpro_physics_28333",
+   "question": "<p>Two cars moving in the same direction have speeds of 100 kmh<sup>-1</sup> and 130 kmh<sup>-1</sup>.</p><p> what is the velocity of the faster car as measured by an observer in the slower car?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">30 kmh<sup>-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">130 kmh<sup>-1</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">200 kmh</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">230 kmh<sup>-1</sup></span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Speed of the faster car:&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>faster</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 130km/h</span></p><p>Speed of the slower car:&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>slower</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>&nbsp;</sub>= 100km/h</span></p><p>v<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>relative</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= v</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>faster</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;− v</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>slower</sub></span></p><p>v<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>relative</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 130km/h − 100km/h = 30km/h</span></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28334",
+   "question": "<p>A stone and a feather are dropped from the same height above the earth surface.</p><p> Ignoring air resistance, which of the following is correct?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">the feather will be blown away by the wind while stone will drop steadily</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">the stone and the feather will both reach the ground at the same time</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">the feather will reach the ground first</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">the stone will reach the ground first</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>When air resistance is ignored, all objects fall under the influence of gravity alone, </p><p>experiencing the same acceleration due to gravity (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">g≈9.8m/s</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) regardless of their mass or shape.</span></p><p>According to Galileo's principle, in a vacuum or in the absence of air resistance, </p><p>all objects dropped from the same height will fall at the same rate and reach the ground at the same time.</p><p>The feather and the stone will have identical motion because the force of gravity acts equally on them relative to their masses.</p><p>Option A is incorrect because air resistance is ignored in this scenario, so the wind does not affect the feather or the stone.</p><p>Option C is incorrect because the feather will not reach the ground first in this idealized condition.</p><p>Option D is incorrect because the stone does not have an advantage over the feather when only gravity is considered.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28335",
+   "question": "<p>A car moves with an initial velocity of 25 ms<sup>-1 </sup>and reaches a velocity of 45 ms<sup>-1 </sup>in 10s. </p><p>What is the acceleration of the car?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2 ms<sup>-2</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">5 ms<sup>-2</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">20 ms<sup>-2</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">25 ms<sup>-2</sup></span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>v = final velocity =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">45m/s</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">u = initial velocity =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">25m/s</span></p><p>t = time =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10s</span></p><p></p><p></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28336",
+   "question": "<p>The surfaces of conveyor belts are made rough so as to?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">protect them while carrying loads</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">prevent the loads from slipping</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">enable them to carry more load</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">make them stronger</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Conveyor belts are used to transport materials, and their surfaces are designed to provide adequate friction.</p><p>A rough surface increases the friction between the belt and the load, which helps to prevent the load from slipping or sliding off while being transported.</p><p>If the surface were smooth, the load would easily slip, especially when the belt is inclined or when the belt accelerates.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28337",
+   "question": "<p>A machine of velocity ratio 6 requires an effort of 400 N to raise a load of 800 N through I m. </p><p>Find the efficiency of the machine</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">55. 6 %</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">50.0%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">33.3%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">22.2%</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Velocity Ratio (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">VR) = 6</span></p><p>Effort (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E) =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">400N</span></p><p>Load (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L) =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">800N</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p></p><p></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28338",
+   "question": "<p>If a wire 30 cm long is extended to 30.5 cm by a force of 300 N. </p><p>Find the strain energy of wire</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0.75 J</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">7.50 J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">75.00 J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">750.00 J</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>F = applied force =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">300N</span></p><p>ΔL = extension =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">30.5cm − 30cm = 0.5cm = 0.005m</span></p><p></p><p></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28339",
+   "question": "<p>In a hydraulic press, the pump piston exerts a pressure of 100 pa on the liquid. </p><p>what force is exerted in the second piston of cross sectional area 3 m<sup>2</sup>?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">300 N</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">200 N</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">150 N</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">100 N</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>P = pressure =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">100Pa</span></p><p>A = cross-sectional area of the second piston =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span></p><p>F = P × A</p><p>F = 100 × 3 = 300N</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28340",
+   "question": "<p>The accurate measurement of the relative density of a substance in its powdered form is done with a beam balance and?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">A density bottle</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">An eureka can</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">A pipette</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">A burette</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A density bottle, also known as a specific gravity bottle, </p><p>is specifically designed to measure the relative density of liquids and powdered solids accurately.</p><p>To determine the relative density of a powdered substance,</p><p> you can use the density bottle to measure the mass of the powder and the volume it occupies (or displaces when mixed with a liquid of known density).</p><p>The relative density is calculated using the formula:</p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28341",
+   "question": "<p>A hydrometer is an instrument used in measuring?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">vapour pressure of a fluid</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">density of liquid</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">relative humidity of a liquid</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">relative density of a liquid</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A hydrometer is an instrument specifically designed to measure the relative density (also known as specific gravity) of liquids.</p><p>Relative density is the ratio of the density of a liquid to the density of water at a specified temperature, </p><p>and a hydrometer floats in the liquid to give a direct reading.</p><p>The hydrometer operates based on Archimedes' principle,</p><p> which states that the buoyant force acting on an object submerged in a fluid is equal to the weight of the fluid displaced.</p><p>The depth to which the hydrometer sinks in the liquid depends on the liquid's relative density; </p><p>denser liquids cause the hydrometer to float higher, while less dense liquids allow it to sink lower.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28342",
+   "question": "<p>One special advantage of alcohol over mercury as a thermometric liquid is its?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">low density</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">low freezing point</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">high specific</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">low boiling point</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Alcohol has a much lower freezing point compared to mercury, </p><p>which makes it suitable for measuring very low temperatures, such as in extremely cold environments.</p><p>For instance, alcohol can remain in liquid form at temperatures as low as&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−114</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C, whereas mercury freezes at&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−39</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This makes alcohol thermometers ideal for use in polar regions or laboratory experiments involving low temperatures.</span></p><p>Therefore, the main advantage of alcohol over mercury as a thermometric liquid is its low freezing point, which allows it to function in extremely cold conditions.</p><p>This characteristic makes alcohol thermometers particularly versatile in certain applications where mercury thermometers are unsuitable.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28343",
+   "question": "<p>The density of a certain oil on frying becomes 0.4 kgm<sup>−3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;with the volume of 20m<sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What will be its initial volume when its initial density is 0.8 kgm<sup>−3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;assuming no loss of oil due to spillage?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;12m<sup>3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">10m<sup>3</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">8m<sup>3</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">5m<sup>3</sup></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>ρ<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>1</sub>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0.8kg/m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(initial density)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; = initial volume (to be found)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ρ</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 0.4kg/m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(final density)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 20m</span><sup style=\"letter-spacing: 0.0312rem;\">3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(final volume)</span></p><p></p><p></p><p></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28344",
+   "question": "<p>Heat is radiated by hot objects in the form?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;x-rays</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">light energy</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">infrared rays</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">solar energy</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Heat radiation from hot objects is primarily emitted in the form of infrared rays, which are a type of electromagnetic wave.</p><p>Infrared radiation lies just beyond the visible spectrum of light and is not visible to the human eye, but it can be felt as heat.</p><p>All objects emit infrared radiation, and the intensity increases as the temperature of the object rises.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28345",
+   "question": "<p>If a container is filled with ice to the brim, w<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">hat happens to the level of water when the ice completely melts?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">The level of water goes up</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The water in the glass outflows</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The level of water remains unchanged</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The level of water drops</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When ice melts in a container, it turns into water without causing the water level to change, assuming no external factors like evaporation or spillage.</p><p>This phenomenon is explained by Archimedes' principle, which states that the volume of water displaced by the ice equals the volume of the ice submerged.</p><p>The mass of the melted ice is the same as the mass of the water it originally displaced when it was solid, so the water level remains constant.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28346",
+   "question": "<p>The small droplet of water that forms on the grass in the early hours of the morning is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">hail</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">dew</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">fog</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">mist</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Dew is formed when the temperature of the ground and surrounding objects drops overnight, cooling the air near the surface.</p><p>When the air reaches its dew point (the temperature at which air becomes saturated with water vapor), </p><p>the water vapor in the air condenses into small droplets of water on cool surfaces like grass, leaves, or metal.</p><p>Dew typically forms during clear, calm nights when the ground cools rapidly due to radiative heat loss.</p><p>(hail) is incorrect because hail refers to frozen precipitation formed in thunderstorms, not water droplets on grass.</p><p>(fog) and (mist) both refer to suspended water droplets in the air, not on surfaces.</p><p>Dew is a result of condensation, not precipitation or atmospheric phenomena like fog or mist.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28347",
+   "question": "<p>A vapor is said to be saturated when?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">a dynamic equilibrium exists between liquid molecules and the vapour molecules</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">a dynamic equilibrium exists such that more molecules return to the liquid than are leaving it</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">the temperature of the vapour varies</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">the vapour pressure is atmospheric</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A vapor is said to be saturated when it is in a state of dynamic equilibrium with its liquid phase.</p><p>In this state, the number of molecules evaporating from the liquid surface equals the number of molecules condensing back into the liquid.</p><p>At this equilibrium, the vapor pressure remains constant for a given temperature, as it is determined by the liquid's properties and temperature.</p><p>Option B is incorrect because in a saturated vapor, the rates of evaporation and condensation are equal, not unbalanced.</p><p>Option C is incorrect because the temperature of a saturated vapor is constant under equilibrium conditions.</p><p>Option D is incorrect because saturated vapor pressure is not necessarily equal to atmospheric pressure; it depends solely on the temperature.</p><p>Therefore, the correct description of a saturated vapor is the existence of a dynamic equilibrium between liquid and vapor molecules.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28349",
+   "question": "<p>Which of the following has no effect on radiation?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">nature of surface</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">density</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">surface area</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">temperature</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Radiation is the transfer of heat through electromagnetic waves, and it is primarily influenced by the following factors:</p><p>Nature of the surface (A): Dark, rough surfaces emit and absorb radiation more efficiently than shiny, smooth, or reflective surfaces.</p><p>Surface area (C): A larger surface area increases the rate of radiation, as more surface is available to emit or absorb heat.</p><p>Temperature (D): The rate of radiation increases with temperature, as described by Stefan-Boltzmann’s law (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q ∝ T</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>4</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">).</span></p><p>Density (B), however, does not directly affect radiation because radiation does not require a medium and is independent of the material's density.</p><p>Conduction and convection are affected by density, but radiation is only influenced by the emitting surface and temperature.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28350",
+   "question": "<p>The wavelength of a wave traveling with a velocity of 420 ms<sup>-1 </sup>is 42 m. </p><p>What is its period?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">1.2 s</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1.0 s</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.5 s</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.1 s</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>v = 420 ms⁻¹</p><p>λ = 42 m</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f = 420 / 42</span></p><p>= 10 Hz</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T = 1/f = 1/10</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> = 0.1 s</span></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28351",
+   "question": "<p>The sound of an electricity bell dies down slowly when air is slowly pumped out from a bottle because</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">the wavelength of sound becomes greater in the bottle</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">sound cannot pass through the bottle</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sound needs a material medium</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">sound can pass through a vacuum</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Sound is a mechanical wave that requires a material medium (such as air, water, or solid) to propagate </p><p>because it travels by compressions and rarefactions in the particles of the medium.</p><p>When air is pumped out of the bottle, the density of the air decreases, reducing the number of particles available to transmit the sound waves.</p><p>As the amount of air decreases, the sound becomes fainter and eventually dies down because there are not enough particles to carry the vibrations.</p><p>In a vacuum, where there is no medium, sound cannot propagate at all, which is why it completely disappears when all air is removed.</p><p>Option A (the wavelength of sound becomes greater) is incorrect because the wavelength does not directly relate to the intensity of the sound in this context.</p><p>Option B (sound cannot pass through the bottle) is incorrect because sound propagation is affected by the lack of air, not the bottle itself.</p><p>Option D (sound can pass through a vacuum) is incorrect because sound cannot travel through a vacuum, making C the correct explanation.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28352",
+   "question": "<p>During a thunderstorm, the sound is heard over a long time. </p><p>This phenomenon is referred to as?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">diffraction of sound</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">refraction of sound</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">superposition</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">reverberation</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Reverberation is the phenomenon where sound persists over a period of time due to repeated reflections from surrounding surfaces, such as walls, mountains, or clouds.</p><p>During a thunderstorm, the loud sound of thunder is reflected multiple times by clouds, the ground, and other surfaces in the environment.</p><p>These reflections cause the sound to overlap and last longer, creating the effect of prolonged rumbling.</p><p>Option A (diffraction of sound) refers to the bending of sound waves around obstacles or through openings, which does not explain the prolonged sound.</p><p>Option B (refraction of sound) is the bending of sound waves as they pass through mediums of different densities, and is not the cause of the extended sound during a thunderstorm.</p><p>Option C (superposition) refers to the overlapping of sound waves to form a resultant wave, but it does not describe the persistence of sound over time.</p><p>Therefore, the prolonged sound heard during a thunderstorm is due to reverberation, making D the correct choice.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28353",
+   "question": "<p>In comparing the camera and the human eye, the film of the camera function as the?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">retina</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">iris</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">cornea</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">pupil</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the human eye, the retina is the light-sensitive layer that captures light and converts it into signals for the brain to process, allowing vision.</p><p>In a camera, the film (or the digital sensor in modern cameras) performs a similar function by capturing light and forming an image.</p><p>Both the retina and the film serve as the surfaces where images are focused and recorded, making them analogous.</p><p>Option B (iris) controls the amount of light entering the eye, analogous to the aperture in a camera.</p><p>Option C (cornea) is the transparent front part of the eye that helps focus light, similar to the camera lens.</p><p>Option D (pupil) regulates the amount of light entering the eye, comparable to the shutter mechanism in a camera.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28354",
+   "question": "<p>An object 4 cm high is placed 15 cm from a concave mirror of focal length 5 cm. </p><p>The size of the image is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2 cm</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3 cm</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4 cm</span></p>",
+    "d": "<p>5<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">&nbsp;cm</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>f = 5cm (focal length of the mirror),</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">u = −15cm (object distance; negative because the object is in front of the mirror).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"></span></p><p>v = image distance (to be calculated).</p><p></p><p></p><p></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>The object height is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4cm. The image height is:</span></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28355",
+   "question": "<p>An object is embedded in a block of ice, 10 cm below the plane surface.</p><p>If the refractive index of the ice is 1.50, the apparent depth below the surface is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2.50 cm</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6.67 cm</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">7.50 cm</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">7.63 cm</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28356",
+   "question": "<p>Which of the following is used for the correction of short sightedness?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">convex lens</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">concave lens</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">convex mirror</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">concave mirror</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Short-sightedness, also known as myopia, is a vision condition where a person can see nearby objects clearly but struggles to see distant objects.</p><p>Myopia occurs when light rays entering the eye focus in front of the retina instead of directly on it. </p><p>This is often caused by an elongated eyeball or an overly curved cornea.</p><p>A concave lens (diverging lens) is used to correct this condition </p><p>because it diverges light rays slightly before they enter the eye, allowing them to focus directly on the retina.</p><p>Option A (convex lens) is incorrect because convex lenses are used to correct long-sightedness (hyperopia), where light rays focus behind the retina.</p><p>Option C (convex mirror) and Option D (concave mirror) are irrelevant in this context, as mirrors are not used to correct vision problems.</p><p>The concave lens effectively adjusts the focal point, enabling clear vision for distant objects.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28357",
+   "question": "<p>Dispersion occurs when white light passes through a glass prism because of the?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">different hidden colours in the glass</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">different speeds of the colour in the glass</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">defects in the glass</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">high density of the glass</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Dispersion occurs when white light passes through a prism and splits into its component colors (spectrum), such as red, orange, yellow, green, blue, indigo, and violet.</p><p>This happens because each color of light has a different wavelength, and the refractive index of the glass prism varies for different wavelengths.</p><p>As a result, the speed of each color in the glass is different, causing them to bend (refract) by different amounts.</p><p>Violet (shorter wavelength) refracts the most.</p><p>Red (longer wavelength) refracts the least.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28358",
+   "question": "<p>When a positively charged rod is brought nearer the cap of a positively charged electroscope, the leaves divergence will?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">be induced</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">converge</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">diverge</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">remain constant</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A positively charged rod brought near the cap of a positively charged electroscope will cause further divergence of the leaves due to like charges repelling each other.</p><p>The positively charged rod repels positive charges in the cap of the electroscope, pushing more positive charges down to the leaves.</p><p>As the leaves already have a positive charge, the additional repulsion increases the charge density on the leaves, causing them to diverge even further.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28359",
+   "question": "<p>Power supply is transmitted at a very high voltage and low current in order to?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">make pass through the transformers</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">increase the power supply</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">make it travel fast</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">prevent overheating of the coil</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Power is transmitted at high voltage and low current to minimize energy losses during transmission over long distances.</p><p>The energy loss in transmission lines is primarily due to resistive heating, which is proportional to the square of the current (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = I</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R).</span></p><p>By reducing the current and increasing the voltage (while keeping power constant),</p><p> the resistive heating losses are significantly reduced, preventing the transmission coils and wires from overheating.</p><p>Option A (make pass through the transformers) is incorrect because transformers can handle various voltages and currents, and high voltage is not required specifically for this purpose.</p><p>Option B (increase the power supply) is incorrect because power remains constant during transmission; it is only the voltage and current that are adjusted.</p><p>Option C (make it travel fast) is incorrect because the speed of electricity transmission is not significantly affected by voltage or current; it depends on the properties of the transmission medium.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28360",
+   "question": "<p>A galvanometer with full-scale deflection of 10 mA is to be converted to a voltmeter with full-scale deflection of 5v.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If a series resistance of 498Ω is used for the conversion, the resistance of the galvanometer is?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">1Ω</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2Ω</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">5Ω</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">10Ω</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28361",
+   "question": "<p>Two inductors of inductance 5 H and 15 H are connected in series and a current of 5A flows through them.</p><p>The total energy stored in the inductor is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">500.0J</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">250.0J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">62.5J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">50.0J</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>For inductors in series, L = 5 + 15 = 20 H. Energy stored = 1/2 L I^2 = 1/2 x 20 x 5^2 = 250 J.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28362",
+   "question": "<p>In alternating current circuit at resonance, the angle of lead or lag is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">π<sup>o</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">(π)/2<sup>o</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">(π)/3<sup>o</sup></span></p>",
+    "d": "<p>0<sup>o</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In an alternating current (AC) circuit at resonance, the inductive reactance (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">X</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>L</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) and capacitive reactance (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">X</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>C</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) are equal.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> This means the net reactance is zero, and the circuit behaves like a purely resistive circuit.</span></p><p>In a purely resistive circuit, the voltage and current are in phase, meaning there is no phase difference. </p><p>Therefore, the angle of lead or lag is:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28363",
+   "question": "<p>In a discharge tube, most of the gas is pumped out so that electricity is conducted at?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">low voltage</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">steady voltage</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">high pressure</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">low pressure</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a discharge tube, electricity is conducted through a gas when the pressure inside the tube is significantly reduced (low pressure).</p><p>At low pressure, the gas molecules are spaced farther apart, allowing electrons to accelerate freely without frequent collisions, which is necessary for ionization to occur.</p><p>When a high voltage is applied across the discharge tube, these accelerated electrons collide with the gas molecules, ionizing them and creating a plasma that conducts electricity.</p><p>At high pressure, the gas molecules are too densely packed, leading to frequent collisions that prevent effective ionization and the formation of a conducting plasma.</p><p>Option A (low voltage) is incorrect because a high voltage is required to ionize the gas in the discharge tube, even at low pressure.</p><p>Option B (steady voltage) is irrelevant as steady voltage is not a defining condition for the operation of a discharge tube.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28365",
+   "question": "<p>Transistors are used for the?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">rectification of signals</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">conversion of a.c to d.c</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">amplification of signals</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">conversion of d.c to a.c</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Transistors are semiconductor devices used primarily for amplifying signals or as switches in electronic circuits.</p><p>In amplification, a small input signal (such as a weak electrical current or voltage) is converted into a larger output signal, without altering the frequency or waveform.</p><p>Transistors achieve this by using a small current at the base terminal to control a larger current flowing between the collector and emitter terminals.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28366",
+   "question": "<p>Which of the following is a pure semiconductor?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">carbon</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">silicon</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">transistor</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">phosphorus</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A pure semiconductor is a material that exhibits semiconducting properties in its intrinsic (pure) state, meaning it has no impurities added.</p><p>Silicon (Si) is one of the most common pure semiconductors used in electronic devices due to its moderate bandgap, abundance, and ease of fabrication.</p><p>Carbon (A) can exist in various forms (e.g., diamond, graphite), but it is not typically a semiconductor in its pure state.</p><p>Transistor (C) is not a material but an electronic device made using semiconductors like silicon or germanium.</p><p>Phosphorus (D) is a dopant, often used to modify the properties of semiconductors (e.g., n-type doping in silicon) but is not itself a pure semiconductor.</p><p>Pure silicon becomes conductive when thermally excited, making it ideal for use as a semiconductor in its pure form.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28367",
+   "question": "<p>The diagram above shows a velocity - time graph. </p><p>The statement that is true about this motion is that the car?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">has no acceleration between point F and G</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">decelerates between F and H</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">has a constant soeed between points E and F</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Accelerates between points F and G</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A velocity-time graph shows how the velocity of an object changes over time.</p><p>Between points F and G, the graph is a horizontal line, indicating that the velocity is constant in this interval.</p><p>Constant velocity means there is no acceleration during this period because acceleration is the rate of change of velocity.</p><p>Option B (decelerates between F and H) is incorrect because deceleration occurs only between points G and H, not from F.</p><p>Option C (constant speed between E and F) is incorrect because the velocity is increasing (sloping upwards), which indicates acceleration.</p><p>Option D (accelerates between points F and G) is incorrect because there is no change in velocity in this segment, so acceleration is zero.</p><p>The correct interpretation is that the car maintains a constant velocity (no acceleration) between points F and G, making A the correct choice.</p>",
+   "image": "images/jambpro_physics_be6949c14c2576c5.png",
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28368",
+   "question": "<p>The diagram above represents balls in an undulating surface. </p><p>Which of the following option represents positions of stable equilibrium?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">III, IV and VIII</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II, V and VIII</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">III, VI and IX</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I, IV and VII</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In stable equilibrium, if the object is slightly displaced, it will return to its original position because the forces acting on it naturally restore balance.</p><p>These positions correspond to the valleys (lowest points) in the undulating surface.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The stable equilibrium positions are located at positions III, VI, and IX, as these are the lowest points of the undulating surface.</span></p>",
+   "image": "images/jambpro_physics_9072b12f3bdf6086.png",
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28369",
+   "question": "<p>A bob of weight 0.1 N hangs from a massless string of length 50 cm. </p><p>A variable horizontal force which increase from zero is applied to pull the bob until the string makes an angle of 60o with the vertical. </p><p>The work done is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;0.500 J</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.250 J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.050 J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.025 J</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p><p></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28370",
+   "question": "<p>Two metals P and Q of length l1 and l2 are heated through the same temperature difference. </p><p>If the ratio of the linear expansivities of P to Q is 2:3 and the ratio of lengths is 3:4. </p><p>What is the ratio of increase in length of P to Q?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">7 : 5</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">5 : 7</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1 : 2</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2 : 1</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p><p></p><p></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28371",
+   "question": "<p>The velocity of sound in air at 16oC is 340ms<sup>-1</sup>. </p><p>What will it be when the pressure is doubled and its temperature raised to 127<sup>o</sup>C?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">400 ms<sup>-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">4,000 ms<sup>-1</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">8,000 ms<sup>-1</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">160,000 ms<sup>-1</sup></span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Velocity of sound is proportional to the square root of temperature.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T1 = 16 + 273 = 289 K</span></p><p>T2 = 127 + 273 = 400 K</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v2 / v1 = √(T2 / T1)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v2 / 340 = √(400 / 289)</span></p><p>v2 / 340 = 20 / 17</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v2 = (340 × 20) / 17</span></p><p>= 400 ms^-1</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28372",
+   "question": "<p>Three capacitors of capacitance 2μF, 4μF and 8μF are connected in parallel and a P.D of 6V is maintained across each capacitor.</p><p>The total energy stored is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2.52 x 10<sup>-6</sup>J</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6.90 x 10<sup>-6</sup>J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2.52 x 10<sup>-4</sup>J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">6.90 x 10<sup>-4</sup>J</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Capacitors in parallel:</p><p>C = 2 + 4 + 8</p><p>= 14 μF</p><p>= 14 × 10⁻⁶ F</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Energy stored:</span></p><p>E = ½CV²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = ½ × 14 × 10⁻⁶ × 6²</span></p><p>= 7 × 10⁻⁶ × 36</p><p>= 2.52 × 10⁻⁴ J</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28373",
+   "question": "<p>A cell of e.m.f 12V and internal resistance 4Ω is connected to an external resistor of resistance 2Ω. </p><p>Find the current flow.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">5 A</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">4 A</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">3 A</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2 A</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28374",
+   "question": "<p>The diagram above shows a balanced metre bridge, the value of x is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">75.0 cm</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">66.7 cm</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">33.3 cm</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">25.0 cm</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p><p></p><p><br></p><p></p><p><br></p>",
+   "image": "images/jambpro_physics_304301fdbe68c97c.png",
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28375",
+   "question": "<p>Three 4Ω resistors connected in parallel have a potential difference of 16 V applied across them.</p><p> What is the total current in the circuit?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">14 A</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">12 A</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">10 A</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">8 A</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p><p></p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28376",
+   "question": "<p>In the diagram above, a 200 W bulb is lighted by a 240 V a.c mains supply. </p><p>If 1kwh is sold at N40, the cost of keeping the bulb lighted for a day is?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">N1,920.00</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">N192.00</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">N19.20</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">N1.92</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Energy = Power × Time</p><p>Power =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">200</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">kW,</span></p><p>Time = 24 hours.</p><p>Energy = 0.2 × 24 = 4.8kWh</p><p>Cost = 4.8 × 40 = N192.00</p>",
+   "image": "images/jambpro_physics_5b8f904d223ad0c8.jpg",
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28377",
+   "question": "<p>In the diagram above, if the south-poles of two magnets strokes steel bar,</p><p> the polarities at T and V will respectively be</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">south and north</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">north and south</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">north and north</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">south and south</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When a magnet strokes a steel bar, the opposite polarity is induced at the end of the stroke.</p><p>Since the magnets stroke outward from&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">U towards&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V, </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">the polarity at the ends&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V will both be north because they are being stroked by the south poles of the magnets.</span></p>",
+   "image": "images/jambpro_physics_cc72eb7c871a5fcb.jpg",
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28378",
+   "question": "<p>In Faradays law of electrolysis, a graph of the mass deposited against the quantity of electricity is plotted.</p><p> The slope of the graph gives?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">the energy released</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">the electrochemical equivalent</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">the current flowing</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">the charge released</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>In Faraday's law of electrolysis, the relationship between the mass of a substance deposited (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m) and the quantity of electricity (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q) is given by:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m = ZQ</span></p><p>Where:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Z is the electrochemical equivalent of the substance.</span></p><p>If a graph of the mass deposited (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m) against the quantity of electricity (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q) is plotted, the slope of the graph is given by:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Thus, the slope of the graph represents the electrochemical equivalent.</span></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28379",
+   "question": "<p>The process whereby a substance changes from a solid to liquid when heat is applied, is called?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Evaporation</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Vaporization</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Fission</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Fusion</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Fusion is the process by which a substance changes from a solid to a liquid when heat is applied, commonly referred to as melting.</p><p>During fusion, heat energy is absorbed by the solid to break the intermolecular bonds, allowing the particles to move more freely and form a liquid.</p><p>The temperature at which this occurs is known as the melting point of the substance.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28380",
+   "question": "<p>An object is weighed at different locations on the Earth. </p><p>What will be the right observation?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Both the mass and weight vary</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The weight is constant while the mass varies</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The mass is constant while the weight varies</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Both the mass and weight are constant​</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Mass is the amount of matter in an object and does not change regardless of location, as it is an intrinsic property of the object.</p><p>Weight, on the other hand, is the force exerted on the object due to gravity and is calculated as:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Weight = Mass × Acceleration due to gravity (g)</span></p><p>The acceleration due to gravity (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">g) varies slightly depending on the location on Earth. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For example, it is slightly stronger at the poles and weaker at the equator due to Earth's shape and rotation.</span></p><p>As a result, the weight of the object changes with location, but its mass remains constant.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28381",
+   "question": "<p>The radioisotope<sup> 235</sup><sub>92</sub>U<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;decays by emitting two alpha particles,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">three beta particles and a gamma ray.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What is the mass and atomic number of the resulting element?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">215 and 88</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">91 and 227</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">227 and 91</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">92 and 238</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Initial nucleus:</p><p>²³⁵₉₂U</p><p>Two alpha particles emitted:</p><p>Mass number decreases by 4 × 2 = 8</p><p>Atomic number decreases by 2 × 2 = 4</p><p>New values:</p><p>Mass number = 235 - 8 = 227</p><p>Atomic number = 92 - 4 = 88</p><p>Three beta particles emitted:</p><p>Atomic number increases by 3</p><p>Final atomic number = 88 + 3 = 91</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28382",
+   "question": "<p>An object moves with uniform speed round a circle. Its acceleration has</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Constant magnitude and constant direction</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Constant magnitude and varying direction</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Varying magnitude but constant direction</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Varying magnitude and varying direction</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>When an object moves with uniform speed around a circular path, it undergoes circular motion.</p><p>Although the speed of the object remains constant, the direction of its velocity continuously changes because the object is always changing direction to stay on the circular path.</p><p>The acceleration in circular motion is called centripetal acceleration, and it always points toward the center of the circle.</p><p>The magnitude of the centripetal acceleration is constant and given by:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v is the constant speed and&nbsp;</span><br></p><p>r is the radius of the circle.</p><p>The direction of the acceleration, however, varies continuously because it always points toward the center of the circle, which changes as the object moves around the circle.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28348",
+   "question": "The pressure of one mole of an ideal gas of volume 10 -2  m 3  at a temperature of 27 o C is  [molar gas constant = 8.3 J mol -1  k -1 ]",
+   "option": {
+    "a": "<p>2.49 x 10 4 Nm -2</p>",
+    "b": "<p>2.24 x 10 4 Nm -2</p>",
+    "c": "<p>2.49 x 10<sup>5</sup>Nm<sup>-2</sup></p>",
+    "d": "<p>2.24 x 10 5 Nm -1</p>"
+   },
+   "answer": "c",
+   "solution": "P = nRT / V  n = 1 mol  R = 8.3 Jmol⁻¹K⁻¹  T = 27 + 273 = 300 K  V = 10⁻² m³  P = (1 × 8.3 × 300) / 10⁻²  = 2490 / 0.01  = 2.49 × 10⁵ Nm⁻²",
+   "image": null,
+   "examyear": "2010",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

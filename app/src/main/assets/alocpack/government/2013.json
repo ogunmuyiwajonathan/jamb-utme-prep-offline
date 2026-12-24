@@ -1,0 +1,760 @@
+{
+ "subject": "government",
+ "year": 2013,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 47,
+ "data": [
+  {
+   "id": "jambpro_government_23743",
+   "question": "<p>Power that is delegated is exercised</p>",
+   "option": {
+    "a": "<p>By devolution</p>",
+    "b": "<p>Directly</p>",
+    "c": "<p>By coercion</p>",
+    "d": "<p>Indirect</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Devolution refers to the delegation of powers from a central government to regional or local governments. </p><p>When power is delegated, it is often exercised through devolved mechanisms where local or regional entities have autonomy to make decisions within certain areas.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23744",
+   "question": "<p>De Jure sovereignty is acquired through</p>",
+   "option": {
+    "a": "<p>Law</p>",
+    "b": "<p>Grant</p>",
+    "c": "<p>Treaty</p>",
+    "d": "<p>Force</p>"
+   },
+   "answer": "a",
+   "solution": "<p>De jure sovereignty refers to legal sovereignty, which is typically established through law. </p><p>This contrasts with de facto sovereignty, which is derived from actual control over a territory regardless of legal recognition.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23745",
+   "question": "<p>A group of people who live together under a common law within a definite territory is a</p>",
+   "option": {
+    "a": "<p>Community</p>",
+    "b": "<p>Nation - State</p>",
+    "c": "<p>Nation</p>",
+    "d": "<p>State</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A state is defined by its organized political structure, governing a specific geographic area, under a common set of laws. </p><p>The term encompasses the organization and authority governing a specific territory, which makes it distinct from a nation or community.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23746",
+   "question": "<p>Political socialization is associated with</p>",
+   "option": {
+    "a": "<p>Military take over of civilian government</p>",
+    "b": "<p>The transmission of political values</p>",
+    "c": "<p>Political transition</p>",
+    "d": "<p>Free choice of party programmes</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Political socialization is the process of learning about politics.</p><p>It helps people understand how power is organized in society.</p><p>It shapes how individuals think about government and leadership.</p><p>It involves learning values, attitudes, and beliefs about politics.</p><p>This learning comes from family, school, media, and society.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_23747",
+   "question": "<p>According to Aristotle, a form of government in which the few rule for the benefit of all is</p>",
+   "option": {
+    "a": "<p>Diarchy</p>",
+    "b": "<p>Aristocracy</p>",
+    "c": "<p>Autocracy</p>",
+    "d": "<p>Polyarchy</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Aristotle defined aristocracy as the rule by the few who are the best individuals in society, ideally ruling for the common good. </p><p>This contrasts with oligarchy, which Aristotle criticized as the rule by a few based on self-interest.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23748",
+   "question": "<p>Rule by the old people is known as</p>",
+   "option": {
+    "a": "<p>Monarchy</p>",
+    "b": "<p>Gerontocracy</p>",
+    "c": "<p>Feudalism</p>",
+    "d": "<p>Theocracy</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Gerontocracy is a form of oligarchical rule in which an entity is ruled by leaders who are significantly older than most of the adult population. </p><p>In many traditional societies, leadership was often reserved for the elders.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23749",
+   "question": "<p>As an executive, the commissioner is charged with the responsibility of</p>",
+   "option": {
+    "a": "<p>Implementing laws</p>",
+    "b": "<p>Writing laws</p>",
+    "c": "<p>Giving loans</p>",
+    "d": "<p>Making laws</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the governmental structure, the executive branch, including commissioners, is responsible for implementing and enforcing laws as passed by the legislature. </p><p>Their primary role is not to write or make laws, which is the function of the legislative branch.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_23750",
+   "question": "<p>Rules adjudication is a primary function of the</p>",
+   "option": {
+    "a": "<p>Judiciary</p>",
+    "b": "<p>Executive</p>",
+    "c": "<p>Government</p>",
+    "d": "<p>Legislature</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The judiciary is responsible for adjudicating, or judging, legal disputes and ensuring that the laws are applied correctly. </p><p>This involves interpreting the law, resolving disputes, and deciding on legal outcomes.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23751",
+   "question": "<p>The judiciary controls the executive in federal state through</p>",
+   "option": {
+    "a": "<p>Delegated legislation</p>",
+    "b": "<p>Judicial overview</p>",
+    "c": "<p>Judicial review</p>",
+    "d": "<p>Motions</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Judicial review is the power of courts to assess whether a law, policy or executive order violates the constitution. </p><p>Through judicial review, the judiciary can check the actions of the executive branch, ensuring they comply with the law and constitution.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23752",
+   "question": "<p>One major advantage of the unitary system is that it tends to make government</p>",
+   "option": {
+    "a": "<p>Free of controversy</p>",
+    "b": "<p>Distant from the people</p>",
+    "c": "<p>Popular among the masses</p>",
+    "d": "<p>Strong and stable</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A unitary system has power held by one central authority.</p><p>The central government makes most decisions for the country.</p><p>This creates a simple and organized system of administration.</p><p>It often leads to a strong and stable government.</p><p>It reduces conflicts and duplication found in federal systems.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23753",
+   "question": "<p>The presidential system differs from the parliamentary system of government in that</p>",
+   "option": {
+    "a": "<p>The principle of collective responsibility applies</p>",
+    "b": "<p>Executive and legislative powers are fused</p>",
+    "c": "<p>Powers of the three arms of government are merged</p>",
+    "d": "<p>The tenure of office of the president is limited</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a presidential system, the president is usually elected for a fixed term, which limits their tenure. </p><p>This is in contrast to a parliamentary system where the head of government can remain in office as long as they maintain the confidence of the legislature.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23754",
+   "question": "<p>Which of the following advocates equitable distribution of wealth?</p>",
+   "option": {
+    "a": "<p>Capitalism</p>",
+    "b": "<p>Aristocracy</p>",
+    "c": "<p>Socialism</p>",
+    "d": "<p>Plutocracy</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Socialism is a system that supports fair sharing of wealth.</p><p>It aims to reduce inequality among people.</p><p>The government plays a major role in managing resources.</p><p>It may control or regulate key industries.</p><p>The goal is to achieve social and economic equality.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23755",
+   "question": "<p>A constitution that is difficult to amend is</p>",
+   "option": {
+    "a": "<p style=\"\">Rigid</p>",
+    "b": "<p>Written</p>",
+    "c": "<p>Unwritten</p>",
+    "d": "<p>Flexible</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A rigid constitution requires a special process for amendments, often involving supermajority votes in the legislature or even a referendum. </p><p>This makes changes more difficult compared to a flexible constitution where changes can be made more easily through ordinary legislation.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23756",
+   "question": "<p>Which of the following constitutions is more suitable for centralization of political power?</p>",
+   "option": {
+    "a": "<p>Unwritten constitution</p>",
+    "b": "<p>Rigid constitution</p>",
+    "c": "<p>Written constitution</p>",
+    "d": "<p>Flexible constitution</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A written constitution clearly explains how government is structured.</p><p>It shows how powers are shared among different parts of government.</p><p>This can help to centralize power more easily.</p><p>Unwritten constitutions are more flexible and less fixed.</p><p>They allow changes and adjustments over time.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23757",
+   "question": "<p>Which of the following types of citizenship cannot be withdrawn?</p>",
+   "option": {
+    "a": "<p>Citizenship by conquest</p>",
+    "b": "<p>Citizenship by birth</p>",
+    "c": "<p>Honorary citizenship</p>",
+    "d": "<p>Citizenship by naturalization</p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;Citizenship by birth, often referred to as jus soli or right of the soil, is typically irrevocable. </p><p>This means it cannot be withdrawn because it is granted based on the person's birth within a country's territories, irrespective of the nationality of their parents.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23758",
+   "question": "<p>The right of citizens to vote is</p>",
+   "option": {
+    "a": "<p>Universal suffrage</p>",
+    "b": "<p>Nationality suffrage</p>",
+    "c": "<p>Electoral suffrage</p>",
+    "d": "<p>Adult suffrage</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Adult suffrage means people who are 18 years and above can vote.</p><p>It is based mainly on reaching the legal age.</p><p>It gives citizens the right to take part in elections.</p><p>Universal suffrage is broader and includes equality in voting rights.</p><p>It allows voting regardless of gender, wealth, or social status.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23759",
+   "question": "<p>A political party is different from a pressure group in its</p>",
+   "option": {
+    "a": "<p style=\"\">Objective</p>",
+    "b": "<p>Organization</p>",
+    "c": "<p>Strategy</p>",
+    "d": "<p>Source of finance</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A political party aims to gain power through elections.</p><p>It seeks to form and run the government.</p><p>A pressure group does not try to take power.</p><p>It focuses on influencing government policies.</p><p>It promotes specific interests or causes.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23760",
+   "question": "<p>One of the functions of pressure groups is to</p>",
+   "option": {
+    "a": "<p>Nominate the president</p>",
+    "b": "<p>Prepare the budget</p>",
+    "c": "<p>Articulate the opinion of their members</p>",
+    "d": "<p>Contest elections to serve the people</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Pressure groups are formed to promote the interests of their members.</p><p>They express opinions to policymakers and the public.</p><p>They try to influence government decisions.</p><p>They do not take part in elections to choose leaders.</p><p>They are different from political parties and government bodies.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_23761",
+   "question": "<p>Under the 1979 Constitution, statutory allocation of revenue to local government councils is the responsibility of the</p>",
+   "option": {
+    "a": "<p>House of Assembly</p>",
+    "b": "<p>National Economic Council</p>",
+    "c": "<p>Federal Legislature</p>",
+    "d": "<p>Council of State</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Under the 1979 Constitution of Nigeria, the statutory allocation of revenue to local government councils was a responsibility vested in the Federal Legislature. </p><p>This body had the authority to determine and disburse allocations to local governments across the country.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23762",
+   "question": "<p>Under Nigeria's Second Republic, the Senate was under the leadership of</p>",
+   "option": {
+    "a": "<p>J.S. Tarka</p>",
+    "b": "<p>Joseph Wayas</p>",
+    "c": "<p>Godwin Ume-Ezeoke</p>",
+    "d": "<p>John Wash Pam</p>"
+   },
+   "answer": "b",
+   "solution": "<p>During Nigeria's Second Republic (1979-1983), the Senate was presided over by Joseph Wayas, who served as the President of the Senate. </p><p>His leadership played a significant role in the legislative processes of that time.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23763",
+   "question": "<p>The Revenue Mobilization, Allocation and Fiscal Commission is statutorily empowered to determine the remuneration of</p>",
+   "option": {
+    "a": "<p>Only elected representatives</p>",
+    "b": "<p>Political office holders</p>",
+    "c": "<p>Employees of public corporations</p>",
+    "d": "<p>All civil servants</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The Revenue Mobilization Allocation and Fiscal Commission is a government body in Nigeria.</p><p>It is responsible for fixing salaries for public officials.</p><p>This includes the President, Governors, and legislators.</p><p>Its powers are given by the constitution.</p><p>It ensures fair payment for political office holders.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23764",
+   "question": "<p>The primary function of the Code of Conduct Bureau is to</p>",
+   "option": {
+    "a": "<p>Ensure minimum standard of morality</p>",
+    "b": "<p>Retain custody of declarations</p>",
+    "c": "<p>Receive declaration of assets</p>",
+    "d": "<p>Ensure due process by public officers</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Code of Conduct Bureau collects asset declarations from public officers.</p><p>These declarations are made at the start and end of their term.</p><p>It is required by law in Nigeria.</p><p>The aim is to reduce corruption in government.</p><p>It also promotes transparency and accountability.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23765",
+   "question": "<p>The party system practiced in Nigeria's Third Republic was</p>",
+   "option": {
+    "a": "<p>Two-party</p>",
+    "b": "<p>Zero-party</p>",
+    "c": "<p>One-party</p>",
+    "d": "<p>Multi-party</p>"
+   },
+   "answer": "a",
+   "solution": "<p>During the Third Republic Nigeria, a two-party system was used.</p><p>Only two parties were allowed by the government.</p><p>These were the Social Democratic Party and the National Republican Convention.</p><p>The system was created to reduce ethnic and regional problems.</p><p>It aimed to promote unity in the country.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23766",
+   "question": "<p>Nigeria adopted the federal system of government because of</p>",
+   "option": {
+    "a": "<p>Uneven development</p>",
+    "b": "<p>The availability of limited resources</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The adoption of a state religion</span></p>",
+    "d": "<p>The fear of domination of minorities</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Nigeria adopted a federal system to reduce fear of domination by minorities.</p><p>It allows power to be shared among different regions.</p><p>This system protects the interests of many ethnic groups.</p><p>It prevents one group from controlling the whole country.</p><p>It helps to promote unity and fairness in governance.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23767",
+   "question": "<p>The highest policy making body under the Gowon Regime was</p>",
+   "option": {
+    "a": "<p>Armed Forces Ruling Council</p>",
+    "b": "<p>Provisional Ruling Council</p>",
+    "c": "<p>Supreme Military Council</p>",
+    "d": "<p>Federal Executive Council</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Under Yakubu Gowon, the top decision body was the Supreme Military Council.</p><p>This council made major government policies.</p><p>It was made up of senior military officers.</p><p>They controlled decisions during military rule.</p><p>This showed strong central control in government.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23768",
+   "question": "<p>Nigeria became a federation of thirty-six state during the era of</p>",
+   "option": {
+    "a": "<p style=\"\">Abdulsalami Abubakar</p>",
+    "b": "<p>Yakubu Gowon</p>",
+    "c": "<p>Ibrahim Babangida</p>",
+    "d": "<p>Sani Abacha</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Nigeria reached 36 states in 1996 under Sani Abacha.</p><p>He created six new states during his rule.</p><p>This helped shape Nigeria’s present federal structure.</p><p>Earlier, Ibrahim Babangida increased the states from 19 to 30 in 1987.</p><p>The final increase to 36 states happened under Abacha.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23769",
+   "question": "<p>Which of the following headed the committee that recommended the suitability of Abuja as a new federal city?</p>",
+   "option": {
+    "a": "<p>Justice Baba Ardo</p>",
+    "b": "<p>Justice Atanda Fatai Williams</p>",
+    "c": "<p>Justice Udo Udoma</p>",
+    "d": "<p>Justice Akinola Aguda</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Justice Akinola Aguda was the head of the committee that recommended Abuja as the new federal capital city of Nigeria. </p><p>The committee was set up to find a new, centrally located capital that would be neutral to all major ethnic groups, thus fostering national unity.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_23770",
+   "question": "<p>A public corporation is managed by</p>",
+   "option": {
+    "a": "<p>A minister</p>",
+    "b": "<p>A general manager</p>",
+    "c": "<p>The board of governors</p>",
+    "d": "<p>The board of directors</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Public corporations are owned by the government.</p><p>They are usually controlled by a board of directors.</p><p>The board makes major decisions and sets direction.</p><p>A general manager handles daily operations.</p><p>A minister may oversee the corporation at the government level.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23771",
+   "question": "<p>The provisional Ruling Council was the highest ruling body during the regime of</p>",
+   "option": {
+    "a": "<p style=\"\">Muhammadu Buhari</p>",
+    "b": "<p>Ibrahim Babangida</p>",
+    "c": "<p>Murtala Muhammed</p>",
+    "d": "<p>Sani Abacha</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Provisional Ruling Council was created by Sani Abacha.</p><p>He ruled Nigeria from 1993 to 1998.</p><p>The council was the highest authority during his military government.</p><p>It was made up of military officers and some civilians.</p><p>It helped him control the government.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23772",
+   "question": "<p>Nigeria's non-alignment policy in the sixties lacked real substance because of her</p>",
+   "option": {
+    "a": "<p>A frocentric policy</p>",
+    "b": "<p>Poor economic potential</p>",
+    "c": "<p>Partnership with Asian countries</p>",
+    "d": "<p>Close ties with Britain</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Nigeria’s non-alignment policy in the 1960s lacked strong independence.</p><p>It claimed neutrality during the Cold War.</p><p>However, Nigeria kept close ties with United Kingdom.</p><p>These ties came from its colonial past.</p><p>This made the policy appear less genuine.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23773",
+   "question": "<p>Under the Technical Aid Corps, Nigerian experts are deployed to</p>",
+   "option": {
+    "a": "<p>African, the pacific and the Caribbean</p>",
+    "b": "<p>Europe, South America and Asia</p>",
+    "c": "<p>The pacific, the Caribbean and Europe</p>",
+    "d": "<p>Asia, Africa and the pacific</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Nigerian Technical Aid Corps sends skilled workers to other countries.</p><p>These workers include doctors, teachers, and engineers.</p><p>They go to developing countries in Africa, the Pacific, and the Caribbean.</p><p>The program supports development by sharing knowledge and skills.</p><p>It also shows Nigeria’s commitment to South-South cooperation.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23774",
+   "question": "<p>The center-piece of Nigeria's foreign policy covers only</p>",
+   "option": {
+    "a": "<p style=\"\">Europe</p>",
+    "b": "<p>Africa</p>",
+    "c": "<p>Latin America</p>",
+    "d": "<p>Asia</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The focus of Nigeria’s foreign policy is Africa.</p><p>Nigeria gives priority to African unity and development.</p><p>It plays a leading role in the Economic Community of West African States.</p><p>It is also active in the African Union.</p><p>This shows Nigeria’s commitment to supporting African progress.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23775",
+   "question": "<p>Which of the following countries pioneered the establishment of ECOWAS alongside Nigeria?</p>",
+   "option": {
+    "a": "<p>Ghana</p>",
+    "b": "<p>Togo</p>",
+    "c": "<p>Algeria</p>",
+    "d": "<p>Cameroun</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Togo and Nigeria helped to form the Economic Community of West African States in 1975.</p><p>ECOWAS was created to promote economic cooperation among West African countries.</p><p>It also aims to improve political stability in the region.</p><p>Many countries contributed to its formation.</p><p>Togo and Nigeria played very important roles in starting the organization.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23776",
+   "question": "<p>Nigeria's role in the African Union was most prominent during the regime of</p>",
+   "option": {
+    "a": "<p style=\"\">President Olusegun Obasanjo</p>",
+    "b": "<p>President Shehu Shagari</p>",
+    "c": "<p>President Umaru Yar'adua</p>",
+    "d": "<p>President Ibrahim Babangida</p>"
+   },
+   "answer": "a",
+   "solution": "<p>During the rule of Olusegun Obasanjo from 1999 to 2007, Nigeria was very active in Africa.</p><p>Nigeria played a strong role in the African Union.</p><p>Obasanjo helped in changing the Organization of African Unity into the AU in 2002.</p><p>The change was made to improve unity among African countries.</p><p>It also aimed to support better political and economic cooperation.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_23777",
+   "question": "<p>A representative of a Commonwealth country in another member state is known as</p>",
+   "option": {
+    "a": "<p style=\"\">Consul-General</p>",
+    "b": "<p>Ambassador</p>",
+    "c": "<p>Attache</p>",
+    "d": "<p>High Commissioner</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In Commonwealth of Nations countries, the representative is called a High Commissioner.</p><p>This is different from an ambassador used in other countries.</p><p>A High Commissioner represents one member country in another.</p><p>The title shows the shared history and relationship between members.</p><p>It reflects the close connection within the Commonwealth.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23778",
+   "question": "<p>The organ of UN that promotes voluntary co-operation among member states in diverse areas is the</p>",
+   "option": {
+    "a": "<p>International Court of Justice</p>",
+    "b": "<p>General Assembly</p>",
+    "c": "<p>Economic and Social Council</p>",
+    "d": "<p>Security Council</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The United Nations Economic and Social Council is a key organ of the United Nations.</p><p>It promotes cooperation on global economic, social, and environmental issues.</p><p>It works to improve living standards and support employment.</p><p>It also encourages economic and social development across countries.</p><p>It coordinates the work of many UN agencies and commissions.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23779",
+   "question": "<p>The main representative body of the United Nations is the</p>",
+   "option": {
+    "a": "<p>Security Council</p>",
+    "b": "<p>General Assembly</p>",
+    "c": "<p>Trusteeship Council</p>",
+    "d": "<p>Secretariat</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The General Assembly is the main deliberative, policymaking, and representative organ of the United Nations.</p><p> It provides a unique forum for multilateral discussion of the full spectrum of international issues covered by the Charter and gives every member state an equal voice.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23780",
+   "question": "<p>The AU differs from the OAU in having</p>",
+   "option": {
+    "a": "<p style=\"\">Effective tools for decision enforcement</p>",
+    "b": "<p>No permanent headquarters</p>",
+    "c": "<p>A minimum of divergent viewpoints</p>",
+    "d": "<p>No assembly of Heads of State</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The African Union is different from the Organization of African Unity.</p><p>The AU has a stronger system for enforcing decisions.</p><p>It is designed to make sure its rules are followed.</p><p>The OAU mostly gave advice and had weaker enforcement power.</p><p>The AU aims to be more effective in carrying out its decisions.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_23781",
+   "question": "<p>Under the emirate system, the commander of the army is the _____</p>",
+   "option": {
+    "a": "<p style=\"\">Alkali</p>",
+    "b": "<p>Hakimi</p>",
+    "c": "<p>Sarkin Fada</p>",
+    "d": "<p>Madawaki</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In the traditional emirate system often found in Northern Nigeria, the Madawaki serves as the commander of the army. </p><p>This role is central to the military and defense aspects of the emirate, distinguishing it from other administrative or judicial roles.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23782",
+   "question": "<p>The indirect rule system of administration was more successful in northern Nigeria because</p>",
+   "option": {
+    "a": "<p>The people were mainly interested in being governed indirectly</p>",
+    "b": "<p>Of the existence of an organized structure in the area</p>",
+    "c": "<p>The Europeans ensured that the farmlands of the natives were not confiscated</p>",
+    "d": "<p>The natives showed little or no resistance</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The system of indirect rule was more successful in northern Nigeria largely because of the pre-existing organized administrative structures.</p><p> These included established emirates with rulers who had authority over the people. </p><p>This made it easier for the British to govern through these traditional leaders, thereby maintaining order and administrative efficiency.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23783",
+   "question": "<p>The act of transferring autonomous powers to subordinate agencies is<br></p>",
+   "option": {
+    "a": "<p>Devolution</p>",
+    "b": "<p>Concentration</p>",
+    "c": "<p>Deconcentration</p>",
+    "d": "<p>Delegation</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Delegation means giving authority and responsibility to another person or group.</p><p>It allows them to carry out specific tasks and make decisions.</p><p>This usually happens when a higher level gives power to a lower level in an organization.</p><p>It can occur in government agencies or any structured organization.</p><p>Delegation is different from devolution, which involves transferring power to another level of government.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23784",
+   "question": "<p>Public opinion refers to the<br></p>",
+   "option": {
+    "a": "<p>Aggregate of attitude held by members of the national assembly</p>",
+    "b": "<p>Aggregate view of groups on particular government activities</p>",
+    "c": "<p>Views held by the president of the country</p>",
+    "d": "<p>Views of the Chief justice of the country</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Public opinion means the shared views of people in society.</p><p>It shows what the public thinks about issues or government actions.</p><p>It can reflect agreement or disagreement among people.</p><p>It represents the general feeling of the population.</p><p>It helps to show what most people believe at a given time.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23785",
+   "question": "<p>The class that oversees the implementation of government decisions and policies is the<br></p>",
+   "option": {
+    "a": "<p>Administrative</p>",
+    "b": "<p>Executive</p>",
+    "c": "<p>Clerical</p>",
+    "d": "<p>Technical</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The administrative class refers to civil servants and government workers.</p><p>They are responsible for carrying out government decisions and policies.</p><p>The Executive Branch makes the policies.</p><p>This includes leaders like the president, prime minister, and ministers.</p><p>The administrative class implements these policies at different levels of government.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23786",
+   "question": "<p>The performance of ritual rites in the Yoruba empire is the responsibility of the</p>",
+   "option": {
+    "a": "<p>Oyo mesi</p>",
+    "b": "<p>Aare ona kakanfo</p>",
+    "c": "<p>Oba</p>",
+    "d": "<p>Ogboni</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In the Yoruba political system, the Ogboni were responsible for religious and some judicial matters, including the performance of various ritual rites.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23787",
+   "question": "<p>The first notable nationalist movement in West Africa was the</p>",
+   "option": {
+    "a": "<p style=\"\">National Congress of British West Africa</p>",
+    "b": "<p>West Africa student union</p>",
+    "c": "<p>Nigeria Youth Movement</p>",
+    "d": "<p>Aboriginies right protection society</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The National Congress of British West Africa was formed in the early 20th century.</p><p>It was a major political movement in British West Africa.</p><p>It worked to challenge unfair colonial policies.</p><p>It also pushed for political reforms in the region.</p><p>It supported improvements in education for the people.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23788",
+   "question": "<p>The major source of revenue in the post 1976 local government in Nigeria is</p>",
+   "option": {
+    "a": "<p>The joint state local government account</p>",
+    "b": "<p>Internally generated revenue</p>",
+    "c": "<p>The federation account</p>",
+    "d": "<p>Grants and loans</p>"
+   },
+   "answer": "c",
+   "solution": "<p>After the 1976 Local Government Reforms in Nigeria, local governments became stronger.</p><p>Their main source of money became allocations from the Federation Account.</p><p>This money is shared among the federal, state, and local governments.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_government_23789",
+   "question": "<p>OPEC has strong influence with the</p>",
+   "option": {
+    "a": "<p>IMF</p>",
+    "b": "<p>EU</p>",
+    "c": "<p>ADB</p>",
+    "d": "<p>AU</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Organization of the Petroleum Exporting Countries is a group of oil-producing countries.</p><p>Many of its member countries are in Africa.</p><p>It has strong influence on energy and economic decisions in the African Union (AU).</p><p>Its influence is not as strong in global bodies like the International Monetary Fund and the European Union.</p><p>It also has less direct impact on institutions like the African Development Bank.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "government",
+   "section": ""
+  }
+ ]
+}

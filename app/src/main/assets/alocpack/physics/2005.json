@@ -1,0 +1,792 @@
+{
+ "subject": "physics",
+ "year": 2005,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 49,
+ "data": [
+  {
+   "id": "jambpro_physics_40843",
+   "question": "<p>Marching soldiers crossing a suspension bridge are usually advised to.</p><p> B<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">reak their steps to avoid damaging the bridge owing to</span></p>",
+   "option": {
+    "a": "<p>Oscillation</p>",
+    "b": "<p>Resonance</p>",
+    "c": "<p>Swinging</p>",
+    "d": "<p>Vibration</p>"
+   },
+   "answer": "b",
+   "solution": "<p>They’re advised to break step to avoid resonance (B)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;When everyone marches in the same rhythm, the force they apply can match the bridge’s natural frequency, making the vibrations build up larger and larger.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Breaking step makes the forces irregular, so the vibrations don’t “add up” and the bridge stays safer.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40844",
+   "question": "<p>The sharpness of the boundary of the shadow of an object is determined by the</p>",
+   "option": {
+    "a": "<p>&nbsp;Intensity of light striking the object</p>",
+    "b": "<p>Rays of light passing through the object</p>",
+    "c": "<p>Nature of the object</p>",
+    "d": "<p>Opacity of the object</p>"
+   },
+   "answer": "d",
+   "solution": "<p>If an object is more opaque, it blocks light strongly and produces a sharper, darker shadow boundary. </p><p>If it is less opaque (more transparent/translucent), some light passes through or scatters,</p><p> so the shadow edge becomes less sharp (blurred).</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40845",
+   "question": "<p>A thin converging lens has a power of 4.0 diopters determined its focal length.</p>",
+   "option": {
+    "a": "<p>2.50 m</p>",
+    "b": "<p>0.03 m</p>",
+    "c": "<p>5.00 m</p>",
+    "d": "<p>0.25 m</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Power, P = 4.0 D</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Power of a lens:</span></p><p>P = 1/f</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f = 1/P</span></p><p>= 1/4.0</p><p>= 0.25 m</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the focal length is 0.25 m</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40846",
+   "question": "<p>A real image three times the size of an object is formed 24cm from a converging mirror. </p><p>What is the focal length of the mirror.</p>",
+   "option": {
+    "a": "<p>16 cm</p>",
+    "b": "<p>6 cm</p>",
+    "c": "<p>8 cm</p>",
+    "d": "<p>12 cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A real image formed by a converging (concave) mirror is inverted, so its magnification is m = -3</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">u = 8cm.</span><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40847",
+   "question": "<p>The pair of physical quantities consisting of vectors only are</p>",
+   "option": {
+    "a": "<p>Momentum and power</p>",
+    "b": "<p>Velocity and distance</p>",
+    "c": "<p>Displacement and torque</p>",
+    "d": "<p>Accelaration and speeds</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A vector has both magnitude and direction, while a scalar has magnitude only.</p><p>Momentum is a vector, but power is a scalar</p><p>Displacement is a vector and torque is also a vector (it has a direction given by the right-hand rule)</p><p><br></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40848",
+   "question": "<p>In an ideal wheel an axle system, R stand for the radius of the wheel and r is the radius of the axle. </p><p>The mechanical advantage is</p>",
+   "option": {
+    "a": "<p>&nbsp;(R/r)<sup>2</sup></p>",
+    "b": "<p>r / R</p>",
+    "c": "<p>(r/R)<sup>2</sup></p>",
+    "d": "<p>R /r</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In an ideal wheel-and-axle system, the mechanical advantage (MA) is the ratio of the wheel radius to the axle radius.</p><p>Because the effort acts at radius R while the load is lifted by the axle at radius r. So MA = R / r.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40849",
+   "question": "<p>An object is projected from a height of 80 m above the ground with a velocity of 40ms-1.</p><p>At an angle of 30° to the horizontal. The time of flight [ g ≈ 10m/s<sup>2</sup></p>",
+   "option": {
+    "a": "<p>8 s</p>",
+    "b": "<p>4 s</p>",
+    "c": "<p>16 s</p>",
+    "d": "<p>10 s</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To get the time of flight to the ground, use the vertical motion (take upward as positive):</p><p></p><p>Since&nbsp;40 sin 30<sup>0</sup> = 20ms<sup>-1</sup> , set y = 0 at the ground</p><p>&nbsp;</p><p>So the time of flight is about&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">6.5s. None of the options matches exactly; the closest option is A (8 s),</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40850",
+   "question": "<p>In an a.c circuit that contains only a capacitor, the voltage lags behind the current by</p>",
+   "option": {
+    "a": "<p>180<sup>0</sup></p>",
+    "b": "<p>90<sup>0</sup></p>",
+    "c": "<p>60<sup>0</sup></p>",
+    "d": "<p>30<sup>0</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>In a pure capacitive a.c circuit, current leads voltage by 90°,</p><p>Which means the voltage lags behind the current by 90°.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40851",
+   "question": "<p>The time it will take a certain radioactive material with a half-life of 50 days</p><p>To reduce to 1/32of its original number is</p>",
+   "option": {
+    "a": "<p>250days</p>",
+    "b": "<p>&nbsp;150days</p>",
+    "c": "<p>300days</p>",
+    "d": "<p>200days</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p>So it takes 5 half-lives</p><p>Each half-life = 50 days, therefore&nbsp;</p><p>5 × 50 = 250 days</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40852",
+   "question": "<p>A proton moving with a speed of 1.0 x 10<sup>6</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ms−1</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;through a magnetic field of 1.0T</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> Experiences a magnetic force of magnitude 8.0 x 10<sup>-14</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;N. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The angle between the proton's velocity and the field is&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[1.6 x 10<sup>-19</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C]</span></p>",
+   "option": {
+    "a": "<p>60<sup>0</sup></p>",
+    "b": "<p>90<sup>0</sup></p>",
+    "c": "<p>30<sup>0</sup></p>",
+    "d": "<p>45<sup>0</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use the magnetic force formula for a moving charge:</p><p>F =&nbsp;qvBsinθ</p><p></p><p>If&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sinθ=0.5, then&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ=30<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(the other solution&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">150<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is not among the options).</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40853",
+   "question": "<p>When impurities are added to semi-conductors, the conductivity of the semi-conductor</p>",
+   "option": {
+    "a": "<p>Increases then decreases</p>",
+    "b": "<p>Increases</p>",
+    "c": "<p>Decreases</p>",
+    "d": "<p>Remains constant</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Adding impurities to a semiconductor is called doping. </p><p>Doping increases the number of charge carriers (electrons or holes),</p><p> so the semiconductor conducts electricity more easily.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40854",
+   "question": "<p>A silicon material is dopped with an element of a certain group and an n-type semi-conductor is formed</p><p>The most likely group of the element is</p><p><br></p>",
+   "option": {
+    "a": "<p>V</p>",
+    "b": "<p>III</p>",
+    "c": "<p>I</p>",
+    "d": "<p>II</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To form an n-type semiconductor, silicon is doped with a pentavalent (5-valence-electron)</p><p> impurity (donor) such as phosphorus or arsenic.</p><p> Pentavalent elements are in Group V of the periodic table.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40855",
+   "question": "<p>The charge carriers in gasses are</p>",
+   "option": {
+    "a": "<p>Ions only</p>",
+    "b": "<p>Electrons and ions</p>",
+    "c": "<p>Electrons and holes</p>",
+    "d": "<p>Electrons only</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In a gas, the atoms are normally neutral, so the gas does not conduct well. </p><p>But when the gas gets enough energy (from a high voltage, heat, or radiation), some atoms lose electrons and become positive ions.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Those free electrons and positive ions can both move through the gas, so they both carry electric current. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">That is why the charge carriers in gases are electrons and ions</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40856",
+   "question": "<p>The ray which causes gas molecules to glow is known as</p>",
+   "option": {
+    "a": "<p>Cathode ray</p>",
+    "b": "<p>Anode ray</p>",
+    "c": "<p>Molecular ray</p>",
+    "d": "<p>Gamma ray</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Gas molecules glow in a discharge tube mainly because cathode rays (fast electrons)</p><p> collide with the gas atoms/molecules and excite them; </p><p>when they fall back to lower energy, they emit light (glow).</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40857",
+   "question": "<p>A transformer is rated 240v. If the primary coil is 4000 turns and the secondary voltage 12v</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Determine the number of turns in the secondary coil</span></p>",
+   "option": {
+    "a": "<p>200</p>",
+    "b": "<p>100</p>",
+    "c": "<p>250</p>",
+    "d": "<p>150</p>"
+   },
+   "answer": "a",
+   "solution": "<p>For a transformer:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Vp / Vs = Np / Ns</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Vp = 240 V</span></p><p>Vs = 12 V</p><p>Np = 4000 turns</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">240 / 12 = 4000 / Ns</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20 = 4000 / Ns</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ns = 4000 / 20</span></p><p>= 200 turns</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40858",
+   "question": "<p>The current in a reverse-biased junction is due to?</p>",
+   "option": {
+    "a": "<p>Minority carriers</p>",
+    "b": "<p>Electrons</p>",
+    "c": "<p>Majority carriers</p>",
+    "d": "<p>Holes</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a reverse-biased p–n junction, the majority carriers are pulled away from the junction, so they don’t cross it. </p><p>The small current that still flows is caused by minority carriers (thermally generated electrons and holes) drifting across the junction.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40860",
+   "question": "<p>When the temperature difference between the wet and dry bulbs of a hygrometer is high.</p><p>This indicates that</p>",
+   "option": {
+    "a": "<p>&nbsp;It is about to rain</p>",
+    "b": "<p>The relative humidity is high</p>",
+    "c": "<p>There is plenty of sunshine</p>",
+    "d": "<p>The relative humidity is low</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a wet-and-dry bulb hygrometer, the wet bulb cools down because of evaporation. </p><p>When the air is dry, evaporation happens faster, so the wet bulb becomes much cooler than the dry bulb,</p><p> giving a large temperature difference.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40861",
+   "question": "<p>A 3m<sup>3</sup> volume of liquid W of density 200kgm<sup>3</sup> is mixed with another liquid L of volume 7m<span style=\"font-size: 10.5px;\"><sup>3</sup></span>and density 150kgm<sup>-3</sup></p><p>The density of mixture is?</p>",
+   "option": {
+    "a": "<p>165kgm<sup>-3</sup></p>",
+    "b": "<p>100kgm<sup>-3</sup></p>",
+    "c": "<p>265kgm<sup>-3</sup></p>",
+    "d": "<p>350kgm<sup>-3</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Density of mixture:</p><p>Density = Total mass / Total volume</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass of W = 200 × 3</span></p><p>= 600 kg</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass of L = 150 × 7</span></p><p>= 1050 kg</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total mass = 600 + 1050</span></p><p>= 1650 kg</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total volume = 3 + 7</span></p><p>= 10 m³</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Density = 1650 / 10</span></p><p>= 165 kgm⁻³</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40862",
+   "question": "<p>A body of mass 36kg falls through a viscous liquid which offers a drag force of 260N on the body. </p><p>The upthrust on the body at terminal velocity is?&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[g = 10ms</span><sup style=\"letter-spacing: 0.0312rem;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p>100N</p>",
+    "b": "<p>620N</p>",
+    "c": "<p>50N</p>",
+    "d": "<p>310N</p>"
+   },
+   "answer": "a",
+   "solution": "<p>At terminal velocity, the net force is zero, so the weight = upthrust + drag.</p><p>Weight&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑊 = mg =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">36&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=360N</span></p><p>Given drag&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">260N</span></p><p> So upthrust U = 360 - 260 = 100N</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40863",
+   "question": "<p>The process whereby the molecules of different substances move randomly is called?</p>",
+   "option": {
+    "a": "<p>Capillarity</p>",
+    "b": "<p>Surface tension</p>",
+    "c": "<p>Osmosis</p>",
+    "d": "<p>Diffusion</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When molecules of different substances move randomly and spread out until they mix.</p><p>That process is called diffusion. Capillarity and surface tension are about liquid surfaces, </p><p>while osmosis is the movement of water through a semi-permeable membrane.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40864",
+   "question": "<p>I. reproducibility</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">II. Sensibility</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">III. High thermal capacity</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">iv. High accuracy</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The quantities of a good thermometer include?</span></p>",
+   "option": {
+    "a": "<p>I, II and IV only</p>",
+    "b": "<p>&nbsp;I, III and IV only</p>",
+    "c": "<p>&nbsp;I, II and III only</p>",
+    "d": "<p>&nbsp;II, III and IV only</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A good thermometer should give the same reading for the same temperature (reproducibility).</p><p> Be sensitive enough to detect small temperature changes (sensibility), and be accurate (high accuracy).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">But it should not have high thermal capacity, because that would make it absorb more heat and respond slowly (and could affect the object’s temperature).</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40866",
+   "question": "<p>I. Melting</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">II. Boiling</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">III. Refraction</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">IV. Conduction</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which combination of the above is evident of the molecular nature of matter?</span></p>",
+   "option": {
+    "a": "<p>&nbsp;II , III and IV only</p>",
+    "b": "<p>I ,II and IV only</p>",
+    "c": "<p>&nbsp;I , III and IV only</p>",
+    "d": "<p>I , II and III only</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Evidence of the molecular nature of matter are processes that depend on particles/molecules moving and interacting.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Melting (I): particles gain energy and move farther apart → solid becomes liquid.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Boiling (II): particles gain enough energy to escape into gas.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Conduction (IV): heat is transferred by particle collisions/vibrations (and electrons in metals).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Refraction (III) is mainly an optical effect (light bending due to change in speed), not usually taken as direct evidence of molecular motion.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40867",
+   "question": "<p>When very hot water is poured into two identical thin and thick glass tumblers in equal volumes</p><p> the thick one cracks because?</p>",
+   "option": {
+    "a": "<p>Of the even expansion of glass</p>",
+    "b": "<p>Glass is a crystal</p>",
+    "c": "<p>Glass is a good conductor of heat</p>",
+    "d": "<p>Of the uneven expansion of glass</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The thick tumbler cracks because hot water heats the inside surface quickly, </p><p>but the outside surface stays cooler for longer. </p><p>This makes the glass expand unevenly, creating stress that can cause cracking (thin glass heats more evenly, so it’s less likely to crack).</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40868",
+   "question": "<p>Satellite communication network makes use of?</p>",
+   "option": {
+    "a": "<p>Visible light</p>",
+    "b": "<p>Sound wave</p>",
+    "c": "<p>Radio wave</p>",
+    "d": "<p>Infra-red wave</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Satellite communication works by transmitting signals through space using electromagnetic waves</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;specifically radio waves (often in the microwave part of the radio spectrum).</span></p><p> Sound cannot travel in space, and visible/infrared aren’t the standard for satellite links.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40869",
+   "question": "<p>An electric device is rated 2000 W, 250 v. The correct fuse rating of the device is?</p>",
+   "option": {
+    "a": "<p>9 A</p>",
+    "b": "<p>8 A</p>",
+    "c": "<p>6 A</p>",
+    "d": "<p>7 A</p>"
+   },
+   "answer": "b",
+   "solution": "<p>To choose the fuse, first find the current the device draws:</p><p></p><p>A fuse should be rated just above the normal operating current, so the nearest suitable rating is 8 A.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40870",
+   "question": "<p>The north pole of a magnet can never be separated from the south pole because of the property knowledge as?</p>",
+   "option": {
+    "a": "<p>Magnetic octopole</p>",
+    "b": "<p>Magnetic monopole</p>",
+    "c": "<p>Magnetic dipole</p>",
+    "d": "<p>Magnetic quadrupole</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A magnet always has two poles together (north and south). </p><p>Even if you cut it into pieces, each piece becomes a smaller magnet with both poles, not a single pole by itself. </p><p>This behavior is called the magnetic dipole property.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40871",
+   "question": "<p>A car battery rated 45 A H is charged with a charger whose rating is 2.5A.</p><p>How long will it take to charge the battery full?</p>",
+   "option": {
+    "a": "<p>10 hrs</p>",
+    "b": "<p>18 hrs</p>",
+    "c": "<p>&nbsp;20 hrs</p>",
+    "d": "<p>25 hrs</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Battery capacity = 45 AH</p><p>Charging current = 2.5 A</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Time = Battery capacity / Charging current</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Time = 45 / 2.5</span></p><p>= 18 hrs</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the battery will be fully charged in 18 hour</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40872",
+   "question": "<p>The electric field intensity in a place where a charge of 10<sup>-10</sup>c experiences a force of 0.4N is?</p>",
+   "option": {
+    "a": "<p>4.0 x 10<sup>7</sup> NC<sup>-1</sup></p>",
+    "b": "<p>&nbsp;8.0 x 10<sup>9</sup> NC<sup>-1</sup></p>",
+    "c": "<p>8.O x 10<sup>-12</sup> NC<sup>-1</sup></p>",
+    "d": "<p>4.0 x 10<sup>9</sup> NC<sup>-1</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Electric field intensity:</p><p>E = F / q</p><p>Force, F = 0.4 N</p><p>Charge, q = 10⁻¹⁰ C</p><p>E = 0.4 / 10⁻¹⁰</p><p>= 4.0 × 10⁹ NC⁻¹</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40873",
+   "question": "<p>Two charged particles are projected into a region where there is a magnetic field perpendicular to their velocities.</p><p> if the charges are deflected in opposite directions, which of the following statements is true of the charge?</p>",
+   "option": {
+    "a": "<p>The charge must be of opposite sign</p>",
+    "b": "<p>Positive charges are more in number</p>",
+    "c": "<p>The charges are electrically neutral</p>",
+    "d": "<p>The charges are of the same sign</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a magnetic field, the force on a moving charge is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F=qv × B.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If&nbsp; V and B&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;are the same for both particles (field perpendicular to velocity), the direction of the force depends on the sign of&nbsp;</span></p><p>𝑞</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So if they are deflected in opposite directions, their charges must be opposite in sign.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40874",
+   "question": "<p>The resistance of a piece of wire of length 20m has crossed-sectional area 8 x 10<sup>-6</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m</span><sup style=\"letter-spacing: 0.0312rem;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">is?</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[Resistivity of the wire = 4 x 10<sup>-7</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Ω m]</span></p>",
+   "option": {
+    "a": "<p>5.0 Ω</p>",
+    "b": "<p>&nbsp;0.5 Ω</p>",
+    "c": "<p>&nbsp;10.0 Ω</p>",
+    "d": "<p>&nbsp;1.0 Ω</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Use the resistance formula:</p><p><br></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40875",
+   "question": "<p>The figure above shows a plot of angles of deviation through a glass prism when light is incident at θ degrees on the prism. The incident angle that produces the minimum deviation is</p>",
+   "option": {
+    "a": "<p>20<sup>0</sup></p>",
+    "b": "<p>18<sup>0</sup></p>",
+    "c": "<p>35<sup>0</sup></p>",
+    "d": "<p>25<sup>0</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>On the deviation–incident angle graph, the minimum deviation happens at the lowest point (the bottom of the curve).</p><p> If that lowest point lines up with an incident angle of 25°, then that is the angle that produces minimum deviation. </p><p>Also, at minimum deviation in a prism, the light travels symmetrically inside the prism (so&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">i=e), which corresponds to that same turning point on the graph.</span></p><p>From the given graph, when the angle of minimum deviation = 18º, the angle of incidence = 25º</p>",
+   "image": "images/jambpro_physics_3fd8903aecdcc347.png",
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40876",
+   "question": "<p>The value of F in the figure above when in equilibrium is</p>",
+   "option": {
+    "a": "<p>10N</p>",
+    "b": "<p>12N</p>",
+    "c": "<p>20N</p>",
+    "d": "<p>27N</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p>F = 20N</p>",
+   "image": "images/jambpro_physics_1902e16d23e05868.png",
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40877",
+   "question": "<p>In the figure above, the coefficient of static friction is 0.5. If the tension in the string is T,</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">the acceleration of the system in motion is</span></p><p><br></p><p><br></p><p><br></p>",
+   "option": {
+    "a": "<p>5 ms<sup>-2</sup></p>",
+    "b": "<p>15 ms<sup>-2</sup></p>",
+    "c": "<p>3 ms<sup>-2</sup></p>",
+    "d": "<p>9 ms<sup>-2</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Because the string is pulling a block on a rough surface, the friction force opposing motion is</p><p></p><p>From the (usual) setup in that figure (block m<sub>1</sub> =<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2kg on the table connected to a hanging mass m<sub>2</sub> = 4kg</span></p><p></p>",
+   "image": "images/jambpro_physics_1bc556a0d1f72aab.png",
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40878",
+   "question": "<p>If the system above is in equilibrium, the tension in the string Q is</p>",
+   "option": {
+    "a": "<p>11N</p>",
+    "b": "<p>9N</p>",
+    "c": "<p>4N</p>",
+    "d": "<p>6N</p>"
+   },
+   "answer": "b",
+   "solution": "<p>if the string is in equilibrium and the 4 N and 5 N forces are both pulling along the same straight line and are balanced by the tension</p><p>then the tension must equal their total pull:</p><p>Q = 4N&nbsp;+5N = 9N.</p>",
+   "image": "images/jambpro_physics_89779e2d4260ffd4.png",
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40879",
+   "question": "<p>In the figure above, the work done by the force of 100N inclined at an angle of 60o to the object dragged horizontally to a distance of 8m is</p>",
+   "option": {
+    "a": "<p>800J</p>",
+    "b": "<p>600J</p>",
+    "c": "<p>100J</p>",
+    "d": "<p>400J</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;The force is inclined at an angle 60o to the horizontal, the effective component of the force along the horizontal is given by F x cos 60<sup>0</sup></p><p>= 100 x 0.5 = 50N.</p><p>work done = F x cos 60 x displacement</p><p>= 50 x 8.0m</p><p>= 400.0J</p>",
+   "image": "images/jambpro_physics_e749db4735add5c4.png",
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40880",
+   "question": "<p>In the circuit diagram of a transistor above, the terminal P, Q and R represent</p>",
+   "option": {
+    "a": "<p>EMITTER, BASE and COLLECTOR</p>",
+    "b": "<p>COLLECTOR, EMITTER and BASE</p>",
+    "c": "<p>BASE, COLLECTOR and EMITTER</p>",
+    "d": "<p>BASE, ENITTER and COLLECTOR</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The fig above shows a conventional transistor, showing the three basic features, the Base, the Emitter and the collector. </p><p>Thus comparing this with the figure in the question it implies that P = Emitter, Q = Base and R = collector</p>",
+   "image": "images/jambpro_physics_5f7715765897192b.png",
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40881",
+   "question": "<p>In the reaction above, X is</p>",
+   "option": {
+    "a": "<p>Electron</p>",
+    "b": "<p>Proton</p>",
+    "c": "<p>Neutrino</p>",
+    "d": "<p>Neutron</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In the reaction above, balancing the left with the right shows that X is a neutron</p><p>A neutron is a tiny particle found inside the nucleus of an atom, together with protons.</p><p> It has no electric charge (so its charge is 0), but it has almost the same mass as a proton, so it contributes to the atom’s mass.</p>",
+   "image": "images/jambpro_physics_341ee2e33f3259d7.png",
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40882",
+   "question": "<p>Two liquids L<sub>1</sub>and L<sub>2</sub>are contained in a U - tube. The height and the density of L<sub>1</sub> are 8 cm and 10<sup>3</sup> kgm<sup>-3</sup> respectively.</p><p> If the density of L<sub>2</sub> is 800 kgm<sup>-3</sup>, its height measured from the same level is</p>",
+   "option": {
+    "a": "<p>8 cm</p>",
+    "b": "<p>10 cm</p>",
+    "c": "<p>16 cm</p>",
+    "d": "<p>12 cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>For liquids in a U-tube:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Pressure at the same level is equal.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ρ₁h₁ = ρ₂h₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For L₁:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ρ₁ = 1000 kgm⁻³</span></p><p>h₁ = 8 cm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For L₂:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ρ₂ = 800 kgm⁻³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1000 × 8 = 800 × h₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">8000 = 800h₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">h₂ = 8000 / 800</span></p><p>= 10 cm</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40883",
+   "question": "<p>10<sup>6</sup>J of heat is required to boil off completely 2kg of a certain liquid. </p><p>Neglecting heat lost to the surroundings, the latent heat of vaporization of the liquid is</p>",
+   "option": {
+    "a": "<p>2.0 x 10<sup>6</sup>J kg-1</p>",
+    "b": "<p>&nbsp;5.0 x 10<sup>6</sup>J kg-1</p>",
+    "c": "<p>2.0 x 10<sup>5</sup>J kg-1</p>",
+    "d": "<p>5.0 x 10<sup>5</sup>J kg-1</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Latent heat of vaporization:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L = Q / m</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q = 10⁶ J</span></p><p>m = 2 kg</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L = 10⁶ / 2</span></p><p>= 0.5 × 10⁶</p><p>= 5.0 × 10⁵ Jkg⁻¹</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40884",
+   "question": "<p>The figure above shows three capacitors, 2μF, 3μF and 6μF connected in series.</p><p> If the p.d across the system is 12V, the p.d, across the 6μF capacitor is?</p>",
+   "option": {
+    "a": "<p>4V</p>",
+    "b": "<p>12V</p>",
+    "c": "<p>2V</p>",
+    "d": "<p>6V</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Series equivalent capacitance</p><p></p><p>C = 1&nbsp;μF</p><p>Charge is the same on all series capacitors</p><p>Q = CV=(1×10<sup>-6</sup>) (12) = 12 × 10<sup>-6</sup> C</p><p>Voltage across the 6 μF capacitor</p><p><br></p>",
+   "image": "images/jambpro_physics_8cc4d2eeb2424705.png",
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40885",
+   "question": "<p>If the distance between two point charges its increased by a factor of four.</p><p>the magnitude of the electrostatic force between them will be?</p>",
+   "option": {
+    "a": "<p>1/4 of its former value</p>",
+    "b": "<p>1/16 of its former value</p>",
+    "c": "<p>&nbsp;1/2 of its former value</p>",
+    "d": "<p>&nbsp;4 times its former value</p>"
+   },
+   "answer": "b",
+   "solution": "<p>From Coulomb’s law:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F ∝ 1 / d²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If distance becomes 4 times:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F₂ / F₁ = 1 / 4²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F₂ / F₁ = 1 / 16</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the new force is 1/16 of the original force.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40886",
+   "question": "<p>The velocity of sound in air will be doubled if it's absolute temperature is</p>",
+   "option": {
+    "a": "<p>&nbsp;Quadrupled</p>",
+    "b": "<p>Constant</p>",
+    "c": "<p>&nbsp;Halved</p>",
+    "d": "<p>Doubled</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Velocity of sound:</p><p>v ∝ √T</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If temperature becomes 4T:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v₂ / v₁ = √(4T / T)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v₂ / v₁ = √4</span></p><p>= 2</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the velocity becomes doubled.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40887",
+   "question": "<p>A force of 200N acts between two objects at a certain distance apart. </p><p>The value of the force when the distance is halved is</p>",
+   "option": {
+    "a": "<p>400N</p>",
+    "b": "<p>200N</p>",
+    "c": "<p>100N</p>",
+    "d": "<p>800N</p>"
+   },
+   "answer": "d",
+   "solution": "<p>For forces like gravitational or electrostatic force, the magnitude follows the inverse-square law:</p><p></p><p>If the distance is halved</p><p></p><p>F =&nbsp;4 × 200 = 800N</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40888",
+   "question": "<p>If two inductors of inductances 3H and 6H are arranged in series, the total inductance is?</p>",
+   "option": {
+    "a": "<p>&nbsp;9.0H</p>",
+    "b": "<p>18.0H</p>",
+    "c": "<p>0.5H</p>",
+    "d": "<p>2.0H</p>"
+   },
+   "answer": "a",
+   "solution": "<p>For inductors in series, the total inductance is the sum:</p><p>L<sub>total </sub>= L<sub>1&nbsp;&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ L<sub>2</sub>&nbsp;= 3H&nbsp;</span>+ 6H = 9H</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40889",
+   "question": "<p>An elastic material has a length of 36cm when a load of 40N is hung on it and a length of 45cm when a load of 60N is hung on it. </p><p>The original length of the string is?</p>",
+   "option": {
+    "a": "<p>12cm</p>",
+    "b": "<p>20cm</p>",
+    "c": "<p>18cm</p>",
+    "d": "<p>15cm</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Using Hooke’s law:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Increase in load = 60 − 40</span></p><p>= 20 N</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Increase in length = 45 − 36</span></p><p>= 9 cm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So, 20 N produces an extension of 9 cm.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For 40 N:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Extension = (40 × 9) / 20</span></p><p>= 18 cm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Original length = 36 − 18</span></p><p>= 18 cm</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40890",
+   "question": "<p>In the photoelectric effect, which of the following graphs correctly represents the graph of stopping potential Vo against frequency, f, of incident light?</p>",
+   "option": {
+    "a": "<p>A</p>",
+    "b": "<p>B</p>",
+    "c": "<p>C</p>",
+    "d": "<p>D</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Option D is the graph of stopping potential Vo against the frequency of the incident light I.</p><p> The straight line graph cuts the intercept I = threshold frequency.</p><p> As the frequency of the incident light increases above this point(threshold frequency),</p><p> the stopping potential corresponding to the kinetic energy of the photoelectron also increases.</p>",
+   "image": "images/jambpro_physics_429a7ace2217373d.png",
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40891",
+   "question": "<p>The amount of energy released when 0.5kg of uranium is burnt completely is</p><p> [c = 3 x 10<sup>8</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m/s]</span></p>",
+   "option": {
+    "a": "<p>1.5 x 10<sup>8</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J</span></p>",
+    "b": "<p>&nbsp;4.5 x 10<sup>8</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J</span></p>",
+    "c": "<p>1.5 x 10<sup>16</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J</span></p>",
+    "d": "<p>4.5 x 10<sup>16</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Use Einstein’s mass–energy relation:</p><p>E = mc<sup>2</sup></p><p>Given&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.5kg d c = 3&nbsp;</span>× 10<sup>8</sup>m/s</p><p>First square&nbsp;</p><p>c<sup>2</sup>= (3×10<sup>8</sup>)<sup>2</sup>= 9 × 10<sup>16</sup></p><p>E = 0.5&nbsp;× 9 × 10<sup>16</sup></p><p>4.5&nbsp;× 10<sup>16</sup>J</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40892",
+   "question": "<p>A motorcyclist traveling at 30ms<sup>-1</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">starts to apply his brakes when he is 50m from the traffic light that had just turned red.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;If he reached the traffic light, his deceleration is?</span></p>",
+   "option": {
+    "a": "<p>18ms<sup>-2</sup></p>",
+    "b": "<p>10ms<sup>-2</sup></p>",
+    "c": "<p>9ms<sup>-2</sup></p>",
+    "d": "<p>5ms<sup>-2</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>If he is braking to stop right at the traffic light, then his final speed at the light is&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v=0. Use the motion equation:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v<sup>&nbsp;2&nbsp;</sup>= u<sup>2</sup></span>+ 2as</p><p>here u = 30m/s , s = 50m</p><p>0 = 30<sup>2</sup>+ 2a(50) =&nbsp;900 + 100a</p><p>a = -9m/s</p><p>The negative sign shows it’s a deceleration, so the magnitude is&nbsp;</p><p>9<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m/s<sup>2</sup></span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40859",
+   "question": "which of the following materials is a conductor?",
+   "option": {
+    "a": "<p>Glass</p>",
+    "b": "<p>Wax</p>",
+    "c": "<p>Sodium</p>",
+    "d": "<p>Plastic</p>"
+   },
+   "answer": "c",
+   "solution": "A conductor is a material that has many free electrons that can move easily, so electric current can flow through it.   Metals are conductors because their outer electrons are not tightly held and can move from atom to atom.  Glass, wax, and plastic have electrons that are tightly bound,   so they do not allow current to flow easily (they are insulators).",
+   "image": null,
+   "examyear": "2005",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

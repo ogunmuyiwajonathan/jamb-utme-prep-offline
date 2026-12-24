@@ -1,0 +1,744 @@
+{
+ "subject": "chemistry",
+ "year": 2005,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 46,
+ "data": [
+  {
+   "id": "jambpro_chemistry_42380",
+   "question": "<p>In which of the following reactions can the oxidation number of the nitrogen be said to have increased?</p>",
+   "option": {
+    "a": "<p>2NO<sub>(g)</sub>+ O<sub>2</sub> → 2NO<sub>2(g)</sub></p>",
+    "b": "<p>2NO<sub>(g)</sub> + Cl2<sub>(g)</sub> → 2NOCl<sub>(i)</sub></p>",
+    "c": "<p>FeSO4<sub>4(aq)</sub> + NO<sub>(g)</sub> → Fe(NO)SO<span style=\"font-size: 10.5px;\">4(S)</span></p>",
+    "d": "<p>&nbsp;NO<sub>(g)</sub> + Br<sub>2(i)</sub> → 2NOBr<sub>(i)</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Oxidation number of N in NO:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxygen = −2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NO is neutral, so N + (−2) = 0 → N = +2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxidation number of N in NO₂:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Each O = −2 → total −4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NO₂ is neutral → N + (−4) = 0 → N = +4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Comparison:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N changes from +2 → +4 → increase in oxidation number</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Conclusion:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">An increase in oxidation number means oxidation has occurred.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So in this reaction, nitrogen is oxidized.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42407",
+   "question": "<p>In the purification of impure samples of ethyl ethanoate synthesized by esterification.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Concentrated sodium trioxocarbonate (IV) solution is used to remove</span></p>",
+   "option": {
+    "a": "<p>Water</p>",
+    "b": "<p>Basic impurities</p>",
+    "c": "<p>Acidic impurities</p>",
+    "d": "<p>Ethoxyethane</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Identify the reagent</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Concentrated sodium trioxocarbonate(IV) solution = Na₂CO₃ (sodium carbonate, basic).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sodium carbonate reacts with acids to form salts, water, and carbon dioxide.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Purpose in ester purification</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">During esterification (ethyl ethanoate synthesis), possible impurities:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Unreacted carboxylic acid (ethanoic acid) → acidic</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Unreacted alcohol → neutral</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Water → neutral</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Treating with Na₂CO₃ removes acidic impurities by neutralization</span></p><p>Step 3: Conclusion</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Concentrated Na₂CO₃ removes acidic impurities.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42562",
+   "question": "<p>Which of the following alloys contain iron?</p>",
+   "option": {
+    "a": "<p>Duralumin and steel</p>",
+    "b": "<p>Brass and bronze</p>",
+    "c": "<p>Steel and permalloy</p>",
+    "d": "<p>Soft solder and duralumin</p><div><br></div>"
+   },
+   "answer": "c",
+   "solution": "<p>Steel is an alloy of iron and carbon, widely used in construction and tools.</p><p> Permalloy is an alloy of iron and nickel, valued for its magnetic properties. </p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Other alloys like duralumin, brass, bronze, and soft solder do not contain iron. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, steel and permalloy are the alloys that contain iron.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_42566",
+   "question": "<p>Which of the following can be used to predict the type of bonding in HCI?</p>",
+   "option": {
+    "a": "<p>pH value</p>",
+    "b": "<p>Electronegativity difference</p>",
+    "c": "<p>Heat of neutralization</p>",
+    "d": "<p>Heat of solution</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The type of bonding in HCl can be predicted using the electronegativity difference between hydrogen and chlorine. </p><p>A large difference indicates more ionic character, while a small difference indicates covalent bonding.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In HCl, the electronegativity difference is moderate to high, so the bond is primarily covalent with some ionic character.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> Other factors like pH, heat of neutralization, or heat of solution do not directly indicate bonding type. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, electronegativity difference is the key property used to predict bonding in HCl.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48794",
+   "question": "<p>Which of these properties gives a solid its definite shape?</p>",
+   "option": {
+    "a": "<p>Strong intermolecular attraction</p>",
+    "b": "<p>High melting point</p>",
+    "c": "<p>High boiling point</p>",
+    "d": "<p>Weak intermolecular attraction</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In solids, particles are held tightly together by strong intermolecular forces.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">These strong forces keep the particles in fixed positions, giving the solid a definite shape.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48795",
+   "question": "<p>Sugar is separated from its impurities by?</p>",
+   "option": {
+    "a": "<p>Precipitation</p>",
+    "b": "<p>Crystallization</p>",
+    "c": "<p>Distillation</p>",
+    "d": "<p>Evaporation</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Sugar is purified by forming pure crystals from its solution. </p><p>Impurities remain dissolved in the liquid while pure sugar crystals separate out.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48796",
+   "question": "<p>The pressure of 100cm<sup>3</sup> of oxygen at 350<sup>c&nbsp;</sup>is 750mmHg.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What will be the volume of gas if the pressure is reduced to 100mmHg without changing the temperature?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">650 cm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">580 cm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sup></p>",
+    "c": "<p>750 cm3</p>",
+    "d": "<p>850 cm3</p>"
+   },
+   "answer": "c",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">We can solve this using Boyle’s Law because temperature is constant:</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃<sub style=\"font-size: 10.5px;\">1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑉<sub style=\"font-size: 10.5px;\">1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\"><sub style=\"font-size: 7.875px;\">2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑉<sub style=\"font-size: 10.5px;\">2</sub></span></p><p style=\"letter-spacing: 0.4992px;\">Step 1: Write down known values</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">750mmHg</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑉</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=100 cm³</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=100 mmHg</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑉</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=?</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Apply Boyle’s Law</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48797",
+   "question": "<p>The most abundant element on the earth's crust is?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Nitrogen</span></p>",
+    "b": "<p>Hydrogen</p>",
+    "c": "<p>Oxygen</p>",
+    "d": "<p>Fluorine</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Earth’s crust is mostly made of oxides and silicates, which contain oxygen.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxygen makes up about 46% of the crust by weight, far more than nitrogen, hydrogen, or fluorine.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Nitrogen and hydrogen are mostly in the atmosphere and water, not the solid crust.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fluorine is present only in small amounts in minerals.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48798",
+   "question": "<p>The most suitable metal that can be used as lightning conductor is?</p>",
+   "option": {
+    "a": "<p>Silver</p>",
+    "b": "<p>Copper</p>",
+    "c": "<p>Iron</p>",
+    "d": "<p>Aluminum</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A lightning conductor needs a metal with high electrical conductivity to safely carry lightning to the ground.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Silver conducts electricity the best but is too expensive for practical use.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Copper is highly conductive, durable, and affordable, making it ideal.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Iron and aluminium are less efficient for this purpose.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48799",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">What is the correct IUPAC name for NO</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">_</sup><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">?</span></p>",
+   "option": {
+    "a": "<p>Dioxonitrate (IV) ion</p>",
+    "b": "<p>Trioxonitrate (III) ion</p>",
+    "c": "<p>&nbsp;Trioxonitrate (IV) ion</p>",
+    "d": "<p>Dioxonitrate (III) ion</p>"
+   },
+   "answer": "d",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Step 1: Count the atoms and oxidation state</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NO₂⁻ contains 1 nitrogen (N) and 2 oxygen (O) atoms.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total charge = −1.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The oxidation state of nitrogen:</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x+2(−2)=−1⟹x−4=−1⟹x=+3</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So nitrogen is in +3 oxidation state.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Determine the “oxo” (oxygen) name</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">IUPAC uses the “trioxo-” or “dioxo-” system:</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Count oxygen atoms bonded to nitrogen: 2 → dioxo</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Nitrogen oxidation state = +3 → Roman numeral III</span></p><p style=\"letter-spacing: 0.4992px;\">Step 3: Assemble the name</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxo-prefix: dioxo</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Central atom: nitrogen</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxidation state: (III)</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Suffix for anion: ion</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Full IUPAC name: Dioxonitrate(III) ion</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48801",
+   "question": "<p>A heterogenous mixture can be defined as any mixture?</p>",
+   "option": {
+    "a": "<p>Of a solute and a solvent</p>",
+    "b": "<p>Whose composition is uniform</p>",
+    "c": "<p>Whose composition is not uniform</p>",
+    "d": "<p>Formed by solids and liquids</p>"
+   },
+   "answer": "c",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">A heterogeneous mixture contains two or more substances that are not evenly distributed throughout.</p><p style=\"letter-spacing: 0.4992px;\">This means different parts of the mixture have different compositions.</p><p style=\"letter-spacing: 0.4992px;\">Because of this non-uniformity, the individual components can often be seen or separated physically.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48802",
+   "question": "<p>An element which can exist in two or more forms in the same physical state, exhibits?</p>",
+   "option": {
+    "a": "<p>Isotopy</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Structural isomerism</span></p>",
+    "c": "<p>Allotropy</p>",
+    "d": "<p>Variable valency</p>"
+   },
+   "answer": "c",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Allotropy is the property of an element to exist in two or more different forms in the same physical state.</p><p style=\"letter-spacing: 0.4992px;\">These forms, called allotropes, have different structures and physical properties.</p><p style=\"letter-spacing: 0.4992px;\">For example, carbon exists as diamond, graphite, and graphene, while oxygen exists as O₂ and O₃.</p><p style=\"letter-spacing: 0.4992px;\">Other concepts like isotopy, structural isomerism, or variable valency do not describe this property.</p><p style=\"letter-spacing: 0.4992px;\">Allotropy explains why the same element can show very different behaviors in different forms.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48804",
+   "question": "<p>The property used in the industrial preparation of nitrogen and oxygen from air is?</p>",
+   "option": {
+    "a": "<p>Rate of diffusion</p>",
+    "b": "<p>Density</p>",
+    "c": "<p>Boiling point</p>",
+    "d": "<p>Solubility</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The industrial preparation of nitrogen and oxygen from air uses fractional distillation.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This method works because nitrogen and oxygen have different boiling points: nitrogen boils at −196 °C and oxygen at −183 °C.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Air is first cooled and liquefied, then slowly warmed so nitrogen evaporates first.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The evaporated gases are collected separately, allowing pure nitrogen and oxygen to be obtained.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Other properties like diffusion, density, or solubility are not used in this industrial process.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48805",
+   "question": "<p>Which of the following statements is not a postulate of the kinetic theory of gases?</p>",
+   "option": {
+    "a": "<p>Molecules move with the same speed</p>",
+    "b": "<p>Intermolecular forces are negligible</p>",
+    "c": "<p>Molecules are in a state of constant random motion</p>",
+    "d": "<p>Collision between molecules is elastic</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Statement A is not a postulate of the kinetic theory because gas molecules do not move with the same speed.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Instead, they have a range of speeds described by the Maxwell-Boltzmann distribution.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The theory assumes that molecules are in constant random motion and collide elastically with each other and the walls of the container.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It also assumes that intermolecular forces are negligible and the volume of individual molecules is very small compared to the gas volume.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the idea that all molecules move at the same speed contradicts the kinetic theory.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48806",
+   "question": "<p>The component of an atom that contributes least to its mass is the?</p>",
+   "option": {
+    "a": "<p>Proton</p>",
+    "b": "<p>Nucleus</p>",
+    "c": "<p>Neutron</p>",
+    "d": "<p>Electron</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The electron has a very tiny mass compared to protons and neutrons, which make up almost the entire mass of the nucleus.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48807",
+   "question": "<p>The enzymes responsible for converting sucrose into two simple isomeric sugars is?</p>",
+   "option": {
+    "a": "<p>Maltase</p>",
+    "b": "<p>Amylase</p>",
+    "c": "<p>Invertase</p>",
+    "d": "<p>Lactase</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Invertase breaks down sucrose.</p><p>It converts it into glucose and fructose.</p><p>These two sugars are simple sugars.</p><p>They are isomers of each other.</p><p>This reaction happens during digestion.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48808",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">N</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) + 3H<sub style=\"font-size: 10.5px;\">2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) ↔ 2NH<sub style=\"font-size: 10.5px;\">3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) ΔH = - 90 kJ</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the equation above, the yield of ammonia can be decreased by?</span></p>",
+   "option": {
+    "a": "<p>Increasing the pressure</p>",
+    "b": "<p>Removing the ammonia as it is formed</p>",
+    "c": "<p>Increase the temperature</p>",
+    "d": "<p>Adding a catalyst</p>"
+   },
+   "answer": "c",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">The reaction&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N<sub style=\"font-size: 10.5px;\">2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H<sub style=\"font-size: 10.5px;\">2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">↔</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NH<sub style=\"font-size: 10.5px;\">3&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">is exothermic (ΔH = –90 kJ).</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">According to Le Chatelier’s principle, increasing temperature adds heat,</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which shifts the equilibrium toward the reactants,</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Decreasing ammonia yield. Increasing pressure favors the side with fewer gas molecules, so it increases ammonia formation.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Removing ammonia as it forms also shifts equilibrium toward products, increasing yield.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Adding a catalyst only speeds up the reaction without changing the equilibrium position, so it does not decrease yield.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48809",
+   "question": "<p>An element will readily form an electrovalent compound if its electron configuration is</p>",
+   "option": {
+    "a": "<p>2, 8, 1</p>",
+    "b": "<p>2, 8, 4</p>",
+    "c": "<p>2, 8, 8</p>",
+    "d": "<p>2, 8, 5</p>"
+   },
+   "answer": "a",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">An element forms an electrovalent (ionic) compound by losing or gaining electrons to achieve a stable noble gas configuration.</p><p style=\"letter-spacing: 0.4992px;\">Elements with one electron in their outermost shell (2, 8, 1) can easily lose that electron.</p><p style=\"letter-spacing: 0.4992px;\">Losing this electron forms a positively charged ion (cation) which can combine with a negatively charged ion to form an ionic compound.</p><p style=\"letter-spacing: 0.4992px;\">Other configurations either require gaining or sharing several electrons, so they are less likely to form electrovalent compounds.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48810",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">NH</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cl(s) ⇌ NH<sub style=\"font-size: 10.5px;\">3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) + HCl(g)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The reaction can only attain equilibrium if?</span></p>",
+   "option": {
+    "a": "<p>A gaseous reactant is added</p>",
+    "b": "<p>One of the products is removed</p>",
+    "c": "<p>It is in a closed system</p>",
+    "d": "<p>It is an open system</p>"
+   },
+   "answer": "c",
+   "solution": "<p>For equilibrium to be reached, the gaseous products must stay in the system so their pressures can stabilize.</p><p>If the system were open, the gases would escape and the reaction would keep going forward.</p><p>Equilibrium requires a balance between the forward and reverse processes. Therefore, it can only occur in a closed system.</p><p><br style=\"letter-spacing: 0.4992px;\"></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48811",
+   "question": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2H<sub style=\"font-size: 10.5px;\">2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ O<sub style=\"font-size: 10.5px;\">2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;→ 2H<sub style=\"font-size: 10.5px;\">2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O&nbsp; &nbsp; ΔH = - 571kJ</span></p><p style=\"letter-spacing: 0.4992px;\">In the equation above, how much heat will be liberated if 12.0g of hydrogen is burnt in excess oxygen?</p>",
+   "option": {
+    "a": "<p>-1142 kJ</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">-571 kJ</span></p>",
+    "c": "<p>&nbsp;+1142 kJ</p>",
+    "d": "<p>-1713 kJ</p>"
+   },
+   "answer": "d",
+   "solution": "<p>2H₂ → 571 kJ released</p><p>Molar mass of H₂ = 2 g, so 2 mol = 4 g</p><p>12 g H₂ = 3 × 4 g</p><p>Heat released = 3 × 571 kJ</p><p>= -1713 kJ</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48812",
+   "question": "<p>How many moles of limestone will be required to produce 5.6g of CaO?</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[Ca = 40, C = 12, O= 16]</span></p>",
+   "option": {
+    "a": "<p>0.20 mol</p>",
+    "b": "<p>0.10 mol</p>",
+    "c": "<p>1.12 mol</p>",
+    "d": "<p>0.56 mol</p>"
+   },
+   "answer": "b",
+   "solution": "<p>CaCO₃ → CaO + CO₂</p><p>Molar mass of CaO = 40 + 16 = 56 g</p><p>5.6 g ÷ 56 g/mol = 0.10 mol</p><p>Ratio is 1:1, so same moles needed</p><p>Moles of limestone = 0.10 mol</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48813",
+   "question": "<p>The gas that can be dried using concentrated tetraoxosulphate (VI) acid is?</p>",
+   "option": {
+    "a": "<p>Hydrogen bromide</p>",
+    "b": "<p>Sulphur (IV) oxide</p>",
+    "c": "<p>Hydrogen sulphide</p>",
+    "d": "<p>Ammonia</p>"
+   },
+   "answer": "a",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Concentrated sulphuric acid is a strong dehydrating agent used to remove water from gases.</p><p style=\"letter-spacing: 0.4992px;\">It can dry acidic gases like HBr without reacting with them.</p><p style=\"letter-spacing: 0.4992px;\">Other gases like NH₃, H₂S, and SO₂ react with H₂SO₄, so they cannot be dried using it.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48815",
+   "question": "<p>The decolourization of purple colour of tetraoxomanganate (VII) ion is a test for?</p>",
+   "option": {
+    "a": "<p>Alkenes</p>",
+    "b": "<p>Alkanols</p>",
+    "c": "<p>Alkanals</p>",
+    "d": "<p>Alkanes</p>"
+   },
+   "answer": "a",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Step 1: Identify the reagent</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Tetraoxomanganate(VII) ion = KMnO₄ (potassium permanganate) in solution → purple color.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Purple color disappears when KMnO₄ is reduced.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Which compounds react with KMnO₄?</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">KMnO₄ is a strong oxidizing agent.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Alkenes have C=C double bonds → oxidized by KMnO₄ → color disappears.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Other options:</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Alkanes → very unreactive</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Alkanols → react slowly, usually under acidic conditions</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Alkanals → react differently&nbsp;</span></p><p style=\"letter-spacing: 0.4992px;\">Step 3: Conclusion</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Decolourization of purple KMnO₄ is a test for alkenes.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48816",
+   "question": "<p>Phenolphthalein in acidic solution is?</p>",
+   "option": {
+    "a": "<p>Red</p>",
+    "b": "<p>Orange</p>",
+    "c": "<p>colourless</p>",
+    "d": "<p>Yellow</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Phenolphthalein is an acid–base indicator.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In acidic solution, it remains colourless.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It turns pink only in alkaline (basic) solutions.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48817",
+   "question": "<p>What will happen if an aluminium spoon is used to stir a solution of iron (II) trioxonitrates (V)?</p>",
+   "option": {
+    "a": "<p>The spoon will be oxidized while the iron (II) ions will be reduced to the metal</p>",
+    "b": "<p>The spoon will increase in size</p>",
+    "c": "<p>The spoon will be reduced while the iron (II) ions will be oxidized</p>",
+    "d": "<p>The spoon will be reduced</p>"
+   },
+   "answer": "a",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Aluminium is more reactive than iron.</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It reduces Fe²⁺ to Fe metal.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The aluminium spoon is oxidized to Al³⁺</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48818",
+   "question": "<p>When pure aluminium metal is heated to red hot in the presence of nitrogen gas, the compound formed is?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Al</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">N</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Al</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">N</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub></p>",
+    "c": "<p>AlN</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Al</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">N</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">When pure aluminium is heated to red hot in the presence of nitrogen gas, it reacts directly with nitrogen to form aluminium nitride (AlN) according to the reaction:</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2Al+N<sub style=\"font-size: 10.5px;\">2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">→2AlN</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Aluminium nitride is a stable, covalent compound used in ceramics and electronics due to its high thermal conductivity and electrical insulation.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48819",
+   "question": "<p>Kerosene is commonly used to remove the red colour stain of palm oil from cloths because it?</p>",
+   "option": {
+    "a": "<p>Helps to spread the oil over a larger surface area</p>",
+    "b": "<p>React with the oil to form an odourless compound</p>",
+    "c": "<p>Makes the oil evaporate easily by dissolving it</p>",
+    "d": "<p>Helps to dilute the oil and reduce its colour</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Kerosene removes palm oil stains because of the principle “like dissolves like.”</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Palm oil is non-polar.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Kerosene is also non-polar, so it dissolves the oil.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Once dissolved, the oil can be washed away easily.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48820",
+   "question": "<p>Which of the following equimolar solutions will have the highest pH?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">CH</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub><span style=\"letter-spacing: 0.4992px;\">COOH</span></p>",
+    "b": "<p>NaOH</p>",
+    "c": "<p>HCl</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">NH</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sub><span style=\"letter-spacing: 0.4992px;\">OH</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">NaOH is a strong base that completely dissociates in water, producing the highest concentration of OH⁻ ions.</p><p style=\"letter-spacing: 0.4992px;\">The others are either weak bases or acids, so they produce fewer OH⁻ ions or more H⁺ ions, resulting in a lower pH.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48821",
+   "question": "<p>When water boilers are used for long period of time, the solid substances left behind as scale are?</p>",
+   "option": {
+    "a": "<p>Magnesium trioxosilicate (IV) and rust</p>",
+    "b": "<p>Magnesium trioxosilicate (IV) and calcium tetraoxosulphate (VI)</p>",
+    "c": "<p>Clay and magnesium troxosulphate (IV)</p>",
+    "d": "<p>Clay and rust</p>"
+   },
+   "answer": "b",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">When water is used in boilers over a long period, hard water causes the formation of scale.</p><p style=\"letter-spacing: 0.4992px;\">Hard water contains dissolved salts of calcium and magnesium, mainly in the form of bicarbonates.</p><p style=\"letter-spacing: 0.4992px;\">When this water is continuously heated in the boiler, these bicarbonates break down due to the high temperature.</p><p style=\"letter-spacing: 0.4992px;\">As a result, solid compounds of calcium carbonate and magnesium carbonate are deposited inside the boiler.</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">These solid deposits are referred to as boiler scale. The presence of this scale reduces the efficiency of heat transfer,</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Increases fuel consumption, and can even cause damage to the boiler over time.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This is why periodic cleaning of boilers and the use of soft water is important in industries.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48822",
+   "question": "<p>The solubility curve shows the variation of solute concentration with?</p>",
+   "option": {
+    "a": "<p>Volume</p>",
+    "b": "<p>Temperature</p>",
+    "c": "<p>Vapour density</p>",
+    "d": "<p>Pressure</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A solubility curve shows how the amount of solute that can dissolve in a solvent changes.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It plots solubility against temperature. This helps predict how much solute will dissolve at different temperatures.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48826",
+   "question": "<p>The gas that is the most dangerous pollutant to human is?</p>",
+   "option": {
+    "a": "<p>Sulphur (IV) oxide</p>",
+    "b": "<p>Carbon (IV) oxide</p>",
+    "c": "<p>Nitrogen (II) oxide</p>",
+    "d": "<p>Hydrogen sulphide</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Hydrogen sulphide is extremely toxic and can affect the nervous system and respiratory system even at low concentrations.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It can quickly cause unconsciousness and death when inhaled in high amounts.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Unlike many other gases, it acts rapidly and is therefore the most dangerous to humans.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48827",
+   "question": "<p>Natural water collected from rivers and ponds contain oxygen, carbon (IV) oxide and?</p>",
+   "option": {
+    "a": "<p>Nitrogen</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Hydrogen</span></p>",
+    "c": "<p>Chlorine</p>",
+    "d": "<p>Sulphur</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Natural water from rivers and ponds contains dissolved gases from the atmosphere.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Air is mainly made up of oxygen, nitrogen, and small amounts of carbon(IV) oxide.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So, apart from oxygen and carbon(IV) oxide, natural water also contains nitrogen dissolved in it.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48829",
+   "question": "<p>The shape of the hydrocarbon compound CH<sub>4</sub> is?</p>",
+   "option": {
+    "a": "<p>Square planar</p>",
+    "b": "<p>Planar</p>",
+    "c": "<p>Linear</p>",
+    "d": "<p>Tetrahedral</p>"
+   },
+   "answer": "d",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">CH₄ has four bonding pairs of electrons around the carbon atom and no lone pairs.</p><p style=\"letter-spacing: 0.4992px;\">These electron pairs repel equally and arrange themselves in a tetrahedral shape to minimize repulsion.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48830",
+   "question": "<p>I. Treatment of cancer</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">II. Detection of leakages in water mains</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">III. Detection of the ages of ancient tools</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">IV. Preparation of drugs</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which combination of the above refers to the uses of radioactive isotopes?</span></p>",
+   "option": {
+    "a": "<p>I and III</p>",
+    "b": "<p>&nbsp;I and II</p>",
+    "c": "<p>I, II and III</p>",
+    "d": "<p>I, II, III and IV</p>"
+   },
+   "answer": "d",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Radioactive isotopes have many applications:</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Treatment of cancer → certain isotopes emit radiation to kill cancer cells.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Detection of leakages in water mains → radioactive tracers are used.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Detection of the ages of ancient tools → carbon-14 dating.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Preparation of drugs → some isotopes are used in medical diagnostics and treatment.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">All four listed uses involve radioactive isotopes.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48831",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">The density of a certain gas is 1.98gdm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">_3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;at s.t.p. What is the molecular mass of the gas?</span></p>",
+   "option": {
+    "a": "<p>&nbsp;44.0 g</p>",
+    "b": "<p>54.0 g</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">26.0 g</span></p>",
+    "d": "<p>31.0 g</p>"
+   },
+   "answer": "a",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Given:</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Density,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">d = 1.98g/dm³</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S.T.P:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑇&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 273K,P = 1atm</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar volume at STP:&nbsp;</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V<sub style=\"font-size: 10.5px;\">M</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=22.4dm³/mol</span></p><p style=\"letter-spacing: 0.4992px;\">Formula:</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass (M) = density × molar volume at STP</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">M = d × V<sub style=\"font-size: 10.5px;\">m</sub></span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculation:</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">M = 1.98g/dm³ × 22.4dm³/mol</span></p><p style=\"letter-spacing: 0.4992px;\">Step by step:</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1.98 × 22 = 43.56</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1.98×0.4 = 0.792</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Add :&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">43.56 + 0.792 = 44.352 ≈ 44.0g/mol</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48832",
+   "question": "<p>A dense white fume is formed when ammonia gas reacts with?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">O</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2(g)</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">H</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2(g)</sub></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Cl</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2(g)</sub></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">HCl</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">(g)</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">When ammonia gas (NH₃) reacts with hydrogen chloride gas (HCl), a chemical reaction occurs.</p><p style=\"letter-spacing: 0.4992px;\">This reaction produces a dense white fume of ammonium chloride (NH₄Cl). The fume is visible as white smoke.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48833",
+   "question": "<p>Metalloids are also referred to as?</p>",
+   "option": {
+    "a": "<p>Semi metals</p>",
+    "b": "<p>Metals</p>",
+    "c": "<p>Colloids</p>",
+    "d": "<p>Non metals</p>"
+   },
+   "answer": "a",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Metalloids are elements that have properties of both metals and non-metals.</p><p style=\"letter-spacing: 0.4992px;\">Because of their intermediate behavior, they are often called semi-metals.</p><p style=\"letter-spacing: 0.4992px;\">Examples include boron (B), silicon (Si), and arsenic (As).</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48834",
+   "question": "<p>The ores that can be concentrated by flotation are?</p>",
+   "option": {
+    "a": "<p>Nitride ores</p>",
+    "b": "<p>Sulphide Ores</p>",
+    "c": "<p>Oxide Ores</p>",
+    "d": "<p>Non Metals</p>"
+   },
+   "answer": "b",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Flotation is a method used to concentrate sulphide ores like galena (PbS), chalcopyrite (CuFeS₂), and zinc blende (ZnS).</p><p style=\"letter-spacing: 0.4992px;\">In this process, the powdered ore is mixed with water to form a slurry, and chemicals are added to make the ore particles stick to air bubbles.</p><p style=\"letter-spacing: 0.4992px;\">The bubbles carry the ore to the surface as froth, separating it from the waste rock.</p><p style=\"letter-spacing: 0.4992px;\">This method is not suitable for oxide ores, nitride ores, or non-metals.</p><p style=\"letter-spacing: 0.4992px;\">Flotation is widely used in the metallurgical industry for extracting valuable metals from sulphide ores.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48835",
+   "question": "<p>In a flame test for calcium, the flame appears?</p>",
+   "option": {
+    "a": "<p>Green when viewed through a blue glass</p>",
+    "b": "<p>Blue when viewed through a blue glass</p>",
+    "c": "<p>Orange -red when viewed through a blue glass</p>",
+    "d": "<p>Brick-red when viewed through a blue-glass</p>"
+   },
+   "answer": "c",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">In a flame test, calcium ions produce a brick-red to orange-red flame.</p><p style=\"letter-spacing: 0.4992px;\">To see this clearly, a blue glass is used to filter out yellow light from sodium impurities.</p><p style=\"letter-spacing: 0.4992px;\">When viewed through the blue glass, the calcium flame appears orange-red.</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This helps distinguish calcium from other elements in the flame test.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Other elements like copper or boron give green or blue flames, not orange-red.</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48836",
+   "question": "<p>Which of the following ions require the largest quantity of electricity for discharge at an electrode?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">4.0 moles of Cl</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-</sup></p>",
+    "b": "<p>3.0 moles of Na<sup>+</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2.5 moles of Cu</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2+</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2.0 moles of Al</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3+</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">The amount of electricity needed depends on how many moles of electrons are required to discharge the ions.</p><p style=\"letter-spacing: 0.4992px;\">More charge on the ion = more electrons needed per mole.</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate electrons required:</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cl⁻: 1 e⁻ each → 4.0 × 1 = 4.0 mol e⁻</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Na⁺: 1 e⁻ each → 3.0 × 1 = 3.0 mol e⁻</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cu²⁺: 2 e⁻ each → 2.5 × 2 = 5.0 mol e⁻</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Al³⁺: 3 e⁻ each → 2.0 × 3 = 6.0 mol e⁻</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since Al³⁺ requires 6.0 moles of electrons, it needs the largest quantity of electricity</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(because electricity is directly proportional to moles of electrons by Faraday’s law).</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48837",
+   "question": "<p>When iron is exposed to moisture and it rusts, the value of ΔG for the reaction is?</p>",
+   "option": {
+    "a": "<p>Neutral</p>",
+    "b": "<p>Zero</p>",
+    "c": "<p>Positive</p>",
+    "d": "<p>Negative</p>"
+   },
+   "answer": "d",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Rusting of iron occurs spontaneously when iron is exposed to moisture and oxygen.</p><p style=\"letter-spacing: 0.4992px;\">For a reaction to be spontaneous, the Gibbs free energy change (ΔG) must be negative.</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48838",
+   "question": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A concentrated solution containing H</span><sup style=\"font-size: 10.5px; letter-spacing: 0.0312rem;\">+</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, Cu<sup style=\"font-size: 10.5px;\">2+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, OH<sup style=\"font-size: 10.5px;\">_</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and Cl<sup style=\"font-size: 10.5px;\">_</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;was electrolyzed using platinum electrodes.</span></p><p style=\"letter-spacing: 0.4992px;\">The ion that will be discharged at the cathode is?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cu</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2+</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Cl</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">_</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;H</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">+</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">OH</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">_</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Step 1: Identify the cathode reaction</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The cathode is negative, so cations (positive ions) are attracted.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The cations present are H⁺ and Cu²⁺.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Compare discharge potentials</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Electrolysis favors the species that is easier to reduce (lower reduction potential).</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Standard reduction potentials:</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cu²⁺ + 2e⁻ → Cu → E° = +0.34 V</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2H⁺ + 2e⁻ → H₂ → E° = 0.00 V</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Normally, Cu²⁺ has a higher reduction potential than H⁺, so Cu²⁺ would be reduced preferentially in dilute solutions.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">However, the problem says concentrated solution, which means H⁺ concentration is high.</span></p><p style=\"letter-spacing: 0.4992px;\">High H⁺ concentration increases its reduction tendency (Nernst equation: more H⁺ → easier to reduce).</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So in a concentrated acid solution, H⁺ is more likely to be discharged than Cu²⁺.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3: Confirm other cations</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">OH⁻ is an anion, not discharged at the cathode.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cl⁻ is an anion, only discharged at the anode, not cathode.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Step 4: Conclusion</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The ion discharged at the cathode is:</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;H⁺</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48839",
+   "question": "<p>When sulphur (IV) oxide is passed into a solution of sodium hydroxide for a long time, it eventually produces a solution of?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">NaHSO</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Na</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">SO</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">NaHSO</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Na</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">SO</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Step 1: Initial reaction</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO₂ is acidic and reacts with a base like NaOH.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO₂ + NaOH → NaHSO₃ (sodium bisulfite / sodium hydrogen sulfite)</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This happens if NaOH is in limited amount.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Excess or prolonged reaction</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the reaction continues for a long time with excess NaOH, the bisulfite reacts further:</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NaHSO₃ + NaOH → Na₂SO₃ + H₂O</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So finally, we get sodium sulphite (Na₂SO₃).</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3: Conclusion</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO₂ + excess NaOH → Na₂SO₃</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48840",
+   "question": "<p><span style=\"letter-spacing: 0.4992px;\">Which of the following are structural isomers?</span></p>",
+   "option": {
+    "a": "<p>Propanoic acid and propan-1, 2-diol</p>",
+    "b": "<p>Propanal and propanone</p>",
+    "c": "<p>Ethanoic acid and propanoic acid</p>",
+    "d": "<p>Ethan-1, 2-diol and ethanoic acid</p>"
+   },
+   "answer": "b",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Step 1: Recall what structural isomers are</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Structural (or constitutional) isomers: compounds with the same molecular formula but different structures.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Check each option</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A. Propanoic acid (C₃H₆O₂) and propan-1,2-diol (C₃H₈O₂)</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molecular formulas: C₃H₆O₂ vs C₃H₈O₂ → different formulas → not isomers</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">B. Propanal (C₃H₆O) and propanone (C₃H₆O)</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molecular formulas: C₃H₆O = C₃H₆O → same formula</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Structure: aldehyde vs ketone → structural isomers&nbsp;</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C. Ethanoic acid (C₂H₄O₂) and propanoic acid (C₃H₆O₂)</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Different number of carbons → not isomers</span>D. Ethan-1,2-diol (C₂H₆O₂) and ethanoic acid (C₂H₄O₂)</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molecular formulas: C₂H₆O₂ vs C₂H₄O₂ → not isomers</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Step 3: Conclusion</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Propanal and propano</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48841",
+   "question": "<p>How many hydrogen atoms does a single ring cycloalkane have less than the corresponding open-chain alkane?</p>",
+   "option": {
+    "a": "<p>Two</p>",
+    "b": "<p>Three</p>",
+    "c": "<p>Four</p>",
+    "d": "<p>One</p>"
+   },
+   "answer": "a",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Step 1: General formulas</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Open-chain alkane: CₙH₂ₙ₊₂</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cycloalkane (single ring): CₙH₂ₙ</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Compare the number of hydrogens</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cycloalkane has 2 fewer hydrogen atoms than the corresponding open-chain alkane.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Reason: Forming a ring removes 2 hydrogens (one from each end of the chain to close the ring).</span></p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48842",
+   "question": "<p>Equal moles of ethyne and hydrogen iodide react to give?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">CH</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">&nbsp;= CH</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">CH</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">&nbsp;- CHI</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">CH</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub><span style=\"letter-spacing: 0.4992px;\">&nbsp;- CI</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">CH</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">&nbsp;= CHI</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p style=\"letter-spacing: 0.4992px;\">Step 1: Identify the reactants</p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ethyne (C₂H₂) is an alkyne with a triple bond.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hydrogen iodide (HI) is a hydrogen halide.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Reaction type</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Alkynes react with hydrogen halides by electrophilic addition.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">One mole of HI adds to one mole of C₂H₂ → adds across one π bond (triple → double bond).</span></p><p style=\"letter-spacing: 0.4992px;\">HC ≡ CH + HI → CH<sub style=\"font-size: 10.5px;\">2</sub>&nbsp;= CHI</p><p style=\"letter-spacing: 0.4992px;\">The product is a vinyl halide (double bond still present).</p>",
+   "image": null,
+   "examyear": "2005",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

@@ -27,8 +27,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.ChevronRight
-import androidx.compose.material.icons.filled.CloudDone
-import androidx.compose.material.icons.filled.CloudDownload
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.DeleteOutline
 import androidx.compose.material.icons.filled.LightMode
@@ -302,7 +300,7 @@ fun PracticeHubScreen(
                             }
 
                             Text(
-                                text = "Offline-first 4-subject JAMB CBT engine with Rapid Flashcards, Mistake Bank & AI explanations.",
+                                text = "Offline-first JAMB CBT engine for 8 subjects with Rapid Flashcards, Mistake Bank & AI explanations.",
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = Color.White.copy(alpha = 0.90f)
                             )
@@ -315,30 +313,6 @@ fun PracticeHubScreen(
                                 val totalCached = hubState.subjectCounts.values.sumOf { it.totalCount }
                                 HeroStatPill("$totalCached Offline Qs")
                                 HeroStatPill("${hubState.unmasteredMistakeCount} Mistakes")
-                                Surface(
-                                    onClick = onOpenSettings,
-                                    shape = RoundedCornerShape(10.dp),
-                                    color = Color.White.copy(alpha = 0.16f),
-                                    modifier = Modifier.testTag("hub_aloc_status_pill")
-                                ) {
-                                    Row(
-                                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
-                                        verticalAlignment = Alignment.CenterVertically,
-                                        horizontalArrangement = Arrangement.spacedBy(5.dp)
-                                    ) {
-                                        Icon(
-                                            imageVector = if (hubState.lastSyncAt > 0L) Icons.Default.CloudDone else Icons.Default.CloudDownload,
-                                            contentDescription = "ALOC Pack status",
-                                            tint = Color.White,
-                                            modifier = Modifier.size(14.dp)
-                                        )
-                                        Text(
-                                            text = if (hubState.lastSyncAt > 0L) "ALOC Synced" else "ALOC Sync",
-                                            style = MaterialTheme.typography.labelMedium,
-                                            color = Color.White
-                                        )
-                                    }
-                                }
                                 if (hubState.aiConfig.isConfigured) {
                                     HeroStatPill("${hubState.aiConfig.provider.name} AI")
                                 }
@@ -377,7 +351,7 @@ fun PracticeHubScreen(
                             color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                         Text(
-                            text = "10 mixed questions from your 4 chosen subjects. Finish to keep your streak alive.",
+                            text = "10 mixed questions from your chosen subjects. Finish to keep your streak alive.",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onPrimaryContainer
                         )

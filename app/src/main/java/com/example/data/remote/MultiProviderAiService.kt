@@ -1,10 +1,17 @@
 package com.example.data.remote
 
+import com.example.data.ai.COACH_HISTORY_TURN_CHARS
+import com.example.data.ai.CoachQuizQuestion
+import com.example.data.ai.QUIZ_AI_GENERATION_FAILED_MESSAGE
+import com.example.data.ai.QUIZ_AI_SUBJECT_SLUGS
+import com.example.data.ai.buildBoundedCoachHistory
+import com.example.data.ai.parseCoachQuizQuestionJson
 import com.example.data.local.QuestionEntity
 import com.example.data.model.AiProvider
 import com.example.data.model.AiProviderConfig
 import com.example.data.model.JambSubject
 import com.example.data.model.QuestionSource
+import kotlinx.coroutines.CancellationException
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.RequestBody
@@ -41,13 +48,206 @@ interface MultiProviderRestApi {
     ): Response<ResponseBody>
 }
 
+private const val GEMINI_OVERLOAD_FALLBACK_MODEL = "gemma-3-27b-it"
+private const val GEMINI_TEXT_FALLBACK_MODEL = "gemini-3.5-flash-lite"
+private const val OPENROUTER_TEXT_FALLBACK_MODEL = "openrouter/free"
+
+/** Upper bound on text request attempts per generation call (including the primary). */
+internal const val MAX_AI_TEXT_ATTEMPTS = 4
+
+/** One ordered request candidate tried by `MultiProviderAiService.generateText`. */
+internal data class AiTextAttempt(
+    val provider: AiProvider,
+    val model: String,
+    val apiKey: String,
+    val baseUrl: String,
+    /** Lighter model retry on the same key; only tried after an overload/quota/network failure. */
+    val sameProviderModelFallback: Boolean = false
+)
+
+/** Coarse failure categories so the UI never has to read raw provider errors. */
+internal enum class AiFailureKind { AUTH, RATE_LIMITED, SERVER, NETWORK, EMPTY, REQUEST, UNKNOWN }
+
+internal sealed interface AiAttemptOutcome<out R> {
+    data class Success<R>(val value: R) : AiAttemptOutcome<R>
+    data class Failure(
+        val kind: AiFailureKind,
+        val retryable: Boolean,
+        /** Sanitized technical note for logs only (never shown to students). */
+        val detail: String = ""
+    ) : AiAttemptOutcome<Nothing>
+}
+
+/** Maps an HTTP status from a provider to a coarse failure category. */
+internal fun aiFailureKindForHttpCode(code: Int): AiFailureKind = when (code) {
+    401, 403 -> AiFailureKind.AUTH
+    408, 429 -> AiFailureKind.RATE_LIMITED
+    in 500..599 -> AiFailureKind.SERVER
+    in 400..499 -> AiFailureKind.REQUEST
+    else -> AiFailureKind.UNKNOWN
+}
+
+/**
+ * Plain-language sentence for the final failed attempt. Students see this in the
+ * Coach, Explain-with-AI and Settings "Test connection" results, so it must never
+ * contain a base URL, HTTP status code, API key or raw provider body.
+ */
+internal fun studentFacingAiFailureMessage(kind: AiFailureKind): String = when (kind) {
+    AiFailureKind.AUTH ->
+        "The AI key could not be used. Open Settings, check the API key, then try again."
+    AiFailureKind.RATE_LIMITED ->
+        "The AI service is busy right now. Wait a minute, then try again."
+    AiFailureKind.SERVER ->
+        "The AI service is unavailable right now. Try again in a few minutes."
+    AiFailureKind.NETWORK ->
+        "The AI service could not be reached. Check your internet connection, then try again."
+    AiFailureKind.EMPTY ->
+        "The AI service returned an empty reply. Try again, or switch models in Settings."
+    AiFailureKind.REQUEST ->
+        "The AI request was rejected. Check your AI model and settings, then try again."
+    AiFailureKind.UNKNOWN ->
+        "The AI service could not be reached. Check your internet connection, then try again."
+}
+
+/**
+ * Builds the ordered, deduplicated, bounded candidate list for one live text request:
+ * primary config as selected, the same-provider overload retry (Gemini `gemma-3-27b-it`
+ * or OpenRouter `openrouter/free`), then other credentials already saved in Settings
+ * (OpenRouter key, Gemini Vision key). Pure so unit tests can verify the plan offline.
+ */
+internal fun buildAiTextAttempts(
+    config: AiProviderConfig,
+    allowFallbacks: Boolean = true
+): List<AiTextAttempt> {
+    val out = ArrayList<AiTextAttempt>(MAX_AI_TEXT_ATTEMPTS)
+    fun add(attempt: AiTextAttempt) {
+        if (attempt.apiKey.isBlank() || out.size >= MAX_AI_TEXT_ATTEMPTS) return
+        val duplicate = out.any {
+            it.apiKey == attempt.apiKey &&
+                it.model.equals(attempt.model, ignoreCase = true) &&
+                it.baseUrl.equals(attempt.baseUrl, ignoreCase = true)
+        }
+        if (!duplicate) out.add(attempt)
+    }
+
+    val primaryKey = config.apiKey.trim()
+    if (primaryKey.isNotEmpty()) {
+        add(
+            AiTextAttempt(
+                provider = config.provider,
+                model = config.effectiveModel,
+                apiKey = primaryKey,
+                baseUrl = config.effectiveBaseUrl
+            )
+        )
+        if (allowFallbacks) {
+            when (config.provider) {
+                AiProvider.GEMINI_1, AiProvider.GEMINI_2 -> {
+                    if (!config.effectiveModel.equals(GEMINI_OVERLOAD_FALLBACK_MODEL, ignoreCase = true)) {
+                        add(
+                            AiTextAttempt(
+                                provider = config.provider,
+                                model = GEMINI_OVERLOAD_FALLBACK_MODEL,
+                                apiKey = primaryKey,
+                                baseUrl = config.effectiveBaseUrl,
+                                sameProviderModelFallback = true
+                            )
+                        )
+                    }
+                }
+                AiProvider.OPENROUTER -> {
+                    if (!config.effectiveModel.equals(OPENROUTER_TEXT_FALLBACK_MODEL, ignoreCase = true)) {
+                        add(
+                            AiTextAttempt(
+                                provider = AiProvider.OPENROUTER,
+                                model = OPENROUTER_TEXT_FALLBACK_MODEL,
+                                apiKey = primaryKey,
+                                baseUrl = AiProvider.OPENROUTER.defaultBaseUrl,
+                                sameProviderModelFallback = true
+                            )
+                        )
+                    }
+                }
+                else -> Unit
+            }
+        }
+    }
+    if (!allowFallbacks) return out
+
+    // Cross-provider fallbacks from the other credentials already saved in Settings.
+    val openRouterKey = config.openrouterApiKey.trim()
+    if (openRouterKey.isNotEmpty()) {
+        add(
+            AiTextAttempt(
+                provider = AiProvider.OPENROUTER,
+                model = OPENROUTER_TEXT_FALLBACK_MODEL,
+                apiKey = openRouterKey,
+                baseUrl = AiProvider.OPENROUTER.defaultBaseUrl
+            )
+        )
+    }
+    val geminiVisionKey = config.geminiVisionApiKey.trim()
+    if (geminiVisionKey.isNotEmpty()) {
+        add(
+            AiTextAttempt(
+                provider = AiProvider.GEMINI_1,
+                model = GEMINI_TEXT_FALLBACK_MODEL,
+                apiKey = geminiVisionKey,
+                baseUrl = AiProvider.GEMINI_1.defaultBaseUrl
+            )
+        )
+    }
+    return out
+}
+
+internal fun isRetryableAiHttpCode(code: Int): Boolean =
+    code == 408 || code == 429 || code in 500..599
+
+/**
+ * Tries each candidate once, in order, stopping at the first non-blank success.
+ * Bounded by [attempts] size (no sleeps/backoff loops); cancellation propagates.
+ */
+internal suspend fun <R> tryAiTextAttempts(
+    attempts: List<AiTextAttempt>,
+    call: suspend (AiTextAttempt) -> AiAttemptOutcome<R>
+): Result<R> {
+    var lastKind = AiFailureKind.NETWORK
+    var lastRetryable = true
+    for (attempt in attempts) {
+        if (attempt.sameProviderModelFallback && !lastRetryable) continue
+        val outcome = try {
+            call(attempt)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            // Never surface exception text or the attempt's base URL/key to the student.
+            val kind = if (e is java.net.UnknownHostException || e is java.io.IOException) {
+                AiFailureKind.NETWORK
+            } else {
+                AiFailureKind.UNKNOWN
+            }
+            AiAttemptOutcome.Failure(kind = kind, retryable = true)
+        }
+        when (outcome) {
+            is AiAttemptOutcome.Success -> return Result.success(outcome.value)
+            is AiAttemptOutcome.Failure -> {
+                lastKind = outcome.kind
+                lastRetryable = outcome.retryable
+            }
+        }
+    }
+    return Result.failure(IllegalStateException(studentFacingAiFailureMessage(lastKind)))
+}
+
 class MultiProviderAiService {
 
     private val jsonMediaType = "application/json; charset=utf-8".toMediaType()
 
     private val okHttpClient: OkHttpClient by lazy {
         val logging = HttpLoggingInterceptor().apply {
-            level = HttpLoggingInterceptor.Level.BASIC
+            // Keep logging OFF: Gemini API keys travel in the ?key= query string, so
+            // BASIC/HEADERS/BODY logging would write the key into logcat.
+            level = HttpLoggingInterceptor.Level.NONE
         }
         OkHttpClient.Builder()
             .connectTimeout(10, TimeUnit.SECONDS)
@@ -71,10 +271,13 @@ class MultiProviderAiService {
             return Result.failure(IllegalArgumentException("Enter an API key first."))
         }
         val start = System.currentTimeMillis()
+        // Tests ONLY the selected config: no model/provider fallbacks, so a bad key
+        // in Settings is never masked by another saved credential.
         val res = generateText(
             config = config,
             prompt = "Reply with exactly: OK",
-            expectJson = false
+            expectJson = false,
+            allowFallbacks = false
         )
         return res.map { reply ->
             val elapsedMs = System.currentTimeMillis() - start
@@ -191,18 +394,16 @@ class MultiProviderAiService {
         }
 
         val rawBody = response.body()?.string().orEmpty()
-        val errorBody = response.errorBody()?.string().orEmpty()
 
         if (!response.isSuccessful) {
-            val parsedError = extractErrorMessage(errorBody).ifBlank {
-                "HTTP ${response.code()} from Gemini Vision"
-            }
-            return Result.failure(IllegalStateException(parsedError))
+            return Result.failure(
+                IllegalStateException(studentFacingAiFailureMessage(aiFailureKindForHttpCode(response.code())))
+            )
         }
 
         val text = extractGeminiText(rawBody)
         return if (text.isBlank()) {
-            Result.failure(IllegalStateException("Gemini Vision returned an empty response."))
+            Result.failure(IllegalStateException(studentFacingAiFailureMessage(AiFailureKind.EMPTY)))
         } else {
             Result.success(text)
         }
@@ -264,18 +465,16 @@ class MultiProviderAiService {
         }
 
         val rawBody = response.body()?.string().orEmpty()
-        val errorBody = response.errorBody()?.string().orEmpty()
 
         if (!response.isSuccessful) {
-            val parsedError = extractErrorMessage(errorBody).ifBlank {
-                "HTTP ${response.code()} from OpenRouter Vision"
-            }
-            return Result.failure(IllegalStateException(parsedError))
+            return Result.failure(
+                IllegalStateException(studentFacingAiFailureMessage(aiFailureKindForHttpCode(response.code())))
+            )
         }
 
         val text = extractOpenAiText(rawBody)
         return if (text.isBlank()) {
-            Result.failure(IllegalStateException("OpenRouter Vision returned an empty response."))
+            Result.failure(IllegalStateException(studentFacingAiFailureMessage(AiFailureKind.EMPTY)))
         } else {
             Result.success(text)
         }
@@ -335,12 +534,10 @@ class MultiProviderAiService {
         if (trimmedQuestion.isEmpty()) {
             return Result.failure(IllegalArgumentException("Type a question for the coach first."))
         }
-        val transcript = history
-            .filter { it.text.isNotBlank() }
-            .takeLast(6)
+        val transcript = buildBoundedCoachHistory(history)
             .joinToString("\n") { turn ->
-                if (turn.fromStudent) "Student: ${turn.text.trim().take(400)}"
-                else "Coach: ${turn.text.trim().take(400)}"
+                if (turn.fromStudent) "Student: ${turn.text.trim().take(COACH_HISTORY_TURN_CHARS)}"
+                else "Coach: ${turn.text.trim().take(COACH_HISTORY_TURN_CHARS)}"
             }
         val prompt = buildString {
             appendLine("You are NaijaPrep's UTME Study Coach for a Nigerian JAMB candidate.")
@@ -362,6 +559,65 @@ class MultiProviderAiService {
             appendLine("- Keep the whole reply under 180 words.")
         }.trimIndent()
         return generateText(config = config, prompt = prompt, expectJson = false)
+    }
+
+    /**
+     * Creates one original JAMB UTME-standard quiz question for the chat quiz cards using
+     * the existing text fallback chain. The model output is strictly validated (JSON object,
+     * four distinct options, answer key a-d, explanation) with at most one validation retry.
+     */
+    suspend fun generateQuizQuestion(
+        config: AiProviderConfig,
+        subjectHint: String?,
+        topic: String
+    ): Result<CoachQuizQuestion> {
+        val cleanTopic = topic.trim().ifEmpty { "General Review" }
+        val subjectSlug = subjectHint?.trim()?.lowercase()?.takeIf { it in QUIZ_AI_SUBJECT_SLUGS }
+        val subjectLine = if (subjectSlug != null) {
+            "Subject: ${JambSubject.fromSlug(subjectSlug).displayName} (slug: $subjectSlug)"
+        } else {
+            "Subject: choose the best-fitting subject from: ${QUIZ_AI_SUBJECT_SLUGS.joinToString(", ")}"
+        }
+        val basePrompt = """
+            Create exactly one original JAMB UTME-standard multiple-choice question on the topic: "$cleanTopic".
+            $subjectLine
+            Rules:
+            - Exactly four options A-D; only one is unambiguously correct.
+            - The explanation states why the correct option is right and why a common trap is wrong.
+            - Use plain text only: no HTML, no markdown, no extra commentary.
+            Return ONLY a valid JSON object with these keys:
+            {
+              "subject": "biology" | "chemistry" | "crk" | "english" | "government" | "literature" | "mathematics" | "physics",
+              "topic": "string",
+              "question": "string",
+              "optionA": "string",
+              "optionB": "string",
+              "optionC": "string",
+              "optionD": "string",
+              "correctOption": "a" | "b" | "c" | "d",
+              "explanation": "string"
+            }
+        """.trimIndent()
+
+        for (attempt in 0..1) {
+            val prompt = if (attempt == 0) {
+                basePrompt
+            } else {
+                "$basePrompt\n\nYour previous reply was rejected because it was not a valid quiz question. Reply again with ONLY the JSON object, every field filled in, four distinct non-blank options, and correctOption exactly one of a, b, c, d."
+            }
+            val rawResult = generateText(config = config, prompt = prompt, expectJson = true)
+            val rawText = rawResult.getOrElse { error ->
+                // Network/auth/busy failures are not validation failures; surface them as-is.
+                return Result.failure(error)
+            }
+            val parsed = parseCoachQuizQuestionJson(
+                raw = rawText,
+                fallbackSubjectHint = subjectSlug,
+                fallbackTopic = cleanTopic
+            )
+            if (parsed != null) return Result.success(parsed)
+        }
+        return Result.failure(IllegalStateException(QUIZ_AI_GENERATION_FAILED_MESSAGE))
     }
 
     /** Beginner-friendly JAMB lesson for one syllabus topic. */
@@ -386,44 +642,48 @@ class MultiProviderAiService {
     private suspend fun generateText(
         config: AiProviderConfig,
         prompt: String,
-        expectJson: Boolean
+        expectJson: Boolean,
+        allowFallbacks: Boolean = true
     ): Result<String> {
-        val key = config.apiKey.trim()
-        if (key.isEmpty()) {
-            return Result.failure(IllegalStateException("No API key configured for ${config.provider.displayName}."))
+        val attempts = buildAiTextAttempts(config, allowFallbacks)
+        if (attempts.isEmpty()) {
+            return Result.failure(
+                IllegalStateException("No API key configured for ${config.provider.displayName}.")
+            )
         }
 
-        return try {
-            val geminiPayload = JSONObject().apply {
-                put(
-                    "contents",
-                    JSONArray().put(
-                        JSONObject().put(
-                            "parts",
-                            JSONArray().put(JSONObject().put("text", prompt))
-                        )
+        val geminiPayload = JSONObject().apply {
+            put(
+                "contents",
+                JSONArray().put(
+                    JSONObject().put(
+                        "parts",
+                        JSONArray().put(JSONObject().put("text", prompt))
                     )
                 )
-                if (expectJson) {
-                    put(
-                        "generationConfig",
-                        JSONObject().put("responseMimeType", "application/json")
-                    )
-                }
+            )
+            if (expectJson) {
+                put(
+                    "generationConfig",
+                    JSONObject().put("responseMimeType", "application/json")
+                )
             }
-            var response = when (config.provider) {
+        }
+
+        return tryAiTextAttempts(attempts) { attempt ->
+            val response = when (attempt.provider) {
                 AiProvider.GEMINI_1, AiProvider.GEMINI_2 -> {
                     geminiApi.callGeminiGenerateContent(
-                        model = config.effectiveModel,
-                        apiKey = key,
+                        model = attempt.model,
+                        apiKey = attempt.apiKey,
                         body = geminiPayload.toString().toRequestBody(jsonMediaType)
                     )
                 }
 
                 AiProvider.GROQ, AiProvider.OPENROUTER, AiProvider.CUSTOM_OPENAI -> {
-                    val endpoint = buildOpenAiCompletionsUrl(config.effectiveBaseUrl)
+                    val endpoint = buildOpenAiCompletionsUrl(attempt.baseUrl)
                     val payload = JSONObject().apply {
-                        put("model", config.effectiveModel)
+                        put("model", attempt.model)
                         put(
                             "messages",
                             JSONArray().put(
@@ -436,55 +696,38 @@ class MultiProviderAiService {
                     }
                     geminiApi.callOpenAiChatCompletions(
                         fullUrl = endpoint,
-                        authorization = "Bearer $key",
-                        referer = if (config.provider == AiProvider.OPENROUTER) "https://naijaprep.local" else null,
-                        appTitle = if (config.provider == AiProvider.OPENROUTER) "NaijaPrep UTME" else null,
+                        authorization = "Bearer ${attempt.apiKey}",
+                        referer = if (attempt.provider == AiProvider.OPENROUTER) "https://naijaprep.local" else null,
+                        appTitle = if (attempt.provider == AiProvider.OPENROUTER) "NaijaPrep UTME" else null,
                         body = payload.toString().toRequestBody(jsonMediaType)
                     )
                 }
             }
 
-            // Gemini's primary model is often overloaded; retry once on the lighter
-            // fallback before surfacing an error to the student.
-            if (
-                (response.code() == 429 || response.code() == 503) &&
-                (config.provider == AiProvider.GEMINI_1 || config.provider == AiProvider.GEMINI_2) &&
-                !config.effectiveModel.equals("gemma-3-27b-it", ignoreCase = true)
-            ) {
-                response = geminiApi.callGeminiGenerateContent(
-                    model = "gemma-3-27b-it",
-                    apiKey = key,
-                    body = geminiPayload.toString().toRequestBody(jsonMediaType)
-                )
-            }
-
             val rawBody = response.body()?.string().orEmpty()
-            val errorBody = response.errorBody()?.string().orEmpty()
 
             if (!response.isSuccessful) {
-                val parsedError = extractErrorMessage(errorBody).ifBlank {
-                    "HTTP ${response.code()} from ${config.provider.displayName}"
+                // Keep only the status code as sanitized detail; raw provider bodies and
+                // base URLs never reach student-facing messages.
+                AiAttemptOutcome.Failure(
+                    kind = aiFailureKindForHttpCode(response.code()),
+                    retryable = isRetryableAiHttpCode(response.code()),
+                    detail = "HTTP ${response.code()}"
+                )
+            } else {
+                val extractedText = when (attempt.provider) {
+                    AiProvider.GEMINI_1, AiProvider.GEMINI_2 -> extractGeminiText(rawBody)
+                    AiProvider.GROQ, AiProvider.OPENROUTER, AiProvider.CUSTOM_OPENAI -> extractOpenAiText(rawBody)
                 }
-                return Result.failure(IllegalStateException(parsedError))
+                if (extractedText.isBlank()) {
+                    AiAttemptOutcome.Failure(
+                        kind = AiFailureKind.EMPTY,
+                        retryable = true
+                    )
+                } else {
+                    AiAttemptOutcome.Success(extractedText)
+                }
             }
-
-            val extractedText = when (config.provider) {
-                AiProvider.GEMINI_1, AiProvider.GEMINI_2 -> extractGeminiText(rawBody)
-                AiProvider.GROQ, AiProvider.OPENROUTER, AiProvider.CUSTOM_OPENAI -> extractOpenAiText(rawBody)
-            }
-
-            if (extractedText.isBlank()) {
-                Result.failure(IllegalStateException("${config.provider.displayName} returned an empty response."))
-            } else {
-                Result.success(extractedText)
-            }
-        } catch (e: Exception) {
-            val friendlyMsg = if (e is java.net.UnknownHostException || e is java.io.IOException) {
-                "No internet connection: Unable to reach ${config.provider.displayName} (${config.effectiveBaseUrl}). Please check your Wi-Fi or mobile data."
-            } else {
-                e.localizedMessage ?: "Network error contacting ${config.provider.displayName}."
-            }
-            Result.failure(IllegalStateException(friendlyMsg))
         }
     }
 
@@ -517,17 +760,6 @@ class MultiProviderAiService {
         val first = choices.optJSONObject(0) ?: return ""
         val message = first.optJSONObject("message") ?: return ""
         return message.optString("content").trim()
-    }
-
-    private fun extractErrorMessage(errorJson: String): String {
-        if (errorJson.isBlank()) return ""
-        return try {
-            val obj = JSONObject(errorJson)
-            obj.optJSONObject("error")?.optString("message")
-                ?: obj.optString("message")
-        } catch (_: Exception) {
-            errorJson.take(200)
-        }
     }
 
     private fun parseQuestionsJson(rawText: String, subjectSlug: String, topic: String): List<QuestionEntity> {

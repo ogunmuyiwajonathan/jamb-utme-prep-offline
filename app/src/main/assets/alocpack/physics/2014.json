@@ -1,0 +1,760 @@
+{
+ "subject": "physics",
+ "year": 2014,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 47,
+ "data": [
+  {
+   "id": "jambpro_physics_18226",
+   "question": "<p>What is the least possible error encountered when taking measurement with a meter rule?</p>",
+   "option": {
+    "a": "<p>1.0mm</p>",
+    "b": "<p>0.5mm</p>",
+    "c": "<p>0.2mm</p>",
+    "d": "<p>0.1mm</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">When using a meter rule, the least possible error is half of the smallest division on the rule. Since most meter rules have the smallest division of 1mm, the least possible error would be half of that, which is 0.5mm.</font></span><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18227",
+   "question": "<p>A quantity which requires magnitude and direction to be specified is&nbsp;</p>",
+   "option": {
+    "a": "<p>Distance</p>",
+    "b": "<p>Displacement</p>",
+    "c": "<p>Mass</p>",
+    "d": "<p>Temperature&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">Displacement is a vector quantity, meaning it has both magnitude (how much) and direction (which way). </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">For example, \"5 meters to the North\" specifies both the magnitude (5 meters) and the direction (North). Distance, mass, and temperature only have magnitude and are therefore scalar quantities.</font></span><br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18228",
+   "question": "<p>I. Electrical Potential<br>II. Torque<br>III. Kinetic energy<br>IV. Momentum&nbsp;</p><p>Which of the following quantities listed above are vectors?</p>",
+   "option": {
+    "a": "<p>I and II</p>",
+    "b": "<p>I and III</p>",
+    "c": "<p>II and III</p>",
+    "d": "<p>II and IV</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Vectors are quantities that have both magnitude and direction.</p><p><b>I. </b>Electrical Potential - Scalar (only has magnitude, no direction)</p><p><b>II. </b>Torque - Vector (has both magnitude and a direction, which is perpendicular to the plane of rotation)</p><p><b>III. </b>Kinetic energy - Scalar (only has magnitude)</p><p><b>IV.</b> Momentum - Vector (has both magnitude and direction, based on the movement of the object)</p><p>So, only Torque (II) and Momentum (IV) are vectors.</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18229",
+   "question": "<p>Which type of motion do the wheels of a moving car undergo?</p>",
+   "option": {
+    "a": "<p>Random and Translational Motion</p>",
+    "b": "<p>Rotational and oscillatory motion</p>",
+    "c": "<p>Translational and rotational motion</p>",
+    "d": "<p>Vibratory and translational motion&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When a car moves, its wheels roll forward or backward, which is a type of rotational motion. </p><p>At the same time, the car (and its wheels) also move forward or backward as a whole, which is translational motion. Hence, the wheels of a moving car undergo both translational and rotational motions.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18230",
+   "question": "<p>A car accelerates uniformly from rest at 3ms<sup>-2</sup>, its velocity after travelling a distance of 24m is&nbsp;</p>",
+   "option": {
+    "a": "<p>144ms<sup>-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">72ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">36ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">12ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>v<sup>2</sup> = u<sup>2</sup> + 2as</p><p>where:</p><p>v = final velocity</p><p>u = initial velocity(which is 0 because the car starts from rest)</p><p>a = acceleration&nbsp;</p><p>s = distance travelled</p><p>plugging in the values:</p><p>v<sup>2</sup>&nbsp;= 0 + 2(3 x 24)</p><p>v<sup>2</sup>&nbsp;= 144m<sup>2</sup>/s<sup>2</sup>&nbsp;</p><p>v = 12m/s</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18235",
+   "question": "<p>An object of weight 80kg on earth is taken to a planet where the acceleration due to gravity is one third of its value on earth. </p><p>The weight of the object on the planet is&nbsp; [g = 10ms<sup>-2</sup>]</p>",
+   "option": {
+    "a": "<p>12kg</p>",
+    "b": "<p>27kg</p>",
+    "c": "<p>36kg</p>",
+    "d": "<p>48kg</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Weight on earth = 80kg</p><p>Weight on other planet =<u>&nbsp; 1&nbsp;</u>&nbsp;x 80 = 26.64<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3</p><p>Approximately 27kg</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18238",
+   "question": "<p>One of the conditions necessary for an object to be in equilibrium when acted upon by a number of parallel forces is that the vector sum of the forces is&nbsp;</p>",
+   "option": {
+    "a": "<p>Zero</p>",
+    "b": "<p>Negative</p>",
+    "c": "<p>Positive</p>",
+    "d": "<p>Average</p>"
+   },
+   "answer": "a",
+   "solution": "<p>For an object to be in equilibrium, the net force acting on it must be zero. This means the vector sum of all the forces acting on the object should cancel each other out, resulting in no net force. </p><p>If the sum of forces is not zero, the object will accelerate in the direction of the net force.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18245",
+   "question": "<p>What happens when three coplanar non-parallel forces are in equilibrium?&nbsp;</p>",
+   "option": {
+    "a": "<p>They are represented in magnitude only.</p>",
+    "b": "<p>They are represented in direction only.</p>",
+    "c": "<p>Their lines of action meet at a point.&nbsp;</p>",
+    "d": "<p>Their lines of action are parallel.&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When three coplanar, non-parallel forces are in equilibrium, it means they balance each other out. For this to happen, the lines of action of these forces must converge at a single point (concurrent forces). </p><p>If they didn't, there would be a resultant turning effect, meaning the body wouldn't be in equilibrium. </p><p>Thus, their lines of action must meet at a single point to ensure stability and equilibrium.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18247",
+   "question": "<p>An object of mass 20kg is released from a height of 10m above the ground level. The kinetic energy of the object just before it hits the ground is&nbsp;</p>",
+   "option": {
+    "a": "<p>4,000J</p>",
+    "b": "<p>2,000J</p>",
+    "c": "<p>500J</p>",
+    "d": "<p>200J</p>"
+   },
+   "answer": "b",
+   "solution": "<p>All the potential energy becomes kinetic energy. KE = mgh = 20 x 10 x 10 = 2000 J (JAMB uses g = 10 m/s2).</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18248",
+   "question": "<p>The energy in the nucleus of atoms produce heat which can be used to generate</p>",
+   "option": {
+    "a": "<p>Mechanical energy</p>",
+    "b": "<p>Electrical energy</p>",
+    "c": "<p>Potential energy</p>",
+    "d": "<p>Kinetic energy</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The energy in the nucleus of atoms can produce heat, commonly referred to as nuclear energy. This heat is usually harnessed in nuclear power plants to produce steam from water.</p><p> The steam is then used to turn turbines which generate electrical energy. So, the heat produced from the nucleus of atoms can be used to generate electrical energy.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18250",
+   "question": "<p>A machine whose efficiency is 75% is used to lift a load of 1000N. </p><p>Calculate the effort put into the machine if it has a velocity ratio of 4.</p>",
+   "option": {
+    "a": "<p>233.33N</p>",
+    "b": "<p>333.33N</p>",
+    "c": "<p>334.33N</p>",
+    "d": "<p>343.32N</p>"
+   },
+   "answer": "b",
+   "solution": "<p>To find the effort (E) put into the machine, we can use the formula:</p><p>Efficiency = (Mechanical Advantage / Velocity Ratio)</p><p>Given:</p><p>Efficiency = 75% = 0.75</p><p>Velocity Ratio (VR) = 4</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mechanical Advantage (MA) = Efficiency × VR</span></p><p>= 0.75 × 4&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 3</span></p><p>Now, Mechanical Advantage is also defined as the ratio of the Load (L) to Effort (E):</p><p>MA = L/E</p><p>From the above, we have:</p><p>3 = 1000N / E</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Solving for E:</span></p><p>E = 1000N / 3</p><p>E = 333.33N</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18252",
+   "question": "<p>A wheel and axle is used to raise a load whose weight is 800N when an effort of 250N is applied. If the radii of the wheel and axle are 800mm and 200mm respectively, the efficiency of the machine is&nbsp;</p>",
+   "option": {
+    "a": "<p>80%</p>",
+    "b": "<p>85%&nbsp;</p>",
+    "c": "<p>87%</p>",
+    "d": "<p>90%</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To find the efficiency of the machine, we first need to find the mechanical advantage (MA) and the velocity ratio (VR).</p><p>Mechanical Advantage (MA) = Load / Effort</p><p>MA = 800N / 250N = 3.2</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Velocity Ratio (VR) = Radius of wheel / Radius of axle</span></p><p>VR = 800mm / 200mm = 4</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Efficiency = (Mechanical Advantage / Velocity Ratio) x 100%</span></p><p>Efficiency = (3.2 / 4) x 100% = 0.8 x 100% = 80%</p><p>So, the answer is:</p><p>A. 80%</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18254",
+   "question": "<p>A force of 500N is applied to a steel wire of cross sectional area 0.2m<sup>2</sup>. the tensile stress is&nbsp;</p>",
+   "option": {
+    "a": "<p>1.0 x 10<sup>2</sup>Nm<sup>-2</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1.0 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sup><span style=\"letter-spacing: 0.4992px;\">Nm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2.5 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sup><span style=\"letter-spacing: 0.4992px;\">Nm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2.5 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sup><span style=\"letter-spacing: 0.4992px;\">Nm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Tensile stress (σ) is defined as the force (F) applied per unit cross-sectional area (A) of a material.</p><p>So,</p><p>σ = F/A</p><p>Given:</p><p>F = 500N</p><p>A = 0.2m<sup>2</sup></p><p>σ = 500N/0.2m<sup>2</sup>&nbsp;= 2500 Nm<sup>-2</sup> = 2.5 x 10<sup>3</sup>Nm<sup>-2</sup></p><p>Therefore, the tensile stress in the wire is 2.5 x 10<sup>3</sup> Nm<sup>-2</sup>.</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18255",
+   "question": "<p>The small droplets of water that form on the grass in early hours of the morning is&nbsp;</p>",
+   "option": {
+    "a": "<p>Haul</p>",
+    "b": "<p>Mist</p>",
+    "c": "<p>Dew</p>",
+    "d": "<p>Fog</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Dew is the moisture that forms as small droplets on cool surfaces, like grass, during the night or early morning when the temperature drops. </p><p>This happens because the air cools down and can't hold as much moisture, causing the excess to condense as dew on cooler surfaces.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18256",
+   "question": "<p>What is the equivalent of 20K in Celsius scale?</p>",
+   "option": {
+    "a": "<p>253<sup>o</sup>C</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">68</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">o</sup><span style=\"letter-spacing: 0.4992px;\">C</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">36</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">o</sup><span style=\"letter-spacing: 0.4992px;\">C</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">20</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">o</sup><span style=\"letter-spacing: 0.4992px;\">C</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>To convert Kelvin to Celsius, you use the formula:</p><p>°C = K - 273.15</p><p>So, 20K = 20 - 273.15 </p><p>= -253°C.</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18265",
+   "question": "<p>The equation P<sup>a</sup>V<sup>b</sup>T<sup>c</sup>&nbsp;= constant reduces to Charles Law, if&nbsp;</p>",
+   "option": {
+    "a": "<p>a = 1, b = 0 and c = -1&nbsp;</p>",
+    "b": "<p>a = 0, b = 1 and c= 1</p>",
+    "c": "<p>a = 0, b = 1 and c = -1&nbsp;</p>",
+    "d": "<p>a = 1, b = 1 and c = 0&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Charles' law is V/T = constant at constant pressure, i.e. P^0 V^1 T^-1 = constant. So a = 0, b = 1, c = -1.</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18268",
+   "question": "<p>The quantity of heat needed to raise the temperature of a body by 1k is the body's&nbsp;</p>",
+   "option": {
+    "a": "<p>Internal energy</p>",
+    "b": "<p>Specific heat capacity&nbsp;</p>",
+    "c": "<p>Latent heat of fusion&nbsp;</p>",
+    "d": "<p>Heat capacity&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Heat capacity is the amount of heat required to raise the temperature of a body by 1K (or 1°C). If we consider a unit mass of the substance, then it's called specific heat capacity. </p><p>But for the whole body, without considering its mass, it's simply heat capacity.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18270",
+   "question": "<p>The melting point of a substance is equivalent to its&nbsp;</p>",
+   "option": {
+    "a": "<p>Solidification temperature</p>",
+    "b": "<p>Liquidification temperature</p>",
+    "c": "<p>Solidification pressures</p>",
+    "d": "<p>Vapour pressure.&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The melting point of a substance is the temperature at which it changes from a solid to a liquid. Similarly, the solidification temperature is the temperature at which a liquid changes into a solid. </p><p>For a pure substance, these temperatures are the same. So, the melting point is equivalent to the solidification temperature.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18272",
+   "question": "<p>The temperature at which the water vapour present in the air just to sufficient to saturate the air</p>",
+   "option": {
+    "a": "<p>Ice point</p>",
+    "b": "<p>Saturation point</p>",
+    "c": "<p>Dew point</p>",
+    "d": "<p>Boiling point</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The dew point is the temperature to which air must be cooled for the moisture in the air to condense into water (dew). In other words, it's the temperature at which the air becomes fully saturated with moisture. </p><p>When the temperature drops to the dew point, the air can't hold all the moisture, and some of it condenses into water.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18274",
+   "question": "<p>Heat transfer by convection in a liquid is due to the&nbsp;</p>",
+   "option": {
+    "a": "<p>Increased vibration of the molecules of the liquid about their means position&nbsp;</p>",
+    "b": "<p>Variation of density of the liquid</p>",
+    "c": "<p>Expansion of the liquid as it is heated</p>",
+    "d": "<p>Latent heat of vaporization of the liquid&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Convection in a liquid occurs when the liquid heats up, becomes less dense (lighter), and rises. As it cools down, it becomes denser (heavier) and sinks. </p><p>This cycle creates a convection current. The primary cause for convection currents is the variation in the density of the liquid due to temperature changes.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18342",
+   "question": "<p>The distance between two successive crests of a wave is 15cm and the velocity 300ms-1. Calculate the frequency.<br></p>",
+   "option": {
+    "a": "<p>4.5 x 10<sup>5</sup>Hz<br></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2.0 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sup><span style=\"letter-spacing: 0.4992px;\">Hz</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4.5 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">Hz</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2.0 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">Hz</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The distance between two successive crests of a wave is called the wavelength(<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">λ).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p><span style=\"letter-spacing: 0.4992px;\">λ = 15cm = 0.15m</span></p><p><span style=\"letter-spacing: 0.4992px;\">v(velocity) = 300m/s</span></p><p><span style=\"letter-spacing: 0.4992px;\">Frequency(f) can be found using the relation:</span></p><p><span style=\"letter-spacing: 0.4992px;\">v = f x&nbsp;</span><span style=\"letter-spacing: 0.4992px;\">λ</span></p><p><span style=\"letter-spacing: 0.4992px;\">to find f:</span></p><p><span style=\"letter-spacing: 0.4992px;\">f = v/</span><span style=\"letter-spacing: 0.4992px;\">λ</span></p><p><span style=\"letter-spacing: 0.4992px;\">substitute in the given values:</span></p><p><span style=\"letter-spacing: 0.4992px;\">f = 300/0.15</span></p><p><span style=\"letter-spacing: 0.4992px;\">f = 2000Hz</span></p><p><span style=\"letter-spacing: 0.4992px;\">f = 2.0 x 10<sup>3</sup>Hz</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18344",
+   "question": "<p>A boy receives the echo of his clap reflected by a nearby hill 0.8s later. </p><p>How far is he from the hill? [speed of sound in air = 340ms<sup>-1</sup>]</p>",
+   "option": {
+    "a": "<p>66m</p>",
+    "b": "<p>136m</p>",
+    "c": "<p>264m</p>",
+    "d": "<p>528m</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When the boy claps, the sound travels to the hill and then back to him before he hears the echo. </p><p>Therefore, the time taken for sound to reach the hill is half of 0.8s, which is 0.4s.</p><p>Distance = Speed × Time</p><p>Distance to the hill = 340 m/s × 0.4 s</p><p> = 136m</p><p>So, he is 136m away from the hill.</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18346",
+   "question": "<p>An object is placed 10m from a pinhole camera of length 25cm. Calculate the linear magnification&nbsp;</p>",
+   "option": {
+    "a": "<p>2.5 x 10<sup>-2</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2.5 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2.5 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">1</sup><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2.5 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>M =<u> image distance(v)</u><br>&nbsp; &nbsp; &nbsp; object distance(u)</p><p>Given:</p><p>Object distance, u = -10m (its conventionally taken as negative because the object is to the left of the lens or pinhole in the standard layout),</p><p>Image distance, v = 25cm = 0.25m</p><p>plug in the values:</p><p>m = 0.25/-10&nbsp; = -0.025 = -2.5 x 10<sup>-2</sup>&nbsp;</p><p>The answer is</p><p>2.5 x 10<sup>-2</sup></p><p>The negative sign just tells us the image is inverted, which is typical for real images in optics</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18350",
+   "question": "<p>In a compound microscope, the objective and the eyepiece focal lengths are&nbsp;</p>",
+   "option": {
+    "a": "<p>Long</p>",
+    "b": "<p>Short</p>",
+    "c": "<p>The same</p>",
+    "d": "<p>At infinity</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In a compound microscope, both the objective and the eyepiece have short focal lengths to achieve higher magnification.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18351",
+   "question": "<p>When a telescope is in normal use, the final image is at&nbsp;</p>",
+   "option": {
+    "a": "<p>The focus</p>",
+    "b": "<p>The radius of curvature</p>",
+    "c": "<p>The near point</p>",
+    "d": "<p>Infinity&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When a telescope is in normal use (adjusted for distant objects like stars), the final image is formed at infinity. </p><p>This makes the rays of light parallel when they enter the observer's eye, allowing the eye to be relaxed and reducing eye strain.</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18353",
+   "question": "<p>When a negatively-charged rod is brought near the cap of a charged gold leaf electroscope which has a positive charges, the leaf</p>",
+   "option": {
+    "a": "<p>Collapses&nbsp;</p>",
+    "b": "<p>Collapses and diverges again&nbsp;</p>",
+    "c": "<p>Diverges&nbsp;</p>",
+    "d": "<p>Remains the same</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a negatively-charged rod is brought near a positively charged gold leaf electroscope, the negative charges on the rod repel the free electrons in the electroscope to the stem and leaf, leaving them even more positively charged. </p><p>This causes the leaf to collapse initially. However, as the negative charges are more concentrated in the stem and the leaf, they repel each other again, causing the leaf to diverge once more. Thus, it first collapses due to the redistribution of charges and then diverges again due to the intensified repulsion.</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18354",
+   "question": "<p>What charge is stored in a 0.1f capacitor when a 10V supply is connected across it?</p>",
+   "option": {
+    "a": "<p>5 C</p>",
+    "b": "<p>4 C</p>",
+    "c": "<p>2 C</p>",
+    "d": "<p>1 C</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The charge (Q) stored in a capacitor is given by the formula:</p><p>Q=C×V</p><p>Where:</p><p>Q = Charge stored in the capacitor (in coulombs, C)</p><p>C = Capacitance of the capacitor (in farads, F)</p><p>V = Voltage across the capacitor (in volts, V)</p><p>Given:</p><p>C = 0.1 F</p><p>V = 10 V</p><p>Plugging in the values:</p><p>Q=0.1×10</p><p>Q=1</p><p>So, the charge stored in the capacitor is 1 Coulomb (C).</p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18355",
+   "question": "<p>The maximum power transfer occurs in a cell when the external resistance is&nbsp;</p>",
+   "option": {
+    "a": "<p>The same as the internal resistance of the cell</p>",
+    "b": "<p>Greater than the internal resistance of the cell.</p>",
+    "c": "<p>Less than the internal resistance of the cell.</p>",
+    "d": "<p>Twice the internal resistance of the cell.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>For maximum power transfer from a source (like a cell) to a load (external resistance), the external resistance should match the internal resistance of the source. </p><p>When they are the same, power transfer is at its peak.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18362",
+   "question": "<p>PHCN measures its electrical energy in&nbsp;</p>",
+   "option": {
+    "a": "<p>kWh</p>",
+    "b": "<p>Wh</p>",
+    "c": "<p>J</p>",
+    "d": "<p>W</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18364",
+   "question": "<p>What is the best method of demagnetizing a steel bar magnet?&nbsp;</p>",
+   "option": {
+    "a": "<p>Heating it&nbsp;</p>",
+    "b": "<p>Rough handling it</p>",
+    "c": "<p>Solenoid method&nbsp;</p>",
+    "d": "<p>Hammering&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The solenoid method is the best option for demagnetizing a steel bar magnet. By passing alternating current (AC) through a solenoid (a coil of wire) and placing the magnet inside, the changing magnetic field produced by the solenoid induces changes in the magnet's own magnetic domains, leading to demagnetization. </p><p>The other methods listed can also demagnetize a magnet, but they are less controlled and effective than the solenoid method.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18367",
+   "question": "<p>The magnitude of the angle of dip at the equator is&nbsp;</p>",
+   "option": {
+    "a": "<p>0<sup>o</sup></p>",
+    "b": "<p>90<sup>o</sup></p>",
+    "c": "<p>180<sup>o</sup></p>",
+    "d": "<p>360<sup>o</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The angle of dip, also known as magnetic inclination, is the angle made with the horizontal by the Earth's magnetic field lines. </p><p>At the equator, the magnetic field is horizontal, so the angle of dip is 0º. As you move towards the poles, this angle increases, reaching 90º at the poles.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18370",
+   "question": "<p>When an atom undergoes a beta decay, the atomic number of the nucleus</p>",
+   "option": {
+    "a": "<p>Decreases by one</p>",
+    "b": "<p>Increases by one</p>",
+    "c": "<p>Becomes zero.</p>",
+    "d": "<p>Remains unchanged</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In beta decay, a neutron in the nucleus converts into a proton and emits a beta particle (an electron). </p><p>Since the number of protons in the nucleus determines the atomic number, and there's an increase in one proton during beta decay, the atomic number of the atom increases by one.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18376",
+   "question": "<p>If a metal wire 4m long and cross-sectional area 0.8mm<sup>2</sup>&nbsp;has a resistance of 6Ω, find the resistivity of the wire.&nbsp;</p>",
+   "option": {
+    "a": "<p>3.0 x 10<sup>-5</sup><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ωm&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1.2 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-6</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">Ωm&nbsp;</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">3.2 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-6</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">Ωm&nbsp;</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">5.3 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-7</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">Ωm&nbsp;</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>When resistors are connected in series, their resistances add up. But when connected in parallel, the total resistance decreases.</p><p></p><p></p><p>The resistivity is a measure of how strongly a material opposes the flow of electric current. It's a property of the material itself and depends on its dimensions. In this case, using the wire's resistance and dimensions, we found the wire's resistivity.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18378",
+   "question": "<p>A circuit has a resistance of 200Ω. The resistance of the circuit can be reduced to 120<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω when&nbsp;</span></p>",
+   "option": {
+    "a": "<p>An 80<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω resistor is connected to it in series.</span></p>",
+    "b": "<p>A 150<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω resistor is connected to it in parallel&nbsp;</span></p>",
+    "c": "<p>A 240<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω resistor is connected to it in series.&nbsp;</span></p>",
+    "d": "<p>A 300<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Ω resistor is connected to it in parallel.</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p></p><p>Therefore, connecting a 150Ω resistor in parallel with the 200Ω circuit reduces the total resistance to 120Ω.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18383",
+   "question": "<p>The focal length of a concave mirror is 2.0cm. If an object is placed 8.0cm from it, the image is at&nbsp;<br></p>",
+   "option": {
+    "a": "<p>2.0m</p>",
+    "b": "<p>2.3m</p>",
+    "c": "<p>2.5m&nbsp;</p>",
+    "d": "<p>2.7m&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p></p><p>Thus, the image is formed 2.7 cm in front of the mirror (negative indicates it's a real image).<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18466",
+   "question": "<p>What type of reaction is represented by the equation?</p>",
+   "option": {
+    "a": "<p>Fusion</p>",
+    "b": "<p>Fission&nbsp;</p>",
+    "c": "<p>Chain</p>",
+    "d": "<p>Ionization&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_physics_5bacaab8aaf883d7.jpg",
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18471",
+   "question": "<p>Calculate the mass of the copper deposited during electrolysis when a current&nbsp; of 4A passes through a copper salt for 2hours. [Ece of copper z = 3.3 x 10<sup>-7</sup>kgC<sup>-1</sup>]</p>",
+   "option": {
+    "a": "<p>9.5 x 10<sup>-7</sup>Kg</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">9.5 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-3</sup><span style=\"letter-spacing: 0.4992px;\">Kg</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2.9 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-4</sup><span style=\"letter-spacing: 0.4992px;\">Kg</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2.9 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">5</sup><span style=\"letter-spacing: 0.4992px;\">Kg</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Mass(m) = equivalent mass(Ece) × total charge(Q)</p><p>Where the total charge&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q is given by:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q = I × t</span></p><p>I is the current and&nbsp;</p><p>t is the time.</p><p>Ece of copper = 3.3×10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−7</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">kgC</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−1</sup></span></p><p>&nbsp;I = 4A</p><p>t = 2 hours = 2 × 60 × 60 seconds = 7200 seconds</p><p>Plug the values in:<br></p><p>Q = 4A × 7200s = 28800C</p><p>Now, find the mass:</p><p>m = 3.3×10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−7</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">× 28800&nbsp;</span></p><p>m = 9.5 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">kg</span></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18474",
+   "question": "<p>Which gas produces a pink coloured light in a discharge tube?</p>",
+   "option": {
+    "a": "<p>Argon</p>",
+    "b": "<p>Air</p>",
+    "c": "<p>Neon</p>",
+    "d": "<p>Mercury&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When an electric current is passed through a gas-filled discharge tube, the gas inside the tube glows with a characteristic color. </p><p>For neon, this color is a bright pink-red. Neon lights that you see in advertisements or on store signs are often this color because of the pink-red glow produced by neon gas when electrified.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18475",
+   "question": "<p>When <sup>210</sup><sub>82</sub>Pb decays to <sup>206</sup><sub>80</sub>Pb, it emits</p>",
+   "option": {
+    "a": "<p>An alpha particle</p>",
+    "b": "<p>One beta particle</p>",
+    "c": "<p>One alpha and two beta particle</p>",
+    "d": "<p>Two alpha and two beta particle</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18477",
+   "question": "<p>In a common emitter configuration, the output voltage is through the&nbsp;</p>",
+   "option": {
+    "a": "<p>Base</p>",
+    "b": "<p>Collector</p>",
+    "c": "<p>Emitter</p>",
+    "d": "<p>Resistor&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In a common emitter configuration of a transistor, the input is applied between the base and emitter, while the output is taken from the collector and emitter. Thus, the output voltage is through the collector.<br></p>",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18490",
+   "question": "<p>The electromotive force in the secondary winding is&nbsp;</p>",
+   "option": {
+    "a": "<p>Increasing</p>",
+    "b": "<p>Reducing&nbsp;</p>",
+    "c": "<p>Stabilizing&nbsp;</p>",
+    "d": "<p>Varying</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_physics_ce0692dec02e5244.jpg",
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18491",
+   "question": "<p>Calculate the effective capacitance of the circuit above.</p>",
+   "option": {
+    "a": "<p>1μf</p>",
+    "b": "<p>2<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">μf</span></p>",
+    "c": "<p>3<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">μf</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">4μf</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The three 2 uF capacitors are in parallel: 2 + 2 + 2 = 6 uF. This 6 uF is in series with the 2 uF and 3 uF capacitors: 1/C = 1/6 + 1/2 + 1/3 = (1 + 3 + 2)/6 = 1, so C = 1 uF.</p>",
+   "image": "images/jambpro_physics_9a9cd9db207dfca1.jpg",
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18495",
+   "question": "<p>The diagram above shows a stationary wave of wavelength 40cm in a closed tube. </p><p>The length L of the resonating air column is&nbsp;</p>",
+   "option": {
+    "a": "<p>10cm</p>",
+    "b": "<p>20cm</p>",
+    "c": "<p>30cm</p>",
+    "d": "<p>40cm</p>"
+   },
+   "answer": "c",
+   "solution": "<p>From the closed end (node) to the open end (antinode) the diagram shows node-antinode-node-antinode, which is three quarter-wavelengths. L = 3 x 40/4 = 30 cm.</p>",
+   "image": "images/jambpro_physics_6cebf44f0db2f27f.jpg",
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18548",
+   "question": "<p>From the diagram above, the region of zero acceleration is&nbsp;</p>",
+   "option": {
+    "a": "<p>MN</p>",
+    "b": "<p>NS</p>",
+    "c": "<p>SP</p>",
+    "d": "<p>PQ</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_physics_5ef2b9782f603028.jpg",
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18233",
+   "question": "Calculate the escape velocity of a satellites launched from the earth's surface if the radius of the earth is 6.4 x 10 6 m. [g = 10ms -2 ]",
+   "option": {
+    "a": "<p>4.2kms -1</p>",
+    "b": "<p>4.0kms -1</p>",
+    "c": "<p>11.3kms<sup>-1</sup></p>",
+    "d": "<p>25.3kms -1</p>"
+   },
+   "answer": "c",
+   "solution": "g = 10 m/s²  R = 6.4×10⁶ m   v = √(2 × 10 × 6.4×10⁶)   = √(1.28×10⁸)  v = 1.13×10⁴ m/s   Convert to km/s:   v = 11.3 km/s",
+   "image": null,
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18488",
+   "question": "The diagram above is that of",
+   "option": {
+    "a": "<p>A step-up transformer</p>",
+    "b": "<p>A step-down transformer</p>",
+    "c": "<p>An auto transformer</p>",
+    "d": "<p>An oil transformer</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The input (primary) coil has fewer turns than the output (secondary) coil. A transformer with more turns on the secondary than the primary raises the voltage, so this is a step-up transformer.</p>",
+   "image": "images/jambpro_physics_d2cef0bcb3a31d2a.jpg",
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18544",
+   "question": "From the diagram above, the point that represents the elastic limit is",
+   "option": {
+    "a": "<p>Q</p>",
+    "b": "<p>R</p>",
+    "c": "<p>S</p>",
+    "d": "<p>T</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Up to R the wire returns to its original length when the load is removed; R is the elastic limit. Q lies on the straight, proportional part of the graph. Beyond R the wire deforms permanently, S is the maximum load it takes and T is where it breaks.</p>",
+   "image": "images/jambpro_physics_2103bef538884705.jpg",
+   "examyear": "2014",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

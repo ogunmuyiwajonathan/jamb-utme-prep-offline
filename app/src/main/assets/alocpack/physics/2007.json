@@ -1,0 +1,616 @@
+{
+ "subject": "physics",
+ "year": 2007,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 38,
+ "data": [
+  {
+   "id": "jambpro_physics_40589",
+   "question": "<p>A particle of mass 10<span style=\"font-size: 10.5px;\"><sup>-2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">kg is fixed to the tip of a fan blade, which rotates with an angular velocity of 100 rads<sup>-1</sup>.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> If the radius of the blade is 0.2m, the centripetal force is.</span></p><p><br></p>",
+   "option": {
+    "a": "<p>2 N</p>",
+    "b": "<p>20 N</p>",
+    "c": "<p>200 N</p>",
+    "d": "<p>400 N</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p>Mass M = 10<sup>-2</sup>kg = 0.01kg</p><p>Angular velocity w = 100 rads<sup>-1</sup></p><p>Radius R = 0.2m</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Centripetal force ; F = mw<sup>2</sup>r</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F = 0.01&nbsp;</span>× (100)<sup>2&nbsp;</sup>× 0.2</p><p>F = 0.01 × 10,000 × 0.2</p><p>F = 20N</p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40593",
+   "question": "<p>A lead bullet of mass 0.05kg is fired with a velocity of 200ms<sup>-1</sup>&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">into a lead block of mass 0.95kg. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given that the lead block can move freely, the final kinetic energy after impact is</span></p>",
+   "option": {
+    "a": "<p>50 J</p>",
+    "b": "<p>100 J</p>",
+    "c": "<p>150 J</p>",
+    "d": "<p>200 J</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given :&nbsp;</p><p>Bullet mass M<sub>1 = </sub>0.05kg</p><p>Bullet velocity V<sub>1</sub>=200ms<sup>1</sup></p><p>Block mass M<sub>2</sub>= 0.95kg</p><p>Step 1: Use conservation of momentum</p><p>m<sub>1&nbsp;</sub>v<sub>1</sub>&nbsp;= ( m<sub>1&nbsp;</sub>m<sub>2</sub>) v</p><p>0.05 × 200 = ( 0.05 + 0.95 ) v</p><p>10 = 1.0v</p><p>v = 10ms<sup>-1</sup></p><p>Step 2: Find the final kinetic energy</p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40597",
+   "question": "<p>A ball of mass 0.1kg is thrown vertically upwards with a speed of 10ms<sup>-1</sup> from the top of a tower 10m high. </p><p>Neglecting air resistance, its total energy just before hitting the ground is</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(take g = 10ms<sup>-2</sup>)</span></p>",
+   "option": {
+    "a": "<p>5 J</p>",
+    "b": "<p>&nbsp;10 J</p>",
+    "c": "<p>15 J</p>",
+    "d": "<p>20 J</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Mass m = 0.1 kg</p><p>Initial speed v = 10ms<sup>-1</sup></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Height h = 10m</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">g = 10ms<sup>-2</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Kinetic energy at the top :</span></p><p></p><p>Potential energy at the top: U = mgh </p><p>U = 0.1 x 10 x 10</p><p>U = 10J</p><p>Total energy : E = k + u </p><p>E = 5 + 10 = 15</p><p>This total energy remains the same just before hitting the ground.</p><p><br></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40598",
+   "question": "<p>In a series R-L-C circuit at resonance, the voltages across the resistor and the inductor are 30V and 40V respectively,</p><p> what is the voltage across the capacity</p>",
+   "option": {
+    "a": "<p>30V</p>",
+    "b": "<p>&nbsp;40V</p>",
+    "c": "<p>50V</p>",
+    "d": "<p>70V</p>"
+   },
+   "answer": "b",
+   "solution": "<p><div aria-hidden=\"true\" data-edge=\"true\" class=\"pointer-events-none h-px w-px absolute bottom-0\"></div></p><div class=\"flex flex-col text-sm pb-25\"><article class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" tabindex=\"-1\" dir=\"auto\" data-turn-id=\"request-WEB:fc462fcf-c81a-4721-b41a-62fa3ecd0fb7-1\" data-testid=\"conversation-turn-4\" data-scroll-anchor=\"true\" data-turn=\"assistant\"><div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:--spacing(4)] @w-sm/main:[--thread-content-margin:--spacing(6)] @w-lg/main:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\" tabindex=\"-1\"><div class=\"flex max-w-full flex-col grow\"><div data-message-author-role=\"assistant\" data-message-id=\"f3617faf-2535-411f-bfd8-0d99ae28b9af\" dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-1\" data-message-model-slug=\"gpt-5-mini\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[1px]\"><div class=\"markdown prose dark:prose-invert w-full wrap-break-word light markdown-new-styling\"><p data-start=\"0\" data-end=\"273\" data-is-last-node=\"\" data-is-only-node=\"\">At resonance in a series RLC circuit, the voltages across the inductor and capacitor are equal in magnitude but opposite in phase.</p><p data-start=\"0\" data-end=\"273\" data-is-last-node=\"\" data-is-only-node=\"\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So they cancel each other’s reactive effect.</span></p><p data-start=\"0\" data-end=\"273\" data-is-last-node=\"\" data-is-only-node=\"\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since V<sub>L</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 40V,the voltage across the capacitor must also be V<sub>C&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 40V</span></p></div></div></div></div></div></div></article></div><div class=\"flex flex-col text-sm pb-25\"><article class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" tabindex=\"-1\" dir=\"auto\" data-turn-id=\"request-WEB:fc462fcf-c81a-4721-b41a-62fa3ecd0fb7-1\" data-testid=\"conversation-turn-4\" data-scroll-anchor=\"true\" data-turn=\"assistant\"><div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:--spacing(4)] @w-sm/main:[--thread-content-margin:--spacing(6)] @w-lg/main:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\" tabindex=\"-1\"><div class=\"z-0 flex min-h-[46px] justify-start\"></div></div></div></article></div>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40599",
+   "question": "<p>When the brakes in a car are applied, the frictional force force on the tyres is</p>",
+   "option": {
+    "a": "<p>Is a disadvantage because it is in the direction of the motion of the car</p>",
+    "b": "<p>Is a disadvantage because it is in the opposite direction of the motion of the car</p>",
+    "c": "<p>Is an advantage because it is in the direction of the motion of the car</p>",
+    "d": "<p>Is an advantage because it is in the opposite direction of the motion of the car</p>"
+   },
+   "answer": "d",
+   "solution": "<p><div aria-hidden=\"true\" data-edge=\"true\" class=\"pointer-events-none h-px w-px absolute bottom-0\"></div></p><div class=\"flex flex-col text-sm pb-25\"><article class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" tabindex=\"-1\" dir=\"auto\" data-turn-id=\"request-WEB:716e74ed-c1e7-4fe9-be06-af1ac6cbe4ad-6\" data-testid=\"conversation-turn-14\" data-scroll-anchor=\"true\" data-turn=\"assistant\"><div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:--spacing(4)] @w-sm/main:[--thread-content-margin:--spacing(6)] @w-lg/main:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\"><div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\" tabindex=\"-1\"><div class=\"flex max-w-full flex-col grow\"><div data-message-author-role=\"assistant\" data-message-id=\"4673e1e0-036d-4b03-bb61-7561e583f76b\" dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-1\" data-message-model-slug=\"gpt-5-2\"><div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[1px]\"><div class=\"markdown prose dark:prose-invert w-full wrap-break-word light markdown-new-styling\"><p data-start=\"0\" data-end=\"121\" data-is-last-node=\"\" data-is-only-node=\"\">This is because friction acts opposite to the car’s motion, it provides the retarding force needed to slow down and stop the car.</p></div></div></div></div><div class=\"z-0 flex min-h-[46px] justify-start\"></div></div></div></article></div>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40601",
+   "question": "<p>A solid weigh 10.00N in air, 6N when fully immersed in water, and 7.0 N when fully immersed in a liquid X.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the relative density of the liquid, X.</span></p>",
+   "option": {
+    "a": "<p>5/3</p>",
+    "b": "<p>4/3</p>",
+    "c": "<p>3/4</p>",
+    "d": "<p>7/10</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given :</p><p>Weight in air = 10N</p><p>Weight in water = 6N</p><p>Weight in liquid X = 7N</p><p>Step 1: find upthrusts</p><p>Upthrust = loss of weight&nbsp;</p><p>In water: 10 - 6 = 4N</p><p>In liquid: 10 - 7 = 3N</p><p>Step 2: Relative density of liquid</p><p></p><p></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40604",
+   "question": "<p>A gas at a volume of V0 in a container at pressure P0 is compressed to one-fifth of its volume.</p><p> What will be its pressure if the magnitude of its original temperature T is constant?</p>",
+   "option": {
+    "a": "<p>P<sub>0&nbsp;</sub>/<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5</span></p>",
+    "b": "<p>4P<sub>0&nbsp;</sub>/<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5</span></p>",
+    "c": "<p>P<sub>0</sub></p>",
+    "d": "<p>5P<sub>0</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Boyle’s Law: P<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑉&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">constant</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(temperature constant)</span></p><p></p><p></p><p>Answer = 5P<sub>0</sub></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40605",
+   "question": "<p>A piece of substance of specific head capacity 450JKg<sup>-1</sup>K<sup>-1</sup> falls through a vertical distance of 20m from rest.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the rise in temperature of the substance on hitting the ground when all its energies are converted into heat. [g = 10ms</span><sup style=\"letter-spacing: 0.0312rem;\">-2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p>2/9&nbsp;<sup>0</sup>c</p>",
+    "b": "<p>4/9&nbsp;<sup>0</sup>c</p>",
+    "c": "<p>9/4&nbsp;<sup>0</sup>c</p>",
+    "d": "<p>9/2&nbsp;<sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">0</sup><sup style=\"letter-spacing: 0.0312rem;\">&nbsp;</sup><span style=\"font-size: 10.5px; letter-spacing: 0.0312rem;\">C</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Potential energy lost = heat gained: mgh = mc x rise. Mass cancels, so rise = gh/c = (10 x 20)/450 = 200/450 = 4/9 degrees C.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40606",
+   "question": "<p>In the Rutherford scattering experiment, a beam of alpha particles was fired at a thin gold film with some of the particles being considerably deflected.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This shows that?</span></p><p><br></p>",
+   "option": {
+    "a": "<p>A&nbsp;gold nucleus contains protons, neutrons and electrons uniformly distributed in a tiny volume<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;</span></p>",
+    "b": "<p>T<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">he gold nucleus is positively charged and is concentrated in a tiny volume</span></p>",
+    "c": "<p>The gold nucleus emitted alpha particles</p>",
+    "d": "<p>The gold nucleus is concentrated in a tiny volume and contains alpha particles</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In Rutherford’s experiment, most alpha particles passed through the gold foil, showing that atoms are mostly empty space. </p><p>The few particles deflected at large angles, proving that the positive charge of the atom is concentrated in a tiny, dense nucleus.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40607",
+   "question": "<p>I. A liquid boils when its saturated vapour pressure is equal to the external pressure</p><p>II. Dissolved substances in pure water lead to increase in the boiling point.</p><p>III. When the external pressure is increased, the boiling point increases.</p><p>IV. Dissolved substances in pure water decrease the boiling point.</p><p>Which combination of the above are peculiarities of the boiling point of a liquid?</p>",
+   "option": {
+    "a": "<p>&nbsp;I, II and III</p>",
+    "b": "<p>I, II, III and IV</p>",
+    "c": "<p>&nbsp;I, II and IV</p>",
+    "d": "<p>II, III and IV</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The boiling point of a liquid is defined by when its vapor pressure equals external pressure.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It rises with dissolved substances (boiling point elevation), and increases with higher external pressure.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40609",
+   "question": "<p>Calculate the mass of ice that would melt when 2kg of copper is quickly transferred from boiling water to a block of ice without heat loss.</p><p>Specific heat capacity of copper = 400JKg<sup>-1</sup>K<sup>-1</sup></p><p>Latent heat of fusion of ice = 3.3 x 10<sup>5</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">JKg<sup>-1</sup></span></p>",
+   "option": {
+    "a": "<p>&nbsp;8/33 kg</p>",
+    "b": "<p>33/80 kg</p>",
+    "c": "<p>80/33 kg</p>",
+    "d": "<p>33/8 kg</p><div><br></div>"
+   },
+   "answer": "a",
+   "solution": "<p>Given </p><p>Mass of copper m&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">kg</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Initial temp of copper =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">100</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>∘</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(boiling water)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Final temp =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>∘</sup>C</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(ice)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑐</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cu&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">400</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J kg<sup>-1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">k</span><sup style=\"letter-spacing: 0.0312rem;\">-1</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem; white-space: pre;\">\t</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L</span><sub style=\"letter-spacing: 0.0312rem;\">f</sub><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3.3&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10<sup>5</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J kg<sup>1</sup></span></p><p>Step 1: Heat lost by copper</p><p>Q =&nbsp;mcΔT = 2 x 400 x (100-0) </p><p>Q= 80,000J</p><p>Step 2: Heat is used to melt ice</p><p><br></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40610",
+   "question": "<p>The equation of a wave traveling along the positive x-direction is given by;</p><p>y = 0.25 x 10<sup>-3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;sin (500t - 0.025x).</span></p><p>Determine the angular frequency of the wave motion.</p>",
+   "option": {
+    "a": "<p>&nbsp;0.25 x 10<sup>-3</sup>rad s<sup>-1</sup></p>",
+    "b": "<p>0.25 x 10<sup>-1</sup>rad s<sup>-1</sup></p>",
+    "c": "<p>&nbsp;5.00 x 10<sup>2</sup>rad s<sup>-1</sup></p>",
+    "d": "<p>2.50 x 10<sup>3</sup>rads<sup>-1</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Y = A sin ( wt - ax )</p><p>The angular frequency&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ω is the coefficient of t</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p>Given :&nbsp;</p><p>Y = 0.25 x 10<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sin(500t - 0.25x)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = 500 rads<sup>-1</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;5.0 x 10</span><sup style=\"letter-spacing: 0.0312rem;\">-2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">rads</span><sup style=\"letter-spacing: 0.0312rem;\">-1</sup></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup><br></sup></span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40615",
+   "question": "<p>The velocities of light in air and glass are 3.0 x 108ms<sup>-1</sup> and 2.0 x 108ms<sup>-1,</sup> respectively. </p><p>If the angle of refraction is 30<sup>o</sup>, the sine of the angle of incidence is?</p>",
+   "option": {
+    "a": "<p>0.33</p>",
+    "b": "<p>0.50</p>",
+    "c": "<p>0.67</p>",
+    "d": "<p>0.75</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Snell’s Law using velocities</p><p></p><p>Step 2: Substitute&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sin&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">30<sup>o</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 0.5</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40617",
+   "question": "<p>Which of the following electromagnetic waves is least energetic?</p>",
+   "option": {
+    "a": "<p>Infra-red rays</p>",
+    "b": "<p>X-rays</p>",
+    "c": "<p>Ultra-violet rays</p>",
+    "d": "<p>Gamma rays</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The energy of electromagnetic waves depends on frequency:</p><p>Higher frequency = more energy</p><p>Lower frequency = less energy</p><p>Among the options:</p><p>Infra-red has the lowest frequency</p><p>Then ultraviolet</p><p>Then X-rays</p><p>Gamma rays have the highest frequency</p><p>So the least energetic is infrared.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40618",
+   "question": "<p>Steel is more suitable for permanent magnet than iron because the former?</p>",
+   "option": {
+    "a": "<p>&nbsp;Is easily demagnetized by shaing vigorously</p>",
+    "b": "<p>Is an alloy of many metals</p>",
+    "c": "<p>&nbsp;Is easily magnetized by alternating current through one cycle</p>",
+    "d": "<p>&nbsp;Retains magnetism more than iron</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Steel has high retentivity, so it retains magnetism for a long time after being magnetized.</p><p>Iron loses its magnetism easily, making it unsuitable for permanent magnets.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40619",
+   "question": "<p>A semiconductor diode is used in rectifying alternating current into direct current mainly because it?</p><p><br></p>",
+   "option": {
+    "a": "<p>Allows current to flow in either direction</p><p><br></p>",
+    "b": "<p>Is non-linear</p>",
+    "c": "<p>Offers a high input resistance</p>",
+    "d": "<p>A<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">llows current to flow only in one direction</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A semiconductor diode conducts current easily in one direction but blocks it in the opposite direction. </p><p>This property allows it to convert alternating current, which changes direction, into direct current, which flows only one way.</p><p><br></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40621",
+   "question": "<p>A 3000W electric cooker is to be used on a 200V mains circuit. Which of the fuses below can be used safely with the cooker?</p>",
+   "option": {
+    "a": "<p>2A</p>",
+    "b": "<p>5A</p>",
+    "c": "<p>10A</p>",
+    "d": "<p>20A</p>"
+   },
+   "answer": "d",
+   "solution": "<p>First find the current drawn by the cooker:</p><p>&nbsp;</p><p>The fuse rating should be just above the operating current (15A).</p><p>The closest suitable fuse is 20A.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40630",
+   "question": "<p>A galvanometer has a resistance of 5Ω. By using a shunt wire of resistance 0.05Ω,</p><p>The galvanometer could be converted to an ammeter capable of reading 2Amp. </p><p>What is the current through the galvanometer?</p>",
+   "option": {
+    "a": "<p>2mA</p>",
+    "b": "<p>10mA</p>",
+    "c": "<p>20mA</p>",
+    "d": "<p>25mA</p>"
+   },
+   "answer": "c",
+   "solution": "<p>For a galvanometer converted to an ammeter:&nbsp; I<span style=\"font-size: 10.5px;\">g&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R</span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\">g =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I</span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\">s&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R</span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\">s&nbsp;</span></p><p>Given :&nbsp;</p><p>R<span style=\"font-size: 10.5px;\">g&nbsp;</span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">5</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">Ω,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R</span><sub style=\"letter-spacing: 0.0312rem;\">s </sub><span style=\"letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.05Ω,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total current&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐼 = 2A</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since I = I<sub>g</sub>&nbsp;+ I<sub>s</sub></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Correct answer = 20mA 5</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">Ω</span></p><p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">I<sub>g</sub>R<sub>g</sub>&nbsp;= ( I - I<sub>g&nbsp;</sub>) R<sub>s</sub></span></p><p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">5 I<sub>g</sub>&nbsp;= ( 2 - I<sub>g&nbsp;</sub>) (0.05)</span></p><p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">5 I<sub>g</sub>&nbsp;= 0.1 - 0.05 I<sub>g</sub></span></p><p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">5.05 I<sub>g</sub>&nbsp;= 0.1</span></p><p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40632",
+   "question": "<p>In fleming's right-hand rule, the thumb, the forefinger and the middle finger if held mutually at right angles represent respectively, the?</p>",
+   "option": {
+    "a": "<p>Motion, the field and the induced current</p>",
+    "b": "<p>&nbsp;Induced current, the motion and the field</p>",
+    "c": "<p>&nbsp;Field, the induced current and the motion</p>",
+    "d": "<p>&nbsp;Induced current, the field and the motion</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In Fleming’s right-hand rule, the thumb points in the direction of motion of the conductor.</p><p>The forefinger shows the magnetic field direction, while the middle finger gives the direction of the induced current.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40638",
+   "question": "<p>At what frequency would a 10H inductor have a reactance of 2000Ω?</p><div><br></div>",
+   "option": {
+    "a": "<p>π/200 Hz</p>",
+    "b": "<p>π/100 Hz</p>",
+    "c": "<p>100/π Hz</p>",
+    "d": "<p>100π Hz</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Inductive reactance is given by: X<sub>l</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;2πF</span><sub style=\"letter-spacing: 0.0312rem;\">l</sub></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given : X</span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\"><sub>l&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;2000Ω,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L = 10H</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2000 = 2</span>πfL</p><p>2000 = 2 π f(10)</p><p>2000 = 20 πf</p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40644",
+   "question": "<p>The core of an efficient transformer should consist of laminated pieces of metal in order to</p>",
+   "option": {
+    "a": "<p>&nbsp;Increase the heat produced by increasing the eddy current</p>",
+    "b": "<p>Increase the heat produced by reducing the eddy current</p>",
+    "c": "<p>Reduce the heat produced by increasing the eddy current</p>",
+    "d": "<p>Reduce the heat produced by reducing the eddy current</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Laminating the transformer core increases resistance to circulating eddy currents.</p><p>This reduces heat loss and makes the transformer more efficient.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40651",
+   "question": "<p>Gamma rays are produced when?</p>",
+   "option": {
+    "a": "<p>&nbsp;High velocity electrons are abruptly stopped in metals</p>",
+    "b": "<p>Energy changes occur within the nucleus of atoms</p><div><br></div>",
+    "c": "<p>Energy changes occur within the electronic structure of atoms</p>",
+    "d": "<p>Electrons are deflected in very strong magnetic fields</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Gamma rays are electromagnetic radiation of nuclear origin,they are produced from energy changes which occur within the nucleus of atoms</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40686",
+   "question": "<p>What is the speed of a particle of mass 10<sup>-27</sup>kg whose wavelength is 10<sup>-8</sup>m</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[h = 6.63 x 10</span><sup style=\"letter-spacing: 0.0312rem;\">-34</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Js]</span></p><p><br></p>",
+   "option": {
+    "a": "<p>&nbsp;6.63ms<sup>-1</sup></p>",
+    "b": "<p>&nbsp;66.30ms<sup>-1</sup></p>",
+    "c": "<p>&nbsp;663.00ms<sup>-1</sup></p>",
+    "d": "<p>6630.00ms<sup>-1</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>de Broglie: wavelength = h/(mv), so v = h/(m x wavelength) = 6.63e-34 / (1e-27 x 1e-8) = 6.63e-34 / 1e-35 = 66.3 m/s.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40702",
+   "question": "<p><sup>23</sup>11Na + Proton → p<span style=\"font-size: 10.5px;\"><sub>q</sub></span>X + alpha particle</p><p>What are the values of p and q respectively in the equation above?</p>",
+   "option": {
+    "a": "<p>10 and 20</p>",
+    "b": "<p>12 and 24</p>",
+    "c": "<p>20 and 10</p>",
+    "d": "<p>24 and 12</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Conservation of mass number (A)</p><p>Total mass number = 23+1 = 4</p><p>Total mass after = P+4&nbsp;⟹ P+4 = 24&nbsp;⟹ P = 20</p><p>Step 2: Conservation of atomic number (Z)</p><p>Total charge before = 11+1 = 12</p><p>Total charge after = q+2&nbsp;⟹ q+2 = 12 ⟹ q = 10</p><p>Correct answer : p = 20, q = 10</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40709",
+   "question": "<p>If ∆x is the uncertainty in the measurement of the position of a particle along the x-axis</p><p>And ∆Px is the uncertainty in the measurement of the linear momentum along the x-axis.</p><p>Then the uncertainty principle relation is given as?</p>",
+   "option": {
+    "a": "<p>&nbsp;∆x∆Px&nbsp; ≥&nbsp; h</p>",
+    "b": "<p>∆x∆Px = 0</p>",
+    "c": "<p>&nbsp;∆x∆Px &lt; h</p>",
+    "d": "<p>∆x∆Px =&nbsp;∞</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The uncertainty principle states that the more precisely a particle’s position is known, the less precisely its momentum can be known.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So ∆x ∆Px  ≥  h.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40714",
+   "question": "<p>When a ship sails from salt water into fresh water, the fraction of its volume above the water surface will ?</p>",
+   "option": {
+    "a": "<p>Increase</p>",
+    "b": "<p>Decrease</p>",
+    "c": "<p>Remain the same</p>",
+    "d": "<p>Increase then decrease</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A floating ship displaces a volume of water equal to its weight. Since fresh water is less dense than salt water.</p><p>The ship must submerge more to displace the same weight, so the fraction above the water decreases.</p><p><br></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40717",
+   "question": "<p>I. Its velocity is constant</p><p>II. No work is done on the body</p><p>III. It has constant acceleration directed away from the centre</p><p>IV. The centripetal force is directed towards the centre</p><p>Which combination of the above is true of a body moving with constant speed in a circular track?</p>",
+   "option": {
+    "a": "<p>&nbsp;II and IV</p>",
+    "b": "<p>I and IV</p>",
+    "c": "<p>&nbsp;II and III</p>",
+    "d": "<p>&nbsp;I and III</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A body moving in a circle at constant speed has acceleration toward the center, so the centripetal force points inward. </p><p>No work is done because this force is perpendicular to the motion.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40724",
+   "question": "<p>The velocity ratio of a machine is 5 and its efficiency is 75%. What effort would be needed to lift a load of 150N with the machine?</p>",
+   "option": {
+    "a": "<p>20N</p>",
+    "b": "<p>30N</p>",
+    "c": "<p>40N</p>",
+    "d": "<p>50N</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Efficiency is related to mechanical advantage (MA) and velocity ratio (VR) as:</p><p></p><p>Step 2: Calculate mechanical advantage</p><p>MA = n x VR </p><p>MA = 0.75 x 5 = 3.75</p><p>Step 3: Find effort</p><p></p><p>E =&nbsp; 150 / 3.75 = 40&nbsp;</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40727",
+   "question": "<p>At a fixed point below a liquid surface, the pressure downwards is P1 and pressure upwards is P2. It can be deduced that?</p>",
+   "option": {
+    "a": "<p>P1 &gt; P2</p>",
+    "b": "<p>P1 ≥ P2</p>",
+    "c": "<p>P1 &lt; P2</p>",
+    "d": "<p>P1 = P2</p><div><br></div>"
+   },
+   "answer": "d",
+   "solution": "<p>In a stationary liquid, pressure at a point is the same in all directions. </p><p>Therefore, the downward pressure equals the upward pressure at that point.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40729",
+   "question": "<p>If the force and the velocity on a system are each reduced simultaneously by half, the power of the system is?</p>",
+   "option": {
+    "a": "<p>Doubled</p>",
+    "b": "<p>Reduced to a quarter</p>",
+    "c": "<p>Reduced by half</p>",
+    "d": "<p>Constant</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Power depends on both force and velocity. If both the force and velocity are reduced by half.</p><p>The power becomes one-fourth of its original value.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40734",
+   "question": "<p>A catapult used to hold a stone of mass 500g is extended by 20cm with an applied force F. </p><p>If the stone leaves with a velocity of 40m/s, the value of F is?</p>",
+   "option": {
+    "a": "<p>&nbsp;4.0 x 10<sup>2</sup>N</p>",
+    "b": "<p>&nbsp;2.0 x 10<sup>3</sup>N</p>",
+    "c": "<p>&nbsp;4.0 x 10<sup>3</sup>N</p>",
+    "d": "<p>4.0 x 10<sup>4</sup>N</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Mass, m = 500 g = 0.5 kg</p><p>Extension, x = 20 cm = 0.2 m</p><p>Velocity, v = 40 ms⁻¹</p><p>Kinetic energy = ½mv²</p><p>= ½ × 0.5 × 40²</p><p>= 0.25 × 1600</p><p>= 400 J</p><p>Elastic energy = ½Fx</p><p>½Fx = 400</p><p>½ × F × 0.2 = 400</p><p>0.1F = 400</p><p>F = 4000 N</p><p>= 4.0 × 10³ N</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40747",
+   "question": "<p>A stream is flowing at 0.75ms<sup>-1</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and a boat heading perpendicular for the stream landed at the opposite bank at an angle of 30°. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the velocity of the boat.</span></p><p><br></p><p><br></p>",
+   "option": {
+    "a": "<p>1.50ms<sup>-1</sup></p>",
+    "b": "<p>1.00ms<sup>-1</sup></p>",
+    "c": "<p>0.86ms<sup>-1</sup></p>",
+    "d": "<p>&nbsp;0.65ms<sup>-1</sup></p><div><br></div>"
+   },
+   "answer": "a",
+   "solution": "<p>Velocity of stream = 0.75 ms⁻¹</p><p>Angle of motion = 30°</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sin30° = Stream velocity / Boat velocity</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sin30° = 0.75 / v</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.5 = 0.75 / v</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v = 0.75 / 0.5</span></p><p>= 1.50 ms⁻¹</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40756",
+   "question": "<p>I. The frictional force is independent of the area of the surfaces in conduct</p><p>II. The frictional force depends on the nature of the surfaces in contact</p><p>III. The frictional force depends on the speed of sliding</p><p>IV. The frictional force is directly proportional to the normal reaction.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which combination of the above is true of sliding friction?</span></p>",
+   "option": {
+    "a": "<p>I, III and IV</p>",
+    "b": "<p>I, II and IV</p>",
+    "c": "<p>&nbsp;I, II and III</p>",
+    "d": "<p>II, III and IV</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Sliding friction depends on the nature of surfaces and the normal force, but not on the contact area or ordinary speed.</p><p> So statements I, II, and IV are true, while III is false.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40760",
+   "question": "<p>Total internal reflection occurs when light moves from?</p>",
+   "option": {
+    "a": "<p>A dense medium to a less dense medium</p>",
+    "b": "<p>Air to water</p>",
+    "c": "<p>Water to glass</p>",
+    "d": "<p>A less dense to a dense medium</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Total internal reflection happens because light bends away from the normal when moving from a denser to a rarer medium.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">And at angles greater than the critical angle, it cannot pass through. Instead, all the light is reflected back into the denser medium.</span></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40761",
+   "question": "<p>A quantity of water at 0°C is heated to about 30°C. At each degree rise in temperature, its density will?</p>",
+   "option": {
+    "a": "<p>Rise steadily</p>",
+    "b": "<p>Fall steadily</p>",
+    "c": "<p>Fall then rise</p>",
+    "d": "<p>Rise then fall</p>"
+   },
+   "answer": "b",
+   "solution": "<p>As water is heated from 0°C, it initially becomes denser until about 4°C, then density decreases steadily with further heating. </p><p>From 0°C to 30°C, the overall trend is a fall in density.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40765",
+   "question": "<p><br></p><p>I. Coherence</p><p>II. Same frequency</p><p>III. Same wavelength</p><p>IV. Same Intensity</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which of the conditions above are necessary to produce interference fringes?</span></p>",
+   "option": {
+    "a": "<p>I and III</p>",
+    "b": "<p>I, II and IV</p>",
+    "c": "<p>&nbsp;I, II and III</p>",
+    "d": "<p>II and III</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Interference fringes require waves that are coherent, have the same frequency, and the same wavelength.</p><p>So that their phase difference remains constant at each point. </p><p>The intensity doesn’t need to be the same, so it’s not a necessary condition.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40769",
+   "question": "<p>A boy observes a piece of stone at the bottom of a river 6.0m deep. If he looks from the surface of the river.</p><p>What is the apparent distance of the stone from him? [Refractive Index of Water = 4/3]</p>",
+   "option": {
+    "a": "<p>8.0m</p>",
+    "b": "<p>5.5m</p>",
+    "c": "<p>5.0m</p>",
+    "d": "<p>4.5m</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Formula for apparent depth</p><p></p><p>Step 2: Substitute values</p><p><br></p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40752",
+   "question": "A  rope is being used to pull a mass of 10kg vertically upward. Determine the tension in the rope if, starting from rest.  The mass acquires a velocity of 4ms -1   in 8s [g = 10ms  -2  ]",
+   "option": {
+    "a": "<p>5N</p>",
+    "b": "<p>50N</p>",
+    "c": "<p>95N</p>",
+    "d": "<p>105N</p>"
+   },
+   "answer": "d",
+   "solution": "Step 1 : find the acceleration     Step 2: Tension using Newton’s 2nd law  T = mg + ma = 10.10 + 10.05 = 105N",
+   "image": null,
+   "examyear": "2007",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

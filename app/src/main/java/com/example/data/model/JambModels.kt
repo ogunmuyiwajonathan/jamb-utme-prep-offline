@@ -41,12 +41,48 @@ enum class JambSubject(
         displayName = "Biology",
         shortCode = "BIO",
         suggestedTopics = listOf("Genetics & Heredity", "Cell Physiology", "Ecology & Biomes", "Human Circulatory System")
+    ),
+    CRK(
+        slug = "crk",
+        displayName = "Christian Religious Knowledge",
+        shortCode = "CRK",
+        suggestedTopics = listOf(
+            "The Bible & Authorship",
+            "The Patriarchs & Covenant",
+            "Kingship & Prophets",
+            "The Life & Teachings of Jesus",
+            "The Early Church & Christian Living"
+        )
+    ),
+    GOVERNMENT(
+        slug = "government",
+        displayName = "Government",
+        shortCode = "GOV",
+        suggestedTopics = listOf(
+            "Basic Concepts of Government",
+            "Constitution & Constitutionalism",
+            "Federalism",
+            "Public Administration",
+            "Electoral Systems & Political Parties"
+        )
+    ),
+    LITERATURE(
+        slug = "literature",
+        displayName = "Literature in English",
+        shortCode = "LIT",
+        suggestedTopics = listOf(
+            "Drama & Dramatic Techniques",
+            "Poetry & Poetic Devices",
+            "Prose & Narrative Techniques",
+            "African Literature",
+            "Non-African Literature"
+        )
     );
 
     companion object {
         val DEFAULT_FOUR = listOf(ENGLISH.slug, BIOLOGY.slug, CHEMISTRY.slug, PHYSICS.slug)
 
-        // All 5 available subjects for subject picker
+        // All 8 supported subjects for subject picker (English + 7 electives)
         val ALL_SUBJECTS: List<JambSubject> = entries.toList()
 
         fun fromSlug(slug: String): JambSubject {
@@ -70,9 +106,9 @@ enum class JambSubject(
             return result
         }
 
-        // For practice mode: any subjects, no English forced
+        // For practice mode: any number of valid subjects, no English forced
         fun ensureMinimumSubjects(subjects: List<String>): List<String> {
-            return subjects.filter { slug -> entries.any { it.slug == slug } }.distinct().take(4)
+            return subjects.filter { slug -> entries.any { it.slug == slug } }.distinct()
         }
     }
 }
@@ -311,49 +347,4 @@ enum class ThemeMode(val displayName: String) {
     }
 }
 
-data class AlocSyncCheckpoint(
-    val windowMinYear: Int = 0,
-    val roundStartYearIndex: Int = 0,
-    val subjectIndex: Int = 0,
-    val yearIndex: Int = 0,
-    val isPausedMidCycle: Boolean = false,
-    val pausedReason: String = "",
-    val pausedTokenFingerprint: String = "",
-    val keySwapped: Boolean = false,
-    val resumedFromLabel: String = "",
-    val successfullyFetchedCount: Int = 0,
-    val totalExpectedCount: Int = 0
-) {
-    val hasActiveCursor: Boolean
-        get() = isPausedMidCycle || roundStartYearIndex > 0 || subjectIndex > 0 || yearIndex > 0
 
-    companion object {
-        fun tokenFingerprint(rawToken: String): String {
-            val trimmed = rawToken.trim()
-            if (trimmed.isEmpty()) return ""
-            return trimmed.hashCode().toUInt().toString(16)
-        }
-    }
-}
-
-enum class SubjectSyncStatus(val label: String) {
-    IDLE("Ready"),
-    QUEUED("Queued"),
-    DOWNLOADING("Syncing"),
-    PAUSED("Paused"),
-    SYNCED("Synced"),
-    ERROR("Error")
-}
-
-data class SubjectAlocSyncState(
-    val subjectSlug: String,
-    val status: SubjectSyncStatus = SubjectSyncStatus.IDLE,
-    val completedBatches: Int = 0,
-    val totalBatches: Int = 1,
-    val savedQuestionsThisRun: Int = 0,
-    val currentYearLabel: String = "",
-    val errorMessage: String = ""
-) {
-    val progressPercent: Float
-        get() = if (totalBatches <= 0) 0f else ((completedBatches.toFloat() / totalBatches.toFloat()) * 100f).coerceIn(0f, 100f)
-}

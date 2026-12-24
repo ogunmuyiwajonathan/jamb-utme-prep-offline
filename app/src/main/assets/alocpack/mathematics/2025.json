@@ -1,0 +1,584 @@
+{
+ "subject": "mathematics",
+ "year": 2025,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 36,
+ "data": [
+  {
+   "id": "jambpro_mathematics_39653",
+   "question": "<p>From the diagram above, find the area of the triangle PQR</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">143cm2</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">120cm<sup>2</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">130cm<sup>2</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">117cm<sup>2</sup></span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Area of triangle = 1/2 × base × height.</p><p>From the diagram</p><p>base = 20 cm and height = 13 cm.</p><p>Area = 1/2 × 20 × 13.</p><p>Area = 10 × 13.</p><p>Area = 130 cm².</p>",
+   "image": "images/jambpro_mathematics_6f7d151af8d30f69.png",
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_mathematics_39654",
+   "question": "<p>The set {1,2,3,4,5} is equivalent to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">{2,3,1,4}</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">{1,2,3,4,5,5}</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">{1,2,3,4}</span></p>",
+    "d": "<p>{4,3,1,5,2}</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Two sets are equivalent if they have the same number of elements.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The set&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">{1,2,3,4,5} has 5 elements.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39655",
+   "question": "<p>Find the coordinates of the midpoint of line PQ given P(-3, 4) and Q(5, 6).</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">(1, 4)</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">(4, 1)</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">(5, 1)</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">(1, 5)</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39656",
+   "question": "<p>Which of the following angles cannot be constructed using a protractor, a compass, and a sharpened pencil?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">135°</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">90°</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">145°</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">60°</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Using a protractor, compass, and pencil, angles like 60°, 90°, and 135°</p><p>This can be constructed easily because they are standard angles (or multiples of them).</p><p>145° is not a standard constructible angle using these basic constructions.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39657",
+   "question": "<p>Find the number of permutations of the letters of the word SCHOOL.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">600</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">360</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">480</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">300</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39658",
+   "question": "<p>Y is partly constant and partly varies as x. </p><p>When x = 3, y = 7, and when x = 5, y = 11. </p><p>Find the constants of variation.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">2,3</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1,2</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">3,2</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">3,4</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Since y is partly constant and partly varies as x,</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = a + bx</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When x = 3, y = 7:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">7 = a + 3b</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When x = 5, y = 11:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">11 = a + 5b</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Subtracting the equations:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4 = 2b</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">b = 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substituting into 7 = a + 3b:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">7 = a + 6</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">a = 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the constants of variation are:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">a = 1 and b = 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hence, y = 1 + 2x.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39659",
+   "question": "<p>The average weight of 15 iron bars is 1000 kg. If the heaviest iron bar is removed, the average weight is reduced by 5 kg. </p><p>Find the weight in kg of the heaviest iron bar.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1170kg</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1270kg</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1070kg</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1370kg</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Initial total weight of 15 bars:</p><p>15×1000=15000 kg</p><p>After removing the heaviest bar, the new average is:</p><p>1000−5=995 kg</p><p>Total weight of the remaining 14 bars:</p><p>14×995=13930 kg</p><p>Weight of the heaviest bar:</p><p>15000−13930=1070 kg</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39660",
+   "question": "<p>A varies directly as b<sup>2&nbsp;</sup>&nbsp;w<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">hen A = 4, b = 1. Find A when b = 2</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">12</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">14</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">16</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">11</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Since A varies directly as b²,</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A = kb²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When A = 4 and b = 1:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4 = k(1²)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">k = 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, A = 4b²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When b = 2:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A = 4(2²)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A = 4 × 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A = 16</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39661",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If I is a 2 × 2 identity matrix, find the determinant of the matrix.</span></p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>-1</p>",
+    "d": "<p>0</p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39662",
+   "question": "<p>&nbsp;car dealer bought a used car for ₦270,000 and spent ₦70,000 to refurbish it. </p><p>He later sold the car for ₦490,000. What was the percentage profit?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">30%</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">35%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">25%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">45%</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Cost Price (CP) = ₦270,000 + ₦70,000</p><p> = ₦340,000.</p><p>Selling Price (SP) = ₦490,000.</p><p>Profit = SP − CP</p><p> = ₦490,000 − ₦340,000</p><p> = ₦150,000.</p><p>Percentage Profit = (150,000 ÷ 340,000) × 100.</p><p>= 44.12%</p><p> ≈ 44.1%</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39663",
+   "question": "<p>Calculate the interior angle of a 5-sided regular polygon</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">120º</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">90º</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">108º</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">180º</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>For a regular polygon with n sides, Interior Angle = [(n − 2) × 180°] ÷ n.</p><p>Substituting n = 5: </p><p>Interior Angle = [(5 − 2) × 180°] ÷ 5.</p><p>= (3 × 180°) ÷ 5.</p><p>= 540° ÷ 5.</p><p>= 108°.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39664",
+   "question": "<p style=\"letter-spacing: 0.4992px;\">Integrate y =&nbsp;<span style=\"margin: 0px; padding: 0px;\">4x<sup style=\"font-size: 10.5px;\">3</sup><span style=\"font-size: 0.875rem;\">+&nbsp;</span></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2x + cos x.</span></p>",
+   "option": {
+    "a": "<p>x<sup>4</sup> - x<sup>2</sup> - sin x + C</p>",
+    "b": "<p>x<sup>4</sup> + x<sup>2 </sup>+ sin x + C</p>",
+    "c": "<p>x<sup>4</sup> - x<sup>2</sup> + sin x + C</p>",
+    "d": "<p>x<sup>4 </sup>+ x<sup>2 </sup>- sin x + C</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39665",
+   "question": "<p>Simplify - log<sub>10&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.00001.</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">-5</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">-4</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">5</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">4</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39666",
+   "question": "<p>The chord of a circle of radius 17 cm is 30 cm long. Calculate the distance of the chord from the centre of the circle.</p>",
+   "option": {
+    "a": "<p>8cm</p>",
+    "b": "<p>17cm</p>",
+    "c": "<p>144cm</p>",
+    "d": "<p>15c</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Radius of the circle (r) = 17 cm.</p><p>Length of chord = 30 cm</p><p> so half-chord = 15 cm.</p><p>Using Pythagoras' theorem: d² + 15² = 17².</p><p>d² = 289 − 225 </p><p>= 64.</p><p>d = √64</p><p> = 8 cm.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39667",
+   "question": "<p>An amount of ₦600,000.00 was realized when a principal y was saved for 5% simple interest for 4 years. </p><p>Find the value of y</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">₦570,000</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">₦500,000</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">₦300,000</span></p>",
+    "d": "<p>₦400,000</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Amount (A) = ₦600,000</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Simple Interest formula:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A = P(1 + rt)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Where:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A = 600,000</span></p><p>r = 5% = 0.05</p><p>t = 4 years</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">600,000 = P(1 + 0.05 × 4)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">600,000 = P(1.2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = 600,000 ÷ 1.2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = 500,000</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Answer: ₦500,000.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39668",
+   "question": "<p>Given the progression 3, 5, 7, 9, . . . . . find an expression for the (n - 2)<sup>th&nbsp;</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">term of the progression.</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">2n−1</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2n+1</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2n+3</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2n−3</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given AP: 3, 5, 7, 9, ...</p><p>First term (a) = 3, common difference (d) = 2.</p><p>The nth term is Tₙ = a + (n − 1)d</p><p> = 3 + 2(n − 1) = 2n + 1.</p><p>Therefore, the (n − 2)th term is</p><p> Tₙ₋₂ = 2(n − 2) + 1.</p><p>Tₙ₋₂ = 2n − 4 + 1 </p><p>= 2n − 3.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39669",
+   "question": "<p>Find the derivatives of y = sin 4x</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">-4sin x</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">-4cos x</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4sin4x</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">4cos4x</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given y = sin 4x</p><p>dy/dx = cos 4x × d(4x)/dx</p><p>= cos 4x × 4</p><p>= 4cos 4x</p><p>dy/dx = 4cos 4x.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39670",
+   "question": "<p>What is the minimum value of y = 2 - 4x - 2x2</p>",
+   "option": {
+    "a": "<p>4</p>",
+    "b": "<p>5</p>",
+    "c": "<p>3</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given y = 2 − 4x − 2x².</p><p>Here, a = −2 and b = −4.</p><p>Vertex occurs at x = −b/(2a)</p><p> = −(−4)/(2 × −2) = −1.</p><p>Substituting x = −1: y = 2 + 4 − 2 = 4.</p><p>Therefore, the maximum value of y is 4.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39671",
+   "question": "<p>If the probability of death is q and the probability of survival is p, find the probability of one death and one survival in an accident involving two persons</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">p/q</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">pq</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">p - q</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">p + q</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>For two persons, the probability that one survives (p) and one dies (q) is found by multiplying the probabilities:</p><p>p×q=pq</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39672",
+   "question": "<p>Given the construction in the figure above. What is X<mark>Y<sup>^</sup></mark><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Z</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">60º</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">30º</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">75º</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">45º</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>From the construction, an arc is drawn with centre Y cutting the base line at Z and meeting the inclined line at X. </p><p>This is the standard geometric construction of a 60° angle using a compass and ruler (same radius on both arms of the angle).</p><p>Therefore,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∠XYZ=60</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>∘</sup></span></p>",
+   "image": "images/jambpro_mathematics_83edfc5d9106986a.png",
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39673",
+   "question": "<p>Convert 137 to base 5</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1022<sub>5</sub></span></p>",
+    "b": "<span style=\"color: rgb(235, 237, 242); letter-spacing: 0.4992px;\">2102<sub>5</sub></span>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2210</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">2<sub>5</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2201<sub>5</sub></span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>137 ÷ 5 = 27 remainder 2</p><p>27 ÷ 5 = 5 remainder 2</p><p>5 ÷ 5 = 1 remainder 0</p><p>1 ÷ 5 = 0 remainder 1</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Reading the remainders from bottom to top gives:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">137₁₀ = 1022₅</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39674",
+   "question": "<p>P is partly constant and varies partly as Q. </p><p>If P = 32 when Q = 16 and P = 20 when Q = 12, find P when Q = 28</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">68</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">64</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">66</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">62</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Since P is partly constant and partly varies as Q,</p><p>P = a + bQ</p><p>When Q = 16, P = 32:</p><p>32 = a + 16b</p><p>When Q = 12, P = 20:</p><p>20 = a + 12b</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Subtracting:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">12 = 4b</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">b = 3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substituting into 20 = a + 12b:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20 = a + 36</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">a = -16</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = -16 + 3Q</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When Q = 28:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = -16 + 3(28)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= -16 + 84</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 68</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39675",
+   "question": "<p>The word HANDIER can be arranged in how many ways</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">3080</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2650</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4050</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">5040</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The word HANDIER has 7 different letters (no repetition).</p><p>Number of arrangements:</p><p>7!=7×6×5×4×3×2×1=5040</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39676",
+   "question": "<p>From the table above, estimate the mode of the distribution.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">37.8</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">38.5</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">29.5</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">4.5</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Modal class = 30–39</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mode = L + [(f₁ − f₀) / (f₁ − f₀ + f₁ − f₂)] × h</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 29.5 + [(12 − 6) / ((12 − 6) + (12 − 8))] × 11</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 29.5 + [6 / (6 + 4)] × 11</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 29.5 + (6/10 × 11)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 29.5 + 8.3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 37.8</span></p>",
+   "image": "images/jambpro_mathematics_7ff10cd3efecd720.png",
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": "Use the table below to answer the question."
+  },
+  {
+   "id": "jambpro_mathematics_39677",
+   "question": "<p>If 54<sub>ten</sub>&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= X<sub>four</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, find the value of X to 3 decimal points</span></p>",
+   "option": {
+    "a": "<p>132<sub>four</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">312<sub>four</sub></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">123<sub>four</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">321<sub>four</sub></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given 54₁₀ = X₄.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Convert 54 from base 10 to base 4:</span></p><p>54 ÷ 4 = 13 remainder 2</p><p>13 ÷ 4 = 3 remainder 1</p><p>3 ÷ 4 = 0 remainder 3</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Reading the remainders from bottom to top gives 312₄.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, X = 312₄.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39678",
+   "question": "<p>I<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">ntegrate the function y = 3x</span><sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> + 2x - 5 with respect to x.</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">x<sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ x<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>&nbsp;</sup>- 5x + C</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">x<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ 2x<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">- 5x + C</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">x<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>&nbsp;</sup>+ 2x - 5 + C</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">x<sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ 2x - 5 + C</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given y = 3x² + 2x − 5.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∫(3x² + 2x − 5) dx</span></p><p>= x³ + x² − 5x + C</p><p>(using ∫xⁿ dx = xⁿ⁺¹/(n + 1))</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∫(3x² + 2x − 5) dx</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> = x³ + x² − 5x + C.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39679",
+   "question": "<p>The figure above is a pie chart. Use it to find in degrees those who are doctors</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">84<sup>∘</sup></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">90<sup>∘</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">72<sup>∘</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">60<sup>∘</sup></span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The sectors add up to 16 + 8 + 21 + 27 + 24 = 96 people. Doctors are 16 of them, so their angle is 16/96 × 360° = 60°.</p>",
+   "image": "images/jambpro_mathematics_31c71456e144273a.png",
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_mathematics_39680",
+   "question": "<p>In the Venn diagram above, the shaded region is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">(P ∩&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q)' ∩</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;R</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">(P ∩&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q) ∪&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R)</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">(P ∪</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Q) ∩</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;R</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">(P U R)' ∩&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>From the diagram, the shaded part lies only inside Q, but excludes the regions where Q overlaps with P or R.</p><p>That means:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It is in Q</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It is not in P or R</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mathematically, this is:&nbsp;</span>(P ∪ R)′ ∩ Q</p>",
+   "image": "images/jambpro_mathematics_c74ec0a29dbb16c7.png",
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_mathematics_39723",
+   "question": "<p>Solve the simultaneous equation</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">x = 10, y = -6</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">x = -10, y = 6</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">x = 6, y = 10</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">x = 10, y = 6</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>x/2 − y/5 = 1</p><p>y − x/3 = 8</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Multiply the first equation by 10: 5x − 2y = 10.</span></p><p>Multiply the second equation by 3: 3y − x = 24</p><p> ⇒ x = 3y − 24.</p><p>Substitute into the first equation: 5(3y − 24) − 2y = 10.</p><p>15y − 120 − 2y = 10</p><p> ⇒&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">13y = 130</span></p><p> ⇒ y = 10.</p><p>Therefore, x = 3(10) − 24 </p><p>= 6.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Answer: x = 6, y = 10.</span></p>",
+   "image": "images/jambpro_mathematics_a2cec34b59be4d05.jpg",
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39727",
+   "question": "<p>Given that&nbsp;&nbsp;find Tan A.</p>",
+   "option": {
+    "a": "<p>5/12</p>",
+    "b": "<p>12/13</p>",
+    "c": "<p>5/13</p>",
+    "d": "<p>13/12</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cos A = 12/13</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using the identity:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sin²A + Cos²A = 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sin A = √(1 − (12/13)²)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= √(1 − 144/169)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= √(25/169)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 5/13</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Tan A = Sin A / Cos A</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (5/13) ÷ (12/13)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 5/12</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Tan A = 5/12.</span></p>",
+   "image": "images/jambpro_mathematics_6152ef2e1e772c75.png",
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39728",
+   "question": "<p>Find the sum of the entries in the inverse of&nbsp;</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>-1</p>",
+    "c": "<p>2</p>",
+    "d": "<p>0.5</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given the matrix</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">| 1 2 |</span></p><p>| 3 5 |</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Determinant = (1 × 5) − (2 × 3)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 5 − 6</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= -1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Inverse = 1/(-1) × | 5 -2 |</span></p><p>| -3 1 |</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= | -5 2 |</span></p><p>| 3 -1 |</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sum of the entries = -5 + 2 + 3 − 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= -1</span></p>",
+   "image": "images/jambpro_mathematics_c56a6ef26f7241ac.jpg",
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39729",
+   "question": "<p>The determinant of the matrix&nbsp;&nbsp;&nbsp;</p><p>Find the value of p.</p>",
+   "option": {
+    "a": "<p>0</p>",
+    "b": "<p>2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">|A| = | -2 3 1 |</span></p><p>| p 2 1 |</p><p>| 1 4 2 | = -5</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Expanding along the first row:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">|A| = -2[(2×2) - (1×4)] - 3[(p×2) - (1×1)] + [(p×4) - (2×1)]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= -2(4 - 4) - 3(2p - 1) + (4p - 2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0 - 6p + 3 + 4p - 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= -2p + 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since |A| = -5,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">-2p + 1 = -5</span></p>",
+   "image": "images/jambpro_mathematics_e245c1c4d5e488d7.png",
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39730",
+   "question": "<p>The mean of the numbers 0, x + 2, 3x + 6, and 4x + 8 is 4, find the value of x.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">2/5</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2/9</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0</span></p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39731",
+   "question": "<p>Obtain the equation of a straight line passing through (3, 15) whose slope&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">5y + 16 + 27 = 0</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">5y - 16 + 27 = 0</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">5y - 16x - 27 = 0</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">5y + 16 - 27 = 0</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given point (3, 15) and slope m = 3/5.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using the point-slope form: y − 15 = 3/5(x − 3).</span></p><p>Multiply through by 5: 5y − 75 = 3x − 9.</p><p>Rearranging: 5y − 3x − 66 = 0.</p><p>Therefore, the equation of the line is 5y − 3x − 66 = 0.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Note: The answer 5y − 16x − 27 = 0 corresponds to a slope of 16/5, not 3/5.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> If the slope is actually 3⅕ = 16/5, then:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y − 15 = 16/5(x − 3)</span></p><p>⇒ 5y − 75 = 16x − 48</p><p>⇒ 5y − 16x − 27 = 0&nbsp;</p>",
+   "image": "images/jambpro_mathematics_b5eb556f53436e20.png",
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39733",
+   "question": "<p>A banker spent 1/5&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">of his salary on shirts, 1/3&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">of the remainder on transport, and kept the rest for contingencies. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What fraction was left?</span></p>",
+   "option": {
+    "a": "<p>6/15</p>",
+    "b": "<p>8/15</p>",
+    "c": "<p>7/15</p>",
+    "d": "<p>4/5</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Let the salary be 1.</p><p>Spent on shirts = 1/5</p><p>Remaining = 1 − 1/5 = 4/5</p><p>Spent on transport = 1/3 × 4/5 = 4/15</p><p>Fraction left = 4/5 − 4/15</p><p>= 12/15 − 4/15</p><p>= 8/15</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_39734",
+   "question": "<p>Find the probability of getting an even number in a single throw of a six-sided die.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1/4</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1/5</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1/2</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1/3</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A six-sided die has outcomes: 1, 2, 3, 4, 5, 6.</p><p>Even numbers are: 2, 4, 6.</p><p>Number of favorable outcomes = 3.</p><p>Probability = 3/6.</p><p>Therefore, the probability = 1/2.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

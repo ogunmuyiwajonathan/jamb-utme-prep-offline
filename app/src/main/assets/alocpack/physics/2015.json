@@ -2,7 +2,7 @@
  "subject": "physics",
  "year": 2015,
  "fetchedAt": "2026-12-02T10:47:48.859630+00:00",
- "count": 40,
+ "count": 73,
  "data": [
   {
    "id": "b3083991-b439-442a-8898-544e72e65b83",
@@ -640,6 +640,534 @@
    "answer": "c",
    "solution": "",
    "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17927",
+   "question": "<p>A piece of rubber 10cm long stretches 6mm when a load of 100N is hung from it.</p><p>What is the strain?</p>",
+   "option": {
+    "a": "<p>6 x 10<sup>-2</sup></p>",
+    "b": "<p>6</p>",
+    "c": "<p>60</p>",
+    "d": "<p>6 x 10<sup>-3</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The formula for strain is:</p><p>Strain =<u> Change in length</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Original length</p><p>Given;<br></p><p>Change in length = 6mm = 0.006m (since 1cm = 0.01m)</p><p>Original length = 10cm = 0.1m</p><p>Strain = <u>0.006</u>&nbsp;= 0.06<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0.1</p><p>&nbsp;However, strain doesn't have units, so you often represent it as a ratio or a decimal. In this case, 0.06 is equivalent to 6 x 10<sup>-2</sup>&nbsp;</p><p>So, the correct answer is:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">6 x 10</span><sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">-2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;</span></p><p>Strain is a measure of deformation representing the displacement between particles in a material. In this case, the rubber stretched 6mm from its original 10cm, giving a strain of<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">6 x 10</span><sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">-2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;</span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17930",
+   "question": "<p>The speed of light in air is 3.00 x 10<sup>8</sup>ms<sup>-1</sup>. Its speed in glass having a refractive index of 1.65 is&nbsp;</p>",
+   "option": {
+    "a": "<p>1.82 x 10<sup>8</sup>ms<sup>-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3.00 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">8</sup><span style=\"letter-spacing: 0.4992px;\">ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4.95 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">8</sup><span style=\"letter-spacing: 0.4992px;\">ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1.65 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">8</sup><span style=\"letter-spacing: 0.4992px;\">ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The speed of light in a medium is given by:</p><p>v =&nbsp;<u> c&nbsp;</u><br>&nbsp; &nbsp; &nbsp; n</p><p>where:</p><p>v = speed of light in the medium</p><p>c = speed of light in a vacuum (or air, close enough for this purpose)</p><p>n = refractive index of the medium</p><p>Given:</p><p>c = 3.00 x 10<sup>8</sup> ms<sup>-1</sup></p><p>n = 1.65</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substitute the values into the formula:</span></p><p>v =<u> 3.00 x 10^8</u><span style=\"text-decoration-line: underline; font-size: 10.5px;\"> </span><u>ms^-1</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1.65</p><p>v = 1.82 x 10<sup>8</sup>ms<sup>-1</sup></p><p>The answer is:</p><p>1.82 x 10<sup>8</sup> ms<sup>-1</sup></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17933",
+   "question": "<p>Longitudinal waves do not exhibit&nbsp;</p>",
+   "option": {
+    "a": "<p>Refraction&nbsp;</p>",
+    "b": "<p>Polarization&nbsp;</p>",
+    "c": "<p>Diffraction&nbsp;</p>",
+    "d": "<p>Reflection&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">Longitudinal waves, like sound waves, consist of oscillations that occur in the direction of wave travel. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">Polarization, on the other hand, is a property of transverse waves (like light waves) where the oscillations are perpendicular to the direction of wave travel. Thus, longitudinal waves do not exhibit polarization.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17935",
+   "question": "<p>A device that converts sound energy into electrical energy is</p>",
+   "option": {
+    "a": "<p>The horn of a motor car.</p>",
+    "b": "<p>The telephone earpiece&nbsp;</p>",
+    "c": "<p>A loudspeaker&nbsp;</p>",
+    "d": "<p>A microphone&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">A microphone converts sound energy (which is a form of mechanical energy) into electrical energy, allowing sound to be transmitted or recorded electronically.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17938",
+   "question": "<p>A good calorimeter should be of</p>",
+   "option": {
+    "a": "<p>Low specific heat capacity and low heat conductivity.</p>",
+    "b": "<p>High specific heat capacity and low conductivity&nbsp;</p>",
+    "c": "<p>High specific heat capacity and low head conductivity&nbsp;</p>",
+    "d": "<p>Low specific heat capacity and high heat conductivity.&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A calorimeter should have a low specific heat capacity, so it absorbs little of the heat, and high thermal conductivity, so it quickly reaches the same temperature as its contents. That is why calorimeters are made of copper; heat loss to the surroundings is stopped by lagging, not by the calorimeter itself.</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17941",
+   "question": "<p>Which of the following is most strongly deflected by a magnetic field?&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">β- particles</span><br></p>",
+    "b": "<p>X- particles<br></p>",
+    "c": "<p>Y- rays</p>",
+    "d": "<p>X- rays</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">β- particles are fast-moving electrons (or sometimes positrons) emitted from a radioactive nucleus. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">They have a charge and therefore are affected by magnetic fields. X-rays and γ-rays (Y-rays seems to be a typo, and it should be γ-rays) are electromagnetic radiation and don't have a charge, so they are not deflected by magnetic fields in the same way. There's no common particle called \"X-particle\" in standard physics nomenclature. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The charge of the β- particle makes it most susceptible to deflection by a magnetic field.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17947",
+   "question": "<p>If a beaker is filled with water, it is observed that the surface of the water is not horizontal at the glass-water interface.&nbsp;</p><p>This behaviour is due to</p>",
+   "option": {
+    "a": "<p>Friction&nbsp;</p>",
+    "b": "<p>Surface tension</p>",
+    "c": "<p>Viscosity&nbsp;</p>",
+    "d": "<p>Evaporation&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\"> Surface tension causes the surface of liquids to act like a stretched sheet. At the glass-water interface, the water \"clings\" to the glass, creating a curved surface, often referred to as a meniscus. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">This is due to the cohesive forces between water molecules and the adhesive forces between water and the glass.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17950",
+   "question": "<p>A dynamo primarily conducts&nbsp;</p>",
+   "option": {
+    "a": "<p>Potential energy into kinetic energy&nbsp;</p>",
+    "b": "<p>Electrical energy into kinetic energy</p>",
+    "c": "<p>Mechanical energy into electrical energy</p>",
+    "d": "<p>Kinetic energy into potential energy</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A dynamo (generator) turns mechanical energy, from the rotating coil or magnet, into electrical energy by electromagnetic induction.</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17957",
+   "question": "<p>A calibrated potentiometer is used to measure the e.m.f of a cell because the</p>",
+   "option": {
+    "a": "<p>Internal resistance of a cell is small compared with that of the potentiometer</p>",
+    "b": "<p>Potentiometer takes no current from the cell</p>",
+    "c": "<p>Potentiometer has a linear scale&nbsp;</p>",
+    "d": "<p>Resistance of the potentiometer is less than that of a voltmeter</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">When measuring the e.m.f of a cell, it's important that the instrument does not draw any current from the cell, as doing so would alter the reading. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">A potentiometer works on a principle that allows it to measure voltage without taking any current, ensuring that the e.m.f of the cell is measured accurately.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17959",
+   "question": "<p>Which of the following is a vector?</p>",
+   "option": {
+    "a": "<p>Electric charge</p>",
+    "b": "<p>Electric potential difference&nbsp;</p>",
+    "c": "<p>Electric field</p>",
+    "d": "<p>Electrical capacitance&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">A vector quantity has both magnitude and direction. An electric field not only has a magnitude (how strong the field is) but also a direction (which way the field points). </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">In contrast, the other options (electric charge, electric potential difference, and electrical capacitance) are scalar quantities, meaning they have only magnitude and no direction.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17961",
+   "question": "<p>The photocell works on the principle of the&nbsp;</p>",
+   "option": {
+    "a": "<p>Voltaic cell</p>",
+    "b": "<p>Photographic plate</p>",
+    "c": "<p>Emission of protons by incident electrons</p>",
+    "d": "<p>Emission of electrons by incident radiation&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">A photocell works on the principle of photoelectric effect, where electrons are emitted from a material (usually metal) when it is exposed to radiation (like light). </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">So when light or other forms of radiation hit the material in the photocell, electrons are emitted. This principle is used to generate an electric current in devices like solar panels.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17963",
+   "question": "<p>When an atom loses or gains a charge, it becomes&nbsp;</p>",
+   "option": {
+    "a": "<p>An ion</p>",
+    "b": "<p>An electrons</p>",
+    "c": "<p>A neutron&nbsp;</p>",
+    "d": "<p>A proton&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">When an atom loses or gains electrons, it acquires a net positive or negative charge, respectively, and becomes an ion. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">An atom that loses electrons has a positive charge and is called a cation. An atom that gains electrons has a negative charge and is called an anion.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17966",
+   "question": "<p>Which of the following are produced after a nuclear fusion process?&nbsp;</p><p>I. One heavy nucleus</p><p>II. Neutrons&nbsp;</p><p>III. Protons</p><p>IV. Energy</p>",
+   "option": {
+    "a": "<p><b>I</b> and <b>II</b></p>",
+    "b": "<p><b>II</b> and<b> III</b></p>",
+    "c": "<p><b>I </b>and <b>IV</b></p>",
+    "d": "<p><b>II</b> and <b>IV</b></p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\"> Nuclear fusion is the process where two light nuclei combine to form one heavier nucleus (I). In this process, a significant amount of energy (IV) is also released, typically in the form of light and heat. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">While protons are involved as reactants (in the light nuclei that fuse), they are not produced as a result of the fusion process. Some fusion reactions, like the fusion of hydrogen isotopes, can produce neutrons (II), but not all fusion reactions release neutrons.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17968",
+   "question": "<p>Which of the following characteristics of a wave is used in the measurement of the depth of the sea?</p>",
+   "option": {
+    "a": "<p>Diffraction&nbsp;</p>",
+    "b": "<p>Reflection&nbsp;</p>",
+    "c": "<p>Refraction&nbsp;</p>",
+    "d": "<p>Interference&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The depth of the sea is measured using a technique called \"sonar\", which stands for \"Sound Navigation and Ranging\". </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">In sonar, sound waves are emitted into the water, and when these waves hit the sea floor, they reflect or \"bounce back\" to the source. By measuring the time it takes for the sound waves to return, we can calculate the depth of the sea. This use of sound waves relies on the principle of reflection.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17974",
+   "question": "<p>Two similar kettles containing equal masses of boiling water are placed on a table.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the surface of one is highly polished and the surface of the other is covered with soot, which of the following observation is correct?</span></p>",
+   "option": {
+    "a": "<p>The two kettles will cool down at the same rate.</p>",
+    "b": "<p>The polished kettle cools down more quickly by conduction.</p>",
+    "c": "<p>The kettle covered with soot cools down more quickly because it is good radiator of heat.</p>",
+    "d": "<p>The kettle covered with soot cools down more quickly by the process of heat convection.</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">Dark surfaces, like soot, are better at emitting (or radiating) heat than polished or shiny surfaces. </font></span><span style=\"color: rgb(247, 247, 247); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\">This means that the kettle with soot will lose heat more quickly through radiation compared to the polished kettle. </span></p><p><span style=\"color: rgb(247, 247, 247); font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\">The rate of cooling by conduction or convection isn't specified by the surface type in this scenario.</span></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17977",
+   "question": "<p>Total eclipse of the sun occurs when the&nbsp;</p>",
+   "option": {
+    "a": "<p>Moon is between the sun and earth</p>",
+    "b": "<p>Sun is between the moon and the earth</p>",
+    "c": "<p>The earth is between the moon and the sun</p>",
+    "d": "<p>Ozone layer is threatened&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\"> A total eclipse of the sun, or a solar eclipse, happens when the Moon comes between the Earth and the Sun, blocking all or part of the Sun's light.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17979",
+   "question": "<p>Which of the following pairs of colours gives the widest separation in the spectrum of white light?</p>",
+   "option": {
+    "a": "<p>Green and yellow</p>",
+    "b": "<p>Red and violet</p>",
+    "c": "<p>Red and indigo</p>",
+    "d": "<p>Yellow and violet</p>"
+   },
+   "answer": "b",
+   "solution": "<p>White light spreads out in the order red, orange, yellow, green, blue, indigo, violet. Red and violet are at opposite ends of the spectrum, so they are the most widely separated.</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17982",
+   "question": "<p>Which of the following with respect to a body performing simple harmonic motion are in phase?</p>",
+   "option": {
+    "a": "<p>Displacement and velocity of the body</p>",
+    "b": "<p>Displacement and force on the body</p>",
+    "c": "<p>Velocity and acceleration of the body</p>",
+    "d": "<p>Force acting on the body and the acceleration&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#efefef\">In simple harmonic motion (SHM), acceleration is directly proportional to the displacement but is in the opposite direction. Velocity is also directly related to displacement. Therefore, when the body is at its maximum displacement (either side), the velocity is zero and the acceleration is at its maximum (but in the opposite direction). </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#efefef\">This means that velocity and acceleration are out of phase by 90 degrees. Thus, the only pair that is in phase is the \"force acting on the body and the acceleration\" (D), since force is proportional to acceleration in SHM. However, velocity and acceleration are 90 degrees out of phase with each other, so they are not in phase.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17991",
+   "question": "<p>A uniform metre rule weighing 0.5N is to be pivoted on a knife-edge at the 30cm-mark.&nbsp;</p><p>Where will a force of 2N be placed from the pivot to balance the metre rule?&nbsp;</p>",
+   "option": {
+    "a": "<p>95cm</p>",
+    "b": "<p>5cm</p>",
+    "c": "<p>20cm</p>",
+    "d": "<p>25cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The metre rule’s weight acts at the center, 50 cm mark.</p><p>Distance from pivot = 50 − 30 = 20 cm.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Use principle of moments:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.5 × 20 = 2 × d</span></p><p>10 = 2d</p><p>d = 5 cm</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_17993",
+   "question": "<p>A solid weighs 10.0N in air, 6.0N when fully immersed in water and 7.0N when fully immersed in a certain liquid X.&nbsp;</p><p>Calculate the relative density of the liquid&nbsp;</p>",
+   "option": {
+    "a": "<p><u>&nbsp;3&nbsp;</u><br>&nbsp;4</p>",
+    "b": "<p><u>&nbsp;4&nbsp;</u><br>&nbsp;3</p>",
+    "c": "<p><u>&nbsp;5&nbsp;</u><br>&nbsp;3</p>",
+    "d": "<p><u>&nbsp;7&nbsp;</u><br>10</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To solve this, we need to determine the loss of weight in the liquid and then compare it to the loss of weight in water.</p><p>Loss of weight in water = Weight in air - Weight in water</p><p>= 10.0N - 6.0N = 4.0N</p><p>Loss of weight in liquid X = Weight in air - Weight in liquid X</p><p>= 10.0N - 7.0N = 3.0N</p><p>The relative density (or specific gravity) is the ratio of the loss of weight in liquid X to the loss of weight in water:</p><p><b>Relative Density of X</b> = (Loss of weight in X) / (Loss of weight in water)</p><p>= 3.0N / 4.0N</p><p>= 3/4</p><p>So, the correct answer is:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3/4</span></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18002",
+   "question": "<p>The particle that is responsible for nuclear fusion in a nuclear reactor is&nbsp;</p>",
+   "option": {
+    "a": "<p>Electron</p>",
+    "b": "<p>Photon&nbsp;</p>",
+    "c": "<p>Proton</p>",
+    "d": "<p>Neutron&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\"> In nuclear reactors, it is the neutron that initiates the fission process by colliding with the nucleus of an atom, causing it to split into smaller parts. This releases energy as well as more neutrons, which can then cause further fissions, leading to a chain reaction. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">Nuclear fusion, on the other hand, is the process where two light atomic nuclei combine to form a heavier nucleus. It's important to note that nuclear reactors use fission, not fusion. However, in both cases, it's the neutron that plays a crucial role in the processes.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18004",
+   "question": "<p>If the uncertainty in the measurement of the position of a particle is 5 x 10<sup>-10</sup>m. The uncertainty in the momentum of the particle is&nbsp;</p>",
+   "option": {
+    "a": "<p>1.32 x 10<sup>-24</sup>Ns</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3.30 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-44</sup><span style=\"letter-spacing: 0.4992px;\">Ns</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.32 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-44</sup><span style=\"letter-spacing: 0.4992px;\">Ns</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3.30 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-24</sup><span style=\"letter-spacing: 0.4992px;\">Ns</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Heisenberg Uncertainty Principle states that the product of the uncertainty in position (Δx) and the uncertainty in momentum (Δp) is greater than or equal to reduced Planck's constant (h-bar) divided by 2.</p><p>Δx * Δp ≥ ℏ/2</p><p>Where ℏ (h-bar) is h/2π and h is the Planck constant, approximately 6.626 x 10^-34 J·s.</p><p>Given Δx = 5 x 10^-10 m, then</p><p>Δp ≥ (ℏ/2) / Δx</p><p>Substituting in the value for h-bar:</p><p>Δp ≥ (6.626 x 10^-34 J·s / 2π) / 2(5 x 10^-10 m)</p><p>Δp ≥ 3.30 x 10^-24Ns</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18008",
+   "question": "<p>The change in volume when 450kg of ice is completely melted is</p><p>[density of ice = 900kgm<sup>-3</sup>&nbsp;, density of water = 1000kgm<sup>-3</sup>]</p>",
+   "option": {
+    "a": "<p>0.45m<sup>3</sup></p>",
+    "b": "<p>4.50m<sup>3</sup></p>",
+    "c": "<p>0.05m<sup>3</sup></p>",
+    "d": "<p>0.50m<sup>3</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Volume of ice = 450 ÷ 900 = 0.50 m³. Volume of the same mass of water = 450 ÷ 1000 = 0.45 m³. The change in volume on melting is 0.50 − 0.45 = 0.05 m³.</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18016",
+   "question": "<p>The process through which free electrons leave the surface of hot metals is known as</p>",
+   "option": {
+    "a": "<p>Photo emission&nbsp;</p>",
+    "b": "<p>Thermionic emission&nbsp;</p>",
+    "c": "<p>Photon emission&nbsp;</p>",
+    "d": "<p>Electron emission&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#efefef\">Thermionic emission is the process through which free electrons are emitted from the surface of a metal when it is heated. Essentially, when the metal is heated, the kinetic energy of the electrons increases. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#efefef\">When this energy surpasses the work function of the metal, electrons are emitted from its surface. This is different from photo emission where electrons are emitted due to the absorption of light.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18018",
+   "question": "<p>The production of pure spectrum could easily be achieved using a&nbsp;</p>",
+   "option": {
+    "a": "<p>Triangular prism only</p>",
+    "b": "<p>Triangular prism with two concave lenses.</p>",
+    "c": "<p>Glass prism with a pin</p>",
+    "d": "<p>Triangular prism with two convex lenses.</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">A pure spectrum (like a rainbow of colors) can be produced by refracting (bending) white light through a triangular prism. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">This process disperses the white light into its constituent colors because each color has a slightly different speed when passing through the glass of the prism, causing them to refract at slightly different angles. You don't need any lenses for this basic demonstration, just the prism.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18021",
+   "question": "<p>Perfect emitter or absorber of radiant energy is a&nbsp;</p>",
+   "option": {
+    "a": "<p>White body</p>",
+    "b": "<p>Red body</p>",
+    "c": "<p>Conductor</p>",
+    "d": "<p>Black body</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">A black body is an idealized object that absorbs all radiant energy that falls on it and also emits radiant energy perfectly. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">It does not reflect or transmit any energy. This theoretical concept is used in the study of radiation. In simple terms, a black body is the perfect absorber and emitter of radiant energy.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18023",
+   "question": "<p>If a pump is capable of lifting 5000kg of water through a vertical height of 60m in 15mins, the power of the pump is</p>",
+   "option": {
+    "a": "<p>2.5 x 10<sup>5</sup>Js<sup>-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3.3 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sup><span style=\"letter-spacing: 0.4992px;\">Js</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2.5 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sup><span style=\"letter-spacing: 0.4992px;\">Js</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3.3 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">Js</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>To find the power of the pump, we'll first calculate the work done in lifting the water and then divide by the time taken.</p><p>The work done (W) can be calculated using the formula:</p><p>W = mgh</p><p>where:</p><p>m = 5000kg(mass of the water)</p><p>g = 9.8m/s<sup>2</sup>(acceleration due to gravity)</p><p>h = 60m(height)</p><p>So,&nbsp;</p><p>W = 5000 x 9.8 x 60 = 2.94 x 10<sup>6</sup>J</p><p>Now, we'll divide this work by the time taken to find the power(P)</p><p>t = 15minutes = 900s</p><p>P =<u> W&nbsp;</u><br>&nbsp; &nbsp; &nbsp; &nbsp;t</p><p><u>2.94 x 10</u><sup>6</sup><br>&nbsp; &nbsp; 900</p><p>= 3.3 x 10<sup>3</sup>Js<sup>-1</sup></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18027",
+   "question": "<p>In comparing the camera and the human eye, the film of the camera functions as the&nbsp;</p>",
+   "option": {
+    "a": "<p>Iris</p>",
+    "b": "<p>Pupil</p>",
+    "c": "<p>Retina</p>",
+    "d": "<p>Cornea</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">In the human eye, the retina is the light-sensitive layer where images are formed, similar to how the film (or sensor in digital cameras) in a camera captures images. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#f7f7f7\">Just as the film captures and stores the image in a camera, the retina processes the image in the eye.</font></span><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18047",
+   "question": "<p>The diagram above shows the lens arrangement in&nbsp;</p>",
+   "option": {
+    "a": "<p>A compound microscope</p>",
+    "b": "<p>A binocular&nbsp;</p>",
+    "c": "<p>An astronomical telescope&nbsp;</p>",
+    "d": "<p>A periscope&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A compound microscope uses two lenses to magnify an object. The objective lens magnifies the object several times, and the eyepiece lens further magnifies the image produced by the objective lens.</p><p>The diagram shows the lens arrangement in a compound microscope. The objective lens is closer to the object being viewed, and the eyepiece lens is further away.</p>",
+   "image": "images/jambpro_physics_83d13b14283cf4c6.jpg",
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18083",
+   "question": "<p>A body of mass 6kg rests on an inclined plane. The normal reaction is <b>R</b> and the limiting frictional force is <b>F</b> as shown in the diagram.</p><p>If F is 30N and g = 10ms<sup>-2</sup>, then the angle of inclination&nbsp;<b>θ</b> is</p>",
+   "option": {
+    "a": "<p>15<sup>o</sup></p>",
+    "b": "<p>60<sup>o</sup></p>",
+    "c": "<p>45<sup>o</sup></p>",
+    "d": "<p>30<sup>o</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>We can now solve for the angle of inclination θ.</p><p>F = R = mg - mg sin θ</p><p>30N = 60N - 60 N sinθ</p><p>60N sinθ = 30 N</p><p>sin θ = 0.5</p><p>θ = sin<sup>-1</sup>(0.5) = 30<sup>o</sup></p>",
+   "image": "images/jambpro_physics_8e8bf5c09d7e358b.jpg",
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18085",
+   "question": "<p>A particle is injected perpendicularly into an electric field. It travels along a curved path as depicted in the figure above.&nbsp;</p><p>The particle is&nbsp;</p>",
+   "option": {
+    "a": "<p>A gamma ray</p>",
+    "b": "<p>A proton</p>",
+    "c": "<p>A neutron</p>",
+    "d": "<p>An electron</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A gamma ray, proton, and neutron are all particles that do not have an electric charge.</p><p>An electron has a negative electric charge.</p><p>When a negatively charged particle is injected perpendicularly into an electric field, it will travel along a curved path.</p><p>This is because the electric field will exert a force on the particle, causing it to curve.</p>",
+   "image": "images/jambpro_physics_3611cb714219f4a8.jpg",
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18104",
+   "question": "<p>The diagram above shows a maximum and minimum thermometer divided into three portions, <b>P</b>, <b>Q</b> and<b> R.</b></p><p>Which of the following is true about the respective contents of <b>P</b>, <b>Q</b> and <b>R</b>?</p>",
+   "option": {
+    "a": "<p>Air, Alcohol and Mercury</p>",
+    "b": "<p>Alcohol, Mercury and Alcohol</p>",
+    "c": "<p>Mercury, Alcohol and mercury</p>",
+    "d": "<p>Air, Mercury and Alcohol.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A maximum and minimum thermometer is used to record the maximum and minimum temperatures in a day.</p><p>It is a U-shaped tube filled with mercury and alcohol.</p><p>The mercury is in the middle because it has a high coefficient of expansion, which means that it expands greatly with a small change in temperature.</p><p>The alcohol is in the other arm to lubricate the mercury and prevent it from sticking to the sides of the tube.</p>",
+   "image": "images/jambpro_physics_9e5bf7c592f2ab51.jpg",
+   "examyear": "2015",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_18106",
+   "question": "<p>Six identical cells, each of e.m.f 2V, are connected as shown above. The effective e.m.f of the cell is&nbsp;</p>",
+   "option": {
+    "a": "<p>4V</p>",
+    "b": "<p>0V</p>",
+    "c": "<p>6V</p>",
+    "d": "<p>12V</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When cells are connected in series, the e.m.f. of the combination is equal to the sum of the individual e.m.f.s.</p><p>In this case, there are six cells, each of e.m.f 2V, so the effective e.m.f of the cells is 2V + 2V + 2V + 2V + 2V + 2V = 12V.</p><p>Therefore, the effective e.m.f of the cells is 12V.</p>",
+   "image": "images/jambpro_physics_bb54e39b52d391b0.jpg",
    "examyear": "2015",
    "subject": "physics",
    "section": ""

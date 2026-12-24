@@ -1,0 +1,1416 @@
+{
+ "subject": "physics",
+ "year": 2009,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 88,
+ "data": [
+  {
+   "id": "jambpro_physics_37582",
+   "question": "<p>In order to remove the error of parallax when taking measurements with a metre rule, the eye should be focused</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">slantingly towards the right on the markings</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">slantingly towards the left on the markings</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">vertically downwards on the markings</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">vertically upwards on the markings</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Parallax error occurs when the eye is not positioned correctly while taking a reading, causing the scale marking to appear displaced.</p><p>To avoid this error, the eye must be placed directly above (vertically downward on) the marking being read.</p><p>Looking at the scale slantingly (from left or right, above or below) causes incorrect readings.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37583",
+   "question": "<p>A load is pulled at a uniform speed along a horizontal floor by a rope at 45o to floor.</p><p> If the force in the rope is 1500N, what is the frictional force on the load ?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">1524N</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1350N</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1260N</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1061N</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37584",
+   "question": "<p>Calculate the total distance covered by a train before coming to rest if its initial speed is 30ms<sup>-1</sup> with a constant retardation of 0.1m<sup>-2</sup>.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">5500m</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">4500m</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4200m</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3000m</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p data-start=\"31\" data-end=\"73\"><span data-start=\"31\" data-end=\"71\">Step 1: Formula (equation of motion)</span></p><p>\r\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">v^2 = u^2 + 2as</annotation></semantics></math></span><br></span></span></p><p data-start=\"98\" data-end=\"105\">where</p><ul data-start=\"106\" data-end=\"257\">\r\n<li data-start=\"106\" data-end=\"167\">\r\n<p data-start=\"108\" data-end=\"167\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>=</mo><mn>0</mn><mtext> </mtext><mtext>m/s</mtext></mrow><annotation encoding=\"application/x-tex\">v = 0 \\, \\text{m/s}</annotation></semantics></math></span></span>&nbsp;(final speed, since train stops),</p>\r\n</li>\r\n<li data-start=\"168\" data-end=\"197\">\r\n<p data-start=\"170\" data-end=\"197\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>u</mi><mo>=</mo><mn>30</mn><mtext> </mtext><mtext>m/s</mtext></mrow><annotation encoding=\"application/x-tex\">u = 30 \\, \\text{m/s}</annotation></semantics></math></span></span>,</p>\r\n</li>\r\n<li data-start=\"198\" data-end=\"231\">\r\n<p data-start=\"200\" data-end=\"231\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mo>−</mo><mn>0.1</mn><mtext> </mtext><msup><mtext>m/s</mtext><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">a = -0.1 \\, \\text{m/s}^2</annotation></semantics></math></span></span>,</p>\r\n</li>\r\n<li data-start=\"232\" data-end=\"257\">\r\n<p data-start=\"234\" data-end=\"257\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>=</mo><mo stretchy=\"false\">?</mo></mrow><annotation encoding=\"application/x-tex\">s = ?</annotation></semantics></math></span></span>&nbsp;(distance).</p>\r\n</li>\r\n</ul><p data-start=\"259\" data-end=\"290\"><span data-start=\"259\" data-end=\"288\">Step 2: Substitute values</span></p><p>\r\n\r\n\r\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mn>0</mn><mo>=</mo><mo stretchy=\"false\">(</mo><mn>30</mn><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo stretchy=\"false\">(</mo><mo>−</mo><mn>0.1</mn><mo stretchy=\"false\">)</mo><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">0 = (30)^2 + 2(-0.1)s</annotation></semantics></math></span><br></span></span><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mn>0</mn><mo>=</mo><mn>900</mn><mo>−</mo><mn>0.2</mn><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">0 = 900 - 0.2s</annotation></semantics></math></span><br></span></span><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mn>0.2</mn><mi>s</mi><mo>=</mo><mn>900</mn></mrow><annotation encoding=\"application/x-tex\">0.2s = 900</annotation></semantics></math></span><br></span></span><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>s</mi><mo>=</mo><mfrac><mn>900</mn><mn>0.2</mn></mfrac><mo>=</mo><mn>4500</mn><mtext> </mtext><mtext>m</mtext></mrow><annotation encoding=\"application/x-tex\">s = \\frac{900}{0.2} = 4500 \\, \\text{m}</annotation></semantics></math></span><br></span></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37585",
+   "question": "<p>A car starts from rest and moves with a uniform acceleration of 30ms<sup>-2</sup> for 20s. </p><p>Calculate the distance covered at the end of the motion.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">6km</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">12km</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">18km</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">24km</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p data-start=\"34\" data-end=\"76\"><strong data-start=\"34\" data-end=\"74\">Step 1: Formula (equation of motion)</strong></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">s&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">u</span><span class=\"mord mathnormal\">t</span><span class=\"mspace\"></span><span class=\"mbin\">+1/2</span></span><span class=\"base\"><span class=\"mord mathnormal\">a</span><span class=\"mord\"><span class=\"mord mathnormal\">t</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\"><sup><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></sup></span></span></span></span></span></span></span></span></span>\r\n</p><p data-start=\"111\" data-end=\"118\">where</p><ul data-start=\"119\" data-end=\"226\">\r\n<li data-start=\"119\" data-end=\"166\">\r\n<p data-start=\"121\" data-end=\"166\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>u</mi><mo>=</mo><mn>0</mn><mtext> </mtext><mtext>m/s</mtext></mrow><annotation encoding=\"application/x-tex\">u = 0 \\, \\text{m/s}</annotation></semantics></math></span></span>&nbsp;(starts from rest),</p>\r\n</li>\r\n<li data-start=\"167\" data-end=\"198\">\r\n<p data-start=\"169\" data-end=\"198\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mn>30</mn><mtext> </mtext><msup><mtext>m/s</mtext><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">a = 30 \\, \\text{m/s}^2</annotation></semantics></math></span></span>,</p>\r\n</li>\r\n<li data-start=\"199\" data-end=\"226\">\r\n<p data-start=\"201\" data-end=\"226\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>t</mi><mo>=</mo><mn>20</mn><mtext> </mtext><mtext>s</mtext></mrow><annotation encoding=\"application/x-tex\">t = 20 \\, \\text{s}</annotation></semantics></math></span></span>.</p>\r\n</li>\r\n</ul><p data-start=\"228\" data-end=\"259\"><strong data-start=\"228\" data-end=\"257\">Step 2: Substitute values</strong></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">s&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">0</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">20</span><span class=\"mspace\"></span><span class=\"mbin\">+</span></span><span class=\"base\"><span class=\"mord\"><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mtight\">1/2</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mopen\">(</span><span class=\"mord\">30</span><span class=\"mclose\">)</span><span class=\"mopen\">(</span><span class=\"mord\">2</span><span class=\"mord\"><span class=\"mord\">0</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\"><sup><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></sup></span></span></span></span></span><span class=\"mclose\">)</span></span></span></span></span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">s&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">15</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">400</span></span></span></span></span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">s&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">6000</span><span class=\"mspace\"></span><span class=\"mord text\"><span class=\"mord\">m</span></span></span></span></span></span>\r\n</p><p data-start=\"365\" data-end=\"392\"><strong data-start=\"365\" data-end=\"390\">Step 3: Convert to km</strong></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">6000</span><span class=\"mspace\"></span><span class=\"mord text\"><span class=\"mord\">m&nbsp;</span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">6</span><span class=\"mspace\"></span><span class=\"mord text\"><span class=\"mord\">km</span></span></span></span></span></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37586",
+   "question": "<p>A rocket is fired from the earth's surface to a distant planet. </p><p>By Newton's law of universal gravitation, the force F will</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">increase as r reduces</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">increase as G varies</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">remains constant</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">increases as r increases</span></p>"
+   },
+   "answer": "a",
+   "solution": "<ul data-start=\"79\" data-end=\"128\"><li data-start=\"79\" data-end=\"128\"><p data-start=\"81\" data-end=\"128\">Newton’s law of universal gravitation states:</p>\r\n</li>\r\n</ul><p>\r\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mi>G</mi><msub><mi>m</mi><mn>1</mn></msub><msub><mi>m</mi><mn>2</mn></msub></mrow><msup><mi>r</mi><mn>2</mn></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">F = \\dfrac{G m_1 m_2}{r^2}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"mord\"><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"mord\"><span class=\"mord\"><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span>\r\n</p><p data-start=\"166\" data-end=\"174\">Where:</p><p>\r\n</p><ul data-start=\"175\" data-end=\"570\">\r\n<li data-start=\"175\" data-end=\"206\">\r\n<p data-start=\"177\" data-end=\"206\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi></mrow><annotation encoding=\"application/x-tex\">F</annotation></semantics></math></span></span>&nbsp;= gravitational force</p>\r\n</li>\r\n<li data-start=\"207\" data-end=\"269\">\r\n<p data-start=\"209\" data-end=\"269\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>G</mi></mrow><annotation encoding=\"application/x-tex\">G</annotation></semantics></math></span></span>&nbsp;= universal gravitational constant (always constant)</p>\r\n</li>\r\n<li data-start=\"270\" data-end=\"307\">\r\n<p data-start=\"272\" data-end=\"307\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>m</mi><mn>1</mn></msub><mo separator=\"true\">,</mo><msub><mi>m</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">m_1, m_2</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"mord\"><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span></span></span></span> = interacting masses</p>\r\n</li>\r\n<li data-start=\"308\" data-end=\"347\">\r\n<p data-start=\"310\" data-end=\"347\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>r</mi></mrow><annotation encoding=\"application/x-tex\">r</annotation></semantics></math></span></span>&nbsp;= distance between the masses</p>\r\n</li>\r\n<li data-start=\"349\" data-end=\"570\">\r\n<p data-start=\"351\" data-end=\"370\">From the formula:</p>\r\n<ul data-start=\"373\" data-end=\"570\">\r\n<li data-start=\"373\" data-end=\"449\">\r\n<p data-start=\"375\" data-end=\"449\">If <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>r</mi></mrow><annotation encoding=\"application/x-tex\">r</annotation></semantics></math></span></span>&nbsp;<strong data-start=\"384\" data-end=\"395\">reduces</strong>, <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi></mrow><annotation encoding=\"application/x-tex\">F</annotation></semantics></math></span></span>&nbsp;<strong data-start=\"403\" data-end=\"416\">increases</strong> (inverse square relationship).</p>\r\n</li>\r\n<li data-start=\"452\" data-end=\"500\">\r\n<p data-start=\"454\" data-end=\"500\">If <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>r</mi></mrow><annotation encoding=\"application/x-tex\">r</annotation></semantics></math></span></span>&nbsp;<strong data-start=\"463\" data-end=\"476\">increases</strong>, <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi></mrow><annotation encoding=\"application/x-tex\">F</annotation></semantics></math></span></span>&nbsp;<strong data-start=\"484\" data-end=\"497\">decreases</strong>.</p>\r\n</li>\r\n<li data-start=\"503\" data-end=\"526\">\r\n<p data-start=\"505\" data-end=\"526\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>G</mi></mrow><annotation encoding=\"application/x-tex\">G</annotation></semantics></math></span></span>&nbsp;never varies.</p>\r\n</li>\r\n<li data-start=\"529\" data-end=\"570\">\r\n<p data-start=\"531\" data-end=\"570\">So, the force cannot remain constant.</p></li></ul></li></ul>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37587",
+   "question": "<p>If a freely suspended object is pulled to one side and released, it oscillates about the point of suspension because the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">acceleration is directly proportional to the displacement</p>",
+    "b": "<p>motion is directed away from the equilibrium point</p>",
+    "c": "<p>acceleration is directly proportional to the square of the displacement</p>",
+    "d": "<p>velocity is minimum at the equilibrium point</p>"
+   },
+   "answer": "a",
+   "solution": "<p>When a freely suspended object (like a pendulum) is displaced and released, it performs simple harmonic motion (SHM).</p><p>In SHM, the restoring force (and hence acceleration) is always:</p><p>𝑎<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∝</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥</span></p><p>where</p><p>𝑎<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= acceleration,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= displacement from equilibrium.</span></p><p>This means acceleration is directly proportional to displacement but always directed towards the equilibrium point (negative sign shows opposition).</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37588",
+   "question": "<p>An object moves in a circular path of radius 0.5m with a speed of 1ms<sup>-1</sup>. What is its angular velocity?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">8 rads<sup>-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">4 rad</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">s</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2 rad</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">s</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1 rad</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">s</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p data-start=\"34\" data-end=\"98\"><span data-start=\"34\" data-end=\"96\">Step 1: Relation between linear speed and angular velocity</span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">v</span><span class=\"mspace\"></span><span class=\"mrel\">=</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">ω</span><span class=\"mord mathnormal\">r</span></span></span></span></span>\r\n</p><p data-start=\"120\" data-end=\"127\">where</p><ul data-start=\"128\" data-end=\"208\">\r\n<li data-start=\"128\" data-end=\"153\">\r\n<p data-start=\"130\" data-end=\"153\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>v</mi><mo>=</mo></mrow><annotation encoding=\"application/x-tex\">v =</annotation></semantics></math></span></span>&nbsp;linear speed,</p>\r\n</li>\r\n<li data-start=\"154\" data-end=\"188\">\r\n<p data-start=\"156\" data-end=\"188\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>ω</mi><mo>=</mo></mrow><annotation encoding=\"application/x-tex\">\\omega =</annotation></semantics></math></span></span>&nbsp;angular velocity,</p>\r\n</li>\r\n<li data-start=\"189\" data-end=\"208\">\r\n<p data-start=\"191\" data-end=\"208\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>r</mi><mo>=</mo></mrow><annotation encoding=\"application/x-tex\">r =</annotation></semantics></math></span></span>radius.</p>\r\n</li>\r\n</ul><p data-start=\"210\" data-end=\"241\"><span data-start=\"210\" data-end=\"239\">Step 2: Substitute values</span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">1&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">ω</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">0.5</span></span></span></span></span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">ω&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">= 1/</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"mord\"><span class=\"mord\">0.5</span></span></span><span class=\"vlist-s\">​&nbsp;</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">2</span><span class=\"mspace\"></span><span class=\"mord text\"><span class=\"mord\">rad/s</span></span></span></span></span></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37589",
+   "question": "<p>An object of mass 20kg slides down an inclined plane at an angle of 30<sup>o</sup> to the horizontal. The coefficient of static friction is?</p><p>[g = 10ms<sup>-2</sup>]</p>",
+   "option": {
+    "a": "<p>0.2</p>",
+    "b": "<p>0.3</p>",
+    "c": "<p>0.4</p>",
+    "d": "<p>0.6</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37590",
+   "question": "<p>A block and tackle is used to raise a load of 250N through a vertical distance of 30m. </p><p>What is the efficiency of the system if the work done against friction is 1500J?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">62.5%</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">73.3%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">83.3%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">94.3%</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37591",
+   "question": "<p>If a load of 1 kg stretches a cord by 1.2cm, what is the force constant of the cord? {g=10ms<sup>-2</sup>}</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">866N/m</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">833N/m</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">769N/m</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">667N/m</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p data-start=\"26\" data-end=\"70\"><span data-start=\"26\" data-end=\"68\">Step 1: Force exerted by the 1 kg load</span></p><p>\r\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>F</mi><mo>=</mo><mi>m</mi><mi>g</mi><mo>=</mo><mn>1</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>10</mn><mtext> </mtext><mi>N</mi></mrow></semantics></math></span></span></span></p><p data-start=\"111\" data-end=\"142\"><span data-start=\"111\" data-end=\"140\">Step 2: Extension of cord</span></p><p>\r\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1.2</mn><mtext> </mtext><mi>c</mi><mi>m</mi><mo>=</mo><mn>0.012</mn><mtext> </mtext><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">x = 1.2 \\, cm = 0.012 \\, m</annotation></semantics></math></span><br></span></span></p><p data-start=\"179\" data-end=\"204\"><span data-start=\"179\" data-end=\"202\">Step 3: Hooke’s law</span></p><p>\r\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>k</mi><mo>=</mo><mfrac><mi>F</mi><mi>x</mi></mfrac><mo>=</mo><mfrac><mn>10</mn><mn>0.012</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">k = \\frac{F}{x} = \\frac{10}{0.012}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"mord\"><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span>\r\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>k</mi><mo>≈</mo><mn>833.3</mn><mtext> </mtext><mi>N</mi><mi mathvariant=\"normal\">/</mi><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">k \\approx 833.3 \\, N/m</annotation></semantics></math></span><br></span></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37592",
+   "question": "<p>An object of volume 1 m<sup>3</sup> and mass 2kg is totally immersed in a liquid of density 1 kgm<sup>-3</sup>. </p><p>Calculate its apparent weight.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">20N</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">10N</span></p>",
+    "c": "<p>2N</p>",
+    "d": "<p>1N</p>"
+   },
+   "answer": "b",
+   "solution": "<p data-start=\"29\" data-end=\"66\"><strong data-start=\"29\" data-end=\"64\">Step 1: Actual weight of object</strong></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">W</span><span class=\"mspace\"></span><span class=\"mrel\">=</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord mathnormal\">g</span><span class=\"mspace\"></span><span class=\"mrel\">=</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">2</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">10</span><span class=\"mspace\"></span><span class=\"mrel\">=</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">20</span><span class=\"mspace\"></span><span class=\"mord mathnormal\">N</span></span></span></span></span>\r\n</p><p data-start=\"107\" data-end=\"145\"><span data-start=\"107\" data-end=\"143\">Step 2: Upthrust (buoyant force)</span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">F</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">b</span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">ρ</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><sub><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">liquid</span></span></span></span></span><span class=\"vlist-s\">​</span></sub></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mord mathnormal\">g</span><span class=\"mspace\"></span><span class=\"mord mathnormal\">V</span></span></span></span></span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">F</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><sub><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">b</span></span></span><span class=\"vlist-s\">​</span></sub></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">1</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">10</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">1&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">10</span><span class=\"mspace\"></span><span class=\"mord mathnormal\">N</span></span></span></span></span>\r\n</p><p data-start=\"237\" data-end=\"266\"><span data-start=\"237\" data-end=\"264\">Step 3: Apparent weight</span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">W</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><sub><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">apparent</span></span></span></span></span><span class=\"vlist-s\">​</span></sub></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">W</span><span class=\"mspace\"></span><span class=\"mbin\">−</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">F</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">b</span></span></sub></span></span></span></span></span></span></span></span></span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><annotation encoding=\"application/x-tex\">W_{\\text{apparent}} = 20 - 10 = 10 \\, N</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">W</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">apparent</span></span></span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">20</span><span class=\"mspace\"></span><span class=\"mbin\">−</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">10&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">10</span><span class=\"mspace\"></span><span class=\"mord mathnormal\">N</span></span></span></span></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37593",
+   "question": "<p>The pressure at any point in a liquid at rest depends only on the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">depth and the density</p>",
+    "b": "<p>mass and the volume</p>",
+    "c": "<p>quantity and the surface area</p>",
+    "d": "<p>surface area and the viscosity</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Depth and the density. The pressure at any point in a liquid at rest depends on the depth of the liquid and the density of the liquid. </p><p>The formula is:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P=ρgh</span></p><p>where&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P is the pressure,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ρ is the density,&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">g is the acceleration due to gravity, </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">h is the depth.</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37594",
+   "question": "<p>A balloon whose volume is 300m<sup>3</sup> is filled with hydrogen. </p><p>If the density of air is 1.3 kgm<sup>-3</sup>, find the upthrust on the balloon. [g = 10ms<sup>-2</sup>]</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">3000N</p>",
+    "b": "<p>3800N</p>",
+    "c": "<p>3900N</p>",
+    "d": "<p>4200N</p>"
+   },
+   "answer": "c",
+   "solution": "<p data-start=\"34\" data-end=\"152\"><span data-start=\"34\" data-end=\"81\">Step 1: Calculate the volume of the balloon</span></p><p data-start=\"34\" data-end=\"152\">\r\nThe volume of the balloon is given as <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mn>300</mn><mtext> </mtext><msup><mtext>m</mtext><mn>3</mn></msup></mrow><annotation encoding=\"application/x-tex\">V = 300 \\, \\text{m}^3</annotation></semantics></math></span></span>.</p><p data-start=\"154\" data-end=\"305\"><span data-start=\"154\" data-end=\"190\">Step 2: Upthrust (buoyant force)</span></p><p data-start=\"154\" data-end=\"305\">\r\nThe upthrust is equal to the weight of the air displaced by the balloon. This is calculated using the formula:</p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">F</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">b</span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">ρ</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">air</span></span></span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mbin\">⋅</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">g</span><span class=\"mspace\"></span><span class=\"mbin\">⋅</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">V</span></span></span></span></span>\r\n</p><p data-start=\"354\" data-end=\"361\">where</p><ul data-start=\"362\" data-end=\"551\">\r\n<li data-start=\"362\" data-end=\"430\">\r\n<p data-start=\"364\" data-end=\"430\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>ρ</mi><mtext>air</mtext></msub><mo>=</mo><mn>1.3</mn><mtext> </mtext><msup><mtext>kg/m</mtext><mn>3</mn></msup></mrow><annotation encoding=\"application/x-tex\">\\rho_{\\text{air}} = 1.3 \\, \\text{kg/m}^3</annotation></semantics></math></span></span>&nbsp;(density of air),</p>\r\n</li>\r\n<li data-start=\"431\" data-end=\"494\">\r\n<p data-start=\"433\" data-end=\"494\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>g</mi><mo>=</mo><mn>10</mn><mtext> </mtext><msup><mtext>m/s</mtext><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">g = 10 \\, \\text{m/s}^2</annotation></semantics></math></span></span>&nbsp;(acceleration due to gravity),</p>\r\n</li>\r\n<li data-start=\"495\" data-end=\"551\">\r\n<p data-start=\"497\" data-end=\"551\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mn>300</mn><mtext> </mtext><msup><mtext>m</mtext><mn>3</mn></msup></mrow><annotation encoding=\"application/x-tex\">V = 300 \\, \\text{m}^3</annotation></semantics></math></span></span>&nbsp;(volume of the balloon).</p>\r\n</li>\r\n</ul><p data-start=\"553\" data-end=\"588\"><span data-start=\"553\" data-end=\"586\">Step 3: Substitute the values</span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">F</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><sub><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">b</span></span></span><span class=\"vlist-s\">​</span></sub></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">1.3</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">10</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">300</span></span></span></span></span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">F</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><sub><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">b</span></span></span><span class=\"vlist-s\">​</span></sub></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">3900</span><span class=\"mspace\"></span><span class=\"mord text\"><span class=\"mord\">N</span></span></span></span></span></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37595",
+   "question": "<p>Clinical thermometers are examples of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;pressure gas thermometer</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">resistance thermometer</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">alcohol thermometer</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">mercury- in - glass thermometer</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Clinical thermometers are typically mercury-in-glass thermometers.</p><p>They contain mercury that expands and contracts with temperature changes. The glass tube is calibrated to measure the temperature based on the mercury's position.</p><p>This type of thermometer is used to measure body temperature in a precise and relatively quick manner.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37596",
+   "question": "<p>Two metals P and Q are heated through the same temperature difference. </p><p>If the ratio of the linear expansivities of P to Q is 2:3 and the ratio of their&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">length is 3: 4 respectively, the ratio of the increase in lengths of P to Q is</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">1:2</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2:1</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">8:9</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">9:8</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37597",
+   "question": "<p>2000cm<sup>3</sup> of a gas is collected at 27<sup>o</sup>C and 700mmHg. </p><p>What is the volume of the gas at standard temperature and pressure?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">1896.5cm<sup>3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1767.3cm<sup>3</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1676.3cm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1456.5cm<sup>3</sup></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37598",
+   "question": "<p>Calculate the temperature change when 500J of heat is supplied to 100g of water.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[specific heat capacity of water = 4200JKg<sup>−1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">k<sup>−1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">12.1<sup style=\"font-size: 10.5px;\">o</sup>C</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2.1</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">o</sup><span style=\"letter-spacing: 0.4992px;\">C</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.2</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">o</sup><span style=\"letter-spacing: 0.4992px;\">C</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.1</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">o</sup><span style=\"letter-spacing: 0.4992px;\">C</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37599",
+   "question": "<p>Which of the following is NOT a factor that can increase the rate of evaporation of water in a lake?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">increase in the pressure of the atmosphere</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">rise in temperature</span></p>",
+    "c": "<p>increase in the average speed of the molecules of water</p>",
+    "d": "<p>increase in the kinetic energy of the molecules of water</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Increase in the pressure of the atmosphere → This would actually decrease the rate of evaporation. Higher atmospheric pressure makes it harder for water molecules to escape the surface, reducing evaporation.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37600",
+   "question": "<p>The quantity of heat energy required to melt completely 1 kg of ice at - 30<sup>o</sup>C is</p><p>[latent heat of fusion = 3.5 x 10<sup>5</sup>Jkg<sup>-1</sup>, specific heat capacity of ice = 2.1x10<sup>3</sup>Jkg <sup>-1</sup>K <sup>-1</sup>]</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">4.13x10<sup>6</sup>J</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">4.13x10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">5</sup><span style=\"letter-spacing: 0.4992px;\">J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">3.56x10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sup><span style=\"letter-spacing: 0.4992px;\">J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3.56x10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">J</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p data-start=\"0\" data-end=\"47\">To solve this, we need to consider two steps:</p><ol data-start=\"48\" data-end=\"122\">\r\n<li data-start=\"48\" data-end=\"90\">\r\n<p data-start=\"51\" data-end=\"90\"><strong data-start=\"51\" data-end=\"88\">Heating the ice from -30°C to 0°C</strong></p>\r\n</li>\r\n<li data-start=\"91\" data-end=\"122\">\r\n<p data-start=\"94\" data-end=\"122\"><strong data-start=\"94\" data-end=\"120\">Melting the ice at 0°C</strong></p>\r\n</li>\r\n</ol><h3 data-start=\"124\" data-end=\"200\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Use the formula:</span></h3><p>\r\n\r\n\r\n\r\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi><br></mi></mrow><annotation encoding=\"application/x-tex\">Q = mc\\Delta T</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">Q</span><span class=\"mspace\"></span><span class=\"mrel\">=</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord mathnormal\">c</span><span class=\"mord\">Δ</span><span class=\"mord mathnormal\">T</span></span></span></span></span>\r\n</p><p data-start=\"243\" data-end=\"250\">where</p><ul data-start=\"251\" data-end=\"449\">\r\n<li data-start=\"251\" data-end=\"296\">\r\n<p data-start=\"253\" data-end=\"296\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>=</mo><mn>1</mn><mtext> </mtext><mtext>kg</mtext></mrow><annotation encoding=\"application/x-tex\">m = 1 \\, \\text{kg}</annotation></semantics></math></span></span>&nbsp;(mass of the ice),</p>\r\n</li>\r\n<li data-start=\"297\" data-end=\"387\">\r\n<p data-start=\"299\" data-end=\"387\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>=</mo><mn>2.1</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup><mtext> </mtext><msup><mtext>J/kg</mtext><mo>∘</mo></msup><mtext>C</mtext></mrow><annotation encoding=\"application/x-tex\">c = 2.1 \\times 10^3 \\, \\text{J/kg}^\\circ \\text{C}</annotation></semantics></math></span></span>&nbsp;(specific heat capacity of ice),</p>\r\n</li>\r\n<li data-start=\"388\" data-end=\"449\">\r\n<p data-start=\"390\" data-end=\"449\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">Δ</mi><mi>T</mi><mo>=</mo><mn>0</mn><mo>−</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mn>30</mn><mo stretchy=\"false\">)</mo><mo>=</mo><msup><mn>30</mn><mo>∘</mo></msup><mi>C</mi></mrow><annotation encoding=\"application/x-tex\">\\Delta T = 0 - (-30) = 30^\\circ C</annotation></semantics></math></span></span>&nbsp;(temperature change).</p>\r\n</li>\r\n</ul><p>\r\n\r\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi><br></mi></msub></mrow><annotation encoding=\"application/x-tex\">Q_1 = 1 \\times 2.1 \\times 10^3 \\times 30 = 63,000 \\, \\text{J}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">Q</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">1</span></span></sub></span><span class=\"vlist-s\">​&nbsp;</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">1</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">2.1</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">1</span><span class=\"mord\"><span class=\"mord\">0</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\"><sup><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">3</span></span></sup></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">30&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">63</span><span class=\"mpunct\">,</span><span class=\"mspace\"></span><span class=\"mord\">000</span><span class=\"mspace\"></span><span class=\"mord text\"><span class=\"mord\">J</span></span></span></span></span></span>\r\n</p><h3 data-start=\"520\" data-end=\"569\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Use the latent heat of fusion:</span></h3><p>\r\n\r\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi><br></mi></msub></mrow><annotation encoding=\"application/x-tex\">Q_2 = mL</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">Q</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">m</span><span class=\"mord mathnormal\">L</span></span></span></span></span>\r\n</p><p data-start=\"618\" data-end=\"625\">where</p><ul data-start=\"626\" data-end=\"691\">\r\n<li data-start=\"626\" data-end=\"691\">\r\n<p data-start=\"628\" data-end=\"691\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi><mo>=</mo><mn>3.5</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mtext> </mtext><mtext>J/kg</mtext></mrow><annotation encoding=\"application/x-tex\">L = 3.5 \\times 10^5 \\, \\text{J/kg}</annotation></semantics></math></span></span>&nbsp;(latent heat of fusion).</p>\r\n</li>\r\n</ul><p>\r\n\r\n<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi><br></mi></msub></mrow><annotation encoding=\"application/x-tex\">Q_2 = 1 \\times 3.5 \\times 10^5 = 350,000 \\, \\text{J}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">Q</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><sub>2</sub>&nbsp;</span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">1</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">3.5</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">1</span><span class=\"mord\"><span class=\"mord\">0</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">5&nbsp;</span></span></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">350</span><span class=\"mpunct\">,</span><span class=\"mspace\"></span><span class=\"mord\">000</span><span class=\"mspace\"></span><span class=\"mord text\"><span class=\"mord\">J</span></span></span></span></span></span>\r\n</p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi><br></mi></msub></mrow><annotation encoding=\"application/x-tex\">Q_{\\text{total}} = Q_1 + Q_2 = 63,000 + 350,000 = 413,000 \\, \\text{J}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">Q</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><sub><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">total</span></span></span></span></span><span class=\"vlist-s\">​</span></sub></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">Q</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">1</span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mbin\">+</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">Q</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">63</span><span class=\"mpunct\">,</span><span class=\"mspace\"></span><span class=\"mord\">000</span><span class=\"mspace\"></span><span class=\"mbin\">+</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">350</span><span class=\"mpunct\">,</span><span class=\"mspace\"></span><span class=\"mord\">000&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">413</span><span class=\"mpunct\">,</span><span class=\"mspace\"></span><span class=\"mord\">000</span><span class=\"mspace\"></span><span class=\"mord text\"><span class=\"mord\">J</span></span></span></span></span></span>\r\n</p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi><br></mi></msub></mrow><annotation encoding=\"application/x-tex\">Q_{\\text{total}} = 4.13 \\times 10^5 \\, \\text{J}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\"><span class=\"mord mathnormal\">Q</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">total</span></span></span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">4.13</span><span class=\"mspace\"></span><span class=\"mbin\">×</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">1</span><span class=\"mord\"><span class=\"mord\">0</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">5</span></span></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mord text\"><span class=\"mord\">J</span></span></span></span></span></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37601",
+   "question": "<p>I. It is a rapid, constant and irregular motion of tiny particles. </p><p>II. It gives evidence that tiny particles of matter called molecules exist. </p><p>III. It takes place only in gases. </p><p>IV. It gives evidence that molecules are in a constant state of random motion. </p><p>which of the combinations above is correct about Brownian notion?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">I,II and III only</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II,III and IV only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I,III and lV only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">l, ll and lV only</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>I. It is a rapid, constant, and irregular motion of tiny particles: </p><p>This describes the Brownian motion where particles move randomly and unpredictably due to collisions with molecules of the surrounding medium.</p><p>II. It gives evidence that tiny particles of matter called molecules exist: </p><p>Brownian motion was one of the key pieces of evidence supporting the existence of molecules. The random motion of larger particles observed under a microscope is caused by their collisions with much smaller molecules.</p><p>IV. It gives evidence that molecules are in a constant state of random motion: </p><p>Brownian motion shows that molecules in a fluid (gas or liquid) are constantly moving and colliding with each other, which is a fundamental concept in kinetic molecular theory.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37602",
+   "question": "<p>The equation of a wave traveling in a horizontal direction is expressed as y = 15 sin 2π5<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(60t - x). What is its wavelength?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">60m</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">15m</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">5m</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2m</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37603",
+   "question": "<p>Which of the following factors will affect the velocity of sound?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">An increase in the pitch of the sound</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">An increase in the loudness of the sound</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Wind travelling in the same direction of the sound</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">A change in the atmospheric pressure at constant temperature</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The velocity of sound is primarily affected by the medium through which it travels (air, water, solids), the temperature, and sometimes the wind.</p><p>Wind travelling in the same direction of the sound: When wind moves in the same direction as the sound, it increases the effective velocity of sound because the sound waves are carried along with the wind.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37604",
+   "question": "<p>The characteristic of a vibration that determines its intensity is the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Frequency</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Overtone</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Wavelength</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Amplitude</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The intensity of a vibration (or sound) is directly related to the amplitude of the wave.</p><p>Amplitude refers to the maximum displacement of particles from their equilibrium position.</p><p> The larger the amplitude, the more energy is transferred, and hence, the greater the intensity of the sound or vibration.</p><p>Other factors like frequency and wavelength affect the pitch and speed of the wave, but not directly its intensity.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37605",
+   "question": "<p>Where can a man place his face to get an enlarged image when using a concave mirror to shave?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;Between the centre of curvature and the principal focus</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">At the principal focus</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Between the principal focus and the pole</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">At the centre of curvature</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>To shave, a man needs an image that is upright and larger than his face. A concave mirror gives a virtual, erect, magnified image only when the object is between the principal focus and the pole. Between the centre of curvature and the focus the image is magnified but real and inverted, which is no use for shaving.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37606",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A pinhole camera is placed 300m in front of a building so that the image is formed on a screen 5cm from the the pinhole.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> If the image is 2.5cm high, the height of the building will be</span></p><p><br></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">25m</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">50m</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">100m</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">150m</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37607",
+   "question": "<p>The magnification of an object 2cm tall when placed 10cm in front of a plane mirror is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">6.0</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1.0</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.7</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.6</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Step 1: Magnification for a plane mirror</p><p>For a plane mirror, the magnification (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">M) is always 1 (since the image formed is virtual, upright, and same size as the object). </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This is true for any object placed in front of a plane mirror.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Given values</span></p><p>Object height = 2 cm.</p><p>Since the magnification is 1, the image height will also be 2 cm.</p><p>Step 3: Conclusion</p><p>The magnification for any object in a plane mirror is always 1.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37608",
+   "question": "<p>After reflection from the concave mirror, rays of light from the sun converges</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">at the radius of curvature</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">at the focus</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">beyond the radius of curvature</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">between the focus and radius of curvature</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A concave mirror converges parallel rays of light (like sunlight) to a point at its focus.</p><p>When parallel rays (such as those from the sun) strike the concave mirror, they reflect and converge at the focus.</p><p>The focus of a concave mirror is the point where all the parallel light rays meet after reflection.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37610",
+   "question": "<p>I. Rays of light travel from a less dense medium to a denser medium. </p><p>II. The Angle of incidence is greater than critical angle. </p><p>III. Rays of light travel from a denser medium to a less dense medium. </p><p>Which of the statements above are conditions for total internal reflection to occur?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;I &amp; II only</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I &amp; III only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">II &amp; III only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">II only</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>For total internal reflection to occur, two conditions must be met:</p><p>I. Rays of light travel from a less dense medium to a denser medium: Total internal reflection occurs when light is moving from a denser medium (e.g., water or glass) to a less dense medium (e.g., air).</p><p>II. The angle of incidence is greater than the critical angle: The light must strike the boundary at an angle greater than the critical angle for total internal reflection to occur. If the angle is smaller, refraction will occur instead of reflection.</p><p>III. Rays of light travel from a denser medium to a less dense medium: This is the opposite of what is required for total internal reflection. Total internal reflection happens only when light is moving from a denser to a less dense medium.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37611",
+   "question": "<p>The use of lenses is Not applicable in the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">projector</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">human eye</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">periscope</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">telescope</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A periscope typically uses mirrors (not lenses) to reflect light and allow viewing from an obstructed position.</p><p>Mirrors in a periscope reflect light from an object to the viewer's eye, but lenses are not used in its construction.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37612",
+   "question": "<p>Disperson of white light is the ability of white light to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">penetrate air, water and glass</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">move in a straight line</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">move around corners</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">separate to its component colours</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Dispersion of white light refers to the process by which white light is separated into its component colours (the spectrum: red, orange, yellow, green, blue, indigo, and violet) when passing through a medium like a prism.</p><p>This occurs because different colours (wavelengths) of light bend by different amounts when refracted, with shorter wavelengths (blue/violet) bending more than longer wavelengths (red).</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37613",
+   "question": "<p>A newly charged 12V accumulator can easily start a car whereas eight new dry cells in series with a effective e.m.f. of 12V cannot start the same car because</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">The current capacity is high</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The current capacity is low</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">it cannot be re-charged</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">it cannot easily be connected to a car</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A 12V accumulator (rechargeable battery), commonly used in cars, is designed to provide a high current over a short period to start the car's engine. This is because it has a high current capacity.</p><p>Dry cells, even though they provide a total of 12V when connected in series, have a low current capacity. They are typically designed to provide small currents over a long period, not high currents needed to start a car.</p><p>To start a car, a large surge of current is required, which the dry cells cannot supply due to their low current capacity.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37614",
+   "question": "<p>The fuse in an electric device is always connected to the</p>",
+   "option": {
+    "a": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">neutral side of an electric supply</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">earth side of an electric supply</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">live side of an electric supply</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">terminal side of an electric supply</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A fuse is a safety device designed to protect electrical appliances and circuits from excessive current.</p><p>The fuse is always connected to the live side of the electric supply because it is designed to break the circuit when the current exceeds a certain limit, preventing damage to the device and reducing the risk of fire or electrical hazards.</p><p>If connected to the live side, the fuse can immediately disconnect the appliance from the power source when the current exceeds its rating.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37615",
+   "question": "<p>A particle carrying a charge of 1. 0 x 10<sup>-8</sup>C enters a magnetic field at 3.0 x 10<sup>-2</sup> ms<sup>-1</sup> at right angles to the field. </p><p>If the force on this particle is 1.8 x 10<sup>-8</sup>N, what is the magnitude of the field?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">6.0x10<sup>-1</sup>T</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6.0x10T</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">6.0x10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-3</sup><span style=\"letter-spacing: 0.4992px;\">T</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">6.0x10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-4</sup><span style=\"letter-spacing: 0.4992px;\">T</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>F = qvB, so B = F/(qv) = 1.8e-8 / (1.0e-8 x 3.0e-2) = 1.8e-8 / 3.0e-10 = 60 T = 6.0 x 10 T.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37616",
+   "question": "<p>The current output from of an a.c. source is given as I = 10 sinωt. </p><p>The d.c equivalent of the current is</p>",
+   "option": {
+    "a": "<p>5.0A</p>",
+    "b": "<p>7.1A</p>",
+    "c": "<p>10.0A</p>",
+    "d": "<p>14.1A</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37617",
+   "question": "<p>A conductor of length 1m moves with a velocity of 50ms<sup>-1</sup> at an angle of 30<sup>o</sup> to the direction of a uniform magnetic field of flux density 1.5Wbm<sup>-2</sup>. </p><p>What is the e.m.f induced in the conductor?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">37.5V</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">50.5V</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">75.0V</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">80.5V</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 1: Formula for induced e.m.f.</p><p>The induced e.m.f. (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E) in a conductor moving at an angle to the magnetic field is given by:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E=BvLsinθ</span></p><p>where:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">B = 1.5Wb/m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(magnetic flux density),</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v = 50m/s (velocity of the conductor),</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L = 1m (length of the conductor),</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ = 30</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(angle between velocity and magnetic field).</span></p><p>Step 2: Substitute the given values</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = 1.5×50×1×sin30</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup></p><p>Since&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sin30</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0.5:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = 1.5×50×0.5 = 37.5V</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37618",
+   "question": "<p>The process of detecting a pin mistakenly swallowed by a child is X-ray</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Diagnosis</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Therapy</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Crystallography</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Mammography</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>X-ray diagnosis is used to create images of the inside of the body, helping doctors identify issues such as broken bones, swallowed objects (like a pin), and other internal problems.</p><p>In the case of detecting a pin mistakenly swallowed by a child, an X-ray would be used to identify the location of the pin inside the body, which falls under the category of diagnostic imaging.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37619",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which of the following CANNOT be deflected by both electric and magnetic fields?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Gamma rays</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Alpha particles</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Wave particles</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Beta particles</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Gamma rays are a form of electromagnetic radiation (like light, radio waves, etc.), and electromagnetic radiation is not charged. </p><p>Since electric and magnetic fields only affect charged particles, gamma rays cannot be deflected by either field.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37620",
+   "question": "<p>A piece of radioactive material contains 1000 atmos. </p><p>If its half -life is 20seconds, the time taken for 125 atoms to remain is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">20 seconds</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">40 seconds</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">80 seconds</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">60 seconds</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37621",
+   "question": "<p>The p-n junction diodes can act as rectifiers because they</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">conduct current when forward-biased</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">conduct current when reverse-biased</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">block current when forward-biased</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">conduct current in both directions</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A p-n junction diode allows current to flow in one direction but blocks it in the opposite direction. This is the principle behind its use as a rectifier.</p><p>When a diode is forward-biased (positive voltage applied to the p-side and negative to the n-side), it conducts current. This allows the diode to convert alternating current (AC) into direct current (DC), effectively acting as a rectifier.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37622",
+   "question": "<p>If a reverse-biased voltage is applied across a p-n junction, the depletion layer width is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">increased</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">decreased</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">constant</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">halved</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>When a reverse-biased voltage is applied across a p-n junction diode, the depletion layer becomes wider. </p><p>This is because the reverse voltage pulls the electrons in the n-region and holes in the p-region away from the junction, causing the depletion region (where there are no charge carriers) to expand.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_37623",
+   "question": "<p>I. Small size.</p><p>II. Low power requirement</p><p>III. Not easily damaged by high temperature</p><p>IV. Highly durable.</p><p>Which of the above are the advantages of semiconductors?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">I,II and lll only</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ll,lll and lV only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">l, II and lV only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">l, ll, lll and lV</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Semiconductors have several advantages, which include:</p><p>Small size: Semiconductor devices (like transistors, diodes) are small and compact, which makes them ideal for integration into electronic circuits.</p><p>Low power requirement: Semiconductor devices typically require less power to operate compared to other materials like vacuum tubes, making them more energy-efficient.</p><p>Not easily damaged by high temperature: Semiconductors can be designed to operate in a range of temperatures without getting easily damaged, though extreme conditions can still affect their performance.</p><p>Highly durable: Semiconductors are robust and can withstand significant mechanical stress, leading to greater longevity and reliability in devices.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_39997",
+   "question": "<p>What is the acceleration between two points on a velocity time graph which has coordinates&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(10s, 15 ms</span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\"><sup>-2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and (20 s, 35 ms<sup>-</sup></span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) ?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1.7 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3.50 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.00 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2.00 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Acceleration on a velocity-time graph is the slope of the graph:</p><p>a =&nbsp;Δv / Δt</p><p>Given points:</p><p>(10s, 15m/s)</p><p>(20s, 35m/s)</p><p>Δv = 35 - 15 = 20m/s</p><p>Δt = 20 - 10 = 10s</p><p>a = 20 / 10 = 2.00ms<sup>-2</sup></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_39998",
+   "question": "<p>A bullet fired vertically upward from a gun held 2.0 m above the ground reaches its maximum height in 4.0s. </p><p>Calculate its initial velocity.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[g = 10ms<sup>−2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">10 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">8 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">40 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">20 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When the bullets reach their highest point, their final velocity is zero.</p><p>using v = u - gt:</p><p>v = 0,&nbsp; g = 10ms<sup>-2</sup>, t = 4s</p><p>0 = u - (10 x 4)</p><p>0 = u - 40</p><p>u = 40m/s.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_39999",
+   "question": "<p>I. The motion of the tyres of a moving car.</p><p>II. The motion of a loaded test tube oscillated&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">vertically.</span></p><p>III. The beating of the heart.</p><p>IV. A stone tied to a string and whirled round.</p><p>V. The motion of the pistons in a gasoline engine.</p><p>Which of the motions above is simple harmonic?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">III, IV and V only</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II, III and V only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">II, III and IV only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I,II and III only</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Simple harmonic motion is a to-and-fro motion about a central position.</p><p>The loaded test tube, the beating of the heart, and the piston in an engine move this way.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40000",
+   "question": "<p>If a cage containing a truck of coal weighing 750 kg is raised to a height of 90 m in a minute, what is the total power expended? </p><p>[g = 10 m/s<sup>2</sup>]</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">11.50 kw</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">12.60 kw</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">11.25 kw</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">12.10 kw</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>First, calculate the work done (W) using</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">W = mgh</span></p><p>W = 750 x 10 x 90 = 675,000 J</p><p>Time t = 1 minute = 60s</p><p>power P = W / t</p><p>P = 675,000 / 60</p><p>P = 11,250W</p><p>P = 11.25kW</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40001",
+   "question": "<p>An object of mass 80 kg is pulled on a horizontal rough ground by a force of 500 N. </p><p>Find the coefficient of static friction.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[g = 10 ms<sup>−2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">0.8</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.4</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.0</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.6</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The force of static friction is&nbsp;</span></p><p>f<sub>s</sub>&nbsp;=&nbsp;μ<sub>s&nbsp;</sub>N</p><p>where N = mg is the normal force</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Here:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N = 80 x 10 = 800N</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">μ</span><sub style=\"letter-spacing: 0.0312rem;\">s</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= F / N </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">μ</span><sub style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\">s&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 500 / 800</span></p><p>μ<sub>s</sub>&nbsp;= 0.625 = 0.6</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40002",
+   "question": "<p>If a heavy barrel is rolled up a plane inclined at 30° to the horizontal. its velocity ratio will be?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">3.0</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3.1</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">3.2</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2.0</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The velocity ratio (VR) of a plane inclined at an angle&nbsp;θ is given by:</p><p>VR = Distance moved along the plane / Vertical height</p><p>VR = 1 / sinθ</p><p>Here,&nbsp;θ = 30<sup>o</sup></p><p>VR = 1 / sinθ&nbsp;</p><p>VR = 1 / 0.5</p><p>VR = 2</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40003",
+   "question": "<p>I. Density of the liquid.</p><p>II. Acceleration due to gravity.</p><p>III. Type of container of the liquid.</p><p>IV. The constituents of the liquid.</p><p>which of the above conditions will <mark>NOT</mark> affect the pressure of fluid?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I and III only</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II and III only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">III and IV only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I and II only</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The pressure of a fluid depends on its density and gravity, but not on the type of container. </p><p>The constituents (like impurities) can change density, so container type does not affect pressure.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40004",
+   "question": "<p>If a load of mass 10N stretched a cord by 1.2cm, what is the total work done?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">6.0 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup><span style=\"letter-spacing: 0.4992px;\">J</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">7.6 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup><span style=\"letter-spacing: 0.4992px;\">J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.8 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup><span style=\"letter-spacing: 0.4992px;\">J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">6.6 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup><span style=\"letter-spacing: 0.4992px;\">J</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p>F = 10N</p><p>x = 1.2cm = 0.012m</p><p></p><p>W = 5 x 0.012</p><p>W = 0.06J = 6.0 x 10<sup>-2</sup>J</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40005",
+   "question": "<p>A plastic sphere floats in water with 50% of its volume submerged. </p><p>If it floats in glycerin with 40% of its volume submerged, the density of the glycerin is?</p><div><br></div>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1400 kgm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1250 kgm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-3</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">500 kgm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-3</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1000 kgm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-3</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>For a floating object:</p><p>Fraction submerged = Density of Object / Density of liquid</p><p><br></p><p>Let the density of the sphere be&nbsp; P<span style=\"font-size: 10.5px;\">s</span>&nbsp;and the density of glycerin P<sub>g</sub></p><p>from water (p<sub>water</sub>&nbsp;= 1000kg/m<sup>3</sup>):</p><p><sub>s&nbsp;</sub><sub>s</sub></p><p>In glycerin:</p><p>ρ<sub>sphere</sub>​=ρ<sub>glyc</sub>​ × fraction submerged in glycerine</p><p>500 = ρ<sub>glyc</sub>​ × 0.4</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40006",
+   "question": "<p>The thermometer whose reading is indicated by a change in color of its thermometric property is the?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Bi-metallic strip thermometer</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Thermocouple</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Platinum resistance thermometer</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Optical pyrometer</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A thermometer that shows temperature by a change in color is an optical thermometer.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40007",
+   "question": "<p>At 4°c, the volume of a fixed mass of water is?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Constant</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Minimum</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Maximum</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Zero</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Water has its maximum density (and therefore minimum volume) at 4°C.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40008",
+   "question": "<p>An electric heater rated 220V, 1000 W is immersed into a bucket full of water. </p><p>Calculate the mass of water if the temperature changes from 30°c to 100°c and the current flows for 300seconds.</p><p> [specific heat capacity of water = 4200 jkg<sup>-1</sup> K<sup>-1</sup>]</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">4.28 kg</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">42.86 kg</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.02 kg</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">7.14 kg</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Find the energy supplied by the heater</p><p>E = P x t = 1000 x 300 = 300,000J</p><p><span style=\"letter-spacing: 0.4992px;\">ΔT = 100 - 30 = 70</span></p><p>Step 2:&nbsp; Q = mcΔT&nbsp;&nbsp;to find the mass</p><p>300,000 = m x 4200 x 70</p><p>300,000 = m x 294,000</p><p>m = 300,000/294,000</p><p>m = 1.02kg</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40009",
+   "question": "<p>If the pressure of the vapor on top of an enclosed liquid is equal to the atmospheric pressure, what will be the temperature of the liquid enclosed?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Room temperature</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Boiling point</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Freezing point</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Standard temperature</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A liquid boils when its vapor pressure (the pressure of the gas formed above it) becomes equal to the external atmospheric pressure. </p><p>At this point, bubbles of vapor can form inside the liquid, not just at the surface, so the temperature at this moment is called the boiling point.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40010",
+   "question": "<p>A heating coil rated 1000 W is used to boil off completely 2 kg of boiling water. </p><p>The time required to boil the water is?&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[Special latent heat of Vaporization of water = 2.3 x 106&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Jkg<sup>-1</sup>]</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1.15 x 104s</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1.15 x 103s</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4.6 x 104s</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">4.6 x 103s</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Find the energy needed to boil the water</p><p>Q = ml = 2 x 2.3 x 10<sup>6</sup>&nbsp;</p><p>Q= 4.6 x 10<sup>6</sup>&nbsp;J</p><p>Step 2: Use t = Q/P</p><p>&nbsp;It's used to find the time</p><p><sup>6</sup></p><p>t = 4.6 x 10<sup>3</sup>s</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40011",
+   "question": "<p>It is observed that water will wet a clean glass because the?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cohesion of water to glass is stronger than the cohesion of water molecules</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Adhesion of water molecules is weaker than the cohesion of water to glass</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Cohesion of water to glass is weaker than the cohesion of water molecules</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Adhesion of water molecules is stronger than the cohesion of water molecules</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Water spreads on glass because water sticks to the glass more than it sticks to itself.</p><p>This stronger sticking force is called adhesion, which makes the water wet the glass.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40012",
+   "question": "<p>A man standing 2 m from a charcoal fire is warmed mainly by?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Convection</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Radiation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Refraction</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Conduction</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The man is warmed mainly by radiation because heat travels directly from the fire to his body through air without touching it</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40013",
+   "question": "<p>Metal cables are used as telephone wires because?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">They are cheap</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">They are sourced locally</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The speed of sound in them is very low</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The speed of sound in them is very high</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sound travels faster in metals than in air, so messages pass quickly through metal wires. </p><p>This is why metals are used for telephone wires.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40014",
+   "question": "<p>Musical instruments playing the same note can be distinguished from one another owing to the differences in their?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Quality</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pitch</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Intensity</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Loudness</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Even when two instruments play the same note, they produce different sound qualities (tones) because of how each instrument vibrates.</p><p>This difference lets us tell one instrument from another.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40015",
+   "question": "<p>I. Moon.</p><p>II. Sun.</p><p>III.street light.</p><p>IV. stars.</p><p>Which of these are natural sources of light?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">II, III, and IV only</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I, II and III only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">III and IV only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">II and IV only</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Natural sources of light produce their own light. The Sun and stars make their own light, but the Moon only reflects light and street lights are man-made.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40016",
+   "question": "<p>An object is placed 5 cm from the pole of a concave mirror. if the focal length of the mirror is 10 cm.</p><p>What is the image distance?</p><div><br></div>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">10 cm in front of the mirror.</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">5 cm in front of the mirror</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">10 cm behind the mirror</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">5 cm behind the mirror</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Because the object is closer than the focal length, a concave mirror forms a virtual image behind the mirror.</p><p>Using the mirror formula gives the image at 10 cm behind the mirror.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40017",
+   "question": "<p>Calculate the position of an object placed in front of a convex mirror having focal length of 12 cm such that an image is formed 6 cm away from the mirror</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">4. 0 cm</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3. 0 cm</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">12.0 cm</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">9.0 cm</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>We are dealing with a convex mirror, and the mirror formula is:</p><p></p><p>where:</p><p>f = focal length (for convex mirror, positive)</p><p>v = image distance (for convex mirror, positive)</p><p>u = object distance (we want to find this, usually negative for mirrors, but we will see</p><p>Given:</p><p>f = 12cm</p><p>v = 6cm</p><p>Step1: Write the formula for u</p><p></p><p>Step 2:&nbsp; Plug in the numbers</p><p></p><p></p><p>Step 3: Solve for u</p><p>u = -12cm</p><p>The negative sign means the object is in front of the mirror, which makes sense</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40018",
+   "question": "<p>If the refractive index of crown glass is 1.51, its critical angle is?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">48.6°</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">22.5°</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">41.5°</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">45.0°</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Plug in the numbers</p><p><br></p><p></p><p>θ =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">sin</span><sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">-1</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;(0.6623)</span></p><p>θ = 41.5<sup>o</sup></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40019",
+   "question": "<p>When light passes through two media, x and y, of refraction indices 1.51 and 1.33, respectively, the speed of light in</p><p><br></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">X is same as in Y</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">X and Y is same as in vacuum</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">X is higher than in Y</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Y is higher than in X</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Speed of light in a medium</p><p>v = c / n</p><p>where:</p><p>c = speed of light in vacuum (constant)</p><p>n = refractive index of the medium</p><p>Step1:</p><p>Compare the indices</p><p>Medium x : n = 1.51</p><p>Meduim y : n = 1.33</p><p>The bigger the refractive index, the slower the light moves</p><p>Step 2: Decide which is faster</p><p>n<sub>x</sub>&nbsp;= 1.51 &gt; n<sub>y</sub>&nbsp;= 1.33</p><p>So light moves slower in x than in y.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40020",
+   "question": "<p>Which of the following is a secondary color</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Blue</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Orange</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Red</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Green</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Primary colors: Red, Blue, Yellow</p><p>Secondary colors: Made by mixing two primary colors</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40021",
+   "question": "<p>If negative charges are induced on an electroscope and a positively charged rod is brought near the cap of the electroscope, the leaves will?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Close up</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Become positively charged</span></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Become negatively charged</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Open further</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The positive rod attracts electrons toward the cap, leaving fewer negative charges in the leaves. </p><p>This reduces repulsion, so the leaves close up</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40022",
+   "question": "<p>An electric lamp marked 240V, 60W is left to operate for an hour. </p><p>How much energy is generated by the filament?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">3.86 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">5</sup><span style=\"letter-spacing: 0.4992px;\">J</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3.56 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">5</sup><span style=\"letter-spacing: 0.4992px;\">J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.80 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sup><span style=\"letter-spacing: 0.4992px;\">J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2.16 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">5</sup><span style=\"letter-spacing: 0.4992px;\">J</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The energy used by an electric device is given by:</p><p>E = P x t</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Here, P = 60W and t = 1 hour = 3600s:</span></p><p>E = 60 X 3600 = 216000 J = 2.16 X 10<sup>5</sup> J</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40023",
+   "question": "<p>A band of 500 rectangular loops of wire, each with an area of 20 cm by 20 cm, encloses a region of a magnetic field that changes from 1.0T to 0.4T within 5 seconds.</p><p>Calculate the induced E.M.F.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">5.60 v</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">24.00 v</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.24 v</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2.40 v</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>We use <b>Faraday's law:</b></p><p></p><p>Where:</p><p>• N = 500 loops</p><p>• A = 20cm X 20 cm = 0.2 X 0.2 = 0.04 m<sup>2&nbsp;</sup>&nbsp;</p><p>ΔB = 1.0 - 0.4 = 0.6T</p><p>Δt = 5s</p><p></p><p>ε = 500 x 0.0048</p><p>ε = 2.4 V</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40024",
+   "question": "<p>Are cancerous cells destroyed by?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Ultraviolet rays</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Alpha particles</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">X - rays</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Infrared rays</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Cancerous cells can be destroyed by high-energy radiation that kills cells. X-rays are commonly used for this in medical treatments.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40025",
+   "question": "<p>If the decay constant of a radioactive substance is 0.231s<sup>-1</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, the half-life is?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">3.00 s</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.12 s</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.33 s</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1.50 s</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The half-life is related to the decay constant by:</p><p>T<sub>1/2</sub>&nbsp;= 0.693 / λ</p><p>λ = 0.231s<sup>-1</sup></p><p>T<sub>1/2</sub>&nbsp;= 0.693 / 0.231</p><p><span style=\"letter-spacing: 0.4992px;\">T</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">1/2</sub><span style=\"letter-spacing: 0.4992px;\">&nbsp; = 3.00s</span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40026",
+   "question": "<p>A piece of radioactive material contains 1020<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;atoms.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the half-life of the material is 20 seconds, the number of disintegrations in the first second is?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">3.47 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">18</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6.93 x 10&nbsp;</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">20</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">3.47 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">20</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">6.93 x 10</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">18</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>We use the&nbsp;<b>radioactive decay formula:</b></p><p>Activity (A) =&nbsp;λN</p><p>Where:</p><p>• N = 10<sup>20</sup> atoms</p><p>• Half-life T<sub>1/2&nbsp;</sub>&nbsp;=&nbsp; 20s</p><p>Decay constant:&nbsp;λ = 0.693 / T<sub>1/2</sub></p><p>λ= 0.693 / 20</p><p>λ = 0.03465s<sup>-1</sup></p><p>A =&nbsp;λN = 0.03465 X 10<sup>20</sup></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A = 3.47 X 10<sup>18</sup></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40027",
+   "question": "<p>Thermionic emission is the process whereby?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">β - rays are produced</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Holes are produced</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">X-rays are produced</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Electrons leave a hot element</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Thermionic emission happens when a hot metal releases electrons from its surface.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40028",
+   "question": "<p>Which of the following can conduct electricity owing to the presence of free mobile electrons?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Germanium</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Silicon</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Grapefruit</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Copper</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Thermionic emission happens when a hot metal releases electrons from its surface.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40029",
+   "question": "<p>When a pentavalent impurity is added to a pure semiconductor, it becomes?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">A p-type semiconductor</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">An n-type semiconductor</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">An insulator</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">An intrinsic semiconductor</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A pentavalent impurity has 5 valence electrons, so it donates extra electrons to the semiconductor. This makes it an n-type semiconductor.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40030",
+   "question": "<p>The value of x, y, and z, respectively, in the expression M<sup>x</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L<sup>y</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T<sup>z&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">for the universal gravitational constant G?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">2, -3, -2</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">-1, 3, -2</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">-1, 2, -3</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">-2, -1, 3</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The universal gravitational constant G appears in Newton's law:</p><p></p><p>Rewriting in dimension form:&nbsp;</p><p></p><p>so, x = -1, y = 3, z = -2.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40031",
+   "question": "<p>An air craft attempt to fly due north at 100 kmh<sup>-1</sup>. If the wind blows against it from east to west at 60 kmh<sup>-1</sup>, its resultant velocity is?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">117 kmh</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><span style=\"letter-spacing: 0.4992px;\">, N31°E</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">127 kmh</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><span style=\"letter-spacing: 0.4992px;\">, N31°E</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">117 kmh</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><span style=\"letter-spacing: 0.4992px;\">, N31°W</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">127 kmh</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><span style=\"letter-spacing: 0.4992px;\">, N31°W</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Step 1: Use Pythagoras to find speed</p><p>The aircraft velocity relative to the air: 100km/h north</p><p>Wind velocity: 60 km/h west</p><p><br></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">v</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">resultant</sub>=√13600</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">v</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">resultant</sub><span style=\"letter-spacing: 0.4992px;\">=117km/h</span></p><p>Step 2: Find direction</p><p>tan&nbsp;θ = (west component / north component)</p><p>tan θ = 60 / 100 = 0.6</p><p>θ = tan<sup>-1</sup>&nbsp;(0.6)</p><p><span style=\"letter-spacing: 0.4992px;\">θ = 31<sup>o</sup></span></p><p>Is the direction north of west or east?</p><p>Wind is from east to west, the aircraft goes north -&gt; the angle is north of west</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40032",
+   "question": "<p>A car accelerates uniformly from rest at 4ms<sup>−2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">How far will it travel in the fifth complete second?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">100 m</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">50m</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">32 m</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">18 m</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">We want the distance traveled in the fifth second, not the total distance.</span></p><p>The formula for distance in the nth second is:</p><p><sub>n</sub></p><p>Or more accurately:</p><p>Step 1: Given</p><p>u = 0, a = 4m/s<sup>2</sup>&nbsp;, n = 5</p><p><br></p><p>s<sub>5</sub>&nbsp;= 0 + 2 x (10 -&nbsp; 1)</p><p>s<sub>5</sub>&nbsp;= 2 x (9)</p><p>s<sub>5</sub>&nbsp;= 18m</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40033",
+   "question": "<p>A body of mass 12kg traveling at 4.2ms-1 collides with a second body of mass 18kg at rest. Calculate their common velocity if the two bodies coalesce after a collision.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1.5 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1.4 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2.1 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1.7 ms</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>We solve this using the law of conservation of momentum:</p><p>m<sub>1</sub>u<sub>1</sub> + m<sub>2</sub>u<sub>2</sub>&nbsp;= (m<sub>1</sub>&nbsp;+ m<sub>2</sub>)v</p><p>Step1: Given</p><p>m<sub>1</sub>&nbsp;= 12kg, u<sub>1</sub>&nbsp;= 4.2m/s</p><p>m<sub>2</sub>&nbsp;= 18kg, u<sub>2</sub>&nbsp;= 0</p><p>(12x4.2) + (18x0) = (12 + 18)v</p><p>50.4 = 30v</p><p>v = 50.4 / 30</p><p>v= 1.68 = 1.7m/s</p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40034",
+   "question": "<p>The terminal velocity of a ball-bearing falling through a viscous fluid is reached when the?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">upthrust is equal to the weight of the ball</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ball accelerate uniformly</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">upthrust is equal to the velocity of the ball</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">velocity is uniform</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Terminal velocity is reached when the ball stops accelerating and falls at a constant speed.</p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40035",
+   "question": "<p>The pressure of two moles of an ideal gas at a temperature of 27 °C and a volume 10<sup>−2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m<sup>3</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is?&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[R = 8.313 J mol<sup>−1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">K<sup>−1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">4.99 x 10<sup>5</sup> Nm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">9.80 x 10<sup>3</sup> Nm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4.98 x 10<sup>3 </sup>Nm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">9.80 x 10<sup>5 </sup>Nm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-2</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>We solve the ideal gas law:</p><p>PV = nRT</p><p>T = 27 + 273 = 300K</p><p>n = 2 moles, R = 8.313Jmol<sup>-1</sup>K<sup>-1</sup>, V = 10<sup>-2</sup>&nbsp;m<sup>3</sup></p><p>PV = nRT</p><p></p><p><br></p><p>P = 4987.8 / 0.01</p><p>P = 4.9878 X 10<sup>5</sup>&nbsp;N/m<span style=\"font-size: 10.5px;\"><sup>2</sup></span></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40036",
+   "question": "<p>What wave phenomenon is demonstrated in the diagram above?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Reflection</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Deflection</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Diffraction</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Refraction</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Without seeing the diagram, the common wave phenomena are:</p><p>Reflection → wave bounces off a surface</p><p>Refraction → wave bends entering a new medium</p><p>Diffraction → wave spreads around edges or through a gap</p><p>Deflection → general change of direction</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the diagram shows a wave bending around a corner or spreading through a slit, it’s diffraction.</span></p>",
+   "image": "images/jambpro_physics_189a779a4587f1a1.png",
+   "examyear": "2009",
+   "subject": "physics",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_physics_40037",
+   "question": "<p>If a light wave has a wavelength of 500nm in air, what is the frequency of the wave?</p><p>[c = 3 x 10<sup>8</sup>]</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">3.0 x 10<sup>14</sup> Hz</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6.0 x 10<sup>14</sup> Hz</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">6.0 x 10<sup>12</sup> Hz</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2.5 x 10<sup>14</sup> Hz</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Wavelength</p><p>&nbsp;</p><p>Using the wave equation:</p><p></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40038",
+   "question": "<p>From the diagram above, if the potential differences across the resistor, capacitor, and inductor are 80v, 110v, and 40V, respectively.</p><p>The effective potential difference is?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">116.3 V</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">50.0 V</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">230.0 V</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">106.3 V</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In an AC series RLC, the effective(resultant) potential difference is found using the phasor relation:</p><p></p><p><br></p><p>Given:</p><p>V<sub>R</sub>&nbsp;= 80V</p><p>V<sub>L</sub>&nbsp;= 40V</p><p>V<sub>C</sub>&nbsp;= 110V</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">V</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">C</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp; and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">V</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">L&nbsp;&nbsp;</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">are 90° out of phase and oppose each other.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">So, V</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">C</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp; -&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">V</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">L</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 110 - 40&nbsp; =&nbsp; 70V</span></p><p></p>",
+   "image": "images/jambpro_physics_db962f7ecaa3537d.png",
+   "examyear": "2009",
+   "subject": "physics",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_physics_40039",
+   "question": "<p>A progressive wave is represented by y = 10 sin( 1000πt&nbsp; -&nbsp; πx/34), two layers of the wave separated by 153cm, which have a phase difference of?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">270<span style=\"font-size: 10.5px;\"><sup>o</sup></span></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">45<sup>o</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">90<sup>o</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">180<sup>o</sup></span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The wave is given by</p><p></p><p>The phase term, depending on position, is:</p><p>y=Asin(ωt−kx)</p><p></p><p>Δx = 153cm</p><p>Δϕ = k Δx</p><p></p><p>Convert radians to degrees</p><p>1π rad = 180∘</p><p>4.5π = 4.5 × 180<sup>o</sup> = 810<sup>o</sup></p><p>Phase difference is taken modulo 360 °: How many full cycle fits the&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">810</span><sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">o</sup><span style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">&nbsp;</span></p><p>That is 360<sup>o</sup>&nbsp;x 2 = 720<sup>o</sup></p><p>The difference is:</p><p>810∘ − 720<sup>o</sup>= 90<sup>o</sup></p>",
+   "image": null,
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40040",
+   "question": "<p>which of the diagrams above shows the position at which a small ball-bearing is in neutral equilibrium?</p>",
+   "option": {
+    "a": "<p>A</p>",
+    "b": "<p>B</p>",
+    "c": "<p>C</p>",
+    "d": "<p>D</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Neutral equilibrium occurs when a body, after being slightly displaced, remains in its new position without moving back or further away</p><p>• In A and B, the ball is in a curved surface and will tend to move back or roll away → stable/unstable, not neutral.</p><p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">•</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">&nbsp;</span>In C, the ball will roll further when displaced → unstable equilibrium.</p><p><span style=\"letter-spacing: 0.4992px;\">•&nbsp;</span>In D, the ball rests on a horizontal flat surface. If displaced slightly, it stays where it is → neutral equilibrium.</p>",
+   "image": "images/jambpro_physics_92a2fd3df47b1040.png",
+   "examyear": "2009",
+   "subject": "physics",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_physics_40056",
+   "question": "<p>From the diagram above, if the potential difference across the resistor, capacitor, and inductor are 80 v, 110 v, and 40 v respectively. </p><p>The effective potential difference is?</p>",
+   "option": {
+    "a": "<p>116.3 V</p>",
+    "b": "<p>50.0 V</p>",
+    "c": "<p>230.0 V</p>",
+    "d": "<p>106.3 V</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p><p>V =&nbsp;√11300</p><p>V = 106.3V</p>",
+   "image": "images/jambpro_physics_db962f7ecaa3537d.png",
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40057",
+   "question": "<p>The wave phenomenon demonstrated in the diagram above is?</p>",
+   "option": {
+    "a": "<p>Reflection</p>",
+    "b": "<p>Deflection</p>",
+    "c": "<p>Diffraction</p>",
+    "d": "<p>Refraction</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Diffraction is a wave phenomenon that occurs when a wave passes through a narrow opening or moves around the edge of an obstacle and then spreads out.</p><p>The wavefronts approach a small gap or obstacle.</p><p>After passing through the gap or around the edge, the waves spread out in different directions instead of continuing straight.</p><p>This spreading effect is the key signature of diffraction.</p>",
+   "image": "images/jambpro_physics_0f08d27dbcdd97fe.png",
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40062",
+   "question": "<p>Calculate the e.m.f of the cell in the above circuit if its internal resistance is negligible.</p>",
+   "option": {
+    "a": "<p>12 V</p>",
+    "b": "<p>8 V</p>",
+    "c": "<p>2 V</p>",
+    "d": "<p>36 V</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p>E = I (R + r) </p><p>E = 4(2 + 0) = 8v</p>",
+   "image": "images/jambpro_physics_014fe493e7e29974.png",
+   "examyear": "2009",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

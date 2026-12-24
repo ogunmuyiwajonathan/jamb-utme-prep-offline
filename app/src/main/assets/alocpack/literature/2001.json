@@ -1,0 +1,712 @@
+{
+ "subject": "literature",
+ "year": 2001,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 44,
+ "data": [
+  {
+   "id": "jambpro_literature_43321",
+   "question": "<p>The literary devices in the dialogue are</p>",
+   "option": {
+    "a": "<p>Humour and irony</p>",
+    "b": "<p>Allusion and paradox</p>",
+    "c": "<p>Irony and parody</p>",
+    "d": "<p>Hyperbole and allusion</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The barber exaggerates his skill boldly.</p><p>Shaving a whole battalion in a short time is impossible.</p><p>That is hyperbole because it is an overstatement.</p><p>The mention of coups refers to political events.</p><p>That reference makes it an allusion.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p><b>'CYCLIST gets down and begins to prop his bicycle, CYCLIST: All right. If you're sure it won't take long. </b></p><p><b>BARBER: I am known for my lightning clippers Even the soldiers know me. I can shave the head of an entire battalion between one coup and the next. sit down and relax your back. Cycling is not easy when you've abandoned it for some time... </b></p><p><b>Wole Soyinka, The Beautification of Area Boy</b></p>"
+  },
+  {
+   "id": "jambpro_literature_43331",
+   "question": "<p>The character 'boy' is used alongside 'the old Man' in the novel to demonstrate.</p>",
+   "option": {
+    "a": "<p>The humiliation that is in old age</p>",
+    "b": "<p>Man's refusal to grow old</p>",
+    "c": "<p>Different types of characters in the story</p>",
+    "d": "<p>The failing productivity that accompanies old age</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The old man struggles to catch fish.</p><p>He has grown weak with age.</p><p>The boy is young and full of strength.</p><p>This contrast shows the effect of aging.</p><p>It highlights the decline in productivity in old age.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on Ernest Hemingway's The old man and the sea."
+  },
+  {
+   "id": "jambpro_literature_43332",
+   "question": "<p>The skeleton of the marlin implies the</p>",
+   "option": {
+    "a": "<p>Sharks' predatory inclination</p>",
+    "b": "<p>Futility of human struggle</p>",
+    "c": "<p>Old man's lack of faith</p>",
+    "d": "<p>Old man's incompetence in fishing</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The old man fights hard to catch the marlin.</p><p>Sharks eat the flesh of the fish.</p><p>Only the skeleton is left at the end.</p><p>This shows that effort does not always bring reward.</p><p>It suggests the struggle of man can end in loss.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on Ernest Hemingway's The old man and the sea."
+  },
+  {
+   "id": "jambpro_literature_43334",
+   "question": "<p>The Old Man and the Sea epitomises</p>",
+   "option": {
+    "a": "<p>The relationship between a man and a fish</p>",
+    "b": "<p>The vain expectations of man</p>",
+    "c": "<p>Life on the high seas</p>",
+    "d": "<p>A fulfilled life</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The old man hopes for a great victory.</p><p>He catches a huge fish after much struggle.</p><p>In the end, the sharks destroy his prize.</p><p>His dreams do not fully come true.</p><p>This shows the vain expectations of man.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on Ernest Hemingway's The old man and the sea."
+  },
+  {
+   "id": "jambpro_literature_43335",
+   "question": "<p>Santiago loses his catch to the sharks because</p>",
+   "option": {
+    "a": "<p>The blood attracts them</p>",
+    "b": "<p>He does not sail home early</p>",
+    "c": "<p>The sharks are predators</p>",
+    "d": "<p>It is too dark</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The marlin bleeds in the water.</p><p>The smell spreads through the sea.</p><p>Sharks are drawn to the scent of blood.</p><p>They follow the boat and attack the fish.</p><p>This is why Santiago loses his catch.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on Ernest Hemingway's The old man and the sea."
+  },
+  {
+   "id": "jambpro_literature_43343",
+   "question": "<p>Pa Noble became a living legend because</p>",
+   "option": {
+    "a": "<p>Several conflicting stories were woven around him</p>",
+    "b": "<p>He attained the status of a first-class citizen</p>",
+    "c": "<p>He was the only successful son of a Benin chief</p>",
+    "d": "<p>He was rich and very generous</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Many different stories are told about Pa Noble.</p><p>Some stories praise him while others question him.</p><p>These mixed tales make him mysterious.</p><p>People keep talking about his life in many ways.</p><p>This makes him a living legend.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on Buchi Emecheta's Second Class Citizen."
+  },
+  {
+   "id": "jambpro_literature_43346",
+   "question": "<p>The sub-plots of the play are united by</p>",
+   "option": {
+    "a": "<p>An interest in peace</p>",
+    "b": "<p>The audience participation</p>",
+    "c": "<p>A lack of focus</p>",
+    "d": "<p>A common concern for the heroine</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Different events happen in the play.</p><p>Many characters are linked to the heroine.</p><p>Their actions affect her life directly.</p><p>The smaller stories connect through her struggles.</p><p>This unites the sub-plots around the heroine.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "The question is based on Femi Osofisan's Morountondun."
+  },
+  {
+   "id": "jambpro_literature_43348",
+   "question": "<p>The frequent intervention of the Director makes the stage experience of Morountodun very</p>",
+   "option": {
+    "a": "<p>Prolonged</p>",
+    "b": "<p>Boring</p>",
+    "c": "<p>Informal</p>",
+    "d": "<p>Uncoordinated</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Director often steps into the action.</p><p>This breaks the normal flow of the play.</p><p>The audience is reminded that it is a performance.</p><p>The style feels relaxed and less rigid.</p><p>This makes the stage experience informal.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "The question is based on Femi Osofisan's Morountondun."
+  },
+  {
+   "id": "jambpro_literature_43350",
+   "question": "<p>The images in the quotation above express the speaker's</p>",
+   "option": {
+    "a": "<p>Contempt and admiration</p>",
+    "b": "<p>Hatred and pity</p>",
+    "c": "<p>Contempt and disregard</p>",
+    "d": "<p>Disregard and pity</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The speaker mocks the person as not fully a man or a boy.</p><p>That shows contempt through the insulting comparison.</p><p>The speaker also says he is “well-favoured,” meaning good-looking.</p><p>That part shows admiration.</p><p>Both feelings appear together in the description.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>Not yet old enough for a man, nor young enough for a boy; as a squash is before 't is almost an apple; 't is with him in standing water, between boy and man. </p><p>He is very well-favoured, and he speaks very shrewishly; one would think his mother's milk were scarce out of him.</p>"
+  },
+  {
+   "id": "jambpro_literature_43357",
+   "question": "<p>The traditional verse form of speech as dialogue in Twelfth Night is used to symbolize the</p>",
+   "option": {
+    "a": "<p>Impressiveness of the character</p>",
+    "b": "<p>Distinction between verse and prose</p>",
+    "c": "<p>Function of poetry in the play</p>",
+    "d": "<p>Traditionlity of the play</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In Twelfth Night, verse is often used by important or serious characters.</p><p>It makes the speech sound more elevated and powerful than normal talk.</p><p>So the verse dialogue helps show the character’s status and dignity.</p><p>That is why it symbolizes impressiveness</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on William Shakespeare's Twelfth Night."
+  },
+  {
+   "id": "jambpro_literature_43358",
+   "question": "<p>Twelfth Night is preoccupied with the juxtaposition of</p>",
+   "option": {
+    "a": "<p>Death and disappointment</p>",
+    "b": "<p>Appearance and reality</p>",
+    "c": "<p>Life and disappointment</p>",
+    "d": "<p>Love and death</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In Twelfth Night, many things are not what they seem.</p><p>Characters disguise themselves and others get confused by what they see.</p><p>This creates mix-ups between the real truth and the fake appearance.</p><p>That is why the play focuses on appearance versus reality.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on William Shakespeare's Twelfth Night."
+  },
+  {
+   "id": "jambpro_literature_43375",
+   "question": "<p>The technique in which both the stage and the auditorium are involved in a lay production is called</p>",
+   "option": {
+    "a": "<p>Theatre of the absurd</p>",
+    "b": "<p>Role-playing</p>",
+    "c": "<p>Audience participation</p>",
+    "d": "<p>Total theatre</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Total theatre uses many theatrical elements and also uses the whole space.</p><p>It can involve actors moving into the auditorium, not only the stage.</p><p>This makes the audience feel part of the action.</p><p>The stage and auditorium are both used in total theatre.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_43385",
+   "question": "<p>Browning's My Last Duchess apparently shows the Duke's</p>",
+   "option": {
+    "a": "<p>Hatred for common love</p>",
+    "b": "<p>Desire to marry beautiful women</p>",
+    "c": "<p>Appreciation of works of art</p>",
+    "d": "<p>Praise of Fra Pandolf</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Duke spends time talking about the painting of the Duchess.</p><p>He proudly shows the artwork to the visitor.</p><p>This makes it look like he values art and beautiful objects.</p><p>The poem apparently shows his appreciation of art.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected poems."
+  },
+  {
+   "id": "jambpro_literature_43388",
+   "question": "<p>In Rubadiri''s ''<mark>Stanley Meets Mutesa</mark>'', the poet portrays the hardship experienced by the explorer's party through</p>",
+   "option": {
+    "a": "<p>Visual and verbal images</p>",
+    "b": "<p>Visual and tactile images</p>",
+    "c": "<p>Olfactory and visual images</p>",
+    "d": "<p>Auditory and olfactory images</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The poem shows what the journey looked like through clear pictures.</p><p>It also shows what it felt like through pain, strain, and harsh conditions.</p><p>That is tactile imagery because it relates to touch and physical feeling.</p><p>Hardship is portrayed mainly through visual and tactile images.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_43389",
+   "question": "<p>John Keats' 'Ode on a Grecian Urn' expresses the idea that</p>",
+   "option": {
+    "a": "<p>The Grecian Urn is ancient</p>",
+    "b": "<p>The Grecian Urn is mysterious</p>",
+    "c": "<p>Every work of art is beautiful</p>",
+    "d": "<p>Life is long, art is longer</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The poem shows that human life ends, but art remains.</p><p>The scenes on the urn stay forever young and unchanged.</p><p>That is why the urn can still speak across many years.</p><p>The main idea is that art lasts longer than life.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected poems."
+  },
+  {
+   "id": "jambpro_literature_43391",
+   "question": "<p>In the lines above from Gray's '<mark>Elegy Written in a Country Churchyard</mark>', the imagery is</p>",
+   "option": {
+    "a": "<p>Of an approaching night in a rustic setting</p>",
+    "b": "<p>About a village under a curfew one night</p>",
+    "c": "<p>Of an approaching death in a village</p>",
+    "d": "<p>Of a man abandoned in his homeward journey</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The lines show evening coming with a bell sound and fading daylight.</p><p>The cows are going home and the farmer is walking tiredly.</p><p>These details paint a calm countryside scene as night approaches.</p><p>So the imagery is mainly about nightfall in a rural place.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p><b>'The curfew tolls the knell of parting day,</b></p><p><b> The lowing herd wind slowly o'er the lea, </b></p><p><b>The plowman homeward plods his weary way; </b></p><p><b>And leaves the world to darkness and to me.'</b></p>"
+  },
+  {
+   "id": "jambpro_literature_43394",
+   "question": "<p>In Oswald Mtshali's '<mark>Nightfall in Soweto</mark>', night</p>",
+   "option": {
+    "a": "<p>Drives man's enemy</p>",
+    "b": "<p>Fools man's enemy</p>",
+    "c": "<p>Hides man's enemy</p>",
+    "d": "<p>Aids man's enemy</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In the poem, night brings fear because danger increases in the dark.</p><p>Criminals and threats can move easily when people cannot see well.</p><p>So night is shown as helping the enemy to attack.</p><p>That is why night aids man’s enemy.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_43395",
+   "question": "<p>The diction of Femi Osofisan's Morountodun can be described as</p>",
+   "option": {
+    "a": "<p>&nbsp;Political and rhetorical</p>",
+    "b": "<p>Arrogant and condemnatory</p>",
+    "c": "<p>Urgent but apolitical</p>",
+    "d": "<p>Poetic but difficult</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The play talks about power, oppression, and social struggle.</p><p>Because of that, the language sounds like speeches and debates.</p><p>It tries to persuade and challenge people’s thinking.</p><p>The diction is political and rhetorical.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "The question is based on Femi Osofisan's Morountondun."
+  },
+  {
+   "id": "jambpro_literature_43399",
+   "question": "<p>The narrator in a prose work who is also a character is</p>",
+   "option": {
+    "a": "<p>Subjective narrator</p>",
+    "b": "<p>Objective narrator</p>",
+    "c": "<p>Omniscient narrator</p>",
+    "d": "<p>Participatory narrator</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A participatory narrator tells the story and also takes part in it.</p><p>This narrator speaks as someone inside the events.</p><p>That is different from an omniscient narrator who knows everything but may not be in the story.</p><p>So the narrator who is also a character is a participatory narrator.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_49224",
+   "question": "<p>In Niyi Osundare's \"They Too Are The Earth\", the musical effect is achieved by</p>",
+   "option": {
+    "a": "<p>Repetition</p>",
+    "b": "<p>Double rhymes</p>",
+    "c": "<p>Assonance</p>",
+    "d": "<p>End rhymes</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The poem achieves much of its musical quality through the repeated use of words, phrases, and structures.</p><p>This repetition creates rhythm and emphasis.</p><p>It also reinforces the poet's message about the dignity of labourers.</p><p>End rhymes are not a dominant feature of the poem.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_49225",
+   "question": "<p>The master in the passage is obviously in a state of</p>",
+   "option": {
+    "a": "<p>Labyrinth</p>",
+    "b": "<p>Drowning</p>",
+    "c": "<p>Forgetfulness</p>",
+    "d": "<p>Trance</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The General is not actually drowning.</p><p>He is deeply absorbed in meditation.</p><p>The phrase \"no longer of this world\" suggests a dreamlike or hypnotic state.</p><p>This condition is known as a trance.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>'Jose Palacios, his oldest servant, found him floating naked with his eyes open in the purifying waters of his bath and thought he had drowned. </p><p>He knew this was one of the many ways the General meditated, but the ecstasy in which he lay drifting seemed that of a man no longer of this world.'</p><p>Gabriel García Márquez, The General in His Labyrinth.</p>"
+  },
+  {
+   "id": "jambpro_literature_49226",
+   "question": "<p>The major theme of Thomas Gray's \"<mark>Elegy Written in a Country Churchyard</mark>\" is that death renders life</p>",
+   "option": {
+    "a": "<p>Meaningless for the rich</p>",
+    "b": "<p>Meaningful for the poor</p>",
+    "c": "<p>Meaningless for all</p>",
+    "d": "<p>Meaningful for all</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The poem emphasizes that death comes to everyone.</p><p>Neither wealth nor social status can prevent death.</p><p>The rich and the poor eventually share the same fate.</p><p>Human achievements lose their importance before death.</p><p>Hence, the poem suggests that death renders life meaningless for all.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_49227",
+   "question": "<p>The theme of Browning's \"My Last Duchess\" is</p>",
+   "option": {
+    "a": "<p>An aristocrat's marital problems</p>",
+    "b": "<p>The pitfalls of a duchess now dead</p>",
+    "c": "<p>An ambassador's personal life</p>",
+    "d": "<p>The pride and arrogance of an aristocrat</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Duke is proud, controlling, and obsessed with his status.</p><p>He cannot tolerate the Duchess's friendly nature.</p><p>His words reveal arrogance and a desire for absolute control.</p><p>The poem criticizes the abuse of power by the nobility.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_49228",
+   "question": "<p>In Keats' \"Ode on a Grecian Urn\", the recurrent use of the rhetorical question in the lines above suggests</p>",
+   "option": {
+    "a": "<p>Admiration and amazement</p>",
+    "b": "<p>Confusion and fear</p>",
+    "c": "<p>Shock and surprise</p>",
+    "d": "<p>Worry and sadness</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Keats asks several rhetorical questions while observing the urn.</p><p>These questions show his wonder at its beauty and mystery.</p><p>He is fascinated by the scenes depicted on the urn.</p><p>The questions express appreciation rather than fear or sadness.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_49229",
+   "question": "<p><mark>Come away, come away, death,</mark></p><p><i>And in sad cypress let me be laid...</i></p><p>In the lines, the character is</p>",
+   "option": {
+    "a": "<p>Expressing his unhappiness about death</p>",
+    "b": "<p>Expressing his preference for a cypress coffin</p>",
+    "c": "<p>Lamenting over his unreciprocated love</p>",
+    "d": "<p>Wishing for death to come</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The lines are from Twelfth Night.</p><p>The character feels heartbroken because his love is not returned.</p><p>His sorrow makes him speak of death.</p><p>The focus is on emotional pain caused by rejected love.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation."
+  },
+  {
+   "id": "jambpro_literature_49230",
+   "question": "<p>In Jack Mapanje's When This Carnival Finally Closes, the poet is describing the</p>",
+   "option": {
+    "a": "<p>Role of spirits in a carnival</p>",
+    "b": "<p>Preparation for a carnival</p>",
+    "c": "<p>Role of drumming and dancing in a carnival</p>",
+    "d": "<p>Role of sycophancy and bad leadership</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The poem is a criticism of political oppression and dictatorship.</p><p>The \"carnival\" symbolizes a corrupt political system.</p><p>Mapanje attacks those who praise and support bad leaders.</p><p>The poem exposes the effects of sycophancy in society.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_49231",
+   "question": "<p>Duke's statement to Cesario means that he should</p>",
+   "option": {
+    "a": "<p>Make trouble to see Olivia</p>",
+    "b": "<p>Jump the fence to see Olivia</p>",
+    "c": "<p>Shout to be seen and heard by Olivia</p>",
+    "d": "<p>Fortify himself against any denial to see Olivia</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Duke wants Cesario to persist in his mission.</p><p>He should not give up easily if Olivia refuses to see him.</p><p>The statement encourages determination and persistence.</p><p>It is not a literal instruction to shout or cause trouble.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>Duke:</p><p>Be clamorous, and leap all civil bounds,</p><p>Rather than make unprofited return.</p>"
+  },
+  {
+   "id": "jambpro_literature_49232",
+   "question": "<p>A primary ballad is associated with</p>",
+   "option": {
+    "a": "<p>Educated people</p>",
+    "b": "<p>Urban folk</p>",
+    "c": "<p>The Nomads</p>",
+    "d": "<p>Rural folk</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A primary ballad is an old traditional song passed by word of mouth.</p><p>It is usually made and shared by common people, not educated elites.</p><p>It often comes from villages and countryside life.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_49234",
+   "question": "<p>The reaction in the passage is that of</p>",
+   "option": {
+    "a": "<p>Rejection</p>",
+    "b": "<p>Anger</p>",
+    "c": "<p>Protest</p>",
+    "d": "<p>Nausea</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The speaker is shocked by a very unpleasant smell.</p><p>The immediate reaction is to close the bottle and spit.</p><p>These actions suggest physical discomfort and disgust.</p><p>Such a response is typical of nausea.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>\"When he gave me the bottle, and I opened it, I was shocked by the odour that hit my nose. </p><p>I immediately corked it again, and spat on the floor.\"</p><p>Isidore Okpewho, The Last Duty.</p>"
+  },
+  {
+   "id": "jambpro_literature_49235",
+   "question": "<p>The address to the sea in the lines is done by the use of</p>",
+   "option": {
+    "a": "<p>Personification</p>",
+    "b": "<p>Praise</p>",
+    "c": "<p>Symbolism</p>",
+    "d": "<p>Apostrophe</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Apostrophe is a literary device in which a speaker directly addresses a person, object, or idea.</p><p>In the poem, the sea is directly addressed as if it can hear and respond.</p><p>The poet speaks to the sea rather than merely describing it.</p><p>This direct address is the main feature of apostrophe.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>\"Symbol of fruitfulness, symbol of barrenness</p><p>Mother and destroyer, the calm and the storm!</p><p>Life and desire and dreams and death\"</p><p>Frank Collymore, Hymn to the Sea</p>"
+  },
+  {
+   "id": "jambpro_literature_49236",
+   "question": "<p>Tanure Ojaide's <mark>The Owl Wakes Us</mark> portrays a society that is</p>",
+   "option": {
+    "a": "<p>Unstable</p>",
+    "b": "<p>Hunted by the owl</p>",
+    "c": "<p>Gripped with fear</p>",
+    "d": "<p>Peaceful</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In many African cultures, the owl is associated with bad omens.</p><p>The poem uses the owl as a symbol of fear and anxiety.</p><p>Its presence creates an atmosphere of uncertainty and tension.</p><p>The society portrayed is troubled and afraid.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_49237",
+   "question": "<p>The tone of the poet is</p>",
+   "option": {
+    "a": "<p>Optimistic</p>",
+    "b": "<p>Supplicatory</p>",
+    "c": "<p>Sympathetic</p>",
+    "d": "<p>Piteous</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The poet acknowledges the suffering represented by the \"oily tears.\"</p><p>However, he expresses hope that the suffering will end.</p><p>The phrase \"Will one day be staunched, I swear!\" shows confidence in a better future.</p><p>This hopeful outlook creates an optimistic tone.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>\"Careened,</p><p>These oily tears</p><p>Dripping down the tears on your depressed face,</p><p>Will one day be staunched,</p><p>I swear!\"</p><p>Ibiwari Ikiriko, Oily Tears</p>"
+  },
+  {
+   "id": "jambpro_literature_49238",
+   "question": "<p>The character of Marshal in the play shows that</p>",
+   "option": {
+    "a": "<p>Human beings are selfless</p>",
+    "b": "<p>Human beings are the same</p>",
+    "c": "<p>Men love women</p>",
+    "d": "<p>Human beings love power</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Marshal enjoys control and authority.</p><p>He wants to dominate others.</p><p>His actions show a hunger for leadership.</p><p>He cares more about power than fairness.</p><p>This shows that human beings love power.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "The question is based on Femi Osofisan's Morountondun."
+  },
+  {
+   "id": "jambpro_literature_49239",
+   "question": "<p>Laye's stay with Uncle Mamadou reveals a lot about</p>",
+   "option": {
+    "a": "<p>His unwillingness to stay with his parents</p>",
+    "b": "<p>His affection for his uncle</p>",
+    "c": "<p>The strength of communal living in Africa</p>",
+    "d": "<p>The irresponsibility of his parents</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Laye lives with his uncle for some time.</p><p>The family bond remains strong and caring.</p><p>The community shares responsibility for children.</p><p>There is support and unity in the home.</p><p>This shows the strength of communal living in Africa.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on Camara Laye's The African child."
+  },
+  {
+   "id": "jambpro_literature_49240",
+   "question": "<p>The stanza is an example of a</p>",
+   "option": {
+    "a": "<p>Quatrain</p>",
+    "b": "<p>Free verse</p>",
+    "c": "<p>Couplet</p>",
+    "d": "<p>Limerick</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A quatrain is a stanza made up of four lines.</p><p>The lines given are exactly four.</p><p>They also follow a regular poetic structure.</p><p>So the stanza is a quatrain.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>Lift not the painted veil which those who live call life:</p><p> though unreal shapes be pictured there, </p><p>And it but mimic all we would believe</p><p> With colours idly spread - behind, lurk fear,'</p><p> P.B Shelley, Sonne</p>"
+  },
+  {
+   "id": "jambpro_literature_49241",
+   "question": "<p>The force of the speech is sustained on</p>",
+   "option": {
+    "a": "<p>Delivery</p>",
+    "b": "<p>Musicality</p>",
+    "c": "<p>Repetition</p>",
+    "d": "<p>Oratory</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The word \"asleep\" is repeated several times in the passage.</p><p>This repetition emphasizes the speaker's message about carelessness and false security.</p><p>It gives the speech rhythm and makes the idea more memorable.</p><p>The effectiveness of the speech depends largely on this repeated expression.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>\"We have been asleep, Mr. Speaker, my fellow citizens; asleep in our dream of security! Asleep in our well-meaning, sportsmanlike way of wishing the other fellow well.</p><p> Asleep in the false security of accepting all men of goodwill who would be free as men of honor.\"</p><p>Ralph Ellison, Juneteenth.</p>"
+  },
+  {
+   "id": "jambpro_literature_49242",
+   "question": "<p>The images set in the lines are of</p>",
+   "option": {
+    "a": "<p>The days of Noah</p>",
+    "b": "<p>Rain and flood in June</p>",
+    "c": "<p>Discomfort and likely destruction</p>",
+    "d": "<p>An animal, insects and fun</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The poem describes continuous rain and a persistent storm.</p><p>The storm is compared to a restless dog, suggesting uneasiness and danger.</p><p>The people are compared to fleas, showing their helplessness before nature.</p><p>These images create a sense of discomfort and the threat of destruction.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>\"For seven days it rained that June;</p><p>A storm half out to sea kept turning around like a dog trying to settle himself on a rug;</p><p>We were the fleas that complained in his hair.\"</p><p>John Updike, Wash</p>"
+  },
+  {
+   "id": "jambpro_literature_49243",
+   "question": "<p>From the passage, Thomas Gradgrind is</p>",
+   "option": {
+    "a": "<p>Dogmatic</p>",
+    "b": "<p>Hostile</p>",
+    "c": "<p>Theoretical</p>",
+    "d": "<p>Eloquent</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Gradgrind believes strictly in facts and rigid principles.</p><p>He refuses to consider any view different from his own.</p><p>The statement shows an inflexible and uncompromising attitude.</p><p>Such a person is described as dogmatic.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "Read the passage and answer the question.\n\n<p>\"Thomas Gradgrind, sir.</p><p> A man who proceeds upon the principle that two and two are four, and nothing over, and who is not to be talked into allowing for anything over.\"</p><p>Charles Dickens, Hard Times</p>"
+  },
+  {
+   "id": "jambpro_literature_49244",
+   "question": "<p>The war in Femi Osofisan's Morountondun symbolizes the struggle between the</p>",
+   "option": {
+    "a": "<p>Capitalists and the socialists</p>",
+    "b": "<p>Bourgeoisie and the proletariat</p>",
+    "c": "<p>Market women and the men</p>",
+    "d": "<p>Farmers and the consumer</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Morountodun is based on the Agbekoya peasant uprising in Western Nigeria.</p><p>The conflict represents the struggle between the wealthy ruling class and the oppressed peasants.</p><p>In Marxist terms, these groups are the bourgeoisie and the proletariat.</p><p>The play highlights issues of exploitation, class conflict, and resistance.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on Femi Osofisan's Morountondun."
+  },
+  {
+   "id": "jambpro_literature_49245",
+   "question": "<p>Laye's first-person narrative technique</p>",
+   "option": {
+    "a": "<p>Makes the work very humorous</p>",
+    "b": "<p>Makes his work less realistic</p>",
+    "c": "<p>Quickens the tempo of his narrative</p>",
+    "d": "<p>Makes his story more believable</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In The African Child, the story is told from the author's personal point of view.</p><p>The reader experiences events directly through Laye's eyes.</p><p>This creates a sense of authenticity and realism.</p><p>As a result, the narrative becomes more convincing and believable.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on Camara Laye's The African child."
+  },
+  {
+   "id": "jambpro_literature_49246",
+   "question": "<p>The setting of The African Child is a kingdom with</p>",
+   "option": {
+    "a": "<p>Islamic and modern traditions</p>",
+    "b": "<p>Pre-Islamic and Islamic traditions</p>",
+    "c": "<p>Pre-Islamic traditions</p>",
+    "d": "<p>Pre-Islamic and modern traditions</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In The African Child, the society reflects both traditional African customs and Islamic influences.</p><p>The people observe indigenous cultural practices alongside Islamic beliefs and education.</p><p>This blend shapes the lifestyle and values of the community.</p><p>The setting therefore combines pre-Islamic and Islamic traditions.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on Camara Laye's The African child."
+  },
+  {
+   "id": "jambpro_literature_49247",
+   "question": "<p>From the tone of Wole Soyinka's Telephone Conversation, the two persons talking hold each other in</p>",
+   "option": {
+    "a": "<p>Mutual suspicion</p>",
+    "b": "<p>Deep affection</p>",
+    "c": "<p>High esteem</p>",
+    "d": "<p>Outright contempt</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The conversation is tense because of racial prejudice.</p><p>The landlady is suspicious of the speaker because of his skin colour.</p><p>The speaker also becomes cautious and distrustful.</p><p>Both participants are wary of each other.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_49249",
+   "question": "<p>The rhyming pattern in the last stanza of Okigbo' s Hurrah for Thunder' makes the stanza</p>",
+   "option": {
+    "a": "<p>An octave</p>",
+    "b": "<p>A quatrain</p>",
+    "c": "<p>A couplet</p>",
+    "d": "<p>A sestet</p>"
+   },
+   "answer": "c",
+   "solution": "<p>'Hurrah for Thunder' ends with two rhyming lines: 'If I don't learn to shut my mouth I'll soon go to hell, / I, Okigbo, town-crier, together with my iron bell.' Two rhyming lines (hell/bell) form a couplet, not a sestet.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on selected African and Non-African poems."
+  },
+  {
+   "id": "jambpro_literature_49251",
+   "question": "<p>The marriage of Adah and Francis collapses because of</p>",
+   "option": {
+    "a": "<p>Adah's unfaithfulness to Francis</p>",
+    "b": "<p>The influence of British culture</p>",
+    "c": "<p>Adah's desire for personal fulfilment</p>",
+    "d": "<p>External pressures on the couple</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In Second-Class Citizen, Adah and Francis face financial difficulties, cultural conflicts, and family pressures.</p><p>Francis is unsupportive of Adah's ambitions and education.</p><p>These challenges place great strain on their relationship.</p><p>The marriage eventually breaks down because of these external pressures and conflicts.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "literature",
+   "section": "This question is based on Buchi Emecheta's Second class citizen."
+  }
+ ]
+}

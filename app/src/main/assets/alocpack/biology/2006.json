@@ -2,7 +2,7 @@
  "subject": "biology",
  "year": 2006,
  "fetchedAt": "2026-12-02T11:03:34.345744+00:00",
- "count": 32,
+ "count": 71,
  "data": [
   {
    "id": "9f8b29fd-b1b6-4991-ac52-09666423ed99",
@@ -511,6 +511,630 @@
    },
    "answer": "b",
    "solution": "",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39746",
+   "question": "<p>Night-blindness results from a deficiency of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Vitamin E</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Vitamin A</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Vitamin K</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Vitamin C</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Night-blindness (difficulty seeing in dim light) happens when the body lacks vitamin A, which is needed to make rhodopsin, a pigment in the retina that helps you see in the dark.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39748",
+   "question": "<p>An increase in air pressure in the lungs is due to the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Increase in the volume of the thoracic cavity</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Upward movement of the ribs</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Relaxation of the diaphragm</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Contraction of the intercostal muscles</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When the diaphragm relaxes, it moves upward, reducing the volume of the thoracic cavity and lungs. Smaller volume → higher air pressure, so pressure in the lungs increases.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39749",
+   "question": "<p>One basic similarity between the nervous and endocrine systems is that they both</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Produce widespread effects</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Transmit very fast impulses</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Involve the use of chemical substances</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Produce a precise and short-lived effect</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Both systems use chemicals to communicate; the nervous system uses neurotransmitters, while the endocrine system uses hormones.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39751",
+   "question": "<p>A unique characteristic of the cervical vertebrae is the presence of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Large centrum</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Long transverse processes</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Zgapophysis</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Vertebrartarial canal</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Cervical vertebrae have a special opening in the transverse process called the vertebrarterial canal (foramen transversarium), which allows the vertebral artery to pass to the brain.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39752",
+   "question": "<p>In a rabbit, the chamber of the heart that receives oxygenated blood from the lungs is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Left ventricle</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Left auricle</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Right ventricle</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Right auricle</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Oxygenated blood returns from the lungs through the pulmonary veins and enters the left auricle/left atrium first before moving into the left ventricle.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39753",
+   "question": "<p>The formation of water in the tissue respiration results from the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Breakdown of water molecules</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Reduction of oxygen by hydrogen</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Reduction of carbon(IV) oxide</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Combination of water molecules</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>In tissue (cellular) respiration, oxygen acts as the final hydrogen/electron acceptor and is reduced by hydrogen to form water (H<sub>2</sub>O).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39755",
+   "question": "<p>Which of the following produces both hormones and enzymes</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Ileum</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pancreas</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Gall bladder</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Kidney</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The pancreas produces digestive enzymes (pancreatic juice) and also produces hormones like insulin and glucagon for blood sugar control.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39756",
+   "question": "<p>The mammalian vein, which starts with and ends in a capillary network, is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pulmonary vein</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Mesenteric vein</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Renal vein</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Hepatic portal vein</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The hepatic portal vein begins in the capillaries of the intestine (absorbing nutrients) and ends in the capillaries (sinusoids) of the liver, so it links two capillary networks.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39761",
+   "question": "<p>The intensity of competition among animals in a given area will increase with</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">An increase in the frequency of disease outbreaks</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">An increase in population size</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">A decrease in immigration rate</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">An increase in the emigration rate</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>More animals in the same area means more demand for limited resources (food, space, mates), so competition becomes stronger.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39763",
+   "question": "<p>The role of the Golgi complex in an eukaryotic cell is to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Conduct ions in and out of the cells</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Transport genetic materials out of the cell</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Provide an attachment for ribosomal granules</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Transport organic materials in and out of the cells</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Golgi apparatus modifies, packages, and ships proteins/lipids (organic materials) in vesicles for secretion or delivery to other parts of the cell.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39765",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The evidence that supports the advancement of ferns over mosses is derived from</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Comparative anatomy</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Molecular records</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Biochemical similarities</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Physiological records</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Comparing their structures shows ferns are more advanced because they have vascular tissues (xylem &amp; phloem) and true roots, stems, and leaves, unlike mosses.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39767",
+   "question": "<p>One primitive feature of the coelenterates is the possession of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">A dorsal mouth</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Radial symmetry</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Bilateral symmetry</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">A false foot</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Coelenterates (cnidarians like hydra and jellyfish) are considered primitive because they show radial symmetry, body parts arranged around a central axis, rather&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">than the more advanced bilateral symmetry.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39768",
+   "question": "<p>A characteristic that best exemplifies the evolutionary advancement of mammals over other vertebrates is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Viviparous mode of reproduction</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Possession of paired limbs</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Terrestrial mode of life</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Possession of a heart</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Most mammals are viviparous, they give birth to live young and nourish the embryo internally (often via the placenta), which increases survival compared to egg-laying in many other vertebrates.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39769",
+   "question": "<p>The causative agent of typhoid fever is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Salmonella</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Entamoeba</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Escherichia</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Shigella</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Typhoid fever is caused by the bacterium Salmonella typhi (a type of Salmonella).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39770",
+   "question": "<p>Grasses recover quickly from bushfires in the savanna because of their</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Perennating organs</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Rapid growth rate</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Fibrous roots</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Succulent stems</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Grasses survive fires because their perennating organs (buds at the base/underground parts like rhizomes) are protected from heat and can quickly sprout again after the fire.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39772",
+   "question": "<p>The soil type that contains nutrients that are not readily available for plants is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Alluvial</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Clayey</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Sandy</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Loamy</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Clayey soil holds lots of mineral nutrients tightly on its fine particles, so many nutrients are not easily released (not readily available) for plant uptake.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39773",
+   "question": "<p>A population that doubles in size at constant intervals is an indication of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Sigmoid growth</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Exponential growth</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Population explosion</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Rapid growth</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>If a population doubles at regular intervals, it’s following an exponential (geometric) growth pattern, typical when resources are not limiting.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39774",
+   "question": "<p>Hassan and Hussain are identical twins, but Hassan grows taller and fatter than Hussain. This is probably because</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Hassan inherits genes for tallness and fatness from the father</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">They have dissimilar genotypes</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Hussain is endowed with genes for shortness and thinness</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">They are raised in different environments</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Identical twins have the same genotype, so differences like height and body size are usually due to environmental factors (diet, health, lifestyle, activity, etc.).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39775",
+   "question": "<p>The organ through which the embryo receives food, water, and oxygen is labelled</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">III</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">IV</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">II</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Label IV points to the placenta, the organ through which the embryo receives food/nutrients, water, and oxygen (via the mother’s blood) and also removes wastes.</p>",
+   "image": "images/jambpro_biology_6c25bbcc709ad292.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39776",
+   "question": "<p>Mammals are capable of producing hypertonic urine mainly because of reabsorption in the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Bowman's capsule</span></p>",
+    "b": "<span style=\"color: rgb(235, 237, 242); letter-spacing: 0.4992px;\">Urethra</span>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Ureter</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Loop of Henle</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Loop of Henle creates a high salt concentration in the kidney medulla (counter-current mechanism)</p><p>So more water is reabsorbed, allowing mammals to produce hypertonic (concentrated) urine.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39777",
+   "question": "<p>Using the diagram, sexual reproduction is illustrated in</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">II</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">III</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">IV</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Diagram III shows conjugation (two unicellular organisms joining to exchange genetic material), </p><p>This is a form of sexual reproduction.</p>",
+   "image": "images/jambpro_biology_160a2895cafc6e95.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39778",
+   "question": "<p>Using the diagram, A plant that exhibits the type of reproduction shown in IV is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cola</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ginger</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Bryophyllum</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Sugar cane</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Diagram IV shows vegetative reproduction by leaf buds/plantlets growing from the leaf margin</p><p>This is a characteristic feature of Bryophyllum.</p>",
+   "image": "images/jambpro_biology_160a2895cafc6e95.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39779",
+   "question": "<p>Using the diagram, the part labelled IV is for</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Excretion</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Nourishment</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Protection</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Respiration</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The part labelled IV is the placenta,</p><p>Also its main role is to supply the embryo with nutrients (food) and water from the mother (and it also helps in gas exchange and waste removal).</p>",
+   "image": "images/jambpro_biology_bc7f96ce045b0067.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39780",
+   "question": "<p>The diagram represents the structure of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Proteins</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Chromosomes</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">RNA</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">DNA</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The diagram shows a double helix (two intertwined strands with “rungs” as base pairs)</p><p>This is the characteristic structure of DNA.</p>",
+   "image": "images/jambpro_biology_73cd421f809c6d5a.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39781",
+   "question": "<p>In the diagram, the part labelled I represents the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Base pairs</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ribose sugar</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Phosphate linkage</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Deoxyribose sugar</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Label I points to the “rungs” inside the DNA double helix</p><p>These are paired nitrogenous bases (A–T and C–G) called base pairs.</p>",
+   "image": "images/jambpro_biology_73cd421f809c6d5a.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39782",
+   "question": "<p>In the diagram, the change in the length of the neck of the giraffes shown was brought about by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Geographical isolation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Predation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Symbiosis</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Natural selection</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Giraffes with slightly longer necks could reach more food, survive better, and produce more offspring—so over generations, long necks became more common (natural selection).</p>",
+   "image": "images/jambpro_biology_67f1c418798b385a.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39783",
+   "question": "<p>In the diagram, the variation illustration is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Discontinuous</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Morphological</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Physiological</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Biochemical</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The variation shown is in body structure (neck length), which is a morphological variation.</p>",
+   "image": "images/jambpro_biology_67f1c418798b385a.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39784",
+   "question": "<p>In the diagram, the economic importance of the larva is that it</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Is eaten by birds</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Develop into a moth</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Resembles the plant on which it lives</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Feeds on the leaves of crops</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The larva is a crop pest—it eats the leaves,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">reducing photosynthesis and damaging crop yield, which is its main economic importance.</span></p>",
+   "image": "images/jambpro_biology_36cef3c23b3e0667.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39785",
+   "question": "<p>In the diagram, the type of adaptation shown in the larva is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Mimicry</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Countershading</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Flash colouration</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Disruptive colouration</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The larva resembles the plant/leaf it lives on, helping it avoid predators</p><p>This is mimicry (camouflage by resembling another object).</p>",
+   "image": "images/jambpro_biology_36cef3c23b3e0667.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39786",
+   "question": "<p>In the diagram, the maxillary palp is labelled?</p>",
+   "option": {
+    "a": "<p>II</p>",
+    "b": "<p>IV</p>",
+    "c": "<p>I</p>",
+    "d": "<p>III</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The maxillary palp is a mouthpart attached to the maxilla, used for sensing and handling food.</p><p> In the diagram, this structure is shown and labelled III.</p>",
+   "image": "images/jambpro_biology_6cb2cb4bfde1da9d.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39787",
+   "question": "<p>In the diagram, the structure labelled I is sensitive to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Light and touch</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Chemicals only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Light only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Chemicals and touch</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The structure labelled I is the antenna</p><p>This functions as a sensory organ and is sensitive to chemical stimuli (smell) and touch.</p>",
+   "image": "images/jambpro_biology_6cb2cb4bfde1da9d.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39788",
+   "question": "<p>In the diagram, A unique characteristic that distinguishes the class of vertebrates represented from other vertebrates is the presence of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Two limbs</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Scales on the lower legs</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">A pair of wings</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">A covering of feathers</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The diagram represents a bird (Aves)&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">And feathers are a unique feature found only in birds among all vertebrates.</span></p>",
+   "image": "images/jambpro_biology_73074c8009aff53b.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39789",
+   "question": "<p>In the diagram, the structures used for offense and defense are labelled</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I and IV</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I and II</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">II and III</span></p>",
+    "d": "<p>III and IV</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In the diagram, II is the beak and I the claws; III is the comb and IV the tail. A cockerel attacks and defends itself with its beak and its claws, so the structures used for offence and defence are I and II.</p>",
+   "image": "images/jambpro_biology_73074c8009aff53b.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39790",
+   "question": "<p>The main purpose of establishing shelter belts in the Sahel region is to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Check desert encroachment</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Provide wood fuel</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Beautify the region</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Break the harmattan wind</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Shelter belts (rows of trees) are planted in the Sahel mainly to reduce wind erosion</p><p> conserve soil moisture, and stop the spread of desert conditions.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39791",
+   "question": "<p>In the diagram, which of the following can be decided from the distribution?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Species II is found only in locations where it rains all year round</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Species III increases in number as rainfall increases</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The distribution of species IV is not dependent on rainfall</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Species I thrives under conditions of moderate to high rainfall</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>From the graph, species I shows high population numbers across moderate to high rainfall values</p><p>indicating it thrives best under those rainfall conditions.</p>",
+   "image": "images/jambpro_biology_339950d026bade51.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39792",
+   "question": "<p>In the diagram, the species whose distribution is not affected by rainfall is</p>",
+   "option": {
+    "a": "<p>II</p>",
+    "b": "<p>IV</p>",
+    "c": "<p>I</p>",
+    "d": "<p>III</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Species II shows a horizontal distribution line on the graph</p><p>this means its population size remains constant despite changes in rainfall. </p><p>This indicates that its distribution is not affected by rainfall.</p>",
+   "image": "images/jambpro_biology_339950d026bade51.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39793",
+   "question": "<p>In the diagram, the importance of the association to the fungus is that it obtains</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">A partner for reproduction</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Anchorage from the algea</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Oxygen and carbohydrates from the algae</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Water and mineral salts from the algae</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The diagram shows a lichen (an association between a fungus and an alga).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The alga photosynthesizes, supplying the fungus with carbohydrates (food) and oxygen, while the fungus provides protection and support.</span></p>",
+   "image": "images/jambpro_biology_18926e9de60f3e2e.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39794",
+   "question": "<p>In the diagram, the association illustrated demonstrates</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Parasitism</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Commensalism</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Saprophytism</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Mutualism</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The diagram shows a lichen (fungus + alga). </p><p>Both benefit: the alga provides food (carbohydrates), while the fungus provides protection, water, and minerals—so it is mutualism.</p>",
+   "image": "images/jambpro_biology_18926e9de60f3e2e.jpg",
+   "examyear": "2006",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39795",
+   "question": "<p>A tissue can best be defined as</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">An aggregate of similar cells</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">An aggregate of cells performing a similar function</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">An aggregate of similar cells performing the same function</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">A mixture of different cell types performing the same function</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A tissue is a group of similar cells that work together to carry out one specific function</p><p> (e.g., muscle cells for contraction).</p>",
    "image": null,
    "examyear": "2006",
    "subject": "biology",

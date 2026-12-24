@@ -7,29 +7,54 @@ import androidx.room.Query
 import androidx.room.Transaction
 import kotlinx.coroutines.flow.Flow
 
+/**
+ * Reusable SQL predicate for questions that are safe to show, count or grade.
+ * Legacy ALOC rows with a blank option (or an invalid answer key) stay in the
+ * table untouched for cleanup/auditing, but are hidden from every student-facing
+ * query, total and search path.
+ */
+object QuestionSqlPredicate {
+    private const val WS = "' ' || CHAR(9) || CHAR(10) || CHAR(13)"
+
+    // SQLite TRIM only removes spaces by default, so strip ASCII tab/LF/CR too.
+    const val USABLE =
+        "TRIM(optionA, $WS) != '' AND TRIM(optionB, $WS) != '' AND " +
+            "TRIM(optionC, $WS) != '' AND TRIM(optionD, $WS) != '' " +
+            "AND LOWER(TRIM(correctOption, $WS)) IN ('a','b','c','d')"
+}
+
 @Dao
 interface QuestionDao {
     @Query(
-        """
-        SELECT subject,
-               COUNT(*) AS totalCount,
-               SUM(CASE WHEN source = 'ALOC' THEN 1 ELSE 0 END) AS alocCount,
-               SUM(CASE WHEN source = 'AI_DRILL' THEN 1 ELSE 0 END) AS aiCount
-        FROM questions
-        GROUP BY subject
-        """
+        "SELECT subject, " +
+            "COUNT(*) AS totalCount, " +
+            "SUM(CASE WHEN source = 'ALOC' THEN 1 ELSE 0 END) AS alocCount, " +
+            "SUM(CASE WHEN source = 'AI_DRILL' THEN 1 ELSE 0 END) AS aiCount " +
+            "FROM questions " +
+            "WHERE " + QuestionSqlPredicate.USABLE + " " +
+            "GROUP BY subject"
     )
     fun observeSubjectCounts(): Flow<List<SubjectCountTuple>>
 
-    @Query("SELECT * FROM questions WHERE subject = :subject ORDER BY createdAt DESC")
+    @Query(
+        "SELECT * FROM questions WHERE subject = :subject AND " +
+            QuestionSqlPredicate.USABLE +
+            " ORDER BY createdAt DESC"
+    )
     suspend fun getQuestionsForSubject(subject: String): List<QuestionEntity>
 
-    @Query("SELECT * FROM questions WHERE subject = :subject AND year = :year ORDER BY createdAt DESC")
+    @Query(
+        "SELECT * FROM questions WHERE subject = :subject AND year = :year AND " +
+            QuestionSqlPredicate.USABLE +
+            " ORDER BY createdAt DESC"
+    )
     suspend fun getQuestionsForSubjectYear(subject: String, year: String): List<QuestionEntity>
 
     /** Cached ALOC questions tagged into a JAMB syllabus topic. */
     @Query(
-        "SELECT * FROM questions WHERE subject = :subject AND source = 'ALOC' AND topic = :topic ORDER BY createdAt DESC"
+        "SELECT * FROM questions WHERE subject = :subject AND source = 'ALOC' AND topic = :topic AND " +
+            QuestionSqlPredicate.USABLE +
+            " ORDER BY createdAt DESC"
     )
     suspend fun getPastQuestionsForTopic(subject: String, topic: String): List<QuestionEntity>
 
@@ -39,6 +64,7 @@ interface QuestionDao {
         SELECT year, COUNT(*) AS questionCount
         FROM questions
         WHERE source = 'ALOC' AND year != ''
+          AND """ + QuestionSqlPredicate.USABLE + """
         GROUP BY year
         ORDER BY year DESC
         """
@@ -51,16 +77,17 @@ interface QuestionDao {
         SELECT year, COUNT(*) AS questionCount
         FROM questions
         WHERE source = 'ALOC' AND subject IN (:subjects) AND year != ''
+          AND """ + QuestionSqlPredicate.USABLE + """
         GROUP BY year
         ORDER BY year DESC
         """
     )
     fun observeAlocYearCountsForSubjects(subjects: List<String>): Flow<List<YearCountTuple>>
 
-    @Query("SELECT * FROM questions WHERE id IN (:ids)")
+    @Query("SELECT * FROM questions WHERE id IN (:ids) AND " + QuestionSqlPredicate.USABLE)
     suspend fun getQuestionsByIds(ids: List<String>): List<QuestionEntity>
 
-    @Query("SELECT * FROM questions WHERE id = :id LIMIT 1")
+    @Query("SELECT * FROM questions WHERE id = :id AND " + QuestionSqlPredicate.USABLE + " LIMIT 1")
     suspend fun getQuestionById(id: String): QuestionEntity?
 
     @Query(
@@ -68,13 +95,18 @@ interface QuestionDao {
         SELECT subject, topic, COUNT(*) AS questionCount, MAX(createdAt) AS latestCreatedAt
         FROM questions
         WHERE source = 'AI_DRILL' AND topic != ''
+          AND """ + QuestionSqlPredicate.USABLE + """
         GROUP BY subject, topic
         ORDER BY latestCreatedAt DESC
         """
     )
     fun observeAiDrillPacks(): Flow<List<AiDrillPackSummary>>
 
-    @Query("SELECT * FROM questions WHERE source = 'AI_DRILL' AND subject = :subject AND topic = :topic ORDER BY createdAt ASC")
+    @Query(
+        "SELECT * FROM questions WHERE source = 'AI_DRILL' AND subject = :subject AND topic = :topic AND " +
+            QuestionSqlPredicate.USABLE +
+            " ORDER BY createdAt ASC"
+    )
     suspend fun getAiDrillQuestions(subject: String, topic: String): List<QuestionEntity>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
@@ -83,13 +115,14 @@ interface QuestionDao {
     @Query("UPDATE questions SET aiExplanation = :explanation WHERE id = :id")
     suspend fun updateAiExplanation(id: String, explanation: String)
 
+    /** Raw ALOC rows for cleanup/auditing — intentionally unfiltered. */
     @Query("SELECT * FROM questions WHERE source = 'ALOC'")
     suspend fun getAllAlocQuestions(): List<QuestionEntity>
 
     @Query("DELETE FROM questions WHERE id IN (:ids)")
     suspend fun deleteQuestionsByIds(ids: List<String>)
 
-    @Query("SELECT COUNT(*) FROM questions")
+    @Query("SELECT COUNT(*) FROM questions WHERE " + QuestionSqlPredicate.USABLE)
     suspend fun countTotal(): Int
 
     /**
@@ -102,6 +135,7 @@ interface QuestionDao {
         """
         SELECT * FROM questions
         WHERE (:subject = '' OR subject = :subject)
+          AND """ + QuestionSqlPredicate.USABLE + """
           AND (
             questionHtml LIKE :pattern ESCAPE '\'
             OR optionA LIKE :pattern ESCAPE '\'
@@ -155,10 +189,12 @@ interface MistakeDao {
     /** Weak topics for the AI coach: unmastered mistakes grouped by subject + topic. */
     @Query(
         """
-        SELECT subject, topic, COUNT(*) AS questionCount
-        FROM mistake_entries
-        WHERE mastered = 0 AND topic != ''
-        GROUP BY subject, topic
+        SELECT m.subject AS subject, m.topic AS topic, COUNT(*) AS questionCount
+        FROM mistake_entries m
+        INNER JOIN questions q ON q.id = m.questionId
+        WHERE m.mastered = 0 AND m.topic != ''
+          AND """ + QuestionSqlPredicate.USABLE + """
+        GROUP BY m.subject, m.topic
         ORDER BY questionCount DESC
         LIMIT :limit
         """
@@ -168,10 +204,12 @@ interface MistakeDao {
     /** Unmastered mistake totals per subject for the AI coach context. */
     @Query(
         """
-        SELECT subject, COUNT(*) AS questionCount
-        FROM mistake_entries
-        WHERE mastered = 0
-        GROUP BY subject
+        SELECT m.subject AS subject, COUNT(*) AS questionCount
+        FROM mistake_entries m
+        INNER JOIN questions q ON q.id = m.questionId
+        WHERE m.mastered = 0
+          AND """ + QuestionSqlPredicate.USABLE + """
+        GROUP BY m.subject
         ORDER BY questionCount DESC
         """
     )
@@ -222,16 +260,34 @@ interface ExamHistoryDao {
 
 @Dao
 interface BookmarkDao {
-    @Query("SELECT * FROM bookmarked_questions ORDER BY savedAt DESC")
+    @Query(
+        "SELECT b.* FROM bookmarked_questions b " +
+            "INNER JOIN questions q ON q.id = b.questionId " +
+            "WHERE " + QuestionSqlPredicate.USABLE + " " +
+            "ORDER BY b.savedAt DESC"
+    )
     fun observeBookmarks(): Flow<List<BookmarkedQuestionEntity>>
 
-    @Query("SELECT * FROM bookmarked_questions WHERE subject = :subject ORDER BY savedAt DESC")
+    @Query(
+        "SELECT b.* FROM bookmarked_questions b " +
+            "INNER JOIN questions q ON q.id = b.questionId " +
+            "WHERE b.subject = :subject AND " + QuestionSqlPredicate.USABLE + " " +
+            "ORDER BY b.savedAt DESC"
+    )
     suspend fun getBookmarksForSubject(subject: String): List<BookmarkedQuestionEntity>
 
-    @Query("SELECT questionId FROM bookmarked_questions")
+    @Query(
+        "SELECT b.questionId FROM bookmarked_questions b " +
+            "INNER JOIN questions q ON q.id = b.questionId " +
+            "WHERE " + QuestionSqlPredicate.USABLE
+    )
     suspend fun getBookmarkedIds(): List<String>
 
-    @Query("SELECT COUNT(*) FROM bookmarked_questions")
+    @Query(
+        "SELECT COUNT(*) FROM bookmarked_questions b " +
+            "INNER JOIN questions q ON q.id = b.questionId " +
+            "WHERE " + QuestionSqlPredicate.USABLE
+    )
     fun observeBookmarkCount(): Flow<Int>
 
     @Query("SELECT 1 FROM bookmarked_questions WHERE questionId = :questionId LIMIT 1")

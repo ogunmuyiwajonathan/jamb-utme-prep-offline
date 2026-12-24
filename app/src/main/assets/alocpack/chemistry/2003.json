@@ -1,0 +1,696 @@
+{
+ "subject": "chemistry",
+ "year": 2003,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 43,
+ "data": [
+  {
+   "id": "jambpro_chemistry_42293",
+   "question": "<p>What volume of oxygen is produced from the decomposition of 2 mole of KCIO<sub>3&nbsp;</sub>at s.t.p?</p><p>[Molar volume of a gas at s.t.p = 22.4 dm<sup>3</sup>]</p>",
+   "option": {
+    "a": "<p>22.4 dm<sup>3</sup></p>",
+    "b": "<p>&nbsp;33.6 dm<sup>3</sup></p>",
+    "c": "<p>&nbsp;44.8 dm<sup>3</sup></p>",
+    "d": "<p>67.2 dm<sup>3</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The decomposition of potassium chlorate (KClO₃) follows the reaction:</p><p>2KClO<sub>3</sub>(s)→2KCl(s)+3O2<sub>2</sub>(g)</p><p>This means that 2 moles of KClO₃ produce 3 moles of oxygen gas (O₂).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p>2 moles of KClO₃ produce 3 moles of O₂.</p><p>Molar volume of a gas at standard temperature and pressure (s.t.p) is 22.4 dm³.</p><p>Thus, 3 moles of oxygen gas will have a volume of:</p><p>3mol × 22.4dm3 = 67.2dm<sup>3</sup></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42294",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which of the following is physical change?</span></p>",
+   "option": {
+    "a": "<p>Burning kerosene</p>",
+    "b": "<p>Freezing ice cream</p>",
+    "c": "<p>Exposing white phosphorus</p>",
+    "d": "<p>Dissolving calcium in water</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Freezing is a physical change because it only involves a change in the state of matter (from liquid to solid) without altering the chemical composition of the substance.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42295",
+   "question": "<p>What is the percentage by mass of oxygen in Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>.2H<sub>2</sub>O?</p><p>[Al = 27, S = 32, H = 1, O = 16]</p>",
+   "option": {
+    "a": "<p>14.29%</p>",
+    "b": "<p>25.39%</p>",
+    "c": "<p>50.79%</p>",
+    "d": "<p>59.25%</p>"
+   },
+   "answer": "d",
+   "solution": "<p>To calculate the percentage by mass of oxygen in Al₂(SO₄)₃·2H₂O, we need to find the total molar mass of the compound and the mass of oxygen within it.</p><p>Step 1: Molar Mass Calculation</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of Al₂(SO₄)₃·2H₂O</span></p><p>Al₂: 2 × 27 = 54</p><p>(SO₄)₃: 3 × (32 + 4 × 16) = 3 × (32 + 64) = 3 × 96 = 288</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2H₂O: 2 × (2 × 1 + 16) = 2 × (2 + 16) = 2 × 18 = 36</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total molar mass = 54 + 288 + 36 = 378 g/mol</span></p><p>Step 2: Mass of Oxygen</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxygen atoms in Al₂(SO₄)₃·2H₂O:</span></p><p>In (SO₄)₃: 3 × (4 × 16) = 3 × 64 = 192 g of oxygen</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In 2H₂O: 2 × 16 = 32 g of oxygen</span></p><p>Total oxygen mass = 192 + 32 = 224 g</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3: Percentage of Oxygen by Mass</span></p><p>Percentage of oxygen = (Mass of oxygen / Molar mass) × 100</p><p></p><p>= (224 / 378) × 100 = 59.25%</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42296",
+   "question": "<p>The filter in the cigarette reduces the nicotine content by</p>",
+   "option": {
+    "a": "<p>Burning</p>",
+    "b": "<p>Adsorption</p>",
+    "c": "<p>Evaporation</p>",
+    "d": "<p>Absorption</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The filter traps nicotine and tar particles on the surface of its fibres or charcoal. Holding particles on a surface is adsorption, not absorption.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42297",
+   "question": "<p>3Cu + pHNO<sub>3</sub> →3Cu(NO)<sub>2</sub> + 4H<sub>2</sub> O + xNO</p><p>In the equation above, the values of p and x respectively are</p>",
+   "option": {
+    "a": "<p>1 and 3</p>",
+    "b": "<p>&nbsp;2 and 3</p>",
+    "c": "<p>&nbsp;6 and 2</p>",
+    "d": "<p>8 and 2</p>"
+   },
+   "answer": "c",
+   "solution": "<p>To balance the given equation:</p><p>3Cu + pHNO₃ → 3Cu(NO)₂ + 4H₂O + xNO</p><p>Copper (Cu): There are 3 Cu atoms on the left side, and we have 3 Cu(NO)₂ molecules on the right side, so the Cu atoms are balanced.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Nitrogen (N): On the right side, there are 3 Cu(NO)₂ molecules, each containing 1 nitrogen atom, so there are 3 nitrogen atoms. To balance this with the left side, we need a total of 3 nitrogen atoms in the form of HNO₃. Therefore, p = 6.</span></p><p>Oxygen (O): On the right side, we have 3 Cu(NO)₂ molecules (each containing 2 oxygen atoms), contributing 6 oxygen atoms. There are also 4 H₂O molecules, each containing 1 oxygen atom, contributing 4 more oxygen atoms. In total, we need 10 oxygen atoms. Since 6 oxygen atoms come from the Cu(NO)₂, the remaining 4 oxygen atoms come from the HNO₃, and since each HNO₃ molecule has 3 oxygen atoms, we need 6 HNO₃ molecules to balance the oxygen atoms. Thus, p = 6.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Nitric oxide (NO): The equation shows that NO is produced in the reaction. From balancing nitrogen atoms, we see that x = 2.</span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42299",
+   "question": "<p>Neutral atoms of neon with atomic number 10 have the same number of electron as</p>",
+   "option": {
+    "a": "<p>&nbsp;O<sup>2+</sup></p>",
+    "b": "<p>Ca<sup>2+</sup></p>",
+    "c": "<p>K+</p>",
+    "d": "<p>Mg<sup>2+</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Neon (Ne) has an atomic number of 10, meaning it has 10 electrons in its neutral state.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now, let's check the electron counts of the given ions:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O²⁺: Oxygen has an atomic number of 8, so in O²⁺, it has 6 electrons.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ca²⁺: Calcium has an atomic number of 20, so in Ca²⁺, it has 18 electrons.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">K⁺: Potassium has an atomic number of 19, so in K⁺, it has 18 electrons.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mg²⁺: Magnesium has an atomic number of 12, so in Mg²⁺, it has 10 electrons.</span></p><p>Mg²⁺ has the same number of electrons as a neutral neon atom.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42301",
+   "question": "<p>The noble gases owe their inactivity to</p>",
+   "option": {
+    "a": "<p>Octet configuration</p>",
+    "b": "<p>&nbsp;Cyclic shape</p>",
+    "c": "<p>Hexagonal shape</p>",
+    "d": "<p>&nbsp;Obtuse configuration</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The noble gases are inert because they have a stable octet configuration, meaning their outer electron shells are full, which makes them less likely to react with other elements.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42304",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I. H = 1S</span><sup style=\"letter-spacing: 0.0312rem;\">1</sup></p><p>&nbsp;II. N = 1S<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;S<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2P<sup>3</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">III. O = 1S<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2S<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;2P<sup>4</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;IV. Zn = 1S<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2S<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2P&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3S<sup>2</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3P<sup>6</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4S<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;3d<sup>10</sup>&nbsp;</span></p><p>From the above, which of the following pairs is like to be paramagnetic?</p>",
+   "option": {
+    "a": "<p>&nbsp;I and II</p>",
+    "b": "<p>I and III</p>",
+    "c": "<p>I and IV</p>",
+    "d": "<p>&nbsp;III and IV</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To determine which pairs are likely to be paramagnetic, we need to look for unpaired electrons. Paramagnetic substances have at least one unpaired electron.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Let’s check the electron configurations:</span></p><p>H (Hydrogen): 1s¹ — 1 unpaired electron, so it's paramagnetic.</p><p>N (Nitrogen): 1s² 2s² 2p³ — 3 unpaired electrons in the 2p orbitals, so it's paramagnetic.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O (Oxygen): 1s² 2s² 2p⁴ — 2 unpaired electrons in the 2p orbitals, so it's paramagnetic.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Zn (Zinc): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ — All electrons are paired, so it's diamagnetic, not paramagnetic.</span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42306",
+   "question": "<p>A gas exerts pressure on its container because</p>",
+   "option": {
+    "a": "<p>Some of its molecules are moving faster than others</p>",
+    "b": "<p>Of the collision of the molecules with each other</p>",
+    "c": "<p>Of the mass of the molecules of gas</p>",
+    "d": "<p>The molecules of a gas collide with the walls of the container</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A gas exerts pressure on its container because the molecules of the gas are constantly moving and colliding with the walls of the container.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42311",
+   "question": "<p>A consequence of global warming is?</p>",
+   "option": {
+    "a": "<p>Air pollution</p>",
+    "b": "<p>Water pollution</p>",
+    "c": "<p>Increased humudity</p>",
+    "d": "<p>Flooding</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A consequence of global warming is flooding. As global temperatures rise, it causes ice to melt and sea levels to rise, which can lead to flooding, especially in coastal areas.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42313",
+   "question": "<p>Which of the following ions is acidic?</p>",
+   "option": {
+    "a": "<p>K<span style=\"font-size: 10.5px;\"><sup>+</sup></span></p>",
+    "b": "<p>KNO<sub>3</sub><sup>-</sup></p>",
+    "c": "<p>S<sub>2</sub><sup>-</sup></p>",
+    "d": "<p>H<sup>3</sup>O<sup>+</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The ion that is acidic is H₃O⁺. It is known as the hydronium ion, and it is associated with acidity in aqueous solutions.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42315",
+   "question": "<p>The structural component that makes detergent dissolve more quickly in water than soap is</p>",
+   "option": {
+    "a": "<p>-SO3- Na+</p>",
+    "b": "<p>&nbsp;-COO-Na-</p>",
+    "c": "<p>&nbsp;-SO4- Na+</p>",
+    "d": "<p>-COO-K+</p>"
+   },
+   "answer": "a",
+   "solution": "<p>This is because the -SO3- group (sulfonate group) in detergents is more soluble in water compared to the carboxylate group (-COO-) found in soaps, which helps detergents dissolve more quickly.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42320",
+   "question": "<p>What mass of K2CrO4 is required to prepare 250cm<sup>3</sup> of 0.020 mol dm<sup>3&nbsp;</sup>solution?</p><p>[K<sub>2</sub>CrO<sub>4</sub> = 194.2g mol-1]</p>",
+   "option": {
+    "a": "<p>&nbsp;0.97g</p>",
+    "b": "<p>9.70g</p>",
+    "c": "<p>19.42g</p>",
+    "d": "<p>&nbsp;97.10g</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To calculate the mass of K₂CrO₄ required, we can use the formula:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">mass = molarity × volume × molar mass</span></p><p>First, we need to convert the volume from cm³ to dm³:</p><p>250cm<sup>3&nbsp;</sup>=0.250dm<sup>3</sup>&nbsp;</p><p>Now, using the given values:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">molarity=0.020mol/dm<sup>3</sup>&nbsp;</span></p><p>molar mass of K₂CrO₄ = 194.2g/mol</p><p>Now, calculate the mass:</p><p>mass=0.020×0.250×194.2 = 0.97g&nbsp;</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42322",
+   "question": "<p>Farmlands affected by crude-oil spillage can be decontaminated by</p>",
+   "option": {
+    "a": "<p>Adding acidic solution</p>",
+    "b": "<p>Using aerobic bacteria</p>",
+    "c": "<p>Pouring water on the affected water area</p>",
+    "d": "<p>Burning off the oil from the area</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Aerobic bacteria can break down the hydrocarbons in crude oil, helping to decontaminate affected farmlands. These bacteria use the oil as a food source, effectively degrading the pollutants</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42324",
+   "question": "<p>When 10g of sodium hydroxide is dissolved in 1000cm<sup>3</sup></p><p>&nbsp;of water, the sodium formed is approximately</p><p>[Na = 23, H = 1, O = 16]</p>",
+   "option": {
+    "a": "<p>0.01 mol dm<sup>-3</sup></p>",
+    "b": "<p>0.10 mol dm<sup>-3</sup></p>",
+    "c": "<p>0.25 mol dm<sup>-3</sup></p>",
+    "d": "<p>0.50 mol dm<sup>-3</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>To calculate the concentration of sodium hydroxide (NaOH) in moles per dm³, we first need to determine the number of moles of NaOH in the 10g of sodium hydroxide.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the molar mass of NaOH</span></p><p>Molar mass of NaOH=Na+O+H=23+16+1=40g/mol</p><p>Calculate the number of moles of NaOH in 10g:</p><p></p><p>Convert the volume of the solution from cm³ to dm³:</p><p>1000cm<sup>3</sup>=1dm<sup>3</sup>&nbsp;</p><p>Calculate the concentration (mol/dm³):</p><p><br></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42326",
+   "question": "<p>A change in temperature of a saturated solution disturb the equilibrium between the</p>",
+   "option": {
+    "a": "<p>Dissolved solute and the solvent</p>",
+    "b": "<p>Solvent and undissolved solute</p>",
+    "c": "<p>Dissolved solute and undissolved solute</p>",
+    "d": "<p>Dissolved solute and the solution</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A change in temperature affects the solubility of the solute, which in turn disturbs the equilibrium between the dissolved solute and the undissolved solute in a saturated solution.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42328",
+   "question": "<p><br></p><p>If an equilibrium reaction has ΔH &gt; 0, the reaction will proceed favourably in the forward direction at</p>",
+   "option": {
+    "a": "<p>High temperature</p>",
+    "b": "<p>Any temperature</p>",
+    "c": "<p>Low temperature</p>",
+    "d": "<p>Minimum temperature</p>"
+   },
+   "answer": "a",
+   "solution": "<p>If a reaction has ΔH &gt; 0 (endothermic), it absorbs heat. According to Le Chatelier's principle, increasing the temperature will shift the equilibrium towards the forward direction to absorb the added heat.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42329",
+   "question": "<p>The commonest feature of reactions at the anode is that</p>",
+   "option": {
+    "a": "<p>Electrons are consumed</p>",
+    "b": "<p>Oxidation is involved</p>",
+    "c": "<p>Ions are reduced</p>",
+    "d": "<p>Electrode dissolves</p>"
+   },
+   "answer": "b",
+   "solution": "<p>At the anode, oxidation reactions occur, where electrons are released. This is a common feature of reactions at the anode in electrochemical processes.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42330",
+   "question": "<p>Which of the following will change when a catalyst is added to a chemical reaction?</p>",
+   "option": {
+    "a": "<p>The activation energy</p>",
+    "b": "<p>&nbsp;The potential energy of the reactants</p>",
+    "c": "<p>The heat of the reaction</p>",
+    "d": "<p>The potential energy of the product</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A catalyst lowers the activation energy of a reaction, making it easier for the reaction to occur, but it does not change the potential energy of the reactants or products or the heat of the reaction.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42332",
+   "question": "<p>If y is an oxidizing agent that reacts with a reducing agent, Z, which of the following is correct?</p>",
+   "option": {
+    "a": "<p>Y increases in oxidation number</p>",
+    "b": "<p>Y becomes reduced</p>",
+    "c": "<p>Z loses protons</p>",
+    "d": "<p>Z gains protons</p>"
+   },
+   "answer": "b",
+   "solution": "<p>An oxidizing agent gains electrons (becomes reduced) during a reaction, while the reducing agent (Z) loses electrons and becomes oxidized.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42333",
+   "question": "<p>When at equilibrium, which of the reactions below will shift to the right if the pressure is increased and the temperature is kept constant?</p>",
+   "option": {
+    "a": "<p>&nbsp;2SO<sub>3</sub>(g) ↔ 2SO<sub>2</sub>(g) + O<sub>2</sub>(g)</p>",
+    "b": "<p>&nbsp;2CO<sub>2</sub>(g) ↔ 2CO(g) + O<sub>2</sub>(g)</p>",
+    "c": "<p>2H<sub>2</sub>(g) + O<sub>2</sub>(g) ↔ 2H<sub>2</sub>O(g)</p>",
+    "d": "<p>&nbsp;2NO(g) ↔ N<sub>2</sub>(g) + O<sub>2</sub>(g)</p>"
+   },
+   "answer": "c",
+   "solution": "<p>According to Le Chatelier's principle, if the pressure is increased, the equilibrium will shift in the direction that reduces the number of gas molecules. In reaction C, there are 3 moles of gas (2H₂ + O₂) on the left side and 2 moles of gas (2H₂O) on the right side. Therefore, increasing the pressure will shift the equilibrium to the right to reduce the number of gas molecules.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42334",
+   "question": "<p>In the electrolysis of a concentrated solution of sodium chloride using electrodes, which of the following ions are discharged at the cathode and anode respectively?</p>",
+   "option": {
+    "a": "<p>Na+ and Cl-</p>",
+    "b": "<p>Na+ and OH-</p>",
+    "c": "<p>H+ and OH-</p>",
+    "d": "<p>H+ and Cl-</p>"
+   },
+   "answer": "d",
+   "solution": "<p>During the electrolysis of a concentrated solution of sodium chloride (NaCl), at the cathode, hydrogen ions (H⁺) are reduced to form hydrogen gas (H₂), and at the anode, chloride ions (Cl⁻) are oxidized to form chlorine gas (Cl₂).</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42337",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CO(g) + H2O(g) → CO2(g) + H2(g)</span></p><p>From the reaction above, calculate the standard enthalpies of formation if CO2(g), H2O(g) and CO(g) in kJ mol-1 are -394, -242, and -110 respectively.</p>",
+   "option": {
+    "a": "<p>-262 kJ mol<sup>-1</sup></p>",
+    "b": "<p>-42 kJ mol<sup>-1</sup></p>",
+    "c": "<p>+42 kJ mol<sup>+1</sup></p>",
+    "d": "<p>+262 kJ mol<sup>-1</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>To calculate the standard enthalpy change of the reaction (ΔH), we use the formula:</p><p>ΔH=∑(ΔHf​of products)−∑(ΔHf​of reactants)</p><p>ΔH_f is the standard enthalpy of formation.</p><p>CO(g)+H2​O(g)→CO2​(g)+H2​(g)</p><p>Standard enthalpies of formation:</p><p>CO₂(g) = -394 kJ/mol</p><p>H₂O(g) = -242 kJ/mol</p><p>CO(g) = -110 kJ/mol</p><p>H₂(g) = 0 kJ/mol (since it is in its standard state)</p><p>Now, applying the formula:</p><p>ΔH=[ΔHf​(CO2​)+ΔHf​(H2​)]−[ΔHf​(CO)+ΔHf​(H2​O)]</p><p>ΔH=[(−394)+(0)]−[(−110)+(−242)]</p><p>ΔH=−394−(−352)</p><p>ΔH=−394+352=−42kJ/mol</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42338",
+   "question": "<p>When sugar is dissolved in tea, the reaction is always accomplished by</p>",
+   "option": {
+    "a": "<p>Positive change in entropy</p>",
+    "b": "<p>Negative entropy change</p>",
+    "c": "<p>No entropy change</p>",
+    "d": "<p>A&nbsp;minimum entropy change</p>"
+   },
+   "answer": "a",
+   "solution": "<p>When sugar dissolves in tea, the sugar molecules spread out and become more disordered, leading to an increase in the randomness or disorder of the system. This results in a positive change in entropy.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42339",
+   "question": "<p>Which of the following is an electrolyte?</p>",
+   "option": {
+    "a": "<p>Alcohol</p>",
+    "b": "<p>Sodium acetate solution</p>",
+    "c": "<p>Solid potassium hydroxide</p>",
+    "d": "<p>Mercury</p>"
+   },
+   "answer": "b",
+   "solution": "<p>An electrolyte is a substance that conducts electricity when dissolved in water or melted, due to the presence of ions. Sodium acetate solution dissociates into ions in water, making it an electrolyte.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42341",
+   "question": "<p>Chlorine gas is prepared in the laboratory by</p>",
+   "option": {
+    "a": "<p>Adding concentrated hydrochloric acid to solid manganese (IV) oxide</p>",
+    "b": "<p>Aciding concentrated tetraoxosulphate (VI) acid to solid sodium chloride</p>",
+    "c": "<p>Dropping concentrated hydrochloric acid onto potassium tetraoxomanganate (VI) crystals</p>",
+    "d": "<p>Aciding concentrated tetraoxosulphate (VI) acid to hydrochloric acid</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Chlorine gas is prepared in the laboratory by reacting concentrated hydrochloric acid (HCl) with manganese (IV) oxide (MnO₂). This reaction produces chlorine gas (Cl₂) as a result of the oxidation of chloride ions by manganese (IV) oxide.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42342",
+   "question": "<p>Metals of the first transition series have special properties which are different from those of groups I and II elements because they have partially filled</p>",
+   "option": {
+    "a": "<p>s orbitals</p>",
+    "b": "<p>&nbsp;p orbitals</p>",
+    "c": "<p>&nbsp;d orbitals</p>",
+    "d": "<p>f orbitals</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Metals of the first transition series (such as iron, copper, and titanium) have partially filled d orbitals, which give them unique properties like variable oxidation states, the ability to form complex compounds, and catalytic activity. These properties differ from those of group I and II elements, which have completely filled s orbitals.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42344",
+   "question": "<p>Which of the following statements is true of sulphur (IV) oxide?</p>",
+   "option": {
+    "a": "<p>It forms tetraoxosulphate (VI) acid with water</p>",
+    "b": "<p>It is an odourless gas</p>",
+    "c": "<p>&nbsp;It is an acid anhydride</p>",
+    "d": "<p>&nbsp;It forms white precipitate with acidified barium chloride</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Sulfur (IV) oxide (SO₂) is an acid anhydride because it reacts with water to form sulfurous acid (H₂SO₃), which is a weak acid.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42345",
+   "question": "<p>The salt that will form a precipitate soluble in excess ammonia solution is</p>",
+   "option": {
+    "a": "<p>Ca(NO<sub>3</sub>)<sub>2</sub></p>",
+    "b": "<p>Cu(NO<sub>3</sub>)<sub>2</sub></p>",
+    "c": "<p>Mg(NO<sub>3</sub>)<sub>2</sub></p>",
+    "d": "<p>&nbsp;Al(NO<sub>3</sub>)<sub>3</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Copper(II) nitrate (Cu(NO₃)₂) will form a precipitate of copper(II) hydroxide (Cu(OH)₂) when mixed with ammonia solution. This precipitate will dissolve in excess ammonia to form a deep blue complex, [Cu(NH₃)₄]²⁺.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42346",
+   "question": "<p>The metal that liberates hydrogen from cold water in bubbles only is?</p>",
+   "option": {
+    "a": "<p>Na</p>",
+    "b": "<p>K</p>",
+    "c": "<p>Ca</p>",
+    "d": "<p>AI</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Calcium reacts with cold water to liberate hydrogen gas in the form of bubbles. This reaction is not as vigorous as sodium (Na) or potassium (K), but it does occur at a moderate rate.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42347",
+   "question": "<p>Chlorine gas turns a damp starch-iodide paper</p>",
+   "option": {
+    "a": "<p>Pink</p>",
+    "b": "<p>Colourless</p>",
+    "c": "<p>Red</p>",
+    "d": "<p>Dark blue</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Chlorine gas reacts with the starch-iodide paper, which contains iodide ions (I⁻), and oxidizes the iodide ions to iodine (I₂). The iodine then reacts with the starch to form a dark blue complex.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42348",
+   "question": "<p>The modern process of manufacturing steel for iron is by</p>",
+   "option": {
+    "a": "<p>Treatment with acids</p>",
+    "b": "<p>Oxidation</p>",
+    "c": "<p>Blast reduction</p>",
+    "d": "<p>Treatment with alkanal</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The modern process of manufacturing steel from iron is primarily done through the Bessemer process or basic oxygen process, which involves the oxidation of impurities in molten iron. Oxygen is blown into the molten iron to oxidize carbon and other impurities, forming steel.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42349",
+   "question": "<p>Ethene reacts with hydrogen bromide to give</p>",
+   "option": {
+    "a": "<p>CH<sub>2</sub>Br<sub>2</sub></p>",
+    "b": "<p>CH<sub>3</sub>CH<sub>2</sub>Br</p>",
+    "c": "<p>&nbsp;C<sub>2</sub>H<sub>2</sub>Br<sub>2</sub></p>",
+    "d": "<p>&nbsp;CHBr<sub>2</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Ethene (C₂H₄) reacts with hydrogen bromide (HBr) in an electrophilic addition reaction to form bromoethane (CH₃CH₂Br).</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42350",
+   "question": "<p>How many isomers does pentane have?</p>",
+   "option": {
+    "a": "<p>6</p>",
+    "b": "<p>5</p>",
+    "c": "<p>4</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Pentane, C5H12, has three structural isomers: n-pentane, 2-methylbutane and 2,2-dimethylpropane.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42351",
+   "question": "<p>The leachate of a certain plant ash is used in local soap making because it contains</p>",
+   "option": {
+    "a": "<p>Sodium chloride and potassium hydroxide</p>",
+    "b": "<p>Sodium hydroxide</p>",
+    "c": "<p>Potassium hydroxide</p>",
+    "d": "<p>Soluble carbonates and hydrogen carbonates</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The leachate of certain plant ashes contains potassium hydroxide (KOH), which is used in local soap making. Potassium hydroxide is an alkali that helps in the saponification process, which is necessary for soap production.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42352",
+   "question": "<p>The formula for ethyl butanoate is</p>",
+   "option": {
+    "a": "<p>C<sub>3</sub>H<sub>7</sub>COOC<sub>2</sub>H<sub>5</sub></p>",
+    "b": "<p>C<sub>2</sub>H<sub>5</sub>COOC<span style=\"font-size: 10.5px;\"><sub>3</sub></span>H<sub>7</sub></p>",
+    "c": "<p>C<sub>4</sub>H<sub>9</sub>COOC<sub>2</sub>H<sub>5</sub></p>",
+    "d": "<p>C<sub>2</sub>H<sub>5</sub>COOC<sub>4</sub>H<sub>9</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Ethyl butanoate is an ester formed by the reaction of butanoic acid (C₃H₇COOH) and ethanol (C₂H₅OH). Its formula is C₃H₇COOC₂H₅.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42353",
+   "question": "<p>The type of reaction that is peculiar to benzene is?</p>",
+   "option": {
+    "a": "<p>Addition</p>",
+    "b": "<p>Hydrolysis</p>",
+    "c": "<p>Polymerization</p>",
+    "d": "<p>Substitution</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Benzene typically undergoes substitution reactions, where one of its hydrogen atoms is replaced by another atom or group. This is in contrast to addition reactions, which are more common in alkenes.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42354",
+   "question": "<p>Ethanol reacts with excess acidified K<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cr<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O<sub>7</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;to produce</span></p>",
+   "option": {
+    "a": "<p>Ethanedioic acid</p>",
+    "b": "<p>Ethanal</p>",
+    "c": "<p>Ethylethanoate</p>",
+    "d": "<p>Ethanoic acid</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When ethanol reacts with excess acidified potassium dichromate (K₂Cr₂O₇), it undergoes oxidation to form ethanoic acid.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42356",
+   "question": "<p>The process by which atoms are rearranged into different molecular structure in the petroleum refining process is referred to as</p>",
+   "option": {
+    "a": "<p>Catalytic cracking</p>",
+    "b": "<p>Hydrocracking</p>",
+    "c": "<p>Polymerization</p>",
+    "d": "<p>Reforming</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In petroleum refining, reforming is a process where the structure of molecules in crude oil is changed.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Think of it like taking a bunch of building blocks and rearranging them into new shapes to make better products, like high-quality gasoline.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Reforming helps make the molecules in the oil more useful by changing them into more complex ones that burn more efficiently in engines.</span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42358",
+   "question": "<p>Which of the following is found in cotton</p>",
+   "option": {
+    "a": "<p>Starch</p>",
+    "b": "<p>&nbsp;Cellulose</p>",
+    "c": "<p>Fat</p>",
+    "d": "<p>Oil</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Cotton is made up mostly of cellulose, which is a type of fiber that gives cotton its strength and structure</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42359",
+   "question": "<p>The principal constituent of natural gas is</p>",
+   "option": {
+    "a": "<p>Methane</p>",
+    "b": "<p>Ethane</p>",
+    "c": "<p>Propane</p>",
+    "d": "<p>Butane</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Natural gas is mainly made of methane (CH₄), which is the simplest type of hydrocarbon.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It’s made up of just one carbon atom and four hydrogen atoms.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Methane is the main gas in natural gas because it burns cleanly, making it a useful source of energy for heating, cooking, and electricity generation.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Other gases, like ethane, propane, and butane, are present in smaller amounts, but methane is the biggest component.</span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42363",
+   "question": "<p>2HCI(ag) + CaCO<sub>3</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(s) → CaCl</span><sub style=\"letter-spacing: 0.0312rem;\">2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(s) + CO</span><sub style=\"letter-spacing: 0.0312rem;\">2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g)&nbsp; + H</span><sub style=\"letter-spacing: 0.0312rem;\">2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O(l). From the reaction above, which of the curves in the diagram represents the production of carbon (IV) oxide as dilute HCI is added?</span></p>",
+   "option": {
+    "a": "<p>L</p>",
+    "b": "<p>M</p>",
+    "c": "<p>N</p>",
+    "d": "<p>P</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The reaction of calcium carbonate with hydrochloric acid is said to be first order with respect to hydrochloric acid. This is because the rate depends upon the concentration of hydrochloric acid to the power one. As more HCl is being added,more CO<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is being produced but gradually evolves being a gas, as time goes on. The rate of the reaction is directly proportional to the concentration of a single reactant. This means that if the concentration of the reactant doubles, the rate of the reaction also doubles.&nbsp;</span></p>",
+   "image": "images/jambpro_chemistry_d654cd4d2dbbcce4.png",
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42364",
+   "question": "<p>Which of the following is a measure of the average kinetic energy of the molecules of a substance?</p>",
+   "option": {
+    "a": "<p>&nbsp;Volume</p>",
+    "b": "<p>Mass</p>",
+    "c": "<p>&nbsp;Pressure from age grades</p>",
+    "d": "<p>Temperature</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Temperature measures the average kinetic energy of the molecules in a substance. The higher the temperature, the faster the molecules are moving, meaning they have more kinetic energy.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

@@ -1,0 +1,808 @@
+{
+ "subject": "government",
+ "year": 2006,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 50,
+ "data": [
+  {
+   "id": "jambpro_government_41167",
+   "question": "<p>The ECOWAS Tribunal is responsible for</p>",
+   "option": {
+    "a": "<p>Ratifying the international treaties for member states</p>",
+    "b": "<p>Trying erring member states of ECOWAS</p>",
+    "c": "<p>Ensuring compliance with global treaties</p>",
+    "d": "<p>Interpreting ECOWAS treaties</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The ECOWAS Tribunal (ECOWAS Court of Justice) mainly settles disputes under ECOWAS law.</p><p>Its key duty is to interpret and apply ECOWAS treaties and rules.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41168",
+   "question": "<p>The chairman of the UN Security Council emerges through</p>",
+   "option": {
+    "a": "<p>Consensus</p>",
+    "b": "<p>Rotation</p>",
+    "c": "<p>Election</p>",
+    "d": "<p>Selection</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The chairman (President) of the United Nations Security Council changes every month.</p><p>It is done by rotation among the 15 member countries in alphabetical order.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41170",
+   "question": "<p>The transformation of the OAU to AU is essentially to</p>",
+   "option": {
+    "a": "<p>Enhance Africa's economic development</p>",
+    "b": "<p>Accelerate Africa's technological development</p>",
+    "c": "<p>Accelerate Africa's political development</p>",
+    "d": "<p>Promote Africa's socio-cultural advancement</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The change from Organization of African Unity to African Union was mainly to make Africa more united and more action-oriented.</p><p>A big focus was speeding up political integration and cooperation, including peace and security.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41171",
+   "question": "<p>Judges of the World Court are appointed to serve for</p>",
+   "option": {
+    "a": "<p>Five years</p>",
+    "b": "<p>Ten years</p>",
+    "c": "<p>Four years</p>",
+    "d": "<p>Nine years</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Judges of the World Court (the International Court of Justice) serve a fixed term.</p><p>Their term of office is nine years, and they can be re-elected.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41173",
+   "question": "<p>The highest decision-making organ of OPEC is the</p>",
+   "option": {
+    "a": "<p>Conference</p>",
+    "b": "<p>Special Fund</p>",
+    "c": "<p>Board of Governors</p>",
+    "d": "<p>Secretariat</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In OPEC, the top body that makes the biggest decisions is the Conference.</p><p>It is where member countries meet and agree on major policies like production levels.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41174",
+   "question": "<p>Diplomatic missions among the Commonwealth member states are referred to as</p>",
+   "option": {
+    "a": "<p>Legations</p>",
+    "b": "<p>High commissions</p>",
+    "c": "<p>Embassies</p>",
+    "d": "<p>Consulates</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Among Commonwealth of Nations member states, diplomatic missions are called High Commissions.</p><p>The head is called a High Commissioner, not an ambassador.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41175",
+   "question": "<p>The New Partnership for Africa's Development was mainly promoted by</p>",
+   "option": {
+    "a": "<p>Kenya, South Africa and Senegal</p>",
+    "b": "<p>Nigeria, Senegal and South Africa</p>",
+    "c": "<p>Ghana, Sierra Leone and Nigeria</p>",
+    "d": "<p>Tanzania, Burkina Faso and Egypt</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The New Partnership for Africa's Development was mainly promoted by leaders from Nigeria, Senegal, and South Africa.</p><p>They were key drivers of the idea and pushed it strongly in the early 2000s.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41177",
+   "question": "<p>Nigeria became a front line state in the South Africa liberation struggle because of her</p>",
+   "option": {
+    "a": "<p>Commitment to end colonialism</p>",
+    "b": "<p>Influence on African proxy wars</p>",
+    "c": "<p>Connection with South Africa</p>",
+    "d": "<p>Anti-apartheid stance</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Nigeria was seen as a front line state because it strongly opposed apartheid in South Africa.</p><p>It supported the liberation struggle with diplomacy, money, and international pressure.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41178",
+   "question": "<p>Nigeria's first participation in a United Nations peace-keeping operation was in</p>",
+   "option": {
+    "a": "<p>Angola</p>",
+    "b": "<p>Lebanon</p>",
+    "c": "<p>Chad</p>",
+    "d": "<p>Congo</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Nigeria first joined a United Nations peace-keeping mission in the Democratic Republic of the Congo.</p><p>This was during the Congo crisis in the early 1960s.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41179",
+   "question": "<p>One major determinant of Nigeria's foreign policy is</p>",
+   "option": {
+    "a": "<p>External influences</p>",
+    "b": "<p>Commitment to world peace</p>",
+    "c": "<p>Cooperation among African States</p>",
+    "d": "<p>Non-alignment in world affairs</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A major determinant means a strong factor that guides how Nigeria relates with other countries.</p><p>One big factor is external influences, like the global economy, powerful countries, and international organizations.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41180",
+   "question": "<p>The first Nigerian leader to become chairman of the Organization of African Unity was</p>",
+   "option": {
+    "a": "<p>Johnson Aguiyi Ironsi</p>",
+    "b": "<p>Murtala Muhammed</p>",
+    "c": "<p>Yakubu Gowon</p>",
+    "d": "<p>Tafewa Balewa</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The chairman of the Organization of African Unity from Nigeria was first held by Yakubu Gowon.</p><p>He became OAU chairman in 1973.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41182",
+   "question": "<p>Nigeria's concern for decolonization in Africa was responsible for her abandonment of pro-west policy during the</p>",
+   "option": {
+    "a": "<p>Shagari administration</p>",
+    "b": "<p>Shonekan administration</p>",
+    "c": "<p>Murtala regime</p>",
+    "d": "<p>Aguiyi-Ironsi regime</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Nigeria changed its foreign policy strongly to focus on Africa and fighting colonialism during the Murtala Muhammed regime.</p><p>That period is known for a more independent, anti-colonial, and anti-apartheid stand.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41183",
+   "question": "<p>The Technical Aid Corps programme was initiated by Nigeria to contribute to the socio-economic development of</p>",
+   "option": {
+    "a": "<p>Developing countries</p>",
+    "b": "<p>Africa</p>",
+    "c": "<p>The Third World</p>",
+    "d": "<p>West Africa</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Nigeria’s Technical Aid Corps was created to send Nigerian professionals to help other countries with skills and manpower.</p><p>It was mainly meant to support the socio-economic development of other developing countries, especially in Africa, the Caribbean, and the Pacific.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41189",
+   "question": "<p>After the defeat of Germany in World War 1, her former colonies were administered under the League of Nations as</p>",
+   "option": {
+    "a": "<p>Trust territories</p>",
+    "b": "<p>Occupied territories</p>",
+    "c": "<p>Protectorates</p>",
+    "d": "<p>Crown colonies</p>"
+   },
+   "answer": "a",
+   "solution": "<p>After Germany lost World War I, its colonies were taken over by other powers.</p><p>The League of Nations supervised them under the mandate system, which many exams describe as trust territories.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41190",
+   "question": "<p>Galadima in the emirate system refers to</p>",
+   "option": {
+    "a": "<p>A village head</p>",
+    "b": "<p>The administrator of the capital city</p>",
+    "c": "<p>The officer in charge of the army</p>",
+    "d": "<p>A judge</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In the emirate system, a Galadima is a top official close to the emir.</p><p>He is mainly responsible for administering the capital city on behalf of the emir.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41192",
+   "question": "<p>The 1960 Independence Constitution of Nigeria provided for the</p>",
+   "option": {
+    "a": "<p>President as head of government</p>",
+    "b": "<p>Governor-General as head of state</p>",
+    "c": "<p>Queen as head of state</p>",
+    "d": "<p>Governor-General as head of government</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Under Nigeria’s 1960 Independence Constitution, Nigeria was a constitutional monarchy.</p><p>The British Queen was the Head of State, represented in Nigeria by a Governor-General.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41194",
+   "question": "<p>In 1999,the Alliance for Democracy won the governorship election in</p>",
+   "option": {
+    "a": "<p>Four states</p>",
+    "b": "<p>Five states</p>",
+    "c": "<p>Six states</p>",
+    "d": "<p>Seven states</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In 1999, the Alliance for Democracy won governorship elections in the six South-West states.</p><p>These were Lagos, Ogun, Oyo, Osun, Ondo, and Ekiti.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41195",
+   "question": "<p>During colonial administration,&nbsp; the office of the warrant chief was introduced in</p>",
+   "option": {
+    "a": "<p>Western Nigeria</p>",
+    "b": "<p>The Lagos Territory</p>",
+    "c": "<p>Eastern Nigeria</p>",
+    "d": "<p>Northern Nigeria</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The warrant chief system was mainly used by the British where there were no strong traditional rulers they could rule through.</p><p>This situation was common in Eastern Nigeria, so warrant chiefs were introduced there</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41197",
+   "question": "<p>A major feature of the policy of deregulation in Nigeria is the</p>",
+   "option": {
+    "a": "<p>Proliferation of public cooperation</p>",
+    "b": "<p>Phenomenal increase in Direct foreign investment</p>",
+    "c": "<p>Increasing dominance of the economy by the state</p>",
+    "d": "<p>Enthronement of market forces mechanism</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Deregulation means the government reduces control over prices and business activities.</p><p>A key feature is that market forces (demand and supply) are allowed to determine prices and competition.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41199",
+   "question": "<p>The chairman of the National Defense Council as provided in the 1999 Constitution is the</p>",
+   "option": {
+    "a": "<p>Minister of Defence</p>",
+    "b": "<p>Chief of Defence Staff</p>",
+    "c": "<p>Chief of Army Staff</p>",
+    "d": "<p>President</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The chairman of the National Defence Council under the 1999 Constitution is the President.</p><p>This is because the President is the Commander-in-Chief of the armed forces.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41200",
+   "question": "<p>The main reason for the poor performance of the Public Complaints Commission in Nigeria is that</p>",
+   "option": {
+    "a": "<p>Its activities are interfered with</p>",
+    "b": "<p>It lacks the power to prosecute offenders</p>",
+    "c": "<p>It lacks adequate funds to play its roles</p>",
+    "d": "<p>People have not been lodging complaints</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The Public Complaints Commission mainly investigates complaints and makes recommendations.</p><p>A big problem is that it cannot prosecute offenders, so it cannot enforce its findings strongly.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41201",
+   "question": "<p>In Nigeria, military regimes returned power to civilians through</p>",
+   "option": {
+    "a": "<p>Transition programmes</p>",
+    "b": "<p>Constitutional conferences</p>",
+    "c": "<p>Impositions</p>",
+    "d": "<p>Negotiations</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In Nigeria, military governments usually handed over power after planning a step-by-step process.</p><p>That process is called a transition programme, including elections and a handover date.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41227",
+   "question": "<p>In the pre-colonial Yoruba political system, the council of chiefs constituted the</p>",
+   "option": {
+    "a": "<p>Legislative arm</p>",
+    "b": "<p>Executive</p>",
+    "c": "<p>Ombudsman</p>",
+    "d": "<p>Judicial arm</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the pre-colonial Yoruba political system, the council of chiefs (like the Oyomesi) helped make rules and major decisions.</p><p>This role is closest to making laws and policies for the kingdom.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41228",
+   "question": "<p>Constitutional matters in which the Nigerian federal and state governments exercise joint authority are on the</p>",
+   "option": {
+    "a": "<p>Executive list</p>",
+    "b": "<p>Residual list</p>",
+    "c": "<p>Concurrent list</p>",
+    "d": "<p>Reserved list</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In Nigeria, powers shared by both the federal and state governments are placed on the Concurrent Legislative List.</p><p>That list allows both levels of government to make laws on the same matters.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41229",
+   "question": "<p>Before the 1976 reforms, the three-tier local government system was practiced by</p>",
+   "option": {
+    "a": "<p>Northern and Eastern Nigeria</p>",
+    "b": "<p>Eastern and Western Nigeria</p>",
+    "c": "<p>Western and Northern Nigeria</p>",
+    "d": "<p>Mid-Western and Eastern Nigeria</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Before the 1976 Local Government Reforms, the three-tier local government system was mainly practiced in Western and Northern Nigeria.</p><p>Eastern Nigeria mostly used a different structure, not that same three-tier pattern.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41230",
+   "question": "<p>Under the 1963 Republican Constitution, the President exercised</p>",
+   "option": {
+    "a": "<p>Nominal powers</p>",
+    "b": "<p>Judicial powers</p>",
+    "c": "<p>Concurrent powers</p>",
+    "d": "<p>Executive powers</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Under the 1963 Republican Constitution, Nigeria used a parliamentary system.</p><p>The Prime Minister and cabinet held real executive power, not the President.</p><p>So the President mainly exercised nominal powers, which makes the answer.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41231",
+   "question": "<p>A major merit of privatization is that it increases</p>",
+   "option": {
+    "a": "<p>Industrial harmony</p>",
+    "b": "<p>Public fiscal resources</p>",
+    "c": "<p>Activities on the stock exchange</p>",
+    "d": "<p>Labour turnover</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Privatization means selling government-owned businesses to private individuals or companies.</p><p>One major benefit is that it brings money into the government treasury from the sales.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41233",
+   "question": "<p>Under colonial administration, what was the status of the inhabitants of the Lagos Crown Colony</p>",
+   "option": {
+    "a": "<p>British servants</p>",
+    "b": "<p>British settlers</p>",
+    "c": "<p>British subjects</p>",
+    "d": "<p>British citizens</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The people living in the Lagos Crown Colony were regarded by Britain as people under the British Crown.</p><p>That means they were treated as British subjects, not full British citizens.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41234",
+   "question": "<p>At its inception in 1919,the National Congress of British West Africa was led by</p>",
+   "option": {
+    "a": "<p>Nnamdi Azikiwe</p>",
+    "b": "<p>William Du Bois</p>",
+    "c": "<p>Casely Hayford</p>",
+    "d": "<p>Marcus Garvey</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The National Congress of British West Africa was led by Casely Hayford at its inception in 1919.</p><p>He was a leading nationalist from the Gold Coast.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41235",
+   "question": "<p>In pre-colonial governance women played prominent roles in the</p>",
+   "option": {
+    "a": "<p>Igbo society</p>",
+    "b": "<p>Tiv society</p>",
+    "c": "<p>Jukun kingdom</p>",
+    "d": "<p>Yoruba Kingdom</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In pre-colonial Nigeria, women had very strong political and social influence in Igbo society.</p><p>They used groups like the Umuada and market women associations to take decisions and enforce rules.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41236",
+   "question": "<p>The highest decision-making body under the Gowon Regime was the</p>",
+   "option": {
+    "a": "<p>Federal Executive Council</p>",
+    "b": "<p>Armed Forces Ruling Council</p>",
+    "c": "<p>Supreme Military Council</p>",
+    "d": "<p>Provisional Ruling Council</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Under the Gowon regime, the highest decision-making body was the Supreme Military Council.</p><p>It was the top organ that made major national policies and decisions.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41237",
+   "question": "<p>Vote of confidence is basically a feature of</p>",
+   "option": {
+    "a": "<p>The parliamentary system</p>",
+    "b": "<p>A coalition government</p>",
+    "c": "<p>An aristrocratic government</p>",
+    "d": "<p>The presidential system</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A vote of confidence is when the legislature decides whether the government should continue in office.</p><p>This mainly happens in a parliamentary system because the Prime Minister depends on the parliament’s support</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41238",
+   "question": "<p>A crucial requirement for the successful conduct of elections is</p>",
+   "option": {
+    "a": "<p>An independent electoral commission</p>",
+    "b": "<p>The existence of organized political parties</p>",
+    "c": "<p>A highly mobilized electorate</p>",
+    "d": "<p>The adequate funding of political parties</p>"
+   },
+   "answer": "a",
+   "solution": "<p>For elections to be free and fair, the body that organizes them must be neutral.</p><p>An independent electoral commission helps prevent cheating and bias in the process.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41239",
+   "question": "<p>The principle of separation of powers is intimately related to</p>",
+   "option": {
+    "a": "<p>Democratic rule</p>",
+    "b": "<p>The bureaucratic process</p>",
+    "c": "<p>The rule of law</p>",
+    "d": "<p>Checks and balances</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Separation of powers means the legislature, executive, and judiciary are kept separate.</p><p>This is done so that no arm becomes too powerful.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41240",
+   "question": "<p>A bill could become law without the president's assent if</p>",
+   "option": {
+    "a": "<p>Necessitated by a state of emergency</p>",
+    "b": "<p>Overruled by the Supreme Court</p>",
+    "c": "<p>Supported by a two-thirds majority of the legislature</p>",
+    "d": "<p>Assented to by the Chief Justice</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A bill can still become law if the President refuses to sign it and the legislature overrides the veto.</p><p>This happens when the bill is passed again with a two-thirds majority in the legislature.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41241",
+   "question": "<p>A right enjoyed by citizens but denied non-citizens is the right to</p>",
+   "option": {
+    "a": "<p>Freedom of worship</p>",
+    "b": "<p>Life,liberty and security</p>",
+    "c": "<p>Vote and be voted for</p>",
+    "d": "<p>Equality before the law</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Some rights apply to everyone in a country, including non-citizens, like freedom of worship and equality before the law.</p><p>But voting and contesting elections are political rights reserved for citizens only.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41242",
+   "question": "<p>The form of government in which the powers of the hereditary ruler are limited is</p>",
+   "option": {
+    "a": "<p>Aristocracy</p>",
+    "b": "<p>Constitutional monarchy</p>",
+    "c": "<p>Absolute monarchy</p>",
+    "d": "<p>Totalitarianism</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A hereditary ruler is a king or queen who gets the position by family.</p><p>When the ruler’s powers are limited by a constitution and laws, it is called a constitutional monarchy.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41243",
+   "question": "<p>A written constitution is distinguished by its</p>",
+   "option": {
+    "a": "<p>Codification process</p>",
+    "b": "<p>Reliance on case laws</p>",
+    "c": "<p>Cumbersome and complex amendment procedure</p>",
+    "d": "<p>Dependence on ordinary amendment procedures</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A written constitution is one that is clearly written down in a single or few documents.</p><p>This means its rules are codified, not mainly based on customs or case law.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41244",
+   "question": "<p>One of the most essential characteristics of the state is</p>",
+   "option": {
+    "a": "<p>Legitimacy</p>",
+    "b": "<p>The civil service</p>",
+    "c": "<p>The rule of law</p>",
+    "d": "<p>Sovereignty</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A state must have power that is supreme within its territory.</p><p>This supreme authority is called sovereignty, and it is a core feature of a state.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41245",
+   "question": "<p>In a federal system,the essence of specifying the constitutional relationship between the center and the constituent units is to</p>",
+   "option": {
+    "a": "<p>Ensure the superiority of the center</p>",
+    "b": "<p>Avoid functional conflicts</p>",
+    "c": "<p>Diffuse political power</p>",
+    "d": "<p>Guarantee political autonomy</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In a federal system, the constitution clearly shares powers between the central government and the states.</p><p>This is done to stop overlaps and clashes over who should do what.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41246",
+   "question": "<p>Fascism originated from</p>",
+   "option": {
+    "a": "<p>China</p>",
+    "b": "<p>Greece</p>",
+    "c": "<p>Germany</p>",
+    "d": "<p>Italy</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Fascism first developed as a political movement in Italy.</p><p>It became popular under Benito Mussolini in the early 20th century.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41247",
+   "question": "<p>One of the ways the executive performs legislative functions is through</p>",
+   "option": {
+    "a": "<p>Delegated legislation</p>",
+    "b": "<p>Judicial review</p>",
+    "c": "<p>Extrajudicial decision</p>",
+    "d": "<p>Administrative review</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The executive can make rules and regulations under powers given by the legislature.</p><p>This is called delegated legislation because law-making power is delegated to the executive.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41248",
+   "question": "<p>The signing of protectorate treaty was used by the Europeans to penetrate</p>",
+   "option": {
+    "a": "<p>Eastern Nigeria</p>",
+    "b": "<p>Northern Nigeria</p>",
+    "c": "<p>The Niger Delta</p>",
+    "d": "<p>Western Nigeria</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Europeans used protectorate treaties mainly to gain control through local rulers in coastal trading areas first.</p><p>In Nigeria, this method was widely used in the Niger Delta, where they signed many treaties with chiefs.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41249",
+   "question": "<p>In a dominant one-party system, there is</p>",
+   "option": {
+    "a": "<p>One party which embraces all the citizens</p>",
+    "b": "<p>Only one political party recognized by law</p>",
+    "c": "<p>One party that controls other political parties</p>",
+    "d": "<p>One among many parties that always wins elections</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A dominant one-party system still allows other parties to exist.</p><p>But one party keeps winning elections over and over and stays in power for a long time.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41250",
+   "question": "<p>Individual as opposed to collective responsibility is a basic feature of the</p>",
+   "option": {
+    "a": "<p>Monarchical system of government</p>",
+    "b": "<p>Socialist system of government</p>",
+    "c": "<p>Presidential system of government</p>",
+    "d": "<p>Parliamentary system of government</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Individual responsibility is a key feature of the presidential system of government.</p><p>Each minister is accountable for the actions of their own ministry.</p><p>A minister can be praised or blamed individually.</p><p>This is different from collective responsibility in parliamentary systems.</p><p>In that system, the cabinet stands or falls together.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41251",
+   "question": "<p>The type of government in which an individual wields absolute power is called</p>",
+   "option": {
+    "a": "<p>Autocracy</p>",
+    "b": "<p>Theocracy</p>",
+    "c": "<p>Oligarchy</p>",
+    "d": "<p>Plutocracy</p>"
+   },
+   "answer": "a",
+   "solution": "<p>When one person holds all the power and makes decisions alone, it is called autocracy.</p><p>It means rule by a single individual with absolute authority.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41252",
+   "question": "<p>One of the greatest advocates of socialism was</p>",
+   "option": {
+    "a": "<p>Baron de Montesquieu</p>",
+    "b": "<p>A.V. Dicey</p>",
+    "c": "<p>Karl Marx</p>",
+    "d": "<p>Adam Smith</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Socialism argues for collective ownership and reducing extreme inequality.</p><p>Karl Marx was one of the most famous and influential advocates of socialism.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41253",
+   "question": "<p>As a component of the state, the civil service is important because it ensures</p>",
+   "option": {
+    "a": "<p>Gender equality</p>",
+    "b": "<p>Continuity in governance</p>",
+    "c": "<p>Effective cost-benefit analysis</p>",
+    "d": "<p>Equality among professions</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The civil service stays in place even when political leaders change.</p><p>This helps government work to continue smoothly without stopping.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41254",
+   "question": "<p>A distinctive feature of the presidential system of government is the</p>",
+   "option": {
+    "a": "<p>Existence of two political parties</p>",
+    "b": "<p>Existence of a ceremonial head of state</p>",
+    "c": "<p>Fusion of ceremonial and executive powers</p>",
+    "d": "<p>Fusion of legislative and executive powers</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In a presidential system, the President is both the head of state and the head of government.</p><p>So ceremonial duties and real executive power are combined in one office.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41255",
+   "question": "<p>Public opinion helps a government to</p>",
+   "option": {
+    "a": "<p>Monitor its socio-cultural policy</p>",
+    "b": "<p>Develop the country inline with the people's aspirations</p>",
+    "c": "<p>Identify those that are opposed to its policies</p>",
+    "d": "<p>Monitor the economic situation the country</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Public opinion tells the government what people want and what they are unhappy about.</p><p>This helps the government plan and develop the country in line with the people’s needs and aspirations.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "government",
+   "section": ""
+  }
+ ]
+}

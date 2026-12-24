@@ -1,648 +1,1288 @@
 {
-  "subject": "chemistry",
-  "year": 2024,
-  "fetchedAt": "2026-12-02T10:44:01.693295+00:00",
-  "count": 40,
-  "data": [
-    {
-      "id": "88a9afa8-a225-4a02-b713-6086fcf1695f",
-      "question": "At a given temperature and pressure, a gas X diffuses twice as fast as gas Y. It follows that",
-      "option": {
-        "a": "Gas Y is two times as heavy as Gas X",
-        "b": "Gas Y is four times as heavy as Gas X",
-        "c": "Gas Y is monoatomic",
-        "d": "Gas X is diatomic"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "2422d5a8-49a0-4232-83af-501da0121f3b",
-      "question": "The number of molecules of helium gas contained in 11.5g of the gas is",
-      "option": {
-        "a": "1.73 × 10²³",
-        "b": "1.73 × 10²²",
-        "c": "1.73 × 10²⁴",
-        "d": "1.73 × 10²¹"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "aeaacd6e-e282-4635-be7e-d077e48cec1b",
-      "question": "The constituents of Alnico are Aluminium, Nickel and",
-      "option": {
-        "a": "Mg",
-        "b": "Co",
-        "c": "Mn",
-        "d": "Cu"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "a2e512a1-d2f4-4855-bdba-2c1b9cec3f6c",
-      "question": "Silver and Gold are metals found as free uncombined elements in the earth's crust, which makes them to be referred to as",
-      "option": {
-        "a": "corrosive metals",
-        "b": "reactive metals",
-        "c": "natural metals",
-        "d": "noble metals"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "dd0fe18d-7ac6-47ac-b863-c7241ef6acad",
-      "question": "In the extraction of Aluminium, the silica impurity is removed by",
-      "option": {
-        "a": "electrolysis",
-        "b": "filtration",
-        "c": "reaction with H₂SO₄",
-        "d": "precipitation"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "41db0418-b473-4f9a-a829-acf1ed0445f6",
-      "question": "When Calcium ethynide is decomposed by water, the gas produced is",
-      "option": {
-        "a": "CO",
-        "b": "H₂",
-        "c": "C₂H₂",
-        "d": "CH₄"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "3e5d84b6-ba2c-44d6-be84-7978b83ce326",
-      "question": "The constituent of petroleum fraction used in surfacing road is",
-      "option": {
-        "a": "petrol",
-        "b": "diesel",
-        "c": "lubricating oil",
-        "d": "bitumen"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "23856773-2649-4c37-98e0-520254b8ed2f",
-      "question": "During the fractional distillation of crude oil, the fraction that distils at 200–250°C is",
-      "option": {
-        "a": "bitumen",
-        "b": "diesel",
-        "c": "kerosene",
-        "d": "petrol"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "a4c22ebb-ccca-453c-ba34-8c95440fd046",
-      "question": "A liquid hydrocarbon obtained from fractional distillation of coal tar that is used in the pharmaceutical industry is",
-      "option": {
-        "a": "xylene",
-        "b": "benzene",
-        "c": "hexane",
-        "d": "Toluene"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "bc586d82-c4d6-4a17-8c8e-0a75dd82d829",
-      "question": "An organic compound contains 53.1% Carbon, 6.2% Hydrogen, 12.4% Nitrogen, and 28.3% Oxygen by mass. What is the molecular formula of the compound if its vapour density is 56.5? [C=12, H=1, N=14, O=16]",
-      "option": {
-        "a": "C₅H₇NO₂",
-        "b": "C₅H₆NO₂",
-        "c": "C₃H₆NO₂",
-        "d": "C₃H₇NO₂"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "04c708d3-f964-46e1-87a5-26d88b1981d3",
-      "question": "The empirical formula of an organic liquid hydrocarbon is XY. If the relative molar masses of X and Y are 72 and 6 respectively, its vapour density is likely to be",
-      "option": {
-        "a": "33",
-        "b": "66",
-        "c": "39",
-        "d": "78"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "8c076043-da3c-4837-9ede-38c4be8dea21",
-      "question": "Biuret test is a chemical test used for detecting the presence of",
-      "option": {
-        "a": "carbohydrates",
-        "b": "proteins",
-        "c": "amines",
-        "d": "alkanoates"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "e1c274cf-5e6c-46dd-b847-a1723915ff8a",
-      "question": "A gas when mixed with oxygen, it produces a very hot and easily controllable flame. What is the name of the flame and where is it used?",
-      "option": {
-        "a": "Acetylene flame; miners' lamp",
-        "b": "Oxy-ethylene; hunters' torch",
-        "c": "Oxy-ethylene flame; miners' lamp",
-        "d": "Oxy-ethylene flame; cutting and welding metals"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "d4b1d9cd-fc53-4a8b-afc0-ae6138675348",
-      "question": "The number of geometrical isomers of butene are",
-      "option": {
-        "a": "2",
-        "b": "3",
-        "c": "5",
-        "d": "4"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "5ebc481a-e9dd-4ce0-a358-aeb8d5481399",
-      "question": "How many isomers has the organic compound represented by the formula C₃H₈O?",
-      "option": {
-        "a": "2",
-        "b": "3",
-        "c": "4",
-        "d": "5"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "cd9cfe30-f94e-4b3a-ab41-c7e5cab543bd",
-      "question": "When a few drops of Millon's reagent is added to egg-white solution in a test tube, the white precipitate changes to",
-      "option": {
-        "a": "orange",
-        "b": "brick red",
-        "c": "reddish brown",
-        "d": "blue"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "865e5662-5d15-460f-8d6d-7fa73a15de12",
-      "question": "If the solubility of KNO₃ at 30°C is 3.10 mol/dm³, a solution containing 303g/dm³ KNO₃ is likely to be",
-      "option": {
-        "a": "saturated",
-        "b": "unsaturated",
-        "c": "supersaturated",
-        "d": "at saturation point"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "b5c37938-d325-4287-9238-78479d97abf2",
-      "question": "127g of sodium chloride was dissolved in 1.0dm³ of distilled water at 25°C. Determine the solubility in moldm⁻³ of sodium chloride at that temperature. [Na = 23, Cl = 35.5]",
-      "option": {
-        "a": "1",
-        "b": "2",
-        "c": "2.2",
-        "d": "4.1"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "4f9222e9-88a0-4fbc-ac2e-b31ded591c31",
-      "question": "The quantity of electricity required to deposit 180g of Ag from a molten silver trioxonitrate(V) is [Ag = 108]",
-      "option": {
-        "a": "1.08F",
-        "b": "3.30F",
-        "c": "1.67F",
-        "d": "1.80F"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "c8617d85-9080-4467-acd8-881b32d1ea91",
-      "question": "What would be the order of the electrolytic cell in an industry intending the production of silver plated spoons?",
-      "option": {
-        "a": "Cathode is the spoon; anode is a silver rod; electrolyte is a soluble silver salt",
-        "b": "Cathode is a silver rod; anode is the spoon; electrolyte is a soluble silver salt",
-        "c": "Cathode is the spoon; anode is any rod; electrolyte is a soluble silver salt",
-        "d": "Cathode is any rod; anode is the spoon; electrolyte is a soluble salt"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "b32f565e-b9ba-4654-a1c8-9e94deb2b13d",
-      "question": "The table shows formulae of some ions (Cations: Al³⁺, Ca²⁺, Cu²⁺, Fe³⁺, K⁺; Anions: Br⁻, CO₃²⁻, NO₃⁻, S²⁻, SO₄²⁻). In which of these compounds is the formula not correct?",
-      "option": {
-        "a": "Aluminiumtetraoxosulphate(VI), Al₂(SO₄)₃",
-        "b": "Calciumtrioxonitrate(V), Ca(NO₃)₂",
-        "c": "Iron(III)bromide, Fe₃Br",
-        "d": "Potassiumsulphide, K₂S"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/chemistry_chemistry_b32f565e-b9ba-4654-a1c8-9e94deb2b13d.jpg",
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "6d4d0ee7-ff5f-4de5-a934-1dc49b0fb58a",
-      "question": "The pH of a 0.001 mol dm⁻³ of H₂SO₄ is [Log₁₀2 = 0.3]",
-      "option": {
-        "a": "2.7",
-        "b": "3",
-        "c": "3.3",
-        "d": "2"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "0f64f407-9044-4c40-8c96-dbd67029aa26",
-      "question": "Strong acids can be distinguished from weak acids by any of the following methods, EXCEPT",
-      "option": {
-        "a": "Conductivity measurement",
-        "b": "The use of litmus paper",
-        "c": "Measurement of pH",
-        "d": "Measurement of heat of reaction"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "f12637a0-acf5-4431-8503-5ae7d8f57481",
-      "question": "The chemical formula for potassiumhexacyanoferrate(II) is",
-      "option": {
-        "a": "[Fe(CN)₆]⁴⁻",
-        "b": "K₃Fe(CN)₆",
-        "c": "Fe(CN)₆",
-        "d": "K₄Fe(CN)₆"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "54bcf4af-6f96-4832-8bb1-c5497efae971",
-      "question": "For a chemical reaction to be spontaneous, ΔG must be",
-      "option": {
-        "a": "positive",
-        "b": "negative",
-        "c": "zero",
-        "d": "equal to the enthalpy change"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "2e13ace0-8877-41c0-ba02-e89f610c810e",
-      "question": "How many moles of CO₂ are produced when ethanol is burnt with 6g of oxygen?",
-      "option": {
-        "a": "0.125",
-        "b": "0.250",
-        "c": "0.375",
-        "d": "0.750"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "ac696173-2acd-4fed-8a85-94b53123fd37",
-      "question": "Which of these is the most preferred separation technique for the isolation of solutes where the purity of the constituent is of utmost importance?",
-      "option": {
-        "a": "sieving",
-        "b": "Distillation",
-        "c": "recrystallization",
-        "d": "Precipitation"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "4c1d3507-4282-46b0-9446-bfbd4b1eb81e",
-      "question": "In the graph above, y represents",
-      "option": {
-        "a": "endothermic reaction",
-        "b": "activation energy",
-        "c": "exothermic reaction",
-        "d": "ionization energy"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": "images/chemistry_chemistry_4c1d3507-4282-46b0-9446-bfbd4b1eb81e.png",
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "357daa16-1ef2-47a2-8be3-c6bff5cbd7ac",
-      "question": "The ions responsible for permanent hardness in water are sulphates of",
-      "option": {
-        "a": "Fe³⁺ and Mg²⁺",
-        "b": "Ca²⁺ and Mg²⁺",
-        "c": "Fe²⁺ and Fe³⁺",
-        "d": "Na⁺ and Ca²⁺"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "ca419c5e-cab5-4c20-83ad-1373cf9f07ef",
-      "question": "One of the following is not a water pollutant?",
-      "option": {
-        "a": "Inorganic fertilizers",
-        "b": "Warm water affluent",
-        "c": "Oxygen gas",
-        "d": "Biodegradable waste"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "3fbe10e7-8054-4ded-8467-d337a2a6b4a7",
-      "question": "CuO(s) + H₂(g) ⇌ Cu(s) + H₂O(g). In the equation above, the effect of increased pressure on the equilibrium position is that",
-      "option": {
-        "a": "the equilibrium is shifted to the left",
-        "b": "the equilibrium is shifted to the right",
-        "c": "there is no effect",
-        "d": "more H₂(g) is produced"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "27e44502-05da-44df-93bd-7054ba625378",
-      "question": "What method is suitable for the separation of gases present in air?",
-      "option": {
-        "a": "Catalytic cracking of liquid air",
-        "b": "Fractional distillation of liquid air",
-        "c": "Thermal decomposition of air",
-        "d": "Catalytic decomposition of air"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "2e8d96c1-cc40-49a2-a338-435ec2838f4f",
-      "question": "The principle which states that no two electrons in the same orbital of an atom have the same value for all four quantum numbers is the",
-      "option": {
-        "a": "Aufbau principle",
-        "b": "Hund's rule",
-        "c": "Pauli Exclusion principle",
-        "d": "Dilution principle"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "8eaf27fc-21c1-40a5-855c-a9eef5b05e28",
-      "question": "How much of 5g of a radioactive element whose half life is 50 days remains after 200 days?",
-      "option": {
-        "a": "2.50 g",
-        "b": "1.25 g",
-        "c": "0.63 g",
-        "d": "0.31 g"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "9623e0d6-90d3-4e78-b696-c18d7480dff1",
-      "question": "The group VIII elements are the inert gases because they",
-      "option": {
-        "a": "have lone pair of electrons on their valence shells",
-        "b": "all have completely filled valence shells",
-        "c": "are all solids",
-        "d": "are all polyatomic molecules"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "af35d9f2-bdfb-4c39-94b2-06fedd353814",
-      "question": "Na₂X ⇌ 2Na⁺ + X²⁻. The bond between Na and X is likely to be",
-      "option": {
-        "a": "covalent",
-        "b": "dative",
-        "c": "ionic",
-        "d": "metallic"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "16383408-3708-453b-bc2f-6b87b416d058",
-      "question": "The heaviest isotope of hydrogen is",
-      "option": {
-        "a": "Deuterium",
-        "b": "Protium",
-        "c": "Tritium",
-        "d": "Positron"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "811d6689-c925-41a2-8208-3f8b8a654910",
-      "question": "When Sulphur(IV)oxide is passed into solution of acidified tetraoxomanganate(VII), the colour changes from",
-      "option": {
-        "a": "blue to green",
-        "b": "pink to yellow",
-        "c": "purple to colourless",
-        "d": "Orange to green"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "09fabb0b-9df5-4c7b-9910-3c43be9eaeda",
-      "question": "Water gas obtained from the gasification of coke is made up of",
-      "option": {
-        "a": "Nitrogen and Carbon(II) oxide",
-        "b": "Nitrogen and Hydrogen",
-        "c": "Hydrogen and Carbon(II) oxide",
-        "d": "Carbon(II)oxide and Carbon(IV)oxide"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "2fd76984-3ff7-461c-ad80-02a136af4fae",
-      "question": "Sulphur(IV)oxide can be used as a",
-      "option": {
-        "a": "coating agent",
-        "b": "dehydrating agent",
-        "c": "refrigerant",
-        "d": "drying agent"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2024",
-      "subject": "chemistry",
-      "section": ""
-    }
-  ]
+ "subject": "chemistry",
+ "year": 2024,
+ "fetchedAt": "2026-12-02T10:44:01.693295+00:00",
+ "count": 80,
+ "data": [
+  {
+   "id": "88a9afa8-a225-4a02-b713-6086fcf1695f",
+   "question": "At a given temperature and pressure, a gas X diffuses twice as fast as gas Y. It follows that",
+   "option": {
+    "a": "Gas Y is two times as heavy as Gas X",
+    "b": "Gas Y is four times as heavy as Gas X",
+    "c": "Gas Y is monoatomic",
+    "d": "Gas X is diatomic"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2422d5a8-49a0-4232-83af-501da0121f3b",
+   "question": "The number of molecules of helium gas contained in 11.5g of the gas is",
+   "option": {
+    "a": "1.73 × 10²³",
+    "b": "1.73 × 10²²",
+    "c": "1.73 × 10²⁴",
+    "d": "1.73 × 10²¹"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "aeaacd6e-e282-4635-be7e-d077e48cec1b",
+   "question": "The constituents of Alnico are Aluminium, Nickel and",
+   "option": {
+    "a": "Mg",
+    "b": "Co",
+    "c": "Mn",
+    "d": "Cu"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a2e512a1-d2f4-4855-bdba-2c1b9cec3f6c",
+   "question": "Silver and Gold are metals found as free uncombined elements in the earth's crust, which makes them to be referred to as",
+   "option": {
+    "a": "corrosive metals",
+    "b": "reactive metals",
+    "c": "natural metals",
+    "d": "noble metals"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "dd0fe18d-7ac6-47ac-b863-c7241ef6acad",
+   "question": "In the extraction of Aluminium, the silica impurity is removed by",
+   "option": {
+    "a": "electrolysis",
+    "b": "filtration",
+    "c": "reaction with H₂SO₄",
+    "d": "precipitation"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "41db0418-b473-4f9a-a829-acf1ed0445f6",
+   "question": "When Calcium ethynide is decomposed by water, the gas produced is",
+   "option": {
+    "a": "CO",
+    "b": "H₂",
+    "c": "C₂H₂",
+    "d": "CH₄"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3e5d84b6-ba2c-44d6-be84-7978b83ce326",
+   "question": "The constituent of petroleum fraction used in surfacing road is",
+   "option": {
+    "a": "petrol",
+    "b": "diesel",
+    "c": "lubricating oil",
+    "d": "bitumen"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "23856773-2649-4c37-98e0-520254b8ed2f",
+   "question": "During the fractional distillation of crude oil, the fraction that distils at 200–250°C is",
+   "option": {
+    "a": "bitumen",
+    "b": "diesel",
+    "c": "kerosene",
+    "d": "petrol"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a4c22ebb-ccca-453c-ba34-8c95440fd046",
+   "question": "A liquid hydrocarbon obtained from fractional distillation of coal tar that is used in the pharmaceutical industry is",
+   "option": {
+    "a": "xylene",
+    "b": "benzene",
+    "c": "hexane",
+    "d": "Toluene"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "bc586d82-c4d6-4a17-8c8e-0a75dd82d829",
+   "question": "An organic compound contains 53.1% Carbon, 6.2% Hydrogen, 12.4% Nitrogen, and 28.3% Oxygen by mass. What is the molecular formula of the compound if its vapour density is 56.5? [C=12, H=1, N=14, O=16]",
+   "option": {
+    "a": "C₅H₇NO₂",
+    "b": "C₅H₆NO₂",
+    "c": "C₃H₆NO₂",
+    "d": "C₃H₇NO₂"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "04c708d3-f964-46e1-87a5-26d88b1981d3",
+   "question": "The empirical formula of an organic liquid hydrocarbon is XY. If the relative molar masses of X and Y are 72 and 6 respectively, its vapour density is likely to be",
+   "option": {
+    "a": "33",
+    "b": "66",
+    "c": "39",
+    "d": "78"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "8c076043-da3c-4837-9ede-38c4be8dea21",
+   "question": "Biuret test is a chemical test used for detecting the presence of",
+   "option": {
+    "a": "carbohydrates",
+    "b": "proteins",
+    "c": "amines",
+    "d": "alkanoates"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "e1c274cf-5e6c-46dd-b847-a1723915ff8a",
+   "question": "A gas when mixed with oxygen, it produces a very hot and easily controllable flame. What is the name of the flame and where is it used?",
+   "option": {
+    "a": "Acetylene flame; miners' lamp",
+    "b": "Oxy-ethylene; hunters' torch",
+    "c": "Oxy-ethylene flame; miners' lamp",
+    "d": "Oxy-ethylene flame; cutting and welding metals"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "d4b1d9cd-fc53-4a8b-afc0-ae6138675348",
+   "question": "The number of geometrical isomers of butene are",
+   "option": {
+    "a": "2",
+    "b": "3",
+    "c": "5",
+    "d": "4"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "5ebc481a-e9dd-4ce0-a358-aeb8d5481399",
+   "question": "How many isomers has the organic compound represented by the formula C₃H₈O?",
+   "option": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "cd9cfe30-f94e-4b3a-ab41-c7e5cab543bd",
+   "question": "When a few drops of Millon's reagent is added to egg-white solution in a test tube, the white precipitate changes to",
+   "option": {
+    "a": "orange",
+    "b": "brick red",
+    "c": "reddish brown",
+    "d": "blue"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "865e5662-5d15-460f-8d6d-7fa73a15de12",
+   "question": "If the solubility of KNO₃ at 30°C is 3.10 mol/dm³, a solution containing 303g/dm³ KNO₃ is likely to be",
+   "option": {
+    "a": "saturated",
+    "b": "unsaturated",
+    "c": "supersaturated",
+    "d": "at saturation point"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b5c37938-d325-4287-9238-78479d97abf2",
+   "question": "127g of sodium chloride was dissolved in 1.0dm³ of distilled water at 25°C. Determine the solubility in moldm⁻³ of sodium chloride at that temperature. [Na = 23, Cl = 35.5]",
+   "option": {
+    "a": "1",
+    "b": "2",
+    "c": "2.2",
+    "d": "4.1"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4f9222e9-88a0-4fbc-ac2e-b31ded591c31",
+   "question": "The quantity of electricity required to deposit 180g of Ag from a molten silver trioxonitrate(V) is [Ag = 108]",
+   "option": {
+    "a": "1.08F",
+    "b": "3.30F",
+    "c": "1.67F",
+    "d": "1.80F"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c8617d85-9080-4467-acd8-881b32d1ea91",
+   "question": "What would be the order of the electrolytic cell in an industry intending the production of silver plated spoons?",
+   "option": {
+    "a": "Cathode is the spoon; anode is a silver rod; electrolyte is a soluble silver salt",
+    "b": "Cathode is a silver rod; anode is the spoon; electrolyte is a soluble silver salt",
+    "c": "Cathode is the spoon; anode is any rod; electrolyte is a soluble silver salt",
+    "d": "Cathode is any rod; anode is the spoon; electrolyte is a soluble salt"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "b32f565e-b9ba-4654-a1c8-9e94deb2b13d",
+   "question": "The table shows formulae of some ions (Cations: Al³⁺, Ca²⁺, Cu²⁺, Fe³⁺, K⁺; Anions: Br⁻, CO₃²⁻, NO₃⁻, S²⁻, SO₄²⁻). In which of these compounds is the formula not correct?",
+   "option": {
+    "a": "Aluminiumtetraoxosulphate(VI), Al₂(SO₄)₃",
+    "b": "Calciumtrioxonitrate(V), Ca(NO₃)₂",
+    "c": "Iron(III)bromide, Fe₃Br",
+    "d": "Potassiumsulphide, K₂S"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/chemistry_chemistry_b32f565e-b9ba-4654-a1c8-9e94deb2b13d.jpg",
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6d4d0ee7-ff5f-4de5-a934-1dc49b0fb58a",
+   "question": "The pH of a 0.001 mol dm⁻³ of H₂SO₄ is [Log₁₀2 = 0.3]",
+   "option": {
+    "a": "2.7",
+    "b": "3",
+    "c": "3.3",
+    "d": "2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "0f64f407-9044-4c40-8c96-dbd67029aa26",
+   "question": "Strong acids can be distinguished from weak acids by any of the following methods, EXCEPT",
+   "option": {
+    "a": "Conductivity measurement",
+    "b": "The use of litmus paper",
+    "c": "Measurement of pH",
+    "d": "Measurement of heat of reaction"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "f12637a0-acf5-4431-8503-5ae7d8f57481",
+   "question": "The chemical formula for potassiumhexacyanoferrate(II) is",
+   "option": {
+    "a": "[Fe(CN)₆]⁴⁻",
+    "b": "K₃Fe(CN)₆",
+    "c": "Fe(CN)₆",
+    "d": "K₄Fe(CN)₆"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "54bcf4af-6f96-4832-8bb1-c5497efae971",
+   "question": "For a chemical reaction to be spontaneous, ΔG must be",
+   "option": {
+    "a": "positive",
+    "b": "negative",
+    "c": "zero",
+    "d": "equal to the enthalpy change"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2e13ace0-8877-41c0-ba02-e89f610c810e",
+   "question": "How many moles of CO₂ are produced when ethanol is burnt with 6g of oxygen?",
+   "option": {
+    "a": "0.125",
+    "b": "0.250",
+    "c": "0.375",
+    "d": "0.750"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ac696173-2acd-4fed-8a85-94b53123fd37",
+   "question": "Which of these is the most preferred separation technique for the isolation of solutes where the purity of the constituent is of utmost importance?",
+   "option": {
+    "a": "sieving",
+    "b": "Distillation",
+    "c": "recrystallization",
+    "d": "Precipitation"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4c1d3507-4282-46b0-9446-bfbd4b1eb81e",
+   "question": "In the graph above, y represents",
+   "option": {
+    "a": "endothermic reaction",
+    "b": "activation energy",
+    "c": "exothermic reaction",
+    "d": "ionization energy"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/chemistry_chemistry_4c1d3507-4282-46b0-9446-bfbd4b1eb81e.png",
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "357daa16-1ef2-47a2-8be3-c6bff5cbd7ac",
+   "question": "The ions responsible for permanent hardness in water are sulphates of",
+   "option": {
+    "a": "Fe³⁺ and Mg²⁺",
+    "b": "Ca²⁺ and Mg²⁺",
+    "c": "Fe²⁺ and Fe³⁺",
+    "d": "Na⁺ and Ca²⁺"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ca419c5e-cab5-4c20-83ad-1373cf9f07ef",
+   "question": "One of the following is not a water pollutant?",
+   "option": {
+    "a": "Inorganic fertilizers",
+    "b": "Warm water affluent",
+    "c": "Oxygen gas",
+    "d": "Biodegradable waste"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "3fbe10e7-8054-4ded-8467-d337a2a6b4a7",
+   "question": "CuO(s) + H₂(g) ⇌ Cu(s) + H₂O(g). In the equation above, the effect of increased pressure on the equilibrium position is that",
+   "option": {
+    "a": "the equilibrium is shifted to the left",
+    "b": "the equilibrium is shifted to the right",
+    "c": "there is no effect",
+    "d": "more H₂(g) is produced"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "27e44502-05da-44df-93bd-7054ba625378",
+   "question": "What method is suitable for the separation of gases present in air?",
+   "option": {
+    "a": "Catalytic cracking of liquid air",
+    "b": "Fractional distillation of liquid air",
+    "c": "Thermal decomposition of air",
+    "d": "Catalytic decomposition of air"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2e8d96c1-cc40-49a2-a338-435ec2838f4f",
+   "question": "The principle which states that no two electrons in the same orbital of an atom have the same value for all four quantum numbers is the",
+   "option": {
+    "a": "Aufbau principle",
+    "b": "Hund's rule",
+    "c": "Pauli Exclusion principle",
+    "d": "Dilution principle"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "8eaf27fc-21c1-40a5-855c-a9eef5b05e28",
+   "question": "How much of 5g of a radioactive element whose half life is 50 days remains after 200 days?",
+   "option": {
+    "a": "2.50 g",
+    "b": "1.25 g",
+    "c": "0.63 g",
+    "d": "0.31 g"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9623e0d6-90d3-4e78-b696-c18d7480dff1",
+   "question": "The group VIII elements are the inert gases because they",
+   "option": {
+    "a": "have lone pair of electrons on their valence shells",
+    "b": "all have completely filled valence shells",
+    "c": "are all solids",
+    "d": "are all polyatomic molecules"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "af35d9f2-bdfb-4c39-94b2-06fedd353814",
+   "question": "Na₂X ⇌ 2Na⁺ + X²⁻. The bond between Na and X is likely to be",
+   "option": {
+    "a": "covalent",
+    "b": "dative",
+    "c": "ionic",
+    "d": "metallic"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "16383408-3708-453b-bc2f-6b87b416d058",
+   "question": "The heaviest isotope of hydrogen is",
+   "option": {
+    "a": "Deuterium",
+    "b": "Protium",
+    "c": "Tritium",
+    "d": "Positron"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "811d6689-c925-41a2-8208-3f8b8a654910",
+   "question": "When Sulphur(IV)oxide is passed into solution of acidified tetraoxomanganate(VII), the colour changes from",
+   "option": {
+    "a": "blue to green",
+    "b": "pink to yellow",
+    "c": "purple to colourless",
+    "d": "Orange to green"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "09fabb0b-9df5-4c7b-9910-3c43be9eaeda",
+   "question": "Water gas obtained from the gasification of coke is made up of",
+   "option": {
+    "a": "Nitrogen and Carbon(II) oxide",
+    "b": "Nitrogen and Hydrogen",
+    "c": "Hydrogen and Carbon(II) oxide",
+    "d": "Carbon(II)oxide and Carbon(IV)oxide"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "2fd76984-3ff7-461c-ad80-02a136af4fae",
+   "question": "Sulphur(IV)oxide can be used as a",
+   "option": {
+    "a": "coating agent",
+    "b": "dehydrating agent",
+    "c": "refrigerant",
+    "d": "drying agent"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26399",
+   "question": "<p>Which of the following produces effervescence with sodium hydrogen carbonate?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Ethanoic acid&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ethane&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Bromine water</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Propene</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Ethanoic acid (also known as acetic acid) reacts with sodium hydrogen carbonate (NaHCO₃) to produce carbon dioxide gas, water, and sodium acetate. </p><p>The carbon dioxide gas causes effervescence (bubbling).</p><p> Other options like ethane, bromine water, and propene do not react in this way with sodium hydrogen carbonate.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26400",
+   "question": "<p>What are the separation techniques involved in obtaining pure alum from powdered mixture of alum and sand?</p>",
+   "option": {
+    "a": "<p>Magnetic separation and centrifugation&nbsp;</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Dissolution, filtration and crystallization</span></p>",
+    "c": "<p>Distillation and chromatography</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Sedimentation and osmosis</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>To separate alum from sand, we can use the following steps:</p><p>Dissolution: Alum dissolves in water, while sand does not.</p><p>Filtration: This separates the sand from the alum solution.</p><p>Crystallization: Alum can then be crystallized out of the solution by evaporating the water.</p><p>Magnetic separation, centrifugation, distillation, chromatography, sedimentation, and osmosis are not suitable for separating alum from sand.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26401",
+   "question": "<p>What are the constituents of permalloy?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Copper, zinc and tin</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Nickel and iron</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Copper, silver and manganese</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Copper, zinc and manganese</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Permalloy is an alloy composed primarily of nickel and iron. It is known for its high magnetic permeability, which makes it useful in magnetic applications. </p><p>The other options (copper, zinc, tin, silver, and manganese) are not components of permalloy.</p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26402",
+   "question": "<p>What is the colour obtained when starch iodide paper is introduced into a jar containing chlorine?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Red&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Blue&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Purple&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Blue-Black</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>When chlorine gas comes into contact with starch iodide paper, </p><p>it oxidizes the iodide ions to iodine, which reacts with starch to produce a blue-black color. </p><p>This color change is a common test for the presence of chlorine gas.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26403",
+   "question": "<p>The only factor that affects the internal energy of an ideal gas is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;pressure&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">temperature&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">volume&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">number of moles</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>For an ideal gas, the internal energy depends only on the temperature.</p><p> In an ideal gas, there are no intermolecular forces, and changes in pressure, volume, or the number of moles do not affect internal energy directly.</p><p> Only temperature changes influence the kinetic energy of the particles, and thus the internal energy.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26404",
+   "question": "<p>The element X that can combine with oxygen to form an oxide of the form XO<sub>2 </sub>is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">sulphur&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">fluorine&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">chlorine</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">phosphorous</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><strong>Sulfur</strong> forms an oxide of the form <strong>SO₂</strong> (sulfur dioxide) when it reacts with oxygen.</p><p> Fluorine, chlorine, and phosphorus do not typically form stable oxides with this molecular formula in standard conditions.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26405",
+   "question": "<p>Rust on the surface of a metal sheet contains&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">FeO&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">hydrated&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">Fe<sub>2</sub>CO</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">3</sub></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">hydrate&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">Fe<sub>3</sub>CO</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">4</sub></p>",
+    "d": "<p>FeCO<sub>3</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p><strong>Rust</strong> is mainly composed of <strong>hydrated iron(III) oxide</strong>, <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mtext>Fe</mtext><mn>2</mn></msub><msub><mtext>O</mtext><mn>3</mn></msub><mo>⋅</mo><msub><mtext>H</mtext><mn>2</mn></msub><mtext>O</mtext></mrow><annotation encoding=\"application/x-tex\">\\text{Fe}_2\\text{O}_3 \\cdot \\text{H}_2\\text{O}</annotation></semantics></math></span></span>.</p><p> It forms when iron reacts with oxygen and moisture in the environment. </p><p>Options like FeO, Fe₃O₄, and FeCO₃ are other forms of iron oxides or compounds, but they are not the primary components of rust.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26406",
+   "question": "<p>In the food processing industry, the separation technique used for anaIvtical purpose is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">crystallization</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">distillation&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">chromatography&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">centrifugation</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p><strong>Chromatography</strong> is commonly used in the food processing industry for <strong>analytical purposes</strong>, such as identifying and quantifying different components in a mixture.</p><p> It is especially useful for analyzing flavors, colors, and preservatives in food products. </p><p>Crystallization, distillation, and centrifugation are used for other purposes but are not as widely used for analysis.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26407",
+   "question": "<p>An example of a solid-gas mixture in</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">smoke&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">foam&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">fog&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">mist</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Smoke is a mixture of solid particles suspended in a gas. </p><p>Examples include soot or ash particles dispersed in the air. </p><p>Foam, fog, and mist involve liquid or gas particles but do not represent a solid-gas mixture.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26409",
+   "question": "<p>Which of the following metals react with water at the fastest rate?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Calcium</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Magnesium&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Sodium&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Iron&nbsp;</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Sodium reacts with water very rapidly, producing sodium hydroxide and hydrogen gas. </p><p>This reaction is highly exothermic and can even cause flames. </p><p>Calcium and magnesium react more slowly, and iron reacts with water at a very slow rate under normal conditions.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26410",
+   "question": "<p>The brown ring test is used to detect the presence of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">nitrate ions</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">sulphate ions&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">chloride ions</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">phosphate ions</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The brown ring test is a qualitative test specifically used to detect the presence of nitrate ions (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) in a solution.</span></p><p>A brown ring forms at the interface of the solution when nitrate ions are present, indicating a positive test result.<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> Here's how it works:</span></p><p>A solution containing nitrate ions is mixed with freshly prepared ferrous sulfate (FeSO₄).</p><p>Concentrated sulfuric acid (H₂SO₄) is carefully added along the side of the test tube, so it forms a layer below the solution.</p><p>A brown ring forms at the interface between the two layers if nitrate ions are present. </p><p>This is due to the formation of [Fe(H₂O)₅NO]SO₄, a nitrosyl complex.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26411",
+   "question": "<p>The solubility of a solid in a liquid is increased by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">decreasing the temperature</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">increasing the pressure</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">increasing the surface area of the solid</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">decreasing the volume of the solvent</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;Increasing the surface area of the solid (e.g., by grinding it into a powder) exposes more particles to the solvent, which can increase the rate of solubility. </p><p>While temperature and pressure also play a role, increasing surface area directly affects solubility in many cases.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26412",
+   "question": "<p>The addition of charcoal to a filter bed in a town water supply is for the purpose of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">removing heavy metals</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">removing bacteria and viruses</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">removing chlorine and organic compound</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">softening the water.</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Activated charcoal (also known as activated carbon) is added to filter beds in water treatment plants primarily to:</p><p>Remove chlorine: Activated charcoal adsorbs chlorine, which is often used to disinfect water.</p><p>Removing excess chlorine improves the taste and odour of the water.</p><p>Remove organic compounds: It also adsorbs organic impurities such as pesticides, solvents, and other pollutants, further improving water quality.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26413",
+   "question": "<p>The reaction between ethanol and phosphorous (V) chloride produces</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">phosphorous (III) chloride</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">phosphorous (V) oxide</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">phosphorous oxychloride</span></p>",
+    "d": "<p>phosphorous (III) oxide</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When <strong>ethanol (<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"mord\"><span class=\"mord mathnormal\">C</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mord\"><span class=\"mord mathnormal\">H</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">5</span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mord mathnormal\">O</span><span class=\"mord mathnormal\">H</span></span></span></span>)</strong> reacts with <strong>phosphorus (V) chloride (<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><annotation encoding=\"application/x-tex\">PCl_5</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">PC</span><span class=\"mord\"><span class=\"mord mathnormal\">l</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><sub><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">5</span></span></span><span class=\"vlist-s\">​</span></sub></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span></span></span></span>)</strong>, the reaction produces <strong>phosphorus oxychloride (<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><annotation encoding=\"application/x-tex\">POCl_3</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">POC</span><span class=\"mord\"><span class=\"mord mathnormal\">l</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">3</span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span></span></span></span>)</strong>, </p><p>along with <strong>hydrogen chloride (<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi><br></mi></mrow><annotation encoding=\"application/x-tex\">HCl</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">H</span><span class=\"mord mathnormal\">Cl</span></span></span></span>)</strong> and an alkyl chloride (<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"mord\"><span class=\"mord mathnormal\">C</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><sub><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></sub></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mord\"><span class=\"mord mathnormal\">H</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><sub><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">5</span></span></span><span class=\"vlist-s\">​</span></sub></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mord mathnormal\">Cl</span></span></span></span>) as side products.</p><p>The reaction can be summarized as:</p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26414",
+   "question": "<p>The dominant intermolecular forces as ethanol are</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">London dispersion forces</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Dipole-dipole forces</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">hydrogen bonding</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">ion dipole forces</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The dominant intermolecular forces in ethanol (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>5</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">OH) are hydrogen bonding due to the presence of the -OH (hydroxyl) group.</span></p><p>Hydrogen Bonding:</p><p>Ethanol has a hydroxyl group (-OH), where the hydrogen atom is covalently bonded to a highly electronegative oxygen atom. </p><p>This creates a significant dipole moment, allowing ethanol molecules to form hydrogen bonds with each other.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26415",
+   "question": "<p>The method suitable for repenting suspended particles in a liquid is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">distillation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">filtration&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">magnetization&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Crystallization</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Filtration is the most suitable method for separating suspended particles in a liquid. </p><p>In filtration:</p><p>The liquid is passed through a filter (like filter paper or a porous material) that allows the liquid to pass through while retaining the suspended solid particles.</p><p>This method is widely used in laboratories, industries, and water purification systems.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26416",
+   "question": "<p>The purity of common salt (NaCl) can be determined by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">measuring its boiling point&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">measuring its density</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">measuring its melting point</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">measuring its solubility</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The melting point of a substance is a characteristic physical property that indicates its purity. </p><p>For common salt (NaCl):</p><p>Pure NaCl has a specific melting point of 801°C.</p><p>If impurities are present, the melting point will either decrease or broaden </p><p>(the substance will melt over a range of temperatures rather than at a single temperature).</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26417",
+   "question": "<p>The IUPAC name for the compound HOCH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH is&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">pentan-1, 2-diol&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">propan-1,3-diol</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">propan-1,2-diol</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1,2-dihydroxypropane&nbsp;</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The given compound,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HOCH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">OH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, is a diol (a compound with two hydroxyl groups) containing three carbon atoms in its chain.</span></p><p>Step 1: Determine the parent chain:</p><p>The compound has a three-carbon chain, so the parent alkane is propane.</p><p>Step 2: Number the chain to assign the hydroxyl groups:</p><p>The two hydroxyl groups (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−OH) are located on the first and second carbon atoms.</span></p><p>Numbering starts from the end closest to the first hydroxyl group to give the lowest possible numbers.</p><p>Step 3: Name the compound:</p><p>Using the IUPAC nomenclature rules, the name becomes propan-1,2-diol, indicating:</p><p>\"Propan\" for the three-carbon chain,</p><p>\"1,2-diol\" for the two hydroxyl groups located on carbons 1 and 2.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26418",
+   "question": "<p>The purest form of natural water is&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">spring water&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">river water</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">lake water</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">rain water</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Rainwater is generally considered the purest form of natural water because it results from the process of evaporation and condensation in the water cycle.&nbsp;</p><p>Evaporation:</p><p>During evaporation, impurities like salts, minerals, and other contaminants are left behind, as only water vapor rises.</p><p>Condensation:</p><p>The water vapor cools and condenses to form droplets, resulting in relatively pure water.</p><p>However, while rainwater is initially pure, it can absorb pollutants (like dust, gases, and other contaminants) from the atmosphere as it falls.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26419",
+   "question": "<p>What is the main difference between empirical and molecular formulae?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Empirical formula shows isotopes while molecular formula does not&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Empirical formula shows the simplest whole-number ratio of atoms while molecular formula shows the actual number of atoms in a molecule.</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Empirical formulae are used for ionic compounds while molecular formulae are used for covalent compounds</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Empirical formulae are used for gases while molecular formulae are used for solids</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Empirical Formula:</p><p>The empirical formula represents the simplest whole-number ratio of atoms in a compound.</p><p>Example: The empirical formula of glucose (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐶</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>6</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐻</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>12</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑂</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>6</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) is&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐶</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐻</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑂</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, as the ratio of carbon, hydrogen, and oxygen atoms is 1:2:1.</span></p><p>Molecular Formula:</p><p>The molecular formula represents the actual number of each type of atom in a molecule.</p><p>Example: The molecular formula of glucose is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐶</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>6</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐻</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>12</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑂<sub>6</sub></span><sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​</span></sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, which shows the exact count of carbon, hydrogen, and oxygen atoms in one molecule.</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26420",
+   "question": "<p>&nbsp;Which of the following bond types involves the transfer of electrons?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Hydrogen bonding</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ionic bonding</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Covalent bonding</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">interactions Dipole-dipole</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Ionic bonds are formed when electrons are transferred from one atom to another.</p><p>This occurs between a metal (which loses electrons to become a cation) and a non-metal (which gains electrons to become an anion).</p><p>Example: In sodium chloride (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NaCl), sodium donates one electron to chlorine, forming&nbsp;</span></p><p>Na<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cl</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−</sup>.</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26421",
+   "question": "<p>What is the significance of the equilibrium constant (K<sub>C</sub>) in a chemical reaction?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">It determines the type of catalyst used</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">It determines the bond types in the reacting species</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">it determines the concentrations of the reactants and products</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">None of the above</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The equilibrium constant (K<sub>C</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) is a measure of the ratio of the concentrations of products to reactants at equilibrium for a given chemical reaction at a specific temperature.</span></p><p>It indicates the extent to which a reaction proceeds to form products.</p><p>A large K<sub>C</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; (greater than 1) means the reaction favors the formation of products at equilibrium.</span></p><p>A small&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">K<sub>C</sub>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(less than 1) means the reaction favors the reactants at equilibrium.</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26422",
+   "question": "<p>What is the texts for the minimum amount of energy required for a chemical reaction to occur?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Activation energy</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ionization energy</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Dissociation energy</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Kinetic energy</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Activation energy is the minimum amount of energy required for reactants to overcome the energy barrier and undergo a chemical reaction.</p><p>It represents the energy needed to break bonds in the reactants and form new bonds in the products.</p><p>Without sufficient activation energy, the reaction cannot proceed.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26423",
+   "question": "<p>The correct order of increasing boiling points for the following com- pounds is:</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;CH<sub>4</sub> &lt; C<sub>2</sub>H<sub>6</sub> &lt; C<sub>3</sub>H<sub>8</sub> &lt; C<sub>4</sub>H<sub>10</sub></p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">C<sub>4</sub>H<sub>10</sub> &lt; C<sub>3</sub>H<sub>8 </sub>&lt; C<sub>2</sub>H<sub>6</sub> &lt; CH<sub>4</sub></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">C<sub>2</sub>H<sub>6</sub> &lt; CH<sub>4</sub> &lt; C<sub>4</sub>H<sub>10</sub> &lt; C<sub>3</sub>H<sub>8</sub></p>",
+    "d": "<p>C<sub>3</sub>H<sub>8</sub> &lt; C<sub>4</sub>H<sub>10 </sub>&lt; CH<sub>4 </sub>&lt; C<sub>2</sub>H<sub>6</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Boiling points of hydrocarbons increase with:</p><p>Increasing molecular weight:</p><p>As the number of carbon atoms in the molecule increases, the molecular size and surface area increase,</p><p> resulting in stronger London dispersion forces (a type of van der Waals force). </p><p>These forces require more energy to overcome, leading to higher boiling points.</p><p>Straight-chain hydrocarbons:</p><p>Methane&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, ethane </span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, propane </span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, and butane</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;are alkanes, and their boiling points follow the order of increasing chain length.</span></p><p>Order of boiling points:</p><p>​<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;CH</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">4</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;&lt; C</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">H</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">6</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;&lt; C</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">3</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">H</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">8</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;&lt; C</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">4</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">H</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">10</sub></p><p>Methane<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">: Lowest boiling point because it has the smallest molecular size.</span></p><p>Butane<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">: Highest boiling point due to the largest molecular size.</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26424",
+   "question": "<p>What is the term for the amount of heat energy required to raise the temperature of a unit mass of a substance by 1<sup>o</sup>C?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Specific heat capacity</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Molar heat capacity</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Latent heat</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Heat of fusion</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Specific heat capacity is the amount of heat energy required to raise the temperature of 1 gram (or 1 unit mass) of a substance by 1°C (or 1 K).</p><p>It is a property unique to each substance and is measured in units such as&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J/g°C</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;or&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J/kg°C.</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26425",
+   "question": "<p>The most suitable method for separating a mixture of ethanol and water is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;filtration</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">distillation&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sublimation&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">chromatography</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Distillation is the best method to separate ethanol and water because they have different boiling points:</p><p>Ethanol boils at 78.5°C.</p><p>Water boils at 100°C.</p><p>During distillation, the mixture is heated, and ethanol vaporizes first,</p><p> then condenses into a separate container, effectively separating the two liquids.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26426",
+   "question": "<p>The hybridization of carbon in ethene is</p>",
+   "option": {
+    "a": "<p>sp</p>",
+    "b": "<p>sp<sup>2</sup></p>",
+    "c": "<p>sp<sup>3</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">sp<sup>3</sup>d</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Ethene (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) contains a double bond between the two carbon atoms.</span></p><p>Hybridization is determined by the number of electron domains (regions of electron density) around each carbon atom:</p><p>In ethene, each carbon atom forms three sigma bonds (one with the other carbon and two with hydrogens)</p><p> and has one unhybridized&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">p-orbital forming a pi bond.</span></p><p>The hybridization is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sp</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, as it involves one&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">s-orbital and two&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">p-orbitals.</span></p><p>The geometry around the&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sp</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">hybridized carbon atoms is trigonal planar.</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26427",
+   "question": "<p>The molecular formula of a compound with an empirical formula CH<sub>2</sub>O and a molar mass of 180g/mol is&nbsp;</p>",
+   "option": {
+    "a": "<p>C<sub>3</sub>H<sub>6</sub>O<sub>3</sub></p>",
+    "b": "<p>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></p>",
+    "c": "<p>CH<sub>4</sub>O</p>",
+    "d": "<p>C<sub>4</sub>H<sub>8</sub>O<sub>2</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given Information:</p><p>Empirical formula:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O</span></p><p>Molar mass of the compound:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">180 g/mol</span></p><p>Carbon (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C):&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">12 g/mol</span></p><p>Hydrogen (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">):&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2 × 1 = 2 g/mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxygen (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O):&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">16 g/mol</span></p><p>Total molar mass of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O:&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">12 + 2 + 16 = 30 g/mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Multiply each subscript in&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O by 6:</span></p><p>C<sub>6</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>12</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>6</sub></span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26428",
+   "question": "<p>Which of the following elements&nbsp;has the highest electronegativity?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Sodium&nbsp;</span></p>",
+    "b": "<p>Fluorine&nbsp;</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Carbon&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Nitrogen</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Fluorine is the most electronegative element, with an electronegativity of 3.98 on the Pauling scale. </p><p>Electronegativity measures an atom's ability to attract electrons in a chemical bond.</p><p> Fluorine’s high electronegativity is due to its small size and high effective nuclear charge.</p><p>The order of electronegativity:</p><p>Fluorine &gt; Nitrogen &gt; Carbon &gt; Sodium.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26429",
+   "question": "<p>Which of the following is exothermic?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Melting of ice&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Dissolution of ammonium chloride in water</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Combustion of methane</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Evaporation of water</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>An exothermic reaction releases energy in the form of heat. </p><p>Combustion of methane (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) is an exothermic reaction because </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">it releases a large amount of energy when methane reacts with oxygen to form&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O.</span></p><p>Other options involve processes that absorb heat (endothermic):</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Melting of ice.</span></p><p>Dissolution of ammonium chloride.</p><p>Evaporation of water.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26430",
+   "question": "<p>Determine the pOH of a solution of H₂SO₄ whose concentration is 0.001</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">11.3</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2.7&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">14</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3.54</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sulfuric acid (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) is a strong acid, which dissociates completely in water to produce&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;ions for every molecule of&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>&nbsp;</sub>→2H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>+</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2−</sup></span></p><p>​<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For a&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.001M solution of&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, the concentration of&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;ions is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">] = 2 × 0.001 = 0.002M</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The formula for pH is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">pH = −log[H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p><p>Substituting&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">] = 0.002:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">pH = −log(0.002) = −log(2 × 10</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">pH= −[log(2) + log(10</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)] = −(0.301 + (−3)) = 2.699 ≈ 2.7</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The relationship is:</span></p><p>pH + pOH = 14</p><p>Substituting&nbsp;</p><p>pH = 2.7:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">pOH = 14 − pH = 14 − 2.7 = 11.3</span></p><p>Key Points:</p><p>H<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>&nbsp;</sub> dissociates completely, so consider both&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;ions produced.</span></p><p>pH and pOH are related by&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">pH + pOH = 14.</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26431",
+   "question": "<p>Which of the following halogens is the least reactive?&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Fluorine</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Iodine&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Chlorine&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Bromine&nbsp;</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Reactivity in halogens decreases as you move down the group in the periodic table. </p><p>Fluorine is the most reactive, while iodine is the least reactive due to its larger atomic size and lower electronegativity.</p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26432",
+   "question": "<p>&nbsp;In the electrolysis of dilute H₂SO₄ the gas produced at the anode is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">hydrogen.&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">sulphur (IV) oxide</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">oxygen&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">hydrogen sulphide&nbsp;</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>During the electrolysis of dilute&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">:</span></p><p>At the cathode, hydrogen gas (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) is produced due to the reduction of&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; ions.</span></p><p>At the anode, oxygen gas (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) is produced from the oxidation of water (H<sub>2</sub>O)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O → O</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ 4H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ 4e</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26433",
+   "question": "<p>Which of the following gases can be collected over water?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">HCl&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">NH&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">CO</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Cl</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A gas can be collected over water if it is insoluble or only slightly soluble in water.<br>Here's an analysis of the gases:</p><p>HCl (Hydrogen chloride):</p><p>Highly soluble in water; forms hydrochloric acid (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HCl).</span></p><p>Cannot be collected over water.</p><p>NH<sub>3</sub> (Ammonia):</p><p>Extremely soluble in water; forms ammonium hydroxide (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">OH).</span></p><p>Cannot be collected over water.</p><p>CO<sub>2</sub>(Carbon dioxide):</p><p>Moderately soluble in water but can still be collected over water.</p><p> It does not react with water significantly under normal conditions.</p><p>Cl<sub>2</sub> (Chlorine gas):</p><p>Soluble in water; forms a weak solution of hydrochloric acid (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HCl) and hypochlorous acid (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HClO).</span></p><p>Cannot be effectively collected over water.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26434",
+   "question": "<p>The main ore of aluminium&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Galena</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Bauxite</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Haematite&nbsp;</span></p>",
+    "d": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Magnetite</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The main ore of aluminium is bauxite. It is primarily composed of aluminium oxide (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Al</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) and associated impurities such as iron oxides and silica.</span></p><p>Bauxite is processed through the Bayer process, </p><p>where aluminium oxide is extracted and then reduced to pure aluminium via the Hall-Héroult process.</p><p>It is the most economically viable source of aluminium.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26435",
+   "question": "<p>Which of the following reactions is redox?</p>",
+   "option": {
+    "a": "<p>NaOH + HCl + H<sub>2</sub>O</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2Mg + O<sub>2</sub>&nbsp;</span><span style=\"letter-spacing: 0.4992px;\">→&nbsp;</span><span style=\"letter-spacing: 0.4992px;\">&nbsp;2MgO</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">AgNO<sub>3 </sub>+ NaCl → AgCl + NaNO<sub>3</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">CaCO<sub>3</sub> → CaO + CO<sub>2</sub></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A redox reaction involves both oxidation (loss of electrons) and reduction (gain of electrons).</p><p>2Mg + O<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">→ 2MgO:</span></p><p>This is a redox reaction.</p><p>Magnesium (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mg</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) is oxidized from 0 to +2 (loses electrons).</span></p><p>Oxygen (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) is reduced from 0 to -2 (gains electrons).</span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26436",
+   "question": "<p>The number of unpaired electrons in ground-state nitrogen atom is</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Nitrogen's Atomic Structure:</p><p>The atomic number of nitrogen (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) is 7. Its electron configuration is:</span></p><p>1<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑠</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> &nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑠</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑝</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3</span></p><p>The&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑝</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;subshell has 3 electrons.</span></p><p>Hund's Rule:</p><p>According to Hund's Rule, electrons occupy degenerate orbitals (orbitals of the same energy) singly before pairing up.</p><p>In the&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑝&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">subshell of nitrogen, the three electrons occupy three separate&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑝</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">-orbitals (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑝</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑝</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑦</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑝</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑧</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">), each having an unpaired electron.</span></p><p>Conclusion:</p><p>Nitrogen has 3 unpaired electrons in its ground state.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26437",
+   "question": "<p>The bond angle in methane is&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">90<sup>o</sup></span></p>",
+    "b": "<p>109.5<sup>o</sup></p>",
+    "c": "<p>120<sup>o</sup></p>",
+    "d": "<p>180<sup>o</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Methane's Structure (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>)</sub>:</span></p><p>Methane consists of a central carbon atom surrounded by four hydrogen atoms.</p><p> The carbon atom is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑠</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑝</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;-hybridized.</span></p><p>Tetrahedral Geometry:</p><p>The&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑠</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑝</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;-hybridization of carbon gives methane a tetrahedral shape.</span></p><p>In a perfect tetrahedron, the bond angle between any two bonds is 109.5°.</p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_26438",
+   "question": "<p>Which of the following is not a property of transition metals?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">formation of coloured compounds</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">High melting points&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Low density</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">variable oxidation states</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Transition metals are known for their distinct physical and chemical properties.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This is not a property of transition metals.</span></p><p>Transition metals typically have high densities due to their close-packed atomic structure and relatively high atomic masses.</p><p><br></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48390",
+   "question": "<p>Which of the following will dissolve in water to give a solution with a pH greater than 7?</p>",
+   "option": {
+    "a": "<p>NaCl</p>",
+    "b": "<p>Na<sub>2</sub>CO<sub>3</sub></p>",
+    "c": "<p>NaSO<sub>4</sub></p>",
+    "d": "<p>NaHSO<sub>4</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a substance dissolves in water, its pH depends on whether the substance is acidic,basic, or neutral.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Here's an analysis of each option:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NaCl (Neutral):</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sodium chloride is a neutral salt. It does not hydrolyze in water,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and its solution has a pH of 7.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Na₂CO₃ (Basic):</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sodium carbonate is a basic salt.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When it dissolves in water, it hydrolyzes to form carbonate ions,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">which react with water to produce hydroxide ions (OH−), increasing the pH above 7</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Na₂SO₄ (Neutral):</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sodium sulfate is a neutral salt formed from a strong acid (sulfuric acid)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and a strong base (sodium hydroxide). Its solution has a pH of 7.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2024",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
 }

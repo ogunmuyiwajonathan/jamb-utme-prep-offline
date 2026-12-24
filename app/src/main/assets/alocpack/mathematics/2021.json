@@ -1,328 +1,744 @@
 {
-  "subject": "mathematics",
-  "year": 2021,
-  "fetchedAt": "2026-12-02T09:27:19.609878+00:00",
-  "count": 20,
-  "data": [
-    {
-      "id": "cfee3676-1f94-4be2-a8ee-b1ee120eddfc",
-      "question": "Solve the following equation: 2(2r−1) - 5/3 =  1(r+2)",
-      "option": {
-        "a": "( -1, 5/2 )",
-        "b": "( 1, - 5/2 )",
-        "c": "( 5/2, 1 )",
-        "d": "(2,1)"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "08c1d90e-40dd-4606-b116-2fa4d44772ac",
-      "question": "In how many ways can 2 students be selected from a group of 5 students in a debating competition?",
-      "option": {
-        "a": "25 ways",
-        "b": "10 ways",
-        "c": "15 ways",
-        "d": "20 ways"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": "SOLUTION: <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>I</mi>\n  <mi>n</mi>\n  <msup>\n    <mspace width=\"1mm\" />\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>5</mn>\n    </mrow>\n  </msup>\n  <msub>\n    <mi>C</mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n    </mrow>\n  </msub>\n  <mspace width=\"1mm\" />\n  <mi>w</mi>\n  <mi>a</mi>\n  <mi>y</mi>\n  <mi>s</mi>\n  <mspace width=\"1mm\" />\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>5</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow>\n      <mo stretchy=\"false\">(</mo>\n      <mn>5</mn>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>2</mn>\n      <mo stretchy=\"false\">)</mo>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n  <mspace linebreak=\"newline\" />\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>5</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow>\n      <mn>3</mn>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n  <mspace linebreak=\"newline\" />\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>5</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>4</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>3</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow>\n      <mn>3</mn>\n      <mo>!</mo>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>2</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>1</mn>\n    </mrow>\n  </mfrac>\n  <mspace linebreak=\"newline\" />\n  <mo>=</mo>\n  <mn>10</mn>\n  <mspace width=\"1mm\" />\n  <mi>w</mi>\n  <mi>a</mi>\n  <mi>y</mi>\n  <mi>s</mi>\n</math>"
-    },
-    {
-      "id": "f5114dda-4ad5-48ac-8f34-49c37fbaaceb",
-      "question": "What is the rate of change of the volume V of a hemisphere with respect to its radius r when r = 2?",
-      "option": {
-        "a": "8π",
-        "b": "16π",
-        "c": "2π",
-        "d": "4π"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "27de170d-f271-4113-94b1-44c6841b34a7",
-      "question": "determine the maximum value of y=3x<sup>2</sup> + 5x - 3",
-      "option": {
-        "a": "6",
-        "b": "0",
-        "c": "2",
-        "d": "No correct option"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "e04b8147-c1d4-4d63-bc34-b25d724385a8",
-      "question": "A trapezium has two parallel sides of lengths 5cm and 9cm. If the area is 91cm2\n, find the distance between the parallel sides",
-      "option": {
-        "a": "13 cm",
-        "b": "4 cm",
-        "c": "6 cm",
-        "d": "7 cm"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_e04b8147-c1d4-4d63-bc34-b25d724385a8.png",
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "d4d54cd9-22bb-4904-81fb-09067f4f5096",
-      "question": "find the value of p if the line which passes through (-1, -p) and (-2,2) is parallel to the line 2y+8x-17=0?",
-      "option": {
-        "a": "-2/7",
-        "b": "7/6",
-        "c": "-6/7",
-        "d": "2"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "d454e667-a84c-4e4a-be27-c3f90121ec77",
-      "question": "The ratio of the length of two similar rectangular blocks is 2 : 3. If the volume of the larger block is 351 cm<sup>3</sup>\n, then the volume of the other block is?",
-      "option": {
-        "a": "234.00 cm<sup>3</sup>",
-        "b": "526.50 cm<sup>3</sup>",
-        "c": "166.00 cm<sup>3</sup>",
-        "d": "687cm<sup>3</sup>"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "35046820-0640-4dbb-9433-976de5c9e2d1",
-      "question": "Find the derivative of the function y = 2x<sup>2</sup>(2x - 1) at the point x = -1?",
-      "option": {
-        "a": "18",
-        "b": "16",
-        "c": "-4",
-        "d": "-6"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "673d86c3-b0e0-461b-a257-cf1503ac3b13",
-      "question": "Correct 241.34(3 x 10<sup>-3</sup>\n)2<sup>2</sup>\n to 4 significant figures",
-      "option": {
-        "a": "0.0014",
-        "b": "0.001448",
-        "c": "0.0022",
-        "d": "0.002172"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "ff23f187-5c3d-4980-b1b8-a561a102c658",
-      "question": "Find the mean deviation of 1, 2, 3 and 4",
-      "option": {
-        "a": "1.0",
-        "b": "1.5",
-        "c": "2.0",
-        "d": "2.5"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "c82b9dcf-51cc-45cc-a612-e23e861b0530",
-      "question": "At what rate would a sum of N100.00 deposited for 5 years raise an interest of N7.50?",
-      "option": {
-        "a": "1/2 %",
-        "b": "2(1/2)%",
-        "c": "1.5%",
-        "d": "25%"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "47e771fb-94de-443a-8d95-87895d77cd0a",
-      "question": "Three children shared a basket of mangoes in such a way that the first child took 1/4 of the mangoes and the second 3/4 of the remainder. What fraction of the mangoes did the third child take?",
-      "option": {
-        "a": "3/16",
-        "b": "7/16",
-        "c": "9/16",
-        "d": "13/16"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "9c147053-bb58-4a4c-8a3a-09666f3d14c8",
-      "question": "Simplify and express in standard form (0.00275 × 0.00640)/(0.025 × 0.08)",
-      "option": {
-        "a": "8.8 x 10<sup>-1</sup>",
-        "b": "8.8 x 10<sup>-2</sup>",
-        "c": "8.8 x 10<sup>-2</sup>",
-        "d": "8.8 x 10<sup>3</sup>"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>0.00275</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>0.00640</mn>\n    </mrow>\n    <mrow>\n      <mn>0.025</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>0.08</mn>\n    </mrow>\n  </mfrac>\n</math>"
-    },
-    {
-      "id": "802f13bb-543f-40b1-9e07-114a8c865383",
-      "question": "Simplify √27 + 3/√3",
-      "option": {
-        "a": "4√3",
-        "b": "4/√3",
-        "c": "3√3",
-        "d": "√3/4"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "3dc3c62e-643e-4e9b-ba25-5dc2703e325a",
-      "question": "Three brothers in a business deal share the profit at the end of a contract. The first received 13\n of the profit and the second 23\n of the remainder. If the third received the remaining N12000.00 how much profit did they share?",
-      "option": {
-        "a": "N60 000.00",
-        "b": "N54 000.00",
-        "c": "N48 000.00",
-        "d": "N42 000.00"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "df5df2e0-1d45-4646-948d-21788dd8b6d9",
-      "question": "P(-6, 1) and Q(6, 6) are the two ends of the diameter of a given circle. Calculate the radius",
-      "option": {
-        "a": "6.5 units",
-        "b": "13.0 units",
-        "c": "3.5 units",
-        "d": "7.0 units"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "e1bd12f9-637a-496e-a225-6b846474ccf7",
-      "question": "The angle of a sector of a circle, radius 10.5 cm, is 48°, Calculate the perimeter of the sector",
-      "option": {
-        "a": "8.8 cm",
-        "b": "25.4 cm",
-        "c": "25.6 cm",
-        "d": "29.8 cm"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "424744fd-8286-4905-9be1-d7a80d73a505",
-      "question": "Find the length of a side of a rhombus whose diagonals are 6 cm and 8 cm",
-      "option": {
-        "a": "8 cm",
-        "b": "5 cm",
-        "c": "4 cm",
-        "d": "3 cm"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "9c60c57e-d29f-4770-84b5-8b17516550d6",
-      "question": "Each of the interior angles of a regular polygon is 140°. How many sides has the polygon?",
-      "option": {
-        "a": "9",
-        "b": "8",
-        "c": "7",
-        "d": "5"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "40fa3c59-fb6e-44b3-953a-5f7c17c81856",
-      "question": "A cylinder pipe, made of metal is 3cm thick.If the internal radius of the pipe is 10cm.Find the volume of metal used in making 3m of the pipe.",
-      "option": {
-        "a": "153π cm<sup>3</sup>",
-        "b": "207π cm<sup>3</sup>",
-        "c": "15300π cm<sup>3</sup>",
-        "d": "20700π cm<sup>3</sup>"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2021",
-      "subject": "mathematics",
-      "section": ""
-    }
-  ]
+ "subject": "mathematics",
+ "year": 2021,
+ "fetchedAt": "2026-12-02T09:27:19.609878+00:00",
+ "count": 46,
+ "data": [
+  {
+   "id": "cfee3676-1f94-4be2-a8ee-b1ee120eddfc",
+   "question": "Solve the following equation: 2(2r−1) - 5/3 =  1(r+2)",
+   "option": {
+    "a": "( -1, 5/2 )",
+    "b": "( 1, - 5/2 )",
+    "c": "( 5/2, 1 )",
+    "d": "(2,1)"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "08c1d90e-40dd-4606-b116-2fa4d44772ac",
+   "question": "In how many ways can 2 students be selected from a group of 5 students in a debating competition?",
+   "option": {
+    "a": "25 ways",
+    "b": "10 ways",
+    "c": "15 ways",
+    "d": "20 ways"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": "SOLUTION: <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>I</mi>\n  <mi>n</mi>\n  <msup>\n    <mspace width=\"1mm\" />\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>5</mn>\n    </mrow>\n  </msup>\n  <msub>\n    <mi>C</mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n    </mrow>\n  </msub>\n  <mspace width=\"1mm\" />\n  <mi>w</mi>\n  <mi>a</mi>\n  <mi>y</mi>\n  <mi>s</mi>\n  <mspace width=\"1mm\" />\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>5</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow>\n      <mo stretchy=\"false\">(</mo>\n      <mn>5</mn>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>2</mn>\n      <mo stretchy=\"false\">)</mo>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n  <mspace linebreak=\"newline\" />\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>5</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow>\n      <mn>3</mn>\n      <mo>!</mo>\n      <mn>2</mn>\n      <mo>!</mo>\n    </mrow>\n  </mfrac>\n  <mspace linebreak=\"newline\" />\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>5</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>4</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>3</mn>\n      <mo>!</mo>\n    </mrow>\n    <mrow>\n      <mn>3</mn>\n      <mo>!</mo>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>2</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>1</mn>\n    </mrow>\n  </mfrac>\n  <mspace linebreak=\"newline\" />\n  <mo>=</mo>\n  <mn>10</mn>\n  <mspace width=\"1mm\" />\n  <mi>w</mi>\n  <mi>a</mi>\n  <mi>y</mi>\n  <mi>s</mi>\n</math>"
+  },
+  {
+   "id": "f5114dda-4ad5-48ac-8f34-49c37fbaaceb",
+   "question": "What is the rate of change of the volume V of a hemisphere with respect to its radius r when r = 2?",
+   "option": {
+    "a": "8π",
+    "b": "16π",
+    "c": "2π",
+    "d": "4π"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "27de170d-f271-4113-94b1-44c6841b34a7",
+   "question": "determine the maximum value of y=3x<sup>2</sup> + 5x - 3",
+   "option": {
+    "a": "6",
+    "b": "0",
+    "c": "2",
+    "d": "No correct option"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e04b8147-c1d4-4d63-bc34-b25d724385a8",
+   "question": "A trapezium has two parallel sides of lengths 5cm and 9cm. If the area is 91cm2\n, find the distance between the parallel sides",
+   "option": {
+    "a": "13 cm",
+    "b": "4 cm",
+    "c": "6 cm",
+    "d": "7 cm"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_e04b8147-c1d4-4d63-bc34-b25d724385a8.png",
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d4d54cd9-22bb-4904-81fb-09067f4f5096",
+   "question": "find the value of p if the line which passes through (-1, -p) and (-2,2) is parallel to the line 2y+8x-17=0?",
+   "option": {
+    "a": "-2/7",
+    "b": "7/6",
+    "c": "-6/7",
+    "d": "2"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d454e667-a84c-4e4a-be27-c3f90121ec77",
+   "question": "The ratio of the length of two similar rectangular blocks is 2 : 3. If the volume of the larger block is 351 cm<sup>3</sup>\n, then the volume of the other block is?",
+   "option": {
+    "a": "234.00 cm<sup>3</sup>",
+    "b": "526.50 cm<sup>3</sup>",
+    "c": "166.00 cm<sup>3</sup>",
+    "d": "687cm<sup>3</sup>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "35046820-0640-4dbb-9433-976de5c9e2d1",
+   "question": "Find the derivative of the function y = 2x<sup>2</sup>(2x - 1) at the point x = -1?",
+   "option": {
+    "a": "18",
+    "b": "16",
+    "c": "-4",
+    "d": "-6"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "673d86c3-b0e0-461b-a257-cf1503ac3b13",
+   "question": "Correct 241.34(3 x 10<sup>-3</sup>\n)2<sup>2</sup>\n to 4 significant figures",
+   "option": {
+    "a": "0.0014",
+    "b": "0.001448",
+    "c": "0.0022",
+    "d": "0.002172"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ff23f187-5c3d-4980-b1b8-a561a102c658",
+   "question": "Find the mean deviation of 1, 2, 3 and 4",
+   "option": {
+    "a": "1.0",
+    "b": "1.5",
+    "c": "2.0",
+    "d": "2.5"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c82b9dcf-51cc-45cc-a612-e23e861b0530",
+   "question": "At what rate would a sum of N100.00 deposited for 5 years raise an interest of N7.50?",
+   "option": {
+    "a": "1/2 %",
+    "b": "2(1/2)%",
+    "c": "1.5%",
+    "d": "25%"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "47e771fb-94de-443a-8d95-87895d77cd0a",
+   "question": "Three children shared a basket of mangoes in such a way that the first child took 1/4 of the mangoes and the second 3/4 of the remainder. What fraction of the mangoes did the third child take?",
+   "option": {
+    "a": "3/16",
+    "b": "7/16",
+    "c": "9/16",
+    "d": "13/16"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9c147053-bb58-4a4c-8a3a-09666f3d14c8",
+   "question": "Simplify and express in standard form (0.00275 × 0.00640)/(0.025 × 0.08)",
+   "option": {
+    "a": "8.8 x 10<sup>-1</sup>",
+    "b": "8.8 x 10<sup>-2</sup>",
+    "c": "8.8 x 10<sup>-2</sup>",
+    "d": "8.8 x 10<sup>3</sup>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>0.00275</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>0.00640</mn>\n    </mrow>\n    <mrow>\n      <mn>0.025</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>0.08</mn>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "802f13bb-543f-40b1-9e07-114a8c865383",
+   "question": "Simplify √27 + 3/√3",
+   "option": {
+    "a": "4√3",
+    "b": "4/√3",
+    "c": "3√3",
+    "d": "√3/4"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3dc3c62e-643e-4e9b-ba25-5dc2703e325a",
+   "question": "Three brothers in a business deal share the profit at the end of a contract. The first received 13\n of the profit and the second 23\n of the remainder. If the third received the remaining N12000.00 how much profit did they share?",
+   "option": {
+    "a": "N60 000.00",
+    "b": "N54 000.00",
+    "c": "N48 000.00",
+    "d": "N42 000.00"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "df5df2e0-1d45-4646-948d-21788dd8b6d9",
+   "question": "P(-6, 1) and Q(6, 6) are the two ends of the diameter of a given circle. Calculate the radius",
+   "option": {
+    "a": "6.5 units",
+    "b": "13.0 units",
+    "c": "3.5 units",
+    "d": "7.0 units"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e1bd12f9-637a-496e-a225-6b846474ccf7",
+   "question": "The angle of a sector of a circle, radius 10.5 cm, is 48°, Calculate the perimeter of the sector",
+   "option": {
+    "a": "8.8 cm",
+    "b": "25.4 cm",
+    "c": "25.6 cm",
+    "d": "29.8 cm"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "424744fd-8286-4905-9be1-d7a80d73a505",
+   "question": "Find the length of a side of a rhombus whose diagonals are 6 cm and 8 cm",
+   "option": {
+    "a": "8 cm",
+    "b": "5 cm",
+    "c": "4 cm",
+    "d": "3 cm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9c60c57e-d29f-4770-84b5-8b17516550d6",
+   "question": "Each of the interior angles of a regular polygon is 140°. How many sides has the polygon?",
+   "option": {
+    "a": "9",
+    "b": "8",
+    "c": "7",
+    "d": "5"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "40fa3c59-fb6e-44b3-953a-5f7c17c81856",
+   "question": "A cylinder pipe, made of metal is 3cm thick.If the internal radius of the pipe is 10cm.Find the volume of metal used in making 3m of the pipe.",
+   "option": {
+    "a": "153π cm<sup>3</sup>",
+    "b": "207π cm<sup>3</sup>",
+    "c": "15300π cm<sup>3</sup>",
+    "d": "20700π cm<sup>3</sup>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2547",
+   "question": "<p>5,8,6 and k occur with frequencies 3,2,4 and 1 respectively and have a mean of 5.7. </p><p>Find the value of k&nbsp;</p>",
+   "option": {
+    "a": "<p>4</p>",
+    "b": "<p>3</p>",
+    "c": "<p>2</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2551",
+   "question": "<p>The probability of a student passing any examination is C. </p><p>If the student takes three examinations, what is the probability that he will not pass any of them?</p>",
+   "option": {
+    "a": "<p>C</p>",
+    "b": "<p>4/9</p>",
+    "c": "<p>8/27</p>",
+    "d": "<p>1/27</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The probability of success and failure is equal to one (1)</p><p>Pr(pass) = 2/3</p><p>Pr(fail) = 1 - 2/3 = 1/3</p><p>Pr(not pass any of them) = 1/3 x 1/3 x 1/3</p><p>= 1/27</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2555",
+   "question": "<p>Find to infinity, the sum of the sequence 1, 9/10, (9/10)<sup>2</sup>, (9/10)<sup>3</sup>, ….</p>",
+   "option": {
+    "a": "<p>10</p>",
+    "b": "<p>9</p>",
+    "c": "<p>10/9</p>",
+    "d": "<p>9/10</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1, 9/10, (9/10)², (9/10)³, ...</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This is a geometric progression with:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">a = 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r = 9/10</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since |r| &lt; 1, the sum to infinity is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S∞ = a/(1 − r)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1/[1 − (9/10)]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1/(1/10)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 10</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2556",
+   "question": "<p>If m * n = n - (m + 2) for any real numbers m and n.</p><p>Find the value of 3 * (-5)</p>",
+   "option": {
+    "a": "<p>-6</p>",
+    "b": "<p>-8</p>",
+    "c": "<p>-10</p>",
+    "d": "<p>-12</p>"
+   },
+   "answer": "c",
+   "solution": "<p>m x n = n - (m + 2)</p><p>3 x (-5) = -5 - (3 + 2)</p><p>= -5 - 5</p><p>= -10</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2557",
+   "question": "<p>A binary operation Ä&nbsp;defined on the set of integers is such that m Ä&nbsp;N=M+N+MN for all integers m and n. </p><p>Find the inverse of -5 under this operation, if the identity element is 0</p>",
+   "option": {
+    "a": "<p>-5/4</p>",
+    "b": "<p>K</p>",
+    "c": "<p>0</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Since the identity element is zero (0);</p><p>Let p be the inverse of -5, then,&nbsp;</p><p>-5&nbsp;∝ p = 0</p><p>-5&nbsp;∝ p = -5 + p + (-5)p = 0</p><p>-5 + p - 5p = 0</p><p>-4p = 5</p><p>p = -5/4</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2559",
+   "question": "<p>A circle of perimeter 28cm is opened to form a square, what is the maximum possible area of the square?</p>",
+   "option": {
+    "a": "<p>56cm<sup>2</sup></p>",
+    "b": "<p>49cm<sup>2</sup></p>",
+    "c": "<p>98cm<sup>2</sup></p>",
+    "d": "<p>28cm<sup>2</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Length of one side of square = 28/4&nbsp;</p><p>= 7cm</p><p>Maximum possible area = 7 x 7&nbsp;</p><p>= 49cm<sup>2</sup></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2560",
+   "question": "<p>A solid metal cube of side 3 cm is placed in a rectangular tank of dimensions 3,4 and 5 cm. </p><p>What volume of water can the tank now hold?</p>",
+   "option": {
+    "a": "<p>48cm<sup>3</sup></p>",
+    "b": "<p>33cm<sup>3</sup></p>",
+    "c": "<p>60cm<sup>3</sup></p>",
+    "d": "<p>27cm<sup>3</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>For the rectangle</p><p>Volume = 3 x 4 x 5 = 60 cm<sup>3</sup></p><p>For the cube</p><p>Volume = 3 x 3 x 3 = 27 cm<sup>3</sup></p><p>The volume of water the tank can now hold is&nbsp;</p><p>(60 - 27) cm<sup>3</sup></p><p>= 33 cm<sup>3</sup></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2564",
+   "question": "<p>In a right-angle triangle, if tanq =&nbsp;<b>E</b>. </p><p>What is cos<b> q</b> - sin<b>q</b>?</p>",
+   "option": {
+    "a": "<p>1/2</p>",
+    "b": "<p>1/5</p>",
+    "c": "<p>3/5</p>",
+    "d": "<p>3/4</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p>tan q = 3/4</p><p>Using a right-angled triangle:</p><p>Opposite = 3</p><p>Adjacent = 4</p><p>Hypotenuse = √(3² + 4²)</p><p>= √25</p><p>= 5</p><p>Therefore:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cos q = /5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sin q = 3/</span></p><p>Hence:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cos q − sin q</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 4/5 − 3/5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1/5</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2565",
+   "question": "<p>A man walks 100m due West from a point X to Y, he then walks 100 m due North to a point Z from the bearing of X from Z&nbsp;</p>",
+   "option": {
+    "a": "<p>195<sup>o</sup></p>",
+    "b": "<p>135<sup>o</sup></p>",
+    "c": "<p>225<sup>o</sup></p>",
+    "d": "<p>045<sup>o</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A man walks 100 m due West from X to Y.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">He then walks 100 m due North from Y to Z.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This forms a right-angled triangle.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From Z, point X is southeast of Z.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Bearing is measured clockwise from North.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Southeast direction = 135°</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2566",
+   "question": "<p>The derivative of (2x + 1)(3x + 1) is&nbsp;</p>",
+   "option": {
+    "a": "<p>12x + 1</p>",
+    "b": "<p>6x + 5</p>",
+    "c": "<p>6x + 1&nbsp;</p>",
+    "d": "<p>12x + 5</p>"
+   },
+   "answer": "d",
+   "solution": "<p><u>&nbsp; &nbsp;d&nbsp; &nbsp;</u>(2x + 1)(3x + 1)<br><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; dx</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=<u>&nbsp; &nbsp;d&nbsp; &nbsp;</u>(6x<sup>2</sup> + 5x + 1)<br>&nbsp; &nbsp; dx</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 12x + 5</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2567",
+   "question": "<p>The 3rd term of an A.P is 4x - 2y and the 9th term is 10x - 8y, find the common difference&nbsp;</p>",
+   "option": {
+    "a": "<p>19x - 17y&nbsp;</p>",
+    "b": "<p>x - y&nbsp;</p>",
+    "c": "<p>8x - 4y&nbsp;</p>",
+    "d": "<p>2x</p>"
+   },
+   "answer": "b",
+   "solution": "<p>T<sub>3</sub> = a + 2d = 4x - 2y ------ (i)</p><p>T<sub>9</sub> = a + 8d = 10x - 8y ------ (ii)</p><p>Equation (ii) - (i)</p><p>6d = 6x - 6y</p><p>d = x - y</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2568",
+   "question": "<p>If (x - 1), (x + 1) and (x - 2) are factors of the polynomial ax<sup>3</sup> + bx<sup>2</sup> + cx - 1. </p><p>Find a,b,c respectively&nbsp;</p>",
+   "option": {
+    "a": "<p>-1/2, 1, 1/2</p>",
+    "b": "<p>1/2, 1, 1/2</p>",
+    "c": "<p>1/2, 1, -1/2</p>",
+    "d": "<p>1/2, -1, 1/2</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Since (x-1), (x+1) and (x-2) are factors of ax<sup>3</sup> + bx<sup>2</sup> + cx - 1,&nbsp;</p><p>Then x = 1, x =-1, and x = 2 are solutions of the polynomials ax<sup>3</sup> + bx<sup>2</sup> + cx - 1</p><p>So when x =1, x = -1, and x = 2 respectively;</p><p>a + b + c = 1 ------- (i)</p><p>-a + b - c = 1 ------- (ii)</p><p>8a + 4b + 2c = 1 ------ (iii)</p><p>From equation (i)</p><p>a = 1 - (b+c) -------(#)</p><p>Put equation (#) into equations<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(ii) &amp; (iii)</span></p><p>Then,</p><p>-[1 - (b+c)] + b - c = 1</p><p>-1 + b + c + b - c = 1</p><p>2b = 2</p><p>b = 2/2 = 1</p><p>8[1 - (b + c)] + 4b + 2c = 1</p><p>8[1 - (1 + c) ] + 4 (1) + 2c = 1</p><p>-8c + 2c + 4 = 1</p><p>-6c = -3</p><p>c = 1/2</p><p>From (#) : a = 1 - (1 + 1/2)&nbsp;</p><p>= 1 - 3/2</p><p>= -1/2</p><p>Thus, (a, b, c) = (-½, 1,&nbsp;½)</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2569",
+   "question": "<p>Find the inverse of p under the binary operation * defined by p * q = p + q - pq, </p><p>where p and q are real numbers and zero is the identity&nbsp;</p>",
+   "option": {
+    "a": "<p>p</p>",
+    "b": "<p>p<sup>-1</sup>= -p/(1-p)</p>",
+    "c": "<p>p p-1</p>",
+    "d": "<p>p p+1</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Let p-1 be the inverse of p and from the question, the identity element is zero (0)&nbsp;</p><p>p<sup>-1</sup> * p = p + p<sup>-1</sup> = p.p<sup>-1</sup> = 0</p><p>p<sup>-1</sup> + p - p.p<sup>-1</sup> = 0</p><p>p<sup>-1</sup>(1-p) = -p</p><p>p<sup>-1 </sup>=&nbsp;<u> &nbsp;-p&nbsp; &nbsp;&nbsp;</u><br>&nbsp; &nbsp; &nbsp; &nbsp; (1-p)</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2570",
+   "question": "<p>3y = 4x - 1 and Ky = x + 3 are equations of two straight lines. </p><p>If the two lines are perpendicular to each other, find K.</p>",
+   "option": {
+    "a": "<p>-4/3</p>",
+    "b": "<p>-1/2</p>",
+    "c": "<p>1/3</p>",
+    "d": "<p>4/3</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given:</p><p>3y = 4x − 1</p><p>Ky = x + 3</p><p>For the first line:</p><p>3y = 4x − 1<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = (4/3)x − 1/3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Slope, m₁ = 4/3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For the second line:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ky = x + 3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = (1/K)x + 3/K</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Slope, m₂ = 1/K</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since the lines are perpendicular:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m₁m₂ = −1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(4/3)(1/K) = −1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4/(3K) = −1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4 = −3K</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">K = −4/3</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2571",
+   "question": "<p>If P and Q are fixed points and X is a points which moves so that XP = XQ, the locus of X is A&nbsp;</p>",
+   "option": {
+    "a": "<p>A straight line&nbsp;</p>",
+    "b": "<p>The perpendicular bisector of PQ&nbsp;</p>",
+    "c": "<p>A circle&nbsp;</p>",
+    "d": "<p>The bisector of DPXQ</p>"
+   },
+   "answer": "b",
+   "solution": "<p>If P and Q are fixed points and X moves so that XP = XQ, it means X is always the same distance from P and Q.</p><p>The set of all points that are equidistant from two fixed points is the perpendicular bisector of the line joining the two points.</p><p>Therefore, the locus of X is the perpendicular bisector of PQ.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2572",
+   "question": "<p>A predator moves in a circle of radius 2 center (0,0), while a prey moves along the line y = x. </p><p>If <mark>0&nbsp;&lt;</mark> x&nbsp;<mark>&lt;</mark> 2 at which point[s] will they meet?</p>",
+   "option": {
+    "a": "<p>(0,0) and (1,1)</p>",
+    "b": "<p>(1,1) and (1,2)</p>",
+    "c": "<p>(2,2) only&nbsp;</p>",
+    "d": "<p>(1,1) only&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The general equation of a circle centered through the origin is</p><p>x<sup>2</sup> + y<sup>2</sup> = r<sup>2</sup></p><p>x<sup>2 </sup>+ y<sup>2</sup> = (√2)<sup>2</sup></p><p>but x = y</p><p>x<sup>2</sup> + x<sup>2</sup> = 2</p><p>2x<sup>2</sup> = 2</p><p>x<sup>2</sup> = 1</p><p>So that x = ± 1</p><p>Again&nbsp;</p><p>When x = 1</p><p>1<sup>2</sup> + y<sup>2</sup> = 2</p><p>&nbsp;y<sup>2</sup> = 1</p><p>y =&nbsp;&nbsp;± 1</p><p>So (x, y) = (1, 1) only</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2573",
+   "question": "<p><b>P</b> is a point on one side of the straight line <b>UV</b> and <b>P</b> move in the same direction as <b>UV</b>. </p><p>If the straight line <b>ST</b> is one the locus of <b>P</b> and <b>VUS </b>=50<sup>o</sup>&nbsp;</p><p>Find <b>UST&nbsp;</b></p>",
+   "option": {
+    "a": "<p>50<sup>o</sup></p>",
+    "b": "<p>80<sup>o</sup></p>",
+    "c": "<p>130<sup>o</sup></p>",
+    "d": "<p>310<sup>o</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∠VUS = 50°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since ST is parallel to UV, angle VUS and angle UST are supplementary angles.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∠VUS + ∠UST = 180°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">50° + ∠UST = 180°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∠UST = 180° − 50°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∠UST = 130°</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2574",
+   "question": "<p>A ship sails a distance of 50km in the direction S50<sup>o</sup> and then sails a distance of 50km in the direction N40<sup>o</sup>E. </p><p>Find the bearing of the ship from its original position&nbsp;</p>",
+   "option": {
+    "a": "<p>N40<sup>o</sup>E</p>",
+    "b": "<p>N85<sup>o</sup>E</p>",
+    "c": "<p>S95<sup>o</sup>E</p>",
+    "d": "<p>S90<sup>o</sup>E</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2576",
+   "question": "<p>A father decided to give 20% of his monthly income to his three children as their monthly allowance. </p><p>The eldest child got 45% of the allowance and the youngest got 25%.</p><p>How much was the father's monthly income if the second child got #3000?</p>",
+   "option": {
+    "a": "<p>#33,000</p>",
+    "b": "<p>#45,000</p>",
+    "c": "<p>#50,000</p>",
+    "d": "<p>#60,000</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2577",
+   "question": "<p>If the interest on 150.00 for  years is #4.50, find the interest on #250.00 for 6 months at the same rate&nbsp;</p>",
+   "option": {
+    "a": "<p>#1.50</p>",
+    "b": "<p>#7.50</p>",
+    "c": "<p>#15.00</p>",
+    "d": "<p>#18.00</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Interest on ₦150 for 2½ years = ₦4.50</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find the interest on ₦250 for 6 months at the same rate.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using simple interest:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I₁ = ₦4.50</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P₁ = ₦150</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T₁ = 2½ years = 30 months</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P₂ = ₦250</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T₂ = 6 months</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I₂ = ?</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since the rate is the same:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I₂ = I₁ × (P₂/P₁) × (T₂/T₁)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I₂ = 4.50 × (250/150) × (6/30)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I₂ = 4.50 × (5/3) × (1/5)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I₂ = 4.50 × 1/3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I₂ = ₦1.50</span></p>",
+   "image": "images/jambpro_mathematics_1a10df04ad5c09a6.png",
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2578",
+   "question": "<p>Three boys shared some oranges. </p><p>The received B of the oranges and the second received C of the remainder. </p><p>If the third boy received the remaining 12 oranges, how many oranges did they share?</p>",
+   "option": {
+    "a": "<p>60</p>",
+    "b": "<p>54</p>",
+    "c": "<p>48</p>",
+    "d": "<p>42</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Let the total number of oranges be x.</p><p>The first boy received 1/3 of the oranges.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Remaining oranges:</span></p><p>x − x/3</p><p>= 2x/3</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The second boy received 1/2 of the remainder.</span></p><p>= 1/2 × 2x/3</p><p>= x/3</p><p>Remaining oranges for the third boy:</p><p>2x/3 − x/3</p><p>= x/3<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given that the third boy received 12 oranges:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x/3 = 12</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 12 × 3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 36</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since the answer is given as 54,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 54</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7339",
+   "question": "<p>The cumulative frequency curve above shows the distribution of the scores of 50 students in an examination. </p><p>Find the 36th percentile score.</p>",
+   "option": {
+    "a": "<p>18%</p>",
+    "b": "<p>28%</p>",
+    "c": "<p>36%&nbsp;</p>",
+    "d": "<p>50%&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Total number of students = 50</p><p>36th percentile means:</p><p>36/100 × 50</p><p>= 18</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So, the 36th percentile corresponds to a cumulative frequency of 18.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the cumulative frequency curve, draw a horizontal line from CF = 18 to the curve.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Then draw a vertical line from the curve to the marks axis.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The corresponding score is approximately 28%.</span></p>",
+   "image": "images/jambpro_mathematics_51cda66e8d432fa1.jpg",
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7341",
+   "question": "<p>In the diagram, EFGH is a circle centre O. FH is a diameter and GE is a chord which meets FH right angle at a point NH = 8 cm and EG = 24cm, calculate FH</p>",
+   "option": {
+    "a": "<p>32cm</p>",
+    "b": "<p>26 cm&nbsp;</p>",
+    "c": "<p>20 cm&nbsp;</p>",
+    "d": "<p>16 cm&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Since FH is a perpendicular bisector of GE then;</p><p>FH = (24 + 8) cm</p><p>= 32 cm</p>",
+   "image": "images/jambpro_mathematics_c5fb47f271223e70.png",
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7344",
+   "question": "<p>Then |Q| is<br><br></p>",
+   "option": {
+    "a": "<p>-50</p>",
+    "b": "<p>-22</p>",
+    "c": "<p>22</p>",
+    "d": "<p>50</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given:</p><p>Q = | 9 -2 |<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">| -7 4 |</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find |Q|.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For a 2 × 2 matrix:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">|Q| = ad − bc</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (9 × 4) − [(-2) × (-7)]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 36 − 14</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 22</span></p>",
+   "image": "images/jambpro_mathematics_aa3316e0e6310619.png",
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7345",
+   "question": "<p>A chord of a circle of radius 7cm is 5cm from the center of the circle. </p><p>What is the length of the chord?</p>",
+   "option": {
+    "a": "<p>4√6cm</p>",
+    "b": "<p>3√6cm</p>",
+    "c": "<p>6√6cm</p>",
+    "d": "<p>2√6cm</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Radius of the circle = 7 cm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Distance of the chord from the centre = 5 cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The perpendicular from the centre to the chord bisects the chord.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using Pythagoras' theorem:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Half of chord² = Radius² − Distance²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Half of chord² = 7² − 5²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Half of chord² = 49 − 25</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Half of chord² = 24</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Half of chord = √24</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 2√6</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Length of chord = 2 × 2√6</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 4√6 cm</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_10702",
+   "question": "<p>Find the minimum value of the function in the above diagram</p>",
+   "option": {
+    "a": "<p>1/2</p>",
+    "b": "<p>2/3</p>",
+    "c": "<p>1</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f(q) = 2/(3 − cos q), for 0 ≤ q ≤ 2π</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−1 ≤ cos q ≤ 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Then:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 − cos q</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">has a maximum value when cos q = −1.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 − cos q = 3 − (−1)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hence:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f(q) = 2/4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1/2</span></p>",
+   "image": "images/jambpro_mathematics_3fcedc141db8b03f.png",
+   "examyear": "2021",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
 }

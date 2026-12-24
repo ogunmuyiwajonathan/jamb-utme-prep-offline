@@ -30,12 +30,15 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.listSaver
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.data.model.ExamMode
 import com.example.data.model.JambSubject
@@ -46,14 +49,18 @@ import com.example.ui.components.SubjectSelector
 fun ModeSetupScreen(
     formatType: String, // "full_utme", "custom_exam", "practice_mode"
     initialSubjects: List<String>,
-    onStartSession: (ExamMode, List<String>, Int, Int, Boolean) -> Unit,
+    onStartSession: (ExamMode, List<String>, Int, Int, Int, Boolean) -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val isPractice = formatType == "practice_mode"
     val isFullUtme = formatType == "full_utme"
 
-    var selectedSubjects by remember {
+    // Saveable so a rotation or recreation keeps the user's subject/parameter choices
+    // instead of silently resetting them to the format defaults.
+    var selectedSubjects by rememberSaveable(
+        stateSaver = listSaver<List<String>, String>(save = { it }, restore = { it })
+    ) {
         mutableStateOf(
             if (isFullUtme || formatType == "custom_exam") {
                 JambSubject.ensureEnglishCompulsory(initialSubjects)
@@ -63,8 +70,10 @@ fun ModeSetupScreen(
         )
     }
 
-    var questionCount by remember { mutableStateOf(if (isFullUtme) 180 else 40) }
-    var timeMinutes by remember { mutableStateOf(if (isFullUtme) 120 else 60) }
+    // English is counted separately from the other subjects in Custom & Practice.
+    var englishCount by rememberSaveable { mutableIntStateOf(10) }
+    var otherCount by rememberSaveable { mutableIntStateOf(10) }
+    var timeMinutes by rememberSaveable { mutableIntStateOf(if (isFullUtme) 120 else 60) }
 
     val title = when (formatType) {
         "full_utme" -> "Full UTME Simulation"
@@ -166,28 +175,82 @@ fun ModeSetupScreen(
                             )
 
                             Column {
-                                Text("Number of Questions: $questionCount", style = MaterialTheme.typography.bodySmall)
+                                Text("Use of English Questions: $englishCount", style = MaterialTheme.typography.bodySmall)
                                 Spacer(modifier = Modifier.height(4.dp))
                                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
-                                    listOf(20, 40, 80, 160).forEach { cnt ->
-                                        if (questionCount == cnt) {
+                                    listOf(10, 20, 40, 60).forEach { cnt ->
+                                        if (englishCount == cnt) {
                                             Button(
-                                                onClick = { questionCount = cnt },
-                                                modifier = Modifier.weight(1f),
+                                                onClick = { englishCount = cnt },
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .testTag("english_count_preset_$cnt"),
                                                 contentPadding = PaddingValues(0.dp)
                                             ) {
                                                 Text("$cnt", style = MaterialTheme.typography.labelSmall)
                                             }
                                         } else {
                                             OutlinedButton(
-                                                onClick = { questionCount = cnt },
-                                                modifier = Modifier.weight(1f),
+                                                onClick = { englishCount = cnt },
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .testTag("english_count_preset_$cnt"),
                                                 contentPadding = PaddingValues(0.dp)
                                             ) {
                                                 Text("$cnt", style = MaterialTheme.typography.labelSmall)
                                             }
                                         }
                                     }
+                                }
+                            }
+
+                            Column {
+                                Text("Questions per Other Subject: $otherCount", style = MaterialTheme.typography.bodySmall)
+                                Spacer(modifier = Modifier.height(4.dp))
+                                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                                    listOf(5, 10, 20, 40).forEach { cnt ->
+                                        if (otherCount == cnt) {
+                                            Button(
+                                                onClick = { otherCount = cnt },
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .testTag("other_count_preset_$cnt"),
+                                                contentPadding = PaddingValues(0.dp)
+                                            ) {
+                                                Text("$cnt", style = MaterialTheme.typography.labelSmall)
+                                            }
+                                        } else {
+                                            OutlinedButton(
+                                                onClick = { otherCount = cnt },
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .testTag("other_count_preset_$cnt"),
+                                                contentPadding = PaddingValues(0.dp)
+                                            ) {
+                                                Text("$cnt", style = MaterialTheme.typography.labelSmall)
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            val englishSelected = selectedSubjects.contains(JambSubject.ENGLISH.slug)
+                            val otherSubjectCount = selectedSubjects.count { it != JambSubject.ENGLISH.slug }
+                            val totalQuestions =
+                                (if (englishSelected) englishCount else 0) + otherCount * otherSubjectCount
+                            Column {
+                                Text(
+                                    text = "Total questions: $totalQuestions",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    color = MaterialTheme.colorScheme.primary,
+                                    fontWeight = FontWeight.Bold
+                                )
+                                if (!englishSelected) {
+                                    Text(
+                                        text = "English is not selected, so the English count is not used.",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                                    )
                                 }
                             }
 
@@ -226,7 +289,7 @@ fun ModeSetupScreen(
                 Button(
                     onClick = {
                         val mode = if (isFullUtme) ExamMode.FULL_UTME else ExamMode.STANDARD_40
-                        onStartSession(mode, selectedSubjects, questionCount, timeMinutes, isPractice)
+                        onStartSession(mode, selectedSubjects, englishCount, otherCount, timeMinutes, isPractice)
                     },
                     modifier = Modifier
                         .fillMaxWidth()

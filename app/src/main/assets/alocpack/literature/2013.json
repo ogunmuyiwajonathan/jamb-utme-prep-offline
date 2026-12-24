@@ -1,0 +1,808 @@
+{
+ "subject": "literature",
+ "year": 2013,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 50,
+ "data": [
+  {
+   "id": "jambpro_literature_42424",
+   "question": "<p>According to the novel Nnaife becomes frustrated when</p>",
+   "option": {
+    "a": "<p>His wife gives birth to female twins</p>",
+    "b": "<p>He is recruited into the army</p>",
+    "c": "<p>Oshiaju secures a scholarship to study abroad</p>",
+    "d": "<p>He is arrested and charged for attempted murder of his in law</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In The Joys of Motherhood, Nnaife becomes frustrated when his wife, Nnu Ego, gives birth to female twins.</p><p>He sees the birth of girls as a disappointment because he values having male children to carry on the family name and support him in old age.`</p><p>This frustration reflects the gender expectations and societal pressures in the novel.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on Buchi Emecheta's The Joys of Motherhood,."
+  },
+  {
+   "id": "jambpro_literature_42638",
+   "question": "<p>Acquah's In The Navel of the Soul describes the</p>",
+   "option": {
+    "a": "<p>Lack of experienced midwives in the society</p>",
+    "b": "<p>Excesses of the new generation churches and politicians</p>",
+    "c": "<p>Complications of motherhood and child bearing</p>",
+    "d": "<p>Conflict between the church and tradition</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In In The Navel of the Soul, the poem shows tension between Christianity and African beliefs.</p><p>It presents a struggle between modern religion and traditional practices.</p><p>The speaker reflects on how these two systems clash in society.</p><p>The poem mainly describes the conflict between the church and tradition.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on selected poems."
+  },
+  {
+   "id": "jambpro_literature_42639",
+   "question": "<p>The lines above from Launkos' End of the War, enhance the</p>",
+   "option": {
+    "a": "<p>Language of the poem</p>",
+    "b": "<p>Use of imagery</p>",
+    "c": "<p>Rhyme of the poem</p>",
+    "d": "<p>Rhythm of the poem</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The repeated sounds and pauses make the lines musical.</p><p>Words like “beat drums” and “start echoes” create a strong sound pattern.</p><p>This sound pattern gives the poem a steady flow when read aloud.</p><p>The lines mainly enhance the rhythm of the poem.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on selected poems.\n\n<p><b>\"Listen...they will tell you... to beat drums is mere children's play, the adult's is to start echoes...</b></p>"
+  },
+  {
+   "id": "jambpro_literature_42640",
+   "question": "<p>The language of Cope\"s <mark>Sonnet VII</mark> is generally a</p>",
+   "option": {
+    "a": "<p>Complicated</p>",
+    "b": "<p>Simple</p>",
+    "c": "<p>Poetic</p>",
+    "d": "<p>Difficult</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In Sonnet VII, the poet uses clear and easy words.</p><p>The ideas are expressed in a direct and understandable way.</p><p>The language is not complex or hard to follow.</p><p>This makes the poem simple in style and expression.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on selected poems."
+  },
+  {
+   "id": "jambpro_literature_42641",
+   "question": "<p>A device used by a writer to recall past event in a literary work is</p>",
+   "option": {
+    "a": "<p>Flashback</p>",
+    "b": "<p>Foreshadowing</p>",
+    "c": "<p>Interlude</p>",
+    "d": "<p>Anticlimax</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A flashback is used to show something that happened in the past.</p><p>It helps the reader understand earlier events in the story.</p><p>Writers use it to give background information about characters or situations.</p><p>This device takes the story back in time for a short moment.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_42642",
+   "question": "<p>A paragraph in prose is equivalent to a</p>",
+   "option": {
+    "a": "<p>Stanza in poetry</p>",
+    "b": "<p>Meter in poetry</p>",
+    "c": "<p>Trope in poetry</p>",
+    "d": "<p>Verse in poetry</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A paragraph is a group of related sentences in prose.</p><p>In poetry, a stanza is a group of related lines.</p><p>Both help to organize ideas in a clear way.</p><p>A paragraph in prose works like a stanza in poetry.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation."
+  },
+  {
+   "id": "jambpro_literature_42644",
+   "question": "<p>A device used in poetry to achieve emphasis or stress a point is known as</p>",
+   "option": {
+    "a": "<p>Assonance</p>",
+    "b": "<p>Repetition</p>",
+    "c": "<p>Alliteration</p>",
+    "d": "<p>Rhyme</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Repetition is when a word, phrase, or line is repeated in a poem.</p><p>It draws attention to an important idea or feeling.</p><p>Poets use it to make key points stand out.</p><p>This device helps the reader remember the main message of the poem.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_42645",
+   "question": "<p>A literary work that ridicules the shortcomings of people or ideas is</p>",
+   "option": {
+    "a": "<p>An irony</p>",
+    "b": "<p>A fable</p>",
+    "c": "<p>A masque</p>",
+    "d": "<p>A satire</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A satire criticizes human faults, foolishness, or societal problems.</p><p>It often uses humor, irony, or exaggeration to make the point.</p><p>The goal is to correct or expose wrong behavior.</p><p>Satire can appear in literature, drama, or even poems.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_42648",
+   "question": "<p>A literary work that teaches moral is said to be</p>",
+   "option": {
+    "a": "<p>Instructive</p>",
+    "b": "<p>Corrective</p>",
+    "c": "<p>Impressive</p>",
+    "d": "<p>Didactic</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A didactic work is written to teach a lesson or moral.</p><p>It aims to guide the reader’s behavior or thinking.</p><p>Such works often explain right and wrong clearly.</p><p>The main purpose is to instruct while entertaining.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation."
+  },
+  {
+   "id": "jambpro_literature_42649",
+   "question": "<p>A mistake committed by the hero which leads to his downfall is known as</p>",
+   "option": {
+    "a": "<p>Climax</p>",
+    "b": "<p>Tragic flaw</p>",
+    "c": "<p>Comic relief</p>",
+    "d": "<p>Tense</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A tragic flaw is a weakness in the hero’s character.</p><p>It causes bad decisions or actions that lead to disaster.</p><p>This flaw makes the hero’s downfall inevitable.</p><p>It is an important element in classical tragedies.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary principles."
+  },
+  {
+   "id": "jambpro_literature_42650",
+   "question": "<p>The speech made by a character to himself on stage is</p>",
+   "option": {
+    "a": "<p>Aside</p>",
+    "b": "<p>Soliloquy</p>",
+    "c": "<p>Monologue</p>",
+    "d": "<p>Epilogue</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A soliloquy is when a character speaks alone on stage.</p><p>It reveals the character’s thoughts and feelings to the audience.</p><p>Other characters on stage do not hear it.</p><p>It helps the audience understand the character’s inner mind.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_42651",
+   "question": "<p><b>\"Women as a clam, on the sea's crescent</b></p><p><b>I saw your jealous eye quench the sea's</b></p><p><b>Fluorescence, dance on the pulse incessant.\"</b></p><p>Wole Soyinka:Night</p><p>The lines suggests that women are</p>",
+   "option": {
+    "a": "<p>Dogmatic</p>",
+    "b": "<p>Seers</p>",
+    "c": "<p>Magicians</p>",
+    "d": "<p>Covetous</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The lines describe women as controlling or possessing, like a “clam on the sea’s crescent.”</p><p>Their “jealous eye” shows a desire to claim or dominate.</p><p>The imagery suggests an intense, consuming nature.</p><p>The poet portrays women as covetous or eager to possess.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_literature_42652",
+   "question": "<p><i>\"Busy old fool Unruly sun Why dost thou thus Through windows And through curtains Call on us?\" </i></p><p>J. Donne: The Sun Rising</p><p>The excerpts above suggests</p>",
+   "option": {
+    "a": "<p>Welcoming the sun</p>",
+    "b": "<p>Indictment of the sun</p>",
+    "c": "<p>Praise of nature</p>",
+    "d": "<p>Invitation to the sun</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The speaker scolds the sun for interrupting him and his lover.</p><p>Words like “busy old fool” show anger and frustration.</p><p>He complains that the sun disturbs their private time.</p><p>The poem criticizes the sun rather than welcoming it.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_literature_42654",
+   "question": "<p><i>Will no one tell me what she sings perhaps the plaintive numbers flow for old, unhappy, far off things And battles long ago. </i></p><p><i>Or is it some more humble lay, Familiar matter of today?</i></p><p>The lines shows that the persona</p>",
+   "option": {
+    "a": "<p>So hates the words of the girl</p>",
+    "b": "<p>Understands the girl's songs</p>",
+    "c": "<p>Does not understand the girl's language</p>",
+    "d": "<p>Is so much in love with the girl</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The persona wonders what the girl is singing and questions its meaning.</p><p>He is unsure if the song is about the past or everyday matters.</p><p>This shows his curiosity and inability to fully comprehend the song.</p><p>The lines emphasize the mystery and distance in communication.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_literature_42655",
+   "question": "<p><i>Will no one tell me what she sings perhaps the plaintive numbers flow for old, unhappy, far off things And battles long ago. </i></p><p><i>Or is it some more humble lay, Familiar matter of today?</i></p><p>The lines end in a literary device known as</p>",
+   "option": {
+    "a": "<p>Irony</p>",
+    "b": "<p>Conceit</p>",
+    "c": "<p>Transferred epithet</p>",
+    "d": "<p>Rhetorical question</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The persona asks questions without expecting actual answers.</p><p>He wonders about the meaning of the girl’s song.</p><p>The questions emphasize his curiosity and uncertainty.</p><p>This device engages the reader and highlights the theme of mystery.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_literature_42656",
+   "question": "<p><b>Oh incomprehensible God!</b></p><p><b>Shall my pilot be</b></p><p><b>My inborn stars to that</b></p><p><b>Final call to thee...</b></p><p>The literary device used in the first line is</p>",
+   "option": {
+    "a": "<p>Burlesque</p>",
+    "b": "<p>Rhetoric</p>",
+    "c": "<p>Passion</p>",
+    "d": "<p>Apostrophe</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Apostrophe is when a speaker talks directly to someone or something that isn’t there.</p><p>Here, the poet is talking to God.</p><p>It shows strong emotion and address.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_literature_42657",
+   "question": "<p><i>\"Busy old fool, unruly sun, Why dost thou thus.\" </i></p><p>J. Donne: The Sun Rising</p><p>From the lines, the poet sees the sun as</p>",
+   "option": {
+    "a": "<p>Illumination after darkness</p>",
+    "b": "<p>An unnecessary evil</p>",
+    "c": "<p>A necessary evil</p>",
+    "d": "<p>A light provider</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The poet calls the sun a “busy old fool.”</p><p>He is annoyed by the sun for disturbing him.</p><p>He thinks the sun is unnecessary because he is with his love.</p><p>So, he sees it as a trouble, not just a light provider.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_literature_42658",
+   "question": "<p><b>The body perishes, the heart stays young. </b></p><p><b>The platter wears away with serving food. </b></p><p><b>No log retains its bark when old, No lover is peaceful while the rival weeps.</b></p><p>The theme of the poem above is</p>",
+   "option": {
+    "a": "<p>Non-peaceful nature of love</p>",
+    "b": "<p>Diminishing nature of love</p>",
+    "c": "<p>Permanence of love</p>",
+    "d": "<p>Decaying nature of wood</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The poem says the body may age, but the heart stays young.</p><p>Even though things around us decay, love or feelings remain.</p><p>It compares food, wood, and rivals to show this.</p><p>The main idea is that love lasts even when everything else changes.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_literature_42659",
+   "question": "<p><b>The body perishes, the heart stays young.</b></p><p><b> The platter wears away with serving food.</b></p><p><b> No log retains its bark when old, No lover is peaceful while the rival weeps.</b></p><p>From the poem, \"No lover is peaceful while the rival weeps\" means that</p>",
+   "option": {
+    "a": "<p>The pain of one lover is felt by the other</p>",
+    "b": "<p>There is no permanent love</p>",
+    "c": "<p>There is true and permanent love</p>",
+    "d": "<p>The two lovers weep together</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The line shows that lovers share each other’s feelings.</p><p>If one suffers, the other cannot be calm.</p><p>It talks about emotional connection in love.</p><p>So, it means love makes people feel each other’s pain.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_literature_48879",
+   "question": "<p><i>Aaron'...All I need really is a place in an Art school, engineering can go hang itself. </i></p><p>The dominant figure of speech in the excerpt is</p>",
+   "option": {
+    "a": "<p>Personification</p>",
+    "b": "<p>Metonymy</p>",
+    "c": "<p>Metaphor</p>",
+    "d": "<p>Synecdoche</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In this excerpt, Aaron is using \"engineering can go hang itself\" as a metaphor.</p><p>He is not literally saying that engineering can hang itself, but rather expressing his strong rejection or lack of interest in engineering.</p><p>This figure of speech compares engineering to something undesirable, showing his preference for art over it.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on J.C. De Graft's Sons and Daughters."
+  },
+  {
+   "id": "jambpro_literature_48880",
+   "question": "<p><i>\"Since I came to this country I have never seen cocoa as well dried as yours.\"</i></p><p>The speaker above is</p>",
+   "option": {
+    "a": "<p>The catechist</p>",
+    "b": "<p>Nua</p>",
+    "c": "<p>Nkolo</p>",
+    "d": "<p>The Commandant</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In The Old Man and the Medal, the Commandant speaks these words to Meka.</p><p>He is praising Meka's cocoa, which is well-dried, as part of a conversation where he tries to flatter Meka.</p><p>This moment reflects the interaction between the colonial authorities and the villagers.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on Ferdinand Oyono's The Old Man and the Medal."
+  },
+  {
+   "id": "jambpro_literature_48881",
+   "question": "<p>The dominant poetic technique employed in Adeoti's Naked Soles is</p>",
+   "option": {
+    "a": "<p>Hyperbole</p>",
+    "b": "<p>Onomatopoeia</p>",
+    "c": "<p>Zeugma</p>",
+    "d": "<p>Oxymoron</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In Naked Soles, the poet uses a lot of exaggeration to show strong feelings and suffering.</p><p>Hyperbole means saying something in a way that makes it seem bigger or more serious than it really is.</p><p>This helps readers understand the pain and struggle in the poem more clearly.</p><p>Hyperbole is the main poetic technique used in the poem.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on selected poems."
+  },
+  {
+   "id": "jambpro_literature_48882",
+   "question": "<p><b>\"Let me ask for what reason or rhyme</b></p><p><b>women refuse to marry?</b></p><p><b>Woman cannot exist except by man,</b></p><p><b>What is there in that to vex some of them so?</b></p><p>The lines from \"Give Me The Minstrel's Seat\" is an example of</p>",
+   "option": {
+    "a": "<p>Pathetic fallacy</p>",
+    "b": "<p>Chiasmus</p>",
+    "c": "<p>Rhetorical question</p>",
+    "d": "<p>Rhetorical Statement</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A rhetorical question is asked to make a point, not to get an actual answer.</p><p>Here, the poet asks why women refuse to marry, but he is not expecting a reply.</p><p>It emphasizes his view on the relationship between men and women.</p><p>The device makes the reader think about the issue being raised.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on selected African and Non African poems."
+  },
+  {
+   "id": "jambpro_literature_48883",
+   "question": "<p><i>\"Will college make you a better Olokun priest? Will it make you serve our ancestors better? Look at me. An able-bodied, strong- hearted priest of Olokun. Did I go to college?\"</i></p><p>Grace Osifo: Dizzy</p><p>The literary device used in the passage is</p>",
+   "option": {
+    "a": "<p>Onomatopoeia</p>",
+    "b": "<p>Metaphor</p>",
+    "c": "<p>Simile</p>",
+    "d": "<p>Parallelism</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The poet repeats a similar sentence structure: “Will it make you…”</p><p>This repetition gives rhythm and emphasis to the questions.</p><p>It helps show the speaker’s doubt about college.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation."
+  },
+  {
+   "id": "jambpro_literature_48884",
+   "question": "<p><i>'Since it was you who in all these thin seasons.\"</i></p><p>The device employed in the line above from Kunene's The Heritage of Liberation, is an example of</p>",
+   "option": {
+    "a": "<p>Anecdote</p>",
+    "b": "<p>Aside</p>",
+    "c": "<p>Apostrophe</p>",
+    "d": "<p>Allusion</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Apostrophe is when a speaker addresses someone or something that cannot respond.</p><p>In the line, the poet speaks directly to an absent or abstract entity.</p><p>It gives the words emotional intensity and personal focus.</p><p>This device helps express feelings and create a strong connection with the subject.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on selected poems."
+  },
+  {
+   "id": "jambpro_literature_48885",
+   "question": "<p>For his sacrifices to the church, Meka gets</p>",
+   "option": {
+    "a": "<p>A place near an aged leper</p>",
+    "b": "<p>A land to build a new house</p>",
+    "c": "<p>Appointed into the church elders' council</p>",
+    "d": "<p>The priviledge to choose a permanent place to sit</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In The Old Man and the Medal, Meka's sacrifices to the church are rewarded with land to build a new house.</p><p>His dedication is acknowledged by the church, which gives him this reward, though he later realizes that it does not bring him the satisfaction he expected.</p><p>The story explores themes of materialism, spirituality, and the consequences of Meka’s actions.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on Ferdinand Oyono's The Old Man and the Medal."
+  },
+  {
+   "id": "jambpro_literature_48886",
+   "question": "<p>Lawrence's Bat opens with the description of the</p>",
+   "option": {
+    "a": "<p>Bats</p>",
+    "b": "<p>Scenery</p>",
+    "c": "<p>Scenes</p>",
+    "d": "<p>Creatures</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In Bat, the poet first describes the evening environment.</p><p>He talks about the sky and the fading sunlight.</p><p>This description sets the mood before the bats appear.</p><p>The opening focuses on the scenery around him.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on selected poems."
+  },
+  {
+   "id": "jambpro_literature_48887",
+   "question": "<p>The figure of speech in which the writer means the exact opposite of what he intends to say is</p>",
+   "option": {
+    "a": "<p>Paradox</p>",
+    "b": "<p>Metaphor</p>",
+    "c": "<p>Satire</p>",
+    "d": "<p>Irony</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Irony occurs when words mean the opposite of what is actually said.</p><p>It is often used to create humor or emphasize a point.</p><p>For example, saying “What a lovely day” during a storm is ironic.</p><p>This figure of speech makes the reader notice the contrast between words and meaning.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_48888",
+   "question": "<p><b>\"O'deadly sin! O rude unthankfulness!</b></p><p><b>Thy fault our law calls death, but the kind</b></p><p><b>Prince, taking thy part, hath rushed aside the law,</b></p><p><b>And turned that black word \"death\" to banishment.\"</b></p><p>The speaker in the passage above is</p>",
+   "option": {
+    "a": "<p>Lord Capulet</p>",
+    "b": "<p>Apothecary</p>",
+    "c": "<p>Lord Montague</p>",
+    "d": "<p>Friar Lawrence</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In this passage from Romeo and Juliet, Friar Lawrence is speaking to Romeo.</p><p>He is expressing his frustration over Romeo's reaction to his banishment.</p><p>Friar Lawrence acknowledges that Romeo's punishment could have been death, but the Prince showed mercy by offering banishment instead.</p><p>Romeo's ungratefulness and emotional response to the situation is what Friar Lawrence is criticizing.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on William Shakespeare's Romeo and Juliet."
+  },
+  {
+   "id": "jambpro_literature_48889",
+   "question": "<p>\"<mark>....Put up thy sword</mark></p><p><i>Or manage it to part these men with me.\"</i></p><p>The speech above was made when</p>",
+   "option": {
+    "a": "<p>Romeo and Paris engaged themselves in a fight</p>",
+    "b": "<p>&nbsp;Benvolio tries to separate the servants of the feuding families</p>",
+    "c": "<p>Tybalt challenges Romeo to duel</p>",
+    "d": "<p>Prince Escalus arrives to make peace between the families</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In this scene, Benvolio is trying to stop the fight between the servants of the Montagues and Capulets.</p><p>He is asking Tybalt to put up his sword or help him separate the brawlers.</p><p>Benvolio's role is to promote peace, but Tybalt’s aggression leads to further conflict.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on William Shakespeare's Romeo and Juliet."
+  },
+  {
+   "id": "jambpro_literature_48890",
+   "question": "<p>Rubadiri's An African Thunderstorm can be described as</p>",
+   "option": {
+    "a": "<p>Traditional</p>",
+    "b": "<p>Satirical</p>",
+    "c": "<p>Didatic</p>",
+    "d": "<p>Dramatic</p>"
+   },
+   "answer": "d",
+   "solution": "<p>An African Thunderstorm shows events with intense action and vivid imagery.</p><p>The poem captures the building tension of the storm and people’s reactions.</p><p>It creates a sense of movement and excitement like a scene in a play.</p><p>The dramatic style helps the reader feel the power and danger of the storm.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on selected poems."
+  },
+  {
+   "id": "jambpro_literature_48891",
+   "question": "<p>A fable is a brief narrative illustrating wisdom and</p>",
+   "option": {
+    "a": "<p>Custom</p>",
+    "b": "<p>Truth</p>",
+    "c": "<p>Urgency</p>",
+    "d": "<p>Origin</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A fable is a short story that teaches a lesson or moral.</p><p>It often uses animals or objects as characters to show human behavior.</p><p>The story highlights a universal truth about life or conduct.</p><p>Fables are meant to instruct and entertain at the same time.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_48892",
+   "question": "<p>To the white men, the medal that is given to Meka symbolizes</p>",
+   "option": {
+    "a": "<p>Harmonious relationship</p>",
+    "b": "<p>Love</p>",
+    "c": "<p>Peace</p>",
+    "d": "<p>Friendship</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To the white men in The Old Man and the Medal, the medal given to Meka symbolizes a harmonious relationship between the colonial authorities and the indigenous people.</p><p>It is intended as a token of appreciation for Meka's loyalty and service, representing the desired cooperation between the two groups.</p><p>However, for Meka, the medal holds a different meaning, and he ultimately realizes its emptiness.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on Ferdinand Oyono's the Old Man and the Medal."
+  },
+  {
+   "id": "jambpro_literature_48893",
+   "question": "<p><i>\"Busy old fool Unruly sun Why dost thou thus Through windows And through curtains Call on us?\"</i></p><p>J. Donne: The Sun Rising</p><p>The figure of speech involved in the lines is</p>",
+   "option": {
+    "a": "<p>Epigram</p>",
+    "b": "<p>Pun</p>",
+    "c": "<p>Simile</p>",
+    "d": "<p>Personification</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The sun is given human qualities, like being “busy” and “unruly.”</p><p>It is treated as if it can act and disturb the lovers.</p><p>This gives the poem vividness and emotional effect.</p><p>Personification helps show the speaker’s frustration with the sun.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Appreciation."
+  },
+  {
+   "id": "jambpro_literature_48894",
+   "question": "<p>The instruments of power and torture belong to</p>",
+   "option": {
+    "a": "<p>The thought police</p>",
+    "b": "<p>Individuals</p>",
+    "c": "<p>The government</p>",
+    "d": "<p>The party</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In Nineteen Eighty-Four, the instruments of power and torture belong to the Party.</p><p>The Party uses these tools, including the Thought Police and places like the Ministry of Love, to maintain total control over society.</p><p>These instruments are used to crush dissent, manipulate thought, and enforce obedience.</p><p>The Party ensures that its authority is absolute and unchallenged.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on George Orwell's Nineteen Eighty-Four."
+  },
+  {
+   "id": "jambpro_literature_48895",
+   "question": "<p>The theme of Eliot's The Journey of Magi is</p>",
+   "option": {
+    "a": "<p>Journey</p>",
+    "b": "<p>Nature</p>",
+    "c": "<p>Quest for salvation</p>",
+    "d": "<p>Escape from persecution</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In The Journey of the Magi, the Magi travel to witness the birth of Christ.</p><p>Their journey represents a search for deeper spiritual meaning.</p><p>The poem shows struggle, sacrifice, and inner change.</p><p>It focuses on the quest for salvation and spiritual transformation.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on selected poems."
+  },
+  {
+   "id": "jambpro_literature_48896",
+   "question": "<p>Nnu Ego is blamed for the misfortunes of her</p>",
+   "option": {
+    "a": "<p>Parents</p>",
+    "b": "<p>Husband</p>",
+    "c": "<p>Siblings</p>",
+    "d": "<p>Children</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Joys of Motherhood, Nnu Ego is blamed for the misfortunes of her children.</p><p>She faces immense pressure and guilt because she is unable to provide male children for her husband, Nnaife, and because of the struggles her children face as they grow up.</p><p>Her role as a mother is central to the story, and much of the blame for her children's hardships is placed on her.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on Buchi Emecheta's The Joys of Motherhood."
+  },
+  {
+   "id": "jambpro_literature_48897",
+   "question": "<p>Action without speech in a play is</p>",
+   "option": {
+    "a": "<p>Epilogue</p>",
+    "b": "<p>Mime</p>",
+    "c": "<p>Soliloquy</p>",
+    "d": "<p>Aside</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Mime is acting without speaking, using only gestures and movements.</p><p>It conveys meaning through body language and facial expressions.</p><p>This allows the audience to understand the story silently.</p><p>Mime focuses entirely on action rather than words in a play.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles.\n\n<p><br></p>"
+  },
+  {
+   "id": "jambpro_literature_48898",
+   "question": "<p>Adaku remains faithful to Nnaife until she</p>",
+   "option": {
+    "a": "<p>Is rebuked by the Ibuza society for abusing Nnu Ego</p>",
+    "b": "<p>Becomes powerful and rich</p>",
+    "c": "<p>Starts keeping unnecessary friends</p>",
+    "d": "<p>Is unable to give birth to a male child</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Adaku remains faithful to Nnaife until she is unable to bear him a male child.</p><p>In The Joys of Motherhood, Nnaife's desire for a male heir leads to frustration, and when Adaku fails to provide one, their relationship becomes strained.</p><p>Her inability to fulfill this expectation causes her to feel like a failure in Nnaife's eyes.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on Buchi Emecheta's The Joys of Motherhood."
+  },
+  {
+   "id": "jambpro_literature_48899",
+   "question": "<p>The Ministry of Love is concerned with</p>",
+   "option": {
+    "a": "<p>Peace and freedom</p>",
+    "b": "<p>Torture and pain</p>",
+    "c": "<p>Joy and peace</p>",
+    "d": "<p>Hatred and pain</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In Nineteen Eighty-Four, the Ministry of Love is ironically named, as it is actually responsible for maintaining control through torture and fear.</p><p>It is the place where individuals are tortured to ensure loyalty to the Party.</p><p>The Ministry uses pain and psychological manipulation to break down those who defy the Party’s rules.</p><p>Despite its name, it represents oppression and control rather than love.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on George Orwell's Nineteen Eighty-Four."
+  },
+  {
+   "id": "jambpro_literature_48900",
+   "question": "<p>Winston Smith works in the Record Department of the Ministry of</p>",
+   "option": {
+    "a": "<p>Peace</p>",
+    "b": "<p>Love</p>",
+    "c": "<p>Plenty</p>",
+    "d": "<p>Truth</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In Nineteen Eighty-Four, Winston Smith works in the Records Department of the Ministry of Truth.</p><p>His job involves altering historical records to align with the Party's ever-changing narrative.</p><p>The Ministry of Truth is responsible for spreading propaganda and controlling information, which helps the Party maintain power over the citizens.</p><p>This reflects the theme of manipulation of truth and reality in the novel.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on George Orwell's Nineteen Eighty-Four."
+  },
+  {
+   "id": "jambpro_literature_48901",
+   "question": "<p><i>\"What, drawn and talk of peace? I hate the word As I hate hell, all Montagues, and thee Have at thee, coward!\"</i></p><p>The lines above reveal the speaker as a</p>",
+   "option": {
+    "a": "<p>Real Montague</p>",
+    "b": "<p>Trouble shooter</p>",
+    "c": "<p>Violence seeker</p>",
+    "d": "<p>Peace maker</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The lines reveal the speaker, Tybalt, as someone who seeks violence.</p><p>He reacts aggressively to Benvolio’s attempt to make peace, expressing hatred for the Montagues and immediately drawing his sword.</p><p>Tybalt's response shows his willingness to engage in conflict rather than seek reconciliation.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on William Shakespeare's Romeo and Juliet."
+  },
+  {
+   "id": "jambpro_literature_48902",
+   "question": "<p>\"<mark>Time winged chariot</mark>\" </p><p>The line above from Marvell's To His Coy Mistress depicts</p>",
+   "option": {
+    "a": "<p>The measurement of time</p>",
+    "b": "<p>How fast events unfold</p>",
+    "c": "<p>How fast time flies</p>",
+    "d": "<p>The usefulness of time</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The phrase “time winged chariot” shows that time moves quickly.</p><p>It suggests that life is short and passes before we notice.</p><p>The poet urges action because time waits for no one.</p><p>This imagery emphasizes the urgency of making the most of life.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on selected poems."
+  },
+  {
+   "id": "jambpro_literature_48903",
+   "question": "<p>James: <i>Let me swear, woman. And I will swear by my father's coffin that if....</i></p><p>The speaker is referring to</p>",
+   "option": {
+    "a": "<p>Fosuwa</p>",
+    "b": "<p>Awere</p>",
+    "c": "<p>Maanan</p>",
+    "d": "<p>Hannah</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In the play Sons and Daughters by J.C. De Graft, the speaker, James, is referring to Fosuwa.</p><p>He is expressing frustration and swearing by his father's coffin, which suggests the intensity of his emotions in the situation.</p><p>Fosuwa plays a central role in the dramatic tension between the characters.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on J.C. De Graft's Sons and Daughters."
+  },
+  {
+   "id": "jambpro_literature_48904",
+   "question": "<p>The action in the novel is built around</p>",
+   "option": {
+    "a": "<p>Julia</p>",
+    "b": "<p>Big brother</p>",
+    "c": "<p>Winston Smith</p>",
+    "d": "<p>O' Brien</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In Nineteen Eighty-Four, the action of the novel revolves around Winston Smith, the protagonist.</p><p>Winston is a member of the Party who begins to question the oppressive regime.</p><p>His thoughts, struggles, and rebellion against Big Brother are central to the story.</p><p>Through Winston’s journey, Orwell explores themes of control, surveillance, and the loss of individuality.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on George Orwell's Nineteen Eighty-Four."
+  },
+  {
+   "id": "jambpro_literature_48905",
+   "question": "<p>Romeo's mood at the beginning of the play can be described as</p>",
+   "option": {
+    "a": "<p>Frustrated and pensive</p>",
+    "b": "<p>Gay and elated</p>",
+    "c": "<p>Melancholic and sentimental</p>",
+    "d": "<p>Dreamy and hopeful</p>"
+   },
+   "answer": "c",
+   "solution": "<p>At the beginning of Romeo and Juliet, Romeo is in a melancholic mood.</p><p>He is deeply in love with Rosaline, who does not return his feelings.</p><p>His emotional state is marked by sadness and a sense of longing, making him appear sentimental about love.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on William Shakespeare's Romeo and Juliet."
+  },
+  {
+   "id": "jambpro_literature_48906",
+   "question": "<p>James: Let me swear, woman. And I will swear by my father's coffin that if....</p><p>The lines depict James as a</p>",
+   "option": {
+    "a": "<p>Traditionalist</p>",
+    "b": "<p>Christian</p>",
+    "c": "<p>Pagan</p>",
+    "d": "<p>Muslim</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The line where James swears by his father's coffin depicts him as a traditionalist.</p><p>In many African traditions, swearing by ancestors or significant family items, like a coffin, holds great weight and is a sign of sincerity or seriousness.</p><p>This reference suggests James is more connected to traditional beliefs than to any religious practices like Christianity or Islam.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on J.C. De Graft's Sons and Daughters."
+  },
+  {
+   "id": "jambpro_literature_48907",
+   "question": "<p><i>'Uncle, this is a Montague, our foe; A villain that is hither come in spite, To scorn at our solemnity this night.'</i></p><p>The villain in the excerpt above is</p>",
+   "option": {
+    "a": "<p>Engaging in a shouty match</p>",
+    "b": "<p>Holding a sword to commit murder</p>",
+    "c": "<p>Attempting to steal</p>",
+    "d": "<p>Attending a feast uninvited</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In this excerpt, Tybalt refers to Romeo as a \"villain\" because Romeo, a Montague, has attended the Capulet's feast uninvited.</p><p>Tybalt is angry that Romeo, an enemy, would dare to show up at their celebration.</p><p>This moment sets the stage for Tybalt's hostility towards Romeo in the play.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on William Shakespeare's Romeo and Juliet."
+  },
+  {
+   "id": "jambpro_literature_48908",
+   "question": "<p><i>Aaron'...All I need really is a place in an Art school, engineering can go hang itself.</i></p><p>From the play, the character of Aaron represents the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">New generation</span></p>",
+    "b": "<p>Old generation</p>",
+    "c": "<p>Painters</p>",
+    "d": "<p>Art work</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In Sons and Daughters, Aaron represents the new generation.</p><p>He challenges traditional values and prefers pursuing his passion for art rather than following the expectations of his elders.</p><p>His attitude reflects the conflict between the older and younger generations in the play.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "The question is based on J.C. De Graft's Sons and Daughters."
+  },
+  {
+   "id": "jambpro_literature_48909",
+   "question": "<p>The large space above the proscenium in a theatre from which the scenes are controlled is called</p>",
+   "option": {
+    "a": "<p>Aside</p>",
+    "b": "<p>Anachronism</p>",
+    "c": "<p>Files</p>",
+    "d": "<p>Settings</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The flies are the area above the stage in a theatre.</p><p>Stage curtains, lights, and scenery are usually raised or lowered from there.</p><p>It helps stage managers and crew control scene changes during a performance.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles."
+  }
+ ]
+}

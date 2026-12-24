@@ -1,0 +1,1448 @@
+{
+ "subject": "english",
+ "year": 2007,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 90,
+ "data": [
+  {
+   "id": "jambpro_english_37944",
+   "question": "<p>The tax rebate was a <mark>concession</mark> given to the civil servants.</p>",
+   "option": {
+    "a": "<p>An incentive</p>",
+    "b": "<p>An allowance</p>",
+    "c": "<p>Work</p>",
+    "d": "<p>Intelligence</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A concession is something granted or yielded (e.g., a reduction or special permission).</p><p> <b>Allowance </b>also means a grant or permitted amount, so it’s the closest in meaning.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37945",
+   "question": "<p>The rest of the boys admire Olu's <mark>verve</mark>.</p>",
+   "option": {
+    "a": "<p>Energy</p>",
+    "b": "<p>Handsomeness.</p>",
+    "c": "<p>Work</p>",
+    "d": "<p>Intelligence</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Verve means lively spirit, enthusiasm, or vigor—i.e., <b>energy </b>in performance or expression.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37946",
+   "question": "<p>The noise across the road <mark>drowned</mark> the sound of the keyboard in my room.</p>",
+   "option": {
+    "a": "<p>Overshadowed</p>",
+    "b": "<p>Neutralized</p>",
+    "c": "<p>Balanced</p>",
+    "d": "<p>Equalized</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Drowned (in a figurative sense, as in “drowned out by noise/cheers”) means being overwhelmed or made less noticeable by something stronger. Overshadowed captures that sense of being dominated or eclipsed.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37947",
+   "question": "<p>The astute businessman neatly <mark>fended</mark> off questions about his private life.</p>",
+   "option": {
+    "a": "<p>Asked</p>",
+    "b": "<p>Welcomed</p>",
+    "c": "<p>Sidestepped</p>",
+    "d": "<p>Explained</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Fended (as in “fended off”) means warded off or avoided. Sidestepped means avoiding something, especially a problem or attack.</p><p>Asked and explained are unrelated; welcomed is the opposite of warding off.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37948",
+   "question": "<p>He holds on firmly to his <mark>hackneyed</mark> view of life.</p>",
+   "option": {
+    "a": "<p>Principled</p>",
+    "b": "<p>Wayward</p>",
+    "c": "<p>Positive</p>",
+    "d": "<p>Obsolete</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Hackneyed means overused, trite, or stale. </p><p>While not a perfect match, <b>obsolete </b>(no longer fresh/current) is the closest of the options to that sense of something worn out.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37949",
+   "question": "<p>He <mark>deprecated</mark> the attempts made to unseat him.</p>",
+   "option": {
+    "a": "<p>Resisted</p>",
+    "b": "<p>Condemned</p>",
+    "c": "<p>Despised</p>",
+    "d": "<p>Challenged</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Deprecated means “expressed disapproval of” or “advised against,” which aligns best with <b>condemned </b>(to strongly disapprove).</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37950",
+   "question": "<p><mark>Beads</mark> of sweat ran down Ngozi's armpit.</p>",
+   "option": {
+    "a": "<p>Ponds</p>",
+    "b": "<p>Springs</p>",
+    "c": "<p>Rivulets</p>",
+    "d": "<p>Pools</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Beads (of water/sweat) are tiny drops. </p><p>When such drops run together, they form <b>rivulets</b>—small streams.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37951",
+   "question": "<p>The last criticism at the rally was made in <mark>ignorance</mark>.</p>",
+   "option": {
+    "a": "<p>Unimpeachable</p>",
+    "b": "<p>Objective</p>",
+    "c": "<p>Impeccable</p>",
+    "d": "<p>Uninformed</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Ignorance means a lack of knowledge. </p><p>Uninformed (probably what “uniformed” was meant to be) matches that meaning.</p><p>Unimpeachable = beyond doubt; objective = unbiased; impeccable = flawless—none relate to lacking knowledge.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37952",
+   "question": "<p>The debt the company incurred became rather <mark>intolerable</mark>.</p>",
+   "option": {
+    "a": "<p>Dangerous</p>",
+    "b": "<p>Unprecedented</p>",
+    "c": "<p>Inevitable</p>",
+    "d": "<p>Insupportable</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Intolerable means unbearable or impossible to endure. Insupportable means not able to be borne or sustained—i.e., unbearable.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37953",
+   "question": "<p>We were warned not to indulge in <mark>recriminations</mark>.</p>",
+   "option": {
+    "a": "<p>Accusations</p>",
+    "b": "<p>Indiscretions</p>",
+    "c": "<p>Counter-charges</p>",
+    "d": "<p>Frivolous</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Recriminations are retaliatory accusations—i.e., parties blaming each other with<b> counter-charges</b>.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37954",
+   "question": "<p>The shortage of petrol was a <mark>perennial</mark> problem.</p>",
+   "option": {
+    "a": "<p>A seasonal</p>",
+    "b": "<p>A recurring</p>",
+    "c": "<p>An incurable</p>",
+    "d": "<p>An annual</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Perennial means lasting for a long time or happening again and again (e.g., a perennial problem).</p><p> That aligns best with <b>recurring</b>. </p><p>Annual is once a year (often the opposite in botany), seasonal is tied to seasons, and incurable relates to disease, not frequency/duration.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37955",
+   "question": "<p>The police are not happy with the growing number of <mark>depraved</mark> people around the politician.</p>",
+   "option": {
+    "a": "<p>Indolent</p>",
+    "b": "<p>Violent</p>",
+    "c": "<p>Immoral</p>",
+    "d": "<p>Loquacious</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Depraved means morally corrupt or wicked—closest to immoral. </p><p>Indolent = lazy, violent = using force, loquacious = very talkative—none capture moral corruption.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37956",
+   "question": "<p>I visited Amina <mark>umpteen</mark> times in her college, but she never came to me.</p>",
+   "option": {
+    "a": "<p>Seldom</p>",
+    "b": "<p>Often</p>",
+    "c": "<p>Occasionally</p>",
+    "d": "<p>Twice</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Umpteen is an informal way to say “very many” or “countless.” The frequency that best matches “many times” is <b>often</b>. </p><p>Seldom and occasionally mean infrequent; twice is exactly two times.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37957",
+   "question": "<p>Things may change soon, but at the moment our economic situation is <mark>precarious</mark>.</p>",
+   "option": {
+    "a": "<p>Uncertain</p>",
+    "b": "<p>Unattractive</p>",
+    "c": "<p>Redeemable</p>",
+    "d": "<p>Buoyant</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Precarious means unstable, insecure, or risky—liable to change or collapse. </p><p><b>Uncertain </b>best captures that sense.&nbsp;</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37958",
+   "question": "<p>The striking workers have vowed not to return to work until the decision is <mark>reversed</mark>.</p>",
+   "option": {
+    "a": "<p>Implemented</p>",
+    "b": "<p>Rescinded</p>",
+    "c": "<p>Dismissed</p>",
+    "d": "<p>Reverted</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Reversed (in decisions/policies) means undone or overturned. </p><p><b>Rescinded </b>means revoked/canceled—closest in sense.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37959",
+   "question": "<p>Show<mark>s</mark></p>",
+   "option": {
+    "a": "<p>House</p>",
+    "b": "<p>Reason</p>",
+    "c": "<p>Loss</p>",
+    "d": "<p>Horse</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The s in shows is voiced /z/ (shoz). Only reason has s pronounced /z/ (reazon). </p><p>Horse, loss, and house use the unvoiced /s/.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37960",
+   "question": "<p>clo<mark>th</mark>e</p>",
+   "option": {
+    "a": "<p>They</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Them</span></p>",
+    "c": "<p>Mouth</p>",
+    "d": "<p>Thomas</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The final \"th\" in clothe is pronounced(voiced \"th\").</p><p>Them also contains thesound.</p><p>Mouth has the voicelesssound.</p><p>Thomas is pronounced with a /t/ sound at the beginning.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37961",
+   "question": "<p>E<mark>n</mark>glish</p>",
+   "option": {
+    "a": "<p>Edge</p>",
+    "b": "<p>Thin</p>",
+    "c": "<p>End</p>",
+    "d": "<p>Think</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In English, the underlined \"n\" is pronounced as the velar nasal, the same sound heard in \"sing.\"</p><p>Think also contains thesound before /k/.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37962",
+   "question": "<p>P<mark>ea</mark>r</p>",
+   "option": {
+    "a": "<p>Dear</p>",
+    "b": "<p>There</p>",
+    "c": "<p>Near</p>",
+    "d": "<p>Year</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The underlined \"ea\" in pear is pronounced.</p><p>There also has the same vowel sound.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37963",
+   "question": "<p>P<mark>o</mark>table</p>",
+   "option": {
+    "a": "<p>Pot</p>",
+    "b": "<p>Post</p>",
+    "c": "<p>Port</p>",
+    "d": "<p>Paw</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The underlined o in potable is pronounced with the same vowel sound as the \"o\" in post.</p><p>Post and portable has the same sound.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37964",
+   "question": "<p>Bl<mark>ue</mark></p>",
+   "option": {
+    "a": "<p>Root</p>",
+    "b": "<p>Look</p>",
+    "c": "<p>Book</p>",
+    "d": "<p>Foot</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Blue contains the long vowel sound /u:/.</p><p>Root also has the vowel sound /u:/.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37965",
+   "question": "<p>The Vice-Chancellor <mark>relinquished</mark> power at the end of his terms.</p>",
+   "option": {
+    "a": "<p>Clung on to</p>",
+    "b": "<p>Abandoned</p>",
+    "c": "<p>Gave up</p>",
+    "d": "<p>Wielded</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Relinquish means to give up or let go. </p><p><b>Clung on to</b> is the opposite—holding tightly and refusing to let go.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37966",
+   "question": "<p>Mr. Adeyemo is quite a <mark>conceited</mark> young man.</p>",
+   "option": {
+    "a": "<p>A practical</p>",
+    "b": "<p>An unassuming</p>",
+    "c": "<p>An experienced</p>",
+    "d": "<p>A resourceful</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Conceited means overly proud or vain. </p><p><b>Unassuming </b>means modest and not boastful—the direct opposite.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37967",
+   "question": "<p>For anything to do with academic work, he has a great <mark>aversion</mark>.</p>",
+   "option": {
+    "a": "<p>Conversion</p>",
+    "b": "<p>Attention</p>",
+    "c": "<p>Predilection</p>",
+    "d": "<p>Contempt</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Aversion means a strong dislike. </p><p><b>Predilection </b>means a strong liking or preference—the direct opposite. </p><p>Conversion (change), attention (notice), and contempt (disdain) don’t express “liking.”</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37968",
+   "question": "<p>The man paid a large sum to <mark>redeem</mark> his mortgaged property.</p>",
+   "option": {
+    "a": "<p>Ransom</p>",
+    "b": "<p>Pawn</p>",
+    "c": "<p>Acquire</p>",
+    "d": "<p>Recover</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Redeem means to buy back or recover something (often from pledge).</p><p> <b>Pawn </b>is the opposite action—giving an item as security for a loan, i.e., putting it into pledge rather than getting it back. </p><p>Ransom and recover are close to redeem; acquire is unrelated.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37969",
+   "question": "<p>The police demanded a <mark>factual</mark> account of the accident.</p>",
+   "option": {
+    "a": "<p>An undisguised</p>",
+    "b": "<p>An admissible</p>",
+    "c": "<p>A supportive</p>",
+    "d": "<p>An uncorroborated</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Factual means based on verified facts or evidence. </p><p><b>Uncorroborated </b>means not supported by evidence—i.e., lacking verification—making it the best opposite here.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37970",
+   "question": "<p>Is it necessary for us to go? She asked in her <mark>shrill</mark> voice.</p>",
+   "option": {
+    "a": "<p>Indistinct</p>",
+    "b": "<p>Angry</p>",
+    "c": "<p>Quiet</p>",
+    "d": "<p>Aggressive</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Shrill means high-pitched and piercing (loud/harsh). </p><p><b>Quiet </b>is soft or not loud—the clear opposite.&nbsp;</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37971",
+   "question": "<p>The students were <mark>undeterred</mark> by the noisy lecture environment.</p>",
+   "option": {
+    "a": "<p>encouraged</p>",
+    "b": "<p>discouraged</p>",
+    "c": "<p>frustrated</p>",
+    "d": "<p>challenged</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Undeterred means not discouraged—continuing despite obstacles. The direct opposite is <b>discouraged</b>, i.e., losing confidence or being dissuaded from proceeding.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37972",
+   "question": "<p>The stadium was <mark>seething</mark> with people when we entered.</p>",
+   "option": {
+    "a": "<p>Empty</p>",
+    "b": "<p>Noisy</p>",
+    "c": "<p>Filled</p>",
+    "d": "<p>Crowded</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Seething (of a place) means teeming or brimming with activity/people. </p><p>The clear opposite is <b>empty</b>—devoid of people or activity.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37973",
+   "question": "<p>Do not be <mark>discouraged</mark> by failure in life.</p>",
+   "option": {
+    "a": "<p>Dissuaded</p>",
+    "b": "<p>Overjoyed</p>",
+    "c": "<p>Disoriented</p>",
+    "d": "<p>Actuated</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Discouraged means disheartened or lacking motivation. <b>Actuated </b>means moved to act or motivated—the opposite.</p><p> Dissuaded is a synonym of discouraged, disoriented is unrelated, and overjoyed is about happiness, not motivation.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37974",
+   "question": "<p>The suggestions he made were very&nbsp;<mark>unobtrusive</mark>.</p>",
+   "option": {
+    "a": "<p>Sincere</p>",
+    "b": "<p>Reasonable</p>",
+    "c": "<p>Forceful</p>",
+    "d": "<p>Helpful</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Unobtrusive means low-key, not calling attention to itself. </p><p><b>Forceful </b>is assertive and attention-drawing—the closest opposite among the options. </p><p>Sincere, reasonable, and helpful don’t relate to how noticeable or assertive something is.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37975",
+   "question": "<p>Lami and her husband are simply&nbsp;<mark>munificent</mark>.</p>",
+   "option": {
+    "a": "<p>Niggardly</p>",
+    "b": "<p>Angry</p>",
+    "c": "<p>Happy</p>",
+    "d": "<p>Wealthy</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Munificent means extremely generous or liberal in giving. </p><p><b>Niggardly </b>means stingy/miserly—the direct opposite.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37976",
+   "question": "<p>The man advised his wife to <mark>steer a middle course</mark> in the argument between her and her employers.</p>",
+   "option": {
+    "a": "<p>Be unrelenting</p>",
+    "b": "<p>Be unrepentant</p>",
+    "c": "<p>Be recalcitrant</p>",
+    "d": "<p>Be compromising</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To steer a middle course means to take a moderate, balanced, or compromising position. </p><p>Being <b>unrelenting </b>means refusing to soften or compromise—pushing firmly to one side—so it’s the clear opposite.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37977",
+   "question": "<p>The refugees were received at the <mark>transit</mark> camp.</p>",
+   "option": {
+    "a": "<p>Permanent</p>",
+    "b": "<p>Passage</p>",
+    "c": "<p>Temporary</p>",
+    "d": "<p>Nearby</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Transit implies passing through or a state of movement/temporary passage.</p><p> <b>Permanent </b>is the opposite—fixed, enduring, not temporary.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37978",
+   "question": "<p>Otokpa took after his late father, who was a <mark>teetotaler</mark>.</p>",
+   "option": {
+    "a": "<p>Sober</p>",
+    "b": "<p>A disciplinarian</p>",
+    "c": "<p>Careless</p>",
+    "d": "<p>A drunk</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A teetotaler abstains completely from alcohol. <b>A drunk</b> (drunkard) is someone who habitually drinks to excess—the clear opposite.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37979",
+   "question": "<p>The study he carried out on the problem is quite <mark>comprehensive</mark>.</p>",
+   "option": {
+    "a": "<p>Detailed</p>",
+    "b": "<p>Inscrutable</p>",
+    "c": "<p>Sketchy</p>",
+    "d": "<p>Complete</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Comprehensive means thorough and complete.</p><p> <b>Sketchy </b>means incomplete or lacking detail—the clear opposite.&nbsp;</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37986",
+   "question": "<p>advertisement</p>",
+   "option": {
+    "a": "<p>advertiseMENT</p>",
+    "b": "<p>adVERtisement</p>",
+    "c": "<p>ADvertisement</p>",
+    "d": "<p>adverTISEment</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In standard British and American usage, advertisement carries primary stress on the second syllable: ad-VER-tise-ment.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters."
+  },
+  {
+   "id": "jambpro_english_37987",
+   "question": "<p>association</p>",
+   "option": {
+    "a": "<p>associAtion</p>",
+    "b": "<p>Association</p>",
+    "c": "<p>associaTION</p>",
+    "d": "<p>aSSOciation</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Words ending in -tion are stressed on the syllable just before -tion: as-so-ci-A-tion. So the pattern is associAtion.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters."
+  },
+  {
+   "id": "jambpro_english_37988",
+   "question": "<p>capitalism</p>",
+   "option": {
+    "a": "<p>caPItalism</p>",
+    "b": "<p>CApitalism</p>",
+    "c": "<p>capiTAlism</p>",
+    "d": "<p>capitaLIsm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Capitalism is stressed on the first syllable: CAP-i-ta-lism.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters."
+  },
+  {
+   "id": "jambpro_english_37989",
+   "question": "<p>If he arrived late, everyone&nbsp;________&nbsp;him.</p>",
+   "option": {
+    "a": "<p>Would have blamed&nbsp;</p>",
+    "b": "<p>Will blame</p>",
+    "c": "<p>Must blame</p>",
+    "d": "<p>Would blame</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Second conditional: If + past simple, would + base verb → “If he arrived late, everyone would blame him.”</p><p>Would have blamed needs “had arrived”; will blame needs “arrives”; must blame doesn’t fit the conditional form.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37990",
+   "question": "<p>Because of his&nbsp;________&nbsp;nature, Ayo was tricked out of his wristwatch.</p>",
+   "option": {
+    "a": "<p>Pliable</p>",
+    "b": "<p>Kind</p>",
+    "c": "<p>Uncompromising</p>",
+    "d": "<p>Uncalculating</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Pliable means easily influenced or persuaded—someone with a pliable nature can be talked into things and thus more easily tricked.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37991",
+   "question": "<p>Yesterday in the hall, Ola said that&nbsp;________&nbsp;his watch.&nbsp;</p>",
+   "option": {
+    "a": "<p>He had forgot</p>",
+    "b": "<p>He had mislaid</p>",
+    "c": "<p>He has misplaced</p>",
+    "d": "<p>He have lost</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The reporting verb \"said\" is in the past tense.</p><p>The action of losing the watch happened before he spoke.</p><p>Therefore, the past perfect tense (had + past participle) is required.</p><p>\"Mislaid\" is the correct past participle of \"mislay.\"</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37992",
+   "question": "<p>When they examined his body, they found that he&nbsp;________&nbsp;.</p>",
+   "option": {
+    "a": "<p>Was dead</p>",
+    "b": "<p>Had been dead</p>",
+    "c": "<p>Died</p>",
+    "d": "<p>Had been dying</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The discovery (“they found”) and the state (“he was dead”) are simultaneous. </p><p>Was dead describes a present condition at the time of finding.</p><p>Had been dead suggests an earlier state before the finding, which doesn’t fit naturally here; died is an action, not a state; had been dying means he was in the process, not already dead.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37993",
+   "question": "<p>The politician&nbsp;________&nbsp;the family of the deceased.</p>",
+   "option": {
+    "a": "<p>Wept over</p>",
+    "b": "<p>Condoled</p>",
+    "c": "<p>Commiserated with</p>",
+    "d": "<p>Greeted</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The correct collocation is “<b>commiserated with</b> the family” (expressed sympathy). </p><p>Condole also requires with (“condoled with”), and the other options don’t fit natural usage.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37994",
+   "question": "<p>Our soldiers are starting to go&nbsp;________&nbsp;the enemy.</p>",
+   "option": {
+    "a": "<p>At</p>",
+    "b": "<p>On at</p>",
+    "c": "<p>Unto</p>",
+    "d": "<p>In on</p>"
+   },
+   "answer": "a",
+   "solution": "<p>\"Go at\" someone means to attack them vigorously. So \"Our soldiers are starting to go at the enemy\" means they are beginning to attack. \"Go on at\" means to nag or criticise, which does not fit.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37995",
+   "question": "<p><u>____</u>went to the stadium to watch a football match.</p>",
+   "option": {
+    "a": "<p>Me and Amadi</p>",
+    "b": "<p>Amadi and myself</p>",
+    "c": "<p>Amadi and I</p>",
+    "d": "<p>Amadi and me</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In subject position, use subject pronouns: I, not me or myself. </p><p>So “Amadi and I went to the stadium…” is grammatically correct.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37996",
+   "question": "<p>I look forward to&nbsp;________&nbsp;you next week.&nbsp;</p>",
+   "option": {
+    "a": "<p>Seen</p>",
+    "b": "<p>Be seeing</p>",
+    "c": "<p>See</p>",
+    "d": "<p>Seeing</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The expression “look forward to” takes a gerund (-ing form), not the base verb or past participle: “I look forward to seeing you next week.”</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37997",
+   "question": "<p>My father has been away on a journey, but my mother says she&nbsp;________&nbsp;he&nbsp;________&nbsp;this Friday.</p>",
+   "option": {
+    "a": "<p>Expected/Would arrive</p>",
+    "b": "<p>Expects/Will arrive</p>",
+    "c": "<p>Expected/Will arrive</p>",
+    "d": "<p>Expects/Would arrive</p>"
+   },
+   "answer": "b",
+   "solution": "<p>With the present reporting verb “says,” we keep the next verb in the present (expects) and use the simple future for a scheduled event: “will arrive this Friday.”</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37998",
+   "question": "<p>I <u>____</u>to pursue my education.</p>",
+   "option": {
+    "a": "<p>Did not have the opportunity</p>",
+    "b": "<p>Did not chance</p>",
+    "c": "<p>Was not opportuned</p>",
+    "d": "<p>Was not chanced</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The correct English expression is \"have the opportunity\".</p><p>The sentence means the person did not get the chance to continue their education.</p><p>\"Was not opportuned\" is common in some places but is not standard English.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37999",
+   "question": "<p>There was&nbsp;________&nbsp;any traffic as he drove home.</p>",
+   "option": {
+    "a": "<p>No</p>",
+    "b": "<p>Usually</p>",
+    "c": "<p>Normally</p>",
+    "d": "<p>Hardly</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The natural expression is “hardly any traffic” meaning almost none: “There was hardly any traffic as he drove home.”</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38000",
+   "question": "<p>The rain fell for days&nbsp;________&nbsp;.</p>",
+   "option": {
+    "a": "<p>On end</p>",
+    "b": "<p>at end.</p>",
+    "c": "<p>At ending</p>",
+    "d": "<p>On ending</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The fixed idiom is “for days on end,” meaning continuously for many days.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38002",
+   "question": "<p>The idle steward could not see&nbsp;________&nbsp;on the wall, and he lost his job.</p>",
+   "option": {
+    "a": "<p>What will be written</p>",
+    "b": "<p>What is written</p>",
+    "c": "<p>The handwriting</p>",
+    "d": "<p>The writing</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The fixed idiom is “the writing on the wall,” meaning a clear warning of impending trouble.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38003",
+   "question": "<p>Making a phone call instead of paying a visit represents a&nbsp;________trend.</p>",
+   "option": {
+    "a": "<p>Sudden social new major</p>",
+    "b": "<p>New sudden major social</p>",
+    "c": "<p>Sudden new major social</p>",
+    "d": "<p>New social sudden major</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A classifying adjective like \"social\" must come right before the noun, so option d is wrong. The natural order is \"a sudden new major social trend\".</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38004",
+   "question": "<p>Kola was fined&nbsp;________&nbsp;thieves were given a jail sentence.</p>",
+   "option": {
+    "a": "<p>Rest</p>",
+    "b": "<p>Rest of the&nbsp;</p>",
+    "c": "<p>The rest</p>",
+    "d": "<p>The rest of the</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The noun “thieves” follows the blank, so the correct noun phrase is “the rest of the thieves.” The full sentence reads: “Kola was fined, the rest of the thieves were given a jail sentence.”</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38005",
+   "question": "<p>The team has benefited from the coach's&nbsp;________&nbsp;of experience.</p>",
+   "option": {
+    "a": "<p>Reservoir</p>",
+    "b": "<p>Wealth</p>",
+    "c": "<p>Minefield</p>",
+    "d": "<p>World</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The standard collocation is “a wealth of experience,” meaning a large, valuable amount of experience. </p><p>Reservoir/world of experience are uncommon here, and minefield has a negative meaning.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38006",
+   "question": "<p>The girl cannot speak with a clear voice; she is always&nbsp;________&nbsp;.</p>",
+   "option": {
+    "a": "<p>Blabbing</p>",
+    "b": "<p>Gesticulating</p>",
+    "c": "<p>Vociferating</p>",
+    "d": "<p>Stuttering</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Stuttering means speaking with repeated sounds or pauses, making speech unclear.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38007",
+   "question": "<p>The government&nbsp;should invest more in&nbsp;________&nbsp;training.</p>",
+   "option": {
+    "a": "<p>Teacher's</p>",
+    "b": "<p>Teachers'</p>",
+    "c": "<p>Teacher</p>",
+    "d": "<p>Teachers</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The fixed collocation is “teacher training”—using the singular noun teacher as an attributive (modifier). </p><p>Possessives (teacher’s/teachers’) aren’t used here, and teachers training changes the meaning.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38008",
+   "question": "<p>He says he&nbsp;________&nbsp;find me a job, but will accommodate me.</p>",
+   "option": {
+    "a": "<p>Cannot be able</p>",
+    "b": "<p>Is not able to</p>",
+    "c": "<p>Was not able to</p>",
+    "d": "<p>Could not</p>"
+   },
+   "answer": "b",
+   "solution": "<p>With present reporting (“He says”), we keep the following verb in present ability: “he is not able to find me a job.”</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38009",
+   "question": "<p>The next village is at least 30 kilometers away.</p>",
+   "option": {
+    "a": "<p>The next village is 30 kilometres away, or possibly more.</p>",
+    "b": "<p>The next village is 30 kilometres away.</p>",
+    "c": "<p>The next village is approximately 30 kilometres away.</p>",
+    "d": "<p>The next village is 30 kilometres away, possibly was.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>“At least 30 kilometres” sets a minimum distance—30 km or greater, not approximate or exact.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38010",
+   "question": "<p>The country is holding its first free elections in five years.</p>",
+   "option": {
+    "a": "<p>There were elections in the country five years ago.</p>",
+    "b": "<p>The country held elections five years ago, but they were not free.</p>",
+    "c": "<p>The last time the country held free election was five years ago.</p>",
+    "d": "<p>The first free elections in the country have now taken five years to conduct.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“First free elections in five years” means there haven’t been free elections during the past five years; the previous free elections were five years ago</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38011",
+   "question": "<p>There's a door at either end of the building.</p>",
+   "option": {
+    "a": "<p>The building has two ends, but only one door</p>",
+    "b": "<p>The building has two ends and two doors</p>",
+    "c": "<p>The building has two ends, but I do not know which of the two has two ends</p>",
+    "d": "<p>The building has many ends, each with a door</p>"
+   },
+   "answer": "b",
+   "solution": "<p>“At either end” means at each end. </p><p>So there’s one door at one end and another door at the other end—two ends, two doors.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38012",
+   "question": "<p>My advice to Tolu was, \"Look before you leap\".</p>",
+   "option": {
+    "a": "<p>Tolu was told to consider the possible consequences before taking action</p>",
+    "b": "<p>Tolu was advised to consider her opinions before reaching any decisions</p>",
+    "c": "<p>Tolu was advised to weigh her decisions by looking and leaping</p>",
+    "d": "<p>Tolu was advised to leap only after looking</p>"
+   },
+   "answer": "a",
+   "solution": "<p>“Look before you leap” is a proverb meaning think carefully and assess risks before acting.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38013",
+   "question": "<p>There should be a level playing field for women entering politics.</p>",
+   "option": {
+    "a": "<p>Women should not be allowed to enter politics.</p>",
+    "b": "<p>Men and women should be able to compete in the political arena on an equal basis.</p>",
+    "c": "<p>Sports facilities should be provided for women entering politics.</p>",
+    "d": "<p>Special privileges should be given to women who want to enter politics.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A “level playing field” means no unfair advantages—equal rules, access, and opportunities for all participants.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38014",
+   "question": "<p>The woman won't have lived through the night.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">The woman might not have lived if she hadn't got the right support</span></p>",
+    "b": "<p>It was likely that the woman died before morning</p>",
+    "c": "<p>From all indications, the woman was taken much worse, though she overcame the ordeal</p>",
+    "d": "<p>The woman would have lived before morning</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The construction “won’t have + past participle” often expresses a confident inference about a past event. </p><p>“Won’t have lived through the night” implies the speaker believes she didn’t survive till morning.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38015",
+   "question": "<p>The official had allegedly been taking bribes.</p>",
+   "option": {
+    "a": "<p>The official accused some people of taking bribes</p>",
+    "b": "<p>The officials had been taking bribes without feeling any guilt</p>",
+    "c": "<p>It was proved that the official had been taking bribes</p>",
+    "d": "<p>Some people accused the official of taking bribes</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Allegedly signals an unproven claim—reports or accusations exist, but it hasn’t been established as fact.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38016",
+   "question": "<p>Emeka hardly ever holds with my view on good governance.</p>",
+   "option": {
+    "a": "<p>Emeka never really supports my opinion of good governance.</p>",
+    "b": "<p>My view on what good governance is conforms with that of Emeka.</p>",
+    "c": "<p>Emeka sometimes opposes my idea of good governance.</p>",
+    "d": "<p>Emeka may never hold a view which conflicts with mine on good governance.</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38017",
+   "question": "<p>He could not have rewarded them more handsomely.</p>",
+   "option": {
+    "a": "<p>He spoke to them in a very generous way.</p>",
+    "b": "<p>He rewarded them well, and he was also a good-looking man.</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">He did not reward them well.</span></p>",
+    "d": "<p>He rewarded them very well.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>“Could not have … more handsomely” means it was already at the highest level of reward—i.e., very well.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38018",
+   "question": "<p>We have to iron out our differences at once.</p>",
+   "option": {
+    "a": "<p>We must ensure that our problems are eliminated at all cost</p>",
+    "b": "<p>We must clear up without delay our misunderstanding</p>",
+    "c": "<p>We have to solve some of our problems for now</p>",
+    "d": "<p>We have to settle our disagreement once and for all</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Iron out our differences means to smooth/resolve misunderstandings, and at once adds urgency (“without delay”).</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38019",
+   "question": "<p>A suitable title for this passage is</p>",
+   "option": {
+    "a": "<p>Livestock and Human Casualties of the Bird Flu Pandemic in Nigeria</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">HIV/AIDS and the Bird Flu in Nigeria</span></p>",
+    "c": "<p>The Ravaging Effects of Epidemics in Nigeria</p>",
+    "d": "<p>Controlling the Bird Flu Pandemic in Nigeria</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The passage discusses the arrival of bird flu in Nigeria.</p><p>It describes the measures taken and proposed to prevent its spread.</p><p>Much of the passage focuses on quarantine, monitoring, compensation, and public confidence.</p><p>Therefore, the central idea is how to control the disease.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">While trying desperately to cope with the scourge of the dreaded HIVIAIDS virus, the human race was once again beset with the problem of grappling with another fast-spreading and lethal pandemic called bird flu. Also called avian influenza, bird flu's vicious strain, H5NI, was spread from birds to humans and could be as deadly as HIV/AIDS. The pandemic had&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ravaged many countries in Europe, Asia, and the Middle East, resulting in a high death toll in livestock, but with a few casualties.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">As the pandemic made its steady spread, there was the fear that, if it ever got to Africa, the consequences would be devastating in view of the continent's lack of infrastructure and money to keep it in control. This fear was consequent upon African countries' unenviable response to emergencies in the past, like droughts in some Sahelian countries or flooding along the coast. It was against this frightening background that many Nigerians were thrown into panic following the announcement on Wednesday, the 8th of February, 2006, that the bird flu had indeed entered Nigeria.</span></p><p style=\"letter-spacing: 0.4992px;\">The announcement itself was a sequel to the death of a large number of birds in a farm in Kaduna State, whose samples were diagnosed at the National Veterinary Institute, Vom, Plateau State, and confirmed at the Food and Agriculture Organization (FAO) Diagnostic Centre in Rome, Italy. Several follow-up actions had been taken to try and halt the spread of the virus in the country, such as the immediate quarantine of the affected farms, the killing and disposal of all infested and surviving birds in affected farms, and the restriction of the movement of people in and outside such farms. Commendable as these measures were, many Nigerians still dreaded the chicken and had already excluded its meat from their menu. As a result, poultry farmers in Nigeria were counting their losses instead of producing more protein and smiling to the bank with good sales.</p><p style=\"letter-spacing: 0.4992px;\">To return to the status quo ante and restore the confidence of Nigerians in poultry products, additional measures were suggested, namely the close monitoring of migratory birds which flock into the country at different times of the year, the proper cadging of all free-range birds and appropriate sanctioning of defaulting owners, not restricting the monitoring of poultry farms in the country to the urban centres only, the upward review of the compensation paid to farmers whose birds had been destroyed to cushion the effects of their loss, the strict enforcement of the restriction on the importation of poultry products and, lastly, the leadership demonstrating, by example, that it was safe to eat poultry products by serving them at dinners and banquets during state functions.</p>"
+  },
+  {
+   "id": "jambpro_english_38021",
+   "question": "<p>The expression \"to return to the status quo ante\" refers to the</p>",
+   "option": {
+    "a": "<p>State of affairs following the Bird Flu Pandemic in Nigeria.</p>",
+    "b": "<p>Condition of things prior to the incidence of bird flu.</p>",
+    "c": "<p>Bird flu pandemic that had ravaged many countries in Europe, Asia, and the Middle East.</p>",
+    "d": "<p>Killing of birds as a result of bird flu, and its effect on poultry farmers.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Status quo ante is a Latin phrase meaning “the state of affairs as it was before.” Here, it refers to restoring how things were before bird flu disrupted poultry consumption and farming.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">While trying desperately to cope with the scourge of the dreaded HIVIAIDS virus, the human race was once again beset with the problem of grappling with another fast-spreading and lethal pandemic called bird flu. Also called avian influenza, bird flu's vicious strain, H5NI, was spread from birds to humans and could be as deadly as HIV/AIDS. The pandemic had&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ravaged many countries in Europe, Asia, and the Middle East, resulting in a high death toll in livestock, but with a few casualties.</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">As the pandemic made its steady spread, there was the fear that, if it ever got to Africa, the consequences would be devastating in view of the continent's lack of infrastructure and money to keep it in control. This fear was consequent upon African countries' unenviable response to emergencies in the past, like droughts in some Sahelian countries or flooding along the coast. It was against this frightening background that many Nigerians were thrown into panic following the announcement on Wednesday, the 8th of February, 2006, that the bird flu had indeed entered Nigeria.</span></p><p style=\"letter-spacing: 0.4992px;\">The announcement itself was a sequel to the death of a large number of birds in a farm in Kaduna State, whose samples were diagnosed at the National Veterinary Institute, Vom, Plateau State, and confirmed at the Food and Agriculture Organization (FAO) Diagnostic Centre in Rome, Italy. Several follow-up actions had been taken to try and halt the spread of the virus in the country, such as the immediate quarantine of the affected farms, the killing and disposal of all infested and surviving birds in affected farms, and the restriction of the movement of people in and outside such farms. Commendable as these measures were, many Nigerians still dreaded the chicken and had already excluded its meat from their menu. As a result, poultry farmers in Nigeria were counting their losses instead of producing more protein and smiling to the bank with good sales.</p><p style=\"letter-spacing: 0.4992px;\">To return to the status quo ante and restore the confidence of Nigerians in poultry products, additional measures were suggested, namely the close monitoring of migratory birds which flock into the country at different times of the year, the proper cadging of all free-range birds and appropriate sanctioning of defaulting owners, not restricting the monitoring of poultry farms in the country to the urban centres only, the upward review of the compensation paid to farmers whose birds had been destroyed to cushion the effects of their loss, the strict enforcement of the restriction on the importation of poultry products and, lastly, the leadership demonstrating, by example, that it was safe to eat poultry products by serving them at dinners and banquets during state functions.</p>"
+  },
+  {
+   "id": "jambpro_english_38022",
+   "question": "<p>From the third paragraph, the steps taken to check the spread of bird flu in Nigeria were</p>",
+   "option": {
+    "a": "<p>Restricting movement, paying compensation, and cadging free-range birds</p>",
+    "b": "<p>Public enlightenment, controlling migratory birds, and killing the infected birds</p>",
+    "c": "<p>Monitoring all poultry farms, quarantining affected farms, and killing and disposing of affected birds</p>",
+    "d": "<p>Isolating ravaged farms, destroying and disposing of affected birds, and restricting movement</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The third paragraph lists three actions: quarantining affected farms, killing and disposing infected/surviving birds there, and restricting movement in and out of those farms—exactly matching this option.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>While trying desperately to cope with the scourge of the dreaded HIVIAIDS virus, the human race was once again beset with the problem of grappling with another fast-spreading and lethal pandemic called bird flu. Also called avian influenza, bird flu's vicious strain, H5NI, was spread from birds to humans and could be as deadly as HIV/AIDS. The pandemic had ravaged many countries in Europe, Asia, and the Middle East, resulting in a high death toll in livestock, but with a few casualties.</p><p>As the pandemic made its steady spread, there was the fear that, if it ever got to Africa, the consequences would be devastating in view of the continent's lack of infrastructure and money to keep it in control. This fear was consequent upon African countries' unenviable response to emergencies in the past, like droughts in some Sahelian countries or flooding along the coast. It was against this frightening background that many Nigerians were thrown into panic following the announcement on Wednesday, the 8th of February, 2006, that the bird flu had indeed entered Nigeria.</p><p>The announcement itself was a sequel to the death of a large number of birds in a farm in Kaduna State, whose samples were diagnosed at the National Veterinary Institute, Vom, Plateau State, and confirmed at the Food and Agriculture Organization (FAO) Diagnostic Centre in Rome, Italy. Several follow-up actions had been taken to try and halt the spread of the virus in the country, such as the immediate quarantine of the affected farms, the killing and disposal of all infested and surviving birds in affected farms, and the restriction of the movement of people in and outside such farms. Commendable as these measures were, many Nigerians still dreaded the chicken and had already excluded its meat from their menu. As a result, poultry farmers in Nigeria were counting their losses instead of producing more protein and smiling to the bank with good sales.</p><p>To return to the status quo ante and restore the confidence of Nigerians in poultry products, additional measures were suggested, namely the close monitoring of migratory birds which flock into the country at different times of the year, the proper cadging of all free-range birds and appropriate sanctioning of defaulting owners, not restricting the monitoring of poultry farms in the country to the urban centres only, the upward review of the compensation paid to farmers whose birds had been destroyed to cushion the effects of their loss, the strict enforcement of the restriction on the importation of poultry products and, lastly, the leadership demonstrating, by example, that it was safe to eat poultry products by serving them at dinners and banquets during state functions.</p>"
+  },
+  {
+   "id": "jambpro_english_38024",
+   "question": "<p>One conclusion that can be drawn from the opening paragraph is that</p>",
+   "option": {
+    "a": "<p>Lazy people work only to satisfy their own immediate needs.</p>",
+    "b": "<p>Lazy people are thoroughbred loafers who can not even eat their porridge.</p>",
+    "c": "<p>Though lazy people have ugly faces, they like to see themselves in the mirror.</p>",
+    "d": "<p>It is a waste of time to advise a lazy man because he will always use a sieve to sift the advice.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The paragraph says a loafer “would hardly hold up his basin if it rained porridge” and “would never hold up a bigger pot than he wanted filled for himself,” implying he won’t exert effort beyond his own immediate needs.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>It is of no more use to give advice to the idle than to pour water into a sieve, but it strikes me that lazy people ought to have a large looking glass hung up where they are bound to see themselves in it. For sure, if their eyes are at all like mine, they will never bear to look at themselves long or often. The ugliest sight in the world is one of those thorough-bred loafers, who would hardly hold up his basin if it were to rain with porridge; and for certain, would never hold up a bigger pot than he wanted filled for himself.</p><p>Perhaps, if the shower should turn to beer, he might wake himself up a bit, but he would make up for it afterwards, since as a slothful man, he folds his hands in sleep and hates to get up even for his meals. Men like him ought to be treated like the drone which the bees drive out of their hives for inactivity and overdependence.</p><p>Every man ought to have patience and pity for poverty, but for laziness, a long whip might be better. This would be a healthy treatment for all sluggards, but there is no chance of some of them getting their full dose of this medicine, for they were born with silver spoons in their mouths, and like spoons will scarcely stir their own tea unless somebody lends them a hand. They are like the proverbial dog that leaned its head against the wall to bark, and, like lazy sheep, it is too much trouble for them to carry their own wool. If they could see themselves, it might, by chance, do them a world of good, but perhaps it would be too much trouble for them to open their eyes if the glass were hung for them.</p><p>If I seem to hit hard at the sluggards, it is because I know they can bear it, for if they were seed on the threshing floor, you would thresh many days to get them out of the straw, for laziness is in their bones, and will show itself in their idle flesh, no matter what you do with them.</p>"
+  },
+  {
+   "id": "jambpro_english_38025",
+   "question": "<p>From the argument in the last paragraph, it can be concluded that the sluggards are</p>",
+   "option": {
+    "a": "<p>Phlegmatic when advised.</p>",
+    "b": "<p>Weary of sound advice.</p>",
+    "c": "<p>Intolerant of good advice.</p>",
+    "d": "<p>Impervious to advice</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The writer says laziness is “in their bones… no matter what you do with them,” implying advice or effort doesn’t penetrate or change them—i.e., they’re impervious to advice.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">It is of no more use to give advice to the idle than to pour water into a sieve, but it strikes me that lazy people ought to have a large looking glass hung up where they are bound to see themselves in it. For sure, if their eyes are at all like mine, they will never bear to look at themselves long or often. The ugliest sight in the world is one of those thorough-bred loafers, who would hardly hold up his basin if it were to rain with porridge; and for certain, would never hold up a bigger pot than he wanted filled for himself.</p><p style=\"letter-spacing: 0.4992px;\">Perhaps, if the shower should turn to beer, he might wake himself up a bit, but he would make up for it afterwards, since as a slothful man, he folds his hands in sleep and hates to get up even for his meals. Men like him ought to be treated like the drone which the bees drive out of their hives for inactivity and overdependence.</p><p style=\"letter-spacing: 0.4992px;\">Every man ought to have patience and pity for poverty, but for laziness, a long whip might be better. This would be a healthy treatment for all sluggards, but there is no chance of some of them getting their full dose of this medicine, for they were born with silver spoons in their mouths, and like spoons will scarcely stir their own tea unless somebody lends them a hand. They are like the proverbial dog that leaned its head against the wall to bark, and, like lazy sheep, it is too much trouble for them to carry their own wool. If they could see themselves, it might, by chance, do them a world of good, but perhaps it would be too much trouble for them to open their eyes if the glass were hung for them.</p><p style=\"letter-spacing: 0.4992px;\">If I seem to hit hard at the sluggards, it is because I know they can bear it, for if they were seed on the threshing floor, you would thresh many days to get them out of the straw, for laziness is in their bones, and will show itself in their idle flesh, no matter what you do with them.</p>"
+  },
+  {
+   "id": "jambpro_english_38026",
+   "question": "<p>The expression \"if the shower should turn to beer, he might wake himself up a bit\" suggests that lazy people</p>",
+   "option": {
+    "a": "<p>Are pleasure-loving</p>",
+    "b": "<p>Have beer showers</p>",
+    "c": "<p>Are gourmets</p>",
+    "d": "<p>Are inconsiderate</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The line implies a loafer would only rouse himself if the rain magically became beer—i.e., he’s moved by indulgence/pleasure, not duty or work.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">It is of no more use to give advice to the idle than to pour water into a sieve, but it strikes me that lazy people ought to have a large looking glass hung up where they are bound to see themselves in it. For sure, if their eyes are at all like mine, they will never bear to look at themselves long or often. The ugliest sight in the world is one of those thorough-bred loafers, who would hardly hold up his basin if it were to rain with porridge; and for certain, would never hold up a bigger pot than he wanted filled for himself.</p><p style=\"letter-spacing: 0.4992px;\">Perhaps, if the shower should turn to beer, he might wake himself up a bit, but he would make up for it afterwards, since as a slothful man, he folds his hands in sleep and hates to get up even for his meals. Men like him ought to be treated like the drone which the bees drive out of their hives for inactivity and overdependence.</p><p style=\"letter-spacing: 0.4992px;\">Every man ought to have patience and pity for poverty, but for laziness, a long whip might be better. This would be a healthy treatment for all sluggards, but there is no chance of some of them getting their full dose of this medicine, for they were born with silver spoons in their mouths, and like spoons will scarcely stir their own tea unless somebody lends them a hand. They are like the proverbial dog that leaned its head against the wall to bark, and, like lazy sheep, it is too much trouble for them to carry their own wool. If they could see themselves, it might, by chance, do them a world of good, but perhaps it would be too much trouble for them to open their eyes if the glass were hung for them.</p><p style=\"letter-spacing: 0.4992px;\">If I seem to hit hard at the sluggards, it is because I know they can bear it, for if they were seed on the threshing floor, you would thresh many days to get them out of the straw, for laziness is in their bones, and will show itself in their idle flesh, no matter what you do with them.</p>"
+  },
+  {
+   "id": "jambpro_english_38027",
+   "question": "<p>Which of the following explains the point being made in the second paragraph?</p>",
+   "option": {
+    "a": "<p>The drone and the slothful often look themselves up in the mirror.</p>",
+    "b": "<p>The drone and the slothful hover around beehives because of their overdependence on honey.</p>",
+    "c": "<p>The drone and slothful are idle, so they depend on others for their needs.</p>",
+    "d": "<p>The drone and the sluggards are lazy people who sleep a lot.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The paragraph likens lazy people to drones driven out of hives for inactivity and overdependence, highlighting idleness and reliance on others rather than their sleep habits or vanity.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">It is of no more use to give advice to the idle than to pour water into a sieve, but it strikes me that lazy people ought to have a large looking glass hung up where they are bound to see themselves in it. For sure, if their eyes are at all like mine, they will never bear to look at themselves long or often. The ugliest sight in the world is one of those thorough-bred loafers, who would hardly hold up his basin if it were to rain with porridge; and for certain, would never hold up a bigger pot than he wanted filled for himself.</p><p style=\"letter-spacing: 0.4992px;\">Perhaps, if the shower should turn to beer, he might wake himself up a bit, but he would make up for it afterwards, since as a slothful man, he folds his hands in sleep and hates to get up even for his meals. Men like him ought to be treated like the drone which the bees drive out of their hives for inactivity and overdependence.</p><p style=\"letter-spacing: 0.4992px;\">Every man ought to have patience and pity for poverty, but for laziness, a long whip might be better. This would be a healthy treatment for all sluggards, but there is no chance of some of them getting their full dose of this medicine, for they were born with silver spoons in their mouths, and like spoons will scarcely stir their own tea unless somebody lends them a hand. They are like the proverbial dog that leaned its head against the wall to bark, and, like lazy sheep, it is too much trouble for them to carry their own wool. If they could see themselves, it might, by chance, do them a world of good, but perhaps it would be too much trouble for them to open their eyes if the glass were hung for them.</p><p style=\"letter-spacing: 0.4992px;\">If I seem to hit hard at the sluggards, it is because I know they can bear it, for if they were seed on the threshing floor, you would thresh many days to get them out of the straw, for laziness is in their bones, and will show itself in their idle flesh, no matter what you do with them.</p>"
+  },
+  {
+   "id": "jambpro_english_38028",
+   "question": "<p>Which of the following represents the author's view in the passage?</p>",
+   "option": {
+    "a": "<p>The slothful will not get out of bed unless someone wakes them up.</p>",
+    "b": "<p>Idle and unproductive people should have no place in society.</p>",
+    "c": "<p>Loafers carry their basins around looking for whom to fill them with food.</p>",
+    "d": "<p>Laziness leads to poverty, so both should be rejected with equal vehemence.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The writer says such men “ought to be treated like the drone which the bees drive out of their hives,” implying society should exclude the habitually lazy for their inactivity and dependence.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">It is of no more use to give advice to the idle than to pour water into a sieve, but it strikes me that lazy people ought to have a large looking glass hung up where they are bound to see themselves in it. For sure, if their eyes are at all like mine, they will never bear to look at themselves long or often. The ugliest sight in the world is one of those thorough-bred loafers, who would hardly hold up his basin if it were to rain with porridge; and for certain, would never hold up a bigger pot than he wanted filled for himself.</p><p style=\"letter-spacing: 0.4992px;\">Perhaps, if the shower should turn to beer, he might wake himself up a bit, but he would make up for it afterwards, since as a slothful man, he folds his hands in sleep and hates to get up even for his meals. Men like him ought to be treated like the drone which the bees drive out of their hives for inactivity and overdependence.</p><p style=\"letter-spacing: 0.4992px;\">Every man ought to have patience and pity for poverty, but for laziness, a long whip might be better. This would be a healthy treatment for all sluggards, but there is no chance of some of them getting their full dose of this medicine, for they were born with silver spoons in their mouths, and like spoons will scarcely stir their own tea unless somebody lends them a hand. They are like the proverbial dog that leaned its head against the wall to bark, and, like lazy sheep, it is too much trouble for them to carry their own wool. If they could see themselves, it might, by chance, do them a world of good, but perhaps it would be too much trouble for them to open their eyes if the glass were hung for them.</p><p style=\"letter-spacing: 0.4992px;\">If I seem to hit hard at the sluggards, it is because I know they can bear it, for if they were seed on the threshing floor, you would thresh many days to get them out of the straw, for laziness is in their bones, and will show itself in their idle flesh, no matter what you do with them.</p>"
+  },
+  {
+   "id": "jambpro_english_38029",
+   "question": "<p>Modern secretaries are different from the old ones because they</p>",
+   "option": {
+    "a": "<p>Are more educated and better exposed to professional training</p>",
+    "b": "<p>May become teachers in polytechnics and universities</p>",
+    "c": "<p>Are able to become graduates of various universities</p>",
+    "d": "<p>Can use modern gadgets such as computers and other machines</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The passage says modern secretaries are trained in polytechnics and universities, take courses across business, law, arts, mass communication, and receive broader administrative and interpersonal training—showing greater education and professional exposure than in the past.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>In times past in Nigeria, being a secretary was perceived with utter disdain by many people. Other professionals such as teachers, lawyers, engineers, surveyors, estate officers, and architects, were revered. Many issues readily come to mind concerning the old perspective of secretaries as professionals.</p><p>One, they were regarded as people with little or no education. Indeed, many of them were said to be mere typist who learnt how to punch keys on the typewriters. They hardly of d any formal education but obtained doubtful certificates.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This was made possible because anyone could easily learn to be a typist under the shade tree or in a personal office of a retired secretary or a chief typist from any business organization. As long as a short piece of work could be typed almost accurately and in record time, one then became a secretary. This unrealistic practice - to call an unqualified person a secretary - might have been introduced and sustained by people who did not know who a secretary was. The educated secretaries obtained a minimum of ordinary Nationals Diploma (OND) or its equivalent from institutions in and outside Nigeria, particularly Great Britain, Canada or the United States of America.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Two, they were mostly women and very few male secretaries, who suffered more humiliation than their female counterparts.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They were regarded as men who did not succeed in life and did the work that normally women were supposed to do.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Three, and deriving from the second reason, secretaries were, as a matter of fact, very close to their bosses. Most people, including husbands of secretaries, regarded such a mode of interaction as tempting - a kind of constant closeness which might engender a deliberate or unintentional amorous relationship between superior and subordinate officers. Quite often, such a situation could not be ruled out when body contact was established inadvertently or deliberately between two people of opposite sex especially when either one or both people were attractive and attracted to each other. Moreover, we often talk of the devil and the havoc he is capable of causing in the lives of people, particularly the unguarded ones.</span></p><p>In today's world, these points of view concerning secretaries are fading fast. Now, there is a clear distinction between a typist and a secretary. Modern secretaries are trained in polytechnics and universities. Gone are the days when secretaries were taught only the art of punching the typewriters and various filing systems. They are also encouraged to take training courses other than secretarial duty. Many secretaries have had their training in faculties of business administration, law, arts and mass communication of universities. They take relevant courses in administration and other social science departments that enhance their personality, carriage, interpersonal relations and office management.</p><p>Obviously, secretaries, including the male ones, are more important and well respected today than in the past.</p>"
+  },
+  {
+   "id": "jambpro_english_38030",
+   "question": "<p>Which of the following statements can be deduced from the passage concerning the old perspective of secretaries?</p>",
+   "option": {
+    "a": "<p>The training they received from the retired professionals was sufficient</p>",
+    "b": "<p>They were highly respected by other professionals</p>",
+    "c": "<p>One could see that they were all well educated</p>",
+    "d": "<p>They did not deserve to be addressed as secretaries</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The passage says many were “mere typists” with “doubtful certificates,” and calls it “unrealistic… to call an unqualified person a secretary,” showing the old view that they weren’t truly secretaries.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"\">In times past in Nigeria, being a secretary was perceived with utter disdain by many people. Other professionals such as teachers, lawyers, engineers, surveyors, estate officers, and architects, were revered. Many issues readily come to mind concerning the old perspective of secretaries as professionals.</p><p style=\"\">One, they were regarded as people with little d no education. Indeed, many of them were said to be mere typist who learnt how to punch keys on the typewriters. They hardly of d any formal education but obtained doubtful certificates. This was made possible because anyone could easily learn to be a typist under the shade tree or in a personal office of a retired secretary or a chief typist from any business organization. As long as a short piece of work could be typed almost accurately and in record time, one then became a secretary. This unrealistic practice - to call an unqualified person a secretary - might have been introduced and sustained by people who did not know who a secretary was. The educated secretaries obtained a minimum of ordinary Nationals Diploma (OND) or its equivalent from institutions in and outside Nigeria, particularly Great Britain, Canada or the United States of America. Two, they were mostly women and very few male secretaries, who suffered more humiliation than their female counterparts. They were regarded as men who did not succeed in life and did the work that normally women were supposed to do. Three, and deriving from the second reason, secretaries were, as a matter of fact, very close to their bosses. Most people, including husbands of secretaries, regarded such a mode of interaction as tempting - a kind of constant closeness which might engender a deliberate or unintentional amorous relationship between superior and subordinate officers. Quite often, such a situation could not be ruled out when body contact was established inadvertently or deliberately between two people of opposite sex especially when either one or both people were attractive and attracted to each other. Moreover, we often talk of the devil and the havoc he is capable of causing in the lives of people, particularly the unguarded ones.</p><p style=\"\">In today's world, these points of view concerning secretaries are fading fast. Now, there is a clear distinction between a typist and a secretary. Modern secretaries are trained in polytechnics and universities. Gone are the days when secretaries were taught only the art of punching the typewriters and various filing systems. They are also encouraged to take training courses other than secretarial duty. Many secretaries have had their training in faculties of business administration, law, arts and mass communication of universities. They take relevant courses in administration and other social science departments that enhance their personality, carriage, interpersonal relations and office management.</p><p style=\"\">Obviously, secretaries, including the male ones, are more important and well respected today than in the past.</p>"
+  },
+  {
+   "id": "jambpro_english_38031",
+   "question": "<p>The expression \"unguarded ones\", as used in the passage, refers to&nbsp;</p>",
+   "option": {
+    "a": "<p>Two people who may be attracted to each other</p>",
+    "b": "<p>Husbands of female secretaries</p>",
+    "c": "<p>The female secretaries and their bosses</p>",
+    "d": "<p>The devil and all his cohorts</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In times past in Nigeria, being a secretary was perceived with utter disdain by many people. Other professionals such as teachers, lawyers, engineers, surveyors, estate officers, and architects, were revered. Many issues readily come to mind concerning the old perspective of secretaries as professionals.</p><p style=\"letter-spacing: 0.4992px;\">One, they were regarded as people with little d no education. Indeed, many of them were said to be mere typist who learnt how to punch keys on the typewriters. They hardly of d any formal education but obtained doubtful certificates.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This was made possible because anyone could easily learn to be a typist under the shade tree or in a personal office of a retired secretary or a chief typist from any business organization. As long as a short piece of work could be typed almost accurately and in record time, one then became a secretary. This unrealistic practice - to call an unqualified person a secretary - might have been introduced and sustained by people who did not know who a secretary was. The educated secretaries obtained a minimum of ordinary Nationals Diploma (OND) or its equivalent from institutions in and outside Nigeria, particularly Great Britain, Canada or the United States of America.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Two, they were mostly women and very few male secretaries, who suffered more humiliation than their female counterparts.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They were regarded as men who did not succeed in life and did the work that normally women were supposed to do.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Three, and deriving from the second reason, secretaries were, as a matter of fact, very close to their bosses. Most people, including husbands of secretaries, regarded such a mode of interaction as tempting - a kind of constant closeness which might engender a deliberate or unintentional amorous relationship between superior and subordinate officers. Quite often, such a situation could not be ruled out when body contact was established inadvertently or deliberately between two people of opposite sex especially when either one or both people were attractive and attracted to each other. Moreover, we often talk of the devil and the havoc he is capable of causing in the lives of people, particularly the unguarded ones.</span></p><p style=\"letter-spacing: 0.4992px;\">In today's world, these points of view concerning secretaries are fading fast. Now, there is a clear distinction between a typist and a secretary. Modern secretaries are trained in polytechnics and universities. Gone are the days when secretaries were taught only the art of punching the typewriters and various filing systems. They are also encouraged to take training courses other than secretarial duty. Many secretaries have had their training in faculties of business administration, law, arts and mass communication of universities. They take relevant courses in administration and other social science departments that enhance their personality, carriage, interpersonal relations and office management.</p><p style=\"letter-spacing: 0.4992px;\">Obviously, secretaries, including the male ones, are more important and well respected today than in the past.</p>"
+  },
+  {
+   "id": "jambpro_english_38032",
+   "question": "<p>The expression \"utter disdain\", as used in the passage, means</p>",
+   "option": {
+    "a": "<p>Undue criticism</p>",
+    "b": "<p>Complete contempt</p>",
+    "c": "<p>Deserved respect</p>",
+    "d": "<p>Professional misconduct</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The expression “utter disdain” means total or absolute dislike and lack of respect.</p><p> In the passage, it describes how society once looked down completely on secretaries—showing complete contempt, not mild criticism or respect.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>In times past in Nigeria, being a secretary was perceived with utter disdain by many people. Other professionals such as teachers, lawyers, engineers, surveyors, estate officers, and architects, were revered. Many issues readily come to mind concerning the old perspective of secretaries as professionals.</p><p style=\"\">One, they were regarded as people with little d no education. Indeed, many of them were said to be mere typist who learnt how to punch keys on the typewriters. They hardly of d any formal education but obtained doubtful certificates. This was made possible because anyone could easily learn to be a typist under the shade tree or in a personal office of a retired secretary or a chief typist from any business organization. As long as a short piece of work could be typed almost accurately and in record time, one then became a secretary. This unrealistic practice - to call an unqualified person a secretary - might have been introduced and sustained by people who did not know who a secretary was. The educated secretaries obtained a minimum of ordinary Nationals Diploma (OND) or its equivalent from institutions in and outside Nigeria, particularly Great Britain, Canada or the United States of America. Two, they were mostly women and very few male secretaries, who suffered more humiliation than their female counterparts. They were regarded as men who did not succeed in life and did the work that normally women were supposed to do. Three, and deriving from the second reason, secretaries were, as a matter of fact, very close to their bosses. Most people, including husbands of secretaries, regarded such a mode of interaction as tempting - a kind of constant closeness which might engender a deliberate or unintentional amorous relationship between superior and subordinate officers. Quite often, such a situation could not be ruled out when body contact was established inadvertently or deliberately between two people of opposite sex especially when either one or both people were attractive and attracted to each other. Moreover, we often talk of the devil and the havoc he is capable of causing in the lives of people, particularly the unguarded ones.</p><p style=\"\">In today's world, these points of view concerning secretaries are fading fast. Now, there is a clear distinction between a typist and a secretary. Modern secretaries are trained in polytechnics and universities. Gone are the days when secretaries were taught only the art of punching the typewriters and various filing systems. They are also encouraged to take training courses other than secretarial duty. Many secretaries have had their training in faculties of business administration, law, arts and mass communication of universities. They take relevant courses in administration and other social science departments that enhance their personality, carriage, interpersonal relations and office management.</p><p style=\"\">Obviously, secretaries, including the male ones, are more important and well respected today than in the past.</p>"
+  },
+  {
+   "id": "jambpro_english_38034",
+   "question": "<p>Choose the word that is most suitable to fill gap number 1.</p>",
+   "option": {
+    "a": "<p>Lied</p>",
+    "b": "<p>Laid</p>",
+    "c": "<p>Lay</p>",
+    "d": "<p>Lain</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The correct idiom is “lay eyes on” meaning “to see.” The past tense of lay is laid, so the sentence should read:</p><p>“…many of whom have probably not laid eyes on him for a long time.”</p><p>The other options (lied, lay, lain) are incorrect verb forms for this expression.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Ofala is a festival that is celebrated in virtually every Igbo community in Nigeria. </p><p>It is the king's own festival during which he shows himself to his people, many of whom have probably not&nbsp;<u> &nbsp; 1&nbsp; &nbsp;</u> eyes on him for a long time.</p><p>The morning of the Ofala sees large crowds&nbsp;<u> &nbsp; 2&nbsp; &nbsp; </u>&nbsp;in the palace arena. </p><p>Suddenly, a cannon&nbsp;<u> &nbsp; 3&nbsp; &nbsp;</u> repeatedly. </p><p>Rich<u>&nbsp; &nbsp; 4&nbsp; &nbsp;</u> &nbsp;from the royal musicians fills the air. </p><p>The Igwe emerges like the rising sun,&nbsp;<u> &nbsp; 5&nbsp; &nbsp; &nbsp;</u>in white-bordered gold and black robes. </p><p>The Igwe then begins the<u>&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;</u>dance with his wife. </p><p>Followed by his entourage, he dances around the arena<u>&nbsp; &nbsp; 7&nbsp; &nbsp; &nbsp;</u>and praises of the crowd.</p><p> Finally, the Igwe takes his seat, and his people begin to<u>&nbsp; &nbsp; 8&nbsp; </u>&nbsp; 'Igweeee! You will live long<u>&nbsp; &nbsp; 9&nbsp; &nbsp;</u> ; they declare, bowing respectfully before him. </p><p>The Igwe<u>&nbsp; &nbsp; 10&nbsp; &nbsp; </u>their homage by touching their backs with the royal fly whisk. Exhausted, the Igwe rises. entourage. 'Igweeee,' the crowd hails. </p><p>He waves his fly whisk for the last time and heads straight back to the palace with his entourage.</p>"
+  },
+  {
+   "id": "jambpro_english_38035",
+   "question": "<p>Choose the word that is most suitable to fill gap number 2.</p>",
+   "option": {
+    "a": "<p>Gather</p>",
+    "b": "<p>Gathers</p>",
+    "c": "<p>Were gathered</p>",
+    "d": "<p>To be gathering</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The sentence describes a general or habitual event (“The morning of the Ofala sees large crowds…”). Therefore, the simple present “gather” fits best:</p><p>“The morning of the Ofala sees large crowds gather in the palace arena.”</p><p>The other forms (gathers, were gathered, to be gathering) don’t agree with the present-tense narrative style.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Ofala is a festival that is celebrated in virtually every Igbo community in Nigeria.</p><p>It is the king's own festival during which he shows himself to his people, many of whom have probably not<u>&nbsp; &nbsp; 1&nbsp; &nbsp;</u> eyes on him for a long time.</p><p>The morning of the Ofala sees large crowds&nbsp;<u> &nbsp; 2&nbsp; &nbsp; </u>&nbsp;in the palace arena. Suddenly, a cannon<u>&nbsp; &nbsp; 3&nbsp; &nbsp;</u> repeatedly.</p><p> Rich&nbsp;<u> &nbsp; 4&nbsp; &nbsp; &nbsp;</u>from the royal musicians fills the air. </p><p>The Igwe emerges like the rising sun,&nbsp;<u> &nbsp; 5&nbsp; &nbsp; </u>&nbsp;in white-bordered gold and black robes. </p><p>The Igwe then begins the<u>&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;</u>dance with his wife.</p><p> Followed by his entourage, he dances around the arena<u>&nbsp; &nbsp; 7&nbsp; &nbsp; </u>&nbsp;and praises of the crowd. </p><p>Finally, the Igwe takes his seat, and his people begin to<u>&nbsp; &nbsp; 8&nbsp; &nbsp; </u>'Igweeee! You will live long<u>&nbsp; &nbsp; 9&nbsp; &nbsp; </u>; they declare, bowing respectfully before him. </p><p>The Igwe<u>&nbsp; &nbsp; 10&nbsp; &nbsp; </u>their homage by touching their backs with the royal fly whisk.</p><p> Exhausted, the Igwe rises. entourage. 'Igweeee,' the crowd hails. </p><p>He waves his fly whisk for the last time and heads straight back to the palace with his entourage.</p>"
+  },
+  {
+   "id": "jambpro_english_38036",
+   "question": "<p>Choose the word that is most suitable to fill gap number 3.</p>",
+   "option": {
+    "a": "<p>Bangs</p>",
+    "b": "<p>Knows</p>",
+    "c": "<p>Shoots</p>",
+    "d": "<p>Booms</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The word “booms” best fits the description of a cannon firing during a festival. </p><p>A cannon doesn’t know or shoot repeatedly in this sense, and bangs sounds too weak.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Ofala is a festival that is celebrated in virtually every Igbo community in Nigeria.</p><p> It is the king's own festival during which he shows himself to his people, many of whom have probably not&nbsp;<u> &nbsp; 1&nbsp; &nbsp; </u>eyes on him for a long time.</p><p>The morning of the Ofala sees large crowds<u>&nbsp; &nbsp; 2&nbsp; &nbsp; &nbsp;</u>in the palace arena. Suddenly, a cannon&nbsp; &nbsp; 3&nbsp; &nbsp; repeatedly. </p><p style=\"\">Rich&nbsp;<u> &nbsp; 4&nbsp; &nbsp; </u>&nbsp;from the royal musicians fills the air. </p><p>The Igwe emerges like the rising sun,&nbsp;<u> &nbsp; 5&nbsp; &nbsp; &nbsp;</u>in white-bordered gold and black robes. </p><p>The Igwe then begins the&nbsp;<u> &nbsp; 6&nbsp; &nbsp; </u>&nbsp;dance with his wife. </p><p style=\"\">Followed by his entourage, he dances around the arena<u>&nbsp; &nbsp; 7&nbsp; &nbsp; </u>&nbsp;and praises of the crowd. </p><p>Finally, the Igwe takes his seat, and his people begin to<u>&nbsp; &nbsp; 8&nbsp; &nbsp;</u> 'Igweeee! You will live long<u>&nbsp; &nbsp; 9&nbsp; &nbsp;</u> ; they declare, bowing respectfully before him.</p><p> The Igwe<u>&nbsp; &nbsp; 10&nbsp; &nbsp; </u>their homage by touching their backs with the royal fly whisk. </p><p>Exhausted, the Igwe rises. entourage. 'Igweeee,' the crowd hails.</p><p> He waves his fly whisk for the last time and heads straight back to the palace with his entourage.</p>"
+  },
+  {
+   "id": "jambpro_english_38037",
+   "question": "<p>Choose the word that is most suitable to fill gap number 4.</p>",
+   "option": {
+    "a": "<p>Vibration</p>",
+    "b": "<p>Gyration</p>",
+    "c": "<p>Percussion</p>",
+    "d": "<p>Explosion</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The phrase “Rich percussion from the royal musicians fills the air” fits perfectly, as percussion refers to rhythmic drumming or musical sounds produced by striking instruments—appropriate for a royal festival atmosphere. </p><p>Gyration means dancing, vibration is too general, and explosion would describe noise from a cannon, not music.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"\">Ofala is a festival that is celebrated in virtually every Igbo community in Nigeria. </p><p style=\"\">It is the king's own festival during which he shows himself to his people, many of whom have probably not<u>&nbsp; &nbsp; 1&nbsp; &nbsp; </u>eyes on him for a long time.</p><p style=\"\">The morning of the Ofala sees large crowds&nbsp;<u> &nbsp; 2&nbsp; &nbsp; </u>&nbsp;in the palace arena. </p><p style=\"\">Suddenly, a cannon<u>&nbsp; &nbsp; 3&nbsp; &nbsp; </u>repeatedly. </p><p style=\"\">Rich<u>&nbsp; &nbsp; 4&nbsp; &nbsp;</u> &nbsp;from the royal musicians fills the air. </p><p style=\"\">The Igwe emerges like the rising sun,&nbsp;<u> &nbsp; 5&nbsp; &nbsp; &nbsp;</u>in white-bordered gold and black robes. </p><p style=\"\">The Igwe then begins the&nbsp;<u> &nbsp; 6&nbsp; &nbsp; &nbsp;</u>dance with his wife. </p><p style=\"\">Followed by his entourage, he dances around the arena&nbsp;<u> &nbsp; 7&nbsp; &nbsp; &nbsp;</u>and praises of the crowd. </p><p style=\"\">Finally, the Igwe takes his seat, and his people begin to<u>&nbsp; &nbsp; 8&nbsp; &nbsp; </u>'Igweeee! You will live long&nbsp;<u> &nbsp; 9&nbsp; </u>&nbsp; ; they declare, bowing respectfully before him. </p><p style=\"\">The Igwe<u>&nbsp; &nbsp; 10&nbsp; &nbsp;</u> their homage by touching their backs with the royal fly whisk. </p><p style=\"\">Exhausted, the Igwe rises. entourage. 'Igweeee,' the crowd hails. </p><p style=\"\">He waves his fly whisk for the last time and heads straight back to the palace with his entourage.</p>"
+  },
+  {
+   "id": "jambpro_english_38038",
+   "question": "<p>Choose the word that is most suitable to fill gap number 5.</p>",
+   "option": {
+    "a": "<p>Surrounded</p>",
+    "b": "<p>Dazzled</p>",
+    "c": "<p>Royally</p>",
+    "d": "<p>Resplendent</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The correct phrase is “The Igwe emerges like the rising sun, resplendent in white-bordered gold and black robes.”</p><p>Resplendent means bright, splendid, and magnificently dressed, perfectly matching the image of a richly adorned king.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Ofala is a festival that is celebrated in virtually every Igbo community in Nigeria. </p><p>It is the king's own festival during which he shows himself to his people, many of whom have probably not&nbsp;<u> &nbsp; 1&nbsp; &nbsp;</u> eyes on him for a long time.</p><p>The morning of the Ofala sees large crowds<u>&nbsp; &nbsp; 2&nbsp; &nbsp; </u>&nbsp;in the palace arena. Suddenly, a cannon<u>&nbsp; &nbsp; 3&nbsp; &nbsp;</u> repeatedly.</p><p> Rich&nbsp;<u> &nbsp; 4&nbsp; &nbsp;</u> &nbsp;from the royal musicians fills the air. </p><p>The Igwe emerges like the rising sun,<u>&nbsp; &nbsp; 5&nbsp; &nbsp; </u>&nbsp;in white-bordered gold and black robes. </p><p>The Igwe then begins the<u>&nbsp; &nbsp; 6&nbsp; &nbsp; </u>&nbsp;dance with his wife. </p><p>Followed by his entourage, he dances around the arena<u>&nbsp; &nbsp; 7&nbsp; &nbsp; &nbsp;</u>and praises of the crowd. </p><p>Finally, the Igwe takes his seat, and his people begin to<u>&nbsp; &nbsp; 8&nbsp; &nbsp;</u> 'Igweeee! You will live long<u>&nbsp; &nbsp; 9&nbsp; &nbsp;</u> ; they declare, bowing respectfully before him.</p><p>The Igwe<u>&nbsp; &nbsp; 10&nbsp; </u>&nbsp; their homage by touching their backs with the royal fly whisk. Exhausted, the Igwe rises. entourage. 'Igweeee,' the crowd hails.</p><p> He waves his fly whisk for the last time and heads straight back to the palace with his entourage.</p>"
+  },
+  {
+   "id": "jambpro_english_38039",
+   "question": "<p>Choose the word that is most suitable to fill gap number 6.</p>",
+   "option": {
+    "a": "<p>Cultural</p>",
+    "b": "<p>Social</p>",
+    "c": "<p>Traditional</p>",
+    "d": "<p>Royal</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The correct phrase is “The Igwe then begins the royal dance with his wife.”</p><p>It fits the cultural and ceremonial context of a king’s festival. Royal highlights the dignity and tradition of the king’s performance. </p><p>The other options (cultural, social, traditional) are too general and don’t capture the regal nature of the event.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Ofala is a festival that is celebrated in virtually every Igbo community in Nigeria.</p><p>It is the king's own festival during which he shows himself to his people, many of whom have probably not<u>&nbsp; &nbsp; 1&nbsp; &nbsp; </u>eyes on him for a long time.</p><p>The morning of the Ofala sees large crowds<u>&nbsp; &nbsp; 2&nbsp; &nbsp; &nbsp;</u>in the palace arena.</p><p> Suddenly, a cannon<u>&nbsp; &nbsp; 3&nbsp; &nbsp; </u>repeatedly. </p><p>Rich<u>&nbsp; &nbsp; 4&nbsp; &nbsp; </u>&nbsp;from the royal musicians fills the air. </p><p>The Igwe emerges like the rising sun,&nbsp;<u> &nbsp; 5&nbsp; &nbsp; </u>&nbsp;in white-bordered gold and black robes. </p><p>The Igwe then begins the<u>&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;</u>dance with his wife. </p><p>Followed by his entourage, he dances around the arena&nbsp;<u> &nbsp; 7&nbsp; &nbsp; &nbsp;</u>and praises of the crowd. </p><p>Finally, the Igwe takes his seat, and his people begin to<u>&nbsp; &nbsp; 8&nbsp; &nbsp;</u> 'Igweeee! You will live long<u>&nbsp; &nbsp; 9&nbsp; &nbsp; </u>; they declare, bowing respectfully before him.</p><p> The Igwe<u>&nbsp; &nbsp; 10&nbsp; &nbsp; t</u>heir homage by touching their backs with the royal fly whisk.</p><p> Exhausted, the Igwe rises. entourage. 'Igweeee,' the crowd hails. </p><p>He waves his fly whisk for the last time and heads straight back to the palace with his entourage.</p>"
+  },
+  {
+   "id": "jambpro_english_38040",
+   "question": "<p>Choose the word that is most suitable to fill gap number 7.</p>",
+   "option": {
+    "a": "<p>At the cheer</p>",
+    "b": "<p>To the cheers</p>",
+    "c": "<p>With the cheers</p>",
+    "d": "<p>From the cheers</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The correct and natural expression is “He dances around the arena to the cheers of the crowd.”</p><p>The preposition “to” shows response or accompaniment—he’s dancing in response to or along with the cheering. The other options (at, with, from) don’t fit idiomatically.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Ofala is a festival that is celebrated in virtually every Igbo community in Nigeria. It is the king's own festival during which he shows himself to his people, many of whom have probably not<u>&nbsp; &nbsp; 1&nbsp; &nbsp; </u>eyes on him for a long time.</p><p style=\"\">The morning of the Ofala sees large crowds<u>&nbsp; &nbsp; 2&nbsp; &nbsp; &nbsp;</u>in the palace arena. </p><p style=\"\">Suddenly, a cannon<u>&nbsp; &nbsp; 3&nbsp; &nbsp;</u> repeatedly. Rich<u>&nbsp; &nbsp; 4&nbsp; &nbsp; &nbsp;</u>from the royal musicians fills the air. </p><p style=\"\">The Igwe emerges like the rising sun,&nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp;in white-bordered gold and black robes. </p><p style=\"\">The Igwe then begins the<u>&nbsp; &nbsp; 6&nbsp; &nbsp; </u>&nbsp;dance with his wife.</p><p style=\"\"> Followed by his entourage, he dances around the arena<u>&nbsp; &nbsp; 7&nbsp; &nbsp; &nbsp;</u>and praises of the crowd. </p><p style=\"\">Finally, the Igwe takes his seat, and his people begin to<u>&nbsp; &nbsp; 8&nbsp; &nbsp; </u>'Igweeee! You will live long<u>&nbsp; &nbsp; 9&nbsp; &nbsp; </u>; they declare, bowing respectfully before him. </p><p style=\"\">The Igwe&nbsp; &nbsp; 10&nbsp; &nbsp; their homage by touching their backs with the royal fly whisk. Exhausted, the Igwe rises. entourage. 'Igweeee,' the crowd hails.</p><p> He waves his fly whisk for the last time and heads straight back to the palace with his entourage.</p>"
+  },
+  {
+   "id": "jambpro_english_38041",
+   "question": "<p>Choose the word that is most suitable to fill gap number 8.</p>",
+   "option": {
+    "a": "<p>Pay their tolls</p>",
+    "b": "<p>Spray him with gifts</p>",
+    "c": "<p>Pay their respects</p>",
+    "d": "<p>Observe his steps</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The correct expression is “the people begin to pay their respects.” It fits the cultural and ceremonial context of honoring the king.</p><p>The other options (spray him with gifts, observe his steps, pay their tolls) are inappropriate or meaningless in this setting.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Ofala is a festival that is celebrated in virtually every Igbo community in Nigeria. It is the king's own festival during which he shows himself to his people, many of whom have probably not<u>&nbsp; &nbsp; 1&nbsp; &nbsp; </u>eyes on him for a long time.</p><p>The morning of the Ofala sees large crowds&nbsp; <u>&nbsp; 2&nbsp; &nbsp; &nbsp;</u>in the palace arena. </p><p>Suddenly, a cannon<u>&nbsp; &nbsp; 3&nbsp; &nbsp;</u> repeatedly. </p><p>Rich&nbsp;<u> &nbsp; 4&nbsp; &nbsp; &nbsp;</u>from the royal musicians fills the air. </p><p>The Igwe emerges like the rising sun,&nbsp;<u> &nbsp; 5&nbsp; &nbsp;</u> &nbsp;in white-bordered gold and black robes. </p><p>The Igwe then begins the<u>&nbsp; &nbsp; 6&nbsp; &nbsp; </u>&nbsp;dance with his wife. </p><p>Followed by his entourage, he dances around the arena<u>&nbsp; &nbsp; 7&nbsp; &nbsp; &nbsp;</u>and praises of the crowd. </p><p>Finally, the Igwe takes his seat, and his people begin to&nbsp;<u> &nbsp; 8&nbsp; &nbsp;</u> 'Igweeee! You will live long&nbsp;<u> &nbsp; 9&nbsp; &nbsp;</u> ; they declare, bowing respectfully before him. </p><p>The Igwe<u>&nbsp; &nbsp; 10&nbsp; &nbsp; </u>their homage by touching their backs with the royal fly whisk. Exhausted, the Igwe rises. entourage. 'Igweeee,' the crowd hails. </p><p>He waves his fly whisk for the last time and heads straight back to the palace with his entourage.</p>"
+  },
+  {
+   "id": "jambpro_english_38042",
+   "question": "<p>Choose the word that is most suitable to fill the gap number 9.</p>",
+   "option": {
+    "a": "<p>On the throne</p>",
+    "b": "<p>At the throne</p>",
+    "c": "<p>In the throne</p>",
+    "d": "<p>By the throne</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The correct and idiomatic expression is “You will live long on the throne.”</p><p>The preposition “on” is used when referring to someone’s reign or position of power (e.g., a king on the throne). The other options (at, in, by) are grammatically and contextually incorrect.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Ofala is a festival that is celebrated in virtually every Igbo community in Nigeria.</p><p> It is the king's own festival during which he shows himself to his people, many of whom have probably not<u>&nbsp; &nbsp; 1&nbsp; &nbsp; </u>eyes on him for a long time.</p><p>The morning of the Ofala sees large crowds<u>&nbsp; &nbsp; 2&nbsp; &nbsp; </u>&nbsp;in the palace arena.</p><p>Suddenly, a cannon<u> 3&nbsp; </u>repeatedly. Rich&nbsp;<u> &nbsp; 4&nbsp; &nbsp;</u>from the royal musicians fills the air. </p><p>The Igwe emerges like the rising sun,&nbsp;<u> &nbsp; 5&nbsp; &nbsp; </u>&nbsp;in white-bordered gold and black robes. The Igwe then begins the<u>&nbsp; &nbsp; 6&nbsp; &nbsp; &nbsp;</u>dance with his wife.</p><p>Followed by his entourage, he dances around the arena<u>&nbsp; &nbsp; 7&nbsp; &nbsp; &nbsp;</u>and praises of the crowd.</p><p> Finally, the Igwe takes his seat, and his people begin to<u>&nbsp; &nbsp; 8&nbsp; &nbsp; </u>'Igweeee! You will live long&nbsp;<u> &nbsp; 9&nbsp; &nbsp; ;</u> they declare, bowing respectfully before him. </p><p>The Igwe<u>&nbsp; &nbsp; 10&nbsp; &nbsp;</u> their homage by touching their backs with the royal fly whisk.</p><p> Exhausted, the Igwe rises. entourage. 'Igweeee,' the crowd hails. </p><p>He waves his fly whisk for the last time and heads straight back to the palace with his entourage.</p>"
+  },
+  {
+   "id": "jambpro_english_38043",
+   "question": "<p>Choose the word that is most suitable to fill gap number 10.</p>",
+   "option": {
+    "a": "<p>Replies</p>",
+    "b": "<p>Acknowledges</p>",
+    "c": "<p>Answers</p>",
+    "d": "<p>Responds</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The suitable phrase is “The Igwe acknowledges their homage by touching their backs with the royal fly whisk.”</p><p>Acknowledge means to recognize or show appreciation for—perfect for describing how the king responds to the crowd’s respect. </p><p>The other verbs (replies, answers, responds) don’t fit the formal or ceremonial tone of the scene.</p>",
+   "image": null,
+   "examyear": "2007",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Ofala is a festival that is celebrated in virtually every Igbo community in Nigeria.</p><p>It is the king's own festival during which he shows himself to his people, many of whom have probably not 1 eyes on him for a long time.</p><p>The morning of the Ofala sees large crowds 2 in the palace arena.</p><p>Suddenly, a cannon 3&nbsp; repeatedly. Rich 4 from the royal musicians fills the air.</p><p>The Igwe emerges like the rising sun, 5 in white-bordered gold and black robes.</p><p>The Igwe then begins the 6 dance with his wife.</p><p>Followed by his entourage, he dances around the arena 7 and praises of the crowd.</p><p>Finally, the Igwe takes his seat, and his people begin to 8 'Igweeee! You will live long 9; they declare, bowing respectfully before him.</p><p>The Igwe 10 their homage by touching their backs with the royal fly whisk. Exhausted, the Igwe rises. entourage.</p><p>'Igweeee,' the crowd hails.</p><p>He waves his fly whisk for the last time and heads straight back to the palace with his entourage.</p>"
+  }
+ ]
+}

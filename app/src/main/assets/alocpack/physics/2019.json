@@ -1,648 +1,1128 @@
 {
-  "subject": "physics",
-  "year": 2019,
-  "fetchedAt": "2026-12-02T10:49:47.030759+00:00",
-  "count": 40,
-  "data": [
-    {
-      "id": "200e165f-795c-400a-887c-ebaf1fc03d76",
-      "question": "The limiting frictional force between two surface depends on\n\nI. the gaseous reaction between the surfaces\n\nII. the nature of the surfaces in contact\n\nIII. the relative velocity between the surfaces",
-      "option": {
-        "a": "I only",
-        "b": "I & II only",
-        "c": "II only",
-        "d": "III only"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "7577a8ab-f782-49f8-8504-203c18844151",
-      "question": "If a body moves with a constant speed and at the same time undergoes an acceleration, its motion is said to be",
-      "option": {
-        "a": "oscillation",
-        "b": "circular",
-        "c": "rotational",
-        "d": "rectilinear"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "986a3cac-8999-4e7a-a26b-2867ac2a39a1",
-      "question": "When blue and green colours of light are mixed, the resultant colour is",
-      "option": {
-        "a": "cyan",
-        "b": "magenta",
-        "c": "black",
-        "d": "yellow"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "c36341cd-912b-481c-9a7e-709671e3626a",
-      "question": "A metal rod has a length of 100cm at 200°C. At what temperature will its length be 99.4cm, if the linear expansivity of the material of the rod is 2 × 10⁻⁵ °C⁻¹?",
-      "option": {
-        "a": "200°C",
-        "b": "300°C",
-        "c": "100°C",
-        "d": "-100°C"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "fb86a45d-0615-4f05-9736-a620f8d07051",
-      "question": "According to kinetic molecular model, in gases",
-      "option": {
-        "a": "The molecule are very fast apart & occupy all the space made available",
-        "b": "The particles occur in clusters with molecules slightly farther apart",
-        "c": "The particles vibrate about fixed positions and are held together by the strong intermolecular bond between them",
-        "d": "The particles are closely packed together, they occupy minimum space & are usually arranged in a regular pattern"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "80827327-904b-4147-8b6d-52ba2d67d563",
-      "question": "The value of T in the figure above is",
-      "option": {
-        "a": "30N",
-        "b": "10.0N",
-        "c": "20N",
-        "d": "40N"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/physics_physics_80827327-904b-4147-8b6d-52ba2d67d563.jpg",
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "c5a90f2d-9e8d-4485-a0a7-6dc4772a4981",
-      "question": "A train has an initial velocity of 44 m/s and an acceleration of -4 m/s². Calculate its velocity after 10 seconds.",
-      "option": {
-        "a": "10 m/s",
-        "b": "6 m/s",
-        "c": "8 m/s",
-        "d": "4 m/s"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "e2db13d0-9793-4718-9538-a5bca7224a2f",
-      "question": "Lamps in domestic lightings are usually in",
-      "option": {
-        "a": "series",
-        "b": "divergent",
-        "c": "convergent",
-        "d": "parallel"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "a660410a-01df-457f-a7a3-d5bd824d0dc7",
-      "question": "During the transformation of matter from the solid to the liquid state, the heat supplied does not produce temperature increase because",
-      "option": {
-        "a": "all the heat is used to break the bonds holding the molecules of the solid together",
-        "b": "the heat capacity has become very large as the substance melts",
-        "c": "the heat energy is quickly conducted away",
-        "d": "the heat gained is equal to the heat lost by the substance"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "5ea08955-a1b5-4821-96b4-3218f8aab3fc",
-      "question": "In a slide wire bridge, the balance is obtained at a point 25cm from one end of wire 1m long. The resistance to be tested is connected to that end and a standard resistance of 3.6Ω\n is connected to the other end of the wire. Determine the value of the unknown resistance",
-      "option": {
-        "a": "3.2Ω",
-        "b": "1.4Ω",
-        "c": "3.21Ω",
-        "d": "1.2Ω"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "aaf5dd04-239c-49f1-91be-46ea0e8b5918",
-      "question": "Electrons were discovered by",
-      "option": {
-        "a": "Dalton",
-        "b": "James Charwick",
-        "c": "J.J. Thompson",
-        "d": "Niels Bohr"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "e2a4248a-db45-4d62-9964-69bfec0e8e7d",
-      "question": "Which of the following is/are the limitations to the Rutherford's atomic models?\n\nI. It is applicable when energy is radiated as electrons are revolving\n\nII. It is applicable when energy is radiated in a continuous mode\n\nIII. It is applicable to an atom with only one electron in the other shell",
-      "option": {
-        "a": "I only",
-        "b": "II only",
-        "c": "I & II only",
-        "d": "I, II & III only"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "a705511a-fbdd-49b0-baf2-3547aabd277f",
-      "question": "Which of the following equations is the correct definition of the reactance of an indicator L?",
-      "option": {
-        "a": "Reactance = (Amplitude of voltage) ÷\n (Amplitude of current)",
-        "b": "Reactance = (Amplitude of voltage) × (Amplitude of current)",
-        "c": "Reactance = (Amplitude of current)² ÷ (Amplitude of voltage)",
-        "d": "Reactance = (Amplitude of current)² ÷ (Amplitude of voltage)½"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "f3259d15-3fb5-4e86-abd4-478918762a4d",
-      "question": "Ripple in a power supply unit is caused by",
-      "option": {
-        "a": "using an alternating current source",
-        "b": "forward voltage drop",
-        "c": "heavy load",
-        "d": "using a zener diode"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "9c6126e9-188b-43d1-b329-b58eff6d4bf7",
-      "question": "When the temperature of a liquid is increased, its surface tension?",
-      "option": {
-        "a": "increases",
-        "b": "decreases",
-        "c": "remain constant",
-        "d": "increases then decreases"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "90008b44-62a1-4662-8b1f-63c221669404",
-      "question": "The distance between an object and its real image in a convex lens is 40cm. If the magnification of the image is 3, calculate the focal length of the lens",
-      "option": {
-        "a": "6.5 cm",
-        "b": "7.5 cm",
-        "c": "8.5 cm",
-        "d": "4.5 cm"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "f06b6628-9d14-4028-82a6-4adaf4b00eb9",
-      "question": "A ray of light passes through the centre of curvature of a concave mirror and strikes the mirror. At what angle is the ray reflected?",
-      "option": {
-        "a": "180°",
-        "b": "90°",
-        "c": "0°",
-        "d": "60°"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "9246d125-0dca-43aa-9169-6ebf59446a67",
-      "question": "The pin-hole camera produces a less sharply defined image when the",
-      "option": {
-        "a": "pin-hole is larger",
-        "b": "illumination is less",
-        "c": "screen is further from the pin-hole",
-        "d": "object is further from the pin-hole"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "291c9e50-a11c-4355-81c4-83dcc6ff67d0",
-      "question": "A straight wire 15cm long, carrying a current of 6.0A is in a uniform field of 0.40T. What is the force on the wire when it is at right angle to the field",
-      "option": {
-        "a": "0.46N",
-        "b": "0.35N",
-        "c": "0.36N",
-        "d": "0,24N"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "8cdf5a88-e55f-44d9-8d55-efe20e369f26",
-      "question": "The pitch of a screw jack is 0.45cm and the arm is 60cm long. If the efficiency of the Jack is 75/π %, calculate the mechanical advantage.",
-      "option": {
-        "a": "400",
-        "b": "300",
-        "c": "200",
-        "d": "150"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "275a5e99-1c69-4237-8d3e-e2a9a0edc08d",
-      "question": "When the downward current flows in a straight vertical conductor, the direction of its magnetic field at a point due north of the wire is?",
-      "option": {
-        "a": "Upward",
-        "b": "North",
-        "c": "South",
-        "d": "West"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "1ed61130-f1d3-4df1-a0bf-507c5129695a",
-      "question": "Aluminium is sometimes used as the leaf of an electroscope because it",
-      "option": {
-        "a": "is a light material",
-        "b": "is a good conductor",
-        "c": "is a good insulator",
-        "d": "can be converted into thin sheets"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "d2693f58-4289-488a-b297-699b93d618bc",
-      "question": "The diagram above represents the stress-strain graph of a loaded wire. Which of these statements is correct?",
-      "option": {
-        "a": "At J, the wire becomes plastic",
-        "b": "J is the yield point",
-        "c": "L is the elastic limit",
-        "d": "At K, the wire breaks"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": "images/physics_physics_d2693f58-4289-488a-b297-699b93d618bc.jpg",
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "7fc2f810-09a0-4f74-a516-a044160d5aad",
-      "question": "A supply of 400V is connected across capacitors of 3μf and 6μf in series. Calculate the charge",
-      "option": {
-        "a": "8 × 10⁻⁴C",
-        "b": "4 × 10⁻²C",
-        "c": "8 × 10⁻³C",
-        "d": "4 × 10⁻⁸C"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "86d5d809-f789-4e30-ab6d-19ddce76c207",
-      "question": "A vibrator causes water ripples to travel across the surface of a tank. The wave travels 50cm in 2s and the distance between successive crests is 5cm. Calculate the frequency of the vibrator",
-      "option": {
-        "a": "5Hz",
-        "b": "6Hz",
-        "c": "5.2Hz",
-        "d": "25Hz"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "a85d083d-dd83-49ba-ae9c-086f7f687bd9",
-      "question": "A thermocouple thermometer is connected to a millivoltmeter which can read up to 10mV. When one junction is in ice at 0°C and the other is in steam at 100°C, the millivoltmeter reads 4mV. What is the maximum temperature which this arrangement can measure?",
-      "option": {
-        "a": "100°C",
-        "b": "248°C",
-        "c": "250°C",
-        "d": "350°C"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "663a6ed4-3f30-4f34-ab21-edcfcae1d356",
-      "question": "An alternating current can induce voltage because it has",
-      "option": {
-        "a": "ripple value",
-        "b": "varying magnetic field",
-        "c": "weaker magnetic field than direct current",
-        "d": "high peak value"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "8df5b5dc-08b3-4248-a8b1-87a4ad36a869",
-      "question": "The limiting frictional force between two surfaces depends on\nI. the cohesive force of the material\nII. the nature of the surfaces in contact\nIII. the relative velocity between the surfaces",
-      "option": {
-        "a": "I only",
-        "b": "II only",
-        "c": "III only",
-        "d": "I & IV only"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "fa122a34-1603-4118-b703-50bc64f64ca4",
-      "question": "During the transformation of matter from the solid to the liquid state, the heat supplied does not produce a temperature increase because",
-      "option": {
-        "a": "the heat energy is quickly conducted away",
-        "b": "the heat capacity has become very large as the substance melts",
-        "c": "the heat gained is equal to the heat lost by the substance",
-        "d": "all the heat is used to break the bonds holding the molecules of the solid together"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "4853ce77-0d63-4c95-b915-11a5ca959c02",
-      "question": "The statement 'Heat lost by the hot body equals that gained by the cold one' is assumed when determining specific that heat capacity by the method of mixtures. Which of the following validates the assumption?\nI. Lagging the Calorimeter\nII. Ensuring that only S.I units are used\nIII. Weighing the calorimeter, the lid and the stirrer.",
-      "option": {
-        "a": "I only",
-        "b": "I & II only",
-        "c": "I & III only",
-        "d": "II & III only"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "e2378969-b763-4cc5-a992-4cde7b359077",
-      "question": "In the molecular explanation of conduction, heat is transferred by the",
-      "option": {
-        "a": "Free electrons",
-        "b": "Free atoms",
-        "c": "Free molecules",
-        "d": "Free solids"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "1e733549-2ba8-47a4-874a-476be9e0592f",
-      "question": "The conductivity of gases at low pressure can be termed as\nI. hot cathode emission\nII. thermo ionic emission\nIII. cold cathode emission\nIV. Field emission",
-      "option": {
-        "a": "I & II",
-        "b": "II & III",
-        "c": "III & IV",
-        "d": "IV & V"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "fa46e963-1b03-4060-9b2b-fd6e0611cd69",
-      "question": "Which of the following media allow the transmission of sound waves through them?\nI. air\nII. liquid\nIII. Solids",
-      "option": {
-        "a": "I & II only",
-        "b": "I & III only",
-        "c": "II & III only",
-        "d": "I, II & III"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "4dc7352a-80b8-4ce6-9874-f2be8bb3ccf1",
-      "question": "The earth's gravitational field intensity at its surface is about (G = 6.7 × 10⁻¹¹ Nm²/kg², mass of the earth is 6 × 10²⁴ kg, radius of the earth is 6.4 × 10⁶ m, g on the earth = 9.8 m/s²)",
-      "option": {
-        "a": "6.7 N/kg",
-        "b": "7.9 N/kg",
-        "c": "8.0 N/kg",
-        "d": "9.8 N/kg"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "f6fb14ac-a085-4b7e-8b15-8eba56bf5be3",
-      "question": "The following are parts of the eye\nI. Retina\nII. Pupil\nIII. Iris\nThe correct equivalent in the camera in the same order are",
-      "option": {
-        "a": "Diaphragm, Aperture, film",
-        "b": "Aperture, Diaphragm, Film",
-        "c": "Film, Diaphragm, Aperture",
-        "d": "Film, Aperture, Diaphragm"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "9dadcebf-d4fe-4690-9e68-d8bf174ff676",
-      "question": "A force of 6N acts horizontally on a stationary mass of 2kg for 4s. The kinetic energy gained by the mass is _________",
-      "option": {
-        "a": "366j",
-        "b": "240j",
-        "c": "144j",
-        "d": "90j"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "21fa109b-73fc-4062-a4f4-932fa71d3cb0",
-      "question": "The momentum of a car moving at a constant speed in a circular track",
-      "option": {
-        "a": "can be both positive and negative",
-        "b": "can be zero depending on its position in the track",
-        "c": "can be zero depending on its inertia in the track",
-        "d": "a centrifugal"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "4da16df0-a3c3-4e68-99e3-ddbe7a9a0802",
-      "question": "The lead-acid accumulator consists of",
-      "option": {
-        "a": "lead as the positive electrode",
-        "b": "lead acid as the negative electrode",
-        "c": "hydrochloric acid as the electrolyte",
-        "d": "tetraoxosulphate (vi) acid as the electrolyte"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "d78596f0-780f-488d-82a6-41b391039e73",
-      "question": "When water is boiling, it",
-      "option": {
-        "a": "gets hotter",
-        "b": "increase is mass",
-        "c": "decreases in mass",
-        "d": "changes to steam"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    },
-    {
-      "id": "a3b412b1-f21c-4214-8bb4-3e6cb3f756b8",
-      "question": "A mixture of blue and red pigment when illuminated by white light will appear",
-      "option": {
-        "a": "green",
-        "b": "orange",
-        "c": "yellow",
-        "d": "magenta"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "physics",
-      "section": ""
-    }
-  ]
+ "subject": "physics",
+ "year": 2019,
+ "fetchedAt": "2026-12-02T10:49:47.030759+00:00",
+ "count": 70,
+ "data": [
+  {
+   "id": "200e165f-795c-400a-887c-ebaf1fc03d76",
+   "question": "The limiting frictional force between two surface depends on\n\nI. the gaseous reaction between the surfaces\n\nII. the nature of the surfaces in contact\n\nIII. the relative velocity between the surfaces",
+   "option": {
+    "a": "I only",
+    "b": "I & II only",
+    "c": "II only",
+    "d": "III only"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7577a8ab-f782-49f8-8504-203c18844151",
+   "question": "If a body moves with a constant speed and at the same time undergoes an acceleration, its motion is said to be",
+   "option": {
+    "a": "oscillation",
+    "b": "circular",
+    "c": "rotational",
+    "d": "rectilinear"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "986a3cac-8999-4e7a-a26b-2867ac2a39a1",
+   "question": "When blue and green colours of light are mixed, the resultant colour is",
+   "option": {
+    "a": "cyan",
+    "b": "magenta",
+    "c": "black",
+    "d": "yellow"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "c36341cd-912b-481c-9a7e-709671e3626a",
+   "question": "A metal rod has a length of 100cm at 200°C. At what temperature will its length be 99.4cm, if the linear expansivity of the material of the rod is 2 × 10⁻⁵ °C⁻¹?",
+   "option": {
+    "a": "200°C",
+    "b": "300°C",
+    "c": "100°C",
+    "d": "-100°C"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "fb86a45d-0615-4f05-9736-a620f8d07051",
+   "question": "According to kinetic molecular model, in gases",
+   "option": {
+    "a": "The molecule are very fast apart & occupy all the space made available",
+    "b": "The particles occur in clusters with molecules slightly farther apart",
+    "c": "The particles vibrate about fixed positions and are held together by the strong intermolecular bond between them",
+    "d": "The particles are closely packed together, they occupy minimum space & are usually arranged in a regular pattern"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "80827327-904b-4147-8b6d-52ba2d67d563",
+   "question": "The value of T in the figure above is",
+   "option": {
+    "a": "30N",
+    "b": "10.0N",
+    "c": "20N",
+    "d": "40N"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/physics_physics_80827327-904b-4147-8b6d-52ba2d67d563.jpg",
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "c5a90f2d-9e8d-4485-a0a7-6dc4772a4981",
+   "question": "A train has an initial velocity of 44 m/s and an acceleration of -4 m/s². Calculate its velocity after 10 seconds.",
+   "option": {
+    "a": "10 m/s",
+    "b": "6 m/s",
+    "c": "8 m/s",
+    "d": "4 m/s"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e2db13d0-9793-4718-9538-a5bca7224a2f",
+   "question": "Lamps in domestic lightings are usually in",
+   "option": {
+    "a": "series",
+    "b": "divergent",
+    "c": "convergent",
+    "d": "parallel"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a660410a-01df-457f-a7a3-d5bd824d0dc7",
+   "question": "During the transformation of matter from the solid to the liquid state, the heat supplied does not produce temperature increase because",
+   "option": {
+    "a": "all the heat is used to break the bonds holding the molecules of the solid together",
+    "b": "the heat capacity has become very large as the substance melts",
+    "c": "the heat energy is quickly conducted away",
+    "d": "the heat gained is equal to the heat lost by the substance"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "5ea08955-a1b5-4821-96b4-3218f8aab3fc",
+   "question": "In a slide wire bridge, the balance is obtained at a point 25cm from one end of wire 1m long. The resistance to be tested is connected to that end and a standard resistance of 3.6Ω\n is connected to the other end of the wire. Determine the value of the unknown resistance",
+   "option": {
+    "a": "3.2Ω",
+    "b": "1.4Ω",
+    "c": "3.21Ω",
+    "d": "1.2Ω"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "aaf5dd04-239c-49f1-91be-46ea0e8b5918",
+   "question": "Electrons were discovered by",
+   "option": {
+    "a": "Dalton",
+    "b": "James Charwick",
+    "c": "J.J. Thompson",
+    "d": "Niels Bohr"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e2a4248a-db45-4d62-9964-69bfec0e8e7d",
+   "question": "Which of the following is/are the limitations to the Rutherford's atomic models?\n\nI. It is applicable when energy is radiated as electrons are revolving\n\nII. It is applicable when energy is radiated in a continuous mode\n\nIII. It is applicable to an atom with only one electron in the other shell",
+   "option": {
+    "a": "I only",
+    "b": "II only",
+    "c": "I & II only",
+    "d": "I, II & III only"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a705511a-fbdd-49b0-baf2-3547aabd277f",
+   "question": "Which of the following equations is the correct definition of the reactance of an indicator L?",
+   "option": {
+    "a": "Reactance = (Amplitude of voltage) ÷\n (Amplitude of current)",
+    "b": "Reactance = (Amplitude of voltage) × (Amplitude of current)",
+    "c": "Reactance = (Amplitude of current)² ÷ (Amplitude of voltage)",
+    "d": "Reactance = (Amplitude of current)² ÷ (Amplitude of voltage)½"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f3259d15-3fb5-4e86-abd4-478918762a4d",
+   "question": "Ripple in a power supply unit is caused by",
+   "option": {
+    "a": "using an alternating current source",
+    "b": "forward voltage drop",
+    "c": "heavy load",
+    "d": "using a zener diode"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9c6126e9-188b-43d1-b329-b58eff6d4bf7",
+   "question": "When the temperature of a liquid is increased, its surface tension?",
+   "option": {
+    "a": "increases",
+    "b": "decreases",
+    "c": "remain constant",
+    "d": "increases then decreases"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "90008b44-62a1-4662-8b1f-63c221669404",
+   "question": "The distance between an object and its real image in a convex lens is 40cm. If the magnification of the image is 3, calculate the focal length of the lens",
+   "option": {
+    "a": "6.5 cm",
+    "b": "7.5 cm",
+    "c": "8.5 cm",
+    "d": "4.5 cm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f06b6628-9d14-4028-82a6-4adaf4b00eb9",
+   "question": "A ray of light passes through the centre of curvature of a concave mirror and strikes the mirror. At what angle is the ray reflected?",
+   "option": {
+    "a": "180°",
+    "b": "90°",
+    "c": "0°",
+    "d": "60°"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9246d125-0dca-43aa-9169-6ebf59446a67",
+   "question": "The pin-hole camera produces a less sharply defined image when the",
+   "option": {
+    "a": "pin-hole is larger",
+    "b": "illumination is less",
+    "c": "screen is further from the pin-hole",
+    "d": "object is further from the pin-hole"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "291c9e50-a11c-4355-81c4-83dcc6ff67d0",
+   "question": "A straight wire 15cm long, carrying a current of 6.0A is in a uniform field of 0.40T. What is the force on the wire when it is at right angle to the field",
+   "option": {
+    "a": "0.46N",
+    "b": "0.35N",
+    "c": "0.36N",
+    "d": "0,24N"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "8cdf5a88-e55f-44d9-8d55-efe20e369f26",
+   "question": "The pitch of a screw jack is 0.45cm and the arm is 60cm long. If the efficiency of the Jack is 75/π %, calculate the mechanical advantage.",
+   "option": {
+    "a": "400",
+    "b": "300",
+    "c": "200",
+    "d": "150"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "275a5e99-1c69-4237-8d3e-e2a9a0edc08d",
+   "question": "When the downward current flows in a straight vertical conductor, the direction of its magnetic field at a point due north of the wire is?",
+   "option": {
+    "a": "Upward",
+    "b": "North",
+    "c": "South",
+    "d": "West"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "1ed61130-f1d3-4df1-a0bf-507c5129695a",
+   "question": "Aluminium is sometimes used as the leaf of an electroscope because it",
+   "option": {
+    "a": "is a light material",
+    "b": "is a good conductor",
+    "c": "is a good insulator",
+    "d": "can be converted into thin sheets"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d2693f58-4289-488a-b297-699b93d618bc",
+   "question": "The diagram above represents the stress-strain graph of a loaded wire. Which of these statements is correct?",
+   "option": {
+    "a": "At J, the wire becomes plastic",
+    "b": "J is the yield point",
+    "c": "L is the elastic limit",
+    "d": "At K, the wire breaks"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/physics_physics_d2693f58-4289-488a-b297-699b93d618bc.jpg",
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "7fc2f810-09a0-4f74-a516-a044160d5aad",
+   "question": "A supply of 400V is connected across capacitors of 3μf and 6μf in series. Calculate the charge",
+   "option": {
+    "a": "8 × 10⁻⁴C",
+    "b": "4 × 10⁻²C",
+    "c": "8 × 10⁻³C",
+    "d": "4 × 10⁻⁸C"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "86d5d809-f789-4e30-ab6d-19ddce76c207",
+   "question": "A vibrator causes water ripples to travel across the surface of a tank. The wave travels 50cm in 2s and the distance between successive crests is 5cm. Calculate the frequency of the vibrator",
+   "option": {
+    "a": "5Hz",
+    "b": "6Hz",
+    "c": "5.2Hz",
+    "d": "25Hz"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a85d083d-dd83-49ba-ae9c-086f7f687bd9",
+   "question": "A thermocouple thermometer is connected to a millivoltmeter which can read up to 10mV. When one junction is in ice at 0°C and the other is in steam at 100°C, the millivoltmeter reads 4mV. What is the maximum temperature which this arrangement can measure?",
+   "option": {
+    "a": "100°C",
+    "b": "248°C",
+    "c": "250°C",
+    "d": "350°C"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "663a6ed4-3f30-4f34-ab21-edcfcae1d356",
+   "question": "An alternating current can induce voltage because it has",
+   "option": {
+    "a": "ripple value",
+    "b": "varying magnetic field",
+    "c": "weaker magnetic field than direct current",
+    "d": "high peak value"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "8df5b5dc-08b3-4248-a8b1-87a4ad36a869",
+   "question": "The limiting frictional force between two surfaces depends on\nI. the cohesive force of the material\nII. the nature of the surfaces in contact\nIII. the relative velocity between the surfaces",
+   "option": {
+    "a": "I only",
+    "b": "II only",
+    "c": "III only",
+    "d": "I & IV only"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "fa122a34-1603-4118-b703-50bc64f64ca4",
+   "question": "During the transformation of matter from the solid to the liquid state, the heat supplied does not produce a temperature increase because",
+   "option": {
+    "a": "the heat energy is quickly conducted away",
+    "b": "the heat capacity has become very large as the substance melts",
+    "c": "the heat gained is equal to the heat lost by the substance",
+    "d": "all the heat is used to break the bonds holding the molecules of the solid together"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4853ce77-0d63-4c95-b915-11a5ca959c02",
+   "question": "The statement 'Heat lost by the hot body equals that gained by the cold one' is assumed when determining specific that heat capacity by the method of mixtures. Which of the following validates the assumption?\nI. Lagging the Calorimeter\nII. Ensuring that only S.I units are used\nIII. Weighing the calorimeter, the lid and the stirrer.",
+   "option": {
+    "a": "I only",
+    "b": "I & II only",
+    "c": "I & III only",
+    "d": "II & III only"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "e2378969-b763-4cc5-a992-4cde7b359077",
+   "question": "In the molecular explanation of conduction, heat is transferred by the",
+   "option": {
+    "a": "Free electrons",
+    "b": "Free atoms",
+    "c": "Free molecules",
+    "d": "Free solids"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "1e733549-2ba8-47a4-874a-476be9e0592f",
+   "question": "The conductivity of gases at low pressure can be termed as\nI. hot cathode emission\nII. thermo ionic emission\nIII. cold cathode emission\nIV. Field emission",
+   "option": {
+    "a": "I & II",
+    "b": "II & III",
+    "c": "III & IV",
+    "d": "IV & V"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "fa46e963-1b03-4060-9b2b-fd6e0611cd69",
+   "question": "Which of the following media allow the transmission of sound waves through them?\nI. air\nII. liquid\nIII. Solids",
+   "option": {
+    "a": "I & II only",
+    "b": "I & III only",
+    "c": "II & III only",
+    "d": "I, II & III"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4dc7352a-80b8-4ce6-9874-f2be8bb3ccf1",
+   "question": "The earth's gravitational field intensity at its surface is about (G = 6.7 × 10⁻¹¹ Nm²/kg², mass of the earth is 6 × 10²⁴ kg, radius of the earth is 6.4 × 10⁶ m, g on the earth = 9.8 m/s²)",
+   "option": {
+    "a": "6.7 N/kg",
+    "b": "7.9 N/kg",
+    "c": "8.0 N/kg",
+    "d": "9.8 N/kg"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "f6fb14ac-a085-4b7e-8b15-8eba56bf5be3",
+   "question": "The following are parts of the eye\nI. Retina\nII. Pupil\nIII. Iris\nThe correct equivalent in the camera in the same order are",
+   "option": {
+    "a": "Diaphragm, Aperture, film",
+    "b": "Aperture, Diaphragm, Film",
+    "c": "Film, Diaphragm, Aperture",
+    "d": "Film, Aperture, Diaphragm"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "9dadcebf-d4fe-4690-9e68-d8bf174ff676",
+   "question": "A force of 6N acts horizontally on a stationary mass of 2kg for 4s. The kinetic energy gained by the mass is _________",
+   "option": {
+    "a": "366j",
+    "b": "240j",
+    "c": "144j",
+    "d": "90j"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "21fa109b-73fc-4062-a4f4-932fa71d3cb0",
+   "question": "The momentum of a car moving at a constant speed in a circular track",
+   "option": {
+    "a": "can be both positive and negative",
+    "b": "can be zero depending on its position in the track",
+    "c": "can be zero depending on its inertia in the track",
+    "d": "a centrifugal"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "4da16df0-a3c3-4e68-99e3-ddbe7a9a0802",
+   "question": "The lead-acid accumulator consists of",
+   "option": {
+    "a": "lead as the positive electrode",
+    "b": "lead acid as the negative electrode",
+    "c": "hydrochloric acid as the electrolyte",
+    "d": "tetraoxosulphate (vi) acid as the electrolyte"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "d78596f0-780f-488d-82a6-41b391039e73",
+   "question": "When water is boiling, it",
+   "option": {
+    "a": "gets hotter",
+    "b": "increase is mass",
+    "c": "decreases in mass",
+    "d": "changes to steam"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "a3b412b1-f21c-4214-8bb4-3e6cb3f756b8",
+   "question": "A mixture of blue and red pigment when illuminated by white light will appear",
+   "option": {
+    "a": "green",
+    "b": "orange",
+    "c": "yellow",
+    "d": "magenta"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2424",
+   "question": "<p>An ice cube floats in a glass of water filled to the brim . What happens when the ice melts?</p>",
+   "option": {
+    "a": "<p>There is a drop in the level of water in the glass due to condensation on its outside&nbsp;</p>",
+    "b": "<p>The water level remains the same&nbsp;</p>",
+    "c": "<p>The water in the glass overflows&nbsp;</p>",
+    "d": "<p>The level of water drops because melted ice occupies less volume&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">The law of flotation states that a floating\r\nobject displaces its own&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">weight from the fluid in which it floats. </span></p><p class=\"MsoListParagraphCxSpFirst\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This implies that no\r\nextra&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">volume of water is added as the ice melts.</span></p><p class=\"MsoListParagraphCxSpLast\"><o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2425",
+   "question": "<p>A 500kg car which was initially at rest travelled with an acceleration of 5m sec<sup>-2</sup> , its kinetic energy after 4 seconds was&nbsp;</p>",
+   "option": {
+    "a": "<p>10<sup>5</sup> J</p>",
+    "b": "<p>2.5J</p>",
+    "c": "<p>2 x 10<sup>3</sup> J</p>",
+    "d": "<p>5 x 10<sup>3</sup> J</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">K.E =1/2 mv²&nbsp;&nbsp; <o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">v = u + at<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">K.E =1/2 m(u+at)²<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">K.E = 1/2 × 500 (6+(5x4))²<o:p></o:p></p><p>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n</p><p class=\"MsoListParagraphCxSpLast\">K.E=10<sup>5</sup>J<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2426",
+   "question": "<p>Which of the following are true of atoms?</p>",
+   "option": {
+    "a": "<p>Atoms are indestructible&nbsp;</p>",
+    "b": "<p>The numbers of protons equals the numbers of electrons&nbsp;</p>",
+    "c": "<p>Atoms of different substances have different weight&nbsp;</p>",
+    "d": "<p>All of the above&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size:11.0pt;line-height:107%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\nSimSun;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:\r\nAR-SA\">All of the above. A boms are indestructible, identical, and of different\r\nweights of a different substances.</span><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2427",
+   "question": "<p>A pressure cooker saves both time and fuel in cooking because inside the cooker, the&nbsp;</p>",
+   "option": {
+    "a": "<p>Pressure is constant&nbsp;</p>",
+    "b": "<p>Boiling point of water is raised&nbsp;</p>",
+    "c": "<p>Heat is completely trapped&nbsp;</p>",
+    "d": "<p>Temperature is evenly distributed&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraph\">When atmospheric pressure increases, the boiling\r\npoint becomes higher, and when atmospheric pressure decreases (as it does when\r\nelevation increases), the boiling point becomes lower.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2428",
+   "question": "<p>A vapour is said to be saturated when&nbsp;</p>",
+   "option": {
+    "a": "<p>More molecules return to the liquid than leave it&nbsp;</p>",
+    "b": "<p>The vapour pressure is atmospheric&nbsp;</p>",
+    "c": "<p>A dynamic equilibrium exists between the liquid molecules and the vapour molecules at a given temperature&nbsp;</p>",
+    "d": "<p>The temperature of the vapour varies&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoListParagraph\">A saturated vapour is one which is in dynamic\r\nequilibrium with its own liquid; that is as many go from the liquid to the\r\nvapour state every second return back to liquid.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2429",
+   "question": "<p>The following types of waves are all transverse except&nbsp;</p>",
+   "option": {
+    "a": "<p>Light waves&nbsp;</p>",
+    "b": "<p>Radio waves&nbsp;</p>",
+    "c": "<p>Surface waves on water&nbsp;</p>",
+    "d": "<p>Sound waves&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size:11.0pt;line-height:107%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\nSimSun;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:\r\nAR-SA\">Transverse waves move with oscillations that are perpendicular to the\r\ndirection of the wave Sound waves are not transverse waves because their\r\noscillations are parallel to the direction of the energy transport.</span><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2430",
+   "question": "<p>A ship travelling towards a cliff receives the echo of its whistle after 3.5 seconds. A short while later, it receives the echo after 2.5 seconds. </p><p>If the speed of sound in air under the prevailing conditions is 260ms<sup>-1</sup>, how much closer is the chip to the cliff?</p>",
+   "option": {
+    "a": "<p>125m</p>",
+    "b": "<p>10m</p>",
+    "c": "<p>175m</p>",
+    "d": "<p>350m</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The difference in time = I sec </p><p>\r\nEcho time = 1/2 = 0.5sec\r\n</p><p>Distance = velocity x time = 250 X 0.5\r\n</p><p>= 125m.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2431",
+   "question": "<p>For which of the under-listed quantities is the derived unit ML<sup>2</sup> T<sup>-2</sup>&nbsp;correct?</p><p><b>I.</b> Moment of a force </p><p><b>II.</b> work&nbsp; </p><p><b>III.</b> acceleration&nbsp;</p>",
+   "option": {
+    "a": "<p>I only&nbsp;</p>",
+    "b": "<p>I and II&nbsp;</p>",
+    "c": "<p>III only&nbsp;</p>",
+    "d": "<p>II only&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">Moment &amp; Work = Force X Distance<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">= m x a x d<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">= Kg x m/s² x m<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">= M x LT–² x L<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">= ML² T–²</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2432",
+   "question": "<p>Radio waves have a velocity of 3 x 10<sup>8</sup>ms<sup>-1</sup>.</p><p>A radio station sends out a broadcast on a frequency of 800 KHz. The wavelength of the broadcast is&nbsp;</p>",
+   "option": {
+    "a": "<p>240.0m</p>",
+    "b": "<p>267.0m</p>",
+    "c": "<p>375.0m</p>",
+    "d": "<p>37.5m&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">V = Fλ</p><p class=\"MsoListParagraphCxSpMiddle\">&nbsp;λ<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;=&nbsp;<u>&nbsp; 3 x 10</u><sup>8</sup><br>&nbsp; &nbsp; &nbsp; &nbsp; 800×10<sup>3</sup></span></p><p class=\"MsoListParagraphCxSpMiddle\"><o:p></o:p></p><p>\r\n\r\n\r\n\r\n</p><p class=\"MsoListParagraphCxSpLast\">&nbsp;λ =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;375.0m.</span></p><p class=\"MsoListParagraphCxSpLast\"><o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2433",
+   "question": "<p>Water shows anomalous behavior&nbsp;</p>",
+   "option": {
+    "a": "<p>Below O<sup>o</sup>C&nbsp;</p>",
+    "b": "Above 100<sup>o</sup>C",
+    "c": "<p>At exactly 4<sup>o</sup>C&nbsp;</p>",
+    "d": "<p>Between O<sup>o</sup>C and 4<sup>o</sup>C&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoListParagraph\">This means water has maximum density at above\r\n4°c as it expands and contracts between\r\n0°c to 4°c.&nbsp;<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2434",
+   "question": "<p>The vacuum in a thermos flask helps to reduce heat transfer by&nbsp;</p>",
+   "option": {
+    "a": "<p>Convection and radiation&nbsp;</p>",
+    "b": "<p>Convection and conduction&nbsp;</p>",
+    "c": "<p>Conduction and radiation&nbsp;</p>",
+    "d": "<p>Radiation only&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraph\">The vacuum, flask consists of four flasks, placed one\r\nwithin the other and joined at the neck. </p><p class=\"MsoListParagraph\">The gap between the two flacks is\r\npartially evacuated of air, creating a near-vacuum which significantly reduces\r\nheat transfer by conduction or convection.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2435",
+   "question": "<p>Which of the following phenomena explains the formation of a mirage? </p><p><b>I. </b>Reflection </p><p><b>I. </b>Refraction </p><p><b>III.</b> Diffraction&nbsp;</p>",
+   "option": {
+    "a": "<p>I and III only&nbsp;</p>",
+    "b": "<p>II and III only&nbsp;</p>",
+    "c": "<p>I and II only&nbsp;</p>",
+    "d": "<p>I, II, and III&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoListParagraph\">Mirages are formed by Tefal internal reflection and\r\nrefraction of light at distinct boundaries.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2436",
+   "question": "Which of the following arrangements of the components of electromagnetic spectrum is in ascending order of wavelengths?",
+   "option": {
+    "a": "<p>Gamma rays, ultraviolet rays, x- rays, infra-red rays&nbsp;</p>",
+    "b": "<p>Infra-red rays, ultra violet rays, x-rays, gamma rays&nbsp;</p>",
+    "c": "<p>Gamma rays, x-rays, ultra violet rays, infra red rays&nbsp;</p>",
+    "d": "<p>Gamma rays, ultra violet rays, infra red rays, x-rays&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraph\">In the Electromagnetic spectrum, </p><p class=\"MsoListParagraph\">we have radiowaves (the longest wavelength) &gt; Microwaves &gt; Infra red &gt; visible\r\nlight &gt; ultraviolet &gt; x-rays &gt; Gamma rays (the shortest wavelength).<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2437",
+   "question": "<p>An aeroplane lands on a runway at a speed of 180 Kmh<sup>-1</sup>&nbsp; and is brought to a stop uniformly in 30 seconds. </p><p>What distance does it cover on the runway before coming to rest?</p>",
+   "option": {
+    "a": "<p>360m&nbsp;</p>",
+    "b": "<p>540m&nbsp;</p>",
+    "c": "<p>857m&nbsp;</p>",
+    "d": "<p>750m&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">v = 180km/hr<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">(converting to m/s)<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">v=180×1000/60×60 =50m/s<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">Distance = Velocity × time<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">Distance = 50 × 30 =1500m<o:p></o:p></p><p>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n</p><p class=\"MsoListParagraphCxSpLast\">Distance covered on runway = 1500/2 = 750m.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2438",
+   "question": "<p>An object is placed 5.6 x 10<sup>-4</sup>m in front of a converging lens of focal length 1.0 x 10<sup>-n</sup> m. The image formed is&nbsp;</p>",
+   "option": {
+    "a": "<p>Real. erect , and magnified&nbsp;</p>",
+    "b": "<p>Virtual, erect and diminished&nbsp;</p>",
+    "c": "<p>Real, inverted and magnified&nbsp;</p>",
+    "d": "<p>Virtual, erect and magnified&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoListParagraph\">Converging Lens produces a virtual, erect, and\r\nmagnified image.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2439",
+   "question": "<p>At what respective values of x, y and z would the unit of force, the newton, be dimensionally equivalent to M<sup>x</sup> L<sup>y</sup> T<sup>z</sup>?</p>",
+   "option": {
+    "a": "<p>-1,1, 2</p>",
+    "b": "<p>1,-1,2</p>",
+    "c": "<p>1,1,-2</p>",
+    "d": "<p>-1,1,-2</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">Force = mass x acceleration<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\r\n= kg x m/s²<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">Dimensions = M X L/T²<o:p></o:p></p><p class=\"MsoListParagraphCxSpLast\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; =MLT-²<o:p></o:p></p><p>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n<span style=\"font-size:11.0pt;line-height:107%;font-family:&quot;Calibri&quot;,sans-serif;\r\nmso-fareast-font-family:SimSun;mso-bidi-font-family:SimSun;mso-ansi-language:\r\nEN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA\">So values for x, y, and z are I, I, and -2 respectively.</span><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2440",
+   "question": "<p>A gas would serve as an electrical conductor under&nbsp;</p>",
+   "option": {
+    "a": "<p>Reduced pressure and reduced potential&nbsp;</p>",
+    "b": "<p>Increased magnetic field</p>",
+    "c": "<p>Reduced pressure and high current&nbsp;</p>",
+    "d": "<p>Exposure to visible light&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoListParagraph\">From ohms law, the current is directly proportional to\r\nvoltage. </p><p class=\"MsoListParagraph\">Thus high Current is Presuppose high voltage.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2441",
+   "question": "<p>The magnetic force on a charged particle moving with velocity is&nbsp;</p>",
+   "option": {
+    "a": "<p>Proportional to the velocity of v only&nbsp;</p>",
+    "b": "<p>Independent of the magnitude of the charge&nbsp;</p>",
+    "c": "<p>Proportional to&nbsp; both the magnitude of the charge and the velocity&nbsp;</p>",
+    "d": "<p>Proportional to the magnitude of the charge only&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">The magnetic force charge is given by<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">F = Bvqsin∅&nbsp;</p><p class=\"MsoListParagraphCxSpMiddle\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Thus the force is proportional to both the\r\nMagnitude by the&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">charge (q) and the velocity (v) i.e&nbsp; F is directly proportional to Vq.</span></p><p class=\"MsoListParagraphCxSpLast\"><o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2442",
+   "question": "<p>The eye controls the amount of light reaching the retain by adjusting the&nbsp;</p>",
+   "option": {
+    "a": "<p>Retina&nbsp;</p>",
+    "b": "<p>optic nerve&nbsp;</p>",
+    "c": "<p>Cornea&nbsp;</p>",
+    "d": "<p>Iris&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "Iris regulates the amount of light entering the\r\neye by adjusting its size, Iris is a thin membrane, which controls the pupil which in\r\nturn regulates the amount of light entering the eye.",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2445",
+   "question": "<p>A body of mass 36kg falls through a viscous liquid which offers a drag force of 260N on the body. </p><p>The upthrust on the body at terminal velocity is&nbsp;</p>",
+   "option": {
+    "a": "<p>310N&nbsp;</p>",
+    "b": "<p>50N&nbsp;</p>",
+    "c": "<p>620N&nbsp;</p>",
+    "d": "<p>100N&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">Mg - v - u =0<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">(36x10) - 260 - u = 0<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">360 - 260 = u<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">Upthrust on the body = 100N.<o:p></o:p></p><p>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n</p><p class=\"MsoListParagraphCxSpLast\">where v = viscous drag, u = Upthrust, Mg=\r\nWeight of the body.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2446",
+   "question": "<p>&nbsp; Lenz's law is a law of conservation of&nbsp;</p>",
+   "option": {
+    "a": "<p>Momentum&nbsp;</p>",
+    "b": "<p>Energy&nbsp;</p>",
+    "c": "<p>Electric current&nbsp;</p>",
+    "d": "<p>Electric charge&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size:11.0pt;line-height:107%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\nSimSun;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:\r\nAR-SA\">Lenz's law of electrical magnetic induction is usefully referred to as\r\nthe Law of Conservation of energy.</span><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2452",
+   "question": "<p>A 500W heater is used to heat 0.6kg of water from 25<sup>o</sup> C to 100<sup>o</sup> C in t<sub>1</sub> in seconds . </p><p>If another 1000W is used to heat 0.2kg of water from 10<sup>o</sup>C to 100<sup>o</sup>&nbsp;C in&nbsp; t<sub>2</sub> seconds, find t<sub>1</sub>/t<sub>2</sub></p>",
+   "option": {
+    "a": "<p>50&nbsp;</p>",
+    "b": "<p>1/5</p>",
+    "c": "<p>5/4</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoNormal\"></p><p class=\"MsoNormal\"><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7296",
+   "question": "<p>The graph in the diagram above describes the motion of a particle. The acceleration of the particle during the motion is&nbsp;</p>",
+   "option": {
+    "a": "<p>0.00ms<sup>-2</sup></p>",
+    "b": "<p>0.25ms<sup>-2</sup></p>",
+    "c": "<p>8.00ms<sup>-2</sup></p>",
+    "d": "<p>4.00ms<sup>-2</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">Acceleration =∆v/∆t<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">10-2/2-0 = 8/2 <o:p></o:p></p><p>\r\n\r\n\r\n\r\n</p><p class=\"MsoListParagraphCxSpLast\">Acceleration = 4m/s²<o:p></o:p></p>",
+   "image": "images/jambpro_physics_0cfd0cc3207cec78.png",
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7297",
+   "question": "<p>A uniform metre rule QR is balanced on a knife edge which is 55cm from R. When a mass of 10g is hung at P as shown below, the mass of the metre rule is&nbsp;</p>",
+   "option": {
+    "a": "<p>70g</p>",
+    "b": "<p>350g</p>",
+    "c": "<p>550g</p>",
+    "d": "<p>35g</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">Sum Clockwise movement= sum of antiClockwise\r\nmovement<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">-(10x10g)x + (45x10)x = mx(55-50)<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">450x-100x = 5mx<o:p></o:p></p><p>\r\n\r\n\r\n\r\n\r\n\r\n</p><p class=\"MsoListParagraphCxSpLast\">350× = 5mx</p><p class=\"MsoListParagraphCxSpLast\">\r\n\r\n</p><p class=\"MsoListParagraphCxSpLast\">m = 70g<o:p></o:p></p>",
+   "image": "images/jambpro_physics_30958447fd658c73.png",
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7298",
+   "question": "<p>In the circuit diagram, calculate the current in the 12Ω resistor if the cell has an e.m.f of 12V and an internal resistance of 1Ω</p>",
+   "option": {
+    "a": "<p>2.4 A</p>",
+    "b": "<p>1.0A</p>",
+    "c": "<p>1.6A&nbsp;</p>",
+    "d": "<p>0.8A&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">1/2 = 1/12 + 1/6<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">1/R = (1 + 2)/12 = 3/12<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">1/R = 1/4<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">R = 4<o:p></o:p></p><p class=\"MsoListParagraphCxSpLast\">I = E/R+&nbsp;</p><p class=\"MsoListParagraphCxSpLast\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I = 12 / 4+1</span></p><p class=\"MsoNormal\" style=\"margin-left:.5in\"><o:p></o:p></p><p class=\"MsoListParagraph\">I= 12/5</p><p class=\"MsoListParagraph\"><o:p></o:p></p><p>I=2.4A</p>",
+   "image": "images/jambpro_physics_42178ed4a7d6cc45.jpg",
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7299",
+   "question": "<p>The value of T in the diagram is&nbsp;</p>",
+   "option": {
+    "a": "<p>10.0 N&nbsp;</p>",
+    "b": "<p>40.0 N&nbsp;</p>",
+    "c": "<p>20.0 N&nbsp;</p>",
+    "d": "<p>111.8 N&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">Tsin30+ Tsin30 = 40<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">2Tsin 30 = 40<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">Tsin30 =40/2<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">1/2T = 20<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">T=40N.</p>",
+   "image": "images/jambpro_physics_fb30a61a7b5d1237.png",
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7300",
+   "question": "<p>The diagram above shows a magnet with its south pole moved along a soft-iron bar PQ in the direction as shown. </p><p>After some time, the poles at Q respectively are</p>",
+   "option": {
+    "a": "<p>North-south&nbsp;</p>",
+    "b": "<p>North- north&nbsp;</p>",
+    "c": "<p>South- North&nbsp;</p>",
+    "d": "<p>South-south&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size:11.0pt;line-height:107%;\r\nfont-family:&quot;Calibri&quot;,sans-serif;mso-fareast-font-family:SimSun;mso-bidi-font-family:\r\nSimSun;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:\r\nAR-SA\">The South pole of the Magnetic was used to induce Q, so the pole at Q is\r\nsouth and at P, is North.</span><br></p>",
+   "image": "images/jambpro_physics_a6490dbb9514b597.jpg",
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7301",
+   "question": "<p>If current flows in the direction of the arrows in the solenoid above, the north pole is at&nbsp;</p>",
+   "option": {
+    "a": "<p>P</p>",
+    "b": "<p>Q</p>",
+    "c": "<p>X</p>",
+    "d": "<p>Y</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraph\">Current flowing through the coil produces a magnetic\r\nfield that has north and south poles like a bar magnet. </p><p class=\"MsoListParagraph\">The direction of the\r\nflow of the magnetic field in a sword is from the north pole to the south\r\npole.<o:p></o:p></p>",
+   "image": "images/jambpro_physics_0b8fea8f20e4fc80.jpg",
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7302",
+   "question": "<p>A moving coil galvanometer of 300Ω resistance gives full scale deflection for 1.0mA. The resistance, R, of the shunt that is required to convert the galvanometer into a 3.0A ammeter is&nbsp;&nbsp;</p>",
+   "option": {
+    "a": "<p>899.70Ω</p>",
+    "b": "<p>0.10Ω</p>",
+    "c": "<p>10.00Ω</p>",
+    "d": "<p>0.01Ω</p>"
+   },
+   "answer": "b",
+   "solution": "<p class=\"MsoListParagraphCxSpFirst\">V=IR<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">V=1X10–³ x 300<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">V = 0.3v<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">Resistance at 3.0A<o:p></o:p></p><p class=\"MsoListParagraphCxSpMiddle\">R=V/I = 0.3/3<o:p></o:p></p><p>\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n</p><p class=\"MsoListParagraphCxSpLast\">R = 0.10Ω<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7303",
+   "question": "<p>A bar of initial&nbsp;length l<sub>0</sub>&nbsp;is heated through a temperature change&nbsp;Δ to a new length l. The linear expansivity, α, of the bar is&nbsp;</p>",
+   "option": {
+    "a": "<p><u>l - l</u><sub>o</sub><br>lΔt</p>",
+    "b": "<p><u>&nbsp;l - l</u><sub>o</sub><br>l<sub>0</sub>Δt</p>",
+    "c": "<p>l<sub>0</sub>(l + Δl)</p>",
+    "d": "<p><u>&nbsp;l - l</u><span style=\"font-size: 10.5px; letter-spacing: 0.4992px;\"><sub>o</sub></span><br>l(1+Δt)&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p class=\"MsoListParagraph\"><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
 }

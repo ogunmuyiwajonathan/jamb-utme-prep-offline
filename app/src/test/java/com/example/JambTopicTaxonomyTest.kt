@@ -2,6 +2,7 @@ package com.example
 
 import com.example.data.model.JambTopicTaxonomy
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class JambTopicTaxonomyTest {
@@ -36,6 +37,56 @@ class JambTopicTaxonomyTest {
         assertEquals(
             JambTopicTaxonomy.GENERAL_TOPIC,
             JambTopicTaxonomy.classify("chemistry", "Which of the following is correct?")
+        )
+    }
+
+    @Test
+    fun newSubjectsExposeSyllabusTopics() {
+        listOf("crk", "government", "literature").forEach { slug ->
+            val topics = JambTopicTaxonomy.topicsFor(slug)
+            assertTrue("$slug should have syllabus topics", topics.size > 1)
+            assertTrue("$slug should include General Review", topics.contains(JambTopicTaxonomy.GENERAL_TOPIC))
+        }
+        assertTrue(JambTopicTaxonomy.topicsFor("crk").contains("The Patriarchs & Covenant"))
+        assertTrue(JambTopicTaxonomy.topicsFor("government").contains("Federalism"))
+        assertTrue(JambTopicTaxonomy.topicsFor("literature").contains("Drama & Dramatic Techniques"))
+    }
+
+    @Test
+    fun crkAndGovernmentKeywordsMapToSyllabusTopics() {
+        val cases = listOf(
+            "crk" to ("During the confirmation of the covenant, Moses was invited by the LORD" to
+                "The Patriarchs & Covenant"),
+            "crk" to ("On the day of Pentecost the Holy Spirit descended on the apostles" to
+                "The Early Church & Christian Living"),
+            "government" to ("A constitution is a legal document that sets out the rules of government" to
+                "Constitution & Constitutionalism"),
+            "government" to ("Which arm of government is responsible for interpreting the law in the judiciary?" to
+                "Arms of Government"),
+            "literature" to ("Midsummer Night's Dream is what type of play in drama?" to
+                "Drama & Dramatic Techniques"),
+            "literature" to ("'The moon was a ghostly galleon' is an example of which metaphor?" to
+                "Figures of Speech")
+        )
+        cases.forEach { (subject, pair) ->
+            val (question, expected) = pair
+            assertEquals(question, expected, JambTopicTaxonomy.classify(subject, question))
+        }
+    }
+
+    @Test
+    fun unrelatedNewSubjectQuestionsFallBackToGeneralReview() {
+        assertEquals(
+            JambTopicTaxonomy.GENERAL_TOPIC,
+            JambTopicTaxonomy.classify("crk", "Which of the following is correct?")
+        )
+        assertEquals(
+            JambTopicTaxonomy.GENERAL_TOPIC,
+            JambTopicTaxonomy.classify("government", "Which of the following is correct?")
+        )
+        assertEquals(
+            JambTopicTaxonomy.GENERAL_TOPIC,
+            JambTopicTaxonomy.classify("literature", "Which of the following is correct?")
         )
     }
 }

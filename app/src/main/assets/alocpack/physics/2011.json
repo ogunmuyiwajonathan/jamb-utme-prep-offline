@@ -1,0 +1,728 @@
+{
+ "subject": "physics",
+ "year": 2011,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 45,
+ "data": [
+  {
+   "id": "jambpro_physics_28283",
+   "question": "<p>A man standing on a lift that is descending does not feel any weight because</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">the inside of the lift is air tight</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">the lift is in vacuum</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">the lift's acceleration is same as acceleration due to gravity</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">there is no gravitational pull on the man in the lift</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When the lift accelerates downward with the same acceleration as gravity (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">g = 9.8ms</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">), the apparent weight of the man becomes zero.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> This is because the normal force exerted by the floor of the lift on the man is zero when the downward acceleration matches gravity. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This phenomenon is called \"free fall.\"</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28284",
+   "question": "<p>Two balls X and Y weighing 5g and 50kg respectively were thrown up vertically at the same time with a velocity of 100 ms<sup>1</sup>.</p><p>How will their positions be one second later?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">X and Y will be 500 m from each other</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Y will be 500 m ahead of X</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">X will be 500 m ahead of Y</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">X and Y both be 500 m from the point of throw</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>When two objects are thrown vertically upward with the same initial velocity, </p><p>their motion is governed by the same kinematic equations regardless of their masses,</p><p> assuming air resistance is negligible.</p><p>u = 100ms<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(initial velocity),</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">g = 10ms</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(acceleration due to gravity),</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">t = 1s (time after which positions are calculated).</span></p><p></p><p><br></p><p>Both objects, X and Y, will be at the same height of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">95m after 1 second. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since mass does not influence the motion in this case,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">the objects will be at the same position,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">95m from the point of throw.</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28285",
+   "question": "<p>If it takes an object 3s to fall freely to the ground from a certain height.</p><p>What is the distance covered by the object</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">90 m</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">30 m</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">45 m</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">60 m</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use formula:</p><p>s = ½gt²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">g = 10 ms⁻²</span></p><p>t = 3 s</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">s = ½ × 10 × 3²</span></p><p>= 5 × 9</p><p>= 45 m</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28286",
+   "question": "<p>An object of mass 2kg moves with a velocity of 10ms<sup>1</sup> round at circle of radius 4m. </p><p>Calculate the centripetal force on the object</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">25 N</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">100 N</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">50 N</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">40 N</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use formula:</p><p>F = mv² / r</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m = 2 kg</span></p><p>v = 10 ms⁻¹</p><p>r = 4 m</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F = (2 × 10²) / 4</span></p><p>= (2 × 100) / 4</p><p>= 200 / 4</p><p>= 50 N</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28287",
+   "question": "<p>A carpenter on top of a roof of 20.0m high dropped a hammer of mass 1.5 kg and it fell directly to the ground.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The kinetic energy of the hammer just before hitting the ground is?</span></p><p>[g = 10ms<sup>-2</sup>]</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">600 J</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">150J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">300 J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">450 J</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The kinetic energy (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐾</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐸</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) of the hammer just before hitting the ground is equal to the gravitational potential energy (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐸</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) it had at the top, </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">since all the potential energy is converted into kinetic energy during the fall.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐸&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑔</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ℎ</span></p><p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">𝑚</span>&nbsp;= 1.5kg (mass of the hammer),</p><p>𝑔<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 10ms</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(acceleration due to gravity),</span></p><p>ℎ<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 20.0m (height of the roof).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐸&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑔</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ℎ&nbsp;</span>= (1.5) (10) (20)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐸</span>&nbsp;= 1.5 × 200 = 300J</p><p>Since&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐾</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐸&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐸</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(due to energy conservation), the kinetic energy of the hammer just before hitting the ground is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐾</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐸&nbsp;</span>= 300J</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28288",
+   "question": "<p>If a tube of small radius opened at both ends is placed in a liquid, the liquid will</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">remain at the same level irrespective of whether the liquid wet the glass or not</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">fall below the liquid level if the liquid wets the glass</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">falls below the liquid level if the liquid does not wet the glass</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">rise above the liquid level if the liquid does not wet the glass</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When a tube of small radius (e.g., a capillary tube) is placed in a liquid, the behavior of the liquid inside the tube depends on the adhesive and cohesive forces between the liquid and the glass.</p><p>If the liquid wets the glass (e.g., water in glass):</p><p>The adhesive forces between the liquid molecules and the glass are stronger than the cohesive forces among the liquid molecules.</p><p> This causes the liquid to rise in the tube due to capillary action.</p><p>If the liquid does not wet the glass (e.g., mercury in glass):</p><p>The cohesive forces among the liquid molecules are stronger than the adhesive forces with the glass.</p><p> This causes the liquid to fall below the liquid level in the tube.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28289",
+   "question": "<p>An object weighs 22 kg in water and 30kg in air. what is the up thrust exerted by the liquid on the object.</p><p>[g = 10 ms<sup>2</sup>]</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">50 N</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">520 N</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">220 N</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">80 N</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The upthrust exerted by a liquid on an object is equal to the loss in weight of the object when submerged in the liquid.</p><p> This loss in weight is the difference between the weight of the object in air and its weight in water.</p><p>W<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>air</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>&nbsp;</sub>= weight of the object in air = m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>air</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;⋅ g,</span></p><p>𝑊<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>water</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= weight of the object in water = m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>water</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;⋅ g,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">g = 10ms</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Upthrust = W<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>air</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;− W</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>water</sub></span></p><p>Weight in air:</p><p>W<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>air</sub>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">air</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;⋅ g = 30⋅10 = 300N</span></p><p>Weight in water:</p><p>W<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>water</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>&nbsp;</sub>= m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>water</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;⋅ g = 22⋅10 = 220N</span></p><p>Upthrust = W<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>air</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;− W</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>water</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 300 − 220 = 80N</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28290",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A metal of volume 40 cm<sup>3</sup> is heated from 30 °c to 90 °c, the increase in volume is</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0.12 cm<sup>3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">4.00</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">cm</span><sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">3</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.20</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">cm</span><sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">3</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.40</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">cm</span><sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">3</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>ΔV = βVΔT</p><p>ΔV = increase in volume,</p><p>β = coefficient of volume expansion of the metal,</p><p>V = initial volume of the metal,</p><p>ΔT = change in temperature.</p><p><span class=\"base\"><span class=\"mord mathnormal\">V&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">40</span><span class=\"mspace\"></span><span class=\"mord\"><span class=\"mord text\"><span class=\"mord\">cm<sup>3</sup></span></span></span></span></p><p><span class=\"base\"><span class=\"mord\"><span class=\"mord text\"><span class=\"mord\"></span></span></span></span></p><p>ΔT = 90 − 30 = 60<sup>o</sup>C,</p><p>β = 3 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−5</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;per&nbsp;<sup>o</sup>C (assumed value for a metal).</span></p><p><span class=\"base\"><span class=\"mord\"><span class=\"mord text\"><span class=\"mord\"></span></span></span></span></p><p>ΔV = βVΔT</p><p>ΔV = (3 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−5</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)(40)(60)</span></p><p>ΔV = 3 × 40 × 60 × 10<sup>-5</sup>&nbsp;</p><p>ΔV = 7.2 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−2</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0.12cm</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28291",
+   "question": "<p>A copper wire was subjected to a tensile stress of 7.7 x 10<sup>7</sup>. calculate strain of the wire.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[young modules = 1.1 x 10<sup>11</sup> Nm<sup>-2</sup>]</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2. 0 x 10<sup>-5</sup></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">7.0 x 10<sup>-3</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">7.0 x 10<sup>-4</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2.2 x 10<sup>-4</sup></span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The relationship between stress, strain, and Young's modulus is given by:</p><p><br></p><p><br></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Stress =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">7.7 × 10<sup>7</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;N/m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,</span></p><p>Young's Modulus (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E) =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1.1 × 10</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>11</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;N/m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p></p><p></p><p></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28292",
+   "question": "<p>I. High thermal capacity.</p><p>II. High sensitivity.</p><p>III. Easy readability.</p><p>IV. Accuracy over a wide range of temperature</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the statement above, the qualities of a good thermometer are</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;I and II</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I, II, III and IV</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I, III and IV</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">II, III and IV</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The qualities of a good thermometer are as follows:</p><p>High thermal capacity (I):</p><p>This is NOT a desirable quality for a good thermometer. A thermometer should have low thermal capacity to quickly respond to temperature changes.</p><p>High sensitivity (II):</p><p>This is a desirable quality. High sensitivity allows the thermometer to detect even small changes in temperature.</p><p>Easy readability (III):</p><p>This is a desirable quality. A thermometer should be easy to read for practical use.</p><p>Accuracy over a wide range of temperature (IV):</p><p>This is also a desirable quality. A good thermometer should provide accurate readings over a broad temperature range.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28293",
+   "question": "<p>A machine is used to lift a load of 20 N through a height of 10 m.</p><p>If the efficiency of the machine is 40%, how much work is done?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">80 J</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">500 J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">300 J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">120 J</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Useful work done:</p><p>= Load × Height</p><p>= 20 × 10</p><p>= 200 J</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Efficiency = (Useful work / Total work) × 100</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">40 = (200 / Total work) × 100</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total work = (200 × 100) / 40</span></p><p>= 500 J</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28294",
+   "question": "<p>I. Density of the liquid.</p><p>II. Depth below the surface of the liquid.</p><p>III. Surface area of the liquid.</p><p>In which of the statement above will pressure be dependent?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">I and II only.</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II and III only.</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I, II and III only.</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I and III only.</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The pressure (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P) in a liquid depends on the following formula:</span></p><p>P = ρgh</p><p>ρ = density of the liquid,</p><p>g = acceleration due to gravity,</p><p>h = depth below the surface of the liquid.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Density of the liquid (I):</span></p><p>The pressure in a liquid is directly proportional to its density. </p><p>Hence, the pressure depends on the density of the liquid.</p><p>Depth below the surface of the liquid (II):</p><p>Pressure increases with depth. The greater the depth (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">h), the greater the pressure. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hence, the pressure depends on the depth below the surface.</span></p><p>Surface area of the liquid (III):</p><p>Pressure does NOT depend on the surface area. </p><p>The surface area only affects the total force, not the pressure at a specific depth.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28295",
+   "question": "<p>Which of the following could be effectively used to reduce friction?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">kerosene</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">grease</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">water</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">petrol</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Grease is a common and effective lubricant.</span></p><p>It is thick, stays in place, and reduces friction significantly in machinery and moving parts.</p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28296",
+   "question": "<p>Which of the following types of waves needs a medium for propagation?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">sound waves</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">light waves</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">radio waves</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">x - rays</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Sound Waves (A):</p><p>Sound waves are mechanical waves and require a medium (solid, liquid, or gas) for propagation. </p><p>They cannot travel through a vacuum because their propagation depends on the vibration of particles in the medium.</p><p>Light Waves (B):</p><p>Light waves are electromagnetic waves and do not require a medium for propagation. </p><p>They can travel through a vacuum (e.g., sunlight reaching Earth through space).</p><p>Radio Waves (C):</p><p>Radio waves are also electromagnetic waves, so they do not require a medium and can travel through a vacuum.</p><p>X-rays (D):</p><p>X-rays are another form of electromagnetic waves and do not require a medium for propagation.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28297",
+   "question": "<p>Which of the following electromagnetic waves has the highest frequency?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">ultra - violet rays</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">radio waves</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">x - rays</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">infrared - rays</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The frequency of an electromagnetic wave is inversely proportional to its wavelength, meaning shorter wavelengths correspond to higher frequencies. </p><p>The electromagnetic spectrum arranges waves based on their frequency (or wavelength), from lowest to highest frequency:</p><p>Radio Waves (B):</p><p>These have the lowest frequency and the longest wavelength in the spectrum.</p><p>Infrared Rays (D):</p><p>These have a higher frequency than radio waves but are still lower in frequency than ultraviolet rays or x-rays.</p><p>Ultraviolet Rays (A):</p><p>These have a higher frequency than infrared rays but are lower in frequency than x-rays.</p><p>X-rays (C):</p><p>These have a very high frequency and shorter wavelengths, higher than ultraviolet rays.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28298",
+   "question": "<p>A perfect emitter or absorber of radiant energy is a</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">conductor</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">black body</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">white body</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">red body</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A black body is an idealized physical object that perfectly absorbs all incident electromagnetic radiation, regardless of frequency or angle of incidence.</p><p> It is also a perfect emitter of radiant energy, meaning it emits the maximum possible energy at every wavelength for its temperature. </p><p>This concept is fundamental in physics and is used as a standard reference to study thermal radiation. </p><p>The radiation emitted by a black body depends solely on its temperature and follows Planck's law. </p><p>Unlike a conductor or white body, a black body neither reflects nor transmits any energy—it absorbs all.</p><p> In contrast, a white body reflects all light, making it a poor emitter or absorber.</p><p> Black body radiation is key to understanding phenomena like the greenhouse effect, stellar radiation, and thermal imaging.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28299",
+   "question": "<p>The ground is always cold at night because the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">atmosphere absorbs the sun's energy at night</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">earth radiates heat to the atmosphere at night</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sun no longer shine at night</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">atmosphere reflects the sun's energy at night</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>During the day, the Earth absorbs heat from the Sun, warming its surface. </p><p>At night, when the Sun is no longer shining, the Earth begins to lose this heat by radiating it back into the atmosphere in the form of infrared radiation.</p><p> This process is called radiative cooling, and it is a natural way the Earth balances its temperature. </p><p>Without incoming solar energy, the surface temperature drops, making the ground feel cold. </p><p>The atmosphere absorbs some of this radiated heat, but it is not as effective as during the day when there is additional heat from the Sun. </p><p>This loss of heat is especially pronounced on clear nights, as clouds act as insulators by trapping some of the Earth's radiation. </p><p>Therefore, the cooling is a result of the Earth's heat being radiated away, not the atmosphere absorbing or reflecting solar energy at night.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28301",
+   "question": "<p>The phenomenon that shows that increase in pressure lowers the melting point can be observed in</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">sublimation</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">condensation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">coagulation</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">regelation</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Regelation is the phenomenon where the melting point of ice decreases under high pressure, causing ice to melt. </p><p>When the pressure is removed, the water refreezes.</p><p>This occurs because water expands when it freezes, so applying pressure to ice forces it to melt at a temperature below its normal melting point (0°C at standard atmospheric pressure).</p><p>Regelation can be observed when an ice block is compressed by a thin wire. </p><p>The pressure from the wire melts the ice underneath, allowing the wire to pass through. </p><p>Once the wire moves, the water refreezes due to the reduced pressure.</p><p>This phenomenon is not observed in sublimation (solid to gas), condensation (gas to liquid), or coagulation (clumping of particles in a liquid).</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28302",
+   "question": "<p>A block of aluminum is heated electrically by a 30 w heater.</p><p>If the temperature rises by 10°c in 5 minutes, the heat capacity of the aluminum is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">900 JK<sup>-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">90 JK<sup>-1</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">100 JK<sup>-1</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">200 JK<sup>-1</sup></span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The heat&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q supplied by the heater is given by:</span></p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"mord mathnormal\">Q&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">P&nbsp;</span><span class=\"mspace\"></span><span class=\"mbin\">×&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord mathnormal\">t</span></span></span></span></span></p><p>P = 30W (power of the heater)</p><p>t = 5minutes = 300seconds</p><p><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"mord mathnormal\">Q&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">30&nbsp;</span><span class=\"mspace\"></span><span class=\"mbin\">×&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">300&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">9000</span><span class=\"mspace\"></span><span class=\"mord text\"><span class=\"mord\">J</span></span></span></span></span></span></p><p></p><p>The temperature change (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔT) is:</span></p><p>ΔT = 10<sup>o</sup>C</p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28303",
+   "question": "<p>Steam burn is more severe than that of boiling water because</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">steam burn is independent of relative humidity</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">steam possesses greater heat energy per unit mass</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">water boils at a higher temperature</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">steam burn is dependent on relative humidity</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Steam burns are more severe than burns from boiling water because steam carries latent heat of vaporization in addition to its sensible heat (the heat it has due to its temperature).</p><p>When water at 100°C is converted to steam at the same temperature, it absorbs a significant amount of energy (latent heat) without a change in temperature.</p><p> This energy is released when the steam condenses on the skin during a burn.</p><p>In contrast, boiling water only has sensible heat at 100°C, which is lower than the combined heat of steam.</p><p>This extra energy from steam causes more severe tissue damage upon contact, making steam burns more dangerous.</p><p>Relative humidity (options A and D) does not directly influence the severity of burns, </p><p>and water boiling at a higher temperature (C) is not accurate under normal conditions (water boils at 100°C at standard atmospheric pressure).</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28304",
+   "question": "<p>I. Change of state</p><p>II. Diffusion</p><p>III. Radiation</p><p>IV. Osmosis</p><p>Which of the processes above can be explained using the kinetic theory?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">I, II,III and IV</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I, II and III</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I, III and IV</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I, II and IV</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The kinetic theory explains the behavior of particles in matter, focusing on their motion, energy, and interactions.</p><p> Here's how the processes relate to the kinetic theory:</p><p>Change of state (I): The kinetic theory explains phase transitions (e.g., melting, boiling, freezing) by describing how particle motion and energy change with temperature or pressure.</p><p> For example, in a solid, particles vibrate in fixed positions, while in a liquid or gas, they move more freely.</p><p>Diffusion (II): Diffusion occurs as particles move randomly from regions of higher concentration to lower concentration. </p><p>The kinetic theory describes this as the result of random motion and collisions of particles.</p><p>Radiation (III): Radiation involves the transfer of energy through electromagnetic waves, </p><p>which is not directly related to the motion of particles in a medium but can be linked to the energy changes in particles emitting or absorbing radiation.</p><p>Osmosis (IV): Osmosis is the movement of solvent molecules across a semipermeable membrane, </p><p>primarily explained by differences in chemical potential or concentration gradients rather than particle motion described in the kinetic theory.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28305",
+   "question": "<p>Three similar cells each of e.m.f 2V and internal resistance 2Ω are connected in parallel.</p><p>The total e.m.f and total internal resistance are respectively</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">6V, 6.0Ω</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2V, 0.7Ω</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2V, 6.0Ω</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">6V, 0.7Ω</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Since the cells are connected in parallel, the total emf (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>total</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) is equal to the emf of a single cell:</span></p><p>E<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>total</sub>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=2V.</span></p><p>For&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n identical cells in parallel, the total internal resistance (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>total</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) is given by:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>cell</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 2Ω (internal resistance of a single cell),</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n = 3 (number of cells).</span></p><p></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28306",
+   "question": "<p>When the human eye loses its power of accommodation, the defect is known as</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">short sightedness</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">presbyopia</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">astigmatism</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">long sightedness</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Presbyopia is a common age-related vision defect where the eye loses its ability to focus on near objects due to reduced elasticity of the lens and weakening of the ciliary muscles.</p><p>The condition typically begins to manifest in individuals around the age of 40 or older, making it harder to perform tasks like reading or working on close-up tasks.</p><p>This loss of accommodation occurs because the lens becomes less flexible and cannot change shape as easily to focus on nearby objects.</p><p>Short-sightedness (myopia) is a condition where distant objects appear blurry due to the elongation of the eyeball, which is unrelated to accommodation.</p><p>Astigmatism is caused by an irregular curvature of the cornea or lens, leading to blurred vision at all distances.</p><p>Long-sightedness (hypermetropia) occurs when the eyeball is too short or the lens is not curved enough, making near objects blurry but distant objects clear.</p><p>Unlike these other defects, presbyopia specifically involves the gradual loss of the eye's focusing ability due to aging, and it is often corrected with reading glasses or bifocals.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28307",
+   "question": "<p>When a red rose flower is observed in blue light, what colour does the observer see?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Red</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Blue</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Magenta</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">yellow</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The color of an object is determined by the light it reflects; a red rose appears red in white light because it reflects red wavelengths and absorbs others.</p><p>When blue light shines on the rose, there is no red light in the blue spectrum for the flower to reflect.</p><p>As a result, the red rose absorbs the blue light rather than reflecting it.</p><p>The lack of reflected light means the rose will appear black or dark to the observer where it is red under white light.</p><p>However, if the rose’s leaves or other parts are green or non-red, they may reflect some blue light and appear bluish.</p><p>The absence of red light rules out the possibility of the rose appearing red, magenta, or yellow.</p><p>Therefore, the main observed color under blue light would correspond to parts of the rose that reflect blue wavelengths, making blue the most likely observed color overall.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28308",
+   "question": "<p>The capacitance of a parallel plate capacitor is 20 μf in air and 60 μf in the presence of a dielectric. </p><p>What is the dielectric constant?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0.3</p>",
+    "b": "<p>6.0</p>",
+    "c": "<p>3.0</p>",
+    "d": "<p>2.0</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The dielectric constant (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">k) of a material is the ratio of the capacitance of the capacitor with </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">t</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">he dielectric (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>dielectric</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) to the capacitance of the capacitor in air (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>air</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">):</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>air</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 20μF</span></p><p><span class=\"base\"><span class=\"mord\"><span class=\"mord mathnormal\">C</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><sub><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">dielectric&nbsp;</span></span></span></span></span><span class=\"vlist-s\">​</span></sub></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">60</span><span class=\"mspace\"></span><span class=\"mord mathnormal\">μ</span><span class=\"mord text\"><span class=\"mord\">F</span></span></span></p><p></p><p></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28309",
+   "question": "<p>A certain far - sighted person cannot see object that are closer to the eye than 50 cm clearly. </p><p>Determine the power of the converging lens which will enable him to see at 25 cm</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0.06 D</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2.0 D</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.03 D</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.04 D</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Object at 25 cm, virtual image at the near point 50 cm: 1/f = 1/25 - 1/50 = 1/50 per cm, so f = 50 cm = 0.5 m. Power = 1/0.5 = +2 D.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28310",
+   "question": "<p>The eclipse of the sun occurs when the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">moon is between the sun and the earth</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">earth is between the sun and the moon</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">moon is not completely hidden in the earth's shadow</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">moon's umbra falls on some part of the earth</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A solar eclipse occurs when the Moon passes directly between the Sun and the Earth, blocking the Sun's light either partially or completely.</p><p>This alignment happens during the new moon phase, when the Sun, Moon, and Earth are in a straight line.</p><p>The Moon's shadow is cast onto the Earth, creating the phenomenon of a solar eclipse.</p><p>The darkest part of the Moon’s shadow, called the umbra, causes a total solar eclipse if it falls on a specific area of Earth.</p><p>The lighter part of the shadow, the penumbra, results in a partial solar eclipse for observers in its path.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28311",
+   "question": "<p>Which of the following is a property of steel?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">it cannot retain its magnetism longer than iron</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">it can be used for making temporary magnets</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">it can be used for making permanent magnets</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">it can easily be magnetized and demagnetized</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Steel is an alloy of iron that contains carbon and sometimes other elements, making it harder and less malleable than pure iron.</p><p>Due to its hardness, steel retains its magnetism for a much longer time than iron, making it suitable for creating permanent magnets.</p><p>Permanent magnets require materials that can maintain their magnetization over time, which steel can do because of its high coercivity.</p><p>In contrast, iron is better suited for temporary magnets because it is softer and can be easily magnetized and demagnetized.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28312",
+   "question": "<p>In measuring high frequency a.c, the instrument used is the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">d.c ammeter</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">moving coil ammeter</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">moving iron ammeter</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">hot wire ammeter</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A hot wire ammeter is specifically designed to measure both direct current (DC) and alternating current (AC), including high-frequency AC.</p><p>It operates on the principle of thermal expansion: the current passing through a wire heats it up, causing it to expand, and this expansion is used to measure the current.</p><p>Unlike moving coil and moving iron ammeters, the hot wire ammeter is not affected by the frequency of the AC because it measures the heating effect of the current, which depends only on the RMS value of the current.</p><p>High-frequency AC produces rapid oscillations that can cause errors in conventional moving coil and moving iron instruments due to inductance or reactance effects.</p><p>A DC ammeter (option A) is unsuitable for AC measurements because it cannot detect alternating currents.</p><p>A moving coil ammeter (option B) is designed for DC or low-frequency AC and is highly sensitive to frequency variations, making it unsuitable for high-frequency AC.</p><p>Thus, the hot wire ammeter, being frequency-independent, is the best choice for accurately measuring high-frequency AC currents.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28313",
+   "question": "<p>If the charge of electricity is kWh is <strike>N</strike>4, </p><p>what is the cost of operating an electrical appliance rated 250 v, 2 A for six hours?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><strike>N</strike>28</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\"><strike>N</strike>12</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\"><strike>N</strike>16</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\"><strike>N</strike>24</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The power&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P is calculated using the formula:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = V × I</span></p><p>V = 250V (voltage),</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I = 2A (current).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"></span></p><p>P = 250 × 2 = 500W = 0.5kW.</p><p>The total energy consumed (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E) is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = P × t</span></p><p>P = 0.5kW,</p><p>t = 6hours.</p><p>E = 0.5 × 6 = 3kWh</p><p>The cost is calculated as:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cost = E × Cost per kWh.</span></p><p>Cost per kWh =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N4,</span></p><p>Energy consumed =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3kWh</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cost = 3 *4&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=12</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28314",
+   "question": "<p>Under which of the following conditions do gases conduct electricity?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Low presssure and low p.d</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">low pressure and high p.d</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">high pressure an low p.d</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">high pressure and high p.d</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Gases are poor conductors of electricity under normal conditions because the gas molecules are electrically neutral, and there are few free electrons or ions to carry current.</p><p>At low pressure, the gas molecules are farther apart, making it easier for electrons to gain kinetic energy and ionize the gas atoms or molecules when subjected to a high potential difference.</p><p>A high potential difference provides sufficient energy to accelerate free electrons, causing collisions that ionize other gas molecules, creating more free electrons and positive ions.</p><p>This process leads to a cascade effect known as avalanche ionization, enabling the gas to conduct electricity.</p><p>At high pressure, the molecules are densely packed, and the increased number of collisions reduces the mean free path of electrons, making ionization less effective.</p><p>A low potential difference is insufficient to overcome the energy barrier needed for ionization, even at low pressure.</p><p>Therefore, the combination of low pressure and high potential difference creates the optimal conditions for gases to conduct electricity effectively.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28315",
+   "question": "<p>Two inductors of inductance 4 H and 8 H are arrange in series and a current of 10 A is passed through them. </p><p>What is the energy stored in them?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">600 J</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">50 J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">133 J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">250 J</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Inductors in series:</p><p>L = 4 + 8</p><p>= 12 H</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Energy stored:</span></p><p>E = ½LI²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = ½ × 12 × 10²</span></p><p>= 6 × 100</p><p>= 600 J</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28316",
+   "question": "<p>Which of the following materials has an increase in resistance with temperature?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">water</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">metals</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">wood</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">electrolyte</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Metals are conductors, and their resistance increases with temperature due to the positive temperature coefficient of resistance.</p><p>As the temperature of a metal rises, the thermal agitation of its atoms increases, causing more frequent collisions between free electrons and the vibrating metal ions.</p><p>These collisions impede the flow of electrons, effectively increasing the resistance of the metal.</p><p>Water (A) is not a conductor in its pure form and does not have a well-defined resistance-temperature relationship.</p><p>Wood (C) is an insulator and does not conduct electricity under normal conditions, so its resistance is not influenced by temperature changes in the same way as metals.</p><p>Electrolytes (D) generally exhibit a negative temperature coefficient, meaning their resistance decreases with temperature because ion mobility increases as the liquid becomes less viscous.</p><p>Hence, metals are the materials where resistance increases with temperature, making B the correct choice.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28317",
+   "question": "<p>The bond between silicon and germanium is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">covalent</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ionic</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">dative</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">electrovalent</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Silicon and germanium are both group 14 elements in the periodic table, meaning they have four valence electrons each.</p><p>When they form a bond, they share electrons to achieve a stable configuration, resulting in a covalent bond.</p><p>Covalent bonding involves the sharing of electron pairs between atoms, typically occurring between nonmetals or elements with similar electronegativities, like silicon and germanium.</p><p>Ionic bonds (B) involve the transfer of electrons from one atom to another, creating ions, which is not the case for silicon and germanium.</p><p>Dative bonds (C) occur when one atom donates both electrons for the bond, which also does not apply here since both atoms contribute equally to the bond.</p><p>Electrovalent bonds (D) are another term for ionic bonds, which are not relevant in this scenario.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28318",
+   "question": "<p>A radioactive isotope has a decay constant of 10<sup>-5</sup>s<sup>4</sup>. Calculate half life</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">6.93 x 10<sup>-5</sup>s</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">6.93 x 10<sup>5</sup>s</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">6.93 x10<sup>4</sup>s</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">6.93 x10<sup>-4</sup>s</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The half-life (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>1/2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) of a radioactive isotope is related to the decay constant (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">λ) by the formula:</span></p><p></p><p></p><p></p><p></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28319",
+   "question": "<p>The electrical properties of germanium can be altered drastically by the addition of impurity.</p><p> This process is referred to as</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">saturation</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">bonding</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">amplification</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">doping</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Doping is the process of intentionally adding small amounts of impurities to a semiconductor like germanium to modify its electrical properties.</p><p>Germanium is a group 14 element and has intrinsic semiconducting properties, meaning it has moderate conductivity in its pure state.</p><p>By adding impurities (dopants) from group 13 (e.g., boron) or group 15 (e.g., phosphorus), the electrical conductivity can be significantly increased.</p><p>Group 13 dopants introduce holes (positive charge carriers) and create a p-type semiconductor, </p><p>while group 15 dopants add free electrons (negative charge carriers) and create an n-type semiconductor.</p><p>This alteration of electrical properties is essential in creating components like diodes, transistors, and other electronic devices.</p><p>Saturation (A), bonding (B), and amplification (C) do not describe this process.</p><p>Therefore, the intentional addition of impurities to germanium to drastically alter its electrical properties is correctly termed doping.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28320",
+   "question": "<p>If the threshold frequency for tungsten is 1.3 x 10<sup>15</sup>Hz, what is its work function?</p><p>[H = 6.6 x 10<sup>-34</sup>Js]</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">8.58 x 10<sup>-19</sup>J</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">8.50 x 10<sup>-15</sup>J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">8.58 x 10<sup>-17</sup>J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">8.85 x 10<sup>-18</sup>J</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The work function (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑊</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) of a material is related to its threshold frequency (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑓</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>threshold</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) by the equation:</span></p><p>W = hf<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>threshold</sub></span></p><p>h = 6.6 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−34</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Js (Planck's constant),</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">f</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub style=\"font-size: 10.5px;\">threshold</sub></span>&nbsp;= 1.3 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>15</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hz.</span></p><p>W = (6.6 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−34</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) × (1.3 × 10</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>15</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span></p><p>W = 8.58 × 10<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>−19</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">J</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28321",
+   "question": "<p>Which of the following will be applied when a metal Y is used to electroplate another metal X in electrolysis?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">X is the anode and very high current is used</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">X is the anode and Y is the cathode</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Y is the cathode and X is the anode</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Y is the anode and very high current is used</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In electroplating, the object to be coated (metal Y) is always made the cathode (negative electrode) so it can attract positively charged metal ions from the electrolyte.</p><p>The metal providing the coating (metal X) is made the anode (positive electrode) to release its atoms as ions into the electrolyte.</p><p>During electrolysis, the metal ions from the anode (metal X) migrate through the electrolyte and are deposited on the cathode (metal Y) as a thin layer.</p><p>The electrolyte is usually a solution containing a salt of the plating metal (e.g., a solution of a metal chloride or sulfate).</p><p>High current is typically avoided because it can lead to uneven plating or excessive heat generation, which can cause defects.</p><p>Option A and D are incorrect because high current is not necessary for effective electroplating, and the anode and cathode roles are reversed.</p><p>Thus, the correct configuration for electroplating is Y as the cathode and X as the anode.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28322",
+   "question": "<p>The diagram above shows two vectors at right angles to each other.</p><p> The value of the resultant vector is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">14.0 N</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">10.0 N</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">12.0 N</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">13.0 N</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 6.0N,</span></p><p>F<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 8.0N.</span></p><p></p><p><br></p><p>R = 10.0N</p>",
+   "image": "images/jambpro_physics_5029a74dcea21285.jpg",
+   "examyear": "2011",
+   "subject": "physics",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_physics_28323",
+   "question": "<p>The diagram above show the positions of a cone. </p><p>The position which can be described as neutral equilibrium is represented as</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Z only</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">X only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Y and Z</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Y and X</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Neutral equilibrium occurs when an object is displaced slightly </p><p>and remains in its new position without returning to its original position or moving further away.</p><p>For a cone, this happens when it is lying horizontally on its side (position Z),</p><p> as any small displacement does not cause it to roll back or further away; it simply stays in its new position.</p><p>Analysis of the Diagram:</p><p>X (upside down): This is unstable equilibrium because the cone would topple if slightly displaced.</p><p>Y (upright): This is also unstable equilibrium because the narrow base makes it prone to tipping over.</p><p>Z (horizontal): This represents neutral equilibrium since the cone is stable in this position and does not return or move further when displaced.</p>",
+   "image": "images/jambpro_physics_74a8a14216d85c65.jpg",
+   "examyear": "2011",
+   "subject": "physics",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_physics_28325",
+   "question": "<p>An image in a convex lens is upright and magnified 3 times. </p><p>If the focal length of the lens is 15 cm, what is the object distance?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">10 cm</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">25 cm</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">16 cm</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">14 cm</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Magnification, m = v/u</p><p>Given m = 3</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, v = 3u</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Use lens formula:</span></p><p>1/15 = 1/3u + 1/u</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1/15 = 4/3u, therefore u </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">≈ 10 cm</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28326",
+   "question": "<p>A length of wire has a frequency of 225Hz when stretched by a force of 225N.</p><p> If the force increased to 324N, what is the new frequency of vibration?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">270 Hz</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">512 Hz</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">488 Hz</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">356 Hz</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>f ∝ √T</p><p>f₁ = 225 Hz</p><p>T₁ = 225 N</p><p>T₂ = 324 N</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f₂ / 225 = √(324 / 225)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f₂ / 225 = 18 / 15</span></p><p>= 1.2</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f₂ = 225 × 1.2</span></p><p>= 270 Hz</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28327",
+   "question": "<p>In the circuit above, three resistors, 2Ω, 4Ω and 12Ω are connected in parallel and a 12V battery is connected across the combination. </p><p>The current flowing through the 12Ω resistors is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">14.4 A</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1.0 A</span></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">3.2 A</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">9.6 A</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p><p></p><p><br></p><p><br></p>",
+   "image": "images/jambpro_physics_6e52ecd6f3946322.jpg",
+   "examyear": "2011",
+   "subject": "physics",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_physics_28328",
+   "question": "<p>If the volume of a gas decreases steadily as the temperature decreases at constant pressure, the gas obeys</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Graham's Law</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Boyle's Law</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Pressure law</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Charles Law</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Charles' Law states that the volume of a fixed mass of gas is directly proportional to its absolute temperature (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V ∝ T) when the pressure is kept constant.</span></p><p>This means that as the temperature decreases, the volume of the gas decreases, and vice versa, under constant pressure.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28330",
+   "question": "<p>In an A.C circuit, the ratio of r.m.s value to peak value of current is</p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>1/2</p>",
+    "c": "<p>1/√2</p>",
+    "d": "<p>√2</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

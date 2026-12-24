@@ -1,0 +1,968 @@
+{
+ "subject": "government",
+ "year": 2021,
+ "fetchedAt": "2026-12-22T22:12:42.886837+00:00",
+ "count": 60,
+ "data": [
+  {
+   "id": "446a1201-0a9d-4934-a690-955aa8520ad7",
+   "question": "The Nigeria's head of government in 1963 was _____",
+   "option": {
+    "a": "Chief Nnamdi Azikiwe",
+    "b": "General Yakubu Gowon",
+    "c": "Alhaji Abubakar Tafawa",
+    "d": "Major Gen. Aguiyi Ironsi"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "f540fbfe-a22e-4c57-95c4-34f98094666d",
+   "question": "Who re-organised the Nigeria's four regions into twelve states in May 1967?",
+   "option": {
+    "a": "General Yakubu Gowon",
+    "b": "Lieutenant-Colonel Ojukwu",
+    "c": "Philip Effiong",
+    "d": "Abubakar Tafawa Balewa"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "eada6584-1031-4c78-9035-539305bee738",
+   "question": "Government by the wealthy is known as _________",
+   "option": {
+    "a": "Democracy",
+    "b": "Plutocracy",
+    "c": "Oligarchy",
+    "d": "Aristocracy"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "53dc790c-4d41-4f35-9a6b-beff64d26110",
+   "question": "Professor lbrahim Gambari was the Special Assistant to the United Nations Secretary General on____________",
+   "option": {
+    "a": "Security matters",
+    "b": "African affairs",
+    "c": "Political and social matters",
+    "d": "The Economic Commission of Africa."
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "3fb59d0d-91c9-4000-b618-1f0dcdbfa352",
+   "question": "Which of the following is a founding member of OPEC?",
+   "option": {
+    "a": "Indonesia",
+    "b": "Algeria",
+    "c": "Venezuela",
+    "d": "Nigeria"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "e1cd913b-4d8a-4493-aaa2-a485706cd561",
+   "question": "The main function of the Code of Conduct Bureau is to......",
+   "option": {
+    "a": "Give the police more powers to make arrests.",
+    "b": "Ensure accountability in government business.",
+    "c": "Give the judiciary more powers to discipline erring judges.",
+    "d": "Protect public officers from the press"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "498601f6-15d9-42d3-a307-e9fd7774fb20",
+   "question": "The two military coups that toppled civilian regimes in Nigeria were those of ......",
+   "option": {
+    "a": "February 1976 and December 1983",
+    "b": "July 1966 and August 1985",
+    "c": "January 1966 and July 1975",
+    "d": "January 1966 and December 1983"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "361e1f92-09e8-4342-abad-be38e82eadf1",
+   "question": "Under the 1999 constitution of Nigeria, the power to create local governments is vested in the .....",
+   "option": {
+    "a": "State Assembly",
+    "b": "National Assembly",
+    "c": "Office of the deputy governor",
+    "d": "Presidencys"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "da389095-a505-407d-9a24-266acd930fc9",
+   "question": "The first Nigerian constitution to provide for the Fundamental objectives and directive principles of the state policy was the _________",
+   "option": {
+    "a": "1999 Constitution",
+    "b": "1979 Constitution",
+    "c": "1960 Constitution",
+    "d": "1989 Constitution"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "c2f812e1-615d-4013-911d-2231b703685b",
+   "question": "The fees collected by local governments at motor parks represent ______",
+   "option": {
+    "a": "Income tax",
+    "b": "User charge",
+    "c": "Fines",
+    "d": "Levies"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "790f8b96-bcb6-4fb7-b8fe-816c653b3cea",
+   "question": "The lbadan Conference of 1950 was convened to discuss the provisions of the ....",
+   "option": {
+    "a": "Richards Constitution",
+    "b": "Macpherson Constitution",
+    "c": "Clifford Constitution",
+    "d": "Lyttleton Constitution"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "db92425a-d805-4033-8bfb-d4a3ae9b9ead",
+   "question": "The absence of the rule of law in government will bring about …",
+   "option": {
+    "a": "Human rights abuse",
+    "b": "Political apathy",
+    "c": "Corrupt practices",
+    "d": "Treasonable offences"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "f64081e6-986f-4fd3-a8a2-4d79cd2cb114",
+   "question": "The Economic Community of West African States has made progress in the area of ....",
+   "option": {
+    "a": "Increased trade among members",
+    "b": "Providing financial aid to members",
+    "c": "Political integration of the region",
+    "d": "Free movement of persons and right of residence"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "3913142d-0315-4fe7-8235-795f0134f04f",
+   "question": "Nigeria's withdrawal from the Edinburg Commonwealth Games in July 1986 was in protest against British…",
+   "option": {
+    "a": "Failure to impose sanctions on South Africa",
+    "b": "Negative utterances on Nigeria",
+    "c": "Supply of arms to Rhodesia",
+    "d": "Support for UNITArebels in Angola."
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "7d7f7e61-060f-4e2b-b6a6-25c86fcbb51e",
+   "question": "During the Civil War, the major power that expressed moral support for Biafra's self- determination was ......",
+   "option": {
+    "a": "Great Britain",
+    "b": "China",
+    "c": "France",
+    "d": "The United States"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "52645072-fc90-4e00-9fed-d1c8c9476597",
+   "question": "____was the first Nigerian Permanent Representative to the United Nations.",
+   "option": {
+    "a": "Chief Samuel Adebo",
+    "b": "Professor Ibrahim Gambari",
+    "c": "Alhaji Yusuf Maitama Sule",
+    "d": "General Joseph Garba"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "6082cd6b-2365-4f72-96d5-9b19f96cf77a",
+   "question": "The Barclay's Bank and the British Petroleum Company in Nigeria were nationalized in the late 1970s for transacting business with …",
+   "option": {
+    "a": "Libya",
+    "b": "South Africa",
+    "c": "France",
+    "d": "Portugal"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "60d235d3-e3fa-4b17-9dd3-31eee4327677",
+   "question": "The Murtala/Obasanjo regime in Nigeria increased the number of states from....",
+   "option": {
+    "a": "30 to 36",
+    "b": "19 to 20",
+    "c": "12 to 19",
+    "d": "4 to 12"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "8c72fe12-3d00-4b7b-8c4f-07dfae707834",
+   "question": "The ....... is responsible for advising the president of Nigeria on the sovereignty and territorial Integrity of the country.",
+   "option": {
+    "a": "National Defence Council",
+    "b": "Council of State",
+    "c": "National Security Council",
+    "d": "Federal Executive Council"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "f4849db2-c1e2-480c-bcbd-d5989887b0a7",
+   "question": "The independent National Electoral Commission has the power to prepare and maintain the register of.____",
+   "option": {
+    "a": "Electoral candidates",
+    "b": "Constituencies",
+    "c": "Political parties",
+    "d": "Voters"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "1b9201bb-acac-4a1a-82e4-5681da7feecb",
+   "question": "Before Nigeria became a republic, the highest body charged with the administration of justice was the......",
+   "option": {
+    "a": "Court of Appeal",
+    "b": "High Court",
+    "c": "Privy Council",
+    "d": "Supreme Court"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "332a1001-6c5e-4b81-a2e2-5f501082fe3a",
+   "question": "A major issue that distinguishes pressure groups from political parties is the …",
+   "option": {
+    "a": "Ideology",
+    "b": "Objective",
+    "c": "Membership drive",
+    "d": "Voting pattern"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "f524aa99-f187-4ab9-88d8-d7f8eb56b2e5",
+   "question": "When Nigeria achieved independence in 1960, the head of state was the _____",
+   "option": {
+    "a": "Queen of England",
+    "b": "President",
+    "c": "Prime Minister",
+    "d": "Governor-General"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "1dd2d6b2-94cf-407e-8656-5adebca33da1",
+   "question": "After 1945, the demand of African nationalists changed from reform to independence because .....",
+   "option": {
+    "a": "The Second World War enhanced colonial rule",
+    "b": "Colonial rule became less oppressives",
+    "c": "Colonial rule was in disarray",
+    "d": "The Second World War boosted their morale"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "975fc625-fbf1-49a5-98b3-60cf3176f542",
+   "question": "____________was the method used by the British to facilitate the administration of Southern Nigeria.",
+   "option": {
+    "a": "Trade association",
+    "b": "Divide and rule",
+    "c": "Dialogue",
+    "d": "Persuasion"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "70b12f73-aab3-45ff-83a7-3e46aee5ea47",
+   "question": "Some pre-colonial Nigerian societies are described as stateless because ......",
+   "option": {
+    "a": "They had no formal governmental institutions",
+    "b": "They were not independent",
+    "c": "They had no definite political boundaries",
+    "d": "Their population was too smalls"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "b7d80ecf-6648-4e4f-8c27-c0ede41ce98a",
+   "question": "One argument against a multi-party system is the _______",
+   "option": {
+    "a": "Inability to attract foreign assistance",
+    "b": "High cost of conducting elections",
+    "c": "Banning of interest groups",
+    "d": "Encouragement of opposition and instability"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "693182d9-0e4c-4093-8fd0-0448d5e4cf5f",
+   "question": "________refers to the manipulation of boundaries of constituencies in order to win more seats,",
+   "option": {
+    "a": "Delimitation",
+    "b": "Devolution",
+    "c": "Determination",
+    "d": "Gerrymandering"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "d6fc2fed-fe8e-4931-ba7f-84bcf67017db",
+   "question": "The fundamental rights of citizens include the following EXCEPT.......",
+   "option": {
+    "a": "Association, property and social security",
+    "b": "Life, liberty and property",
+    "c": "Free education, employment and freedom of thought",
+    "d": "Life, speech and association."
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "667a9141-dad3-4cc8-8f94-12c4b33bd252",
+   "question": "In the legislative process, a bill is a ....",
+   "option": {
+    "a": "Proposal before the legislature",
+    "b": "Law passed by the legislature",
+    "c": "Motion accepted for debate",
+    "d": "Motion rejected after debate"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "a4d8c37f-5cb7-4b84-8e5d-66cbbaa1f524",
+   "question": "Under the 1999 Constitution, the appointment of Ministers and Ambassadors must be ratified by the ........",
+   "option": {
+    "a": "Senate",
+    "b": "House of Representatives",
+    "c": "National Council of States",
+    "d": "Presidency"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "55181329-6c33-448b-9a4a-e576027af8e1",
+   "question": "In the First Republic, the official opposition party was the ..........",
+   "option": {
+    "a": "National Council of Nigeria and Cameroons",
+    "b": "Northern Elements Progressive Union",
+    "c": "Action Group",
+    "d": "Northern People's Congress"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "9c682e67-a111-458f-a526-53d337d29853",
+   "question": "The highest grade in the Civil Service is known as the ............",
+   "option": {
+    "a": "Technical cadre",
+    "b": "Executive cadre",
+    "c": "Clerical cadre",
+    "d": "Administrative cadre"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "03d0d9a9-7bc0-4b4c-a6be-06c55db1eeca",
+   "question": "The Native Authority System was most effective and successful in .......",
+   "option": {
+    "a": "Mid-western Nigeria",
+    "b": "Western Nigeria",
+    "c": "Northern Nigeria",
+    "d": "Eastern Nigeria"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "5b31921a-f755-4c43-82d9-e96fc16e5880",
+   "question": "The major problem of the ECOWAS is lack of _______",
+   "option": {
+    "a": "Uniform ideology",
+    "b": "Commitment by members",
+    "c": "Common customs union",
+    "d": "Common currency"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "fffcc7ce-1890-4116-bd1d-47bab8ff531a",
+   "question": "The citizenship of a country could be acquired through______",
+   "option": {
+    "a": "President proclamation",
+    "b": "Registration and arbitration",
+    "c": "Birth and naturalization",
+    "d": "Parliamentary legislature"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "bcb4efdc-53b9-4199-8a34-b4177665333a",
+   "question": "A common feature of government is________",
+   "option": {
+    "a": "The making of public policy",
+    "b": "The separation of powers",
+    "c": "The independence of the judiciary",
+    "d": "A written constitution."
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "27d8c9de-baeb-48d6-b1d3-335e8ffde58d",
+   "question": "One of the duties of the legislature is to_______",
+   "option": {
+    "a": "Exercise oversight",
+    "b": "Implement law",
+    "c": "Promulgate decrees",
+    "d": "Adjudicate disputess"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "20c7825b-6c21-42c7-a36e-253cc4320ee3",
+   "question": "The type of government operated in Nigeria between October 1st 1979 to December 3 1983 is called a __________",
+   "option": {
+    "a": "Collegial system of government",
+    "b": "Presidential system of government",
+    "c": "Unitary system of government",
+    "d": "Parliamentary system of government"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "ebce10ef-e9b9-4d8d-838c-881d8120e836",
+   "question": "Financial allocation to local governments by the federal or the state government to supplement the cost of a project is called_____",
+   "option": {
+    "a": "Revenue allocation",
+    "b": "Reimbursement",
+    "c": "Statutory allocation",
+    "d": "Matching grant"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_850",
+   "question": "<p>Fascism is a system of government which</p>",
+   "option": {
+    "a": "<p>Discourages opposition</p>",
+    "b": "<p>Encourages political dissent and oppositions</p>",
+    "c": "<p>Promotes equality</p>",
+    "d": "<p>Promotes the international brotherhood of man</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Fascism is a system of government that discourages opposition.\r\n</p><p>In this system, a dictator controls the lives of the people, and in which the people are not allowed to disagree with the government.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_854",
+   "question": "<p>The committee that recommended Abuja as the new federal capital was headed by</p>",
+   "option": {
+    "a": "<p>Chief Rotimi Williams</p>",
+    "b": "<p>Chief Graham Douglas</p>",
+    "c": "<p>DR Akinola Aguda</p>",
+    "d": "<p>Mamman Nasir</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In 1976, the military government of Murtala Mohammed decided to move the capital from Lagos.</p><p>A panel led by Akinola Aguda was set up.</p><p>The panel recommended a new central capital.</p><p>This led to the creation of the Federal Capital Territory in Abuja.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_856",
+   "question": "<p>The Gulf war of 1990 is an indication that the UNO is unable to</p>",
+   "option": {
+    "a": "<p>Control armament</p>",
+    "b": "<p>Stop colonialism</p>",
+    "c": "<p>Ensure free world trade</p>",
+    "d": "<p>Ensure permanent world peace</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Gulf War showed limits of the United Nations.</p><p>The UN tried to prevent and manage the conflict.</p><p>It faced problems enforcing its decisions.</p><p>Powerful countries influenced the situation.</p><p>This showed challenges in keeping global peace.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_857",
+   "question": "<p>Shadow cabinet associated with the</p>",
+   "option": {
+    "a": "<p>Communist system</p>",
+    "b": "<p>Fascist system</p>",
+    "c": "<p>Parliamentary system</p>",
+    "d": "<p>Presidential system</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The shadow cabinet has no executive power.</p><p>They are the members of the main opposition party.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_864",
+   "question": "<p>The sharia legal system was first introduced in the fourth republic in Nigeria in</p>",
+   "option": {
+    "a": "<p>Zamfara state</p>",
+    "b": "<p>Sokoto state</p>",
+    "c": "<p>Katsina state</p>",
+    "d": "<p>Kano state</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Sharia legal system was first introduced in the Fourth Republic in Zamfara State.</p><p>It was introduced in 1999.</p><p>This was done by Ahmed Sani Yerima.</p><p>It started on 27 October 1999.</p><p>Other northern states later followed.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_866",
+   "question": "<p>The Nigeria independence was modified by the</p>",
+   "option": {
+    "a": "<p>1979 constitution</p>",
+    "b": "<p>1989 constitution</p>",
+    "c": "<p>1963 constitution</p>",
+    "d": "<p>1999 constitution</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The First Republic was Nigeria’s government from 1963 to 1966.</p><p>It started after Nigeria became a republic.</p><p>It was guided by the republican constitution.</p><p>It replaced the earlier independence system.</p><p>It ended with a military coup in 1966.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_869",
+   "question": "<p>The best form of government that is suitable for heterogeneous society is a</p>",
+   "option": {
+    "a": "<p>Federal system</p>",
+    "b": "<p>Quasi federal system</p>",
+    "c": "<p>Unitary system</p>",
+    "d": "<p>Confederal system</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A federal system shares power between central and regional governments.</p><p>It is suitable for a heterogeneous society.</p><p>A heterogeneous society has many ethnic and cultural groups.</p><p>Power sharing helps reduce conflict and domination.</p><p>It promotes unity and peaceful coexistence.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_875",
+   "question": "<p>Switzerland is a classic example of a country with</p>",
+   "option": {
+    "a": "<p>Federal constitution</p>",
+    "b": "<p>Confederal constitution</p>",
+    "c": "<p>Quasi unitary constitution</p>",
+    "d": "<p>Unitary constitution</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A confederal state is a loose union of independent states.</p><p>Each state keeps most of its power.</p><p>The central government is weak.</p><p>Member states control major functions of government.</p><p>Switzerland operates this system.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_876",
+   "question": "<p>All these are founding members of the organization for African unity except</p>",
+   "option": {
+    "a": "<p>Ghana</p>",
+    "b": "<p>Ethiopia</p>",
+    "c": "<p>Zimbabwe</p>",
+    "d": "<p>Tanzania</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Zimbabwe was not a founding member of the Organization of African Unity.</p><p>The OAU was formed in 1963.</p><p>Zimbabwe was still under colonial rule then.</p><p>It gained independence in 1980.</p><p>So it could not join as a founding member.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_877",
+   "question": "<p>A system of government where the head of state is different from the head of government is known as</p>",
+   "option": {
+    "a": "<p>Parliamentary system</p>",
+    "b": "<p>Unitary system</p>",
+    "c": "<p>Presidential system</p>",
+    "d": "<p>Monarchy</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a parliamentary system, the head of state is different from the head of government.</p><p>The head of state is mostly ceremonial.</p><p>This can be a monarch or president.</p><p>The head of government is the Prime Minister.</p><p>The Prime Minister runs the government.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_881",
+   "question": "<p>Pressure group means</p>",
+   "option": {
+    "a": "<p>Political party</p>",
+    "b": "<p>An association of people who share the same ideology</p>",
+    "c": "<p>Religious groups</p>",
+    "d": "<p>An organization who seeks to  influence the policies of the government</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A pressure group is an interest group.</p><p>It tries to influence government decisions.</p><p>It uses lobbying to reach leaders.</p><p>It may also use propaganda to spread ideas.</p><p>Its goal is to support its interests.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_884",
+   "question": "<p>The major source of financing for local government in Nigeria is</p>",
+   "option": {
+    "a": "<p>Special state grants</p>",
+    "b": "<p>Grants in aid</p>",
+    "c": "<p>Statutory revenue allocation</p>",
+    "d": "<p>Internal revenue generation</p>"
+   },
+   "answer": "d",
+   "solution": "<p>1978 constitution recommended funding from the federation account.</p><p>The allocation of funds from the federal to the local government is the major source of local government finance.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_885",
+   "question": "<p>The major function of the warrant chiefs was to</p>",
+   "option": {
+    "a": "<p>Supervise the local market women</p>",
+    "b": "<p>Stop ritual killing</p>",
+    "c": "<p>Take charge of local administration</p>",
+    "d": "<p>Supervise native courts</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A major function of the warrant Chiefs was to take charge of local administration.</p><p>The chiefs were the heads of the administration of their various communities.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_886",
+   "question": "<p>A form of government in which the few rules for the benefit of all is</p>",
+   "option": {
+    "a": "<p>Diarchy</p>",
+    "b": "<p>Polyarchy</p>",
+    "c": "<p>Autocracy</p>",
+    "d": "<p>Aristocracy</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Aristocracy is a system where a small group rules.</p><p>This group is usually made up of nobles or wealthy people.</p><p>In early ideas, they were seen as the “best” people.</p><p>They were expected to rule with wisdom and fairness.</p><p>Their goal was to serve the good of all.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_887",
+   "question": "<p>In the Hausa/ Fulani pre-colonial political system, the commander of Army of emirate was</p>",
+   "option": {
+    "a": "<p>Hakimi</p>",
+    "b": "<p>Madawaki</p>",
+    "c": "<p>Alkali</p>",
+    "d": "<p>Sarkin fada</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In the Hausa/Fulani system, the Madawaki was the army commander.</p><p>He led soldiers during wars and battles.</p><p>He helped protect the emirate from enemies.</p><p>He also advised the emir on military matters.</p><p>His role was very important for the defense of the state.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_888",
+   "question": "<p>The system of government where the central government is supreme over components is known as</p>",
+   "option": {
+    "a": "<p>Federal</p>",
+    "b": "<p>Confederal</p>",
+    "c": "<p>Unitary</p>",
+    "d": "<p>Cabinet</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A unitary system of government has one central authority.</p><p>All power is controlled by the central government.</p><p>There are no strong independent regional governments.</p><p>The central government is supreme.</p><p>It makes decisions for the whole country.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_889",
+   "question": "<p>Which of the following influenced nationalist movement in Nigeria?</p>",
+   "option": {
+    "a": "<p>Negro Diaspora congress</p>",
+    "b": "<p>National congress of British West Africa</p>",
+    "c": "<p>Pan African congress</p>",
+    "d": "<p>Indian congress party</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The National Congress of British West Africa was formed in 1920.</p><p>It worked to unite British West African colonies.</p><p>It demanded more African participation in government.</p><p>It helped promote political and social reforms.</p><p>It inspired later nationalist movements that led to independence.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_890",
+   "question": "<p>Which of the following served as the electoral college during the election into the constituent Assembly in 1978?</p>",
+   "option": {
+    "a": "<p>Federal electoral commission</p>",
+    "b": "<p>Traditional council</p>",
+    "c": "<p>Local government council</p>",
+    "d": "<p>Local communities</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Local government councils served as the electoral college in 1978.</p><p>They selected members for the Constituent Assembly.</p><p>The Assembly drafted the 1979 Nigerian Constitution.</p><p>This helped Nigeria move to civilian rule.</p><p>It ensured wider representation.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48395",
+   "question": "<p>Who reorganized Nigeria into twelve states in May 1967?</p>",
+   "option": {
+    "a": "<p>General Yakubu Gowon</p>",
+    "b": "<p>Lieutenant-Colonel Ojukwu</p>",
+    "c": "<p>Philip Effiong</p>",
+    "d": "<p>Abubakar Tafawa Balewa</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Yakubu Gowon was the military leader in 1967.</p><p>He created 12 states in Nigeria.</p><p>This was done to reduce regional tension.</p><p>It helped weaken secession threats.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48398",
+   "question": "<p>Professor Ibrahim Gambari was the Special Assistant to the United Nations Secretary General on</p>",
+   "option": {
+    "a": "<p>Security matters</p>",
+    "b": "<p>African affairs</p>",
+    "c": "<p>Political and social matters</p>",
+    "d": "<p>The Economic Commission of Africa</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Ibrahim Gambari worked with the United Nations.</p><p>He handled African-related issues.</p><p>He advised on political matters in Africa.</p><p>His role focused on the continent.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "government",
+   "section": ""
+  }
+ ]
+}

@@ -1,0 +1,808 @@
+{
+ "subject": "government",
+ "year": 2011,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 50,
+ "data": [
+  {
+   "id": "jambpro_government_27327",
+   "question": "<p>The development of attitudes and beliefs about a political system is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Political emancipation</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Political socialization</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Political participation</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Political orientation</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Political socialization is the process of learning political values and beliefs.</p><p>It occurs through family, school, media, and society.</p><p>This shapes individuals’ attitudes and understanding of politics.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27328",
+   "question": "<p>Political behavior is governed by</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Political socialization</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Political ideology</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Political economy</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Political culture</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Political culture refers to shared beliefs and attitudes about politics.</p><p>It shapes how people behave and participate in political activities.</p><p>This makes it a key factor in guiding political behavior.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27329",
+   "question": "<p>In a nation, sovereignty is vested in the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Community</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">State</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Elite</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Electorate</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The state is the body that possesses sovereignty in a country.</span><br></p><p>It has the highest authority to make and enforce laws.</p><p>Other groups like community or electorate only influence, not hold sovereignty.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27330",
+   "question": "<p>Which of the following is a feature of democracy?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Interdependence of states</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">State responsibilities to society</span></p>",
+    "c": "<p>Power vested in minority parties</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Popular consultation</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Popular consultation means citizens take part in decision-making.</p><p>It includes voting and public participation in governance.</p><p>This is a key feature of democracy where people have a say.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27331",
+   "question": "<p>Private ownership of the means of production is central to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Fascism</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Feudalism</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Capitalism</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Communism</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Capitalism is based on private ownership of the means of production and profit-making.</p><p>Individuals or companies control businesses with little government interference.</p><p>This makes capitalism different from communism, fascism, and feudalism.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27332",
+   "question": "<p>A system based on hierarchies of land ownership is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Feudalism</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Totalitarianism</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Communism</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Fascism</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Feudalism was a system based on land ownership and loyalty in medieval Europe.</p><p>Lords gave land to vassals in exchange for services, while peasants worked the land.</p><p>It created a hierarchical society with limited social mobility.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27333",
+   "question": "<p>Which of the following performs quasi-legislative functions?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">The Judiciary</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The Traditional Institutions</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The Civil Service</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The Executive</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The executive mainly implements laws and manages government affairs.</p><p>It can also make rules through orders and regulations.</p><p>These are called quasi-legislative functions because they resemble law-making.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27334",
+   "question": "<p>A major weakness of confederation is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Over-concentration of authority</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Tendency towards secession</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Lack of local independence</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Lack of common currency</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A confederation is a loose union of independent states with a weak central authority.</p><p>Member states can easily withdraw when their interests are not met.</p><p>This often leads to instability and weak unity.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27335",
+   "question": "<p>Members of a parliament are required to report the proceedings of the house to their</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Constituencies</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Local government chairmen</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Traditional rulers</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Political parties</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Members of parliament represent specific constituencies or electoral districts.</p><p>They inform citizens about parliamentary activities and decisions.</p><p>This promotes transparency, accountability, and effective representation.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27336",
+   "question": "<p>Which of the following is a unitary state?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Nigeria</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">India</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">United States of America</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Ghana</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A unitary state has all power concentrated in the central government.</p><p>Ghana operates a unitary system of government.</p><p>Local authorities function under the control of the central government.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27337",
+   "question": "<p>Ending a session of parliament by royal proclamation means the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Expiration of parliament</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Prorogation of parliament</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Adjournment of parliament</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Dissolution of parliament</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Prorogation is the formal ending of a parliamentary session by the executive authority.</p><p>It suspends all legislative activities without ending the parliament.</p><p>Members retain their seats until a new session begins.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27338",
+   "question": "<p>A main feature of the parliamentary system is that</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">The executive consists of all party members</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Judges are drawn from the ruling party</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Electoral commissioners leave at the end of their tenure</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The executive is appointed by the legislature</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a parliamentary system, the executive is part of the legislature.</p><p>Leaders like the Prime Minister are chosen from the majority in parliament.</p><p>The executive is accountable to parliament and depends on its support.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27339",
+   "question": "<p>In a socialist economy, private accumulation of wealth is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Prohibited</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Regulated</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Limited</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Encouraged</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a socialist economy, the state controls production, distribution, and exchange.</p><p>Private accumulation of wealth is limited to promote equality.</p><p>The goal is fair distribution of resources for the benefit of all.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27340",
+   "question": "<p>The earliest classification of constitutions was the work of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Aristotle</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">J.J. Rouseau</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">K.C. Wheare</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Plato</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Aristotle classified governments based on number of rulers and purpose.</p><p>He identified monarchy, aristocracy, and polity as good forms.</p><p>He also noted their corrupt forms as tyranny, oligarchy, and democracy.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27341",
+   "question": "<p>Constitutionalism refers to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">The process of drafting a constitution</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Amendment of an existing constitution</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The process of operating a constitution</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Strict adherence to a constitution</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Constitutionalism means government power comes from and is limited by the constitution.</p><p>All actions of government must follow the rules of the constitution.</p><p>This helps protect rights and prevents abuse of power.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27342",
+   "question": "<p>An advantage of delegated legislation is that</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Much time is saved in the process</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Technical issues are handled by experts</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Ministers and lawmakers work together</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">It hastens the implementation of policy</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Delegated legislation allows experts to handle technical matters.</p><p>This ensures laws are more accurate and detailed.</p><p>It also reduces the workload of parliament.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27343",
+   "question": "<p>One essential duty of a citizen to his state is to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Support the government in power</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Recite the pledge</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Pay his tax</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Encourage other citizens</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Paying taxes is a basic duty of citizens to support government activities.</p><p>It provides funds for services like roads, schools, and hospitals.</p><p>This helps in national development and maintaining stability.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27344",
+   "question": "<p>Franchise in an electoral process means the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Right to vote</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ownership of means of production</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The sovereignty of a nation</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Rights and duties of a citizen</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Franchise means the right of citizens to vote in elections.</p><p>It allows people to choose their leaders and influence government.</p><p>This right is a key part of democracy and citizen participation.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27345",
+   "question": "<p>The type of party system in practice is defined by the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Relationship between the parties and electorate</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Structure of the political parties</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Manner in which the parties operate</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Number of political parties in a country</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A party system is classified by the number of political parties that can gain power.</p><p>It includes single-party, two-party, and multi-party systems.</p><p>The key factor is how many parties can compete and influence governance.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27346",
+   "question": "<p>Pressure groups harmonize different individual concerns through</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Interest formulation</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Interest manipulation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Interest mobilization</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Interest aggregation</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Interest aggregation means combining different demands into one common goal.</p><p>Pressure groups help bring these interests together.</p><p>This makes it easier to influence government decisions.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27347",
+   "question": "<p>Opinion polls are organized to find out the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Benefits derived by people from government</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">People's thought about a particular government policy</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">People's expectations from the government</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Feelings of people about particular issues and policies</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Opinion polls are used to measure the views and feelings of the public.</p><p>They collect data on political, social, and economic issues.</p><p>Their main aim is to reflect general public opinion on various matters.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27348",
+   "question": "<p>In pre-colonial Igboland, autocratic rule was made difficult by the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Fear of dethronement</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Absence of a centralized system of authority</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Pressure from age grades</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Activities of cult societies</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Pre-colonial Igbo society was decentralized with no central ruler.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Governance was done by elders, age grades, and village assemblies.</span></p><p>Decisions were made collectively, which prevented autocratic rule.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27349",
+   "question": "<p>The Yoruba traditional system of government was</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Republican</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Democratic</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Monarchical</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Egalitarian</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Yoruba system was monarchical and led by an Oba.</p><p>The Oba’s power was checked by groups like the Oyomesi and the Ogboni society.</p><p>This ensured balance and prevented absolute rule.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27350",
+   "question": "<p>Under the pre-colonial Sokoto Caliphate system, the next in command to the sultan was the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Alkali</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Galadima</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Madaki</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Waziri</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In the Sokoto Caliphate, the Waziri was the second-in-command to the Sultan.</p><p>He served as the chief adviser and helped manage administration.</p><p>The Waziri ensured the Sultan’s decisions were properly carried out.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27351",
+   "question": "<p>Which of the following societies was classified as acephalous?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Benin</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ibibio</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Igbo</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Ijaw</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Igbo society was acephalous, meaning it had no central ruler or king.</p><p>Decisions were made by elders and councils at the village level.</p><p>This system promoted equality and collective responsibility.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27352",
+   "question": "<p>Indirect rule encouraged</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Communal integration</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Exploitation and oppression</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Inter-communal cooperation</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The rise of nationalism</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Indirect rule was a system where the British governed through local rulers.</p><p>Traditional leaders were used to collect taxes and enforce colonial policies.</p><p>This system often led to exploitation, oppression, and lack of accountability.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27353",
+   "question": "<p>The main achievement of the nationalists in Nigeria was</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Registration of political parties</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Economic liberation of the nation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Political liberation of the nation</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Building the nation</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Nigerian nationalists like Nnamdi Azikiwe, Obafemi Awolowo, and Ahmadu Bello fought for independence.</p><p>Their efforts led to political freedom in 1960.</p><p>This ended British rule and allowed Nigerians to govern themselves.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27354",
+   "question": "<p>The major external factor that promoted nationalism in Nigeria was</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Pan-Africanism</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The Yom-Kippur War</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The Second World War</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Anti-apartheid Movement</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Second World War exposed many Africans to ideas of freedom and equality.</p><p>It also weakened colonial powers and increased nationalist awareness.</p><p>This led to stronger demands for independence across Africa.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27355",
+   "question": "<p>The presidential system of government was introduced in Nigeria with the Constitution of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">1989</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1999</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1960</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1979</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The 1979 Constitution introduced the presidential system in Nigeria.</p><p>Executive power was given to a president as head of state and government.</p><p>This replaced the parliamentary system and started the Second Republic.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27356",
+   "question": "<p>The Action Group crisis of 1963 led to the formation of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">UPP</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">NEPU</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">NPC</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">NCNC</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Action Group crisis was a major political conflict within the Action Group in the Western Region.</p><p>It led to a split between Obafemi Awolowo and Samuel Ladoke Akintola.</p><p>Akintola later formed the Nigerian National Democratic Party.</p><p>The crisis caused instability and contributed to the 1966 military coup.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27357",
+   "question": "<p>Under the 1963 Republican Constitution, the power of judicial review was vested in the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">President</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Chief Justice</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Supreme Court</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Parliament</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Under the 1963 Republican Constitution, the Supreme Court was the highest court.</p><p>It had the power of judicial review to check laws and actions.</p><p>This ensured that all laws followed the constitution.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27358",
+   "question": "<p>The rules and regulations of the civil service are called?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">General Order</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Bureaucratic Order</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Service Order</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Administrative Order</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The rules guiding civil servants in Nigeria are called the General Orders.</p><p>They outline duties, discipline, and ethical standards.</p><p>They also provide guidelines for rights and responsibilities in the service.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27359",
+   "question": "<p>The Code of Conduct Bureau was essentially established to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Reduce corruption in public life</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Protect the rights of public servants</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Enhance probity and accountability in public service</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Ensure the independence of the public service</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Code of Conduct Bureau promotes accountability and integrity among public officials.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It ensures that public officers follow ethical standards in their duties.</span></p><p>This helps maintain transparency and reduce corruption in public service.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27360",
+   "question": "<p>Which of the following political parties was the first to be formed when the ban on politics was lifted in 1978?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">NPP</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">PRP</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">NPN</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">UPN</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>After the ban on political activities was lifted in 1978, several political parties were formed almost at the same time.</p><p>These included the Unity Party of Nigeria, National Party of Nigeria, Nigerian People's Party, and People's Redemption Party.</p><p>The UPN, founded by Obafemi Awolowo, was one of the major parties but not the first.</p><p>All these parties played key roles in Nigeria’s Second Republic politics.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27361",
+   "question": "<p>The principle of federal character was adopted in order to promote equitable allocation of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Positions and appointments among people of various regions</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Appointments between the North and the South</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Opportunities between the males and females</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Revenue between groups in the country</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The federal character principle is in the Nigerian Constitution to ensure fair representation.</p><p>It promotes inclusion of different ethnic, regional, and religious groups.</p><p>This helps prevent domination by any one group and strengthens national unity.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27362",
+   "question": "<p>The component units of the Nigerian Federation comprises</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">National assembly, military, police and civil service</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Constituency, ward, emirate and chiefdom</span></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Federal, state, local government and federal capital territory</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Federal capital territory, national assembly, supreme court and civil service</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Nigeria operates a federal system with three levels of government: federal, state, and local governments.</p><p>The Federal Capital Territory (Abuja) is controlled directly by the federal government.</p><p>This structure helps distribute power and ensure effective administration across the country.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27363",
+   "question": "<p>In Nigeria, privatization and commercialization policies were introduced to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Hand over the control of commercial ventures to citizens</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Increase the asset base of government</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Divest government major control of commercial ventures</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Allow government control of the private sector</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Privatization and commercialization reduce government control in businesses.</p><p>They encourage private ownership and profit-driven management.</p><p>This improves efficiency, productivity, and economic growth.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27364",
+   "question": "<p>An example of a public corporation in Nigeria is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">National Universities Commission</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Nigerian Television Authority</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">National Population Commission</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">First Bank Of Nigeria</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A public corporation is owned and controlled by the government to provide essential services.</p><p>Nigerian Television Authority is an example of a public corporation.</p><p>It operates under government control to provide broadcasting services.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27365",
+   "question": "<p>Following the reform of the Native Authority system in Northern Nigeria, traditional rulers became</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Council</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Chief-and-Council</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Prefects</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Chief-in-Council</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Native Authority system was reformed to modernize traditional governance.</p><p>It reduced the absolute power of rulers and introduced councils.</p><p>This led to the chief-in-council system where decisions are shared.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27366",
+   "question": "<p>Under whose regime were Akwa Ibom and Katsina States created?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Gen Murtala Muhammed</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Gen Ibrahim Babangida</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Gen Sani Abacha</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Gen Yakubu Gowon</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Akwa Ibom State and Katsina State were created in 1987.</p><p>This was done during the regime of Ibrahim Babangida.</p><p>The aim was to improve administration and bring government closer to the people.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27367",
+   "question": "<p>Under the 1999 Constitutions of the Federal Republic of Nigeria, the appointment and posting of members of election tribunal on the elections conducted by INEC is the responsibility of the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Chairman, Independent National Electoral Commission</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">President of Nigeria</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Chief Justice of Nigeria</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">President, Court of Appeal</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Under the 1999 Constitution, the President of the Court of Appeal appoints and posts election tribunal members.</p><p>This helps ensure independence and fairness in handling election disputes.</p><p>Election tribunals deal with cases arising from elections conducted by the Independent National Electoral Commission.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27368",
+   "question": "<p>Rhodesia was the former name of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Zimbabwe</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Swaziland</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Zambia</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Namibia</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Rhodesia was the former name of Zimbabwe.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The name came from Cecil Rhodes.</span></p><p>It became Zimbabwe in 1980 after gaining independence.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27369",
+   "question": "<p>The adoption of non-alignment as a principle of Nigeria's foreign policy was aimed at</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Promoting Nigeria's leadership aspiration in Africa</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Attaining equal status with the world powers</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Fulfilling a basic requirement for acceptance in the UN Security Council</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Insulating Nigeria against having to take side in the Cold War</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Nigeria adopted non-alignment to avoid joining either the US or USSR blocs.</p><p>This helped Nigeria maintain independence in foreign policy decisions.</p><p>It allowed focus on national interest and development.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27370",
+   "question": "<p>In 1979, the non-aligned member states were</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">21</p>",
+    "b": "<p>27</p>",
+    "c": "<p>19</p>",
+    "d": "<p>None of the above</p>"
+   },
+   "answer": "d",
+   "solution": "<p>By 1979, the Non-Aligned Movement had about 94 member states.</p><p>It was formed in 1961 by countries that chose not to align with the US or USSR.</p><p>Its membership increased as newly independent nations joined.</p><p>The movement focused on neutrality, peace, and cooperation among developing countries.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27371",
+   "question": "<p>Which of the following was the secretary general of OPEC?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Jibril Aminu</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Aret Adams</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Dalhatu Bayero</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Rilwan Lukwan</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Rilwanu Lukman served as Secretary General of Organization of the Petroleum Exporting Countries.</p><p>He held the position from 1986 to 1989 and later as Acting Secretary General in 2009.</p><p>He also served as Nigeria’s Minister of Petroleum Resources and contributed to oil policy.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27372",
+   "question": "<p>Which of the following countries pioneered the idea of ECOWAS alongside Nigeria?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Liberia</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Togo</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Cote d'Ivoire</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Mali</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Economic Community of West African States was founded in 1975 to promote economic integration.</p><p>It was initiated by Yakubu Gowon and Gnassingbé Eyadéma.</p><p>The aim was to boost trade and cooperation among West African countries.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27373",
+   "question": "<p>Which of the following international organizations were in existence before the Second World War?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">The UNO</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The OAU</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The League of Nations</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The ECOWAS</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The League of Nations was created after World War I to promote peace.</p><p>It was the first major international body for maintaining global cooperation.</p><p>It later failed and was replaced by the United Nations in 1945.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27374",
+   "question": "<p>The organ of the United Nations responsible for the approval of its annual budget is the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Secretariat</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Security Council</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">General Assembly</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Economic and Social Council</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The United Nations General Assembly is the main decision-making organ of the UN.</p><p>It approves the UN’s annual budget and includes all member states.</p><p>Each country has one vote, ensuring equal representation.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_27375",
+   "question": "<p>Each member state is represented on the Board of Governors of OPEC for a period of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2 years</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3 years</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4 years</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1 year</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Organization of the Petroleum Exporting Countries has a Board of Governors that manages its affairs.</p><p>Each member country is represented on the Board for a period of two years.</p><p>The Board makes decisions on policy, budget, and overall strategy.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_28128",
+   "question": "<p>The main function of public opinion is to</p>",
+   "option": {
+    "a": "<p>Change the policy of government</p>",
+    "b": "<p>Provide direction for public policy</p>",
+    "c": "<p>Support the policy of government</p>",
+    "d": "<p>Indoctrinate the people</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Public opinion represents the views of the general population.</p><p>It helps guide government in making policies that reflect people’s needs.</p><p>Its main role is to influence direction, not enforce decisions directly.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "government",
+   "section": ""
+  }
+ ]
+}

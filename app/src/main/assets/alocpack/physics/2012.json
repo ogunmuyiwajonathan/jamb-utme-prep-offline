@@ -1,0 +1,216 @@
+{
+ "subject": "physics",
+ "year": 2012,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 13,
+ "data": [
+  {
+   "id": "jambpro_physics_24150",
+   "question": "<p>Dispersion of white light is the ability of white light to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">penetrate air, water and glass</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">move in a straight line</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">move around corners</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">separate to its component colours</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Dispersion of white light refers to the phenomenon where white light splits into its constituent colors (red, orange, yellow, green, blue, indigo, violet) when it passes through a medium like a glass prism.</p><p> This happens because different colors of light travel at different speeds when they pass through a medium other than vacuum.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24167",
+   "question": "<p>A particle carrying a charge of 1. 0 x 10<sup>-8</sup>C enters a magnetic field at 3.0x 10<sup>-2</sup> ms <sup>-1</sup> at right angles to the field.</p><p> If the force on this particle is 1.8 x 10<sup>-8</sup>N, </p><p>what is the magnitude of the field?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">6.0 x 10<sup>-1</sup>T</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6.0 x 10T</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">6.0 x 10<sup>-3</sup>T</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">6.0 x 10<sup>-4</sup>T</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use formula:</p><p>F = Bqv</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">B = F / qv</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F = 1.8 × 10⁻⁸ N</span></p><p>q = 1.0 × 10⁻⁸ C</p><p>v = 3.0 × 10⁻² ms⁻¹</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">B = (1.8 × 10⁻⁸) / (1.0 × 10⁻⁸ × 3.0 × 10⁻²)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1.8 × 10⁻⁸ / 3.0 × 10⁻¹⁰</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0.6 × 10²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 6.0 × 10¹ T</span></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24178",
+   "question": "<p>Calculate the temperature change when 500J of heat is supplied to 100g of water</p>",
+   "option": {
+    "a": "<p>12.1<sup>o</sup>C</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2.1<sup>o</sup>C</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.2<sup>o</sup>C</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.1<sup>o</sup>C</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use formula:</p><p>Q = mcθ</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q = 500 J</span></p><p>m = 100 g = 0.1 kg</p><p>c = 4200 Jkg⁻¹°C⁻¹</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">500 = 0.1 × 4200 × θ</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ = 500 / 420</span></p><p>= 1.2°C</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24180",
+   "question": "<p>The equation of a wave traveling in a horizontal direction is expressed as y = 15 sin 2/5 (60t - x) what is its wave length</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">60m</p>",
+    "b": "<p>15m</p>",
+    "c": "<p>5m</p>",
+    "d": "<p>2m</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Standard wave equation:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = A sin 2π(ft - x/λ)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p>y = 15 sin (2π/5)(60t - x)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Comparing with standard form:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2π/λ = 2π/5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">λ = 5 m</span></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24182",
+   "question": "<p>A glass block of thickness 10cm is placed on an object. </p><p>If an observer views the object vertically, the displacement of the object is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;3.33cm</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">5.00cm</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">6.67cm</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">8.50cm</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Real depth = 10 cm</p><p>Refractive index of glass = 1.5</p><p>Apparent depth = 10 / 1.5</p><p>= 6.67 cm</p><p>Displacement = 10 - 6.67</p><p>= 3.33 cm</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24183",
+   "question": "<p>The current output from of an a.c. source is given as I = 10 sin to t. </p><p>The d.c equivalent of the current is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">5.0A</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">7.1A</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">10.0A</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">14.1A</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>For alternating current:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I(rms) = I₀ / √2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I₀ = 10 A</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I(rms) = 10 / √2</span></p><p>= 10 / 1.414</p><p>≈ 7.1 A</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24185",
+   "question": "<p>A piece of radioactive material contains 1000 atoms. If its half -life is 20seconds, the time taken for 125 atoms to remain is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">20 seconds</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">40 seconds</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">60 seconds</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">80 seconds</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24187",
+   "question": "<p>From the velocity time graph, which of the following quantities CANNOT be determined?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">deceleration</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Initial velocity</span><br></p>",
+    "c": "<p>t<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">otal distance travelled</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">initial acceleration</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The initial acceleration is the rate of change of velocity at the beginning of the motion.</p><p>From the graph, there is no change in velocity at the beginning (it is constant at 60 m/s), indicating the initial acceleration is zero or cannot be determined from the graph since the graph shows only constant velocity.</p><p>The quantity that cannot be determined from the graph is:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Initial acceleration</span></p>",
+   "image": "images/jambpro_physics_82c3ec831f3dc652.jpg",
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24188",
+   "question": "<p>Calculate the work done when particles moves from x=0cm to x = 80cm</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">1200J</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">2400J</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">6000J</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">7000J</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_physics_670f7a8743c747e4.jpg",
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24189",
+   "question": "<p>The diagram shows a wooden block just about to slide down an incline plane whose inclination to the horizontal is oc. </p><p>The coefficient of frictional force between the block and plane is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">sin oc</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">tan oc</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">cot oc</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">cos oc</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_physics_cfd6d05d07e4e318.jpg",
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24190",
+   "question": "<p>Six identical cells each of e.m.f 2V, are connected according to the diagram. The effective e.m.f of the cell is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0V</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">4V</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">6V</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">12V</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>In the diagram, two of the six cells are connected the wrong way round, so each of them cancels one forward cell. Net e.m.f = (4 x 2 V) - (2 x 2 V) = 4 V.</p>",
+   "image": "images/jambpro_physics_9ef1dd8908a03cde.jpg",
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_28473",
+   "question": "<p>I. Diameter of a small ball bearing.</p><p>II. Thickness of a pieces of paper.</p><p>III. Diameter of a measuring cylinder.</p><p>IV. Length of a piece of wire.</p><p>Which of the above can be measured using a micrometer screw gauge?</p>",
+   "option": {
+    "a": "<p>I, II and IV only .</p>",
+    "b": "<p>I and II only</p>",
+    "c": "<p>II and III only</p>",
+    "d": "<p>III and IV only</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Of all the instruments used in measuring length,the micrometer screw gauge has the highest reading accuracy (0.01 mm), and is therefore used in measuring very small length such as diameter of a small ball bearing, and thickness of a piece of paper.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_24179",
+   "question": "The quantity of heat energy required to melt completely 1 kg of ice at - 30 o C is  [latent heat of fusion = 3.5 x 10 5 Jkg  -1 , specific heat capacity of ice = 2.1x10 3 Jkg -1K  -1 ]",
+   "option": {
+    "a": "<p>4.13x10 6 J</p>",
+    "b": "<p>4.13x10<sup>5</sup>J</p>",
+    "c": "<p>3.56x10 4 J</p>",
+    "d": "<p>3.56x10 2 J</p>"
+   },
+   "answer": "b",
+   "solution": "Heat is needed to:   Raise the ice temperature from -30°C to 0°C   Melt the ice completely   Use formula:   Q = mcθ + mL   m = 1 kg   c = 2.1 × 10³ Jkg⁻¹K⁻¹  θ = 30°C  L = 3.5 × 10⁵ Jkg⁻¹   Q = (1 × 2.1 × 10³ × 30) + (1 × 3.5 × 10⁵)   = 6.3 × 10⁴ + 3.5 × 10⁵  = 4.13 × 10⁵ J",
+   "image": null,
+   "examyear": "2012",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

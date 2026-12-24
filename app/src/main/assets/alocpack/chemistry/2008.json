@@ -1,0 +1,696 @@
+{
+ "subject": "chemistry",
+ "year": 2008,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 43,
+ "data": [
+  {
+   "id": "jambpro_chemistry_41595",
+   "question": "<p>The atom of an element X is represented as <sup>Y</sup><sub>Z</sub>X&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The basic chemical properties of X depends on the value of</span></p>",
+   "option": {
+    "a": "<p>Y</p>",
+    "b": "<p>Z</p>",
+    "c": "<p>Y - Z</p>",
+    "d": "<p>Z - Y</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In the notation <sup>Y</sup><sub>Z</sub>&nbsp;X</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Y = mass number (total number of protons + neutrons)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Z = atomic number (number of protons)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The chemical properties of an element are determined by the number of protons, because this equals the number of electrons in a neutral atom, and electrons participate in chemical reactions.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Neutrons (Y – Z) only affect the mass and stability of the atom, not its chemical behavior.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41597",
+   "question": "<p>The diagram above represent the electron sub-level for</p>",
+   "option": {
+    "a": "<p>Carbon</p>",
+    "b": "<p>Nitrogen</p>",
+    "c": "<p>Oxygen</p>",
+    "d": "<p>Flourine</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The number of arrows indicates the number of electrons. Since the atomic number of oxygen is 8, the element is oxygen.</p>",
+   "image": "images/jambpro_chemistry_f7953daef42f0492.png",
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41599",
+   "question": "<p>In the periodic table, the electrical and thermal conductivities are properties of elements that</p>",
+   "option": {
+    "a": "<p>Decrease across the period and increase down the group</p>",
+    "b": "<p>Increase across the period and decrease down the group</p>",
+    "c": "<p>Decrease across the period and down the group</p>",
+    "d": "<p>Increase across the period and down the group</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Electrical and thermal conductivities are typical properties of metals.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">As you move across a period (from left to right) on the periodic table, the elements become less metallic (more non-metallic), and therefore, their electrical and thermal conductivities decrease. This is because metals (which are typically on the left) are good conductors, while non-metals (on the right) are poor conductors.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">As you move down a group (from top to bottom), the metallic character increases, and elements tend to have more delocalized electrons that can move more freely, making them better conductors of heat and electricity. This means conductivities increase down the group.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41603",
+   "question": "<p><sup>23</sup><sub>11</sub>Na+10n→<sup>24</sup><sub>11</sub>Na<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The reaction above is an example of</span></p>",
+   "option": {
+    "a": "<p>Nuclear fission</p>",
+    "b": "<p>Nuclear fusion</p>",
+    "c": "<p>Artificial transmutation</p>",
+    "d": "<p>Beta decay</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Artificial transmutation. It is an artificially induced nuclear reaction caused by the bombardment of a nucleus with subatomic particles or small nuclei. It is also called artificial radioactivity.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41604",
+   "question": "<p>Air boiled out of water as steam is richer in</p>",
+   "option": {
+    "a": "<p>Nitrogen and oxygen</p>",
+    "b": "<p>Carbon (IV) oxide and oxygen</p>",
+    "c": "<p>Noble gases and carbon (IV) oxide</p>",
+    "d": "<p>Oxygen and noble gases</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Air boiled out of water as steam is richer in carbon(IV)oxide and oxygen.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41606",
+   "question": "<p>In the course of purifying water for town supply the water is passed through large settlings tanks, containing sodium aluminate (III) to remove?</p>",
+   "option": {
+    "a": "<p>Large particles</p>",
+    "b": "<p>Germs</p>",
+    "c": "<p>Fine particles</p>",
+    "d": "<p>Odour</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In town water treatment, sodium aluminate (often used alongside/like alum-type coagulants) helps with coagulation and flocculation.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It makes very tiny suspended particles (fine clay, silt, colloids) stick together into bigger clumps called flocs.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Those bigger flocs become heavy enough to settle at the bottom of the settling tank, so they can be removed.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41609",
+   "question": "<p>When a few drops of water is added to a blue anhydrous cobalt (II) chloride, the colour changes to</p>",
+   "option": {
+    "a": "<p>White</p>",
+    "b": "<p>Pink</p>",
+    "c": "<p>Red</p>",
+    "d": "<p>Blue</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Blue anhydrous cobalt(II) chloride turns pink when water is added because it becomes the hydrated form.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">That colour change is why cobalt(II) chloride paper is used to test for the presence of water.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41611",
+   "question": "<p>The vulcanizer's solution is prepared by dissolving rubber in</p>",
+   "option": {
+    "a": "<p>Ethanol</p>",
+    "b": "<p>Kerosine</p>",
+    "c": "<p>Benzene</p>",
+    "d": "<p>Petrol</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Vulcanizer’s solution is made by dissolving rubber in an organic solvent, and benzene is the standard solvent used for this in basic chemistry questions.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ethanol is too polar to dissolve rubber well, and kerosene/petrol are not the expected laboratory solvent answer here.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41614",
+   "question": "<p>117.0g of sodium chloride was dissolved in 1.0dm3 of distilled water at 25°C. Determine the solubility in mol dm-3 of sodium chloride at that temperature</p><p>[Na = 23, Cl = 35.5]</p>",
+   "option": {
+    "a": "<p>1.0</p>",
+    "b": "<p>2.0</p>",
+    "c": "<p>3.0</p>",
+    "d": "<p>4.0</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Molar mass of NaCl = 23 + 35.5 = 58.5 g/mol.</p><p>Number of moles in 117.0 g = 117.0 ÷ 58.5 = 2.0 mol.</p><p>Volume = 1.0 dm³, so concentration (solubility) = 2.0 mol ÷ 1.0 dm³ = 2.0 mol dm⁻³.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41617",
+   "question": "<p>The uncovered raw food that is sold along major roads is likely to contain some amounts of</p>",
+   "option": {
+    "a": "<p>Pb</p>",
+    "b": "<p>Cu</p>",
+    "c": "<p>Ag</p>",
+    "d": "<p>Na</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Uncovered raw food sold along major roads can pick up lead (Pb) from dust and vehicle-related emissions that settle on the food.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cu, Ag, and Na are not the typical roadside contamination concern compared to lead.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41624",
+   "question": "<p>0.05 mol dm-3 HCl is neutralized by 25 cm3 NaOH. If the volume of acid used is 32.00cm<sup>3</sup> what is the concentration of the base</p>",
+   "option": {
+    "a": "<p>0.016 mol dm<sup>-3</sup></p>",
+    "b": "<p>0.032 mol dm<sup>-3</sup></p>",
+    "c": "<p>0.039 mol dm<sup>-3</sup></p>",
+    "d": "<p>0.064 mol dm<sup>-3</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Moles of HCl = 0.05 x 32/1000 = 0.0016 mol = moles of NaOH (1:1). Concentration of NaOH = 0.0016/0.025 = 0.064 mol dm-3.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41626",
+   "question": "<p>Insoluble salts can be prepared by?</p>",
+   "option": {
+    "a": "<p>Titrating an alkali against an appropriate acid</p>",
+    "b": "<p>Reacting an acid with trioxocarbonate (IV) salt</p>",
+    "c": "<p>Directing combination of the elements which make up the salt</p>",
+    "d": "<p>Mixing two soluble compounds containing the metallic radical and the acidic radical</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Insoluble salts are usually prepared by the precipitation method: you mix two soluble salt solutions so that their ions combine to form an insoluble solid (precipitate), then you filter and dry it.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_41630",
+   "question": "<p>What is the IUPAC nomenclature of the compound NaCIO?</p>",
+   "option": {
+    "a": "<p>Sodium oxochlorate (I)</p>",
+    "b": "<p>Sodium chloro (I) oxide</p>",
+    "c": "<p>Sodium monooxochlorate (II)</p>",
+    "d": "<p>Sodium chloro (I) monoxide</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In NaClO, the anion is CIO<sup>-</sup>&nbsp;(hypochlorite), where oxygen is -2 so the chlorinr is +1.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In IUPAC “oxo” naming, that is oxochlorate(I), and with Na⁺ it becomes sodium oxochlorate(I).</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41638",
+   "question": "<p>NH<sub>3</sub>(g)+HCl(g)→NH<sub>4</sub>Cl<sub>(s)</sub></p><p>&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The entropy change in the system above is</span></p>",
+   "option": {
+    "a": "<p>Positive</p>",
+    "b": "<p>Zero</p>",
+    "c": "<p>Negative</p>",
+    "d": "<p>Interminate</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Two gases combine to form a solid, so the disorder (number of accessible microstates) in the system decreases.</p><p>Gases have much higher entropy than solids because their particles move freely and occupy much more volume.</p><p>So the system’s entropy change,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔS&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">system</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, is negative.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48147",
+   "question": "<p>300cm<sup>3</sup> of gas has a pressure of 800 mmHg. If the pressure is reduced to 650 mmHg.</p><p> find its volume</p>",
+   "option": {
+    "a": "<p>243.75 cm<sup>3</sup></p>",
+    "b": "<p>369.23 cm<sup>3</sup></p>",
+    "c": "<p>738.46 cm<sup>3</sup></p>",
+    "d": "<p>1733.36 cm<sup>3</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Using Boyle’s law:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P₁V₁ = P₂V₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substitute:</span></p><p>800 × 300 = 650 × V₂</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Solve:</span></p><p>V₂ = (800 × 300) ÷ 650</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 240000 ÷ 650 </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">≈ 369.2 cm³</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48148",
+   "question": "<p>The type of isomerism shown by cis- and trans- isomers is</p>",
+   "option": {
+    "a": "<p>Optical isomerism</p>",
+    "b": "<p>Positional isomerism</p>",
+    "c": "<p>Functional isomerism</p>",
+    "d": "<p>Geometrical isomerism</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Cis- and trans- isomers have the same atoms and formula but different arrangement in space.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They occur when rotation is restricted, usually around a double bond.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In “cis”, similar groups are on the same side, while in “trans”, they are on opposite sides.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This difference in position is not about structure or function but about geometry.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So it is called geometrical isomerism.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48150",
+   "question": "<p>Detergents are manufactured with straight hydrocarbon chains so as to make them</p>",
+   "option": {
+    "a": "<p>Soluble</p>",
+    "b": "<p>Biodegradable</p>",
+    "c": "<p>Cheaper</p>",
+    "d": "<p>Foamy</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Detergents are manufactured with straight hydrocarbon chains to ensure they are soluble in water. </p><p>The hydrophobic (non-polar) tail of the detergent molecule interacts with oils and grease</p><p>while the hydrophilic (polar) head interacts with water, allowing the detergent to emulsify and remove oils.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48152",
+   "question": "<p>The catalyst used in the contact process for the manufacture of tetraoxosulphate (VI) acid is</p>",
+   "option": {
+    "a": "<p>Manganes (IV) oxide</p>",
+    "b": "<p>Manganese (ll) tetraoxosulphate (VI)</p>",
+    "c": "<p>Vanadium (V) oxide</p>",
+    "d": "<p>Iron metal</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In the Contact Process for the manufacture of tetraoxosulphate (VI) acid (H₂SO₄), vanadium (V) oxide (V₂O₅) is used as a catalyst.</p><p> It facilitates the oxidation of sulfur dioxide (SO₂) to sulfur trioxide (SO₃) by providing an effective surface for the reaction at high temperatures.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48153",
+   "question": "<p>Choose the correct option from the structure above</p>",
+   "option": {
+    "a": "<p>A</p>",
+    "b": "<p>B</p>",
+    "c": "<p>C</p>",
+    "d": "<p>D</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Alcohols undergo dehydration to form alkenes by eliminating water, with the help of a strong acid or heat.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the case of a simple alcohol with a substituted group, the alkene formed will</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> follow Zaitsev's Rule, where the most substituted alkene is the major product.</span></p>",
+   "image": "images/jambpro_chemistry_ffbfa7108623b266.png",
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48154",
+   "question": "<p>Use the diagram to answer this question.</p><p> The colour of the fountain water is</p>",
+   "option": {
+    "a": "<p>Blue</p>",
+    "b": "<p>Orange</p>",
+    "c": "<p>Red</p>",
+    "d": "<p>Yellow</p>"
+   },
+   "answer": "c",
+   "solution": "<p>If the fountain experiment involves the dissolution of hydrogen chloride (HCl) in water, </p><p>and you're looking for the color change, the color of the water might depend on any indicator that was used.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If litmus paper was used, the water would turn red because HCl is acidic.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If another indicator was used (such as bromothymol blue), the color could vary depending on the pH.</span></p>",
+   "image": "images/jambpro_chemistry_e19bfd33cfd8deff.png",
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48155",
+   "question": "<p>Use the diagram to answer this question. </p><p>The gas that can be used to demonstrate the experiment is</p>",
+   "option": {
+    "a": "<p>Hydrogen chloride</p>",
+    "b": "<p>Hydrogen sulphide</p>",
+    "c": "<p>Nitrogen(ll)oxide</p>",
+    "d": "<p>Dinitrogen (l) oxide</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Hydrogen chloride; main reason for using it to demonstrate fountain experiment because of its high solubility in water.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the fountain experiment, hydrogen chloride gas is passed through water</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">where it dissolves rapidly to form hydrochloric acid (HCl in aqueous form). </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This creates the characteristic \"fountain\" effect because the gas dissolves in the water, </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">leading to a rise in the liquid level inside the flask due to the continuous absorption of HCl.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> The high solubility of HCl in water allows for this dramatic demonstration.</span></p>",
+   "image": "images/jambpro_chemistry_e19bfd33cfd8deff.png",
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48156",
+   "question": "<p>Polyvinyl chloride is used in the production of</p>",
+   "option": {
+    "a": "<p>Glass</p>",
+    "b": "<p>Alloy</p>",
+    "c": "<p>Pipes</p>",
+    "d": "<p>Ceramics</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Polyvinyl chloride (PVC) is widely used in the production of pipes due to its durability, resistance to chemicals, and ease of processing. </p><p>It is commonly used for plumbing, drainage systems, and other applications that require a strong, corrosion-resistant material.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48157",
+   "question": "<p>The product obtained when a mixture of benzene vapour and hydrogen are passed over nickel catalyst at 180ºC is</p>",
+   "option": {
+    "a": "<p>Cyclohexane</p>",
+    "b": "<p>Cyclopentane</p>",
+    "c": "<p>&nbsp;n- hexane</p>",
+    "d": "<p>n - pentane</p>"
+   },
+   "answer": "a",
+   "solution": "<p>When benzene vapour is passed with hydrogen over a nickel catalyst at about 180 °C, it undergoes catalytic hydrogenation.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The three π-bonds in benzene are reduced and the ring becomes fully saturated.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So the product is cyclohexane (C₆H₁₂).</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48158",
+   "question": "<p>Reduction of alkanones with LialH4 produces</p>",
+   "option": {
+    "a": "<p>Primary alkanols</p>",
+    "b": "<p>Secondary alkanols</p>",
+    "c": "<p>Tertiary alkanols</p>",
+    "d": "<p>Polyhydric alkanols</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The reduction of alkanones (also known as ketones) with LiAlH₄ (lithium aluminium hydride) produces secondary alcohols. </p><p>This is because ketones have two alkyl groups attached to the carbonyl group</p><p> and reduction with LiAlH₄ adds hydrogen to the carbonyl carbon, </p><p>resulting in the formation of a secondary alcohol.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48159",
+   "question": "<p>Reduction of nitroalkanes, nitrites and amides is a route for the preparation of</p>",
+   "option": {
+    "a": "<p>Amines&nbsp;</p>",
+    "b": "<p>Alkenes</p>",
+    "c": "<p>Polymers</p>",
+    "d": "<p>Detergents</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The reduction of nitroalkanes, nitrites, and amides typically results in the formation of amines.</p><p> During the reduction process, these compounds are transformed into amines (such as primary, secondary, or tertiary amines) </p><p>by adding hydrogen or using reducing agents. This is a common route in organic synthesis.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48161",
+   "question": "<p>A hydrocarbon X with a molar mass of 26 consists of 92.3% carbon.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What is its molecular formular?</span></p>",
+   "option": {
+    "a": "<p>C<sup>2</sup>H<sub>2</sub></p>",
+    "b": "<p>C<sub>3</sub> H<sub>3</sub></p>",
+    "c": "<p>C<sub>4&nbsp;</sub>H<sub>4</sub></p>",
+    "d": "<p>C<sub>5</sub>H<sub>5</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Assume 100 g of compound.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Carbon = 92.3 g, Hydrogen = 7.7 g.</span></p><p>Moles: C = 92.3/12 ≈ 7.69, H = 7.7/1 = 7.7.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ratio ≈ 1 : 1 → empirical formula = CH.</span></p><p>Empirical mass = 13.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass = 26, so multiplier = 26/13 = 2.</span></p><p>Molecular formula = C₂H₂.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48162",
+   "question": "<p>The IUPAC nomenclature for the structure is</p>",
+   "option": {
+    "a": "<p>2, 3 - dichloro - 4, 4, 5 - trimethyl pent - 2 - ene</p>",
+    "b": "<p>&nbsp;4, 5 - dichloro - 2, 3 - dimethyl hex - 2 - ene</p>",
+    "c": "<p>&nbsp;2, 3 - dichloro - 4, 4 - dimethyl hex - 2- ene</p>",
+    "d": "<p>2, 3 dichloro - 2, 2 - dimethyl hex - 2 - ene</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The longest carbon chain in the compound is the hex-2-ene.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Counting all the attachments, the IUPAC nomenclature of the compound is 2,3 - dichloro-4,4- dimethyl hex-2-ene.</span></p>",
+   "image": "images/jambpro_chemistry_1dfe1442300d2042.png",
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48163",
+   "question": "<p>If glucose is heated with concentration tetraoxosulphate (VI) acid, it will be dehydrated to</p>",
+   "option": {
+    "a": "<p>Carbon</p>",
+    "b": "<p>Carbon (IV) oxide</p>",
+    "c": "<p>Ethene</p>",
+    "d": "<p>Ethanol</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When glucose is heated with concentrated tetraoxosulphate (VI) acid (sulfuric acid)</p><p> it undergoes dehydration, leading to the formation of carbon (IV) oxide (CO₂) and carbon (charred residue). </p><p>The acid removes water (H₂O) molecules from glucose, resulting in the formation of carbon dioxide and a black carbon residue</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48164",
+   "question": "<p>If the silver mirror test is positive, it indicates the presence of an</p>",
+   "option": {
+    "a": "<p>Alkyne</p>",
+    "b": "<p>Alkanol</p>",
+    "c": "<p>Alkanone</p>",
+    "d": "<p>Alkanal</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The silver mirror test (Tollens' test) is used to detect aldehydes (alkanals).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A positive result occurs when the aldehyde group reduces the Tollens' reagent (a solution of silver nitrate in ammonia) </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">to form a silver mirror on the surface of the test tube, indicating the presence of an alkanal.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48165",
+   "question": "<p>The most common ores of iron include</p>",
+   "option": {
+    "a": "<p>Haematite, malachite and limonite</p>",
+    "b": "<p>Chalcocite, calamine and bornite</p>",
+    "c": "<p>Magnetite, haematite and limonite</p>",
+    "d": "<p>Magnetite, chalcocite and bornite</p>"
+   },
+   "answer": "c",
+   "solution": "<p>These are the most common ores of iron:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Magnetite (Fe₃O₄): A magnetic iron ore.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Haematite (Fe₂O₃): A common and important iron ore.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Limonite (FeO(OH)·nH₂O): An iron oxide-hydroxide ore.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48167",
+   "question": "<p>Leads is used for making bullets and lead shots because of its</p>",
+   "option": {
+    "a": "<p>Resistance to corrosion</p>",
+    "b": "<p>Low melting point</p>",
+    "c": "<p>High density</p>",
+    "d": "<p>Flexibility</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Lead is used for making bullets and lead shots primarily because of its high density</p><p>which gives them the ability to carry more mass in a small volume, making them more effective for their purpose. </p><p>The high density also allows for better penetration and impact.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48168",
+   "question": "<p>When a solution of ammonium trioxocarbonate (IV) is added to a solution of an unknown salt</p><p>a white precipitate which is soluble in dilute hydrochloric acid but insoluble in ethanoic acid is formed.</p><p> This indicates the presence of</p>",
+   "option": {
+    "a": "<p>Ca<sup>2+</sup></p>",
+    "b": "<p>Na<sup>+</sup></p>",
+    "c": "<p>Zn<sup>2+</sup></p>",
+    "d": "<p>K<span style=\"font-size: 10.5px;\"><sup>+</sup></span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>When a solution of ammonium trioxocarbonate (IV)&nbsp;</p><p>[NH<sub>4</sub>CO<sub>3</sub>]is added to a solution containing Ca²⁺ ions, calcium carbonate (CaCO₃) is formed as a white precipitate.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The key information is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Soluble in dilute hydrochloric acid: Calcium carbonate reacts with hydrochloric acid to form</span></p><p>calcium chloride, water, and carbon dioxide, dissolving in the process.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Insoluble in ethanoic acid: Calcium carbonate does not dissolve in ethanoic (acetic) acid, as it is not reactive enough with this weak acid.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48169",
+   "question": "<p>Which of the following compounds of trioxonitrate (V) will decompose to give dinitrogen (i) oxide and water when heated?</p>",
+   "option": {
+    "a": "<p>NaNO<sub>3</sub></p>",
+    "b": "<p>Zn(NO<sub>3</sub>)<sub>2</sub></p>",
+    "c": "<p>Cu(NO<sub>3</sub>)<sub>2</sub></p>",
+    "d": "<p>NH<sub>4</sub>NO<sub>3</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Ammonium nitrate (NH₄NO₃) decomposes when heated to produce dinitrogen monoxide (N₂O) and water. The reaction is:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NH4​NO3​→N2O+2H2​O</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">On the other hand, sodium nitrate (NaNO₃), zinc nitrate (Zn(NO₃)₂), </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and copper nitrate (Cu(NO₃)₂) decompose to produce nitrogen oxides like NO₂ or N₂O₄ when heated, not dinitrogen monoxide.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48170",
+   "question": "<p>The substance that is used in the steel industry for the removal of carbon, sulphur and phosphorus impurities from pig iron is</p>",
+   "option": {
+    "a": "<p>Oxygen</p>",
+    "b": "<p>Chlorine</p>",
+    "c": "<p>Nitrogen</p>",
+    "d": "<p>Hydrogen</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the steel industry, oxygen is used in processes like the Bessemer process and basic oxygen steelmaking </p><p>to oxidize and remove impurities like carbon, sulfur, and phosphorus from pig iron. </p><p>Oxygen reacts with these impurities to form gases like CO₂ and sulfur dioxide (SO₂), which are then removed.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48171",
+   "question": "<p>The rate of a reaction usually decreases with a decrease in the concentration of reactants because</p>",
+   "option": {
+    "a": "<p>Kinetic energy decrease</p>",
+    "b": "<p>Temperature increase</p>",
+    "c": "<p>Speed increases</p>",
+    "d": "<p>Reactants collision decrease</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The rate of a chemical reaction depends on the frequency of collisions between reactant molecules. </p><p>As the concentration of reactants decreases, there are fewer molecules or ions available to collide, </p><p>leading to a reduction in the number of effective collisions, which in turn slows the reaction rate.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48172",
+   "question": "<p>A catalyst speeds up the rate of chemical reaction by</p>",
+   "option": {
+    "a": "<p>Taking part in the reaction</p>",
+    "b": "<p>Lowering the activation energy of the reaction</p>",
+    "c": "<p>Increasing the heat content</p>",
+    "d": "<p>Increasing the activation energy of the reaction</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A catalyst provides an alternative reaction pathway with a lower activation energy, so a larger fraction of particles have enough energy to react per second.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It may take part in intermediate steps, but it is regenerated at the end and does not increase the heat content (enthalpy) of the reaction.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48173",
+   "question": "<p>Which of the following reaction is endothermic?</p>",
+   "option": {
+    "a": "<p>C(s) + O22g) → CO2(g)</p>",
+    "b": "<p>CaO(s)+ H2O(i)→ Ca(OH)2(s)</p>",
+    "c": "<p>&nbsp;C(s) + H2O(g) → CO(g)+ H2(g)</p>",
+    "d": "<p>HCl(aq) + NaOH(aq) → NaCl(aq) + H2O(l)</p>"
+   },
+   "answer": "c",
+   "solution": "<p>An endothermic reaction is one that absorbs heat from the surroundings, so it usually needs a continuous supply of heat to keep going</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48178",
+   "question": "<p>In recharging a lead-acid accumulator, the reaction at the cathode can be represented as</p>",
+   "option": {
+    "a": "<p>&nbsp;PbPb<sup>2+</sup>(aq) + SO2<sub>4</sub>(aq) →PbSO<sub>4</sub>(s)</p>",
+    "b": "<p>Pb<sup>2+</sup>(aq)+ 2e- →Pb(s)</p>",
+    "c": "<p>Pb<sup>2+</sup>(aq) + 2H<sub>2</sub>O(l) → PbO<sub>2</sub>(s) + 4H+(aq)<sup>4e+</sup></p>",
+    "d": "<p>Pb(S) → Pb<sup>2+</sup>(aq)+ 2e-</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a lead–acid accumulator is recharging, it is being forced to run in the reverse direction of discharge,</p><p> and the cathode is where reduction happens (gain of electrons).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">At the negative plate during charging, lead(II) species are reduced back to lead metal (Pb), which matches option B.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Option C shows oxidation (electrons on the product side), and D is also oxidation, so they cannot represent the cathode during charging.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48415",
+   "question": "<p>In the laboratory preparation of oxygen, the gas cannot be collected by downward displacement of air because</p>",
+   "option": {
+    "a": "<p>The density of oxygen is greater than that of air</p>",
+    "b": "<p>The density of air is nearly the same as that of oxygen</p>",
+    "c": "<p>Oxygen is a component of air</p>",
+    "d": "<p>Air is an impure substance</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Oxygen has almost the same density as air.</p><p>So it mixes easily with air instead of pushing it down.</p><p>This makes downward displacement ineffective.</p><p>The gas will not be collected properly.</p><p>Hence the correct reason is similar density.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48426",
+   "question": "<p>When air which contains the gases Oxygen, nitrogen, carbondioxide, water vapour and the rare gases, </p><p>is passed through alkaline pyrogallol and then over quicklime, the only gases left are;</p>",
+   "option": {
+    "a": "<p>Nitrogen and carbondioxide</p>",
+    "b": "<p>The rare gases</p>",
+    "c": "<p>Nitrogen and oxygen</p>",
+    "d": "<p>Nitrogen and the rare gases</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Oxygen has almost the same density as air.</p><p>So it mixes easily with air instead of pushing it down.</p><p>This makes downward displacement ineffective.</p><p>The gas will not be collected properly.</p><p>Hence the correct reason is similar density.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48429",
+   "question": "<p>Which of the following is used to power steam engines?</p>",
+   "option": {
+    "a": "<p>Lubricating oil</p>",
+    "b": "<p>Coal</p>",
+    "c": "<p>Bitumen</p>",
+    "d": "<p>Diesel oil</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Steam engines need heat to produce steam.</p><p>Coal is burned to provide this heat.</p><p>The heat converts water into steam.</p><p>The steam then powers the engine.</p><p>Other options are not commonly used for this purpose.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48430",
+   "question": "<p>The choice of method for extracting a metal from its ores depends on the</p>",
+   "option": {
+    "a": "<p>Strength of the core</p>",
+    "b": "<p>Position of the metal in the electrochemical series</p>",
+    "c": "<p>Source of the core</p>",
+    "d": "<p>Position of the metal in the periodic table</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The extraction method depends on how reactive the metal is.</p><p>This is shown by its position in the electrochemical series.</p><p>Highly reactive metals need electrolysis.</p><p>Less reactive metals can be reduced by heating.</p><p>So the electrochemical series determines the method.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48433",
+   "question": "<p>The knowledge of half-life can be used to</p>",
+   "option": {
+    "a": "<p>Create an element</p>",
+    "b": "<p>Detect an element</p>",
+    "c": "<p>To combine elements</p>",
+    "d": "<p>Irradiate an element</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Half-life shows how fast a radioactive substance decays.</p><p>It helps identify and measure radioactive elements.</p><p>Different elements have different half-lives.</p><p>This makes it useful for detection and analysis.</p><p>So it is used to detect an element.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

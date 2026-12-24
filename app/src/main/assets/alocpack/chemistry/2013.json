@@ -1,0 +1,696 @@
+{
+ "subject": "chemistry",
+ "year": 2013,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 43,
+ "data": [
+  {
+   "id": "jambpro_chemistry_24191",
+   "question": "<p>The presence of an impurity in substance will cause the melting point to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">be zero</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">reduce</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">increase</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">be stable</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The presence of an impurity in a substance generally lowers its melting point because the impurity disrupts the regular lattice structure of the pure substance, making it easier to overcome intermolecular forces.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24192",
+   "question": "<p>What volume of carbon (ll) oxide is produced by reacting excess carbon with 10 dm<sup>3</sup> of oxygen?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;5 dm<sup>3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">20 dm<sup>3</sup></span><br></p>",
+    "c": "<p>15 dm<sup>3</sup><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">10 dm<sup>3</sup></span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>2C + O₂ → 2CO</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the equation, 1 volume of O₂ produces 2 volumes of CO.</span></p><p>So 10 dm³ of O₂ will produce 20 dm³ of CO.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24194",
+   "question": "<p>The shape of the carbon (lV) oxide molecule is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;pyramidal</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">linear</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">angular</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">tetrahedral</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The carbon(IV) oxide molecule, more commonly known as carbon dioxide (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CO&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;), has a linear shape.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> This is because the carbon atom forms two double bonds with two oxygen atoms, and the molecular geometry is linear with a bond angle of 180 degrees.</span></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24195",
+   "question": "<p>Which of the following molecules is held together by hydrogen bond?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;CH<sub>4</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">HBr</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">H<sub>2</sub>SO<sub>4</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">HF</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;Hydrogen fluoride (HF) molecules are held together by hydrogen bonds, which are strong dipole-dipole attractions between the hydrogen atom in one molecule and a fluorine atom in another. </p><p>This hydrogen bonding is significantly stronger compared to other types of dipole interactions due to the high electronegativity of fluorine.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24196",
+   "question": "<p>The bond formed between two elements with electron configurations 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6 </sup>3s<sup>2</sup> and 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>4</sup> is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">metallic</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">covalent</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">dative</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">ionic</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The first configuration corresponds to magnesium (Mg), which is an alkaline earth metal (Group 2), and the second configuration corresponds to oxygen (O), a nonmetal (Group 16). </p><p>Magnesium, with two valence electrons, tends to lose electrons, and oxygen, needing two electrons to fill its outer shell, tends to gain electrons. </p><p>The transfer of electrons from Mg to O forms an ionic bond.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24197",
+   "question": "<p>The constituent of air that acts as a diluent is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">nitrogen</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">carbon (IV) oxide</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">noble gases</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">oxygen</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Nitrogen makes up about 78% of the Earth's atmosphere and does not react with most substances at normal temperatures. </p><p>It dilutes the reactivity of oxygen and other reactive gases in the air, thus acting as a diluent.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24198",
+   "question": "<p>Steam changes the colour of anhydrous cobalt (ll) chloride from</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">white to red</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">blue to white</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">blue to pink</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">white to blue</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Anhydrous cobalt (II) chloride is blue. When exposed to steam (water vapor), it hydrates and forms hydrated cobalt (II) chloride, which is pink in color. </p><p>This change is often used as a test for the presence of water.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24199",
+   "question": "<p>An example of a hygroscopic substance is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;CuO <sub>(S).</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">MgCL2<sub>(S).</sub></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">CaCL2<sub>(S).</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">NaOH<sub>(S).</sub></span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Calcium chloride (CaCl2) is known for its highly hygroscopic properties, meaning it effectively absorbs moisture from the environment.</p><p> It is commonly used to control humidity and prevent moisture-related problems, making it an excellent example of a hygroscopic substance.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24200",
+   "question": "<p>The solvent used for removing grease stain is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;turpentine</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ammonia solution</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">ethanol</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">solution of borax in water</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Turpentine is particularly effective as a solvent for removing grease stains.</p><p> It can dissolve many types of oils and greases, making it useful for cleaning such stains from various surfaces, including fabrics.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24201",
+   "question": "<p>In a water body, too much sewage leads to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">a decrease in the temperature of the water which cause in death of aquatic animals</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">an increase in the number of aquatic animals in the water</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">an increase in the bacterial population which reduces the level of oxygen in the water</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">a decrease in the bacterial population which increases the level of oxygen in the water</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When sewage enters a water body, it provides nutrients that increase the bacterial population. </p><p>These bacteria consume oxygen during decomposition, thereby reducing the oxygen available in the water, which can harm aquatic life.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24202",
+   "question": "<p>Three drops of a 1.0 mol dm<sup>-3</sup> solution of HCl was added to 20 cm<sup>3</sup> of a solution of pH6.4. </p><p>The pH of the resulting solution will be</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Close to that of pure water</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Less than 6.4</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Greater than 6.4</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Unaltered</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Adding even a small amount of a strong acid like HCl to a solution will lower its pH. </p><p>Although the volume and concentration of the acid are small, it will still have a measurable effect, lowering the pH from 6.4.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24203",
+   "question": "<p>Which of the following substances is not a salt?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;Aluminium oxide</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Sodium hydrogentrioxosulphate (V)</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Sodium trioxocarbonate (V)</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Zinc chloride</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Aluminium oxide (Al<sub>2</sub>O<sub>3</sub>) is an oxide, not a salt.</p><p> Salts typically result from the reaction of an acid with a base, whereas oxides are compounds consisting of oxygen and another element.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24204",
+   "question": "<p>An insoluble salt can be prepared by&nbsp;</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">the reaction of trioxocarbonate (V) with an acid</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;double decomposition</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">the action of dilute acid on an insoluble base</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">the reaction of metals with an acid</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A double decomposition reaction involves two compounds exchanging ions to form two new compounds, often leading to the formation of an insoluble salt (precipitate) when performed in aqueous solutions.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24205",
+   "question": "<p>2H<sub>2</sub>O<sub> (l) </sub>+ 2F<sub>2(g)</sub> → 4H<sub>F(aq)</sub> + O<sub>2(g)</sub>.</p><p>In the reaction above, the substance that is being reduced is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">O<sub>2(g)</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">H<sub>2</sub>O<sub>(l)</sub></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">F<sub>2(g)</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">HF<sub>(aq)</sub></span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Reduction is the gain of electrons. In the reaction, fluorine (F<sub>2</sub>) gains electrons to form hydrogen fluoride (HF). </p><p>Water (H<sub>2</sub>O) loses electrons (oxidized) and oxygen gas (O<sub>2</sub>) is formed.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24207",
+   "question": "<p>In an endothermic reaction, if there is a loss in entropy the reaction will</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">be indeterminate</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">be spontaneous</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">not be spontaneous</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">be at equilibrium</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>An endothermic reaction absorbs heat (ΔH &gt; 0), and a loss in entropy (ΔS &lt; 0) typically makes a process less spontaneous, especially at lower temperatures where the effect of ΔS is significant.</p><p> According to the Gibbs free energy equation (ΔG = ΔH - TΔS), this would result in a positive ΔG, indicating non-spontaneity.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24208",
+   "question": "<p>The minimum amount of energy required for a reaction to take place is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Lattice energy</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ionization energy</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Activation energy</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Kinetic energy</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Activation energy is the energy barrier that must be overcome for a chemical reaction to occur. It is the minimum energy needed to initiate the reaction.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24209",
+   "question": "<p>Which of the following compounds is a neutral oxide?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Carbon (IV) oxide</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Sulphur (Vl) oixide</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Sulphur (IV) oxide</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;Carbon (ll) oxide</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Neutral oxides are those that do not show acidic or basic properties. </p><p>Carbon monoxide (CO), or carbon (II) oxide, is a neutral oxide as it does not react with acids or bases to form salts or water.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24211",
+   "question": "<p>In the laboratory preparation of ammonia, the flask is placed in a slanting position so as to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">prevent condensed water from breaking the reaction flask</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">enable the proper mixing of the reactions in the flask</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">enhance the speed of the reaction</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">prevent formation of precipitate</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the preparation of ammonia, especially when heating ammonium chloride with a strong base like calcium hydroxide, the flask is often placed in a slanting position. </p><p>This prevents the condensation of water vapor inside the flask, which could drip back onto the hot glass and cause it to break due to thermal shock.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24212",
+   "question": "<p>Which of the gases is employed as an anaesthesia?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">N<sub>2</sub>O</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">NO<sub>2</sub></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">NH<sub>3</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">NO</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Nitrous oxide, commonly known as laughing gas, is used as an anesthetic, particularly in dentistry.</p><p> It is known for its analgesic and anesthetic properties.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24213",
+   "question": "<p>Sulphur (IV)oxide is a strong reducing agent in the presence of water due to the formation of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;hydroxide ion</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Sulphur (Vl)oxide</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">hydrogen sul</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">p</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">hide</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">trioxosulphate (IV) salt</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sulphur (IV) oxide in the presence of water primarily forms sulphurous acid (H₂SO₃), which can further react to form trioxosulphate (IV) salt (sulfites).</p><p> This formation helps in its reducing action.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24214",
+   "question": "<p>A metal that forms soluble trioxosulphate (IV) ion is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;barium</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">potassium</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">manganese</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">aluminium</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Potassium forms soluble salts with most anions, including the trioxosulphate (IV) ion. </p><p>Potassium sulfate (K₂SO₃) is highly soluble in water.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24215",
+   "question": "<p>Copper is displaced from the solution of its salts by most metals because it</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;is a transition element</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">is at the bottom of the activity series</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">is very reactive</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">has completely filled 3d-orbitals</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Copper is a relatively unreactive metal and is low in the reactivity series (or activity series). </p><p>This means that many metals, which are higher in the reactivity series, can displace copper from its solutions because they are more reactive.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24216",
+   "question": "<p>The coloured nature of transition metal ions are associated with their partially filled</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">f- orbital</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;s- orbital</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">p-orbital</span><br></p>",
+    "d": "<p>d-orbital<br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The color in transition metal ions is generally due to electronic transitions that occur in the d-orbitals. </p><p>These transitions happen when electrons jump between different energy levels in the d-orbitals, which are only partially filled.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24217",
+   "question": "<p>Aluminium containers are frequently used to transport trioxonitrate (V) acid because aluminium</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;has a silvery-white appearance</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">does not react with the acid</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">has a low density</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">does not corrode</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Aluminium containers are used for trioxonitrate (V) acid mainly because aluminium forms a protective oxide layer on its surface when exposed to air. </p><p>This layer prevents further reaction with the acid.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24218",
+   "question": "<p>2- methylpropan-2-ol is an example of a</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">dihydric alkanol</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">primary alkanol</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">secondary alkanol</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">tertiary alkanol</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>2-methylpropan-2-ol (also known as isobutanol) is a tertiary alkanol.</p><p> In this molecule, the hydroxyl group (-OH) is attached to a carbon atom that is itself directly bonded to three other carbon atoms, characteristic of tertiary alcohols.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24219",
+   "question": "<p>The reaction between ammonia and ethyl ethanoate produces</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">propanol and ethanamide</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">propanol and propanamide</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">ethanol and propanamide</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">ethanol and ethanamide</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The reaction between ammonia (NH<sub>3</sub>) and ethyl ethanoate (an ester) produces ethanol and ethanamide.</p><p> In this reaction, the ammonia attacks the carbonyl carbon of the ester, leading to the formation of an amide and an alcohol.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24220",
+   "question": "<p>The decarboxylation of ethanoic acid will produce carbon (IV)oxide and</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">methane</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ethane</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">propane</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">butane</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The decarboxylation of ethanoic acid (acetic acid) results in the loss of a carbon dioxide molecule and the formation of methane.</p><p> This reaction involves the removal of the carboxyl group from the acid, leaving behind a methane molecule.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24221",
+   "question": "<p>A primary amide is generally represented by the formula</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">RCOOR</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;RCONH<sub>2</sub></span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;RCONHR</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">RCONR<sub>2</sub></span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A primary amide has the general formula RCONH2, where 'R' represents an alkyl or aryl group, 'C' is the central carbon of the amide group, 'O' is an oxygen atom double-bonded to the carbon, and 'NH2' is an amino group. </p><p>This structure is characteristic of primary amides, where the nitrogen atom is attached to one carbon atom (from the carbonyl group) and two hydrogen atoms.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24222",
+   "question": "<p>Which of the following fraction is used as raw material for the cracking process?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;kerosine</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">lubricating oil</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">bitumen</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">diesel oils</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Diesel oils are typically used as a feedstock in the cracking process.</p><p> Cracking is a chemical process used in oil refineries to break down large, complex hydrocarbons into simpler molecules like gasoline and diesel by breaking carbon-carbon bonds. </p><p>Diesel oils contain the right range of hydrocarbons that make them suitable for this purpose, as opposed to heavier or lighter fractions like bitumen or kerosine.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24223",
+   "question": "<p>How many unpaired electron are in the p-orbitals of a fluorine atom?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;3</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;A fluorine atom has the electronic configuration 1s² 2s² 2p⁵. In the 2p orbitals, there are three orbitals: one orbital is doubly occupied and the other two are singly occupied, making one unpaired electron in the p-orbitals.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24224",
+   "question": "<p>The radioactive emission with the least ionization power is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">α−particles</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">X-rays</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;γ−rays</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">β−rays</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Gamma rays are electromagnetic radiation, similar to X-rays but with higher energy. </p><p>They do not carry a charge and have lower ionization power compared to alpha (α) particles and beta (β) particles, both of which are charged particles.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24225",
+   "question": "<p>Zn<sub>(s)</sub> + CuSO<sub>4(aq)</sub> →&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ZnSO<sub>4(aq)</sub> + Cu<sub>(s)</sub></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the reaction above, the oxidizing agent is</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">CuSO<sub>4(aq)</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ZnSO<sub>4(aq)</sub></span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;Cu<sub>(s)</sub></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Zn<sub>(s)</sub></span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In this reaction, zinc (Zn) is oxidized from 0 to +2 oxidation state (losing electrons), and copper in CuSO₄ is reduced from +2 to 0 (gaining electrons).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The oxidizing agent is the substance that gains electrons and is thereby reduced, which is CuSO₄.</span></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24226",
+   "question": "<p>2SO<sub>2(g)</sub> + O<sub>2(g)</sub> ⟺<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2SO<sub>3(g)</sub></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">△H=−395.7kJmol<sup>−1</sup></span></p><p>In the reaction above, the concentration of 2SO<sub>3(g)</sub> can be in creased by</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">decreasing the pressure</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">decreasing the temperature</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">the addition of catalyst</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">increasing the temperature</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>This reaction is exothermic, as indicated by the negative enthalpy change (ΔH = -395.7 kJ/mol).</p><p> According to Le Chatelier's principle, decreasing the temperature favors the formation of more products in an exothermic reaction. </p><p>Therefore, reducing the temperature will increase the concentration of SO₃.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24227",
+   "question": "<p>In the graph, the activation energy of the catalyzed reaction is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">100KJ<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">300KJ</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">250KJ</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">200KJ</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Activation energy is the rise from the reactants to the top of the curve. The reactants sit at 100 kJ. The dashed curve is the catalysed reaction and peaks at 200 kJ, so its activation energy is 200 − 100 = 100 kJ. The solid curve, peaking at 300 kJ, is the uncatalysed reaction.</p>",
+   "image": "images/jambpro_chemistry_45822792a84e63b6.jpg",
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24325",
+   "question": "<p>From the diagram, an ideal gas is represented by</p>",
+   "option": {
+    "a": "<p>Z</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">W&nbsp;</span><br></p>",
+    "c": "<p>X</p>",
+    "d": "<p>Y</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_chemistry_03671d0fd7b30547.jpg",
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24326",
+   "question": "<p>The compound that will react with sodium hydroxide to form salt and water only is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">(CH<sub>3</sub>)<sub>3</sub>COH&nbsp;</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">CH<sub>3</sub>CH=CH<sub>2</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">CH<sub>3</sub>CH<sub>2</sub>COOH</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sodium hydroxide (NaOH) reacts with acids to form salt and water. </p><p>Propanoic acid (CH<sub>3</sub>CH<sub>2</sub>COOH) is a carboxylic acid, which will react with NaOH to produce sodium propanoate (a salt) and water.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24327",
+   "question": "<p>An organic compound with a pleasant smell is likely to have a general formula</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">C<sub>n</sub>H<sub>2n+1</sub>CHO</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>n</sub>H<sub>2n+1</sub>COOH</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>n</sub>H<sub>2n+1</sub>COOC<sub>n</sub>H<sub>2n+1</sub></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>n</sub>H<sub>2n+1</sub>COC<sub>n</sub>H<sub>2n+1</sub></span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Esters are known for their pleasant, fruity smells and are often used in perfumes and flavorings.<br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24365",
+   "question": "<p>10.0 dm<sup>3</sup> of water was added to 2.0 mol dm<sup>-3</sup> of 2.5 dm3 solution of HCl. </p><p>What is the concentration of the final solution in mol dm<sup>-3</sup><br></p>",
+   "option": {
+    "a": "<p>0.4<br></p>",
+    "b": "<p>8.0</p>",
+    "c": "<p>2.0</p>",
+    "d": "<p>0.5</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Initial moles = 2.0 × 2.5 = 5.0 mol.</span></p><p>Final volume = 2.5 + 10.0 = 12.5 dm³.</p><p>Concentration = 5.0 / 12.5.</p><p>Final concentration = 0.4 mol dm⁻³.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24366",
+   "question": "<p>If 24.4g of lead(II) trioxonitrate(V) were dissolved in 42g of distilled water at 20<sup>o</sup>C.</p><p>Calculate the solubility of the solute in g&nbsp;<br></p>",
+   "option": {
+    "a": "<p>581.000<br></p>",
+    "b": "<p>0.581</p>",
+    "c": "<p>5.810</p>",
+    "d": "<p>58.100</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Solubility is expressed per 100 g of water.</p><p>So, use ratio: (24.4 / 42) × 100.</p><p>= 0.581 × 100.</p><p>= 58.1 g per 100 g of water.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24367",
+   "question": "<p>The rate of diffusion of a gas Y is twice that of Z. If the relative molecular mass of Y is 64 and the two gases diffuse under the same conditions, find the relative molecular mass of Z<br></p>",
+   "option": {
+    "a": "<p>32</p>",
+    "b": "<p>4</p>",
+    "c": "<p>8</p>",
+    "d": "<p>16</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Graham’s law states that rate of diffusion is inversely proportional to the square root of molar mass.</p><p>So, rᵧ / r_z = √(M_z / Mᵧ).</p><p>Given rᵧ = 2r_z, then 2 = √(M_z / 64).</p><p>Squaring both sides gives 4 = M_z / 64.</p><p>Therefore, M_z = 4 × 64 </p><p>= 16.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24369",
+   "question": "<p>The IUPAC nomenclature for the compound is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;4-methylpent-1-ene</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3-methylpent-2-ene</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2-methylpent-1ene</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2-methylpent-4-ene</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_chemistry_c1482e71a5ac26af.jpg",
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24372",
+   "question": "<p>The compound is an</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;alkanone</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;alkanoate</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">alkanal</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">akanol</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_chemistry_d4b52b9a3aef6b0e.jpg",
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_24373",
+   "question": "<p>Calculate the volume cm<sup>3</sup> of oxygen evolved as s.t.p. when a current of 5A is passed through acidified water for 193 s</p>",
+   "option": {
+    "a": "<p>224.000</p>",
+    "b": "<p>0.056</p>",
+    "c": "<p>0.224</p>",
+    "d": "<p>56.000</p>"
+   },
+   "answer": "b",
+   "solution": "<p>2H₂O → 2H₂ + O₂</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Charge, Q = It = 5 × 193 </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 965 C.</span></p><p>Moles of O₂ = 965 / (4 × 96500) </p><p>= 0.0025 mol.</p><p>Volume = 0.0025 × 22400 </p><p>= 56.0 cm³.</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

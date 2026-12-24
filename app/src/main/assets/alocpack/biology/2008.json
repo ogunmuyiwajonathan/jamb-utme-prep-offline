@@ -2,7 +2,7 @@
  "subject": "biology",
  "year": 2008,
  "fetchedAt": "2026-12-02T11:03:56.295212+00:00",
- "count": 36,
+ "count": 64,
  "data": [
   {
    "id": "505a9597-2024-437c-a260-a296fb19f920",
@@ -575,6 +575,454 @@
    },
    "answer": "d",
    "solution": "",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39014",
+   "question": "<p>The cell of an onion bulb can be differentiated from a check cell by the presence of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Plasmalemma</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Chloroplast</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Cell wall</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Nucleus</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Onion bulb cell = plant cell → has a cell wall.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cheek cell = animal cell → no cell wall, only a cell membrane (plasmalemma).</span></p><p>Both have a nucleus and a plasmalemma, but the cell wall is the clear difference.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39015",
+   "question": "<p>Which of the organisms is characterized by the possession of a chitinous exoskeleton?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">l</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ll</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">lll</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">lV</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A chitinous exoskeleton is found in arthropods (e.g. insects). </p><p>Organism I is an insect-like animal, so it has an external skeleton made of chitin, unlike the fish (II), bird (III), or hydra (IV).</p>",
+   "image": "images/jambpro_biology_2b6f7baf8fc9178e.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39016",
+   "question": "<p>The type of reproduction illustrated in IV is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Sexual</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Conjugation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Binary fission</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Budding</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Organism IV is a hydra.</p><p> The small outgrowth on its side is a bud. In budding, a new individual grows as an outgrowth from the parent, then may break off to live independently.</p>",
+   "image": "images/jambpro_biology_2b6f7baf8fc9178e.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39017",
+   "question": "<p>In plants, the structure that performs a similar function with the testis in mammals is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Stigma</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Filament</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Anther</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Receptac</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The testis in mammals produces male gametes (sperm). In flowering plants, the anther produces pollen grains, which contain the male gametes. </p><p>So, the anther performs a similar reproductive function to the testis.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39019",
+   "question": "<p>The most abundant group of organisms in the animal kingdom is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Mammalia</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Aves</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Annelida</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Insecta</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Insects (Class Insecta) are the largest and most abundant group of animals on Earth.</p><p> They have more species and individuals than mammals, birds (aves), or annelids.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39024",
+   "question": "<p>In a dicotyledonous stem, the zone between the epidermis and the pericycle is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cortex</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Stele</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Xylem</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Phloey</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a dicot stem, the layers are arranged like this:</p><p>Epidermis → Cortex → Endodermis/Pericycle → Vascular tissues (xylem &amp; phloem) → Pith.</p><p>So, the region between the epidermis and the pericycle is the cortex.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39026",
+   "question": "<p>Insectivorous plants trap and kill their prey to derive</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Phosphorous</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Calcium</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Nitrogen</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Zinc</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Insectivorous plants usually grow in nitrogen-poor soils. </p><p>They trap and digest insects mainly to obtain nitrogen, which they need to build proteins and other vital molecules.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39027",
+   "question": "<p>Water reabsorption takes place in</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">II and III</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Ill and IV</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I and IV</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">III</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>III shows the alimentary canal (intestines) where water is reabsorbed from digested food.</p><p>IV shows the nephron (kidney tubule) where water is reabsorbed from filtrate back into the blood.</p><p>The heart (I) and lungs (II) do not carry out water reabsorption.</p>",
+   "image": "images/jambpro_biology_1bab4b9a6eaed290.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39028",
+   "question": "<p>The vessel that carries blood from I to ll is the</p><p>A. Pulmonary artery</p><p>B. Pulmonary vein C. Carotid artery D. Jugular vein</p><div><br></div>",
+   "option": {
+    "a": "<p>Pulmonary artery</p>",
+    "b": "<p>Pulmonary vein</p>",
+    "c": "<p>Carotid artery</p>",
+    "d": "<p>Jugular vein</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_biology_1bab4b9a6eaed290.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39030",
+   "question": "<p>What will happen when two equal-sized unripe pawpaw labelled X and Y are dropped into equal volumes of concentrated salt solution and distilled water, respectively?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pawpaw X will become turgid.</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Both will increase in size.</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Pawpaw Y will become turgid.</span></p>",
+    "d": "<p>Both will decrease in size.</p>"
+   },
+   "answer": "c",
+   "solution": "<p><b>Pawpaw Y will become turgid.</b></p><p>X in concentrated salt solution (hypertonic): water moves out of its cells → it shrinks/flaccid.</p><p>Y in distilled water (hypotonic): water moves into its cells → it swells and becomes turgid.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39034",
+   "question": "<p>The illustration is a typical example of a plant pollinated by</p>",
+   "option": {
+    "a": "<p>Wind</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Man</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Insects</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Birds</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The diagram shows a maize plant with separate male flowers (tassels at the top) and female flowers (cob with silks at the side).</p><p> Maize has light, dry pollen and exposed anthers, all features of a wind-pollinated plant.</p>",
+   "image": "images/jambpro_biology_b41ea1f93379a633.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39035",
+   "question": "<p>The male inflorescence is labelled</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">III</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">IV</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In maize, the male inflorescence (tassel) is found at the top of the plant. </p><p>In the diagram, label I points to this tassel, so I is the male inflorescence.</p>",
+   "image": "images/jambpro_biology_b41ea1f93379a633.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39037",
+   "question": "<p>The part labelled I represents the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Stationary phase</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Lag phase</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Log phase</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Steady phase</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Part I is the initial stage of the growth curve where organisms are still adjusting to their new environment.</p><p> Cells are metabolically active but not yet dividing rapidly, so the population size shows little or no increase—this is the lag phase.</p>",
+   "image": "images/jambpro_biology_9b66d63d360b2276.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39039",
+   "question": "<p>The part labelled IV indicates that the yeast population has</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Reached its maximum size</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Reached senescence</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Stopped metabolizing food</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Started dying</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Part IV of the yeast growth curve represents the stationary phase.</p><p> At this stage, the number of new cells formed equals the number of cells dying, so the population size remains constant.</p><p> This means the yeast population has reached its maximum size — the environment can no longer support further growth due to limited nutrients or space.</p>",
+   "image": "images/jambpro_biology_9b66d63d360b2276.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39040",
+   "question": "<p>The transmission of impulses along a nerve fibre is characterised by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Hormonal and temperature&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">changes</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Electrical and ionic changes</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Hormonal changes</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Electrostatic changes</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Nerve impulses travel along a nerve fibre through electrical signals caused by the movement of ions (sodium and potassium) across the nerve cell membrane. </p><p>This combination of electrical and ionic changes is what generates and propagates the nerve impulse.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39041",
+   "question": "<p>The major consequence of bush burning in an ecosystem is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">The loss of water-absorbing ability of the soil</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The loss of biological diversity</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">A decrease in animal population</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">An increase in soil fertility</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Bush burning destroys plants, animals, microorganisms, and their habitats, leading to a reduction in the variety of living organisms.</p><p> This loss of species and habitats makes loss of biodiversity the major consequence.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39042",
+   "question": "<p>Which of the following associations is an example of mutualism?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Hydra viridis and zoochlorellae</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Human and lice</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Shark and Remora fish</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Bread and Rhizopus stolonifer</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In this relationship, the algae (zoochlorellae) live inside the Hydra and provide it with oxygen and food through photosynthesis</p><p>while the Hydra gives the algae protection and nutrients. Both organisms benefit; this is true mutualism.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39044",
+   "question": "<p>The main ecological problem facing intertidal organisms is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Dessication</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Floatation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Salinity</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Humidity</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Intertidal organisms are exposed to air during low tide, causing them to risk drying out (desiccation). </p><p>This makes water loss their main ecological challenge.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39047",
+   "question": "<p>If species I, II, and Ill interact in a community, which of the following statements is true?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">The population of species Il is growing at a slow rate.</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The population of species Ill has reached its carrying capacity?</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The population of species I has become extinct.</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The population of species I is always higher than species II.</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>From the graph, the curve for Species I drops steadily and reaches zero by around day 45–50.</p><p>A population that falls to zero has become extinct in that community.</p><p>Species II is increasing, not slow → A is false</p><p>Species III is still rising and hasn’t stabilized → B is false</p><p>Species I is not always higher than II → D is false</p>",
+   "image": "images/jambpro_biology_9ddd62d53b176909.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39048",
+   "question": "<p>The population size of species Il on the 20th day is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">100</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">200</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">300</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">400</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>On the graph, at day 20, the curve for Species II is a little above 200 but closest to the 200 mark, making 200 the correct estimate.</p>",
+   "image": "images/jambpro_biology_9ddd62d53b176909.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39049",
+   "question": "<p>In an experiment to determine the percentage of air in a soil• sample, the following readings were recorded:</p><p> Volume of water in a measuring cylinder = 500cm<sup>3</sup></p><p>Volume of soil added to water = 350cm<sup>3</sup></p><p>Volume of water and soil after stirring = 800cm<sup>3</sup></p><p>The percentage of air in the soil sample is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">6.25%</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">10.36%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">14.28%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">43.28%</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Expected volume before stirring = 500 + 350 = 850 cm³</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Actual volume after stirring = 800 cm³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Volume of air in the soil = 850 − 800 = 50 cm³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Percentage of air = (50 ÷ 350) × 100</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 14.28%</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39052",
+   "question": "<p>Which of the following is a major cause of variation among organisms?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Inbreeding</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Backcrossing</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Sexual reproduction</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Gene dominance</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Sexual reproduction combines genes from two parents, leading to new gene combinations.</p><p> This mixing creates genetic variation, which is the major source of differences among organisms.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39054",
+   "question": "<p>Which of the four offspring of the cross will be short if T the gene for tallness, is dominant to t?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">III</span></p>",
+    "d": "<span style=\"color: rgb(235, 237, 242); letter-spacing: 0.4992px;\">IV</span>"
+   },
+   "answer": "d",
+   "solution": "<p>Tallness (T) is dominant, and shortness (t) is recessive.</p><p>Only an offspring with tt will be short.</p><p>Looking at the Punnett square:</p><p>I = TT → tall</p><p>II = Tt → tall</p><p>III = Tt → tall</p><p>IV = tt → short</p><p>So the short offspring is found in square IV.</p>",
+   "image": "images/jambpro_biology_addcd8aaf97ca50f.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39055",
+   "question": "<p>The genotypic ratio of the offspring of the cross is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1:2</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1:2:1</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1:1:1:1</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3:1</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Explanation (short):</p><p>From the Punnett square:</p><p>I = TT</p><p>II = Tt</p><p>III = Tt</p><p>IV = tt</p><p>So the genotypes are:</p><p>1 TT</p><p>2 Tt</p><p>1 tt</p><p>That gives a 1 : 2 : 1 genotypic ratio.</p>",
+   "image": "images/jambpro_biology_addcd8aaf97ca50f.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39057",
+   "question": "<p>A major adaptive feature of endoparasites is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Loss of the organ of movement</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Presence of claws</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Loss of the central nervous system</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Presence of piercing mouthparts</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Endoparasites live inside their hosts, so they do not need to move around. </p><p>Over time, they lose their organs of movement as an adaptation to this lifestyle.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39058",
+   "question": "<p>From the graph shown, it can be appropriately deduced that</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">The body temperature in Il varies with that in I</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The body of temperature in l is independent of external temperature</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I and Il maintain constant body temperature</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">External temperatures affect the body temperature of l and Il</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Line I is almost horizontal, meaning its body temperature stays constant even when external temperature changes → typical of homeotherms (warm-blooded animals).</p><p>Line II rises with external temperature, meaning its body temperature depends on external temperature → typical of poikilotherms (cold-blooded animals).</p><p>So, I is independent of external temperature.</p>",
+   "image": "images/jambpro_biology_c7c01599268dd4ea.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39060",
+   "question": "<p>The animal represented by l is a</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Poikilotherm</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Homoiotherm</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Carnivore</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Herbivore</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Line I shows a constant body temperature even when external temperature changes.</p><p> Animals that keep a steady internal temperature are called homoiotherms (warm-blooded animals like birds and mammals).</p>",
+   "image": "images/jambpro_biology_c7c01599268dd4ea.jpg",
+   "examyear": "2008",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39062",
+   "question": "<p>Which of the following is the most advanced evolutionary development in plants?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Possession of unicellular structures</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Development of flowers</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Dispersal of spores</span></p>",
+    "d": "<p>Development of secondary thickening</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Flowering plants (angiosperms) are the most evolutionarily advanced plant group. </p><p>Flowers allow efficient reproduction, attracting pollinators and leading to the successful spread of seeds.</p>",
    "image": null,
    "examyear": "2008",
    "subject": "biology",

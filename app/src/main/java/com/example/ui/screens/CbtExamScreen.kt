@@ -28,6 +28,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Flag
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.LocalCafe
 import androidx.compose.material.icons.filled.SelfImprovement
 import androidx.compose.material.icons.outlined.Flag
@@ -191,6 +192,10 @@ fun CbtExamScreen(
                 .padding(innerPadding)
                 .navigationBarsPadding()
         ) {
+            state.drillNotice?.takeIf { it.isNotBlank() }?.let { notice ->
+                DrillFallbackNoticeBanner(notice = notice)
+            }
+
             if (!state.isSubmitted) {
                 PomodoroFocusStrip(
                     enabled = state.pomodoroEnabled,
@@ -580,6 +585,39 @@ private fun formatMinSec(totalSeconds: Int): String {
     return "%02d:%02d".format(mins, secs)
 }
 
+/** Banner for drills whose questions are offline samples or a live-AI fallback. */
+@Composable
+private fun DrillFallbackNoticeBanner(notice: String) {
+    Surface(
+        shape = RoundedCornerShape(12.dp),
+        color = MaterialTheme.colorScheme.tertiaryContainer,
+        contentColor = MaterialTheme.colorScheme.onTertiaryContainer,
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 12.dp, vertical = 8.dp)
+            .testTag("exam_drill_notice")
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Icon(
+                imageVector = Icons.Default.Info,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onTertiaryContainer,
+                modifier = Modifier.size(18.dp)
+            )
+            Text(
+                text = notice,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onTertiaryContainer,
+                modifier = Modifier.weight(1f)
+            )
+        }
+    }
+}
+
 @Composable
 private fun ExamMainContent(
     state: ExamScreenState,
@@ -607,7 +645,7 @@ private fun ExamMainContent(
             border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
         ) {
             Text(
-                text = "No questions available in this subject yet. Sync via ALOC in Settings.",
+                text = "No questions available in this subject yet. Check your subjects in Settings.",
                 style = MaterialTheme.typography.bodyLarge,
                 modifier = Modifier.padding(20.dp)
             )

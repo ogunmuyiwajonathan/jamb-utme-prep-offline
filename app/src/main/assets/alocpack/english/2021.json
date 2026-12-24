@@ -2,7 +2,7 @@
  "subject": "english",
  "year": 2021,
  "fetchedAt": "2026-12-21T22:41:20.055132+00:00",
- "count": 57,
+ "count": 112,
  "data": [
   {
    "id": "0574f969-0a6d-4392-8440-e296b56a5b0d",
@@ -932,6 +932,886 @@
    "subject": "english",
    "section": "choose the option that best answers the question from the options lettered A-D",
    "source": "aloc_v1"
+  },
+  {
+   "id": "jambpro_english_11584",
+   "question": "Mr. Jack was most <mark>flexible</mark> in his instructions.&nbsp;",
+   "option": {
+    "a": "<p>Rigid&nbsp;</p>",
+    "b": "<p>Correct&nbsp;</p>",
+    "c": "<p>Stiff&nbsp;</p>",
+    "d": "<p>Upright&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>As it is contextually opposite to the underlined word flexible<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11585",
+   "question": "<p>The university has offered <mark>temporary</mark> accommodation&nbsp;</p>",
+   "option": {
+    "a": "<p>Popular&nbsp;</p>",
+    "b": "<p>Permanent&nbsp;</p>",
+    "c": "<p>Recognized&nbsp;</p>",
+    "d": "<p>Regular&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>As it is contextually opposite to the underlined word temporary.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11586",
+   "question": "<p>Mary complained that she slept on the&nbsp;&nbsp;________<mark>coarse</mark>&nbsp;&nbsp; floor.</p>",
+   "option": {
+    "a": "<p>Smooth&nbsp;</p>",
+    "b": "<p>Rough&nbsp;</p>",
+    "c": "<p>Bad&nbsp;</p>",
+    "d": "<p>Harsh&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>As it is contextually opposite to the underlined word coarse.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11587",
+   "question": "<p>Jim was one of the <mark>spectators</mark> at the concert&nbsp;</p>",
+   "option": {
+    "a": "<p>Ushers&nbsp;</p>",
+    "b": "<p>Judges&nbsp;</p>",
+    "c": "<p>Guests&nbsp;</p>",
+    "d": "<p>Performers&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>As it is contextually opposite to the underlined word spectators<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11588",
+   "question": "<p>The governor <mark>declined</mark> to give audience to the journalist.</p>",
+   "option": {
+    "a": "<p>Ignored&nbsp;</p>",
+    "b": "<p>Accepted&nbsp;</p>",
+    "c": "<p>Forgot&nbsp;</p>",
+    "d": "<p>Rejected&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>As it is contextually opposite to the underlined word declined<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11589",
+   "question": "<p>The debtor's husband is&nbsp;&nbsp; <mark>liable</mark> for his wife debt's.</p>",
+   "option": {
+    "a": "<p>Unanswerable&nbsp;</p>",
+    "b": "<p>Responsible&nbsp;</p>",
+    "c": "<p>Unquestionable&nbsp;</p>",
+    "d": "<p>Accountable&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>As it is contextually opposite to the underlined word liable<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11590",
+   "question": "<p>The lotion recommended by the doctor <mark>soothed</mark> Okon's aching tooth&nbsp;</p>",
+   "option": {
+    "a": "<p>Calmed&nbsp;</p>",
+    "b": "<p>Extracted&nbsp;</p>",
+    "c": "<p>Excited&nbsp;</p>",
+    "d": "<p>worsened&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>As it is contextually opposite to the underlined word soothed.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11605",
+   "question": "<p>The sun cast its&nbsp;&nbsp; <mark>shadow</mark> on the wall.</p>",
+   "option": {
+    "a": "<p>Reflection&nbsp;</p>",
+    "b": "<p>Rays&nbsp;</p>",
+    "c": "<p>Resemblance&nbsp;</p>",
+    "d": "<p>Substance&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>As it is contextually opposite to the underlined word shadow.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11607",
+   "question": "<p>He was <mark>locked up</mark> for fortnight</p>",
+   "option": {
+    "a": "<p>Released&nbsp;</p>",
+    "b": "<p>Punished&nbsp;</p>",
+    "c": "<p>Remanded&nbsp;</p>",
+    "d": "<p>Locked out&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>As it is contextually opposite to the underlined word locked up.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11611",
+   "question": "<p>The lady acted <mark>courageously</mark> when thieves attacked her</p>",
+   "option": {
+    "a": "<p>Shyly</p>",
+    "b": "<p>Fearlessly&nbsp;</p>",
+    "c": "<p>Indiscreettly&nbsp;</p>",
+    "d": "<p>Timidly&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>As it is contextually opposite to the underlined word courageously.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11613",
+   "question": "<p>Jubril found that thieves had entered his house in his absence. He went to the police to report the&nbsp;________&nbsp;</p>",
+   "option": {
+    "a": "<p>Break out&nbsp;</p>",
+    "b": "<p>Break up&nbsp;</p>",
+    "c": "<p>Break in&nbsp;</p>",
+    "d": "<p>Break into</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As the verb phrase best completes the sentence.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11616",
+   "question": "<p>After the accused was found guilty by the court, his counsel&nbsp;________&nbsp;before sentence was passed.</p>",
+   "option": {
+    "a": "<p>Begged for mercy&nbsp;</p>",
+    "b": "<p>Made a plea for mitigation&nbsp;</p>",
+    "c": "<p>Made an ovation&nbsp;</p>",
+    "d": "<p>Made a plea for ligitation&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>As this refers to the act of seeking for leniency.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11618",
+   "question": "<p>Four persons accused of currency&nbsp;________&nbsp;are being held by the security agents</p>",
+   "option": {
+    "a": "<p>Traficking&nbsp;</p>",
+    "b": "<p>Traviking&nbsp;</p>",
+    "c": "<p>Trafficking&nbsp;</p>",
+    "d": "<p>Traffiking&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As this is the appropriate spelling of the word.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11621",
+   "question": "<p>You had to stand in the corridor all the way? Poor you! I don't suppose you enjoyed the journey&nbsp; ________&nbsp;?&nbsp;</p>",
+   "option": {
+    "a": "<p>Don't you&nbsp;</p>",
+    "b": "<p>Did you&nbsp;</p>",
+    "c": "<p>Didn't you&nbsp;</p>",
+    "d": "<p>Don't I&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>As this is the positive auxillary verb tag.<br></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11623",
+   "question": "<p>'I am sorry I can't give you any of the oranges, I have&nbsp;________&nbsp;left'</p>",
+   "option": {
+    "a": "<p>Few&nbsp;</p>",
+    "b": "<p>Little&nbsp;</p>",
+    "c": "<p>Only a little&nbsp;</p>",
+    "d": "<p>A few&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">s this adjective best completes the sentence.</span></p><p class=\"MsoNormal\"><o:p></o:p></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11625",
+   "question": "<p>No wonder those plants are dying. They&nbsp;________&nbsp;any water for ages!&nbsp;</p>",
+   "option": {
+    "a": "<p>Didn't have</p>",
+    "b": "<p>Hadn't&nbsp;</p>",
+    "c": "<p>Haven't had&nbsp;</p>",
+    "d": "<p>Haven't&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">s this best completes the sentence.</span></p><p class=\"MsoNormal\"><o:p></o:p></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11628",
+   "question": "<p>Darling, do send the children to bed. I can't&nbsp;________&nbsp;their noise any longer; he said to his wife.</p>",
+   "option": {
+    "a": "<p>Make do with&nbsp;</p>",
+    "b": "<p>Make up&nbsp;</p>",
+    "c": "<p>Deal with&nbsp;</p>",
+    "d": "<p>Put up with&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>As the verb phrase is synonymous to tolerance.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11630",
+   "question": "<p>My wife and I met&nbsp;________&nbsp;on a ship going to Liberia.</p>",
+   "option": {
+    "a": "<p>Ourselves&nbsp;</p>",
+    "b": "<p>One another</p>",
+    "c": "<p>Each other&nbsp;</p>",
+    "d": "<p>Ourself&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As the pronoun best completes the sentence.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11632",
+   "question": "<p>________&nbsp;Yet about the Principal?</p>",
+   "option": {
+    "a": "<p>Are there any news&nbsp;</p>",
+    "b": "<p>Are there some news&nbsp;</p>",
+    "c": "<p>Is there any news&nbsp;</p>",
+    "d": "<p>Is their any news&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As this phrase best completes the sentence.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11635",
+   "question": "<p>I am&nbsp;________&nbsp;to another week's holiday this year after such a tedious job</p>",
+   "option": {
+    "a": "<p>Due&nbsp;</p>",
+    "b": "<p>Qualifies&nbsp;</p>",
+    "c": "<p>Looking&nbsp;</p>",
+    "d": "<p>Entitled&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>As this best complete the sentence.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11637",
+   "question": "<p>I can quickly recite the national anthem&nbsp;________&nbsp;now</p>",
+   "option": {
+    "a": "<p>Off head&nbsp;</p>",
+    "b": "<p>Off by hear&nbsp;</p>",
+    "c": "<p>At hand&nbsp;</p>",
+    "d": "<p>Offhand&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>As the phrase best completes the sentence.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11639",
+   "question": "<p>The committee was frustrated because the chief withheld his&nbsp;________</p>",
+   "option": {
+    "a": "<p>Accent&nbsp;</p>",
+    "b": "<p>Access&nbsp;</p>",
+    "c": "<p>Assent&nbsp;</p>",
+    "d": "<p>Ascent&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As the verb best completes the sentence.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11641",
+   "question": "<p>Gone are the days when he&nbsp;________&nbsp;enjoy patronage</p>",
+   "option": {
+    "a": "<p>Would&nbsp;</p>",
+    "b": "<p>Will&nbsp;</p>",
+    "c": "<p>Used to&nbsp;</p>",
+    "d": "<p>Could&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As the verb phrase best completes the sentence.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11642",
+   "question": "<p>He did not attend the final burial&nbsp;________</p>",
+   "option": {
+    "a": "<p>Rite&nbsp;</p>",
+    "b": "<p>Rights&nbsp;</p>",
+    "c": "<p>Rites&nbsp;</p>",
+    "d": "<p>Right&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As this is the appropriate term associated with funerals.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11646",
+   "question": "<p>The child's recent training has not been very effective; he is likely to&nbsp;________&nbsp;his old habits</p>",
+   "option": {
+    "a": "<p>Revert&nbsp;</p>",
+    "b": "<p>Convert&nbsp;</p>",
+    "c": "<p>Reverse&nbsp;</p>",
+    "d": "<p>Revise&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>As the verb best completes the sentence.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11647",
+   "question": "<p>The students went on whispering in&nbsp;________&nbsp;of the teacher</p>",
+   "option": {
+    "a": "<p>Dishonour&nbsp;</p>",
+    "b": "<p>Disagreement&nbsp;</p>",
+    "c": "<p>Defiance&nbsp;</p>",
+    "d": "<p>Disobedience&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As the term best completes the sentence</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11649",
+   "question": "<p>You can never find Okwu, he is a very&nbsp;________&nbsp;person</p>",
+   "option": {
+    "a": "<p>Delusive&nbsp;</p>",
+    "b": "<p>Elusive&nbsp;</p>",
+    "c": "<p>Illusive&nbsp;</p>",
+    "d": "<p>Deceptive&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>As the adjective best completes the sentence.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11651",
+   "question": "<p>You could see that Akpan did not give his evidence&nbsp;________&nbsp;</p>",
+   "option": {
+    "a": "<p>Honestly completely&nbsp;</p>",
+    "b": "<p>Complete honestly&nbsp;</p>",
+    "c": "<p>Honest completely&nbsp;</p>",
+    "d": "<p>Completely honestly&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>As the adverbial phrase best completes the sentence</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11653",
+   "question": "<p>The suspect defrauded his&nbsp;________&nbsp;victims of&nbsp; large sums of money</p>",
+   "option": {
+    "a": "<p>Unsuspected&nbsp;</p>",
+    "b": "<p>Unsuspecting&nbsp;</p>",
+    "c": "<p>Unexpecting&nbsp;</p>",
+    "d": "<p>Unexpected&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>As the adjective best completes the sentence</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11655",
+   "question": "<p>The&nbsp;________&nbsp;of the participating countries will hold a pre-conference on the eve of the conference.</p>",
+   "option": {
+    "a": "<p>Auditor Generals&nbsp;</p>",
+    "b": "<p>Auditor General&nbsp;</p>",
+    "c": "<p>Auditors General</p>",
+    "d": "<p>Auditors Generals</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As this is the appropriate plural term</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11658",
+   "question": "<p>The drummers struck their drums with great efforts, and the surging crowds of dancers&nbsp;________and________&nbsp;the grounds around the palace.</p>",
+   "option": {
+    "a": "<p>Strutted/ thumped.&nbsp;</p>",
+    "b": "<p>Kicked/ stamped&nbsp;</p>",
+    "c": "<p>Thumped/ licked&nbsp;</p>",
+    "d": "<p>Stroked/thumped&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>As this verb forms best complete the sentence</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11659",
+   "question": "<p>The chairman's laughter was with no&nbsp;________&nbsp;to ridicule the appointment.</p>",
+   "option": {
+    "a": "<p>Intention</p>",
+    "b": "<p>Intend&nbsp;</p>",
+    "c": "<p>Intendment&nbsp;</p>",
+    "d": "<p>Intent&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>As the term best completes the sentence</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11661",
+   "question": "<p>The water is not good for drinking: it's been&nbsp;________&nbsp;by the dead rabbit.</p>",
+   "option": {
+    "a": "<p>Contaminated&nbsp;</p>",
+    "b": "<p>Infested&nbsp;</p>",
+    "c": "<p>Spoilt&nbsp;</p>",
+    "d": "<p>Diseased&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>As the verb best completes the sentence</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11663",
+   "question": "<p>The austerity of the times has made people to be more&nbsp;________&nbsp;in their spending.</p>",
+   "option": {
+    "a": "<p>Watchful&nbsp;</p>",
+    "b": "<p>Circumspect&nbsp;</p>",
+    "c": "<p>Misery&nbsp;</p>",
+    "d": "<p>Hesitant&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>As the verb best completes the sentence</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11664",
+   "question": "<p>Are you sure he prefers a horse ride&nbsp;________&nbsp;a walk?</p>",
+   "option": {
+    "a": "<p>Than to take&nbsp;</p>",
+    "b": "<p>To taking&nbsp;</p>",
+    "c": "<p>Instead to take&nbsp;</p>",
+    "d": "<p>Than&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>As the prepositional phrase best completes the sentence</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11667",
+   "question": "<p>________&nbsp;To your request, we have decided to provide the necessary information.</p>",
+   "option": {
+    "a": "<p>As regards&nbsp;</p>",
+    "b": "<p>With regards&nbsp;</p>",
+    "c": "<p>With regard</p>",
+    "d": "<p>Regarding&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>As the phrase best completes the sentence</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11669",
+   "question": "<p>The price of everything seems to have&nbsp;________&nbsp;up in the last few months.</p>",
+   "option": {
+    "a": "<p>Climbed&nbsp;</p>",
+    "b": "<p>Shot&nbsp;</p>",
+    "c": "<p>Risen&nbsp;</p>",
+    "d": "<p>Flared</p>"
+   },
+   "answer": "b",
+   "solution": "<p>As the verb best completes the sentence</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11671",
+   "question": "<p>Just to convince you about my commitment to the project, I shall&nbsp;________&nbsp;at the office before I leave for Kano tomorrow.</p>",
+   "option": {
+    "a": "<p>Put up an appearance&nbsp;</p>",
+    "b": "<p>Put in an appearance&nbsp;</p>",
+    "c": "<p>Put up appearance&nbsp;</p>",
+    "d": "<p>Put an appearance&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>As the verb phrase best completes the sentence</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11673",
+   "question": "<p>There was a&nbsp;________&nbsp;of steps&nbsp;</p>",
+   "option": {
+    "a": "<p>Stair&nbsp;</p>",
+    "b": "<p>Height&nbsp;</p>",
+    "c": "<p>Flight&nbsp;</p>",
+    "d": "<p>Climb&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As the term is used to refer to stairs</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_15692",
+   "question": "<p>The impression one has of the fat woman described in the passage is that she is&nbsp;</p>",
+   "option": {
+    "a": "<p>The thief&nbsp;</p>",
+    "b": "<p>A good person&nbsp;</p>",
+    "c": "<p>Overzealous&nbsp;</p>",
+    "d": "<p>Domineering&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Chike must have passed the house five times. And ye, he was still not sure. Was this the house he had visited so often in the past? The house he used to visit was a bungalow. This house was situated between the two-storeyed buildings, this one too was so situated. But in spite of his feeling of certainty, Chike had a vague suspicion that the house he had passed so often that day might be the wrong house after all. Could an absence of two years have blurred his memory so badly?</p><p>&nbsp; &nbsp; After a few moments of hesitations, Chike began to move towards the house and then stopped, as if held back an invisible hand. His attention has been attracted by a girl of about twenty-four, who was tripping along the pavement to his right. He turned and advanced towards her and was about to call her by what he felt her name when he discovered that he had made a mistake in respect of her identity.</p><p>&nbsp; &nbsp; Just as Chike turned from the girl to continue his quest, he heard voices shouting, 'thief! thief!' and saw a crowd materialize in seconds. At the head of his justice-impelled rabble, was a ludicrously fat woman who in spite of her size, bounced along with the agility of prize athlete. This barrel bellowed loudest and clapped her hands vigorously to punctuate her outburst. And as she did so, the surplus flesh on her pudgy arms quivered. They are rogues. same' this woman screamed, addressing nobody in particular.'They dress gorgeously, but underneath they are rogues.</p><p>&nbsp; &nbsp; &nbsp; &nbsp;Again, she clapped her hands and again, there was a quivering if loose flesh. Chike was so busily occupied with watching the antics of this woman that he did not notice at first that the object of her venom was the girl he had seen earlier. It was the girl that was now surrounded by the crowd, with many people groaning, sighing, and hissing in unison.</p><p>&nbsp; &nbsp; Chike relaxed, and prepared to watch the drama unfolding before him.</p>"
+  },
+  {
+   "id": "jambpro_english_15693",
+   "question": "<p>Many people in the crowd groaned, sighed and hissed because they were&nbsp;</p>",
+   "option": {
+    "a": "<p>Angry with the girl</p>",
+    "b": "<p>Sorry for the girl&nbsp;</p>",
+    "c": "<p>Sorry for the fat woman&nbsp;</p>",
+    "d": "<p>Angry that the woman lied against the girl</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Chike must have passed the house five times. And ye, he was still not sure. Was this the house he had visited so often in the past? The house he used to visit was a bungalow. This house was situated between the two-storeyed buildings, this one too was so situated. But in spite of his feeling of certainty, Chike had a vague suspicion that the house he had passed so often that day might be the wrong house after all. Could an absence of two years have blurred his memory so badly?</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; After a few moments of hesitations, Chike began to move towards the house and then stopped, as if held back an invisible hand. His attention has been attracted by a girl of about twenty-four, who was tripping along the pavement to his right. He turned and advanced towards her and was about to call her by what he felt her name when he discovered that he had made a mistake in respect of her identity.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; Just as Chike turned from the girl to continue his quest, he heard voices shouting, 'thief! thief!' and saw a crowd materialize in seconds. At the head of his justice-impelled rabble, was a ludicrously fat woman who in spite of her size, bounced along with the agility of prize athlete. This barrel bellowed loudest and clapped her hands vigorously to punctuate her outburst. And as she did so, the surplus flesh on her pudgy arms quivered. They are rogues. same' this woman screamed, addressing nobody in particular.'They dress gorgeously, but underneath they are rogues.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp;Again, she clapped her hands, and again, there was a quivering if loose flesh. Chike was so busily occupied with watching the antics of this woman that he did not notice at first that the object of her venom was the girl he had seen earlier. It was the girl that was now surrounded by the crowd, with many people groaning, sighing, and hissing in unison.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; Chike relaxed and prepared to watch the drama unfolding before him.</p>"
+  },
+  {
+   "id": "jambpro_english_15694",
+   "question": "<p>Chike left the right girl alone because he&nbsp;</p>",
+   "option": {
+    "a": "<p>Discovered that she was a thief</p>",
+    "b": "<p>Afraid of the fat woman&nbsp;</p>",
+    "c": "<p>Did not know her</p>",
+    "d": "<p>Did not like her&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Chike must have passed the house five times. And ye, he was still not sure. Was this the house he had visited so often in the past? The house he used to visit was a bungalow. This house was situated between the two-storeyed buildings, this one too was so situated. But in spite of his feeling of certainty, Chike had a vague suspicion that the house he had passed so often that day might be the wrong house after all. Could an absence of two years have blurred his memory so badly?</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; After a few moments of hesitations, Chike began to move towards the house and then stopped, as if held back an invisible hand. His attention has been attracted by a girl of about twenty-four, who was tripping along the pavement to his right. He turned and advanced towards her and was about to call her by what he felt her name when he discovered that he had made a mistake in respect of her identity.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; Just as Chike turned from the girl to continue his quest, he heard voices shouting, 'thief! thief!' and saw a crowd materialize in seconds. At the head of his justice-impelled rabble, was a ludicrously fat woman who in spite of her size, bounced along with the agility of prize athlete. This barrel bellowed loudest and clapped her hands vigorously to punctuate her outburst. And as she did so, the surplus flesh on her pudgy arms quivered. They are rogues. same' this woman screamed, addressing nobody in particular.'They dress gorgeously, but underneath they are rogues.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp;Again, she clapped her hands, and again, there was a quivering if loose flesh. Chike was so busily occupied with watching the antics of this woman that he did not notice at first that the object of her venom was the girl he had seen earlier. It was the girl that was now surrounded by the crowd, with many people groaning, sighing, and hissing in unison.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; Chike relaxed and prepared to watch the drama unfolding before him.</p>"
+  },
+  {
+   "id": "jambpro_english_15695",
+   "question": "<p>The expression, 'justice-impelled' in the passage refers to the desire of the crowd to&nbsp;</p>",
+   "option": {
+    "a": "<p>See that the case was taken before the judge&nbsp;</p>",
+    "b": "<p>Take the thief to the police station&nbsp;</p>",
+    "c": "<p>Try the thief immediately&nbsp;</p>",
+    "d": "<p>See that there was fair play&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Chike must have passed the house five times. And ye, he was still not sure. Was this the house he had visited so often in the past? The house he used to visit was a bungalow. This house was situated between the two-storeyed buildings, this one too was so situated. But in spite of his feeling of certainty, Chike had a vague suspicion that the house he had passed so often that day might be the wrong house after all. Could an absence of two years have blurred his memory so badly?</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; After a few moments of hesitations, Chike began to move towards the house and then stopped, as if held back an invisible hand. His attention has been attracted by a girl of about twenty-four, who was tripping along the pavement to his right. He turned and advanced towards her and was about to call her by what he felt her name when he discovered that he had made a mistake in respect of her identity.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; Just as Chike turned from the girl to continue his quest, he heard voices shouting, 'thief! thief!' and saw a crowd materialize in seconds. At the head of his justice-impelled rabble, was a ludicrously fat woman who in spite of her size, bounced along with the agility of prize athlete. This barrel bellowed loudest and clapped her hands vigorously to punctuate her outburst. And as she did so, the surplus flesh on her pudgy arms quivered. They are rogues. same' this woman screamed, addressing nobody in particular.'They dress gorgeously, but underneath they are rogues.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp;Again, she clapped her hands, and again, there was a quivering if loose flesh. Chike was so busily occupied with watching the antics of this woman that he did not notice at first that the object of her venom was the girl he had seen earlier. It was the girl that was now surrounded by the crowd, with many people groaning, sighing, and hissing in unison.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; Chike relaxed and prepared to watch the drama unfolding before him.</p>"
+  },
+  {
+   "id": "jambpro_english_15696",
+   "question": "<p>The expression 'blurred' his memory means&nbsp;</p>",
+   "option": {
+    "a": "<p>Confused him&nbsp;</p>",
+    "b": "<p>Erased his memory&nbsp;</p>",
+    "c": "<p>Damaged his brain&nbsp;</p>",
+    "d": "<p>Distorted his thoughts&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Chike must have passed the house five times. And ye, he was still not sure. Was this the house he had visited so often in the past? The house he used to visit was a bungalow. This house was situated between the two-storeyed buildings, this one too was so situated. But in spite of his feeling of certainty, Chike had a vague suspicion that the house he had passed so often that day might be the wrong house after all. Could an absence of two years have blurred his memory so badly?</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; After a few moments of hesitations, Chike began to move towards the house and then stopped, as if held back an invisible hand. His attention has been attracted by a girl of about twenty-four, who was tripping along the pavement to his right. He turned and advanced towards her and was about to call her by what he felt her name when he discovered that he had made a mistake in respect of her identity.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; Just as Chike turned from the girl to continue his quest, he heard voices shouting, 'thief! thief!' and saw a crowd materialize in seconds. At the head of his justice-impelled rabble, was a ludicrously fat woman who in spite of her size, bounced along with the agility of prize athlete. This barrel bellowed loudest and clapped her hands vigorously to punctuate her outburst. And as she did so, the surplus flesh on her pudgy arms quivered. They are rogues. same' this woman screamed, addressing nobody in particular.'They dress gorgeously, but underneath they are rogues.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp;Again, she clapped her hands, and again, there was a quivering if loose flesh. Chike was so busily occupied with watching the antics of this woman that he did not notice at first that the object of her venom was the girl he had seen earlier. It was the girl that was now surrounded by the crowd, with many people groaning, sighing, and hissing in unison.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; Chike relaxed and prepared to watch the drama unfolding before him.</p>"
+  },
+  {
+   "id": "jambpro_english_15697",
+   "question": "<p>According to the passage, most of the writing in newspapers, news magazines, and journals is&nbsp;</p>",
+   "option": {
+    "a": "<p>Impersonal and interesting&nbsp;</p>",
+    "b": "<p>Impersonal and uninteresting&nbsp;</p>",
+    "c": "<p>Personal and interesting&nbsp;</p>",
+    "d": "<p>Personal and uninteresting&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Recognizing the need of objectivity in their work, the early report writers worked to develop a writing style which would convey this attitude. They reasoned that the source of the subjective quality in a report is the human being. And they reasoned that objectivity is best attained by emphasizing the factual material of a report rather than the personalities involved. So they worked to remove the human being from their writing in the third person- without I', We's or You's.</p><p>&nbsp; &nbsp; &nbsp;In recent years, impersonal writing has been strenuously questioned by many writers. These writers point out that personal writing is more forceful and direct than impersonal writing. They contend that writing which brings both reader and writer into the picture is more like conversation and therefore more interesting. And they answer to the point on objectivity with a reply that objectivity is an attitude of mind and not a matter of person. A report they say can be just as objective when written by personal style as when in impersonal style. Frequently, they counter with the argument that impersonal writing leads to an overuse of passive voice and a generally dull writing style. This last argument, however, lacks substance. Impersonal writing should can and should be interesting. Any dullness it may have is wholly the fault of the writer. As proof, one has only to look at the lively styles used by the writers for newspapers, news magazines, and journals. Most of this writing is impersonal and usually, it is not dull.</p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; As in most cases of controversy, there are some merits to the arguments on both sides. There are situations in which personal writing is best. There are situations in which impersonal writing is best. And there are situations in which either style is appropriate. The writer must decide at the outset of his work which style is the best for his own situation.</p><p>&nbsp; &nbsp;His decision should be based on the circumstances of each report situation. First, he should consider the expectations or desires of those for whom his is preparing the report. More than likely he will find a preference for impersonal style, for like most human beings, businessmen have been slow to break tradition. Next, the writer should consider the formality of the report situation. If the situation is informal as when the report is really a personal communication of information between business associates. Personal writing is appropriate. But if the situation is formal, as in the case with most reports the conventional impersonal style is best&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_15700",
+   "question": "<p>From the passage, that determines the appropriateness of a style in the&nbsp;</p>",
+   "option": {
+    "a": "<p>Situation&nbsp;</p>",
+    "b": "<p>Reader&nbsp;</p>",
+    "c": "<p>Writer&nbsp;</p>",
+    "d": "<p>Theme&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The passage says the writer must choose the style best for his own situation and that the decision should be based on the circumstances of each report situation. So the situation determines whether a style is appropriate.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Recognizing the need of objectivity in their work, the early report writers worked to develop a writing style which would convey this attitude. They reasoned that the source of the subjective quality in a report is the human being. And they reasoned that objectivity is best attained by emphasizing the factual material of a report rather than the personalities involved. So they worked to remove the human being from their writing in the third person- without I', We's or You's.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp;In recent years, impersonal writing has been strenuously questioned by many writers. These writers point out that personal writing is more forceful and direct than impersonal writing. They contend that writing which brings both reader and writer into the picture is more like conversation and therefore more interesting. And they answer to the point on objectivity with a reply that objectivity is an attitude of mind and not a matter of person. A report they say can be just as objective when written by personal style as when in impersonal style. Frequently, they counter with the argument that impersonal writing leads to an overuse of passive voice and a generally dull writing style. This last argument, however, lacks substance. Impersonal writing should can and should be interesting. Any dullness it may have is wholly the fault of the writer. As proof, one has only to look at the lively styles used by the writers for newspapers, news magazines, and journals. Most of this writing is impersonal and usually, it is not dull.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; As in most cases of controversy, there are some merits to the arguments on both sides. There are situations in which personal writing is best. There are situations in which impersonal writing is best. And there are situations in which either style is appropriate. The writer must decide at the outset of his work which style is the best for his own situation.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp;His decision should be based on the circumstances of each report situation. First, he should consider the expectations or desires of those for whom his is preparing the report. More than likely he will find a preference for impersonal style, for like most human beings, businessmen have been slow to break tradition. Next, the writer should consider the formality of the report situation. If the situation is informal as when the report is really a personal communication of information between business associates. Personal writing is appropriate. But if the situation is formal, as in the case with most reports the conventional impersonal style is best&nbsp;</p>"
+  },
+  {
+   "id": "jambpro_english_15702",
+   "question": "<p><span style=\"letter-spacing: 0.7488px;\">The passage has gaps choose the most appropriate option for&nbsp;</span><span style=\"font-weight: bolder; letter-spacing: 0.7488px;\">51</span><span style=\"letter-spacing: 0.7488px;\">&nbsp;gap</span><br></p>",
+   "option": {
+    "a": "<p>Programmes&nbsp;</p>",
+    "b": "<p>Laws&nbsp;</p>",
+    "c": "<p>Resources&nbsp;</p>",
+    "d": "<p>Occurrence&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Whatever may be its wider implication, the explosion of hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural&nbsp;________&nbsp;51&nbsp;________&nbsp;such as volcanic&nbsp;________&nbsp;52&nbsp;________&nbsp;.</p><p>But there are certain features of a man-made disturbance that requires special examination as with all events on this&nbsp;________&nbsp;53&nbsp;________&nbsp;.</p><p>It is impossible to describe what happens in detail.</p><p>However we can be reasonably sure of the main effects, and most impressive of these arises from&nbsp;________&nbsp;54&nbsp;________&nbsp;.</p><p>The immediate result of the&nbsp;________&nbsp;55&nbsp;________&nbsp;is that the air surrounding the bomb is raised very rapidly to an enormously high&nbsp;________&nbsp;56&nbsp;<u>&nbsp; &nbsp;.</u></p><p>The host gases expand violently as great&nbsp;________&nbsp;57&nbsp;________&nbsp;, compressing the air around them into what is called&nbsp;________58&nbsp;________&nbsp;, or blast wave that is responsible for much of terrible destructive power of the weapon.</p><p>Another kind of waves arises because of the weight of the air. The force of the explosion lifts the&nbsp;________&nbsp;59&nbsp;________&nbsp;around the bomb.</p><p>The gravity can also resemble ordinary&nbsp;________&nbsp;20&nbsp;________&nbsp;waves.</p><p>Waves of this type are normally felt by human beings and they have their effect on the weather.</p>"
+  },
+  {
+   "id": "jambpro_english_15703",
+   "question": "<p>The passage has gaps choose the most appropriate option for <mark>52</mark> gap<br></p>",
+   "option": {
+    "a": "<p>Eruption&nbsp;</p>",
+    "b": "<p>Exhaustion&nbsp;</p>",
+    "c": "<p>Insurrections&nbsp;</p>",
+    "d": "<p>Expulsion&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Whatever may be its wider implication, the explosion of hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural&nbsp;________&nbsp;51&nbsp;________&nbsp;such as volcanic&nbsp;________&nbsp;52&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">But there are certain features of a man-made disturbance that requires special examination as with all events on this&nbsp;________&nbsp;53&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">It is impossible to describe what happens in detail.</p><p style=\"letter-spacing: 0.7488px;\">However we can be reasonably sure of the main effects, and most impressive of these arises from&nbsp;________&nbsp;54&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">The immediate result of the&nbsp;________&nbsp;55&nbsp;________&nbsp;is that the air surrounding the bomb is raised very rapidly to an enormously high&nbsp;________&nbsp;56&nbsp;<u>&nbsp; &nbsp;.</u></p><p style=\"letter-spacing: 0.7488px;\">The host gases expand violently as great&nbsp;________&nbsp;57&nbsp;________&nbsp;, compressing the air around them into what is called&nbsp;________58&nbsp;________&nbsp;, or blast wave that is responsible for much of terrible destructive power of the weapon.</p><p style=\"letter-spacing: 0.7488px;\">Another kind of waves arises because of the weight of the air. The force of the explosion lifts the&nbsp;________&nbsp;59&nbsp;________&nbsp;around the bomb.</p><p style=\"letter-spacing: 0.7488px;\">The gravity can also resemble ordinary&nbsp;________&nbsp;20&nbsp;________&nbsp;waves.</p><p style=\"letter-spacing: 0.7488px;\">Waves of this type are normally felt by human beings and they have their effect on the weather.</p>"
+  },
+  {
+   "id": "jambpro_english_15704",
+   "question": "<p>The passage has gaps choose the most appropriate option for <mark>53</mark>&nbsp;gap<br></p>",
+   "option": {
+    "a": "<p>Snow&nbsp;</p>",
+    "b": "<p>Scale&nbsp;</p>",
+    "c": "<p>Skate&nbsp;</p>",
+    "d": "<p>Scanner&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Whatever may be its wider implication, the explosion of hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural&nbsp;________&nbsp;51&nbsp;________&nbsp;such as volcanic&nbsp;________&nbsp;52&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">But there are certain features of a man-made disturbance that requires special examination as with all events on this&nbsp;________&nbsp;53&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">It is impossible to describe what happens in detail.</p><p style=\"letter-spacing: 0.7488px;\">However we can be reasonably sure of the main effects, and most impressive of these arises from&nbsp;________&nbsp;54&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">The immediate result of the&nbsp;________&nbsp;55&nbsp;________&nbsp;is that the air surrounding the bomb is raised very rapidly to an enormously high&nbsp;________&nbsp;56&nbsp;<u>&nbsp; &nbsp;.</u></p><p style=\"letter-spacing: 0.7488px;\">The host gases expand violently as great&nbsp;________&nbsp;57&nbsp;________&nbsp;, compressing the air around them into what is called&nbsp;________58&nbsp;________&nbsp;, or blast wave that is responsible for much of terrible destructive power of the weapon.</p><p style=\"letter-spacing: 0.7488px;\">Another kind of waves arises because of the weight of the air. The force of the explosion lifts the&nbsp;________&nbsp;59&nbsp;________&nbsp;around the bomb.</p><p style=\"letter-spacing: 0.7488px;\">The gravity can also resemble ordinary&nbsp;________&nbsp;20&nbsp;________&nbsp;waves.</p><p style=\"letter-spacing: 0.7488px;\">Waves of this type are normally felt by human beings and they have their effect on the weather.</p>"
+  },
+  {
+   "id": "jambpro_english_15705",
+   "question": "<p>The passage has gaps choose the most appropriate option for <mark>54</mark> gap<br></p>",
+   "option": {
+    "a": "<p>Pressure air&nbsp;</p>",
+    "b": "<p>Pressure waves&nbsp;</p>",
+    "c": "<p>Pressure volume&nbsp;</p>",
+    "d": "<p>Pressure gauge&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Whatever may be its wider implication, the explosion of hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural&nbsp;________&nbsp;51&nbsp;________&nbsp;such as volcanic&nbsp;________&nbsp;52&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">But there are certain features of a man-made disturbance that requires special examination as with all events on this&nbsp;________&nbsp;53&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">It is impossible to describe what happens in detail.</p><p style=\"letter-spacing: 0.7488px;\">However we can be reasonably sure of the main effects, and most impressive of these arises from&nbsp;________&nbsp;54&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">The immediate result of the&nbsp;________&nbsp;55&nbsp;________&nbsp;is that the air surrounding the bomb is raised very rapidly to an enormously high&nbsp;________&nbsp;56&nbsp;<u>&nbsp; &nbsp;.</u></p><p style=\"letter-spacing: 0.7488px;\">The host gases expand violently as great&nbsp;________&nbsp;57&nbsp;________&nbsp;, compressing the air around them into what is called&nbsp;________58&nbsp;________&nbsp;, or blast wave that is responsible for much of terrible destructive power of the weapon.</p><p style=\"letter-spacing: 0.7488px;\">Another kind of waves arises because of the weight of the air. The force of the explosion lifts the&nbsp;________&nbsp;59&nbsp;________&nbsp;around the bomb.</p><p style=\"letter-spacing: 0.7488px;\">The gravity can also resemble ordinary&nbsp;________&nbsp;20&nbsp;________&nbsp;waves.</p><p style=\"letter-spacing: 0.7488px;\">Waves of this type are normally felt by human beings and they have their effect on the weather.</p>"
+  },
+  {
+   "id": "jambpro_english_15706",
+   "question": "<p>The passage has gaps choose the most appropriate option for <mark>55</mark> gap<br></p>",
+   "option": {
+    "a": "<p>Reduction&nbsp;</p>",
+    "b": "<p>Commotion&nbsp;</p>",
+    "c": "<p>Donation&nbsp;</p>",
+    "d": "<p>Distortion&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Whatever may be its wider implication, the explosion of hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural&nbsp;________&nbsp;51&nbsp;________&nbsp;such as volcanic&nbsp;________&nbsp;52&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">But there are certain features of a man-made disturbance that requires special examination as with all events on this&nbsp;________&nbsp;53&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">It is impossible to describe what happens in detail.</p><p style=\"letter-spacing: 0.7488px;\">However we can be reasonably sure of the main effects, and most impressive of these arises from&nbsp;________&nbsp;54&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">The immediate result of the&nbsp;________&nbsp;55&nbsp;________&nbsp;is that the air surrounding the bomb is raised very rapidly to an enormously high&nbsp;________&nbsp;56&nbsp;<u>&nbsp; &nbsp;.</u></p><p style=\"letter-spacing: 0.7488px;\">The host gases expand violently as great&nbsp;________&nbsp;57&nbsp;________&nbsp;, compressing the air around them into what is called&nbsp;________58&nbsp;________&nbsp;, or blast wave that is responsible for much of terrible destructive power of the weapon.</p><p style=\"letter-spacing: 0.7488px;\">Another kind of waves arises because of the weight of the air. The force of the explosion lifts the&nbsp;________&nbsp;59&nbsp;________&nbsp;around the bomb.</p><p style=\"letter-spacing: 0.7488px;\">The gravity can also resemble ordinary&nbsp;________&nbsp;20&nbsp;________&nbsp;waves.</p><p style=\"letter-spacing: 0.7488px;\">Waves of this type are normally felt by human beings and they have their effect on the weather.</p>"
+  },
+  {
+   "id": "jambpro_english_15707",
+   "question": "<p>The passage has gaps choose the most appropriate option for <mark>56</mark> gap<br></p>",
+   "option": {
+    "a": "<p>Profit&nbsp;</p>",
+    "b": "<p>Way&nbsp;</p>",
+    "c": "<p>Class&nbsp;</p>",
+    "d": "<p>Temperature&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Whatever may be its wider implication, the explosion of hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural&nbsp;________&nbsp;51&nbsp;________&nbsp;such as volcanic&nbsp;________&nbsp;52&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">But there are certain features of a man-made disturbance that requires special examination as with all events on this&nbsp;________&nbsp;53&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">It is impossible to describe what happens in detail.</p><p style=\"letter-spacing: 0.7488px;\">However we can be reasonably sure of the main effects, and most impressive of these arises from&nbsp;________&nbsp;54&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">The immediate result of the&nbsp;________&nbsp;55&nbsp;________&nbsp;is that the air surrounding the bomb is raised very rapidly to an enormously high&nbsp;________&nbsp;56&nbsp;<u>&nbsp; &nbsp;.</u></p><p style=\"letter-spacing: 0.7488px;\">The host gases expand violently as great&nbsp;________&nbsp;57&nbsp;________&nbsp;, compressing the air around them into what is called&nbsp;________58&nbsp;________&nbsp;, or blast wave that is responsible for much of terrible destructive power of the weapon.</p><p style=\"letter-spacing: 0.7488px;\">Another kind of waves arises because of the weight of the air. The force of the explosion lifts the&nbsp;________&nbsp;59&nbsp;________&nbsp;around the bomb.</p><p style=\"letter-spacing: 0.7488px;\">The gravity can also resemble ordinary&nbsp;________&nbsp;20&nbsp;________&nbsp;waves.</p><p style=\"letter-spacing: 0.7488px;\">Waves of this type are normally felt by human beings and they have their effect on the weather.</p>"
+  },
+  {
+   "id": "jambpro_english_15708",
+   "question": "<p>The passage has gaps choose the most appropriate option for <mark>57</mark> gap<br></p>",
+   "option": {
+    "a": "<p>Fire smokes&nbsp;</p>",
+    "b": "<p>Fireballs&nbsp;</p>",
+    "c": "<p>Fire works&nbsp;</p>",
+    "d": "<p>Firearms&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Whatever may be its wider implication, the explosion of hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural&nbsp;________&nbsp;51&nbsp;________&nbsp;such as volcanic&nbsp;________&nbsp;52&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">But there are certain features of a man-made disturbance that requires special examination as with all events on this&nbsp;________&nbsp;53&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">It is impossible to describe what happens in detail.</p><p style=\"letter-spacing: 0.7488px;\">However we can be reasonably sure of the main effects, and most impressive of these arises from&nbsp;________&nbsp;54&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">The immediate result of the&nbsp;________&nbsp;55&nbsp;________&nbsp;is that the air surrounding the bomb is raised very rapidly to an enormously high&nbsp;________&nbsp;56&nbsp;<u>&nbsp; &nbsp;.</u></p><p style=\"letter-spacing: 0.7488px;\">The host gases expand violently as great&nbsp;________&nbsp;57&nbsp;________&nbsp;, compressing the air around them into what is called&nbsp;________58&nbsp;________&nbsp;, or blast wave that is responsible for much of terrible destructive power of the weapon.</p><p style=\"letter-spacing: 0.7488px;\">Another kind of waves arises because of the weight of the air. The force of the explosion lifts the&nbsp;________&nbsp;59&nbsp;________&nbsp;around the bomb.</p><p style=\"letter-spacing: 0.7488px;\">The gravity can also resemble ordinary&nbsp;________&nbsp;20&nbsp;________&nbsp;waves.</p><p style=\"letter-spacing: 0.7488px;\">Waves of this type are normally felt by human beings and they have their effect on the weather.</p>"
+  },
+  {
+   "id": "jambpro_english_15709",
+   "question": "<p>The passage has gaps choose the most appropriate option for <mark>58</mark> gap<br></p>",
+   "option": {
+    "a": "<p>Shockwaves&nbsp;</p>",
+    "b": "<p>Shock troops</p>",
+    "c": "<p>Hockjocks</p>",
+    "d": "<p>Shock therapy&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Whatever may be its wider implication, the explosion of hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural&nbsp;________&nbsp;51&nbsp;________&nbsp;such as volcanic&nbsp;________&nbsp;52&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">But there are certain features of a man-made disturbance that requires special examination as with all events on this&nbsp;________&nbsp;53&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">It is impossible to describe what happens in detail.</p><p style=\"letter-spacing: 0.7488px;\">However we can be reasonably sure of the main effects, and most impressive of these arises from&nbsp;________&nbsp;54&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">The immediate result of the&nbsp;________&nbsp;55&nbsp;________&nbsp;is that the air surrounding the bomb is raised very rapidly to an enormously high&nbsp;________&nbsp;56&nbsp;<u>&nbsp; &nbsp;.</u></p><p style=\"letter-spacing: 0.7488px;\">The host gases expand violently as great&nbsp;________&nbsp;57&nbsp;________&nbsp;, compressing the air around them into what is called&nbsp;________58&nbsp;________&nbsp;, or blast wave that is responsible for much of terrible destructive power of the weapon.</p><p style=\"letter-spacing: 0.7488px;\">Another kind of waves arises because of the weight of the air. The force of the explosion lifts the&nbsp;________&nbsp;59&nbsp;________&nbsp;around the bomb.</p><p style=\"letter-spacing: 0.7488px;\">The gravity can also resemble ordinary&nbsp;________&nbsp;20&nbsp;________&nbsp;waves.</p><p style=\"letter-spacing: 0.7488px;\">Waves of this type are normally felt by human beings and they have their effect on the weather.</p>"
+  },
+  {
+   "id": "jambpro_english_15711",
+   "question": "<p>The passage has gaps choose the most appropriate option for <mark>60</mark> gap<br></p>",
+   "option": {
+    "a": "<p>River&nbsp;</p>",
+    "b": "<p>Stream&nbsp;</p>",
+    "c": "<p>Ocean&nbsp;</p>",
+    "d": "<p>Lake&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Whatever may be its wider implication, the explosion of hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural&nbsp;________&nbsp;51&nbsp;________&nbsp;such as volcanic&nbsp;________&nbsp;52&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">But there are certain features of a man-made disturbance that requires special examination as with all events on this&nbsp;________&nbsp;53&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">It is impossible to describe what happens in detail.</p><p style=\"letter-spacing: 0.7488px;\">However we can be reasonably sure of the main effects, and most impressive of these arises from&nbsp;________&nbsp;54&nbsp;________&nbsp;.</p><p style=\"letter-spacing: 0.7488px;\">The immediate result of the&nbsp;________&nbsp;55&nbsp;________&nbsp;is that the air surrounding the bomb is raised very rapidly to an enormously high&nbsp;________&nbsp;56&nbsp;<u>&nbsp; &nbsp;.</u></p><p style=\"letter-spacing: 0.7488px;\">The host gases expand violently as great&nbsp;________&nbsp;57&nbsp;________&nbsp;, compressing the air around them into what is called&nbsp;________58&nbsp;________&nbsp;, or blast wave that is responsible for much of terrible destructive power of the weapon.</p><p style=\"letter-spacing: 0.7488px;\">Another kind of waves arises because of the weight of the air. The force of the explosion lifts the&nbsp;________&nbsp;59&nbsp;________&nbsp;around the bomb.</p><p style=\"letter-spacing: 0.7488px;\">The gravity can also resemble ordinary&nbsp;________&nbsp;60&nbsp;________&nbsp;waves.</p><p style=\"letter-spacing: 0.7488px;\">Waves of this type are normally felt by human beings and they have their effect on the weather.</p>"
   }
  ]
 }

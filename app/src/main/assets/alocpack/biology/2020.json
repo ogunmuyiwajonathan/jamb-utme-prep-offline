@@ -1,0 +1,552 @@
+{
+ "subject": "biology",
+ "year": 2020,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 34,
+ "data": [
+  {
+   "id": "jambpro_biology_469",
+   "question": "<p>The region that controls most of the unconscious processes of a mammalian body is the</p>",
+   "option": {
+    "a": "Cerebellum",
+    "b": "Cerebrum",
+    "c": "Spinal cord",
+    "d": "Medulla oblongata"
+   },
+   "answer": "d",
+   "solution": "<p>The medulla oblongata is part of the brainstem and controls vital unconscious processes </p><p>such as breathing, heart rate, and blood pressure, making it crucial for the basic life support functions of the body.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_471",
+   "question": "Breathing root is an adaptation for survival in the",
+   "option": {
+    "a": "Mangrove swamp",
+    "b": "Desert",
+    "c": "Arboreal habitat",
+    "d": "Savanna"
+   },
+   "answer": "a",
+   "solution": "<p>Mangrove species have specialized above-ground roots called breathing roots or pneumatophores. </p><p>In some species, these roots are pencil-sized and peg like whereas in some other species they look like a knee. </p><p>These roots have numerous pores through which oxygen enters into the underground tissues.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_472",
+   "question": "During cell  division, the two strands of chromosomes are joined at a point called",
+   "option": {
+    "a": "Spindle",
+    "b": "Chromatid",
+    "c": "Centromere",
+    "d": "Aster"
+   },
+   "answer": "c",
+   "solution": "<p>The two sister chromatids are joined at a constricted region of the chromosome called the centromere. </p><p>During cell division, spindle fibers attach to the centromere and pull each of the sister chromatids to opposite sides of the cell.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_473",
+   "question": "When the two alleles present in an organism are of the same type of the genotype is described as",
+   "option": {
+    "a": "Heterozygous",
+    "b": "Heterogamous",
+    "c": "Homozygous",
+    "d": "Homologous"
+   },
+   "answer": "c",
+   "solution": "<p>Having two identical alleles of a particular gene or genes.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_474",
+   "question": "If parents with blood groups AB and OO produced six children",
+   "option": {
+    "a": "Three of them will have group B",
+    "b": "Two of them will have group A",
+    "c": "All the offspring will have group O",
+    "d": "None of them will have group A"
+   },
+   "answer": "a",
+   "solution": "<p>Group AB parent (genotype AB) gives A or B; group O parent (OO) gives only O. Children are AO (group A) or BO (group B) in a 1:1 ratio, so of six children we expect three group A and three group B. None can be group O or AB.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_475",
+   "question": "Which of the following is a sex-linked character ?",
+   "option": {
+    "a": "A sickle -cell anemia",
+    "b": "Tongue rolling",
+    "c": "Skin colour",
+    "d": "Colour blindness"
+   },
+   "answer": "d",
+   "solution": "<p>Sex-linked character, is an observable feature of an organism controlled by the genes on the chromosomes that determine the organism's sex.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_476",
+   "question": "In an ecosystem, the LEAST efficient energy transfer link is from",
+   "option": {
+    "a": "Producers to primary consumers",
+    "b": "Sun to producers",
+    "c": "Primary consumers to secondary consumers",
+    "d": "Secondary consumers to decomposers"
+   },
+   "answer": "d",
+   "solution": "<p>From the food chain, the energy flows from the producers to the primary consumer to the secondary consumers </p><p>and about 90% of the energy is lost in the process of this transfer. </p><p>Hence, the energy level by the time it gets to the secondary consumers, there is less energy transferred to the decomposers.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_477",
+   "question": "Lichen is an example of",
+   "option": {
+    "a": "Saprophytic organism",
+    "b": "A symbiotic association",
+    "c": "An epiphytic plant",
+    "d": "A carnivorous plant"
+   },
+   "answer": "b",
+   "solution": "<p>Lichens are a complex life form that is a symbiotic partnership of two separate organisms, a fungus and an algae.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_478",
+   "question": "A biome with a low annual rainfall, few scattered trees within ,dense layers of grasses and found in kano and katsina  states is",
+   "option": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_479",
+   "question": "<p>A biome where there are many cacti and the small mammals undergo aestivation for long periods is</p>",
+   "option": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "4"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_480",
+   "question": "<p>Ecological succession ends with the formation of a stable</p>",
+   "option": {
+    "a": "Niche",
+    "b": "Population",
+    "c": "Pioneer community",
+    "d": "Climax community"
+   },
+   "answer": "d",
+   "solution": "<p>Climax community is a historic term for a community of plants, animals, and fungi</p><p> which&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">through the process of ecological succession in the development of vegetation in an area over time, have reached a steady state.</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_481",
+   "question": "A physiological adaptation of plants to the problem of excessive water loss is the",
+   "option": {
+    "a": "Reduction in the number of stomata",
+    "b": "Reversal of the normal stomata rhythm",
+    "c": "Possession of shallow roots",
+    "d": "Possession of waxy cuticle"
+   },
+   "answer": "b",
+   "solution": "<p>Some plants limit water loss by closing their stomata when conditions are unfavorable. </p><p>For example, when the humidity is low, water is more likely to evaporate quickly from the leaf surface, </p><p>and plants often close or partially close their stomata to maintain a stable water balance in the leaf.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_482",
+   "question": "Which of the following ways of controlling bilharzia can result in pollution?",
+   "option": {
+    "a": "clearing  water weeds on which the snails feed",
+    "b": "Treating infected people with drugs",
+    "c": "Preventing contamination of water by infected urine and feaces",
+    "d": "Applying chemicals to kill the snails"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Bilharzia, or snail fever, is a disease caused by a parasitic worm.</span><br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_483",
+   "question": "Which of the following diseases can be caused by a bacterium?",
+   "option": {
+    "a": "Ringworm",
+    "b": "Poliomyelitia",
+    "c": "Malaria",
+    "d": "Syphilis"
+   },
+   "answer": "d",
+   "solution": "<p><font color=\"#000000\" face=\"Calibri, sans-serif\"><span style=\"font-size: 14px; background-color: rgb(255, 255, 255);\">Syphilis is a sexually transmitted disease (STD) caused by the bacterium Treponema pallidum.</span></font></p><p><font color=\"#000000\" face=\"Calibri, sans-serif\"><span style=\"font-size: 14px; background-color: rgb(255, 255, 255);\"> Syphilis can cause serious health effects without adequate treatment.</span></font></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_484",
+   "question": "<p>People who sucks petrol with their mouths run the risk of increasing in</p>",
+   "option": {
+    "a": "Potassium",
+    "b": "Lead",
+    "c": "Calcium",
+    "d": "Magnesium"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_485",
+   "question": "<p>The differences and similarities among living things account for</p>",
+   "option": {
+    "a": "Diversity",
+    "b": "Stability",
+    "c": "Competition",
+    "d": "Evolution"
+   },
+   "answer": "d",
+   "solution": "<p>Evolution accounts for the conspicuous patterns of similarities and differences among living things </p><p>over time and across habitats through the action of biological processes such as mutation, natural selection, symbiosis, and genetic drift.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_486",
+   "question": "People with sickle&nbsp;________&nbsp;cell anaemia have hemoglobin",
+   "option": {
+    "a": "S. and are homozygous recessive",
+    "b": "A and are heterozygous recessive",
+    "c": "S and are heterozygous recessive",
+    "d": "A and are homozygous recessive"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_487",
+   "question": "<p>In the gene locus for eye colour in humans, the allele for brown eyes is dominant over the allele for blue eyes. </p><p>If a Homozygous brown-eyed girl has a brother with blue eyes, what are the likely phenotypes of their parent's eye colour? [Eye colour is not a sex-linked trait]</p>",
+   "option": {
+    "a": "Both parents have blue eyes",
+    "b": "Their father has blue eyes and their mother has brown eyes",
+    "c": "Both parents have brown eyes",
+    "d": "Their mother has blue eyes and their father has brown eyes"
+   },
+   "answer": "c",
+   "solution": "<p>Eye colour is determined by variations in a person's genes.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_488",
+   "question": "<p>If a woman's genotype is Tt, Qp, Rr. What would be the gene contents of her eggs?</p>",
+   "option": {
+    "a": "TQr, tqr",
+    "b": "TQR, tqr",
+    "c": "TqR tQr",
+    "d": "tOr , TQR"
+   },
+   "answer": "b",
+   "solution": "<p>The woman has the genotype Tt, Qq, Rr.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Each egg receives one gene from each pair.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Possible combinations are formed by combining T or t, Q or q, and R or r.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Examples of the combinations are TQR and tqr.</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_489",
+   "question": "<p>In a drought situation, plants suffers from water stress which would result in</p>",
+   "option": {
+    "a": "Reduced biochemicals activities",
+    "b": "Enhanced chemicals activities",
+    "c": "Enhanced microbial activities",
+    "d": "Reduced photropical activities"
+   },
+   "answer": "a",
+   "solution": "<p>Water is important for metabolic processes in plants.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">During drought, plants lose water and become stressed.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This reduces activities such as photosynthesis and respiration.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, biochemical activities become reduced during water stress.</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_490",
+   "question": "The water retention capacity of a soil indicates its",
+   "option": {
+    "a": "Fertility",
+    "b": "Capillarity",
+    "c": "Aeration level",
+    "d": "pH level"
+   },
+   "answer": "b",
+   "solution": "<p>This refers to how well water rises up in the soil.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_491",
+   "question": "The sex linked defect in  which very slight cut produces severe bleeding is known as",
+   "option": {
+    "a": "Anaemia",
+    "b": "Anorexia",
+    "c": "Haemophilla",
+    "d": "Haemolysis"
+   },
+   "answer": "c",
+   "solution": "<p>A disorder in which blood doesn't clot normally.<br></p><p>When blood can't clot properly, excessive bleeding (external and internal) occurs after any injury or damage.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_492",
+   "question": "Red colouration on the head of a male lizard helps it to",
+   "option": {
+    "a": "Mark its territory",
+    "b": "Camouflage in the environment",
+    "c": "Secure its mate",
+    "d": "Defend itself"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_493",
+   "question": "A phenomenon by which an animal goes into a state of dormancy during the dry season is called",
+   "option": {
+    "a": "Hibernation",
+    "b": "Aestivation",
+    "c": "Incubation",
+    "d": "Deactivation"
+   },
+   "answer": "b",
+   "solution": "<p>Aestivation occurs in animals living in deserts and tropical regions. </p><p>This is done to protect themselves from a hot and dry climate and due to the scarcity of food and water. </p><p>This can be seen in earthworms, molluscs, arthropods, reptiles, and amphibians.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_494",
+   "question": "Bacteria multiply rapidly by means of",
+   "option": {
+    "a": "Budding",
+    "b": "Fragmentation",
+    "c": "Binary fission",
+    "d": "Spore formation"
+   },
+   "answer": "c",
+   "solution": "<p>It is a common and simple method of asexual reproduction in bacteria.</p><p> In this process of asexual reproduction, the parent cell divides into two, leading to two equal-sized daughter cells.</p><p> Under favourable conditions, bacteria multiply rapidly and may double in 10-15 minutes.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_495",
+   "question": "The correct sequence for the perception of smell in mammals is",
+   "option": {
+    "a": "Chemicals ➝&nbsp; olfactory nerve&nbsp;➝ &nbsp;endings&nbsp;➝ &nbsp;brain",
+    "b": "Dissolved chemicals&nbsp;➝ nasal&nbsp;➝ &nbsp;sensory cells&nbsp;➝ &nbsp;brain",
+    "c": "Chemicals&nbsp; ➝&nbsp; mucus membrane&nbsp;➝ &nbsp;sensory cells&nbsp;➝ &nbsp;brain",
+    "d": "Dissolved chemicals&nbsp;➝ &nbsp;sensory cells&nbsp;➝ &nbsp;olfactory nerve -brain"
+   },
+   "answer": "d",
+   "solution": "<p>Smell receptors lie in the top of the nasal passage. </p><p>They send impulses along the olfactory nerve to the olfactory bulb at the base of the brain.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_496",
+   "question": "<p>Yellowing of leaves is a symptoms associated with deficiency of</p>",
+   "option": {
+    "a": "Iron calcium and magnesium",
+    "b": "Nitrogen sulphur and potassium",
+    "c": "Sulphur, phosphorous and iron",
+    "d": "Magnesium, nitrogen and iron"
+   },
+   "answer": "d",
+   "solution": "<p>The most common nutrient problem associated with chlorosis is lack of iron,</p><p> but yellowing may also be caused by manganese, zinc, or nitrogen deficiencies.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_497",
+   "question": "<p>The lymphatic system of a mammals rejoins the blood circulatory system at the</p>",
+   "option": {
+    "a": "Hepatic vein",
+    "b": "Sub clavian vein",
+    "c": "Renal vein",
+    "d": "Common iliac vein"
+   },
+   "answer": "b",
+   "solution": "<p>Subclavian vein is a deep vein that moves oxygen-poor blood from your upper body back to your heart</p><p>another important function of the subclavian is to collect lymph fluid from the lymphatic system from the internal jugular vein.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_498",
+   "question": "<p>Insects visit flowers in order to</p>",
+   "option": {
+    "a": "Feed on the nectar",
+    "b": "Deposits pollen on the stigma",
+    "c": "Pollinate the flowers",
+    "d": "Transfer pollen from anthers"
+   },
+   "answer": "a",
+   "solution": "<p>Nectar is a sweet liquid produced by flowers.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Insects such as bees and butterflies feed on it.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">While feeding, they help in pollination.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, nectar attracts insects to flowers.</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_502",
+   "question": "<p>In the epigeal germination, the cotyledons are</p>",
+   "option": {
+    "a": "Carried above the ground by the elongating hypocotyl",
+    "b": "Pulled underground by elongating hypocotyl",
+    "c": "Pulled underground by elongating epicotyl",
+    "d": "Carried above the ground by the elongating epicotyl"
+   },
+   "answer": "a",
+   "solution": "<p>Epigeal germination is the type where the cotyledons are above the soil surface</p><p> as the hypocotyl elongates very rapidly,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and germination of a plant takes place above the ground.</span></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_503",
+   "question": "In dissection, the rib cage of a mammal has to be opened in order to expose the",
+   "option": {
+    "a": "Diaphragm",
+    "b": "Liver",
+    "c": "Heart",
+    "d": "Sternum"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1508",
+   "question": "The female gamete is represented by",
+   "option": {
+    "a": "I",
+    "b": "II",
+    "c": "III",
+    "d": "IV"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/jambpro_biology_560a7b201743a9b8.png",
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1509",
+   "question": "<p>The function of the part labelled Y is for the passage of</p>",
+   "option": {
+    "a": "Pollen tube and pollen nucleus",
+    "b": "Air, water and pollen nucleus",
+    "c": "Air, antipodal cells and ovum",
+    "d": "Synergids and egg cell"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_biology_560a7b201743a9b8.png",
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1510",
+   "question": "<p>The structures yolk in position is labelled</p>",
+   "option": {
+    "a": "II",
+    "b": "I",
+    "c": "IV",
+    "d": "III"
+   },
+   "answer": "d",
+   "solution": "<p>The chalaza is a pair of spring-like structures that project from the equatorial region of the vitelline membrane into the albumen</p><p> and are considered to act as balancers, maintaining the yolk in a steady position in the laid egg.<br></p>",
+   "image": "images/jambpro_biology_79dbafc115bf01d5.jpg",
+   "examyear": "2020",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "subject": "chemistry",
+ "year": 2011,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 41,
+ "data": [
+  {
+   "id": "jambpro_chemistry_27949",
+   "question": "<p>What is the concentration of a solution containing 2g of NaOH in 100cm<sup>3</sup> of solution?</p><p>[Na = 23, O = 16, H = 1]</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0.40 mol dm<sup>-3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.50 mol dm<sup>-3</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.05 mol dm<sup>-3</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.30 mol dm<sup>-3</sup></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Calculate the molar mass of NaOH:</p><p>Molar mass of NaOH = Na + O + H = 23 + 16 + 1 = 40g/mol</p><p></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27951",
+   "question": "<p>Which of the following questions is correct about the periodic table?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">The non-metallic properties of the elements tend to decrease across each period</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The valence electrons of the elements increase progressively across the period</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Elements in the same group have the same number of electron shells</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Elements in the same period have the number of valence electrons</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The periodic table is organized such that elements in the same period (row) have their valence electrons increasing sequentially from left to right.</p><p>For example, in Period 2, lithium (Li) has 1 valence electron, beryllium (Be) has 2, and so on until neon (Ne) with 8 valence electrons.</p><p>Option A is incorrect because non-metallic properties increase across a period due to increasing electronegativity and ionization energy.</p><p>Option C is incorrect because elements in the same group (column) have the same number of valence electrons, not electron shells.</p><p>Option D is incorrect because elements in the same period have the same number of electron shells, not valence electrons.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27952",
+   "question": "<p>From the diagram above, an ideal can be represented by</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">M</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">N</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">K</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">L</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>For an ideal gas, the relationship between&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PV and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P is constant. This is based on the ideal gas law&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PV=nRT, where&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">nRT remains constant.</span></p><p>The curve representing an ideal gas would appear as a horizontal line because&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PV does not depend on&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P.</span></p>",
+   "image": "images/jambpro_chemistry_724b29333618b44f.gif",
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27954",
+   "question": "<p>An isotope has an atomic number of 15 and a mass number of 31. </p><p>The number of protons it contain is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">16</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">15</span></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">46</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">31</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The atomic number of an element represents the number of protons in its nucleus.</p><p>Since the atomic number of this isotope is 15, it has 15 protons.</p><p>The mass number (31) is the total of protons and neutrons in the nucleus.</p><p>To find the number of neutrons, subtract the atomic number from the mass number:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">31 − 15 = 16.</span></p><p>Hence, the nucleus contains 15 protons and 16 neutrons.</p><p>The number of protons determines the identity of the element, which in this case is phosphorus.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27955",
+   "question": "<p>The molecular lattice of iodine is held together by</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">dative bond</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">metallic bond</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">hydrogen bond</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">van der Waal's forces</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Iodine molecules (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐼</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) are held together in a molecular lattice by weak intermolecular forces called van der Waal's forces.</span></p><p>These forces arise due to temporary dipoles created by the movement of electrons within the molecule.</p><p>Iodine does not form hydrogen bonds because it lacks a sufficiently electronegative atom bonded to hydrogen.</p><p>It also does not form metallic bonds because it is not a metal.</p><p>The lattice is weak compared to covalent or ionic lattices, allowing iodine to sublime easily at room temperature.</p><p>This property makes van der Waal's forces significant in explaining iodine's physical state and properties.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27957",
+   "question": "<p>From the diagram above, find the amount of solute deposited when 200 cm<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;of the solution is cooled from 55</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C to 40</span><sup style=\"letter-spacing: 0.0312rem;\">o</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C.</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">0.10 mole</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.20mole</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.01 mole</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.02 mole</span></p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_chemistry_c92fa8d923d4ec24.png",
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27958",
+   "question": "<p>The importance of sodium aluminate (III) in the treatment of water is to</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">cause coagulation</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">neutralize acidity</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">prevent goitre and tooth decay</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">kill germs</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Sodium aluminate (III) is used in water treatment as a coagulant.</p><p>It helps to neutralize the charges of fine suspended particles in water, causing them to clump together into larger particles.</p><p>These larger particles, or flocs, can then be easily removed by sedimentation or filtration.</p><p>It does not kill germs, which is the function of disinfectants like chlorine.</p><p>It is not used to neutralize acidity; substances like lime or soda ash are employed for that purpose.</p><p>Sodium aluminate’s primary role is to ensure clear water by removing turbidity, making it safe for consumption and use.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27959",
+   "question": "<p>What type of bond exits between an element X with atomic number 12 and Y with atomic number 17?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Electrovalent</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Metallic</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Covalent</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Dative</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Element X (atomic number 12) is magnesium, which belongs to Group 2 and has two valence electrons.</p><p>Element Y (atomic number 17) is chlorine, which belongs to Group 17 and has seven valence electrons.</p><p>Magnesium donates its two valence electrons to two chlorine atoms, achieving a stable electron configuration for both.</p><p>Chlorine, being a highly electronegative element, gains electrons to form chloride ions (Cl⁻).</p><p>This electron transfer creates positively charged magnesium ions (Mg²⁺) and negatively charged chloride ions (Cl⁻), which attract each other through electrostatic forces, forming an electrovalent (ionic) bond.</p><p>Ionic bonds typically form between metals (low electronegativity) and nonmetals (high electronegativity), as is the case here.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27960",
+   "question": "<p>Hardness of water is mainly due to the presence of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">calcium hydroxide or magnesium hydroxide</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">calcium trioxocarbonate (IV) or calcium tetraoxosulphate (VI)</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sodium hydroxide or magnesium hydroxide</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">calcium chloride or sodium chloride salts</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Water hardness is caused mainly by the presence of dissolved calcium (Ca²⁺) and magnesium (Mg²⁺) ions. These ions usually occur in water as salts such as:</span></p><p>Carbonates (e.g. CaCO₃, written here as calcium trioxocarbonate (IV)) — these cause temporary hardness because they can be removed by boiling (the carbonate decomposes and precipitates as calcium carbonate).</p><p>Sulfates (e.g. CaSO₄, written here as calcium tetraoxosulphate (VI)) — these (and chlorides of Ca and Mg) cause permanent hardness, which is not removed by boiling.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A (Ca(OH)₂ or Mg(OH)₂): hydroxides are not the common dissolved forms that produce hardness in natural waters - is not correct</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C (NaOH or Mg(OH)₂): sodium hydroxide is a strong base and not responsible for hardness; Mg(OH)₂ is poorly soluble - is not correct</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">D (CaCl₂ or NaCl): calcium chloride can contribute to hardness, but sodium chloride does not; overall option D is less accurate than B because the textbook causes named (carbonates and sulfates) are the principal contributors.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hard water causes scale formation in boilers and reduces soap efficiency (forms scum). Temporary hardness (carbonates) is removed by boiling; permanent hardness (sulfates, chlorides) requires treatment such as ion exchange (softening), lime–soda process, or reverse osmosis.</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27961",
+   "question": "<p>A suitable solvent for iodine and naphthalene is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">carbon (IV) sulphide</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ethanol</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">water</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">benzene</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>odine and naphthalene are non-polar substances, and their solubility follows the principle of \"like dissolves like\".</p><p>Benzene is a non-polar solvent and can dissolve non-polar solutes such as iodine and naphthalene effectively.</p><p>Carbon (IV) sulphide is also non-polar but less commonly used compared to benzene for these solutes.</p><p>Ethanol and water are polar solvents, making them unsuitable for dissolving non-polar compounds like iodine and naphthalene.</p><p>Benzene’s non-polarity arises from its symmetric structure and delocalized π-electrons.</p><p>This makes benzene an ideal solvent for non-polar compounds.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27962",
+   "question": "<p>Which of the following noble gases is commonly found in the atmosphere?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Xenon</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Neon</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Helium</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Argon</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Argon is the third most abundant gas in the Earth's atmosphere, making up about 0.93% by volume.</p><p>Xenon and neon are noble gases but are present in trace amounts in the atmosphere.</p><p>Helium, while present, is more commonly found in natural gas deposits than in the atmosphere.</p><p>Argon is a by-product of the radioactive decay of potassium-40 in the Earth’s crust.</p><p>Its high abundance relative to other noble gases in the atmosphere makes it significant for industrial uses.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27963",
+   "question": "<p>N<sub>2</sub>O<sub>4(g)</sub> ↔ 2NO<sub>2(g)</sub> ΔH = +ve</p><p>In the reaction above, an increase in temperature will</p>",
+   "option": {
+    "a": "<p>increase the value of the equilibrium constant</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">decreases the value of the equilibrium constant</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">increase in the reactant production</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">shift the equilibrium to the left</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The reaction&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>(g)&nbsp;</sub>↔ 2NO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>(g)</sub> is endothermic (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Δ</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐻&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&gt;&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">), meaning it absorbs heat.</span></p><p>Increasing temperature favors the forward reaction, as it shifts the equilibrium towards the products (Le Chatelier’s principle).</p><p>This results in the formation of more&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑁</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑂</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, a product, to counteract the added heat.</span></p><p>The equilibrium constant (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐾</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) increases because the concentration of products relative to reactants becomes higher.</span></p><p>In endothermic reactions,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐾</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;increases with temperature, while it decreases for exothermic reactions.</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27964",
+   "question": "<p>CH<sub>3</sub>COOH(<sub>aq)&nbsp;</sub>+ OH-<sub>(aq)</sub> ↔ CH<sub>3</sub>COO-<sub>(aq)</sub> + H<sub>2</sub>O<sub>(l)</sub></p><p>In the reaction above, CH<sub>3</sub>COO-<sub>(aq)</sub> is</p>",
+   "option": {
+    "a": "<p>conjugate base</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">acid</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">base</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">conjugate acid</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the reaction, CH<sub>3</sub>COOH (acetic acid) donates a proton (H⁺) to form CH<sub>3</sub>COO⁻.</p><p>The species CH<sub>3</sub>COO⁻ is the conjugate base of the weak acid CH<sub>3C</sub>OOH because it results from the loss of a proton.</p><p>A conjugate base is formed when an acid donates a proton in an acid-base reaction.</p><p>In this case, OH⁻ acts as the base that accepts the proton, forming H₂O.</p><p>The conjugate pair for CH<sub>3</sub>COOH is CH<sub>3</sub>COO⁻, with CH<sub>3</sub>COO⁻ being the base.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27965",
+   "question": "<p>How many cations will be produced from a solution of potassium aluminium tetraoxosulphate (VI)</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">3</p>",
+    "b": "<p>4</p>",
+    "c": "<p>1</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Potassium aluminium tetraoxosulphate (VI) (KAl(SO<sub>4</sub>)<sub>2</sub>) dissociates in water to produce ions.</p><p>It dissociates into K⁺ (potassium ion), Al<sup>3+&nbsp;</sup>(aluminium ion), and 2 SO<sub>4</sub><sup>2-</sup> (sulfate ions).</p><p>Since we are focusing on cations, only K<sup>+</sup> and Al<sup>3+</sup> are considered.</p><p>Therefore, there are 2 cations produced in solution.</p><p>Analyzing the dissociation: KAl(SO<sub>4</sub>)<sub>2</sub> → K<sup>+</sup> + Al<sup>3+</sup> + 2SO<sub>4</sub><sup>2-</sup> confirms this.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27967",
+   "question": "<p>An effect of thermal pollution on water bodies is that the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">volume of water reduces</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">volume of chemical waste increase</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">level of oxides of nitrogen increase</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">level of oxygen reduces</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Thermal pollution occurs when heated water is discharged into natural water bodies.</p><p>The increased temperature of water reduces the solubility of oxygen in the water.</p><p>As a result, aquatic life suffers due to the decreased availability of dissolved oxygen.</p><p>Warm water also increases the metabolic rate of aquatic organisms, which further accelerates oxygen consumption.</p><p>This leads to oxygen depletion in the water, a condition known as hypoxia.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27968",
+   "question": "<p>Which of the following is a deliquescent compound?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">NaNO<sub>3</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">CaCl<sub>2</sub></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">CuO</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Na<sub>2</sub>CO<sub>3</sub>.10H<sub>2</sub>O</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Deliquescent compounds absorb moisture from the atmosphere and dissolve in the absorbed water to form a solution.</p><p>CaCl<sub>2 </sub>(calcium chloride) is a highly deliquescent substance due to its strong hygroscopic nature.</p><p>NaNO<sub>3</sub>, while hygroscopic, does not absorb enough moisture to dissolve into a liquid.</p><p>CuO is not hygroscopic or deliquescent as it is a stable oxide.</p><p>Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O is a hydrated salt that loses water instead of absorbing it.</p><p>Therefore, CaCl<sub>2</sub> is the correct answer as it readily absorbs atmospheric moisture and forms a liquid.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27969",
+   "question": "<p>A chemical reaction which the hydration energy is greater than the lattice energy is referred to as</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">a spontaneous reaction</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">an endothermic reaction</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">an exothermic reaction</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">a reversible reaction</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In a chemical reaction where the hydration energy (energy released when ions are surrounded by water molecules) is greater than the lattice energy (energy required to separate ions in a lattice), the reaction becomes thermodynamically favorable and releases energy.</p><p>This implies the process is exothermic.</p><p>When hydration energy surpasses lattice energy, there is a net release of energy.</p><p>A common example is the dissolution of ionic salts like sodium chloride in water, where the energy from hydration of ions exceeds the lattice energy.</p><p>Such reactions occur spontaneously with the release of heat, signifying an exothermic process.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27970",
+   "question": "<p>The function of zinc electrode in a galvanic cells is that it</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">undergoes reduction=</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">serves as the positive electrode</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">production of electrons</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">uses up electrons</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In a galvanic cell, the zinc electrode acts as the anode.</p><p>At the anode, oxidation takes place, meaning the zinc metal loses electrons to form&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Zn</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;ions.</span></p><p>This loss of electrons results in the production of electrons, which then flow through the external circuit to the cathode.</p><p>The reaction at the zinc electrode is:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Zn(s)→Zn</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(aq) + 2e&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hence, the zinc electrode serves as the source of electrons in the galvanic cell.</span></p><p>It does not undergo reduction or serve as the positive electrode (which is the cathode in galvanic cells).</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27971",
+   "question": "<p>CH<sub>4(g)</sub> + Cl<sub>2(g)</sub> → CH<sub>3</sub>Cl<sub>(s)</sub> + HCl<sub>(g)</sub></p><p>The major factor that influence the rate of the reaction above is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">catalyst</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">temperature</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">concentration</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">light</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The reaction:</p><p></p><p> i<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">s a photochemical reaction, where light provides the energy to break the bond in the chlorine molecule, forming chlorine radicals.</span></p><p>This reaction is initiated by UV light, which generates the highly reactive chlorine radicals (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cl&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∙</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">).</span></p><p>These radicals drive the substitution reaction forward, replacing a hydrogen atom in methane with a chlorine atom.</p><p>Without light, the reaction proceeds extremely slowly or not at all.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27973",
+   "question": "<p>The diagram above best illustrates the effect of decrease in</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">concentration</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">temperature</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">surface area</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">pressure</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Reaction Dynamics and Concentration:</p><p>As the reaction progresses, the concentration of the reactants decreases, which reduces the frequency of effective collisions between reacting particles.</p><p>This reduction in collisions causes the reaction rate to decrease, as shown by the downward curve.</p><p>Effect on Rate of Reaction:</p><p>At the start of the reaction, the concentration of reactants is high, leading to a high reaction rate.</p><p>Over time, as the reactants are consumed, their concentration decreases, causing a corresponding drop in the reaction rate.</p><p>Other Factors:</p><p>Temperature: A decrease in temperature would lead to a slower reaction overall, but the graph would not exhibit the sharp initial drop seen here.</p><p>Surface Area: Surface area impacts the reaction rate at the beginning but does not explain a gradual decrease over time.</p><p>Pressure: While&nbsp;pressure affects reactions involving gases, it does not fit the pattern shown in the diagram.</p>",
+   "image": "images/jambpro_chemistry_e36c72648690883c.gif",
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27974",
+   "question": "<p>MnO<sub>4</sub><sup>-</sup><sub>(aq)</sub> + Y + 5Fe<sup>2+</sup><sub>(aq)</sub> → Mn<sup>2+</sup><sub>(aq)</sub> + 5Fe<sup>3+</sup><sub>(aq)</sub> + 4H<sub>2</sub>O<sub>(l)</sub></p><p>In the equation above, Y is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">5H<sup>+</sup>(aq)</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">4H</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">+</sup><span style=\"letter-spacing: 0.4992px;\">(aq)</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">10H</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">+</sup><span style=\"letter-spacing: 0.4992px;\">(aq)</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">8H</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">+</sup><span style=\"letter-spacing: 0.4992px;\">(aq)</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Balanced: MnO4- + 8H+ + 5Fe2+ -&gt; Mn2+ + 5Fe3+ + 4H2O. The 4 H2O need 8 H atoms, so Y = 8H+. Charge check: -1 + 8 + 10 = +17 on the left, +2 + 15 = +17 on the right.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27975",
+   "question": "<p>Given that M is the mass of a substance deposited during electrolysis and Q is the quantity of electricity consumed, then Faraday's first law can be written as</p><p>[Electrochemical equivalent]</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">M = E/Q</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">M = EQ</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">M = Q/E</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">M = E/2Q</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Faraday’s first law of electrolysis states that the mass&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">M of a substance deposited or liberated during electrolysis is directly proportional to the quantity of electricity&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q.</span></p><p>Mathematically:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">M ∝ Q.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The constant of proportionality is the electrochemical equivalent&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E, giving&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">M=EQ.</span></p><p>This law is fundamental in calculating the amount of substance deposited during electrolysis.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27976",
+   "question": "<p>The impurities formed during the laboratory preparation of chlorine gas are removed by</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">H<sub>2</sub>O</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">NH<sub>3</sub></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">H<sub>2</sub>SO<sub>4</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">HCl</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Chlorine gas is prepared by reacting manganese(IV) oxide with concentrated HCl.</p><p>Impurities such as moisture in the gas can be removed by passing it through concentrated sulfuric acid (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">), a drying agent.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>4</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;effectively absorbs water vapor without reacting with chlorine gas, ensuring dry&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cl</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27977",
+   "question": "<p>The effect of the presence of impurities such as carbon and sulphur on iron is that they</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">give it high tensile strength</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">make it malleable and ductile</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">increase its melting point</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">lower its melting point</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Impurities such as carbon and sulfur disrupt the lattice structure of pure iron.</p><p>This interference reduces the energy required to break the bonds during melting, lowering the melting point.</p><p>In contrast, pure iron has a higher melting point due to its well-ordered lattice structure</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27978",
+   "question": "<p>A few drops of concentrated HNO<sub>3</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>&nbsp;</sub>is added to an unknown solution and boiled for a while. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If this produces a brown solution, the cation present is likely to be</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Pb<sup>2+</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Cu</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2+</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Fe</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3+</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Fe</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2+</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When a few drops of concentrated&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HNO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;are added to a solution and boiled, a brown solution indicates the formation of&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fe</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fe</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>&nbsp;</sup>ions present in the solution are oxidized to&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fe</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; by the strong oxidizing agent&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HNO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fe</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>&nbsp;</sup>ions exhibit a characteristic brown color due to their electronic transitions.</span></p><p>Other ions such as&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Pb</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cu</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; do not produce a brown solution with concentrated&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HNO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fe</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2+</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ions may also give a greenish color initially, but boiling converts them to brown&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fe<sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27979",
+   "question": "<p>The bleaching action of chlorine gas is effective due to the presence of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">hydrogen chloride</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">water</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">air</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">oxygen</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Chlorine gas does not bleach directly; it requires water to react and produce hypochlorous acid (HClO).</p><p>When chlorine reacts with water, it forms hydrochloric acid (HCl) and hypochlorous acid (HClO):</p><p>Cl<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O → HCl + HClO</span></p><p>Hypochlorous acid is an oxidizing agent that decomposes to release nascent oxygen&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(O), which is responsible for bleaching.</span></p><p>The bleaching action is a result of oxidation, where the nascent oxygen reacts with and breaks down colored compounds in materials, making them colorless.</p><p>Without water, chlorine gas cannot produce hypochlorous acid and hence cannot bleach.</p><p>Thus, water is essential for chlorine's bleaching action as it facilitates the reaction leading to the formation of hypochlorous acid and nascent oxygen.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27980",
+   "question": "<p>In the laboratory preparation of oxygen, dried oxygen is usually collected over</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">hydrochloric acid</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">mercury</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">calcium chloride</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">tetraoxosulphate (VI) acid</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Oxygen gas is sparingly soluble in water and could dissolve if collected over it, leading to inaccuracies in measurements.</p><p>Mercury is non-reactive with oxygen and does not dissolve the gas, making it a suitable medium for collection.</p><p>Other options like hydrochloric acid or tetraoxosulphate (VI) acid are chemically reactive and unsuitable for collecting oxygen.</p><p>Calcium chloride is a drying agent but cannot serve as a collection medium.</p><p>The use of mercury ensures that the collected oxygen remains pure and undisturbed by chemical reactions.</p><p>For precise experiments, mercury is preferred to ensure accurate volumes of oxygen are collected.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27981",
+   "question": "<p>The property of concentrated H<sub>2</sub>SO<sub>4 </sub>that makes it suitable for preparing HNO<sub>3</sub> is its</p>",
+   "option": {
+    "a": "<p>boiling point</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">density</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">oxidizing properties</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">dehydrating properties</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Concentrated sulfuric acid is ideal for preparing nitric acid from a nitrate salt (for example, sodium or potassium nitrate) for two main, related reasons:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It is a much stronger, non-volatile acid (high boiling point).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sulfuric acid is strong enough to displace nitric acid from its salt:&nbsp;</span><span class=\"katex\" style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><span class=\"mord mathrm\">NaN</span><span class=\"mord\"><span class=\"mord mathrm\">O</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathrm mtight\">3</span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mbin\">+</span><span class=\"mspace\"></span><span class=\"mord\"><span class=\"mord mathrm\">H</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathrm mtight\">2</span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mord mathrm\">S</span><span class=\"mord\"><span class=\"mord mathrm\">O</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathrm mtight\">4</span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mrel\">→</span><span class=\"mspace\"></span><span class=\"mord mathrm\">NaHS</span><span class=\"mord\"><span class=\"mord mathrm\">O</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathrm mtight\">4</span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span><span class=\"mspace\"></span><span class=\"mbin\">+</span><span class=\"mspace\"></span><span class=\"mord mathrm\">HN</span><span class=\"mord\"><span class=\"mord mathrm\">O</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\"><span class=\"pstrut\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathrm mtight\">3</span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\"></span></span></span></span></span></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Crucially, concentrated H₂SO₄ has a very high boiling point and is essentially non-volatile under the conditions used, whereas HNO₃ is much more volatile. That means when the mixture is heated, HNO₃ vaporises and can be distilled off while H₂SO₄ remains in the flask. This separation by difference in volatility is the practical reason H₂SO₄ is used.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Its acidity and affinity for water help drive the reaction.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sulfuric acid is a stronger acid than nitric acid, so it can protonate and liberate HNO₃ from the nitrate salt.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Its dehydrating tendency and strong acidity also help shift equilibria toward formation and removal of HNO₃ (and prevent hydrolysis of the nitric acid as it forms), but these are secondary to the primary practical reason — the low volatility/high boiling point that enables collection of HNO₃ by distillation.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">While H₂SO₄’s acidity and dehydrating character assist the chemistry, the key practical property that makes it suitable for preparing and isolating HNO₃ is its high boiling point / low volatility.</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27982",
+   "question": "<p>Bronze is preferred to copper in the making of medals because it</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">is stronger</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">can withstand low temperature</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">is lighter</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">has low tensile strength</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Bronze is an alloy of copper and tin, and its strength is greater than that of pure copper.</p><p>The addition of tin to copper improves the mechanical properties, making bronze harder and more resistant to wear and tear.</p><p>Medals require durability and the ability to retain their shape and engraving under handling and environmental conditions.</p><p>While copper is malleable, it is relatively soft and prone to deformation compared to bronze.</p><p>Bronze also has a better resistance to corrosion, ensuring the medals maintain their appearance over time.</p><p>These properties make bronze a superior material for medal production compared to pure copper.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27983",
+   "question": "<p>The constituents of baking powder that makes the dough to rise is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">NaHCO<sub>3</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">NaOH</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Na<sub>2</sub>CO<sub>3</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">NaCl</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Baking powder is a mixture that typically contains sodium bicarbonate (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NaHCO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) and a weak acid or acid salt.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When water is added, the acid reacts with sodium bicarbonate, producing carbon dioxide gas (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">):&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NaHCO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;→ Na</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>+</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>&nbsp;</sup>+ CO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O</span></p><p>The release of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; gas forms bubbles in the dough, causing it to rise and become fluffy.</span></p><p>Sodium hydroxide (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NaOH) and sodium carbonate (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Na</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) are not suitable for this purpose as they lack the necessary properties to produce carbon dioxide in the required conditions.</span></p><p>Sodium chloride (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NaCl) is common table salt and does not contribute to the rising action.</span></p><p>Thus,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NaHCO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, the active component in baking powder, is responsible for the rising of the dough through the production of carbon dioxide gas.</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27985",
+   "question": "<p>Which of the following compounds will undergo polymerization reaction?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">C<sub>2</sub>H<sub>4</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>2</sub>H<sub>5</sub>COOH</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>2</sub>H<sub>6</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">C<sub>2</sub>H<sub>5</sub>OH</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;Polymerization is a chemical reaction where small molecules (monomers) join together to form large macromolecules (polymers).</p><p>Ethene (C<sub>2</sub>H<sub>4</sub>) is an unsaturated hydrocarbon with a double bond, which makes it reactive and capable of undergoing addition polymerization.</p><p>Other options, such as C<sub>2</sub>H<sub>6 </sub>(ethane) and C<sub>2</sub>H<sub>5</sub>OH (ethanol), are saturated compounds or compounds with functional groups that do not support polymerization under normal conditions.</p><p>Ethanoic acid (C<sub>2</sub>H<sub>5</sub>COOH) does not polymerize in the same manner because it lacks a reactive multiple bond.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27987",
+   "question": "<p>At 25o and zymase as catalyst,</p><p>C<sub>6</sub>H<sub>12</sub>O<sub>6 </sub>→ 2C<sub>2</sub>H<sub>5</sub>OH + 2CO<sub>2</sub> + energy</p><p>The reaction above represented by the equation above is useful in the production of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">propanol</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">butanol</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">methanol</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">ethanol</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"letter-spacing: 0.4992px;\">C</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">6</sub><span style=\"letter-spacing: 0.4992px;\">H</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">12</sub><span style=\"letter-spacing: 0.4992px;\">O</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">6&nbsp;</sub><span style=\"letter-spacing: 0.4992px;\">→ 2C</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">H</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">5</sub><span style=\"letter-spacing: 0.4992px;\">OH + 2CO</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">&nbsp;+ energy</span></p><p>represents the fermentation of glucose to ethanol.</p><p>Zymase is an enzyme complex found in yeast that catalyzes this conversion under anaerobic conditions.</p><p>Ethanol (C₂H₅OH) is the main product of the fermentation process.</p><p>The other options, such as propanol, butanol, and methanol, are not produced in this specific fermentation reaction.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27988",
+   "question": "<p>The number of isomers that can be obtained from C<sub>4</sub>H<sub>10 </sub>is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">3</p>",
+    "b": "<p>4</p>",
+    "c": "<p>1</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The molecular formula C₄H₁₀ corresponds to butane, which is an alkane. It can have two structural isomers:</p><p>n-Butane: A straight-chain structure.</p><p>Iso-Butane (2-methylpropane): A branched structure.</p><p>Isomers are compounds with the same molecular formula but different structural arrangements.</p><p>No more isomers are possible for C<sub>4</sub>H<sub>10</sub> because it lacks additional atoms or bonds to create more distinct arrangements.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27990",
+   "question": "<p>Two organic compounds K and L were treated with a few drops of Fehling's solutions respectively.</p><p>K formed a brick-red precipitate while L, remains unaffected.</p><p> The compound K is an</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">alkanol</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">alkane</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">alkanal</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">alkanone</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Fehling’s solution is used to test for aldehydes (alkanals). </p><p>Compound K gives a brick-red precipitate because it is an aldehyde, which reduces Fehling’s solution to form Cu<sub>2</sub>O.</p><p>Compound L remains unaffected, indicating it is not an aldehyde.</p><p>Alkanols (alcohols), alkanes, and alkanones (ketones) do not reduce Fehling’s solution.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27992",
+   "question": "<p>With conc H2SO4 as catalyst</p><p>CH<sub>3</sub>COOH + C<sub>2</sub>H<sub>5</sub>OH → CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> + H<sub>2</sub>O</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">esterification</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Condensation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">saponification</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">neutralization</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The reaction is between acetic acid (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">COOH) and ethanol (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>5</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">OH) in the presence of concentrated sulfuric acid to form an ester (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">COOC</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">H</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>5</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) and water.</span></p><p>This process is known as esterification, a reaction between a carboxylic acid and an alcohol to form an ester.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27993",
+   "question": "<p>In the diagram above , X is the ``</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">enthalpy</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">enthalpy change</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">activation energy</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">activated complex</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The labeled point \"X\" in the energy profile represents the energy barrier that must be overcome for the reactants to transform into products. </p><p>This is known as the activation energy.</p><p>It is the difference in energy between the reactants and the highest point on the curve (the activated complex).</p>",
+   "image": "images/jambpro_chemistry_4ce5cb25047782d7.jpg",
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27994",
+   "question": "<p>Choose the correct answer in the option above. </p><p>Which of the following is a primary amine?</p>",
+   "option": {
+    "a": "<p>A</p>",
+    "b": "<p>B</p>",
+    "c": "<p>C</p>",
+    "d": "<p>D</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A primary amine is defined as a compound where one alkyl or aryl group is attached to the nitrogen atom, leaving two hydrogen atoms directly bonded to the nitrogen.</p><p>In option&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(B), the nitrogen atom is bonded to one methyl group (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) and two hydrogen atoms, making it a primary amine.</span></p><p>The other options are:</p><p>A (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">): Tertiary amine.</span></p><p>C (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">): Amide, not an amine.</span></p><p>D (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NH</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">): Secondary amine.</span></p>",
+   "image": "images/jambpro_chemistry_7c46129512801bc4.jpg",
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_28103",
+   "question": "<p>Duralumin consists of aluminum, copper?</p>",
+   "option": {
+    "a": "<p>Zinc and Gold</p>",
+    "b": "<p>Lead and Manganese</p>",
+    "c": "<p>Nickel and Silver</p>",
+    "d": "<p>Manganese and Magnesium</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Duralumin is an alloy primarily made from aluminum (90-95%) and copper (3-5%) to enhance its strength.</p><p>It also contains small amounts of manganese (0.5-1%) and magnesium (0.5-1%) for additional hardness and corrosion resistance.</p><p>The addition of magnesium improves the alloy’s strength-to-weight ratio, making it ideal for aircraft construction.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48374",
+   "question": "<p>The relative atomic mass of a naturally occurring lithium consisting of 90% <sup>7 </sup><sub>3</sub>Li and <sup>6</sup><sub>3</sub>10% Li is</p>",
+   "option": {
+    "a": "<p>6.9</p>",
+    "b": "<p>7.1</p>",
+    "c": "<p>6.2</p>",
+    "d": "<p>6.8</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Relative atomic mass is the weighted average of the isotopes.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Lithium has 90% of mass 7 and 10% of mass 6.</span></p><p>So: (7 × 90 + 6 × 10) ÷ 100</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (630 + 60) ÷ 100</span></p><p>= 690 ÷ 100</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 6.9</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48375",
+   "question": "<p>An organic compound has an empirical formula CH2O and vapour density of 45.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What is the molecular formula?</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[C = 12, H = 1, O = 16]</span></p>",
+   "option": {
+    "a": "<p>C<sub>3</sub>H<sub>7</sub>OH</p>",
+    "b": "<p>C<sub>2</sub>H<sub>5</sub>OH</p>",
+    "c": "<p>C<sub>3</sub>H<sub>6</sub>O<sub>3</sub></p>",
+    "d": "<p>C<sub>2</sub>H<sub>4</sub>O<sub>2</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_27989",
+   "question": "The functional groups present in the compound above are",
+   "option": {
+    "a": "<p>alkene and halo-group</p>",
+    "b": "<p>hydroxyl and chloro-group</p>",
+    "c": "<p>alkene and chloro-group</p>",
+    "d": "<p>hydroxyl and halo-group</p>"
+   },
+   "answer": "b",
+   "solution": "The structure contains two distinct functional groups:  Hydroxyl group (-OH): Clearly seen attached to a carbon atom.  Chloro group (-Cl): A chlorine atom bonded to a carbon atom.  These groups define the compound as having hydroxyl and halo (chlorine) functional groups.",
+   "image": "images/jambpro_chemistry_f67b74fada053fad.jpg",
+   "examyear": "2011",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
+}

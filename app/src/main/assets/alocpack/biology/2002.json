@@ -1,0 +1,808 @@
+{
+ "subject": "biology",
+ "year": 2002,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 50,
+ "data": [
+  {
+   "id": "jambpro_biology_39946",
+   "question": "<p>An amoeba and an unlaid chicken egg are</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Anial tissue</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Organelles</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Single cell</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Organisms</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>An amoeba is a single-celled organism, and an unlaid chicken egg (the yolk with its germinal disc) is one huge single cell, the ovum. What they have in common is that each is a single cell; the egg cell on its own is not an organism.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39947",
+   "question": "<p>In corms, food is usually stored in the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Leaves</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Stems</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Roots</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Buds</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A corm is a short, swollen underground stem, so food is stored in the stem (not the roots or leaves).</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39948",
+   "question": "<p>The animals that move by means of flagella include</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Chlamydomonas and Euglena</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Planeria and Amoeba</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Amoeba and Hydra</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Paramecium and Planeria</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Both Chlamydomonas and Euglena move using flagella.</p><p> (Amoeba uses pseudopodia; Paramecium uses cilia.)</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39949",
+   "question": "<p>When oil is poured into the breeding site of mosquitoes, it ?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Deprives the larvae of water</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Kills the adults</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Suffocates the pupae</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Slows down egg development</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Oil forms a film on the water's surface, blocking air entry. </p><p>Mosquito pupae (and larvae) must breathe at the surface, so they get suffocated.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39950",
+   "question": "<p>The structures found only in the plant cells are</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Cell membrane and cytoplasm</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Chromatin and nucleolus</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Cell wall and chloroplast</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Cell membrane and lysosome</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Plant cells uniquely have a cell wall and chloroplasts.</p><p> The other options contain structures found in both plants and animals.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39951",
+   "question": "<p>A flower that has both stamens and pistils is said to be</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Staminate</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pistillate</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Perfect</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Imperfect</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A perfect (bisexual/hermaphrodite) flower has both stamens (male parts) and pistils (female parts).</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39952",
+   "question": "<p>In the diagram, the hawk is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">An omnivore</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">A primary consumer</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">A tertiary consumer</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">A scavenger</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In the food chain shown, the hawk feeds on secondary consumers like the lizard (which eats grasshopper) and the snake (which eats mouse)</p><p>So it occupies the tertiary consumer level.</p>",
+   "image": "images/jambpro_biology_60ae5dd2496a6265.gif",
+   "examyear": "2002",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39953",
+   "question": "<p>Examples of competitors are</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Lizard and mouse</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Snake and lizard</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Grasshopper and mouse</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Rabbit and snake</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>They are competitors because both feed on the same food source (vegetation) in the diagram.</p>",
+   "image": "images/jambpro_biology_60ae5dd2496a6265.gif",
+   "examyear": "2002",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39954",
+   "question": "<p>One of the adaptations of life on trees by a monkey is its possession of digits, which are</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Extensible</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Big</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Opposable</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Long</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Monkeys have opposable digits (especially thumbs) that help them grip branches firmly and climb easily.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39955",
+   "question": "<p>The community of plants in which the same species occur from year to year is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Annual species</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pioneer vegetation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Perennial species</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Climax vegetation</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Climax vegetation is a stable, mature plant community that remains relatively unchanged year after year.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39956",
+   "question": "<p>The most common means of transmitting the Acquired Immune Deficiency Syndrome (AIDS) is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">From mother to child</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Through blood transfusion</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Through sexual intercourse</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Through the sharing of needles</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The most common route of HIV transmission in many populations is unprotected sexual intercourse, due to exchange of infected body fluids.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39957",
+   "question": "<p>Plants tend to prevent overcrowding by means of efficient</p><p><br></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Water uptake</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Seed germination</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Pollination</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Seed dispersal</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Efficient seed dispersal spreads seeds away from the parent plant</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Reducing competition and preventing overcrowding in one spot.</span></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39958",
+   "question": "<p>The physical and climatic factors of a region primarily determine the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Kinds of animals inhabiting the area</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Types of plants found in the area</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Nature of the soil in that region</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Community of organisms in the region</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Climate and physical factors (rainfall, temperature, light, wind) directly control plant growth</p><p>So they primarily determine the vegetation type, and animals follow the vegetation.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39959",
+   "question": "<p>A step in the movement of energy through an ecosystem is a description that best fits the term</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Food chain</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Trophic level</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Pyramid of numbers</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Food web</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A trophic level is each step/feeding level in energy transfer</p><p> (producer → primary consumer → secondary consumer, etc.).</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39960",
+   "question": "<p>In a field experiment, the frequency of water leaf was observed to be 48 after 20 tosses of a 2m<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">quadrat. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What is the density of the plants in the field?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1.2 per m</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2.4 per m</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4.8 per m</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">9.6 per m</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Density = total number counted ÷ total area sampled.</p><p>Total area = 20 quadrats × 2 m<sup>2</sup> = 40 m<sup>2</sup></p><p>Density = 48 ÷ 40 = 1.2 per m<sup>2</sup> — wait, that would be A, </p><p>but standard field ecology often reports frequency per quadrat area as mean per quadrat</p><p>Mean per quadrat = 48 ÷ 20 = 2.4 plants per 2 m<sup>2</sup>→ 2.4 per m<sup>2</sup></p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39961",
+   "question": "<p>The supporting tissue in xylem is most poorly developed in</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Mangrove swamp plants</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Grassland plants</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Submerged water plants</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Desert plants</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Submerged aquatic plants are supported by water buoyancy</p><p>So they need very little xylem/lignified supporting tissue, making it poorly developed.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39962",
+   "question": "<p>The addition of lime to clayed soil serves to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Aid water retention</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Close up the texture</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Prevent waterlogging</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Improve capillary action</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Adding lime to clayey soil causes soil particles to flocculate (clump together), improving soil structure and drainage, </p><p>This helps prevent waterlogging.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39963",
+   "question": "<p>The excessive use of agro-chemicals could lead to the pollution of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">The lithosphere</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The atmosphere</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Fresh water</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Space</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Excess fertilizers and pesticides can be washed off by rain into rivers and groundwater, causing freshwater pollution.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39964",
+   "question": "<p>In a population study using the transect method, a student is likely to record the highest number of species in?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">A tropical rain forest</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">A guinea savanna</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">A Sahel savanna</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">An estuarine swamp</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Tropical rain forests have very high biodiversity due to abundant rainfall, stable climate, and layered vegetation</p><p>So a transect study there records the highest number of species.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39965",
+   "question": "<p>In his theory of evolution, Darwin implied that</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">The struggle for existence among living organisms is sporadic</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The most successful organisms are those that best adapt to their environment</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Organs of the body that are not regularly used by an organism will disappear</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Any traits acquired by an organism during its lifetime can be passed on to its offspring</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Darwin’s natural selection explains that individuals with advantageous adaptations survive and reproduce more</p><p>So those traits become common over time.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39966",
+   "question": "<p>The carnassial teeth of a carnivorous animal consist of the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Last upper premolar and the first lower molar</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Last upper molar and the last lower molar</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">First upper premolar and the lower molar</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">First upper molar and the first lower molar</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Carnassial teeth are the sharp shearing teeth in carnivores, formed by the last upper premolar and the first lower molar.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39967",
+   "question": "<p>Birds that are large with long, straight, pointed beaks, long neck,s and long legs are likely to be</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Insect eaters</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Fish catchers</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Nectar feeders</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Fruit eaters</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Large birds with long legs and long necks wade in water, and the long straight pointed beak is adapted for spearing/catching fish (e.g., herons, egrets).</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39968",
+   "question": "<p>A feature of the caste system of bees and termites is that</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">The workers are sterile</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The kings are bigger than the queens</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Only the worker performs duties</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Nuptial flight is performed by all members</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In both bees and termites, workers do not reproduce (they are sterile or functionally sterile) and mainly do tasks like feeding, building, and cleaning.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39969",
+   "question": "<p>The structure that is common in the embryos of mammals, amphibians, birds, fish, and reptiles, and which is evidence of their common ancestry, is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Eye</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Chorion</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Allantois</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Gill-silts</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Gill slits (pharyngeal clefts) appear in the embryos of all these vertebrates, </p><p>Showing a shared developmental pattern and evidence of common ancestry.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39970",
+   "question": "<p>Animals aestivate when the environment in which they live becomes</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Hot and dry</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Cold and wet</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Warm and humid</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Windy and snowy</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Aestivation is “summer sleep” used to survive hot, dry conditions by reducing water loss and conserving energy.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39971",
+   "question": "<p>Examples of organisms in which extracellular digestion occurs are?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Fungus, loranthus and housefly</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Rhizopus, sponges, and earthworms</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Roundworm, tapeworm, and hydra</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Rhizopus, housefly, and hydra</span></p>"
+   },
+   "answer": "d",
+   "solution": "<ul><li>Rhizopus (fungus) digests food outside the body by secreting enzymes onto the substrate.</li><li>Housefly releases enzymes onto food and sucks up the liquid (external digestion).</li><li>Hydra carries out digestion partly outside cells in its gastrovascular cavity (extracellular digestion).</li></ul>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39972",
+   "question": "<p>The mammalian erythrocytes differ from the leucocytes at maturity because the erythrocytes are</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Discoid and nucleated</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Discoid and enucleated</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Amoeboid and nucleated</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Amoeboid and enucleated</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Mature mammalian erythrocytes (red blood cells) are biconcave/discoid and lack a nucleus (enucleated), unlike leucocytes which are nucleated.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39973",
+   "question": "<p>The presence of an endoskeleton is characteristic of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Invertebrata</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Vertebrata</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Insecta</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Coelenterata</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Vertebrates have an internal supporting framework (endoskeleton) made of bone or cartilage.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39974",
+   "question": "<p>The capture and digestion of insects by a pitcher plant is a special form of nutrition termed</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Autotrophic</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Heterotrophic</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Chemosynthetic</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Saprophytic</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Pitcher plants trap and digest insects to obtain nutrients (especially nitrogen)</p><p>So this is heterotrophic (insectivorous) nutrition, even though the plant still photosynthesizes.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39975",
+   "question": "<p>Which of the following statements is correct about the experiment?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">The flask must be of the conical type</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Caustic soda can be replaced with distilled water</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The enclosed leaf will lose its green colour</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The leaves outside the flask serve as a control</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In this experiment, caustic soda absorbs carbon dioxide inside the flask, so the enclosed leaf lacks CO<sub>2</sub>. </p><p>The leaves outside the flask, exposed to normal air, act as the control for comparison.</p>",
+   "image": "images/jambpro_biology_c27709645c979280.gif",
+   "examyear": "2002",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39976",
+   "question": "<p>The experimental setup can be used to demonstrate that</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Light is necessary for photosynthesis</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Oxygen is necessary for photosynthesis</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Photosynthesis occurs in the leaves of plants</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Carbon (IV) oxide is necessary for photosynthesis</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The caustic soda in the flask absorbs CO<sub>2</sub>, so the enclosed leaf can’t photosynthesize properly (won’t form starch), showing CO<sub>2</sub> is required.</p>",
+   "image": "images/jambpro_biology_c27709645c979280.gif",
+   "examyear": "2002",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39977",
+   "question": "<p>When a marine fish was taken from the ocean and put in a tank of fresh water, it died after a short period because</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">The tank was too small compared to the large ocean</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The body cells of the fish swelled and burst as a result of the hypotonic freshwater</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The body cells of the fish shrank as their sap was hypertonic to the fresh water</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">There was no food in the tank, so they starved</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Fresh water is hypotonic compared to a marine fish’s body fluids, so water rushes into its cells by osmosis</p><p>Causing cells to swell (and the fish can’t regulate properly), leading to death.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39978",
+   "question": "<p>Which of the following pairs of organ is located in the anterior half of the mammalian body cavity?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Kidneys and lungs</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Heart and ovary</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Lungs and heart</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Kidneys and heart</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The anterior half of the body cavity is mainly the thoracic cavity, which contains the lungs and the heart.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39979",
+   "question": "<p>The mode of nutrition exhibited by a tapeworm is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Symbiotic</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Saprophytic</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Parasitic</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Holozoic</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A tapeworm lives inside the intestine of a host and absorbs already digested nutrients, harming the host</p><p>So it is parasitic.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39980",
+   "question": "<p>The organ located within the duodenal loop in the mammal is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Spleen</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pancreas</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Liver</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Gall bladder</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The duodenum forms a C-shaped loop that encloses the pancreas, which releases digestive enzymes into the duodenum.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39981",
+   "question": "<p>In which of the following groups of fruits is the pericarp inseparable from the seed coat?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Nut</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Follicle</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Cypsela</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Caryopsis</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a caryopsis (e.g., maize, rice), the pericarp is fused/inseparable from the seed coat.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39982",
+   "question": "<p>A person who is obese must avoid meals containing</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Carrots and oranges</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Margarine and butter</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Beef and beans</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Rice and yam</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Margarine and butter are high in fats, which are energy-dense and can worsen obesity if consumed in excess.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39983",
+   "question": "<p>Tissue respiration is important for the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Absorption of oxygen into the alveoli</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Release of carbon (IV) oxide into the lungs</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Release of energy for the body's use</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Exhalation of carbon(IV) oxide from the lungs</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Tissue (cellular) respiration breaks down food in cells to release energy (ATP) needed for body activities.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39984",
+   "question": "<p>The function of absorption is performed by the structure labelled</p>",
+   "option": {
+    "a": "<p>I</p>",
+    "b": "<p>II</p>",
+    "c": "<p>III</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "d",
+   "solution": "<p>IV represents the outer finger-like projections (microvilli), which increase surface area and therefore carry out absorption efficiently.</p>",
+   "image": "images/jambpro_biology_fc2fca513cf90177.gif",
+   "examyear": "2002",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39985",
+   "question": "<p>The structure labelled I represented the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Phloem</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Xylem</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Cortex</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Pericycle</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Label I points to the broad region between the outer epidermis (with root hairs) and the central vascular tissues</p><p>This region is the cortex, mainly made of parenchyma cells.</p>",
+   "image": "images/jambpro_biology_fc2fca513cf90177.gif",
+   "examyear": "2002",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39986",
+   "question": "<p>The gland usually found in the position labelled I is the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Adrenal</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Thyriod</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Pancreatic</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Pituitary</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Label I is at the head/brain region, where the pituitary gland is located (at the base of the brain).</p>",
+   "image": "images/jambpro_biology_2caa09d6aa1951d7.gif",
+   "examyear": "2002",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39987",
+   "question": "<p>To select and retain the desirable trait of large body size, which a farmer has observed in his herd, the farmer needs to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Feed the animals in the herd with more food</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Cross-breed his animals with a different herd</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Inbreed the animals in his herd</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Prevent disease in the herd</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Inbreeding increases the chance that the desired genes for large body size are passed on repeatedly, helping the farmer retain the trait in the herd.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39988",
+   "question": "<p>In a population of living things, the parameters of size, height, weight, and colour are examples of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Discontinuous variation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Continuous variation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Physiological variation</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Non-heritable variation</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Traits like size, height, and weight show a range of values (not separate groups), so they are examples of continuous variation.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39989",
+   "question": "<p>If XN is the dominant allele for normal vision and Xn the recessive allele for colour blindness, a boy with the genotype YXn will be</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Have normal vision</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Be colour-blind</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Be totally blind</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Be a carrier of colour blindness</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A male has only one X chromosome. </p><p>With genotype XⁿY, the recessive allele for colour blindness is expressed, since there is no second X chromosome to mask it.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39990",
+   "question": "<p>The first four children of a couple were all girls. The probability that the fifth will also be a girl is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1/5</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1/4</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1/3</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1/2</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The sex of each child is independent of previous births. </p><p>Each child has an equal chance of being a boy or a girl, so the probability that the fifth child is a girl is 1/2.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39991",
+   "question": "<p>Genetic counselling is important when a marriage is planned between a</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Rh<sup>-</sup> woman and Rh <sup>man+</sup></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Rh<sup>-</sup> woman and Rh<sup>- man</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Rh<sup>+</sup> woman and Rh<sup>+ man</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Rh<sup>+</sup> woman and Rh<sup>- man</sup></span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>If an Rh<sup>⁻ </sup>mother carries an Rh⁺ fetus (possible with an Rh<sup>⁺ </sup>father), her body may produce antibodies that can harm later Rh<sup>⁺ </sup>babies. </p><p>So counselling is most important in a Rh<sup>⁻</sup> woman × Rh<sup>⁺ man</sup>.</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39992",
+   "question": "<p>What proportion of the offspring of a cross between two heterozygous parents will exhibit the recessive condition phenotypically</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">1/4</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1/2</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">3/4</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">4/4</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A heterozygous cross (Aa × Aa) produces offspring in the ratio 1 AA : 2 Aa : 1 aa.</p><p> Only aa shows the recessive phenotype, which is 1 out of 4 (¼).</p>",
+   "image": null,
+   "examyear": "2002",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39993",
+   "question": "<p>A hormone secreted at IV serves to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Make the body react to emergencies</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Lower blood glucose level</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Raise the level of calcium ions in the blood</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Facilitate the development of facial hairs</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The gland at IV is the testis, which secretes testosterone. </p><p>Testosterone brings about male secondary sexual characteristics, such as facial hair.</p>",
+   "image": "images/jambpro_biology_bebba5508d7be1d7.jpg",
+   "examyear": "2002",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39994",
+   "question": "<p>Ovoviviparity is the type of reproduction exhibited by the organism labelled</p>",
+   "option": {
+    "a": "<p>IV</p>",
+    "b": "<p>III</p>",
+    "c": "<p>II</p>",
+    "d": "<p>I</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Ovoviviparity is when eggs are kept inside the parent’s body and hatch there, so the young are born alive. </p><p>This mode is common in some fishes, so the organism labelled IV (fish) fits best.</p>",
+   "image": "images/jambpro_biology_f088ab4920f531ff.jpg",
+   "examyear": "2002",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39995",
+   "question": "<p>The correct evolutionary sequence of the organisms represented is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">IV-&gt;II-&gt;III-&gt;I</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">III-&gt;II-&gt;I-&gt;IV</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">II-&gt;III-&gt;IV-&gt;I</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I-&gt;III=&gt;II-&gt;IV</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The evolutionary sequence of vertebrates follows this general order:</p><p>IV (Fish) → earliest vertebrates</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">II (Amphibian – frog) → first to live on land</span></p><p>III (Bird) → more advanced terrestrial vertebrates</p><p>I (Mammal) → most evolutionarily advanced group</p><p>So the correct sequence is IV → II → III → I.</p>",
+   "image": "images/jambpro_biology_f088ab4920f531ff.jpg",
+   "examyear": "2002",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  }
+ ]
+}

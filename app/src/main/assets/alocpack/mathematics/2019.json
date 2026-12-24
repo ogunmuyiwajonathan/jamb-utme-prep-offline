@@ -1,648 +1,1160 @@
 {
-  "subject": "mathematics",
-  "year": 2019,
-  "fetchedAt": "2026-12-02T09:26:51.593607+00:00",
-  "count": 40,
-  "data": [
-    {
-      "id": "0f986012-77f9-4b18-addc-abacdfca4a5d",
-      "question": "Make q the subject of the formula in the equation mn/a<sup>2</sup>− pq/b<sup>2</sup> = 1",
-      "option": {
-        "a": "q=(b<sup>2</sup> (mn-a<sup>2</sup>))/(a<sup>2</sup> p)",
-        "b": "q=(m<sup>2</sup> n-a<sup>2</sup>)/p<sup>2</sup>",
-        "c": "q=(mn-2b<sup>2</sup>)/a<sup>2</sup>",
-        "d": ""
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mi>m</mi>\n      <mi>n</mi>\n    </mrow>\n    <msup>\n      <mi>a</mi>\n      <mn>2</mn>\n    </msup>\n  </mfrac>\n  <mo>&#x2212;<!-- − --></mo>\n  <mfrac>\n    <mrow>\n      <mi>p</mi>\n      <mi>q</mi>\n    </mrow>\n    <msup>\n      <mi>b</mi>\n      <mn>2</mn>\n    </msup>\n  </mfrac>\n  <mo>=</mo>\n  <mn>1</mn>\n</math>"
-    },
-    {
-      "id": "ddcdb193-30e2-4ca7-ba0d-51ceba90582c",
-      "question": "The angle of elevation of the top of a tree from a point on the ground 60m away from the foot of the tree is 78°. Find the height of the tree correct to the nearest whole number.",
-      "option": {
-        "a": "148 m",
-        "b": "382 m",
-        "c": "282 m",
-        "d": "248 m"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "90ab410e-1d12-4b36-8cf6-62c58f31ccdb",
-      "question": "A binary operation ⊗\n is defined by m ⊗ n = mn + m − n on the set of real numbers, for all m, n ∈\n R. Find the value of 3 ⊗ (2⊗ 4).",
-      "option": {
-        "a": "6",
-        "b": "25",
-        "c": "15",
-        "d": "18"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "c31456bd-d76b-45f6-929a-d14b6696c404",
-      "question": "The table above shows the number of pupils in a class with respect to their ages. If a pie chart is constructed to represent the age, the angle corresponding to 8 years old is",
-      "option": {
-        "a": "48.6°",
-        "b": "56.3°",
-        "c": "46.8°",
-        "d": "13°"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/mathematics_mathematics_c31456bd-d76b-45f6-929a-d14b6696c404.jpg",
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "182f3cd0-b9bb-4401-9688-7c098e8e42ce",
-      "question": "In a class of 50 students, 40 students offered Physics and 30 offered Biology. How many offered both Physics and Biology?",
-      "option": {
-        "a": "42",
-        "b": "20",
-        "c": "70",
-        "d": "54"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "528585e1-0d54-44e0-86d4-37a26b0fb3c6",
-      "question": "Rationalize  (√2+√3)/(√2-√3)",
-      "option": {
-        "a": "−5−2√6",
-        "b": "−5 + 3√2",
-        "c": "5 − 2√3",
-        "d": "5 + 2√6"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msqrt>\n        <mn>2</mn>\n      </msqrt>\n      <mo>+</mo>\n      <msqrt>\n        <mn>3</mn>\n      </msqrt>\n    </mrow>\n    <mrow>\n      <msqrt>\n        <mn>2</mn>\n      </msqrt>\n      <mo>&#x2212;<!-- − --></mo>\n      <msqrt>\n        <mn>3</mn>\n      </msqrt>\n    </mrow>\n  </mfrac>\n</math>"
-    },
-    {
-      "id": "7ab62554-b46a-483d-9167-d3d800deee6c",
-      "question": "Find the length of the chord |AB| in the diagram shown above.",
-      "option": {
-        "a": "4.2 cm",
-        "b": "4.3 cm",
-        "c": "3.2 cm",
-        "d": "3.4 cm"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/mathematics_mathematics_7ab62554-b46a-483d-9167-d3d800deee6c.jpg",
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "693bfc20-ea8c-469b-a175-a01fe1d224c6",
-      "question": "Given sin58° = cos p°, find p.",
-      "option": {
-        "a": "48°",
-        "b": "58°",
-        "c": "32°",
-        "d": "52°"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "706f8f4e-a936-459b-8714-e14448be8d2d",
-      "question": "(2/3÷4/5)/(1/4+3/5-1/3)",
-      "option": {
-        "a": "31/50",
-        "b": "20/31",
-        "c": "31/20",
-        "d": "50/31"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mfrac>\n        <mn>2</mn>\n        <mn>3</mn>\n      </mfrac>\n      <mo>&#x00F7;<!-- ÷ --></mo>\n      <mfrac>\n        <mn>4</mn>\n        <mn>5</mn>\n      </mfrac>\n    </mrow>\n    <mrow>\n      <mfrac>\n        <mn>1</mn>\n        <mn>4</mn>\n      </mfrac>\n      <mo>+</mo>\n      <mfrac>\n        <mn>3</mn>\n        <mn>5</mn>\n      </mfrac>\n      <mo>&#x2212;<!-- − --></mo>\n      <mfrac>\n        <mn>1</mn>\n        <mn>3</mn>\n      </mfrac>\n    </mrow>\n  </mfrac>\n</math>"
-    },
-    {
-      "id": "a14e87cd-25ab-4e6e-ba5f-bbe73c0e8c2e",
-      "question": "if 6x<sup>3</sup>+2x<sup>2</sup>-5x+1 divides x<sup>2</sup>−x−1\n, find the remainder.",
-      "option": {
-        "a": "9x + 9",
-        "b": "2x + 6",
-        "c": "6x + 8",
-        "d": "5x - 3"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "SOLUTION: <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mtable columnalign=\"right left right left right left right left right left right left\" rowspacing=\"3pt\" columnspacing=\"0em 2em 0em 2em 0em 2em 0em 2em 0em 2em 0em\" displaystyle=\"true\">\n    <mtr>\n      <mtd />\n      <mtd>\n        <mrow class=\"MJX-TeXAtom-ORD\">\n          <msup>\n            <mrow class=\"MJX-TeXAtom-ORD\">\n              <mi>x</mi>\n            </mrow>\n            <mrow class=\"MJX-TeXAtom-ORD\">\n              <mn>2</mn>\n            </mrow>\n          </msup>\n        </mrow>\n        <mo>&#x2212;<!-- − --></mo>\n        <mi>x</mi>\n        <mo>&#x2212;<!-- − --></mo>\n        <mn>1</mn>\n        <mover>\n          <mover>\n            <mrow>\n              <mo>)</mo>\n              <mrow class=\"MJX-TeXAtom-ORD\">\n                <mtable columnalign=\"right left right left right left right left right left right left\" rowspacing=\"3pt\" columnspacing=\"0em 2em 0em 2em 0em 2em 0em 2em 0em 2em 0em\" displaystyle=\"true\">\n                  <mtr>\n                    <mtd />\n                    <mtd>\n                      <mn>6</mn>\n                      <mrow class=\"MJX-TeXAtom-ORD\">\n                        <msup>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mi>x</mi>\n                          </mrow>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mn>3</mn>\n                          </mrow>\n                        </msup>\n                      </mrow>\n                      <mo>+</mo>\n                      <mn>2</mn>\n                      <mrow class=\"MJX-TeXAtom-ORD\">\n                        <msup>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mi>x</mi>\n                          </mrow>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mn>2</mn>\n                          </mrow>\n                        </msup>\n                      </mrow>\n                      <mo>&#x2212;<!-- − --></mo>\n                      <mn>5</mn>\n                      <mi>x</mi>\n                      <mo>+</mo>\n                      <mn>1</mn>\n                    </mtd>\n                  </mtr>\n                  <mtr>\n                    <mtd />\n                    <mtd>\n                      <munder>\n                        <mrow>\n                          <mn>6</mn>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <msup>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mi>x</mi>\n                              </mrow>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mn>3</mn>\n                              </mrow>\n                            </msup>\n                          </mrow>\n                          <mo>&#x2212;<!-- − --></mo>\n                          <mn>6</mn>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <msup>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mi>x</mi>\n                              </mrow>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mn>2</mn>\n                              </mrow>\n                            </msup>\n                          </mrow>\n                          <mo>&#x2212;<!-- − --></mo>\n                          <mn>6</mn>\n                          <mi>x</mi>\n                        </mrow>\n                        <mo>&#x005F;<!-- _ --></mo>\n                      </munder>\n                    </mtd>\n                  </mtr>\n                  <mtr>\n                    <mtd />\n                    <mtd>\n                      <mtext>&#xA0;</mtext>\n                      <mn>8</mn>\n                      <mrow class=\"MJX-TeXAtom-ORD\">\n                        <msup>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mi>x</mi>\n                          </mrow>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mn>2</mn>\n                          </mrow>\n                        </msup>\n                      </mrow>\n                      <mo>+</mo>\n                      <mi>x</mi>\n                      <mo>+</mo>\n                      <mn>1</mn>\n                    </mtd>\n                  </mtr>\n                  <mtr>\n                    <mtd />\n                    <mtd>\n                      <mtext>&#xA0;</mtext>\n                      <munder>\n                        <mrow>\n                          <mtext>&#xA0;</mtext>\n                          <mn>8</mn>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <msup>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mi>x</mi>\n                              </mrow>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mn>2</mn>\n                              </mrow>\n                            </msup>\n                          </mrow>\n                          <mo>&#x2212;<!-- − --></mo>\n                          <mn>8</mn>\n                          <mi>x</mi>\n                          <mo>&#x2212;<!-- − --></mo>\n                          <mn>8</mn>\n                        </mrow>\n                        <mo>&#x005F;<!-- _ --></mo>\n                      </munder>\n                    </mtd>\n                  </mtr>\n                </mtable>\n              </mrow>\n              <mo fence=\"true\" stretchy=\"true\" symmetric=\"true\"></mo>\n            </mrow>\n            <mo accent=\"false\">&#x00AF;<!-- ¯ --></mo>\n          </mover>\n          <mrow>\n            <mn>6</mn>\n            <mi>x</mi>\n            <mo>+</mo>\n            <mn>8</mn>\n          </mrow>\n        </mover>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd />\n      <mtd>\n        <mtext>&#xA0;</mtext>\n        <mn>9</mn>\n        <mi>x</mi>\n        <mo>+</mo>\n        <mn>9</mn>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd />\n      <mtd>\n        <mtext>The remainder is&#xA0;</mtext>\n        <mn>9</mn>\n        <mi>x</mi>\n        <mo>+</mo>\n        <mn>9</mn>\n      </mtd>\n    </mtr>\n  </mtable>\n</math>"
-    },
-    {
-      "id": "d3dbbfac-94fb-4e11-bd32-087a80dbe95d",
-      "question": "If a fair coin is tossed 3 times, what is the probability of getting at least two heads?",
-      "option": {
-        "a": "2/3",
-        "b": "4/5",
-        "c": "2/5",
-        "d": "1/2"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "81b7f27c-71f5-4524-b16b-b8b7a4ffee6d",
-      "question": "In how many ways can the word MATHEMATICIAN be arranged?",
-      "option": {
-        "a": "6794800 ways",
-        "b": "2664910 ways",
-        "c": "6227020800 ways",
-        "d": "129729600 ways"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "ae107e9d-696a-4d83-9b27-f86dbb25181b",
-      "question": "Find the mean of the data.",
-      "option": {
-        "a": "3.26",
-        "b": "4.91",
-        "c": "6.57",
-        "d": "3.0"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_ae107e9d-696a-4d83-9b27-f86dbb25181b.jpg",
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "ebe92831-986f-4cee-86b0-8c0cb911b661",
-      "question": "Find the variance",
-      "option": {
-        "a": "3.42",
-        "b": "4.69",
-        "c": "4.85",
-        "d": "3.72"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/mathematics_mathematics_ebe92831-986f-4cee-86b0-8c0cb911b661.jpg",
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "107835f3-7947-4ec7-ad3a-7faee662263f",
-      "question": "The locus of a point which moves so that it is equidistant from two intersecting straight lines is the",
-      "option": {
-        "a": "bisector of the two lines",
-        "b": "line parallel to the two lines",
-        "c": "angle bisector of the two lines",
-        "d": "perpendicular bisector of the two lines"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "9a068af9-6150-484d-9d38-fe9de9b568ef",
-      "question": "From the cyclic quadrilateral MNOP above, find the value of x.",
-      "option": {
-        "a": "16°",
-        "b": "25°",
-        "c": "42°",
-        "d": "39°"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "3992c739-7fd4-4837-8348-079aa5aacb0c",
-      "question": "If 4sin2x−3=0, find the value of x, when 0° ≤ x ≤ 90°",
-      "option": {
-        "a": "90°",
-        "b": "45°",
-        "c": "60°",
-        "d": "30°"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "c7818c92-a82c-487f-b4b9-ead4c853e11e",
-      "question": "In the figure above, |CD| is the base of the triangle CDE. Find the area of the figure to the nearest whole number.",
-      "option": {
-        "a": "56 cm<sup>2</sup>",
-        "b": "24 cm<sup>2</sup>",
-        "c": "42 cm<sup>2</sup>",
-        "d": "34 cm<sup>2</sup>"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/mathematics_mathematics_c7818c92-a82c-487f-b4b9-ead4c853e11e.jpg",
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "d265186e-bd19-4ab4-864f-bc5377b34ffb",
-      "question": "The marks scored by 30 students in a Mathematics test are recorded in the table below: What is the total number of marks scored by the children?",
-      "option": {
-        "a": "82",
-        "b": "15",
-        "c": "63",
-        "d": "75"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/mathematics_mathematics_d265186e-bd19-4ab4-864f-bc5377b34ffb.jpg",
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "ee895430-11d0-4b0a-a36e-e3e0ff927419",
-      "question": "If given two points A(3, 12) and B(5, 22) on a x-y plane. Find the equation of the straight line with intercept at 2.",
-      "option": {
-        "a": "y = 5x + 2",
-        "b": "y = 5x + 3",
-        "c": "y = 12x + 2",
-        "d": "y = 22x + 3"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "5855f465-170c-4231-b423-1b71cb0651fe",
-      "question": "If P(2, m) is the midpoint of the line joining Q(m, n) and R(n, -4), find the values of m and n.",
-      "option": {
-        "a": "m = 0, n = 4",
-        "b": "m = 4, n = 0",
-        "c": "m = 2, n = 2",
-        "d": "m = -2, n = 4"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "dcfb4b6c-4b36-4a21-800b-86b9841792d4",
-      "question": "If ∣∣∣2x−49∣∣∣=58\n, find the value of x.",
-      "option": {
-        "a": "10",
-        "b": "30",
-        "c": "14",
-        "d": "28"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_dcfb4b6c-4b36-4a21-800b-86b9841792d4.jpg",
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow>\n    <mo>|</mo>\n    <mtable rowspacing=\"4pt\" columnspacing=\"1em\">\n      <mtr>\n        <mtd>\n          <mn>2</mn>\n        </mtd>\n        <mtd>\n          <mo>&#x2212;<!-- − --></mo>\n          <mn>4</mn>\n        </mtd>\n      </mtr>\n      <mtr>\n        <mtd>\n          <mi>x</mi>\n        </mtd>\n        <mtd>\n          <mn>9</mn>\n        </mtd>\n      </mtr>\n    </mtable>\n    <mo>|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>58</mn>\n</math>"
-    },
-    {
-      "id": "a2d51b84-fbcc-4442-a347-0405c9404d0f",
-      "question": "If y=6x<sup>3</sup> +2x<sup>(-2)</sup> - x<sup>(-3</sup>), find dy/dx\n.",
-      "option": {
-        "a": "dy/dx=15x<sup>2</sup> -4x<sup>(-2)</sup> - 3x<sup>(-2)</sup>",
-        "b": "dy/dx = 6x + 4x<sup>(-1)</sup> - 3x<sup>(-4)</sup>",
-        "c": "dy/dx=18x<sup>2</sup>-4x<sup>(-3)</sup> + 3x<sup>(-4)</sup>",
-        "d": "dy/dx=12x<sup>2</sup> + 4x<sup>(-1)</sup>-3x<sup>(-2)</sup>"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>y</mi>\n  <mo>=</mo>\n  <mn>6</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>3</mn>\n  </msup>\n  <mo>+</mo>\n  <mn>2</mn>\n  <msup>\n    <mi>x</mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>2</mn>\n    </mrow>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>x</mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>3</mn>\n    </mrow>\n  </msup>\n</math>"
-    },
-    {
-      "id": "438a999f-0607-42e1-92db-3e52eabe372e",
-      "question": "d/dx [log⁡(4x<sup>3</sup> - 2x) ] is equal to",
-      "option": {
-        "a": "(12x−2)/4x<sup>2</sup>",
-        "b": "(43x<sup>2</sup>−2x)/7x",
-        "c": "(4x<sup>2</sup>−2)/7x+6",
-        "d": "(12x<sup>2</sup>−2)/4x<sup>3</sup>−2x"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mi>d</mi>\n    <mrow>\n      <mi>d</mi>\n      <mi>x</mi>\n    </mrow>\n  </mfrac>\n  <mo stretchy=\"false\">[</mo>\n  <mi>log</mi>\n  <mo>&#x2061;<!-- ⁡ --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mn>4</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>3</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>2</mn>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">]</mo>\n</math>"
-    },
-    {
-      "id": "5a1e5e55-867f-4741-82bc-594f308dec30",
-      "question": "if f(x)=3x<sup>3</sup>+4x<sup>2</sup>+x - 8, what is the value of f(-2)?",
-      "option": {
-        "a": "-24",
-        "b": "30",
-        "c": "-18",
-        "d": "-50"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>3</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>3</mn>\n  </msup>\n  <mo>+</mo>\n  <mn>4</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>+</mo>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>8</mn>\n</math>"
-    },
-    {
-      "id": "f03c4822-05f3-4b57-831a-4688c5691691",
-      "question": "Solve for x in (4x-6)/3 ≤ (3 + 2x)/2",
-      "option": {
-        "a": "x≤1(1/2)",
-        "b": "x≤(21/2)",
-        "c": "x≥21/2",
-        "d": "x≥1(1/2)"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>4</mn>\n      <mi>x</mi>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>6</mn>\n    </mrow>\n    <mn>3</mn>\n  </mfrac>\n  <mo>&#x2264;<!-- ≤ --></mo>\n  <mfrac>\n    <mrow>\n      <mn>3</mn>\n      <mo>+</mo>\n      <mn>2</mn>\n      <mi>x</mi>\n    </mrow>\n    <mn>2</mn>\n  </mfrac>\n</math>"
-    },
-    {
-      "id": "415cde7a-6570-4f4e-9de2-9591a967d260",
-      "question": "Solve the inequality: -7 ≤\n 9 - 8x < 16 - x",
-      "option": {
-        "a": "-1 ≤ x ≤ 2",
-        "b": "-1 ≤ x < 2",
-        "c": "-1 < x < 2",
-        "d": "-1 < x ≤ 2"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "212f8fe0-7692-4dcf-8437-f3a5ec5d008b",
-      "question": "The nth term of a sequence is given by 2<sup>(2n−1)</sup>. Find the sum of the first four terms.",
-      "option": {
-        "a": "74",
-        "b": "32",
-        "c": "42",
-        "d": "170"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "addeb808-db54-4495-b339-6c7153832d6b",
-      "question": "Integrate ∫<sub>(-1)</sub><sup>2</sup>(2x<sup>2</sup> + x)dx",
-      "option": {
-        "a": "4(1/2)",
-        "b": "3(1/2)",
-        "c": "7(1/2)",
-        "d": "5(1/24)"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msubsup>\n    <mo>&#x222B;<!-- ∫ --></mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n    </mrow>\n  </msubsup>\n  <mo stretchy=\"false\">(</mo>\n  <mn>2</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>+</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi mathvariant=\"normal\">d</mi>\n  </mrow>\n  <mi>x</mi>\n</math>"
-    },
-    {
-      "id": "b07153dc-551e-445f-895a-1353ff078be1",
-      "question": "If P varies inversely as the square root of q, where p = 3 and q = 16, find the value of q when p = 4.",
-      "option": {
-        "a": "12",
-        "b": "8",
-        "c": "9",
-        "d": "16"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a5945595-1555-480c-8e10-94cc433b8cbd",
-      "question": "Tade bought 200 mangoes at 4 for ₦2.50. 30 out of the mangoes got spoilt and the remaining were sold at 2 for ₦2.40. Find the percentage profit or loss.",
-      "option": {
-        "a": "43.6% loss",
-        "b": "35% profit",
-        "c": "63.2% profit",
-        "d": "28% loss"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "d549eb9b-2db1-449e-900d-96aff633326e",
-      "question": "The simple interest on ₦8550 for 3 years at x% per annum is ₦4890. Calculate the value of x to the nearest whole number.",
-      "option": {
-        "a": "19%",
-        "b": "20%",
-        "c": "25%",
-        "d": "16.3%"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "f6787459-cf5d-4b8e-b079-64aa2cf31e22",
-      "question": "Simplify 81<sup>(−3/4)</sup> x 25<sup>(1/2)</sup>\n x 243<sup>2/5</sup>",
-      "option": {
-        "a": "2/5",
-        "b": "3/5",
-        "c": "5/2",
-        "d": "5/3"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "917c829d-bcb2-4b6b-a8da-95bf9b0a5e86",
-      "question": "Find the value of ((0.5436)<sup>3</sup>)/(0.017×0.219) to 3 significant figures.",
-      "option": {
-        "a": "46.2",
-        "b": "43.1",
-        "c": "534",
-        "d": "431"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "f6227efc-c823-4677-9af4-670cede8a6e3",
-      "question": "If S = (4t + 3)(t - 2), find ds/dt when t = 5 secs.",
-      "option": {
-        "a": "50 units per sec",
-        "b": "35 units per sec",
-        "c": "22 units per sec",
-        "d": "13 units per sec"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "f7ef55b2-f323-4b4f-a55c-c08e4f0b5bd0",
-      "question": "The angles of a polygon are given by 2x, 5x, x and 4x respectively. The value of x is",
-      "option": {
-        "a": "31°",
-        "b": "30°",
-        "c": "26°",
-        "d": "48°"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "04e7886e-f143-4b8e-a7d4-6caf5ce75269",
-      "question": "The weight of a day-old chick was measured to be 0.21g. If the actual weight of the chick is 0.18g, what was the percentage error in the measurement?",
-      "option": {
-        "a": "15.5%",
-        "b": "18.2%",
-        "c": "14.8%",
-        "d": "16.7%"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "950b5869-6f53-40da-8785-658f50efab52",
-      "question": "Evaluate  (6/0.32÷2/0.084 )<sup>(-1)</sup> correct to 1 decimal place.",
-      "option": {
-        "a": "1.3",
-        "b": "2.5",
-        "c": "4.6",
-        "d": "3.2"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mo stretchy=\"false\">(</mo>\n  <mfrac>\n    <mn>6</mn>\n    <mn>0.32</mn>\n  </mfrac>\n  <mo>&#x00F7;<!-- ÷ --></mo>\n  <mfrac>\n    <mn>2</mn>\n    <mn>0.084</mn>\n  </mfrac>\n  <msup>\n    <mo stretchy=\"false\">)</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n  </msup>\n</math>"
-    },
-    {
-      "id": "8f654345-ddde-44f8-a206-48177405e8b1",
-      "question": "If 2<sup>(x+y)</sup>\n = 16 and 4<sup>(x-y)</sup>=1/32\n, find the values of x and y.",
-      "option": {
-        "a": "x = 3/4, y = 11/4",
-        "b": "x = 3/4, y = 13/4",
-        "c": "x = 2/3, y = 4/5",
-        "d": "x = 2/3, y = 13/4"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "2ab3bc50-8b67-4713-ab14-33304f61cad3",
-      "question": "Simplify (0.0839 × 6.381)/5.44\n to 2 significant figures.",
-      "option": {
-        "a": "0.2809",
-        "b": "2.51",
-        "c": "3.5",
-        "d": "0.098"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2019",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>0.0839</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>6.381</mn>\n    </mrow>\n    <mn>5.44</mn>\n  </mfrac>\n</math>"
-    }
-  ]
+ "subject": "mathematics",
+ "year": 2019,
+ "fetchedAt": "2026-12-02T09:26:51.593607+00:00",
+ "count": 72,
+ "data": [
+  {
+   "id": "0f986012-77f9-4b18-addc-abacdfca4a5d",
+   "question": "Make q the subject of the formula in the equation mn/a<sup>2</sup>− pq/b<sup>2</sup> = 1",
+   "option": {
+    "a": "q=(b<sup>2</sup> (mn-a<sup>2</sup>))/(a<sup>2</sup> p)",
+    "b": "q=(m<sup>2</sup> n-a<sup>2</sup>)/p<sup>2</sup>",
+    "c": "q=(mn-2b<sup>2</sup>)/a<sup>2</sup>",
+    "d": ""
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mi>m</mi>\n      <mi>n</mi>\n    </mrow>\n    <msup>\n      <mi>a</mi>\n      <mn>2</mn>\n    </msup>\n  </mfrac>\n  <mo>&#x2212;<!-- − --></mo>\n  <mfrac>\n    <mrow>\n      <mi>p</mi>\n      <mi>q</mi>\n    </mrow>\n    <msup>\n      <mi>b</mi>\n      <mn>2</mn>\n    </msup>\n  </mfrac>\n  <mo>=</mo>\n  <mn>1</mn>\n</math>"
+  },
+  {
+   "id": "ddcdb193-30e2-4ca7-ba0d-51ceba90582c",
+   "question": "The angle of elevation of the top of a tree from a point on the ground 60m away from the foot of the tree is 78°. Find the height of the tree correct to the nearest whole number.",
+   "option": {
+    "a": "148 m",
+    "b": "382 m",
+    "c": "282 m",
+    "d": "248 m"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "90ab410e-1d12-4b36-8cf6-62c58f31ccdb",
+   "question": "A binary operation ⊗\n is defined by m ⊗ n = mn + m − n on the set of real numbers, for all m, n ∈\n R. Find the value of 3 ⊗ (2⊗ 4).",
+   "option": {
+    "a": "6",
+    "b": "25",
+    "c": "15",
+    "d": "18"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c31456bd-d76b-45f6-929a-d14b6696c404",
+   "question": "The table above shows the number of pupils in a class with respect to their ages. If a pie chart is constructed to represent the age, the angle corresponding to 8 years old is",
+   "option": {
+    "a": "48.6°",
+    "b": "56.3°",
+    "c": "46.8°",
+    "d": "13°"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/mathematics_mathematics_c31456bd-d76b-45f6-929a-d14b6696c404.jpg",
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "182f3cd0-b9bb-4401-9688-7c098e8e42ce",
+   "question": "In a class of 50 students, 40 students offered Physics and 30 offered Biology. How many offered both Physics and Biology?",
+   "option": {
+    "a": "42",
+    "b": "20",
+    "c": "70",
+    "d": "54"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "528585e1-0d54-44e0-86d4-37a26b0fb3c6",
+   "question": "Rationalize  (√2+√3)/(√2-√3)",
+   "option": {
+    "a": "−5−2√6",
+    "b": "−5 + 3√2",
+    "c": "5 − 2√3",
+    "d": "5 + 2√6"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msqrt>\n        <mn>2</mn>\n      </msqrt>\n      <mo>+</mo>\n      <msqrt>\n        <mn>3</mn>\n      </msqrt>\n    </mrow>\n    <mrow>\n      <msqrt>\n        <mn>2</mn>\n      </msqrt>\n      <mo>&#x2212;<!-- − --></mo>\n      <msqrt>\n        <mn>3</mn>\n      </msqrt>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "7ab62554-b46a-483d-9167-d3d800deee6c",
+   "question": "Find the length of the chord |AB| in the diagram shown above.",
+   "option": {
+    "a": "4.2 cm",
+    "b": "4.3 cm",
+    "c": "3.2 cm",
+    "d": "3.4 cm"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/mathematics_mathematics_7ab62554-b46a-483d-9167-d3d800deee6c.jpg",
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "693bfc20-ea8c-469b-a175-a01fe1d224c6",
+   "question": "Given sin58° = cos p°, find p.",
+   "option": {
+    "a": "48°",
+    "b": "58°",
+    "c": "32°",
+    "d": "52°"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "706f8f4e-a936-459b-8714-e14448be8d2d",
+   "question": "(2/3÷4/5)/(1/4+3/5-1/3)",
+   "option": {
+    "a": "31/50",
+    "b": "20/31",
+    "c": "31/20",
+    "d": "50/31"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mfrac>\n        <mn>2</mn>\n        <mn>3</mn>\n      </mfrac>\n      <mo>&#x00F7;<!-- ÷ --></mo>\n      <mfrac>\n        <mn>4</mn>\n        <mn>5</mn>\n      </mfrac>\n    </mrow>\n    <mrow>\n      <mfrac>\n        <mn>1</mn>\n        <mn>4</mn>\n      </mfrac>\n      <mo>+</mo>\n      <mfrac>\n        <mn>3</mn>\n        <mn>5</mn>\n      </mfrac>\n      <mo>&#x2212;<!-- − --></mo>\n      <mfrac>\n        <mn>1</mn>\n        <mn>3</mn>\n      </mfrac>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "a14e87cd-25ab-4e6e-ba5f-bbe73c0e8c2e",
+   "question": "if 6x<sup>3</sup>+2x<sup>2</sup>-5x+1 divides x<sup>2</sup>−x−1\n, find the remainder.",
+   "option": {
+    "a": "9x + 9",
+    "b": "2x + 6",
+    "c": "6x + 8",
+    "d": "5x - 3"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "SOLUTION: <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mtable columnalign=\"right left right left right left right left right left right left\" rowspacing=\"3pt\" columnspacing=\"0em 2em 0em 2em 0em 2em 0em 2em 0em 2em 0em\" displaystyle=\"true\">\n    <mtr>\n      <mtd />\n      <mtd>\n        <mrow class=\"MJX-TeXAtom-ORD\">\n          <msup>\n            <mrow class=\"MJX-TeXAtom-ORD\">\n              <mi>x</mi>\n            </mrow>\n            <mrow class=\"MJX-TeXAtom-ORD\">\n              <mn>2</mn>\n            </mrow>\n          </msup>\n        </mrow>\n        <mo>&#x2212;<!-- − --></mo>\n        <mi>x</mi>\n        <mo>&#x2212;<!-- − --></mo>\n        <mn>1</mn>\n        <mover>\n          <mover>\n            <mrow>\n              <mo>)</mo>\n              <mrow class=\"MJX-TeXAtom-ORD\">\n                <mtable columnalign=\"right left right left right left right left right left right left\" rowspacing=\"3pt\" columnspacing=\"0em 2em 0em 2em 0em 2em 0em 2em 0em 2em 0em\" displaystyle=\"true\">\n                  <mtr>\n                    <mtd />\n                    <mtd>\n                      <mn>6</mn>\n                      <mrow class=\"MJX-TeXAtom-ORD\">\n                        <msup>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mi>x</mi>\n                          </mrow>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mn>3</mn>\n                          </mrow>\n                        </msup>\n                      </mrow>\n                      <mo>+</mo>\n                      <mn>2</mn>\n                      <mrow class=\"MJX-TeXAtom-ORD\">\n                        <msup>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mi>x</mi>\n                          </mrow>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mn>2</mn>\n                          </mrow>\n                        </msup>\n                      </mrow>\n                      <mo>&#x2212;<!-- − --></mo>\n                      <mn>5</mn>\n                      <mi>x</mi>\n                      <mo>+</mo>\n                      <mn>1</mn>\n                    </mtd>\n                  </mtr>\n                  <mtr>\n                    <mtd />\n                    <mtd>\n                      <munder>\n                        <mrow>\n                          <mn>6</mn>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <msup>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mi>x</mi>\n                              </mrow>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mn>3</mn>\n                              </mrow>\n                            </msup>\n                          </mrow>\n                          <mo>&#x2212;<!-- − --></mo>\n                          <mn>6</mn>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <msup>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mi>x</mi>\n                              </mrow>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mn>2</mn>\n                              </mrow>\n                            </msup>\n                          </mrow>\n                          <mo>&#x2212;<!-- − --></mo>\n                          <mn>6</mn>\n                          <mi>x</mi>\n                        </mrow>\n                        <mo>&#x005F;<!-- _ --></mo>\n                      </munder>\n                    </mtd>\n                  </mtr>\n                  <mtr>\n                    <mtd />\n                    <mtd>\n                      <mtext>&#xA0;</mtext>\n                      <mn>8</mn>\n                      <mrow class=\"MJX-TeXAtom-ORD\">\n                        <msup>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mi>x</mi>\n                          </mrow>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <mn>2</mn>\n                          </mrow>\n                        </msup>\n                      </mrow>\n                      <mo>+</mo>\n                      <mi>x</mi>\n                      <mo>+</mo>\n                      <mn>1</mn>\n                    </mtd>\n                  </mtr>\n                  <mtr>\n                    <mtd />\n                    <mtd>\n                      <mtext>&#xA0;</mtext>\n                      <munder>\n                        <mrow>\n                          <mtext>&#xA0;</mtext>\n                          <mn>8</mn>\n                          <mrow class=\"MJX-TeXAtom-ORD\">\n                            <msup>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mi>x</mi>\n                              </mrow>\n                              <mrow class=\"MJX-TeXAtom-ORD\">\n                                <mn>2</mn>\n                              </mrow>\n                            </msup>\n                          </mrow>\n                          <mo>&#x2212;<!-- − --></mo>\n                          <mn>8</mn>\n                          <mi>x</mi>\n                          <mo>&#x2212;<!-- − --></mo>\n                          <mn>8</mn>\n                        </mrow>\n                        <mo>&#x005F;<!-- _ --></mo>\n                      </munder>\n                    </mtd>\n                  </mtr>\n                </mtable>\n              </mrow>\n              <mo fence=\"true\" stretchy=\"true\" symmetric=\"true\"></mo>\n            </mrow>\n            <mo accent=\"false\">&#x00AF;<!-- ¯ --></mo>\n          </mover>\n          <mrow>\n            <mn>6</mn>\n            <mi>x</mi>\n            <mo>+</mo>\n            <mn>8</mn>\n          </mrow>\n        </mover>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd />\n      <mtd>\n        <mtext>&#xA0;</mtext>\n        <mn>9</mn>\n        <mi>x</mi>\n        <mo>+</mo>\n        <mn>9</mn>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd />\n      <mtd>\n        <mtext>The remainder is&#xA0;</mtext>\n        <mn>9</mn>\n        <mi>x</mi>\n        <mo>+</mo>\n        <mn>9</mn>\n      </mtd>\n    </mtr>\n  </mtable>\n</math>"
+  },
+  {
+   "id": "d3dbbfac-94fb-4e11-bd32-087a80dbe95d",
+   "question": "If a fair coin is tossed 3 times, what is the probability of getting at least two heads?",
+   "option": {
+    "a": "2/3",
+    "b": "4/5",
+    "c": "2/5",
+    "d": "1/2"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "81b7f27c-71f5-4524-b16b-b8b7a4ffee6d",
+   "question": "In how many ways can the word MATHEMATICIAN be arranged?",
+   "option": {
+    "a": "6794800 ways",
+    "b": "2664910 ways",
+    "c": "6227020800 ways",
+    "d": "129729600 ways"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ae107e9d-696a-4d83-9b27-f86dbb25181b",
+   "question": "Find the mean of the data.",
+   "option": {
+    "a": "3.26",
+    "b": "4.91",
+    "c": "6.57",
+    "d": "3.0"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_ae107e9d-696a-4d83-9b27-f86dbb25181b.jpg",
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ebe92831-986f-4cee-86b0-8c0cb911b661",
+   "question": "Find the variance",
+   "option": {
+    "a": "3.42",
+    "b": "4.69",
+    "c": "4.85",
+    "d": "3.72"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/mathematics_mathematics_ebe92831-986f-4cee-86b0-8c0cb911b661.jpg",
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "107835f3-7947-4ec7-ad3a-7faee662263f",
+   "question": "The locus of a point which moves so that it is equidistant from two intersecting straight lines is the",
+   "option": {
+    "a": "bisector of the two lines",
+    "b": "line parallel to the two lines",
+    "c": "angle bisector of the two lines",
+    "d": "perpendicular bisector of the two lines"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9a068af9-6150-484d-9d38-fe9de9b568ef",
+   "question": "From the cyclic quadrilateral MNOP above, find the value of x.",
+   "option": {
+    "a": "16°",
+    "b": "25°",
+    "c": "42°",
+    "d": "39°"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3992c739-7fd4-4837-8348-079aa5aacb0c",
+   "question": "If 4sin2x−3=0, find the value of x, when 0° ≤ x ≤ 90°",
+   "option": {
+    "a": "90°",
+    "b": "45°",
+    "c": "60°",
+    "d": "30°"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c7818c92-a82c-487f-b4b9-ead4c853e11e",
+   "question": "In the figure above, |CD| is the base of the triangle CDE. Find the area of the figure to the nearest whole number.",
+   "option": {
+    "a": "56 cm<sup>2</sup>",
+    "b": "24 cm<sup>2</sup>",
+    "c": "42 cm<sup>2</sup>",
+    "d": "34 cm<sup>2</sup>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/mathematics_mathematics_c7818c92-a82c-487f-b4b9-ead4c853e11e.jpg",
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d265186e-bd19-4ab4-864f-bc5377b34ffb",
+   "question": "The marks scored by 30 students in a Mathematics test are recorded in the table below: What is the total number of marks scored by the children?",
+   "option": {
+    "a": "82",
+    "b": "15",
+    "c": "63",
+    "d": "75"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/mathematics_mathematics_d265186e-bd19-4ab4-864f-bc5377b34ffb.jpg",
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ee895430-11d0-4b0a-a36e-e3e0ff927419",
+   "question": "If given two points A(3, 12) and B(5, 22) on a x-y plane. Find the equation of the straight line with intercept at 2.",
+   "option": {
+    "a": "y = 5x + 2",
+    "b": "y = 5x + 3",
+    "c": "y = 12x + 2",
+    "d": "y = 22x + 3"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "5855f465-170c-4231-b423-1b71cb0651fe",
+   "question": "If P(2, m) is the midpoint of the line joining Q(m, n) and R(n, -4), find the values of m and n.",
+   "option": {
+    "a": "m = 0, n = 4",
+    "b": "m = 4, n = 0",
+    "c": "m = 2, n = 2",
+    "d": "m = -2, n = 4"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "dcfb4b6c-4b36-4a21-800b-86b9841792d4",
+   "question": "If ∣∣∣2x−49∣∣∣=58\n, find the value of x.",
+   "option": {
+    "a": "10",
+    "b": "30",
+    "c": "14",
+    "d": "28"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_dcfb4b6c-4b36-4a21-800b-86b9841792d4.jpg",
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow>\n    <mo>|</mo>\n    <mtable rowspacing=\"4pt\" columnspacing=\"1em\">\n      <mtr>\n        <mtd>\n          <mn>2</mn>\n        </mtd>\n        <mtd>\n          <mo>&#x2212;<!-- − --></mo>\n          <mn>4</mn>\n        </mtd>\n      </mtr>\n      <mtr>\n        <mtd>\n          <mi>x</mi>\n        </mtd>\n        <mtd>\n          <mn>9</mn>\n        </mtd>\n      </mtr>\n    </mtable>\n    <mo>|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>58</mn>\n</math>"
+  },
+  {
+   "id": "a2d51b84-fbcc-4442-a347-0405c9404d0f",
+   "question": "If y=6x<sup>3</sup> +2x<sup>(-2)</sup> - x<sup>(-3</sup>), find dy/dx\n.",
+   "option": {
+    "a": "dy/dx=15x<sup>2</sup> -4x<sup>(-2)</sup> - 3x<sup>(-2)</sup>",
+    "b": "dy/dx = 6x + 4x<sup>(-1)</sup> - 3x<sup>(-4)</sup>",
+    "c": "dy/dx=18x<sup>2</sup>-4x<sup>(-3)</sup> + 3x<sup>(-4)</sup>",
+    "d": "dy/dx=12x<sup>2</sup> + 4x<sup>(-1)</sup>-3x<sup>(-2)</sup>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>y</mi>\n  <mo>=</mo>\n  <mn>6</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>3</mn>\n  </msup>\n  <mo>+</mo>\n  <mn>2</mn>\n  <msup>\n    <mi>x</mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>2</mn>\n    </mrow>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>x</mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>3</mn>\n    </mrow>\n  </msup>\n</math>"
+  },
+  {
+   "id": "438a999f-0607-42e1-92db-3e52eabe372e",
+   "question": "d/dx [log⁡(4x<sup>3</sup> - 2x) ] is equal to",
+   "option": {
+    "a": "(12x−2)/4x<sup>2</sup>",
+    "b": "(43x<sup>2</sup>−2x)/7x",
+    "c": "(4x<sup>2</sup>−2)/7x+6",
+    "d": "(12x<sup>2</sup>−2)/4x<sup>3</sup>−2x"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mi>d</mi>\n    <mrow>\n      <mi>d</mi>\n      <mi>x</mi>\n    </mrow>\n  </mfrac>\n  <mo stretchy=\"false\">[</mo>\n  <mi>log</mi>\n  <mo>&#x2061;<!-- ⁡ --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mn>4</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>3</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>2</mn>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">]</mo>\n</math>"
+  },
+  {
+   "id": "5a1e5e55-867f-4741-82bc-594f308dec30",
+   "question": "if f(x)=3x<sup>3</sup>+4x<sup>2</sup>+x - 8, what is the value of f(-2)?",
+   "option": {
+    "a": "-24",
+    "b": "30",
+    "c": "-18",
+    "d": "-50"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>3</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>3</mn>\n  </msup>\n  <mo>+</mo>\n  <mn>4</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>+</mo>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>8</mn>\n</math>"
+  },
+  {
+   "id": "f03c4822-05f3-4b57-831a-4688c5691691",
+   "question": "Solve for x in (4x-6)/3 ≤ (3 + 2x)/2",
+   "option": {
+    "a": "x≤1(1/2)",
+    "b": "x≤(21/2)",
+    "c": "x≥21/2",
+    "d": "x≥1(1/2)"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>4</mn>\n      <mi>x</mi>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>6</mn>\n    </mrow>\n    <mn>3</mn>\n  </mfrac>\n  <mo>&#x2264;<!-- ≤ --></mo>\n  <mfrac>\n    <mrow>\n      <mn>3</mn>\n      <mo>+</mo>\n      <mn>2</mn>\n      <mi>x</mi>\n    </mrow>\n    <mn>2</mn>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "415cde7a-6570-4f4e-9de2-9591a967d260",
+   "question": "Solve the inequality: -7 ≤\n 9 - 8x < 16 - x",
+   "option": {
+    "a": "-1 ≤ x ≤ 2",
+    "b": "-1 ≤ x < 2",
+    "c": "-1 < x < 2",
+    "d": "-1 < x ≤ 2"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "212f8fe0-7692-4dcf-8437-f3a5ec5d008b",
+   "question": "The nth term of a sequence is given by 2<sup>(2n−1)</sup>. Find the sum of the first four terms.",
+   "option": {
+    "a": "74",
+    "b": "32",
+    "c": "42",
+    "d": "170"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "addeb808-db54-4495-b339-6c7153832d6b",
+   "question": "Integrate ∫<sub>(-1)</sub><sup>2</sup>(2x<sup>2</sup> + x)dx",
+   "option": {
+    "a": "4(1/2)",
+    "b": "3(1/2)",
+    "c": "7(1/2)",
+    "d": "5(1/24)"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msubsup>\n    <mo>&#x222B;<!-- ∫ --></mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n    </mrow>\n  </msubsup>\n  <mo stretchy=\"false\">(</mo>\n  <mn>2</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>+</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mrow class=\"MJX-TeXAtom-ORD\">\n    <mi mathvariant=\"normal\">d</mi>\n  </mrow>\n  <mi>x</mi>\n</math>"
+  },
+  {
+   "id": "b07153dc-551e-445f-895a-1353ff078be1",
+   "question": "If P varies inversely as the square root of q, where p = 3 and q = 16, find the value of q when p = 4.",
+   "option": {
+    "a": "12",
+    "b": "8",
+    "c": "9",
+    "d": "16"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a5945595-1555-480c-8e10-94cc433b8cbd",
+   "question": "Tade bought 200 mangoes at 4 for ₦2.50. 30 out of the mangoes got spoilt and the remaining were sold at 2 for ₦2.40. Find the percentage profit or loss.",
+   "option": {
+    "a": "43.6% loss",
+    "b": "35% profit",
+    "c": "63.2% profit",
+    "d": "28% loss"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d549eb9b-2db1-449e-900d-96aff633326e",
+   "question": "The simple interest on ₦8550 for 3 years at x% per annum is ₦4890. Calculate the value of x to the nearest whole number.",
+   "option": {
+    "a": "19%",
+    "b": "20%",
+    "c": "25%",
+    "d": "16.3%"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f6787459-cf5d-4b8e-b079-64aa2cf31e22",
+   "question": "Simplify 81<sup>(−3/4)</sup> x 25<sup>(1/2)</sup>\n x 243<sup>2/5</sup>",
+   "option": {
+    "a": "2/5",
+    "b": "3/5",
+    "c": "5/2",
+    "d": "5/3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "917c829d-bcb2-4b6b-a8da-95bf9b0a5e86",
+   "question": "Find the value of ((0.5436)<sup>3</sup>)/(0.017×0.219) to 3 significant figures.",
+   "option": {
+    "a": "46.2",
+    "b": "43.1",
+    "c": "534",
+    "d": "431"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f6227efc-c823-4677-9af4-670cede8a6e3",
+   "question": "If S = (4t + 3)(t - 2), find ds/dt when t = 5 secs.",
+   "option": {
+    "a": "50 units per sec",
+    "b": "35 units per sec",
+    "c": "22 units per sec",
+    "d": "13 units per sec"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f7ef55b2-f323-4b4f-a55c-c08e4f0b5bd0",
+   "question": "The angles of a polygon are given by 2x, 5x, x and 4x respectively. The value of x is",
+   "option": {
+    "a": "31°",
+    "b": "30°",
+    "c": "26°",
+    "d": "48°"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "04e7886e-f143-4b8e-a7d4-6caf5ce75269",
+   "question": "The weight of a day-old chick was measured to be 0.21g. If the actual weight of the chick is 0.18g, what was the percentage error in the measurement?",
+   "option": {
+    "a": "15.5%",
+    "b": "18.2%",
+    "c": "14.8%",
+    "d": "16.7%"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "950b5869-6f53-40da-8785-658f50efab52",
+   "question": "Evaluate  (6/0.32÷2/0.084 )<sup>(-1)</sup> correct to 1 decimal place.",
+   "option": {
+    "a": "1.3",
+    "b": "2.5",
+    "c": "4.6",
+    "d": "3.2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mo stretchy=\"false\">(</mo>\n  <mfrac>\n    <mn>6</mn>\n    <mn>0.32</mn>\n  </mfrac>\n  <mo>&#x00F7;<!-- ÷ --></mo>\n  <mfrac>\n    <mn>2</mn>\n    <mn>0.084</mn>\n  </mfrac>\n  <msup>\n    <mo stretchy=\"false\">)</mo>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n  </msup>\n</math>"
+  },
+  {
+   "id": "8f654345-ddde-44f8-a206-48177405e8b1",
+   "question": "If 2<sup>(x+y)</sup>\n = 16 and 4<sup>(x-y)</sup>=1/32\n, find the values of x and y.",
+   "option": {
+    "a": "x = 3/4, y = 11/4",
+    "b": "x = 3/4, y = 13/4",
+    "c": "x = 2/3, y = 4/5",
+    "d": "x = 2/3, y = 13/4"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "2ab3bc50-8b67-4713-ab14-33304f61cad3",
+   "question": "Simplify (0.0839 × 6.381)/5.44\n to 2 significant figures.",
+   "option": {
+    "a": "0.2809",
+    "b": "2.51",
+    "c": "3.5",
+    "d": "0.098"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>0.0839</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>6.381</mn>\n    </mrow>\n    <mn>5.44</mn>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "jambpro_mathematics_2606",
+   "question": "<p>5, 6, 8 and k occur with frequencies 3, 2, 4 and 1 respectively and have a mean of 5.7 </p><p>Find the value of k&nbsp;</p>",
+   "option": {
+    "a": "<p>4</p>",
+    "b": "<p>3</p>",
+    "c": "<p>-2</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "c",
+   "solution": "<p><u>(5 x 3) + (6 x 2) + (8 x 4) + (k + 1)</u> = 5.7<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3 + 2&nbsp; + 4 + 1</p><p><u>15 + 12 + 32 + k&nbsp;</u>&nbsp;= 5.7<br>&nbsp;3 + 2 + 4 + 1</p><p><u>59 + k</u>&nbsp;= 5.7<br>&nbsp; &nbsp;10</p><p>59 + k = 57</p><p>k = 57 - 59</p><p>= -2</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2607",
+   "question": "<p>In how many ways can a delegation of 3 be chosen from 5 men and 3 women. </p><p>If at least 1 man and one woman outside must be included?</p>",
+   "option": {
+    "a": "<p>15</p>",
+    "b": "<p>28</p>",
+    "c": "<p>30</p>",
+    "d": "<p>45</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The delegation can be formed in, </p><p>(<sup>5</sup>C<sub>2</sub> x <sup>3</sup>C<sub>1</sub>) + (<sup>5</sup>C<sub>1</sub> x <sup>3</sup>C<sub>2</sub>)</p><p>= <sup>5</sup>C<sub>2</sub> x <sup>3</sup>C<sub>1 </sub></p><p>= 10 x 3&nbsp;</p><p>= 30</p><p><sup>5</sup>C<sub>1</sub> x <sup>3</sup>C<sub>2</sub></p><p>= 5 x 3</p><p>= 15</p><p>i.e. (<sup>5</sup>C<sub>2</sub> x <sup>3</sup>C<sub>1</sub>) + (<sup>5</sup>C<sub>1 </sub>x <sup>3</sup>C<sub>2</sub>) = 30 + 15</p><p>= 45 ways</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2608",
+   "question": "<p>The probability of a student passing&nbsp; any examination is 2/3. </p><p>If the student takes three examinations, what is the probability that he will not pass any of them?</p>",
+   "option": {
+    "a": "<p>2/3</p>",
+    "b": "<p>4/9</p>",
+    "c": "<p>8/27</p>",
+    "d": "<p>1/27</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Pr(pass) = 2/3</p><p>Pr(fail) = 1 - 2/3 = 1/3</p><p>Pr(not pass any of the three) = 1/3 x 1/3 x 1/3</p><p>= 1/27</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2610",
+   "question": "<p>A chord is drawn 5cm away from the centre of a circle radius 13cm. </p><p>Calculate the length of the chord&nbsp;</p>",
+   "option": {
+    "a": "<p>7cm&nbsp;</p>",
+    "b": "<p>9cm&nbsp;</p>",
+    "c": "<p>12cm&nbsp;</p>",
+    "d": "<p>24cm&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Radius of the circle = 13 cm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Distance of the chord from the centre = 5 cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The perpendicular from the centre to the chord bisects the chord.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Let half of the chord be x cm.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using Pythagoras' theorem:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x² + 5² = 13²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x² + 25 = 169</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x² = 144</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 12</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since x is half of the chord,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Length of chord = 2 × 12</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 24 cm</span></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2611",
+   "question": "<p>A regular polygon has 150<sup>o</sup>&nbsp;as the size of each interior angle. </p><p>How many sides does it have?</p>",
+   "option": {
+    "a": "<p>12</p>",
+    "b": "<p>10</p>",
+    "c": "<p>9</p>",
+    "d": "<p>8</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Number of sides =&nbsp;<u>&nbsp; &nbsp; &nbsp;360&nbsp; &nbsp;&nbsp;<br></u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;180 - 150</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;<u> 360<br></u>&nbsp; &nbsp; 30</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 12 sides</span></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2612",
+   "question": "<p>4, 16, 30, 20, 10, 14 and 26 are represented on a pie chart. </p><p>Find the sum of the angels of the bisector representing all numbers equals to or greater than 16&nbsp;</p>",
+   "option": {
+    "a": "<p>48<sup>o</sup></p>",
+    "b": "<p>84<sup>o</sup></p>",
+    "c": "<p>92<sup>o</sup></p>",
+    "d": "<p>276<sup>o</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sectoral&nbsp;∠s for 16, 30, 20, 26 are:</p><p>θ1 =&nbsp;<u>&nbsp;16&nbsp;</u> x 360°&nbsp;<br>&nbsp; &nbsp; &nbsp; &nbsp;120&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; = 48°</p><p>θ2 =&nbsp;<u> 30&nbsp;</u> x 360°<br>&nbsp; &nbsp; &nbsp; &nbsp; 120&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; = 90°</p><p>θ3 =&nbsp;<u> 20&nbsp; </u>&nbsp;x 360°<br>&nbsp; &nbsp; &nbsp; &nbsp; 120&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;= 60°</p><p>θ4 =&nbsp;<u> 26&nbsp;</u> x 360°<br>&nbsp; &nbsp; &nbsp; &nbsp; 120&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; = 78°</p><p>Sum of the angles = 276°</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2613",
+   "question": "<p>Find the probability of selecting a figure which is a parallelogram from a square, a rectangle, a rhombus, a kite and a trapezium</p>",
+   "option": {
+    "a": "<p>3/5</p>",
+    "b": "<p>2/5</p>",
+    "c": "<p>4/5</p>",
+    "d": "<p>1/5</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Pr(parallelogram shape) = 3/5 </p><p>Because both kite are and rhombus are not parallelogram</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2614",
+   "question": "<p>Ice forms on a refrigerator ice-box at the rate of (4 - 06t)g per minute after t minutes. </p><p>If initially there are 2g of ice in the box, find the mass of ice formed in 5 minutes</p>",
+   "option": {
+    "a": "<p>19.5</p>",
+    "b": "<p>170</p>",
+    "c": "<p>14.5</p>",
+    "d": "<p>12.5</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Let, m = mass and t = time</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><u>dm</u> = (4 - 0.6t)<br></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;dt</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">dm = (4 - 0.6t)dt</span></p><p>∫dm =&nbsp;∫(4 - 0.6t)dt</p><p>m = 4t - <u>0.6</u>t<sup>2</sup> + C<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2</p><p>= 4t - 0.3t<sup>2</sup> + C</p><p>At t = 0, m = 2g we have;</p><p>m = c = 2</p><p>m = 4t - 0.3t<sup>2</sup> + 2</p><p>The mass of ice formed in 5 minutes is:</p><p>m = 4(5) - 0.3(5)<sup>2</sup> + 2</p><p>= 20 + 2 - 7.5</p><p>= 22 - 7.5</p><p>= 14.5</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2615",
+   "question": "<p>Obtain the maximum value of the function f(x) x<sup>3&nbsp;</sup>- 12x + 11</p>",
+   "option": {
+    "a": "<p>-5</p>",
+    "b": "<p>-2</p>",
+    "c": "<p>2</p>",
+    "d": "<p>27</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Let y = f(x) = x<sup>3</sup> - 12x + 11</p><p><u>dy</u> = 3x<sup>2 </sup>- 12<br>dx&nbsp;</p><p>At stationary point dy/dx = 0</p><p>3x<sup>2</sup> - 12 = 0</p><p>3x<sup>2</sup> = 12</p><p>x<sup>2 </sup>= 12/3</p><p>x<sup>2</sup> = 4</p><p>x =&nbsp;± 2</p><p>For a maximun&nbsp;<u>&nbsp; d<sup>2</sup>y&nbsp;&nbsp;</u> at x = -2<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; dx<sup>2</sup>&nbsp;</p><p><u>&nbsp; d<sup>2</sup>y&nbsp;&nbsp;</u> &nbsp;= 6x - 0 = 6x<br>&nbsp; dx<sup>2</sup></p><p>At x = -2</p><p><u>&nbsp;d<sup>2</sup>y&nbsp; </u>&nbsp;= -12 &lt; 0<br>&nbsp;dx<sup>2</sup>&nbsp;</p><p>So maximum value is</p><p>f(-2) = (-2)<sup>3</sup> - 12(-2) + 11</p><p>= -8 + 24 + 11</p><p>= 27</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2616",
+   "question": "<p>Solve for y in the equation </p><p>10<sup>1</sup>&nbsp;x 5<sup>(2x - 2)</sup>&nbsp;x 4<sup>(y - 1)&nbsp;</sup>&nbsp;= 1</p>",
+   "option": {
+    "a": "<p>3/4</p>",
+    "b": "<p>5/4</p>",
+    "c": "<p>2/3</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given:</p><p>10 × 5^(2x − 2) × 4^(y − 1) = 1</p><p>Taking logarithms and simplifying:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5^(2x − 2) × 4^(y − 1) = 1/10</span></p><p>Let:</p><p>2x − 2 = 0</p><p>Then:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4^(y − 1) = 1/4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1/4 = 4^(-1)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y − 1 = −1/3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = 2/3</span></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2617",
+   "question": "<p>If ₦225.00 yields ₦27.00 in x years simple interest at the rate of 4% per annum, find x&nbsp;</p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>4</p>",
+    "c": "<p>12</p>",
+    "d": "<p>17</p>"
+   },
+   "answer": "a",
+   "solution": "<p>For simple interest&nbsp;</p><p>I =&nbsp;<u> PRT&nbsp;<br></u>&nbsp; &nbsp; &nbsp; 100</p><p>27 = <u>225 x 4 x X</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 100</p><p>2700 = 900x</p><p>x = <u>2700</u><br>&nbsp; &nbsp; &nbsp; 900</p><p>= 3 years</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2618",
+   "question": "<p>Solve without using tables </p><p>log<sub>5</sub>(62.5) - log<sub>5</sub>(1/2)</p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>4</p>",
+    "c": "<p>5</p>",
+    "d": "<p>8</p>"
+   },
+   "answer": "a",
+   "solution": "<p>From the laws of logarithms</p><p>Log(A/B) = Log<sub>c</sub>A - Log<sub>c</sub>B</p><p>= Log<sub>5</sub>(62.5) - Log<sub>5</sub>(1/2) = Log<sub>5</sub>(62.5/0.5)</p><p>= Log<sub>5</sub>125</p><p>= Log<sub>5</sub>5<sup>3</sup></p><p>= 3Log<sub>5</sub>5</p><p>= 3</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2619",
+   "question": "<p>Evaluate 3524/0.05 correct to 3 significant figures&nbsp;</p>",
+   "option": {
+    "a": "<p>705</p>",
+    "b": "<p>70,000</p>",
+    "c": "<p>70,480</p>",
+    "d": "<p>70,500</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Using calculator</p><p>3524 / 0.05</p><p>= 70480</p><p>= 70500 (to 3 significant figures)</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2620",
+   "question": "<p>Find the area of the sector of a circle with radius 3m, if the angle of the sector is 60<sup>o</sup></p>",
+   "option": {
+    "a": "<p>4.0m<sup>2</sup></p>",
+    "b": "<p>4.1m<sup>2</sup></p>",
+    "c": "<p>4.7m<sup>2</sup></p>",
+    "d": "<p>5.0m<sup>2</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Area of a sector of a circle is given by&nbsp;</p><p><u>&nbsp; θ&nbsp;&nbsp;</u> &nbsp;x&nbsp;πr<sup>2</sup><br>360&nbsp;</p><p>From the question,&nbsp;θ = 60°</p><p>and radius (r) = 3m, then,</p><p>Area =<u> 60 </u>x&nbsp;π x 3<sup>2</sup><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 360</p><p>= 1/6 x 22/7 x 9</p><p>= 33/7</p><p>= 4.7 m<sup>2</sup></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2621",
+   "question": "<p>The angles between latitudes 30<span style=\"font-size: 10.5px; letter-spacing: 0.4992px;\"><sup>o</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S and 13</span><span style=\"letter-spacing: 0.4992px; font-size: 10.5px;\"><sup>o</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N is&nbsp;</span></p>",
+   "option": {
+    "a": "<p>17<sup>o</sup></p>",
+    "b": "<p>33<sup>o</sup></p>",
+    "c": "<p>43<sup>o</sup></p>",
+    "d": "<p>53<sup>o</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Since they are on different side of the equator then;</p><p>Angular difference = (30 + 13)°</p><p>= 43°</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2622",
+   "question": "<p>Solve the equation : y<sup>2</sup> - 11y + 24 = 0</p>",
+   "option": {
+    "a": "<p>8, 3</p>",
+    "b": "<p>64, 9</p>",
+    "c": "<p>6, 4</p>",
+    "d": "<p>9,-8</p>"
+   },
+   "answer": "a",
+   "solution": "<p>y<sup>2</sup> - 11y + 24 = 0</p><p>(y - 3) (y - 8) = 0</p><p>y - 3 = 0 or y - 8 = 0</p><p>y = 3 or y = 8</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2623",
+   "question": "<p>If x + 1 is a factor of x<sup>3</sup>&nbsp;+ 3x<sup>2&nbsp;</sup>+ kx + 4, find the value of k</p>",
+   "option": {
+    "a": "<p>6</p>",
+    "b": "<p>-6</p>",
+    "c": "<p>8</p>",
+    "d": "<p>-8</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2624",
+   "question": "<p>What is the n-th term of the sequence 2, 6, 12, 20... ?</p>",
+   "option": {
+    "a": "<p>4n - 2</p>",
+    "b": "<p>2(3<sup>n - 1</sup>&nbsp;)</p>",
+    "c": "<p>n<sup>2</sup>&nbsp;+ n&nbsp;</p>",
+    "d": "<p>n<sup>2</sup>&nbsp;+ 3n + 2</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Observe that;</p><p>2 = 1<sup>2</sup>&nbsp; =1</p><p>6 = 2<sup>2</sup> + 2</p><p>12 = 3<sup>2</sup> + 3</p><p>20 = 4<sup>2</sup> + 4<br>&nbsp; :&nbsp; &nbsp; &nbsp; :&nbsp; &nbsp; &nbsp; :<br>&nbsp; :&nbsp; &nbsp; &nbsp; :&nbsp; &nbsp; &nbsp; :<br>&nbsp;n = n<sup>2</sup> + n</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2625",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If in the diagram, FG is parallel to KM, find the value of x&nbsp;</span></p>",
+   "option": {
+    "a": "<p>75<sup>o</sup></p>",
+    "b": "<p>95<sup>o</sup></p>",
+    "c": "<p>105<sup>o</sup></p>",
+    "d": "<p>125<sup>o</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>From the diagram:</p><p>180 - x + 180 - 105 + 20 = 180</p><p>95 - x = 0</p><p>x = 95°</p>",
+   "image": "images/jambpro_mathematics_1ffe309bd991388a.png",
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2629",
+   "question": "<p>if 4sin<sup>2</sup>x - 3 = 0. </p><p>Find the value of x, when 0° <mark>&lt;</mark> x <mark>&lt;</mark>&nbsp;90<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">°</span></p>",
+   "option": {
+    "a": "<p>30<sup>0</sup></p>",
+    "b": "<p>45<sup>0</sup></p>",
+    "c": "<p>60<sup>0</sup></p>",
+    "d": "<p>90<sup>0</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2631",
+   "question": "<p>The minimum value of y in the equation </p><p>y = x<sup>2</sup>&nbsp;- 6x + 8 is&nbsp;</p>",
+   "option": {
+    "a": "<p>8</p>",
+    "b": "<p>3</p>",
+    "c": "<p>0</p>",
+    "d": "<p>-1</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given x<sup>2</sup> - 6x + 8</p><p>dy/dx = 2x - 6</p><p>At minimum point dy/dx = 0</p><p>2x - 6 = 0</p><p>x = 6/2 = 3</p><p>y = (3)<sup>2</sup> - 6(3) + 8</p><p>= 9 + 8 - 18</p><p>= -1</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2633",
+   "question": "<p>Find the sum of the first 21 terms of the progression 10, -8, -6&nbsp;</p>",
+   "option": {
+    "a": "<p>180&nbsp;</p>",
+    "b": "<p>190</p>",
+    "c": "<p>200</p>",
+    "d": "<p>210</p>"
+   },
+   "answer": "d",
+   "solution": "<p>a = -10,&nbsp;</p><p>d = -8&nbsp; =10 = 2</p><p>But S<sub>n</sub> = n/2 [2a + (n - 1)d]</p><p>When n = 21</p><p>S<sub>21</sub> = 21/2 [2(-10) + (21 - 1)2]</p><p>= 21/2 [-20 + (20)2]</p><p>= 21/2 [40 - 20]</p><p>= 21/2 (20)</p><p>= 210</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2634",
+   "question": "<p>At what rate would a sum of ₦100.00 deposited&nbsp; for 5 years raise an interest of ₦7.50?</p>",
+   "option": {
+    "a": "<p>1½%</p>",
+    "b": "<p>2½ %</p>",
+    "c": "<p>15%</p>",
+    "d": "<p>25%</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Using R = <u>I x 100</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; P x T</p><p>= <u>7.5 x 100</u><br>&nbsp; &nbsp; 100 x 5</p><p>= <u>7.5</u><br>&nbsp; &nbsp; 5</p><p>1.5 % or 1½%</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7422",
+   "question": "<p>The table below shows the distribution of marks of students in a test. </p><p>Find the probability of passing the test if the pass mark is 5&nbsp;</p>",
+   "option": {
+    "a": "<p>3/5</p>",
+    "b": "<p>2/5</p>",
+    "c": "<p>7/20</p>",
+    "d": "<p>1/5</p>"
+   },
+   "answer": "a",
+   "solution": "<p>From the table:</p><p>Total number of students = 20</p><p>Number of students that scored 5 and above = 12</p><p>Pr(passing) = 12/20 </p><p>= 3/5</p>",
+   "image": "images/jambpro_mathematics_774269d8afabc379.png",
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7424",
+   "question": "<p>A cylindrical pipe, made of metal, is 3cm thick if the internal radius of the pipe is 10cm. </p><p>Find the volume of the metal used in making 3cm of the pipe&nbsp;</p>",
+   "option": {
+    "a": "<p>153𝝅cm<sup>3</sup></p>",
+    "b": "<p>207𝝅cm<sup>3</sup></p>",
+    "c": "<p>15,300𝝅cm<sup>3</sup></p>",
+    "d": "<p>20,700𝝅cm<sup>3</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>For a cylinder:</p><p>Volume =&nbsp;πr<sup>2</sup>h</p><p>But 3m = 300 cm</p><p>Let R = external radius</p><p>r = internal radius</p><p>Volume of material used = (R<sup>2</sup> - r<sup>2</sup>)πh</p><p>Volume = (13<sup>2</sup> - 10<sup>2</sup>) x 300 x&nbsp;π</p><p>= (169 - 100) 300π</p><p>(69) 300 cm<sup>3</sup></p><p>= 20,700π cm<sup>3</sup></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7425",
+   "question": "<p>A students blows a balloon and its volume increases at a rate of&nbsp;𝝅(20-t<sup>2</sup>&nbsp;)cm<sup>3</sup>&nbsp; S after <sup>-1</sup>&nbsp;t seconds. </p><p>If the initial volume is 0cm<sup>3</sup>. find the volume of the balloon after 2 seconds&nbsp;</p>",
+   "option": {
+    "a": "<p>37.00 cm</p>",
+    "b": "<p>37.33 cm</p>",
+    "c": "<p>40.00 cm</p>",
+    "d": "<p>42.67 cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>From the question</p><p><u>&nbsp;dv </u>= (20 - t<sup>2</sup>)<br>dt</p><p>dv = (20 - t<sup>2</sup>)dt</p><p>v =&nbsp;∫(20 - t<sup>2</sup>)dt</p><p>v = 20t - 1/3 t<sup>3</sup> + c</p><p>At v = 0, t = 0, then</p><p>c = 0</p><p>v = 20t - 1/3 t<sup>3</sup></p><p>At t = 2</p><p>v = 20(2) - 1/3 x (2)<sup>3</sup></p><p>= 40 - 8/3</p><p>= <u>120 - 8</u><br>&nbsp; &nbsp; &nbsp; 3</p><p>= <u>112</u><br>&nbsp; &nbsp; 3</p><p>= 37.33 cm<sup>3</sup></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7426",
+   "question": "<p></p>",
+   "option": {
+    "a": "<p>1/2</p>",
+    "b": "<p>1</p>",
+    "c": "<p>2</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_mathematics_fef5edf2e932b0c8.png",
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7427",
+   "question": "<p>If log<sub>3</sub>y + log<sub>3</sub>x<sup>2</sup>&nbsp;= 4, then y is&nbsp;</p>",
+   "option": {
+    "a": "<p>-4log<sub>3</sub>&nbsp;x<sup>2</sup></p>",
+    "b": "<p><u>&nbsp; 4&nbsp; &nbsp; &nbsp;&nbsp;<br></u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">log<sub>3</sub>x<sup>2</sup></span></p>",
+    "c": "<p><u>4<br></u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x</span></p>",
+    "d": "<p>(9/x)<sup>2</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>From the laws of logarithms we have:</p><p>Log<sub>c</sub>(AB) = Log<sub>c</sub>A + Log<sub>c</sub>(x2y)</p><p>= Log<sub>3</sub>(x<sup>2</sup>y) = 4</p><p>= x<sup>2</sup>y = 3<sup>4</sup></p><p>= y = 9<sup>2</sup>/x<sup>2</sup></p><p>= (9/x)<sup>2</sup></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7428",
+   "question": "<p>Find the radius of a sphere whose surface area is 154cm<sup>2</sup>&nbsp;(𝝅 = 22/7)</p>",
+   "option": {
+    "a": "<p>7.00cm</p>",
+    "b": "<p>3.50cm</p>",
+    "c": "<p>3.00cm</p>",
+    "d": "<p>1.75cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>For a sphere surface is&nbsp;</p><p>4πr<sup>2</sup> = 154</p><p>r<sup>2</sup> = 154/4 π</p><p>= 154/4 x 7/22</p><p>= 1078/88</p><p>r<sup>2</sup> = 12.25</p><p>r = 3.5 cm</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7429",
+   "question": "<p>If sinθ = cosθ, find&nbsp;θ between 0<sup>o</sup>&nbsp;and 360<sup>o</sup>&nbsp;</p>",
+   "option": {
+    "a": "<p>45<sup>o</sup>, 225<sup>o</sup></p>",
+    "b": "<p>135<sup>o</sup>, 315<sup>o</sup></p>",
+    "c": "<p>45<sup>o</sup>, 315<sup>o</sup></p>",
+    "d": "<p>135<sup>o</sup>, 225<sup>o</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given sinθ = cosθ</p><p><u>sinθ&nbsp;</u> = 1<br>cosθ</p><p>tanθ = 1</p><p>θ = tan<sup>-1</sup>(1) = 45° or 225°<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7430",
+   "question": "<p>What is the circumference of latitude </p><p>0<span style=\"font-size: 10.5px;\"><sup>o</sup></span>S if R is the radius of the earth?</p>",
+   "option": {
+    "a": "<p>R cosθ</p>",
+    "b": "<p>2𝝅R cos<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">θ</span></p>",
+    "c": "<p>R sin&nbsp;<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">θ</span></p>",
+    "d": "<p>2<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">𝝅R sin&nbsp;</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">θ</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>At 0°S radius (r) = Rcosθ</p><p>So circumference = 2πr</p><p>= 2πRcosθ</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7432",
+   "question": "<p>In the figure, XYZ = 30<sup>o</sup>, XYZ = 105<sup>o</sup>&nbsp;and XY = 8cm. Calculate YZ</p>",
+   "option": {
+    "a": "<p>162cm</p>",
+    "b": "<p>82cm&nbsp;</p>",
+    "c": "<p>42cm</p>",
+    "d": "<p>22cm</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_7f7470a246da9b4c.jpg",
+   "examyear": "2019",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
 }

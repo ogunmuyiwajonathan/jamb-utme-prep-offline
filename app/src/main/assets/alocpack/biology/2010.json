@@ -2,7 +2,7 @@
  "subject": "biology",
  "year": 2010,
  "fetchedAt": "2026-12-02T11:04:15.498059+00:00",
- "count": 40,
+ "count": 63,
  "data": [
   {
    "id": "4e36b7f3-f9eb-454c-99bd-596f798d5f42",
@@ -639,6 +639,374 @@
    },
    "answer": "a",
    "solution": "",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22411",
+   "question": "<p>The dominant phase in the lifecycle of a fern is the?&nbsp;<br></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Gametophyte</span><br></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">prothallus</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Sporophyte</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Antheridium</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In the lifecycle of a fern, the sporophyte phase is dominant.</p><p> This is the stage that is more conspicuous and long-lived compared to the gametophyte stage. </p><p>The sporophyte begins as a fertilized egg and grows into a typical fern plant, which is what you generally see in nature.</p><p> It is diploid, meaning it has two sets of chromosomes, one from each parent. </p><p>This phase reproduces asexually to produce spores that can grow into new gametophytes, thus completing the lifecycle. </p><p>The gametophyte, in contrast, is smaller, less noticeable, and is the phase that produces the gametes (sperm and eggs).<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22414",
+   "question": "<p>Which of the following is true of the transverse section of a dicot system?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">The epidermis is completely encircled by the cortex</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">The xylem is more interiorly located than the phloem</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">The cambium lies between the cortex and the vascular bundles</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The vascular bundles are randomly scattered within the cortex</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In a typical dicot stem, the vascular bundles are arranged in a ring within the stem. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Each vascular bundle contains both xylem and phloem.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> The xylem, which is responsible for transporting water and minerals from the roots upwards through the plant, is typically located towards the interior (center) of the stem. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The phloem, which distributes sugars and other metabolic products throughout the plant, is located more exteriorly, towards the outer side of each vascular bundle. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This arrangement facilitates the efficient transport of nutrients and water.</span><br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22416",
+   "question": "<p>The oily substance that lubricates the mammalian hair to keep it flexible and water repellent is secreted by the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Sweet glands</span><br></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Sebaceous glands</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Fatty cells</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Granular layer</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Sebaceous glands are specialized glands in the skin that secrete an oily substance called sebum.</p><p> This secretion helps to lubricate and waterproof the hair and skin, keeping it flexible and helping to prevent the skin from drying out. </p><p>These glands are found in the skin of mammals and are typically associated with hair follicles.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22420",
+   "question": "<p>Chemosynthetic organisms are capable of manufacturing their food from simple inorganic substances through the process of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">oxidation</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">Denitrification</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">reduction</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Phosphorylation</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Chemosynthetic organisms manufacture their own food by oxidizing inorganic substances, such as hydrogen sulfide or ammonia. </p><p>This process provides them with the energy needed to produce organic compounds from carbon dioxide. </p><p>In contrast to photosynthesis, which uses sunlight for energy, chemosynthesis derives energy from chemical reactions — specifically, the oxidation of inorganic molecules. </p><p>This enables chemosynthetic organisms, like certain bacteria found in deep-sea hydrothermal vents, to thrive in environments devoid of sunlight.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22429",
+   "question": "<p>The two halves of the pelvic girdle are joined together at the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">public symphysis</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">Ilium</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Pubis</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">obturator foramen</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The pubic symphysis is a cartilaginous joint located between the left and right pubic bones near the front of the pelvis.</p><p>&nbsp;It provides a slight degree of movement to absorb shock and allow for adjustments during movements like walking or during childbirth.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22430",
+   "question": "<p>Low annual rainfall, sparse vegetation, high diurnal temperatures and cold nights are characteristic features of the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Tropical rainforest</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">Desert</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Montane forest</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Guinea savanna</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Deserts are characterized by low annual rainfall, often receiving less than 250 mm per year. </p><p>The vegetation in deserts is sparse due to the lack of water.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Deserts also experience high diurnal temperatures, </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">meaning there is a significant difference between the high temperatures during the day and much colder temperatures at night.</span></p><p>This temperature variation is due to the dry air and clear skies typically found in desert climates, </p><p>this allow for rapid heating during the day and quick cooling at night.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22431",
+   "question": "<p>The activity of an organ which affects the survival of another organism in the same habitat constitutes</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">An edaphic factor</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">An abiotic factor</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">A biotic factor</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">A physiographic factor</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A biotic factor refers to the living components in an ecosystem that affect the survival and growth of other organisms. </p><p>This includes all living things such as plants, animals, fungi, bacteria, and their activities.</p><p> The activity of an organ (which implies a part of a living organism) affecting another organism directly relates to biotic interactions within their shared habitat.</p><p> These interactions are essential aspects of ecological studies, impacting population dynamics, community structure, and ecosystem functions.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22432",
+   "question": "<p>The average number of individuals of species per unit area of the habitat is the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">P</span>opulation density</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">P</span>opulation frequency</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">P</span>opulation size</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">P</span><span style=\"letter-spacing: 0.4992px;\">opulation distribution</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Population density refers to the number of individuals of a species per unit area in a habitat. </p><p>It is a measure used in ecology to assess how crowded a population is within a certain area, which can influence resource availability, breeding opportunities, and competition among individuals. </p><p>It is a basic yet vital ecological metric to understand how species interact with their environment.<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22436",
+   "question": "<p>A dilute solution of phenylthiocarbamide tastes bitter to some people and is tasteless toothers. This is an example of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Taste bud variation</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">Discontinuous variation</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Morphological variation</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Continuous variation</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Phenylthiocarbamide (PTC) tasting is a classic example of a genetic trait that exhibits discontinuous variation, where individuals can be clearly categorized based on a specific trait, in this case, the ability to taste PTC or not. </p><p>This trait is controlled by a single gene with two alleles: a dominant allele that allows some people to taste PTC and a recessive allele that makes PTC tasteless to others. </p><p>The population can be distinctly divided into tasters and non-tasters, without intermediate forms, which is characteristic of discontinuous variation.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22437",
+   "question": "<p>Thyroxine and adrenalin are examples of hormones which control</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Blood grouping</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">Tongue rolling</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Behavioural patterns</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Colour variation</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Thyroxine is a hormone produced by the thyroid gland, primarily influencing the body's metabolism. </p><p>It affects various physiological processes including growth, development, and mood, thereby influencing behavior.</p><p>Adrenalin produced by the adrenal glands, plays a crucial role in the body's fight-or-flight response. </p><p>It increases heart rate, blood pressure, and energy supplies; it also impacts the way the body responds to high-stress situations, thus affecting behavioral patterns.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22440",
+   "question": "<p>If both parents are heterozygous for a trait, the probability that an offspring will be recessive for that trait is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">3⁄4</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;1⁄2</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">1⁄4</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When both parents are heterozygous for a trait, their genotypes are represented as</p><p> Aa (where A is the dominant allele and a is the recessive allele). </p><p>The possible combinations of their alleles that can be passed to an offspring</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">AA occurs once (dominant homozygous),</span></p><p>Aa occurs twice (heterozygous),</p><p>aa occurs once (recessive homozygous).</p><p>Out of these four outcomes, only one results in the offspring being recessive for the trait (aa). </p><p>The probability of the offspring being recessive (having genotype aa) is 1 out of 4 outcomes, or 1/4.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22447",
+   "question": "<p>Yeast respires anaerobically to convert simple sugar to carbon(IV)oxide and<br></p>",
+   "option": {
+    "a": "<p>Acid<br></p>",
+    "b": "<p>Oxygen<br></p>",
+    "c": "<p>Water<br></p>",
+    "d": "<p>Alcohol<br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>When yeast respires anaerobically (a process also known as fermentation),</p><p> it converts simple sugars like glucose into carbon dioxide (CO₂) and alcohol, specifically ethanol. </p><p>This process is crucial in baking and the production of alcoholic beverages like beer and wine. </p><p>The absence of oxygen means that yeast cannot carry out aerobic respiration, </p><p>which would normally produce water and carbon dioxide, so it shifts to fermentation to produce energy.</p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22450",
+   "question": "<p>When a mixture of a food substance and Benedict's solution was warmed, the solution changed from blue to brick-red. </p><p>This indicates the presence of<br></p>",
+   "option": {
+    "a": "<p>Fatty acid<br></p>",
+    "b": "<p>Sucrose<br></p>",
+    "c": "<p>Amino acid<br></p>",
+    "d": "<p>Reducing sugar<br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>When Benedict's solution (which is blue) is mixed with a sample and warmed</p><p>a change in color from blue to brick-red indicates the presence of reducing sugars.</p><p> Reducing sugars, such as glucose and fructose</p><p>this have free aldehyde or ketone groups that can reduce the copper(II) ions in Benedict's reagent to copper(I) oxide, </p><p>which precipitates out of solution as a brick-red solid.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_28821",
+   "question": "<p>In which plantation are all the trees between the height of 2 - 4m?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">iii</p>",
+    "b": "<p>ii</p>",
+    "c": "<p>i</p>",
+    "d": "<p>iv</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The graph represents the distribution of tree height for a population of Gmelina trees across different plantations.</p><p>To determine which plantation has all the trees between the height of 2-4m</p><p>we need to analyze the relevant section of the graph for each plantation:</p><p>Plantation i has a distribution where the tree heights mostly range from 0 to 2 meters</p><p> with a few reaching up to 3 meters, so not all trees fall within the 2-4m range.</p><p>Plantation ii has a significant portion of trees falling within the 2-4m range, but some trees also fall above 4 meters.</p><p>Plantation iii appears to have the majority of its trees within the 2-4m range, with no trees extending beyond 4 meters.</p><p>Plantation iv shows a spread of tree heights from 0 to 4 meters, but not all trees fall between 2-4 meters.</p>",
+   "image": "images/jambpro_biology_e7c62ff8ab3696cb.jpg",
+   "examyear": "2010",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_28822",
+   "question": "<p>Which of the following is a true feature of plantation ii?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">it has the highest number of trees of about 2m high.</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">it has highest number of trees</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">it has the highest number of tall trees</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">the height of all its trees range between 2m and 6m</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Curve II peaks at a height of about 2 m, where it makes up about 20% of its trees, more than any other plantation at that height. Its trees range only from about 1 m to about 3.5 m, so D is false, and the tallest trees belong to IV.</p>",
+   "image": "images/jambpro_biology_e7c62ff8ab3696cb.jpg",
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_28823",
+   "question": "<p>The movement of material in the xylem and phloem tissues of the plant are represented by the arrows labeled?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">iv and iii respectively</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ii and i respectively</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">i and ii respectively</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">i and iii respectively</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Xylem moves water and minerals upward from the roots to the leaves, which is typically represented by the arrow labeled i.</p><p>Phloem moves food (mainly sugars) from the leaves to other parts of the plant, </p><p>which is typically represented by the arrow labeled ii.</p>",
+   "image": "images/jambpro_biology_9525ee039e9efa56.jpg",
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_28824",
+   "question": "<p>During photosynthesis, the arrow labeled ii represents the?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Escape of mineral salts</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Absorption of energy from the sun</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Release of carbon (IV) oxide</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Release of oxygen as a by-product</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The arrow labeled II represents a process where oxygen is released as a by-product.</p><p> During photosynthesis, plants absorb carbon dioxide and water, </p><p>with the help of light energy, produce glucose and release oxygen.</p><p>Thus, the arrow labeled ii represents the release of oxygen as a by-product.</p>",
+   "image": "images/jambpro_biology_9525ee039e9efa56.jpg",
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_28825",
+   "question": "<p>The main function of the feathers covering the part labeled I is to?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;prevent ectoparasites from attacking the animal</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">generate heat to keep the animal warm</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">provide some power for flight</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">serve as insulator to maintain body heat</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A. Prevent ectoparasites from attacking the animal: Feathers can help with some protection, but this is not their primary role.</p><p>B. Generate heat to keep the animal warm: Feathers themselves do not generate heat, but they trap air to provide insulation.</p><p>C. Provide some power for flight: This is the role of the feathers on the wings, not the body.</p><p>D. Serve as insulator to maintain body heat: This is the correct answer.</p><p> Feathers help to insulate the body, maintaining the bird's body heat.</p>",
+   "image": "images/jambpro_biology_64113db0d17bef54.jpg",
+   "examyear": "2010",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_28826",
+   "question": "<p>Based on the shape and structure of the beak and feet, the bird represented is likely to feed mainly on?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">flesh</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">fruits</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">seeds</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">nectar</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The beak of the bird is sharp and pointed, which is commonly associated with a carnivorous diet (feeding on flesh).</p><p>The feet are typically adapted for perching</p><p>indicating the bird may be a predatory bird that catches and holds onto prey, rather than a fruit or seed eater.</p>",
+   "image": "images/jambpro_biology_64113db0d17bef54.jpg",
+   "examyear": "2010",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_28827",
+   "question": "<p>With respect to their decreasing dependence on aquatic conditions for reproduction,</p><p> which of the following is the correct arrangement of the animals represented?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">i, iv, ii and iii</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">iv, iii, ii and i</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;i, ii, iv and iii</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">iii, ii, iv and i</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Fish (iv): Fish have the highest dependence on aquatic conditions for reproduction, as they lay their eggs in water.</p><p>Frog (iii): Frogs are amphibians that also require aquatic conditions for reproduction.</p><p> Their larvae (tadpoles) develop in water, although adults can live on land.</p><p>Crocodile (ii): Crocodiles are reptiles that lay eggs in nests, usually near water,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">but they do not require water for their entire reproductive cycle. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They have a lesser dependence on aquatic environments compared to fish and amphibians.</span></p><p>Rabbit (i): Rabbits are mammals that have no dependence on water for reproduction and are fully adapted to terrestrial life.</p>",
+   "image": "images/jambpro_biology_fca75f2f673a54a5.jpg",
+   "examyear": "2010",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_28828",
+   "question": "<p>In the diagram, which of the animals represents the oldest creatures in terms of evolutionary history?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">III</span></p>",
+    "b": "<p>II</p>",
+    "c": "<p>I</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "d",
+   "solution": "<p>I. Rabbit: Mammals, which evolved relatively recently in evolutionary terms.</p><p>II. Crocodile: Crocodiles are reptiles, which evolved after fish and amphibians but are older than mammals.</p><p>III. Frog: Amphibians, which evolved after fish but before reptiles.</p><p>IV. Fish: Fish are among the earliest vertebrates and are the oldest group in terms of evolutionary history.</p><p>Given this information:</p><p> fish (represented by IV) are the oldest creatures in terms of evolutionary history.</p>",
+   "image": "images/jambpro_biology_fca75f2f673a54a5.jpg",
+   "examyear": "2010",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_31142",
+   "question": "<p>Deamination occurs in the?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Kidney</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pancreas</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Spleen</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Liver</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Deamination is the process by which amino acids are broken down, resulting in the removal of their amino group. </p><p>This process primarily occurs in the liver, where the amino group is converted into ammonia <span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and then into urea for excretion.&nbsp;</span></p>",
+   "image": null,
+   "examyear": "2010",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_31143",
+   "question": "<p>In an agricultural ecosystem, the biotic component consist of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">crops, pests and beneficial insects</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">crops, temperature and humidity</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">pests, beneficial insects and water</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">crops, water and soil</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In an agricultural ecosystem, the biotic components refer to all living organisms that affect crop production. </p><p>This includes the crops themselves, pests that may harm the crops, </p><p>and beneficial insects that can aid in pollination or pest control. </p><p>Abiotic components, on the other hand, are non-living factors such as temperature, humidity, water, and soil.</p>",
    "image": null,
    "examyear": "2010",
    "subject": "biology",

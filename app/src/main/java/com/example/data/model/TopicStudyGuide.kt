@@ -74,6 +74,36 @@ object TopicStudyGuides {
             listOf("Each/Every + singular noun → singular verb", "Neither…nor → verb agrees with nearer subject", "Congratulate somebody ON something"),
             listOf("A phrase between subject and verb does not change agreement", "'Rarely' is negative → positive question tag", "Apostrophe shows possession or contraction — not plurals")
         ),
+        "The Bible & Authorship" to TopicStudyGuide(
+            "The Bible is a collection of books written by human authors inspired by God. JAMB tests the divisions, authorship and message of key books.",
+            listOf("Old Testament: Law, History, Poetry, Prophets", "New Testament: Gospels, Acts, Epistles, Revelation"),
+            listOf("Do not attribute a book to the wrong author (e.g. Genesis is traditionally Moses)", "Know the difference between inspiration and authorship")
+        ),
+        "The Patriarchs & Covenant" to TopicStudyGuide(
+            "The patriarchs are Abraham, Isaac and Jacob, through whom God made a covenant with Israel. Know the promises, signs and key events.",
+            listOf("Abrahamic covenant: land, nation, blessing (Genesis 12, 15, 17)", "Mosaic covenant: the Law given at Sinai"),
+            listOf("Do not confuse the Abrahamic and Mosaic covenants", "Track the family line — Isaac is the promised son, not Ishmael")
+        ),
+        "Basic Concepts of Government" to TopicStudyGuide(
+            "Government is the institution that makes and enforces laws for a society. Key concepts include sovereignty, legitimacy, power and authority.",
+            listOf("State = population + territory + government + sovereignty", "Sovereignty = supreme authority within a territory", "Legitimacy = accepted right to rule"),
+            listOf("Power is the ability to compel; authority is the accepted right to do so", "Do not confuse a nation with a state")
+        ),
+        "Constitution & Constitutionalism" to TopicStudyGuide(
+            "A constitution sets the rules for governing a state. Constitutionalism means that rulers are limited by that constitution.",
+            listOf("Written vs unwritten; rigid vs flexible constitution", "Key features: separation of powers, rule of law, fundamental rights"),
+            listOf("A country can have a constitution without constitutionalism", "Watch which constitution (1979, 1989, 1999) the question names")
+        ),
+        "Drama & Dramatic Techniques" to TopicStudyGuide(
+            "Drama is literature written to be performed on stage. JAMB tests genre features and dramatic devices such as irony, soliloquy and dialogue.",
+            listOf("Tragedy: tragic hero, hamartia, catharsis", "Comedy: humour, misunderstanding, happy resolution"),
+            listOf("Dramatic irony is when the audience knows more than a character", "A soliloquy is spoken alone on stage — not to another character")
+        ),
+        "Poetry & Poetic Devices" to TopicStudyGuide(
+            "Poetry uses condensed, rhythmic language to express feeling and ideas. Identify the poem's form, metre and devices.",
+            listOf("Sonnet = 14 lines", "Stanza = group of lines; couplet = two rhyming lines", "Metre = rhythm pattern; rhyme = end-sound pattern"),
+            listOf("Do not confuse metre (rhythm) with rhyme (sound)", "Read the question's device name before choosing an example")
+        ),
         "The Lekki Headmaster" to TopicStudyGuide(
             "JAMB's recommended Use of English text by Kabir Alabi Garba. Set at Stardom Schools in Lekki, it follows principal Mr Adewale Adebepo (Bepo) and the conflict between family pressure to Japa and duty to Nigerian education.",
             listOf("Author: Kabir Alabi Garba", "Protagonist: Mr Adewale Adebepo ('Bepo')", "Setting: Stardom Schools, Lekki, Lagos", "Major theme: Japa vs patriotism"),
@@ -106,6 +136,21 @@ object TopicStudyGuides {
             "Learn the structure first, then link it to its function. JAMB rewards precise biological terms.",
             listOf("Name the organ/system before explaining its job", "Use correct biological terms"),
             listOf("Do not confuse structure with function questions", "Watch 'which of the following is NOT…' questions")
+        ),
+        "crk" to TopicStudyGuide(
+            "Read the Bible passage or story in context, then identify the person, book or lesson the question is testing. JAMB CRK rewards accurate biblical references.",
+            listOf("Know the book, author and audience of key Bible books", "Link each character to the covenant or event they are known for"),
+            listOf("Do not mix similar stories (e.g. Elijah and Elisha)", "Watch 'who said this?' questions — the speaker matters, not the quote alone")
+        ),
+        "government" to TopicStudyGuide(
+            "Define the concept in the stem, recall the Nigerian constitutional rule or example, then eliminate options that describe a different system.",
+            listOf("Separate concepts that look similar (e.g. federalism vs unitary system)", "Know the 1979, 1989 and 1999 Constitution landmarks"),
+            listOf("Do not confuse arms of government with tiers of government", "Watch 'NOT' and 'EXCEPT' in institutional questions")
+        ),
+        "literature" to TopicStudyGuide(
+            "Identify the genre (drama, poetry or prose), name the technique in the stem, then choose the option that matches the text or literary term.",
+            listOf("Know one clear definition and example for each literary device", "Link characters, setting and theme to the set text or poem"),
+            listOf("Do not pick a device just because it sounds advanced", "Match African vs non-African author/text accurately")
         )
     )
 

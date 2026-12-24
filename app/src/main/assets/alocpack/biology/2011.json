@@ -2,7 +2,7 @@
  "subject": "biology",
  "year": 2011,
  "fetchedAt": "2026-12-02T11:04:30.933444+00:00",
- "count": 40,
+ "count": 60,
  "data": [
   {
    "id": "52e5f4c4-130f-49e4-a7eb-c87ff3280701",
@@ -639,6 +639,326 @@
    },
    "answer": "c",
    "solution": "",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22379",
+   "question": "<p>The conversion of a nutrient into a molecule in the body of a consumer is referred to as</p><div><br></div>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Absorption</span><br></p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">inhibition</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Digestion</p>",
+    "d": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Assimilation</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Assimilation refers to the process where digested nutrients are absorbed into the body cells </p><p>this is where they are transformed into complex molecules that the body can use for growth, energy, and repair. </p><p>It essentially means incorporating nutrients into the body tissues after they have been absorbed.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22380",
+   "question": "<p>The ability of living organism to detect and respond to changes in the environment is referred to as</p>",
+   "option": {
+    "a": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Growth</span></p>",
+    "b": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Taxis</span></p>",
+    "c": "<p>Locomotion</p>",
+    "d": "<p>Irritability</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Irritability is the ability of living organisms to detect and respond to changes in their environment. </p><p>This characteristic is essential for survival, as it allows organisms to respond to stimuli like heat, light, or touch, </p><p>and make adjustments that protect them or improve their chances of thriving. </p><p>For example, plants can bend towards a light source, and animals might flee from danger,<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">both responses stemming from their inherent irritability.</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22388",
+   "question": "<p>In nature, plants and animals are perpetually engaged in mutualism because</p>",
+   "option": {
+    "a": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They utilize respiratory wastes of each other</span><br></p>",
+    "b": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They are neighbors</span></p>",
+    "c": "<p>They are rivals</p><div><br style=\"letter-spacing: 0.4992px;\"></div>",
+    "d": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">All animals rely on food produced by plants</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Mutualism is a type of symbiotic relationship where both parties involved gain some benefit.</p><p> In the context of plants and animals, this mutualism is often observed through the exchange of respiratory gases: </p><p>animals inhale oxygen and exhale carbon dioxide, while plants take in carbon dioxide (during photosynthesis) and release oxygen.</p><p> This reciprocal use of each other's respiratory byproducts is a classic example of mutualism in nature.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22389",
+   "question": "<p>An example of a filter -feeding animal is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px;\">Whale</span><br></p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Mosquito</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Shark</p>",
+    "d": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Butterfly</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Whales, specifically baleen whales like the blue whale and humpback whale, are examples of filter-feeding animals.</p><p> These whales feed by taking in large amounts of water that contain small organisms such as plankton, krill, and small fish.</p><p> They then use their baleen plates, which are like comb-like structures made of keratin, to filter these food particles from the water. </p><p>This method allows them to consume large quantities of food efficiently in waters where these tiny organisms are abundant.<br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22392",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The vector of the malaria parasite is</span></p>",
+   "option": {
+    "a": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Male Culex mosquito</span><br></p>",
+    "b": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Female Culex mosquito</span><br></p>",
+    "c": "<p>Female Aedes mosquito</p>",
+    "d": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Female Anopheles mosquito</span><br></p><div><br style=\"letter-spacing: 0.4992px;\"></div>"
+   },
+   "answer": "d",
+   "solution": "<p>Malaria is transmitted among humans by female mosquitoes of the genus Anopheles.</p><p> Only the females of these mosquitoes feed on blood, which they require to mature their eggs. </p><p>The malaria parasites are transferred to humans through the saliva of the mosquito when it bites to consume blood.<br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22398",
+   "question": "<p>Millet, sorghum, maize and onions are common crops growth in Nigeria in the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Montane forests</span><br></p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Sahel savanna</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Tropical rainforests</p>",
+    "d": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">&nbsp;Sudan savanna</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Millet, sorghum, maize, and onions are all well-suited to the climate and soil conditions found in the Sudan Savanna region of Nigeria. </p><p>This area is characterized by a semi-arid climate, making it conducive for the growth of these crops, which are known for their drought resistance and adaptability to less fertile soils.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22400",
+   "question": "<p>The inheritable characters that are determined by a gene located on the X-chromosome is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Homozygous</span><br></p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Dominant</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">recessive</p>",
+    "d": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Sex-linked</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Traits or characters that are determined by genes located on the X chromosome are referred to as sex-linked traits. </p><p>This is because the X chromosome is one of the sex chromosomes (X and Y) that determine biological sex.</p><p> Males have one X and one Y chromosome, while females have two X chromosomes. </p><p>This chromosomal difference means that genes on the X chromosome can manifest differently in males and females. </p><p>For instance, if a gene on the X chromosome is recessive, males are more likely to express the trait because they have only one copy of the X chromosome,</p><p> while females would need two copies of the recessive allele (one on each X chromosome) to express the trait.<br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22405",
+   "question": "<p>The number of alleles controlling blood groups in humans</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">5</span><br></p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">2</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">3</p>",
+    "d": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The human ABO blood group system is determined by a single gene called the ABO gene. </p><p>This gene has three primary alleles or versions: A, B, and O. Each person inherits one of these alleles from each parent. </p><p>The A and B alleles are dominant, meaning that they will express their traits if present.</p><p> The O allele is recessive, meaning that it will only express if an individual inherits two O alleles, one from each parent. </p><p>Thus, the three alleles A, B, and O are responsible for the four different blood types A, B, AB, and O.<br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22406",
+   "question": "<p>During blood transfusion, agglutination may occur as a result of the reaction between</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Two different antibodies</span><br></p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Similar antigens and antibodies</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Contrasting antigens and antibodies</p>",
+    "d": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Two different antigens</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Agglutination during a blood transfusion occurs when the antibodies in the recipient’s blood react with the antigens on the donor's blood cells. </p><p>If the antigens on the donor blood cells (like A or B antigens in the ABO blood system) are different from those in the recipient and recognized as foreign, </p><p>the recipient's immune system produces antibodies that bind to these antigens, leading to clumping or agglutination.</p><p> This is why matching blood types is crucial before transfusions to prevent this immune response and ensure safe transfusion practices.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22407",
+   "question": "<p>The fallacy in Lamarck's evolutionary theory was the assumption that</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Acquired traits are seldom formed</span><br></p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Traits are acquired through the use of body parts</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Traits are acquired through disuse of body parts</p>",
+    "d": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Acquired traits are heritable</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Acquired traits are heritable : Lamarck's theory suggested that characteristics acquired or modified during an organism's lifetime could be passed on to its offspring. </p><p>This concept, often referred to as the inheritance of acquired characteristics, has been largely disproven by modern genetics,</p><p> which shows that genetic changes (mutations) in the DNA are what lead to heritable traits, not changes acquired during one's lifetime.<br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22408",
+   "question": "<p>The brightly coloured eye spots on the h<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">ind</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;wings of moth are an example of</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Crypsis</span><br></p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Mimicry</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">warning colouration</p>",
+    "d": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Disruptive colouration</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The brightly coloured eye spots on the h<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">ind&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">wings of a moth are an example of mimicry.</span></p><p>This type of adaptation involves the moth having patterns on its wings that resemble the eyes of larger, more threatening animals. </p><p>These eye spots can deter predators by mimicking the appearance of these predators' enemies, making the moth seem less palatable or more dangerous than it actually is.</p><p> This form of mimicry is particularly aimed at scaring away or confusing predators.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22409",
+   "question": "<p>The wings of a bat and those of a bird are examples of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Coevolution</span><br></p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Divergent evolution</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Convergent evolution</p>",
+    "d": "<p style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Continuous variation</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Convergent evolution occurs when different species evolve similar traits independently,</p><p> often because they live in similar environments or face similar ecological challenges. </p><p>The wings of a bat and those of a bird are examples of convergent evolution because</p><p> they are structurally different (bat wings are skin stretched over elongated fingers, whereas</p><p> bird wings are feathered arms) but serve the same function of flight.<br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_28812",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which of the organisms represented are notable agricultural pests?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">ii and iv</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">i and iv</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">ii and iii</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">i and iii</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>i appears to be a grasshopper, which is a notable agricultural pest known for damaging crops.</p><p>ii is likely a cockroach, which is not typically an agricultural pest, but it can affect stored grains and food.</p><p>iii looks like a weevil, which is a significant agricultural pest, especially in stored grains and legumes.</p><p>iv seems to represent a larvae or caterpillar, which is a known agricultural pest for various crops.</p><p>Thus, the correct answer is:</p><p>B. i and iv</p><p>Both the grasshopper (i) and the larvae/caterpillar (iv) are significant agricultural pests.</p>",
+   "image": "images/jambpro_biology_dc66a9dd29962422.jpg",
+   "examyear": "2011",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_28813",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The gas evolved in the process is</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">carbon (IV) oxide</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">nitrogen</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">oxygen</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">carbon (II) oxide</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The diagram depicts an experiment involving yeast, sucrose, and lime water. </p><p>The setup suggests that the yeast is fermenting the sucrose solution, a process in which the yeast converts sugar into ethanol and carbon dioxide.</p><p>The lime water is used to detect the presence of carbon dioxide (C<span style=\"letter-spacing: 0.4992px;\">O</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub>). </p><p>When C<span style=\"letter-spacing: 0.4992px;\">O</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub>&nbsp;is bubbled through lime water, it turns milky, indicating the presence of carbon dioxide.</p><p>Thus, the gas evolved in the process is carbon (IV) oxide (CO<sub>2</sub>).</p>",
+   "image": "images/jambpro_biology_e7e8df5d85e04006.jpg",
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_28814",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The experimental set-up above is used to demonstrate the process of</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">diffusion</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">photosynthesis</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">fermentation</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">plasmolysis</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The experimental setup in the diagram involves yeast, sucrose, and lime water. </p><p>This setup is used to demonstrate fermentation, where yeast breaks down sucrose (a sugar) into alcohol (ethanol) and carbon dioxide (C<span style=\"letter-spacing: 0.4992px;\">O</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub>).</p><p>The gas evolved, carbon dioxide, reacts with lime water to form a milky solution, which is a clear indication of fermentation taking place.</p>",
+   "image": "images/jambpro_biology_e7e8df5d85e04006.jpg",
+   "examyear": "2011",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_28817",
+   "question": "<p>In an experiment to determine the percentage of humus and water in a soil sample,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">the following results were obtained</span></p><p>Weight of the evaporating basin alone = 80.5g</p><p>Weight of basin and soil = 101.5g</p><p>Weight after drying the soil in the oven = 99.0g</p><p>Weight of basin and roasted soil = 95.5g</p><p>The percentage of humus in the soil sample is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">16.7%</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">17.6%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">26.7%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">16.2%</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Original soil sample = 101.5 − 80.5 = 21.0 g</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Dry soil after oven drying = 99.0 − 80.5 = 18.5 g</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Humus lost on roasting = 99.0 − 95.5 = 3.5 g</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Percentage humus = (3.5 ÷ 21.0) × 100</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 16.7%</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_28818",
+   "question": "<p>Use the following information to answer the question below.</p><p>i. Test tube containing cane sugar and water .</p><p>ii. Test tube containing cane sugar and diluted acid.</p><p>iii. Test tube containing cane sugar and its degrading enzyme .</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The enzyme involved in the hydrolysis is</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">rennin</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">erepsin</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sucrase</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">maltase</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The enzyme involved in the hydrolysis of cane sugar (sucrose) is sucrase.</p><p> Sucrase breaks down sucrose into its monosaccharide components, glucose and fructose.</p><p>Rennin is involved in milk coagulation.</p><p>Erepsin helps break down proteins into amino acids.</p><p>Maltase breaks down maltose into glucose.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_28819",
+   "question": "<p>Use the following information to answer the question below.</p><p>i. Test tube containing cane sugar and water.</p><p>ii. Test tube containing cane sugar and diluted acid. </p><p>iii. Test tube containing cane sugar and its degrading enzyme .</p><p>In which of the test tubes will glucose be detected after complete hydrolysis?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">i and ii only</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">ii and iii only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">i only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">i, ii and iii</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Let's analyze each test tube setup and how it relates to the process of hydrolysis of cane sugar (sucrose) to produce glucose:</p><p>(i):&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cane sugar (sucrose) will not hydrolyze into glucose and fructose simply by being dissolved in water.</span></p><p>Glucose will not be detected in this setup.</p><p>(ii):&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The presence of diluted acid (like hydrochloric acid) will catalyze the hydrolysis of sucrose into its monosaccharide components, glucose and fructose.</span></p><p>Glucose will be detected in this setup.</p><p>(iii): Enzymes like sucrase or invertase break down sucrose into glucose and fructose. </p><p>Glucose will be detected in this setup as well.</p><p>Based on the analysis, glucose will be detected in Test tubes ii and iii after complete hydrolysis.</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_28820",
+   "question": "<p>i. Parasitism → Sundew. </p><p>ii. Autotrophism →Amoeba.</p><p>iii. Saprophytism → Alga. </p><p>iv. Heterotrophism → Agama.</p><p>Which of the above modes of nutrition is correctly matched with the organism that exhibits it?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">ii</p>",
+    "b": "<p>iii</p>",
+    "c": "<p>iv</p>",
+    "d": "<p>i</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Parasitism → Sundew: Sundew is a carnivorous plant, and while it does catch and digest insects,&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It does not exhibit parasitism (which involves living off another organism at its expense). This is incorrect.</span></p><p>Autotrophism → Amoeba: Amoeba is a heterotrophic organism, meaning it consumes other organisms for food,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">not autotrophic (which can make its own food, like plants).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> This is incorrect.</span></p><p>Saprophytism → Alga: Algae are autotrophic organisms that make their own food through photosynthesis.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They do not engage in saprophytism (feeding on decaying organic matter). This is incorrect.</span></p><p>Heterotrophism → Agama: Agama is a type of reptile, and like all animals</p><p>&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">it is heterotrophic, meaning it obtains its food by consuming other organisms. This is correct.</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_31141",
+   "question": "<p>The hormone which regulates the amount of glucose in the blood is called?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">Adrenalin</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Auxin</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Insulin</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Thyroxine</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Insulin is a hormone produced by the beta cells of the pancreas. </p><p>It plays a crucial role in regulating blood glucose levels by facilitating the uptake of glucose into cells for energy production or storage</p><p>thereby lowering blood sugar levels.&nbsp;</p>",
    "image": null,
    "examyear": "2011",
    "subject": "biology",

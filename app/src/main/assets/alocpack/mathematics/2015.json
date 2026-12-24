@@ -2,7 +2,7 @@
  "subject": "mathematics",
  "year": 2015,
  "fetchedAt": "2026-12-02T10:40:54.235808+00:00",
- "count": 40,
+ "count": 81,
  "data": [
   {
    "id": "b4ed599a-3a4c-48d1-abb6-f0ff7bf911bd",
@@ -639,6 +639,662 @@
    },
    "answer": "c",
    "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25006",
+   "question": "<p>Find the square root of 170 - 20√30</p>",
+   "option": {
+    "a": "<p>&nbsp;2√10 - 5<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">√3</span><br></p>",
+    "b": "<p>2√5 - 5√6<br></p>",
+    "c": "<p>&nbsp;5√10 - 2√3&nbsp;<br></p>",
+    "d": "<p>3√5 - √6<br></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25007",
+   "question": "<p>Multiply (x + 3y + 5) by (2x<sup>2&nbsp;</sup>+ 5y + 2)</p>",
+   "option": {
+    "a": "<p>2x<sup>2</sup> + 3yx<sup>2</sup> + 10xy + 15y<sup>2</sup> + 13y + 10x<sup>2</sup> + 2x + 10</p>",
+    "b": "<p>2x<sup>3</sup> + 6yx<sup>2</sup> + 5xy + 15y<sup>2</sup> + 31y + 10x<sup>2</sup> + 2x + 10</p>",
+    "c": "<p>2x<sup>3</sup> + 3yx<sup>2</sup> + 5xy + 10y<sup>2</sup> + 13y + 5x<sup>2</sup> + 2x + 10</p>",
+    "d": "<p>2x<sup>3</sup> + 6yx<sup>2</sup> + 5xy + 15y<sup>2</sup> + 13y + 10<sup>2</sup> + 2x + 10</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25010",
+   "question": "<p>A ladder resting on a vertical wall makes an angle whose tangent is 2.4 with the ground. </p><p>If the distance between the foot of the ladder and the wall is 50cm, What is the length of the ladder?</p>",
+   "option": {
+    "a": "<p>1m</p>",
+    "b": "<p>1.1m</p>",
+    "c": "<p>1.2m</p>",
+    "d": "<p>1.3m</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Calculate the opposite side:</p><p>opposite = tan (θ) × adjacent = 2.4 × 50 cm = 120 cm</p><p></p><p>Convert the length of the ladder to meters:</p><p>130 cm = 1.3 m</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25011",
+   "question": "<p>After getting a rise of 15%, a man's new monthly salary is <strike>N</strike> 345.&nbsp;</p><p>How much per month did he earn before the increase?</p>",
+   "option": {
+    "a": "<p><strike>N</strike> 350</p>",
+    "b": "<p><strike>N</strike> 396.75</p>",
+    "c": "<p><strike>N</strike> 300</p>",
+    "d": "<p><strike>N</strike> 293.25</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25012",
+   "question": "<p>The mean of the numbers 1.2, 1.0, 0.9, 1.4, 0.8, 0.8, 1.2 and 1.1. is</p>",
+   "option": {
+    "a": "<p>1.5</p>",
+    "b": "<p>0.8</p>",
+    "c": "<p>1.0</p>",
+    "d": "<p>1.05</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25013",
+   "question": "<p>A solid cylinder of radius 3cm has a total surface area of 36π<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cm<sup>2</sup>. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find its height</span></p>",
+   "option": {
+    "a": "<p>2cm</p>",
+    "b": "<p>3 cm</p>",
+    "c": "<p>4cm</p>",
+    "d": "<p>5cm</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25015",
+   "question": "<p>When a dealer sells a bicycle for <strike>N</strike>81 he makes a profit of 8%. </p><p>What did he pay for the bicycle?</p>",
+   "option": {
+    "a": "<p><strike>N</strike> 75</p>",
+    "b": "<p><strike>N</strike> 74.52</p>",
+    "c": "<p><strike>N</strike> 73</p>",
+    "d": "<p><strike>N</strike> 75.52</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Selling Price (SP) = N81</span><br></p><p>Profit Percentage = 8%</p><p>Let's denote the Cost Price (CP) by&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The profit made is 8% of the cost price. Therefore,</span><br></p><p>Profit&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.08&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥</span></p><p>The selling price is the cost price plus the profit:</p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25016",
+   "question": "<p>Write the decimal number 39 to base 2</p>",
+   "option": {
+    "a": "<p>100111</p>",
+    "b": "<p>110111</p>",
+    "c": "<p>111001</p>",
+    "d": "<p>100101</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Divide 39 by 2:</p><p>39÷2=19 remainder 1</p><p>Divide 19 by 2:</p><p>19÷2=9 remainder 1</p><p>Divide 9 by 2:</p><p>9÷2=4 remainder 1</p><p>Divide 4 by 2:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4÷2=2 remainder 0</span><br></p><p>Divide 2 by 2:</p><p>2÷2=1 remainder 0</p><p>Divide 1 by 2:</p><p>1÷2=0 remainder 1</p><p><br></p><p>The binary (base 2) equivalent of the decimal number 39 is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">100111</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p><p>Therefore,&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">39</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>10</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;=100111</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25017",
+   "question": "<p>A pentagon has four of its angles. If the size of the fifth angle is 60<sup>o</sup>.</p><p>Find the size of each of the four equal angle is&nbsp;</p>",
+   "option": {
+    "a": "<p>60<sup>o</sup></p>",
+    "b": "<p>108<sup>o</sup></p>",
+    "c": "<p>120<sup>o</sup></p>",
+    "d": "<p>150<sup>o</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25018",
+   "question": "<p>Find a two-digit number such that three times the tens digit is 2 less than twice the units digit and twice the number is 20 greater than the number obtained by reversing the digits</p>",
+   "option": {
+    "a": "<p>24</p>",
+    "b": "<p>42</p>",
+    "c": "<p>74</p>",
+    "d": "<p>47</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Let the tens digits of the number be x and the unit digit be y</p><p>3x = 2y - 2</p><p>3x - 2y = -2.......(i)</p><p>If the digits are interchanged, the tens digit becomes y, the unit digit becomes x. Hence 2(10x + y) = 10y + x + 20</p><p>(20x + 2y) - (10y + x) = 20</p><p>19x - 8y = 20.....(ii)</p><p>Multiply eqn.(i) by 8 and eqn.(ii) by 2</p><p>24x - 16y = -16......(iii)</p><p>38x - 16y = 40........(iv)</p><p>eqn(iv) - eqn(iii)</p><p>14x = 56</p><p>x = 4</p><p>Sub. for x = 4 in eqn(i)</p><p>3(4) - 2y = -2</p><p>14 = 2y</p><p>y = 7</p><p>So the original number is 10(4) + 7</p><p>i.e. 10x + y</p><p>= 47</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25019",
+   "question": "<p>Marks scored by some children in an arithmetic test are: 5, 3, 6, 9, 4, 7, 8, 6, 2, 7, 8, 4, 5, 2, 1, 0, 6, 9, 0, 8.</p><p>The arithmetic mean of the marks is</p>",
+   "option": {
+    "a": "<p>6</p>",
+    "b": "<p>5</p>",
+    "c": "<p>7</p>",
+    "d": "<p>8</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Add all the Numbers together to give 100</p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25020",
+   "question": "<p>The graphical method of solving the equation x<sup>3</sup> + 3x<sup>2</sup> + 4x - 28 = 0 is by drawing the graphs of the curves</p>",
+   "option": {
+    "a": "<p>&nbsp;y = x<sup>3</sup> and y = 3x<sup>2 </sup>+ x - 28</p>",
+    "b": "<p>y = x<sup>3</sup> + 3x<sup>2 </sup>+ 4x + 4 </p><p>and the line y = 28/x</p>",
+    "c": "<p>y = x<sup>3</sup> + 3x<sup>2</sup> + 4x and y</p>",
+    "d": "<p>y = x2 + 3x + 4 and y = 28/x&nbsp;<br></p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25021",
+   "question": "<p>A sector of a circle is bounded by two radii 7cm long and an arc length 6cm. </p><p>Find the area of the sector.</p>",
+   "option": {
+    "a": "<p>42cm<sup>2</sup></p>",
+    "b": "<p>3cm<sup>2</sup></p>",
+    "c": "<p>21cm<sup>2</sup></p>",
+    "d": "<p>24cm<sup>2</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given:</p><p>Radius (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑟</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) = 7 cm</span></p><p>Arc length (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑙</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) = 6 cm</span></p><p></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25022",
+   "question": "<p>The arithmetic mean of the ages of 30 pupils in a class is 15.3 years. </p><p>One boy leaves the class and one girl is enrolled, and the new average age of 30 pupils in the class becomes 15.2 years. </p><p>How much older is the boy than the girl?</p>",
+   "option": {
+    "a": "<p>30 years</p>",
+    "b": "<p>6 years</p>",
+    "c": "<p>9 years</p>",
+    "d": "<p>3 years</p>"
+   },
+   "answer": "d",
+   "solution": "<p>1st 30 pupils at average age of 15.3 yrs. give total age of 15.3 x 30 = 459yrs</p><p>2nd group of 30 pupils at average age of 15.2 yrs</p><p>give total age of 15.2 x 30 = 456yrs</p><p>Difference in age = 459 - 456</p><p>= 3 yrs</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25023",
+   "question": "<p>Express 130 kilometres per second in metres per hour</p>",
+   "option": {
+    "a": "<p>7.8 x 10<sup>5</sup></p>",
+    "b": "<p>4.5 x 10<sup>6</sup></p>",
+    "c": "<p>7,800,000</p>",
+    "d": "<p>4.68 x 10<sup>6</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>1km = 1000m</p><p>60sec. = 1 mins</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">60 mins. = 1 hr</span><br></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">130000m per sec = 130000 x 3600</span><br></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 468000000m/hr</span></p><p>= 4.68 x 10<sup>8</sup> m/hr</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25024",
+   "question": "<p>A world congress of mathematicians were held in Nice in 1970 with 800 people participating. </p><p>There were 300 from Europe, 200 from America, 150 from Asia, 45 from Africa and 105 from Australia. Representing the above on a pie chart, the angle of the sector representing the participants from Asia is?</p>",
+   "option": {
+    "a": "<p>150<sup>o</sup></p>",
+    "b": "<p>67<sup>o</sup></p>",
+    "c": "<p>67.5<sup>o</sup></p>",
+    "d": "<p>135<sup>o</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25025",
+   "question": "<p>Find the sum of infinity&nbsp;of the following sequence 1, 9/10, (9/10)<sup>2</sup>, (9/10)<sup>3</sup></p>",
+   "option": {
+    "a": "<p><u>&nbsp;1&nbsp;</u><br>10</p>",
+    "b": "<p><u>&nbsp;9&nbsp;</u><br>10</p>",
+    "c": "<p><u>&nbsp;10&nbsp;</u><br>&nbsp; 9</p>",
+    "d": "<p>10</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25029",
+   "question": "<p><sup>dy</sup>/<sub>dx </sub>cos (3x<sup>2</sup> - 2x) is equal to</p>",
+   "option": {
+    "a": "<p>- sin (6x - 2)</p>",
+    "b": "<p>- sin (3x<sup>2</sup> - 2x)</p>",
+    "c": "<p>(6x - 2) sin(3x<sup>2</sup> - 2x)</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">-(6x - 2) sin(3x</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">&nbsp;- 2x)</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25030",
+   "question": "<p>if log<sub>8</sub>10 = x, evaluate log<sub>8</sub>5 in terms of x.</p>",
+   "option": {
+    "a": "<p><sup>1</sup>/<sub>2</sub>x</p>",
+    "b": "<p>x - <sup>1</sup>/<sub>4</sub></p>",
+    "c": "<p>x - <sup>1</sup>/<sub>3</sub></p>",
+    "d": "<p>x - <sup>1</sup>/<sub>2</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25031",
+   "question": "<p>The first term of a geometrical progression is twice its common ratio. </p><p>Find the sum of the first two terms of the G.P if its sum to infinity is 8.</p>",
+   "option": {
+    "a": "<p>8/5</p>",
+    "b": "<p>8/3</p>",
+    "c": "<p>72/25</p>",
+    "d": "<p>56/9</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25032",
+   "question": "<p>In ∆MNO, MN = 6 units, MO = 4 units and NO = 12 units. </p><p>If the bisector of angle M meets NO at P, calculate NP.</p>",
+   "option": {
+    "a": "<p>4.8 units</p>",
+    "b": "<p>7.2 units</p>",
+    "c": "<p>8.0 units</p>",
+    "d": "<p>18.0 units</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25035",
+   "question": "<p>The sum of the progression is 1 + x + x<sup>2</sup> + x<sup>3</sup> + …</p>",
+   "option": {
+    "a": "<p><u>&nbsp; &nbsp;1&nbsp; &nbsp;<br></u>1 - x</p>",
+    "b": "<p><u>&nbsp; &nbsp;1&nbsp; &nbsp;</u><br>1 + x</p>",
+    "c": "<p><u>&nbsp; &nbsp;1&nbsp; &nbsp;</u><br>x - 1</p>",
+    "d": "<p><u>&nbsp;1&nbsp;&nbsp;<br></u>&nbsp;x</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25036",
+   "question": "<p>A trader goes to Ghana for y days with Y cedis. For the first x days,&nbsp;he spends X cedis per day. </p><p>The amount he has to spend per day for the rest of his stay is</p>",
+   "option": {
+    "a": "<p><u>y(y - x)</u>&nbsp; cedis<br>&nbsp; y - x</p>",
+    "b": "<p><u>Yy + Xx</u>&nbsp;<span style=\"letter-spacing: 0.4992px;\">cedis</span><br>&nbsp; y - x&nbsp;</p>",
+    "c": "<p><u>Y - Xy</u>&nbsp;<span style=\"letter-spacing: 0.4992px;\">cedis</span><br>&nbsp;x - y</p>",
+    "d": "<p><u>Y - Xx</u>&nbsp;<span style=\"letter-spacing: 0.4992px;\">cedis</span><br>&nbsp;y - x</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25037",
+   "question": "<p>An arc of a circle subtends an angle 70<sup>o</sup> at the centre.&nbsp;</p><p>If the radius of the circle is 6cm, calculate the area of the sector subtended by the given angle.(π<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 22/7</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span></p>",
+   "option": {
+    "a": "<p>22cm<sup>2</sup></p>",
+    "b": "<p>44cm<sup>2</sup></p>",
+    "c": "<p>66cm<sup>2</sup></p>",
+    "d": "<p>88cm<sup>2</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p><p>= 22cm<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25038",
+   "question": "<p>Given that loga<sup>2</sup> = 0.693 and log a<sup>3</sup> = 1.097. find log 13.5</p>",
+   "option": {
+    "a": "<p>1.404</p>",
+    "b": "<p>1.790</p>",
+    "c": "<p>2.598</p>",
+    "d": "<p>2.790</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25039",
+   "question": "<p>if the function f(x) = x<sup>3</sup> + 2x<sup>2</sup> + qx - 6 is divisible by the factor x + 1 find q.</p>",
+   "option": {
+    "a": "<p>- 5</p>",
+    "b": "<p>- 2</p>",
+    "c": "<p>2</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25040",
+   "question": "<p>What value of g will make the expression </p><p>4x<sup>2</sup> - 18xy + y + g </p><p>a perfect square?</p>",
+   "option": {
+    "a": "<p>9</p>",
+    "b": "<p><u>9y</u><sup>2</sup><br>4</p>",
+    "c": "<p>81y<sup>2</sup></p>",
+    "d": "<p><u>81y</u><sup>2</sup><br>&nbsp;4</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25056",
+   "question": "<p>In the diagram above PQ is parallel to RS, calculate the value of x</p>",
+   "option": {
+    "a": "<p>20<sup>o</sup></p>",
+    "b": "<p>40<sup>o</sup></p>",
+    "c": "<p>60<sup>o</sup></p>",
+    "d": "<p>80</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p><p><br></p>",
+   "image": "images/jambpro_mathematics_95dc57de0442c23c.jpg",
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25058",
+   "question": "<p>In the figure below PQ//SR, ST//RQ, PS = 7cm, PT = 7cm, SR = 4cm. </p><p>Find the ratio of the area of QRST to the area of PQRS</p>",
+   "option": {
+    "a": "<p>56:77</p>",
+    "b": "<p>56:105</p>",
+    "c": "<p>28:105</p>",
+    "d": "<p>28:49</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_1ae792ae88ede18a.jpg",
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25060",
+   "question": "<p>In&nbsp;△XYZ, XY = 3cm, XZ = 5cm and YZ = 7cm. </p><p>If the bisector of XYZ meets XZ at W, what is the length of XW?</p>",
+   "option": {
+    "a": "<p>1.5cm</p>",
+    "b": "<p>2.5cm</p>",
+    "c": "<p>3cm</p>",
+    "d": "<p>4cm</p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_mathematics_cb9e948339d2ce1e.jpg",
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_27131",
+   "question": "<p>A trader bought 100 oranges at 5 for N1.20, 20 oranges got spoilt and the remaining were sold at 4 for N1.50. </p><p>Find the percentage gain or loss.</p>",
+   "option": {
+    "a": "<p>30% gain</p>",
+    "b": "<p>25% gain</p>",
+    "c": "<p>30% loss</p>",
+    "d": "<p>25% loss</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_27132",
+   "question": "<p>What is the answer when 2434<sub>6</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>&nbsp;</sub>is divided by 42<sub>6</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">?</span></p>",
+   "option": {
+    "a": "<p>23<sub>6</sub></p>",
+    "b": "<p>35<sub>6</sub></p>",
+    "c": "<p>52<sub>6</sub></p>",
+    "d": "<p>55<sub>6</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_27134",
+   "question": "<p>Find the tangent to the acute angle between the lines 2x + y = 3 and 3x - 2y = 5.</p>",
+   "option": {
+    "a": "<p>-7/4</p>",
+    "b": "<p>7/8</p>",
+    "c": "<p>7/4</p>",
+    "d": "<p>7/2</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_27135",
+   "question": "<p></p>",
+   "option": {
+    "a": "<p><u>&nbsp;-10&nbsp;</u><br>&nbsp; 3</p>",
+    "b": "<p>7</p>",
+    "c": "<p>9</p>",
+    "d": "<p>11</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_d087e74872dc14a3.png",
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_31113",
+   "question": "<p>Find the gradient of the line joining the points P(5, 6) and Q(3, 3).</p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>-3</p>",
+    "c": "<p>2/3</p>",
+    "d": "<p>3/2</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_31115",
+   "question": "<p>In the triangle shown, one side measures 10 cm, with the angles given as 30°, 60°, and 90°.</p><p>Find the value of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x in the figure above.</span></p>",
+   "option": {
+    "a": "<p>20√3cm</p>",
+    "b": "<p>4<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">√3cm</span></p>",
+    "c": "<p>5<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">√3cm</span></p>",
+    "d": "<p>10<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">√3cm</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_8dda8cfd9bd1e8e8.png",
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_31116",
+   "question": "<p>If the endpoints of the side of square RSTU are R(-1, -1) and S(3, -1),</p><p>Find the area of the square.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">12 square units</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">36 square units</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">20 square units</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">16 square units</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_31117",
+   "question": "<p>The mean of the expressions&nbsp;2 − t, 4 + t, 3 − 2t, 2 + t and t − 1 is:</p><p><br></p><p><br></p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>t</p>",
+    "c": "<p>-t</p>",
+    "d": "<p>-2</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_31118",
+   "question": "<p>Find the median of the following numbers:</p><p>5, 9, 1, 10, 3, 8, 9, 2, 4, 5, 5, 5, 7, 3, and 6</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">5</p>",
+    "b": "<p>4</p>",
+    "c": "<p>3</p>",
+    "d": "<p>6</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given numbers:</p><p>5, 9, 1, 10, 3, 8, 9, 2, 4, 5, 5, 5, 7, 3, 6</p><p>Step 1: Arrange in ascending order:</p><p>1, 2, 3, 3, 4, 5, 5, 5, 5, 6, 7, 8, 9, 9, 10</p><p>Step 2: Count the numbers:</p><p>15 numbers → odd, so median = middle number (8th number)</p><p>Median = 5</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_31119",
+   "question": "<p>The length a person can jump is inversely proportional to his weight.</p><p>If a 20kg person can jump 1.5m, find the constant of proportionality.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">30</p>",
+    "b": "<p>20</p>",
+    "c": "<p>15</p>",
+    "d": "<p>60</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Jump length is inversely proportional to weight:</p><p>Constant = weight × jump length = 20 × 1.5 = 30</p><p>Answer: 30</p>",
+   "image": null,
+   "examyear": "2015",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_31120",
+   "question": "<p>A man donates 10% of his monthly net earning to his church.</p><p>If the donation amounts to ₦4500, what is his net monthly income?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">₦40,500</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">₦60,500</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">₦52,500</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">₦45,000</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>10% of monthly income = ₦4500</p><p>0.1 × income = 4500</p><p>Income = 4500 ÷ 0.1 = ₦45,000</p>",
    "image": null,
    "examyear": "2015",
    "subject": "mathematics",

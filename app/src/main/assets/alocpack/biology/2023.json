@@ -1,0 +1,632 @@
+{
+ "subject": "biology",
+ "year": 2023,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 39,
+ "data": [
+  {
+   "id": "jambpro_biology_21223",
+   "question": "<p>What&nbsp;is an example of vascular tissue.</p>",
+   "option": {
+    "a": "<p>Xylem</p>",
+    "b": "<p>Stomata</p>",
+    "c": "<p>Epidermis</p>",
+    "d": "<p>Parenchyma</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Xylem is a type of vascular tissue in plants that is responsible for the transport of water and nutrients from the roots to the rest of the plant.</p><p> It is a key component of the plant's vascular system, which also includes phloem</p><p> (another type of vascular tissue responsible for transporting sugars and other metabolic products throughout the plant). </p><p>Stomata are small openings on the surfaces of leaves and stems that allow for gas exchange.</p><p> Epidermis is the outermost layer of cells in the plant, providing protection.</p><p> Parenchyma is a type of plant tissue that is involved in various functions such as photosynthesis, storage, and secretion, but it is not a vascular tissue. </p><p>Therefore, among the options provided, xylem is the only example of vascular tissue.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21224",
+   "question": "<p>What&nbsp;is an endoparasite&nbsp;</p>",
+   "option": {
+    "a": "<p>Mosquito</p>",
+    "b": "<p>Housefly</p>",
+    "c": "<p>Tapeworm</p>",
+    "d": "<p>Tse-tse fly</p>"
+   },
+   "answer": "c",
+   "solution": "<p>An endoparasite is a parasite that lives inside the body of its host. </p><p>Tapeworms are a type of helminth that reside in the intestinal tract of their hosts, making them endoparasites. </p><p>They attach to the host's intestinal lining and absorb nutrients directly from the host’s digested food. </p><p>In contrast, mosquitoes and tse-tse flies are ectoparasites because they live on the outside of their host's body and feed on blood. </p><p>The housefly is not a parasite; it is a scavenger and does not rely on a host for survival in the same way parasites do.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21227",
+   "question": "<p>Which of the following factors does not control population growth?</p>",
+   "option": {
+    "a": "<p>Emigration</p>",
+    "b": "<p>Abundance of food</p>",
+    "c": "<p>Natural disaster</p>",
+    "d": "<p>Food shortage</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Factors that control population growth typically include birth rates, death rates, emigration (movement of individuals out of a population),</p><p> and immigration (movement of individuals into a population), as well as factors that directly increase mortality like natural disasters (C) and food shortages (D). </p><p>Abundance of food, on the other hand, generally supports population growth rather than controls or limits it. </p><p>An ample food supply can lead to lower death rates and potentially higher birth rates, thus contributing to population growth, not controlling or limiting it.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21229",
+   "question": "<p>What&nbsp;is a poikilothermic animal</p>",
+   "option": {
+    "a": "<p>Millipede</p>",
+    "b": "<p>Snake</p>",
+    "c": "<p>Toad</p>",
+    "d": "<p>Fish</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Poikilothermic animals are those whose internal body temperature varies significantly and is largely dependent on the external environmental temperature.</p><p> These animals are also commonly known as ectothermic or cold-blooded animals. </p><p>Snakes, being reptiles, are poikilothermic.</p><p> They cannot regulate their body temperature internally and rely on external sources of heat to maintain their body temperature.</p><p> This is in contrast to homeothermic animals (like humans and birds), which can regulate and maintain a constant internal body temperature regardless of the external environment. </p><p>Millipedes, toads, and fish are also ectothermic, but snakes are a more commonly cited example of poikilothermic animals.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21234",
+   "question": "<p>Which of the following is an example of symbiosis?</p>",
+   "option": {
+    "a": "<p>Aboeba</p>",
+    "b": "<p>Lichen</p>",
+    "c": "<p>Moss</p>",
+    "d": "<p>Slime mold</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Symbiosis refers to a close and often long-term interaction between two different biological species. </p><p>Lichens are a classic example of symbiosis, consisting of a fungus and an alga or cyanobacterium living together in a mutually beneficial relationship. </p><p>The fungus provides structure and protection, while the alga or cyanobacterium conducts photosynthesis, providing nutrients for both. </p><p>This symbiotic relationship is essential for the survival of lichens, which are often found in harsh environments where neither organism could survive alone. </p><p>Amoeba, moss, and slime mold do not represent symbiotic relationships but are individual types of organisms.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21235",
+   "question": "<p>Which of the following creatures has fat as the greatest percentage of its body weight?</p>",
+   "option": {
+    "a": "<p>Blue whale&nbsp;</p>",
+    "b": "<p>Zebra</p>",
+    "c": "<p>Catfish</p>",
+    "d": "<p>Dog</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The blue whale, being a marine mammal, has a thick layer of blubber which is essentially fat. </p><p>This layer serves as insulation in the cold ocean waters and as an energy reserve.</p><p> The percentage of body fat in a blue whale is significantly higher compared to land animals like zebras and dogs, or even other aquatic animals like catfish.</p><p> While catfish do have a notable amount of fat, it is not comparable to the extensive fat reserves found in the massive blue whale. </p><p>This high-fat content is a characteristic feature of many marine mammals, who rely on it for buoyancy, insulation, and energy.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21237",
+   "question": "<p>What is the basic need of all living things</p>",
+   "option": {
+    "a": "<p>Hydrogen gas</p>",
+    "b": "<p>Oxygen gas</p>",
+    "c": "<p>Water</p>",
+    "d": "<p>Light</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Water is the basic need of all living things.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It is essential for numerous physiological and biochemical processes in both plants and animals. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Water acts as a solvent, a medium for chemical reactions, helps in temperature regulation and is vital for processes like photosynthesis in plants, digestion, and cellular metabolism in animals.</span></p><p> While oxygen is also crucial for most forms of life, particularly for respiration in animals</p><p> water is more universally necessary for all forms of life, including those that may not rely on oxygen (like anaerobic bacteria).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Light is essential for photosynthesis in plants but is not a direct requirement for all living organisms</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">especially those that live in environments devoid of light (like deep-sea ecosystems). </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hydrogen gas is not a direct requirement for living organisms in its gaseous form.</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21238",
+   "question": "<p>The placenta in humans is divided from&nbsp; ________&nbsp;</p>",
+   "option": {
+    "a": "<p>Endometrium and embryo</p>",
+    "b": "<p>Unterus only</p>",
+    "c": "<p>Vagina only</p>",
+    "d": "<p>All of the above</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The placenta in humans is an organ that develops during pregnancy, connecting the developing fetus to the uterine wall to allow nutrient uptake, waste elimination, and gas exchange via the mother's blood supply. </p><p>It is formed from both the endometrium (the lining of the uterus) and the tissues of the embryo. </p><p>The endometrium contributes to the maternal side of the placenta, while the embryo contributes to the fetal side. </p><p>The uterus, as a whole organ, is involved in housing and supporting the pregnancy</p><p> but it is specifically the interaction between the endometrium and the developing embryo that leads to the formation of the placenta. </p><p>The vagina does not directly contribute to the formation of the placenta.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21239",
+   "question": "<p>Fertilization of the ovum by sperm usually occurs in&nbsp;________</p>",
+   "option": {
+    "a": "<p>Vagina</p>",
+    "b": "<p>Ovary</p>",
+    "c": "<p>Uterus</p>",
+    "d": "<p>Oviduct</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Fertilization, the process where the sperm cell and the ovum (egg) merge, usually occurs in the oviduct, also known as the fallopian tube in humans.</p><p> The oviduct is a part of the female reproductive system that connects the ovary (where eggs are produced) to the uterus.</p><p> When ovulation occurs, the ovum is released from the ovary and enters the oviduct. </p><p>If sexual intercourse happens around this time and sperm are present in the female reproductive tract, fertilization typically takes place within the oviduct. </p><p>The fertilized egg then travels to the uterus for implantation.</p><p> The vagina is the site of sperm deposition during intercourse but not the site of fertilization, while the ovary is where the egg is released from.</p><p> The uterus is where the fertilized egg implants and develops, but fertilization itself does not occur there.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21240",
+   "question": "<p>An association between two organisms where both members benefit is known as</p>",
+   "option": {
+    "a": "<p>Mutualism</p>",
+    "b": "<p>Parasitism</p>",
+    "c": "<p>Competition</p>",
+    "d": "<p>Saprophytism</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Mutualism is a type of symbiotic relationship where both organisms involved benefit from the association. </p><p>In mutualistic relationships, both species gain advantages such as nutrients, protection, or other resources necessary for their survival. </p><p>This is different from parasitism, where one organism benefits at the expense of the other, competition, </p><p>where organisms are vying for the same resources, and saprophytism, where one organism feeds on decaying organic matter. </p><p>Examples of mutualism include bees pollinating flowers (bees get nectar for food, and flowers get pollinated) </p><p>and the relationship between certain types of fish and cleaning shrimp (shrimp get food by cleaning parasites off the fish, and the fish get rid of parasites).</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21241",
+   "question": "<p>Pepsin is an enzyme that digests&nbsp;________</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Lipid</span><br></p>",
+    "b": "<p>Fat</p>",
+    "c": "<p>Protein</p>",
+    "d": "<p>Starch</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Pepsin is an enzyme that is produced in the stomach and plays a crucial role in the digestive process.</p><p> Its primary function is to break down proteins into smaller peptides, which can then be further broken down and absorbed by the body. </p><p>Pepsin is most effective in the highly acidic environment of the stomach.</p><p> It does not digest lipids, fats, or starch, as these substances are broken down by other specific enzymes in the digestive system. </p><p>For instance, lipase is responsible for lipid digestion, and amylase is responsible for starch digestion.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21242",
+   "question": "<p>The following are aquatic habitats except</p>",
+   "option": {
+    "a": "<p>Rivers</p>",
+    "b": "<p>Puddles</p>",
+    "c": "<p>Ponds</p>",
+    "d": "<p>Stable</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Aquatic habitats are environments in water where various types of organisms live and interact. </p><p>Rivers, puddles, and ponds are all examples of aquatic habitats, as they consist of water bodies that support aquatic life. </p><p>Rivers are large, flowing bodies of water, puddles are small accumulations of water typically resulting from rainfall, and ponds are small, still bodies of water. </p><p>In contrast, a stable is not an aquatic habitat;</p><p> it is a building or structure where horses or other domesticated animals are kept, and it does not consist of or support aquatic life.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21243",
+   "question": "<p>________&nbsp;is the total role an organism plays in a habitat</p>",
+   "option": {
+    "a": "<p>Niche</p>",
+    "b": "<p>Ecology</p>",
+    "c": "<p>Habit</p>",
+    "d": "<p>Ecosystem</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A niche refers to the total role an organism plays in its habitat. </p><p>It encompasses various aspects, including the organism's behavior, interactions with other organisms, use of resources, and its overall contribution to the ecosystem.</p><p> The niche concept includes how an organism obtains its food, the type of food it consumes,</p><p> its role in the food chain or web, and how it interacts with other organisms (both within its species and with different species).</p><p> It's essentially an organism's \"job\" or \"function\" in an ecosystem. </p><p>Ecology, habit, and ecosystem, while related to an organism's existence and interactions, do not specifically describe the role or \"job\" of an organism within its environment.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21244",
+   "question": "<p>Beriberi is caused by a deficiency of vitamin&nbsp;________</p>",
+   "option": {
+    "a": "<p>E</p>",
+    "b": "<p>D</p>",
+    "c": "<p>B</p>",
+    "d": "<p>K</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Explanation: Beriberi is a disease caused by a deficiency of Vitamin B1, also known as thiamine. </p><p>Thiamine is essential for glucose metabolism, and its deficiency affects the cardiovascular, nervous, muscular, and gastrointestinal systems. </p><p>There are two main types of beriberi: wet beriberi, which a<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ffects the cardiovascular system and can lead to heart failure, </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and dry beriberi, which affects the nervous system and can lead to muscle weakness and eventual paralysis.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> Vitamins E, D, and K are responsible for other functions and deficiencies leading to different health issues.</span></p><p>Vitamin E is an antioxidant, Vitamin D is crucial for bone health and calcium absorption, and Vitamin K is necessary for blood clotting.</p><p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21245",
+   "question": "<p>Every mammal has&nbsp;________&nbsp;</p>",
+   "option": {
+    "a": "<p>Four kidneys</p>",
+    "b": "<p>One kidney</p>",
+    "c": "<p>One pair of kidneys</p>",
+    "d": "<p>Two pairs of kidneys</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;In mammals, including humans, the typical anatomical arrangement includes a single pair of kidneys. These organs are crucial for filtering blood, removing waste products, and regulating fluid and electrolyte balance in the body. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Each kidney functions independently, although they often work in tandem to maintain homeostasis. Having four kidneys or two pairs of kidneys is not the norm for mammals.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> In rare cases, some individuals may be born with additional kidneys, but this is an anomaly and not representative of the mammalian species as a whole.</span><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21246",
+   "question": "<p>Incisors are used for&nbsp;________&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Grinding food</span><br></p>",
+    "b": "<p>Cutting food</p>",
+    "c": "<p>Tearing food</p>",
+    "d": "<p>Crushing food</p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;Incisors are the front teeth found in most mammals, and they are primarily used for cutting food. </p><p>These teeth are typically sharp and chisel-shaped, allowing them to efficiently slice through food items, especially when biting into something.</p><p> Unlike molars and premolars, which are more suited for grinding or crushing food due to their flat and ridged surfaces</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">incisors are adapted for tasks that require a sharp, clean cut.</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21247",
+   "question": "<p>________&nbsp;Is the male-productive system</p>",
+   "option": {
+    "a": "<p>Testis</p>",
+    "b": "<p>Penis</p>",
+    "c": "<p>Urethra</p>",
+    "d": "<p>Prostate gland&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The testis (plural: testes) is the primary male reproductive organ, responsible for producing sperm and male sex hormones, particularly testosterone.</p><p> It plays a central role in the male reproductive system. </p><p>While the other options listed - urethra, penis, and prostate gland - are also parts of the male reproductive system, they serve different functions. </p><p>The urethra is a tube through which urine and semen leave the body, </p><p>the penis is the external organ that facilitates sexual intercourse and the expulsion of urine, and the prostate gland produces a fluid that is a component of semen.</p><p> However, the testes are specifically the organs where sperm production occurs, making them the primary component of the male reproductive system.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21248",
+   "question": "<p>Respiration in tadpoles takes place in.</p>",
+   "option": {
+    "a": "<p>Gills</p>",
+    "b": "<p>Lungs</p>",
+    "c": "<p>Siphon</p>",
+    "d": "<p>Nostril</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Oxygen from water. As tadpoles develop and transition into adult frogs, they undergo metamorphosis</p><p>during which their gills are replaced by lungs and they develop the ability to breathe air. </p><p>However, during the tadpole stage, gills are their main respiratory organ. </p><p>The other options - lungs, siphon, and nostril - are not involved in respiration for tadpoles. </p><p>Lungs are used in later stages of their life cycle, while siphons and nostrils are not respiratory structures in tadpoles.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21249",
+   "question": "<p>________ Is the odd in the list</p>",
+   "option": {
+    "a": "<p>Bee</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Beetle</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Moth</span><br></p>",
+    "d": "<p>Tick</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Bees, beetles, and moths all belong to the class Insecta in the phylum Arthropoda.</p><p> They are characterized by having three main body segments (head, thorax, and abdomen)</p><p> a pair of antennae, compound eyes, and typically, two pairs of wings (although some insects can be wingless).</p><p>Ticks, on the other hand, belong to the class Arachnida, which also includes spiders and scorpions. </p><p>Arachnids are characterized by having two main body segments (cephalothorax and abdomen), no antennae, and four pairs of legs as adults.</p><p> Unlike insects, they do not have wings. Thus, a tick is the odd one out in this list as it is not an insect but an arachnid.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21250",
+   "question": "<p>Excessive loss of water in plants is known as?</p>",
+   "option": {
+    "a": "<p>Osmosis</p>",
+    "b": "<p>Excretion</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Osmoregulation</span><br></p>",
+    "d": "<p>Transpiration</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;Transpiration is the process by which water is carried through plants from roots to small pores on the underside of leaves</p><p>where it changes to vapor and is released to the atmosphere. </p><p>Essentially, it is the process of water movement through a plant and its evaporation from aerial parts like leaves, stems, and flowers. </p><p>This is different from osmosis (which is the movement of water across a semi-permeable membrane), </p><p>excretion (the process of removing waste products from the body), and osmoregulation (the control of the levels of water and mineral salts in the blood).</p><p> Transpiration specifically refers to the loss of water vapor from plant parts.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21251",
+   "question": "<p>What type of fruit is a mango fruit?</p>",
+   "option": {
+    "a": "<p>Drupe</p>",
+    "b": "<p>Mango fruit</p>",
+    "c": "<p>Nut</p>",
+    "d": "<p>Hesperidum</p>"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;A drupe is a type of fruit that has an outer fleshy part surrounding a single shell (the pit, stone, or pyrene) with a seed inside.</p><p> Mangoes fit this description as they have a soft edible part outside and a hard central seed or stone. </p><p>This is different from nuts (which are a type of fruit with a hard shell and a seed, where the hard shell does not open to release the seed)</p><p>and hesperidium (a type of berry with a tough, leathery rind, like citrus fruits). \"Mango fruit\" is not a botanical classification of fruit type.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21253",
+   "question": "<p>________&nbsp;Is a form of sexual reproduction</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Conjugation</span><br></p>",
+    "b": "<p>Grafting</p>",
+    "c": "<p>Fission</p>",
+    "d": "<p>Budding</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Conjugation is a form of sexual reproduction in some bacteria and protozoans, where there is a direct transfer of DNA between two cells.</p><p> In this process, two organisms form a bridge-like connection, allowing for the exchange of genetic material. </p><p>This differs from grafting (a horticultural technique where tissues of plants are joined so as to continue their growth together)</p><p>fission (an asexual reproduction process where an organism divides into two or more parts)</p><p>and budding (another form of asexual reproduction, where a new organism grows out of the body of a parent organism).</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21254",
+   "question": "<p>________&nbsp;is used for photosynthesis in Euglena.</p>",
+   "option": {
+    "a": "<p>Reservoir</p>",
+    "b": "<p>Paramylon granule</p>",
+    "c": "<p>Nucleus</p>",
+    "d": "<p>Chloroplast</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In Euglena, a type of single-celled organism often found in freshwater, chloroplasts are the organelles used for photosynthesis. </p><p>These chloroplasts contain chlorophyll, the green pigment that absorbs light energy, which is then used to convert carbon dioxide and water into glucose and oxygen.</p><p> This is the fundamental process of photosynthesis. </p><p>The other options - reservoir, paramylon granule, and nucleus - have different functions in the cell. </p><p>The reservoir is involved in osmoregulation, paramylon granules store energy, and the nucleus contains the cell's genetic material.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21255",
+   "question": "<p>The following are major groups of the plant kingdom except?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Bryophyta</span><br></p>",
+    "b": "<p>Thalophyta</p>",
+    "c": "<p>Chlorophyta</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Spermatophyta</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;The major groups of the plant kingdom typically include Bryophyta (mosses and liverworts)</p><p>Thalophyta (algae), and Spermatophyta (seed plants, which include gymnosperms and angiosperms). </p><p>Chlorophyta, on the other hand, is a class within the division of green algae (not typically classified as plants in the stricter sense). </p><p>While they are photosynthetic and share some similarities with plants</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">green algae (Chlorophyta) are usually classified under the kingdom Protista, distinct from the plant kingdom.</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21256",
+   "question": "<p>The open circulatory system is found in</p>",
+   "option": {
+    "a": "<p>Lizard</p>",
+    "b": "<p>Fish</p>",
+    "c": "<p>Insect</p>",
+    "d": "<p>Chicken</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Insects have an open circulatory system. In this type of system, the blood (or hemolymph) is not entirely contained within blood vessels. Instead, it flows freely within body cavities where it makes direct contact with the internal organs.</p><p> This is in contrast to a closed circulatory system (found in vertebrates like lizards, fish, and chickens), where blood circulates within a closed network of blood vessels and is separated from the body's other fluids.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21257",
+   "question": "<p>In a community, bacteria and fungi are referred to as&nbsp;________</p>",
+   "option": {
+    "a": "<p>Scavengers</p>",
+    "b": "<p>Producers</p>",
+    "c": "<p>Consumers</p>",
+    "d": "<p>Decomposers</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;In an ecological community, bacteria and fungi play the crucial role of decomposers.</p><p> Decomposers break down dead organic matter and waste products into simpler substances.</p><p> This process is essential for nutrient cycling, as it returns nutrients that were locked in the bodies of dead organisms back into the ecosystem,</p><p> making them available for use by producers (like plants) and, subsequently, consumers. </p><p>Decomposers are fundamental in maintaining the balance of ecosystems.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21258",
+   "question": "<p>A heart with four chambers is found in&nbsp;________</p>",
+   "option": {
+    "a": "<p>Fishes</p>",
+    "b": "<p>Rats</p>",
+    "c": "<p>Warms</p>",
+    "d": "<p>Insects</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A heart with four chambers is characteristic of mammals, including rats.</p><p> This four-chambered heart consists of two atria and two ventricles, allowing for efficient separation of oxygenated and deoxygenated blood. </p><p>This separation is vital for the high metabolic demands of mammals. </p><p>In contrast, fishes typically have a two-chambered heart, insects have an open circulatory system without a true heart, </p><p>and worms also have simpler circulatory systems that do not include a four-chambered heart.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21259",
+   "question": "<p>Feeding pattern in an ecosystem is called&nbsp;________</p>",
+   "option": {
+    "a": "<p>Food web</p>",
+    "b": "<p>Food chain</p>",
+    "c": "<p>Ecology</p>",
+    "d": "<p>Adaptation</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A food web is a more comprehensive representation of the feeding relationships within an ecosystem</p><p>showing the complex interconnections between different food chains. </p><p>It illustrates how various organisms are interlinked with multiple other organisms in terms of their dietary needs. </p><p>This contrasts with a food chain, which is a linear sequence showing who eats whom in the ecosystem, from producers to various levels of consumers.</p><p> Ecology is the study of interactions between organisms and their environment, and adaptation refers to how organisms adjust to their environment.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21260",
+   "question": "<p>One of the following is not a function of the skin</p>",
+   "option": {
+    "a": "<p>Excretion</p>",
+    "b": "<p>Protection</p>",
+    "c": "<p>Homeostasis</p>",
+    "d": "<p>Reproduction</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;The skin performs several vital functions, including excretion (through sweat glands to remove waste products), protection (acting as a barrier against physical injury, pathogens, and harmful substances), and homeostasis (helping to regulate body temperature). </p><p>However, reproduction is not a function of the skin. Reproduction is a biological process by which new individual organisms are produced, and it is not related to the functions of the skin.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21261",
+   "question": "<p>Which of the following is NOT a type of neuron?</p>",
+   "option": {
+    "a": "<p>Association</p>",
+    "b": "<p>Sensory</p>",
+    "c": "<p>Stimulatory</p>",
+    "d": "<p>Motor</p>"
+   },
+   "answer": "c",
+   "solution": "<p>\"Stimulatory\" is not recognized as a distinct type of neuron. Instead, it's a characteristic that can apply to the action of various neurons, rather than being a separate category.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21262",
+   "question": "<p>Phalanges are found in&nbsp;________</p>",
+   "option": {
+    "a": "<p>Skill</p>",
+    "b": "<p>Hip</p>",
+    "c": "<p>Feet</p>",
+    "d": "<p>Chest</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Phalanges are the bones in the fingers of the hands and the toes of the feet.</p><p> In each hand and foot, there are 14 phalanges: three in each finger or toe (proximal, middle, and distal phalanges), except for the thumbs and big toes, which have only two each (proximal and distal). </p><p>The phalanges are not found in the skull, hip, or chest, making \"Feet\" the correct choice.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21263",
+   "question": "<p>Which of the following is <mark>not</mark> a function of the kidney?</p>",
+   "option": {
+    "a": "<p>Defection</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Excretion of urea</span><br></p>",
+    "c": "<p>Regulation of fluids and electrolytes</p>",
+    "d": "<p>None of the above</p>"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;The kidney's primary functions include the excretion of waste products like urea, regulation of electrolyte levels, and maintenance of fluid balance in the body.</p><p> However, defecation, which is the elimination of solid waste from the digestive tract, is not a function of the kidneys. </p><p>This process involves the large intestine and rectum, not the urinary system, where the kidneys are located. </p><p>Therefore, \"Defecation\" is not a function of the kidney.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21264",
+   "question": "<p>\"Cavities\" is also known as&nbsp;________</p>",
+   "option": {
+    "a": "<p>Liver</p>",
+    "b": "<p>Kidney</p>",
+    "c": "<p>Heat</p>",
+    "d": "<p>Tooth decay</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21265",
+   "question": "<p>A layer of dead skin cells is found in&nbsp;________</p>",
+   "option": {
+    "a": "<p>Dermis</p>",
+    "b": "<p>No dead cells in skin</p>",
+    "c": "<p>Epidermis</p>",
+    "d": "<p>Tissue</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21266",
+   "question": "<p>A virus must&nbsp;________to&nbsp;reproduce</p>",
+   "option": {
+    "a": "<p>Conjugate</p>",
+    "b": "<p>Form a latent virus</p>",
+    "c": "<p>Infect&nbsp; a cell</p>",
+    "d": "<p>All of the above</p>"
+   },
+   "answer": "c",
+   "solution": "<p>&nbsp;Viruses are unique in that they cannot reproduce on their own.</p><p> They must infect a host cell to replicate.</p><p> Once inside a host cell, a virus can hijack the cell's machinery to produce more virus particles. </p><p>Conjugation is a method of genetic exchange in bacteria, not in viruses. </p><p>Forming a latent virus is a potential outcome after a virus infects a cell, but it is not a requirement for reproduction. </p><p>Therefore, the correct answer is that a virus must infect a cell to reproduce.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21267",
+   "question": "<p>A virus can sometimes be regarded as a living organism because it</p>",
+   "option": {
+    "a": "<p>Causes disease in plants and animals</p>",
+    "b": "<p>Exists in a variety of shapes</p>",
+    "c": "<p>Reproduces in living cells</p>",
+    "d": "<p>Is easily visible with the aid of an electron microscope</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21268",
+   "question": "<p>Organisms with cells containing two sets of parental chromosomes are called</p>",
+   "option": {
+    "a": "<p>Diploid</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Haploid</span><br></p>",
+    "c": "<p>Bisomal</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Autosomal</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;Organisms with cells containing two sets of chromosomes, one from each parent, are referred to as diploid. </p><p>This is denoted as 2n, where 'n' represents a single set of chromosomes.</p><p> In diploid organisms, most cells (except for the gametes or sex cells) contain a pair of each chromosome type - one inherited from the mother and one from the father.</p><p> Haploid cells (option B), in contrast, contain only one set of chromosomes and are typically found in the gametes (sperm and egg cells) of sexually reproducing organisms. </p><p>Bisomal and autosomal (options C and D) are not terms used to describe the number of chromosome sets in cells.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21269",
+   "question": "<p>The following are the main excretory organs identified in men except?</p>",
+   "option": {
+    "a": "<p>Skin</p>",
+    "b": "<p>Kidney</p>",
+    "c": "<p>Lungs</p>",
+    "d": "<p>Tongue</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;The main excretory organs in humans include the kidneys, skin, and lungs.</p><p> The kidneys are responsible for filtering blood and removing waste products, primarily in the form of urine.</p><p> The skin plays a role in excretion through sweat glands, which release sweat composed of water, salts, and small amounts of urea. </p><p>The lungs excrete carbon dioxide and water vapor as part of the respiratory process. </p><p>The tongue, however, is not an excretory organ.</p><p> It is involved in the sense of taste and in the manipulation of food in the mouth for chewing and swallowing</p><p>but it does not play a role in the excretion of waste products from the body.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_21270",
+   "question": "<p>How many nucleotides make up a codon?</p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>6</p>",
+    "c": "<p>10</p>",
+    "d": "<p>12</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A codon is a sequence of three nucleotides that together form a unit of genetic code in a DNA or RNA molecule. </p><p>Each codon specifies a particular amino acid that is to be added to a growing polypeptide chain during protein synthesis. </p><p>The three-nucleotide structure of codons ensures a wide enough range of combinations (64 possible codons) to encode all 20 amino acids used in proteins.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

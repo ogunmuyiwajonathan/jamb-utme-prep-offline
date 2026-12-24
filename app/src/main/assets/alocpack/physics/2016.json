@@ -2,7 +2,7 @@
  "subject": "physics",
  "year": 2016,
  "fetchedAt": "2026-12-02T10:48:24.107932+00:00",
- "count": 40,
+ "count": 71,
  "data": [
   {
    "id": "cd0cb50c-a606-459b-833f-6342d2ea8894",
@@ -640,6 +640,502 @@
    "answer": "b",
    "solution": "",
    "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2515",
+   "question": "<p>What is the possible error encountered when taking measurements with a metre rule?</p>",
+   "option": {
+    "a": "<p>0.5mm</p>",
+    "b": "<p>1.0mm</p>",
+    "c": "<p>0.2mm</p>",
+    "d": "<p>0.1mm</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The metre rule measures up to an accuracy of 0.5mm. </p><p>The least possible error encountered is 0.5mm.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2517",
+   "question": "<p>Calculate the temperature change when 500J of heat is supplied to 100g of water [specific heat capacity of water = 4200 J kg<sup>-1</sup> K<sup>-1</sup>]</p>",
+   "option": {
+    "a": "<p>12.1<sup>o</sup>C</p>",
+    "b": "<p>2.1<sup>o</sup>C&nbsp;</p>",
+    "c": "<p>1.2<sup>o</sup>C</p>",
+    "d": "<p>0.1<sup>o</sup>C</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Q = 500 J</p><p>m = 100 g = 0.1 kg</p><p>c = 4200 Jkg⁻¹°C⁻¹</p><p>θ = Q / mc</p><p>θ = 500 ÷ (0.1 × 4200)</p><p>θ = 500 ÷ 420</p><p>θ ≈ 1.2°C</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2518",
+   "question": "<p>Which of the following particles CANNOT be deflected by both electric and magnetic fields?</p>",
+   "option": {
+    "a": "<p>Gramma rays&nbsp;</p>",
+    "b": "<p>Alpha particles&nbsp;</p>",
+    "c": "<p>Wave particles&nbsp;</p>",
+    "d": "<p>Beta particles&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Gamma rays cannot be detected by either of both fields because it does not have any charges.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2521",
+   "question": "<p>An object of mass 80kg is pulled on a horizontal rough ground by a force of 500N.</p><p> Find the coefficient of static friction&nbsp;</p>",
+   "option": {
+    "a": "<p>0.6</p>",
+    "b": "<p>0.4</p>",
+    "c": "<p>1.0</p>",
+    "d": "<p>0.8</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The pulling force is the frictional force, so F = 500 N.</p><p>On horizontal ground, reaction R = weight = mg.</p><p>R = 80 × 10 = 800 N.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substitute values:</span></p><p>μ = 500 / 800</p><p>μ = 0.625</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">To 1 decimal place:</span></p><p>μ ≈ 0.6</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2522",
+   "question": "<p>A glass plate 0.9cm thick has a refractive index of 1.50. </p><p>How long does it take for a pulse of light to pass through the plate? [c=3.0 x 10<sup>8</sup>ms<sup>-1</sup>]&nbsp;</p>",
+   "option": {
+    "a": "<p>3.0 X 10<sup>-10 s</sup></p>",
+    "b": "<p>4.5 x 10<sup>-11s</sup></p>",
+    "c": "<p>3.0 x 10<sup>-11 S</sup></p>",
+    "d": "<p>4.5 x 10<sup>-10s</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;C = 3.0 x 108ms-1 N= 1.5 = Speed of light in glass</p><p>1.5 = 3.0 x 108ms</p><p>/v v = = 3.0 x 108 / 1.5&nbsp;</p><p>V = = 3.0 x 108&nbsp;</p><p>where V = x/t x = 9.0 x 10-3&nbsp;</p><p>T = x/ 2.0 x 108&nbsp; = 9.0 x 10-3 / 2.0 x 108&nbsp;</p><p>T = 4.5 x 10<sup>- 11s</sup></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2524",
+   "question": "<p>To protect material from the influence of an external magnetic field, the material should be kept in a&nbsp;</p>",
+   "option": {
+    "a": "<p>Soft iron ring&nbsp;</p>",
+    "b": "<p>Loop of copper wire&nbsp;</p>",
+    "c": "<p>Triangular zinc ring&nbsp;</p>",
+    "d": "<p>Square steel ring&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To protect the material from the influence of an external magnetic field the material&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">should be kept in a soft iron ring. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This is referred to as magnetic screening.</span></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2525",
+   "question": "<p>Thermal equilibrium between two objects exist when&nbsp;</p>",
+   "option": {
+    "a": "<p>The heat capacities of both objects are the same&nbsp;</p>",
+    "b": "<p>The quantity of heat in both object are the same&nbsp;</p>",
+    "c": "<p>The temperatures of both objects are equal</p>",
+    "d": "<p>One objects loses heat continuously to the other&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Two objects are said to be in thermal equilibrium when the temperature of both are equal. </p><p>Generally, heat flows from an object at a higher temperature to one at a lower temperature until both temperatures are the same, during which the bodies are said to be in thermal equilibrium.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2526",
+   "question": "<p>Which of the following is a characteristic of stationary waves?</p>",
+   "option": {
+    "a": "<p>The antinode is a point of minimum displacement</p>",
+    "b": "<p>The distance between two successive nodes is one wavelength&nbsp;</p>",
+    "c": "<p>They can be transverse or longitudinal&nbsp;</p>",
+    "d": "<p>They are formed by two identical waves travelling in opposite directions&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<div>They are produced by the superposition of two progressive identical waves&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">travelling in the opposite direction</span></div>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2527",
+   "question": "<p>The height at which the atmosphere ceases to exist is about 80km.</p><p> If the atmospheric pressure on the ground level is 760 mmHg, </p><p>the pressure at a height of 20 km above the ground level is&nbsp;</p>",
+   "option": {
+    "a": "<p>480mmHg&nbsp;</p>",
+    "b": "<p>570mmHg</p>",
+    "c": "<p>190mmHg</p>",
+    "d": "<p>380mmHg</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Pressure decreases uniformly with height.</p><p>80 km corresponds to 760 mmHg loss.</p><p>At 20 km, pressure loss = (20/80) × 760</p><p>= 190 mmHg</p><p>Remaining pressure = 760 − 190</p><p>= 570 mmHg</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2528",
+   "question": "<p>A metal of mass 0.5kg is heated to 100<sup>o</sup>C and then transferred to a well-lagged calorimeter of heat capacity 80JK<sup>-1</sup> containing water of heat capacity 420 JK<sup>-1</sup>at 15<sup>o</sup> C. </p><p>If the final steady of temperature of the mixture is 25<sup>0</sup>C, find the specific heat capacity of the metal.</p>",
+   "option": {
+    "a": "<p>92J kg<sup>-1</sup> k<sup>-1</sup></p>",
+    "b": "<p>286J kg<sup> -1</sup> K<sup>-1</sup></p>",
+    "c": "<p>133.3J kg<sup>-1</sup> K<sup>-1</sup></p>",
+    "d": "<p>877 Kg<sup> -1</sup> K<sup>-1</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Let S.H.C of the metal = c&nbsp;</p><p>Heat lost by the metal = heat gained by the calorimeter + water&nbsp;</p><p>0.5 x c x (100-25) = 80(25-15) + 420(25-15)&nbsp;</p><p>0.5c(75) = 80(10) + 420(10)&nbsp;</p><p>37.5c = 5000&nbsp;</p><p>c = 5000/37.5 = 133.3 J kg<sup>-1</sup> K<sup>-1</sup>.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2529",
+   "question": "<p>In a closed organ pipe producing a musical note, an antinode will always be produced at&nbsp;</p>",
+   "option": {
+    "a": "<p>The closed end&nbsp;</p>",
+    "b": "<p>The middle&nbsp;</p>",
+    "c": "<p>The open end&nbsp;</p>",
+    "d": "<p>All the parts of the pipe&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2530",
+   "question": "<p>What happens when a certain quantity of pure ice is completely changed to water at 0<font size=\"1\"><sup>o</sup>C?</font></p>",
+   "option": {
+    "a": "<p>Latent heat is absorbed, the mass decreases, and the volume increases&nbsp;</p>",
+    "b": "<p>Latent heat is absorbed, the mass remains constant and the volume decreases&nbsp;</p>",
+    "c": "<p>Latent heat is given out, the mass increases and the volume remains constant&nbsp;</p>",
+    "d": "<p>Latent heat is given out , the mass remains constant and the volume decreases&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>From the explanation of latent heat definition, it is the heat energy that is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">absorbed or released during a phase change of a substance.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> It could be from a gas to a&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">liquid or from a liquid to a gas.</span></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2531",
+   "question": "<p>If two parallel conductors carry currents flowing in the same direction, the conductors will&nbsp;</p>",
+   "option": {
+    "a": "<p>Repel each other&nbsp;</p>",
+    "b": "<p>Attract each other&nbsp;</p>",
+    "c": "<p>Both move In the same direction&nbsp;</p>",
+    "d": "<p>Have no effects on each other&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2532",
+   "question": "<p>Which of the following correctly explains why a green leaf appears green in bright daylight?&nbsp;</p><p> I. it absorbs only the green components of sunlight&nbsp;</p><p> II. It absorbs all colors in the sunlight except green </p><p>III.it reflects only the green components of sunlight&nbsp;</p>",
+   "option": {
+    "a": "<p>I only&nbsp;</p>",
+    "b": "<p>II and III only&nbsp;</p>",
+    "c": "<p>I and III only&nbsp;</p>",
+    "d": "<p>II only&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The green leaf appears green on a bright day because it absorbs all colors of sunlight and reflects only the green components of the subject.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2533",
+   "question": "<p>Which of the following factors has no effect on the e.m.f of a primary cell?</p>",
+   "option": {
+    "a": "<p>Nature of the plates&nbsp;</p>",
+    "b": "<p>Size of the cell&nbsp;</p>",
+    "c": "<p>Temperature&nbsp;</p>",
+    "d": "<p>Nature of the electrolyte&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2534",
+   "question": "<p>When the bottom tip of a vibrating tuning fork is held in contact with a wooden box, a louder sound is heard. </p><p>This phenomenon is known as&nbsp;</p>",
+   "option": {
+    "a": "<p>Beats&nbsp;</p>",
+    "b": "<p>Echoing&nbsp;</p>",
+    "c": "<p>Reverberation&nbsp;</p>",
+    "d": "<p>Resonance&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Resonance is a phenomenon in which an external force or a vibrating system forces another system around it to vibrate with greater amplitude at a specified frequency of operation.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2535",
+   "question": "<p>A particle of mass <b>M</b> which is at rest splits up into two. </p><p>If the mass and velocity of one of the particles are <b>m </b>and <b>v </b>respectively, </p><p>Calculate the velocity of the second particle&nbsp;</p>",
+   "option": {
+    "a": "<p><u>&nbsp;mv&nbsp;</u><br>&nbsp; M</p>",
+    "b": "<p><u>&nbsp; &nbsp;Mv&nbsp; &nbsp;</u><br>&nbsp; M-m</p>",
+    "c": "<p><u>&nbsp; &nbsp;Mv&nbsp;&nbsp;</u><br>&nbsp; M+v</p>",
+    "d": "<p><u>&nbsp; mv&nbsp;&nbsp;</u><br>&nbsp;M-m</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Momentum is conserved and starts at zero: 0 = mv + (M - m)V, so V = -mv/(M - m). The second particle moves with speed mv/(M - m) in the opposite direction.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2537",
+   "question": "<p>The principle of operation of an induction coil is based on&nbsp;</p>",
+   "option": {
+    "a": "<p>Faraday's law</p>",
+    "b": "<p>Ampere's laws</p>",
+    "c": "<p>Ohm laws&nbsp;</p>",
+    "d": "<p>Coulomb's laws&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The principle of operation of an induction coil is based on faraday’s law, which states&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">that if the magnetic field through a coil is changed, an electromotive force is induced&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">when the value depends on the time rate of change of the magnetic field through the coil.&nbsp;</span></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2538",
+   "question": "<p>A radioactive sample initially contains N atoms, After three half lives the number of atoms that have disintegrated is</p>",
+   "option": {
+    "a": "<p>7N/8</p>",
+    "b": "<p>3N/8</p>",
+    "c": "<p>5N/8</p>",
+    "d": "<p>N/8</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Initial the sample contains “N atoms”</p><p>At the first half-live it contained “N/2 atoms”&nbsp;</p><p>At the second half life it contained “N/2 * ½ atoms which is N/4”&nbsp;</p><p>At the third half life it contained “N/4 * ½ atoms which is N/8”&nbsp;</p><p>The total number disintegrated is n-n/8 = 7n/8.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2539",
+   "question": "Mercury is suitable as a barometric fluid because it&nbsp;",
+   "option": {
+    "a": "<p>Expands uniformly&nbsp;</p>",
+    "b": "<p>Is several times denser than water&nbsp;</p>",
+    "c": "<p>Is opaque&nbsp;</p>",
+    "d": "<p>Is a good conductor of heat&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Mercury is used as the following because of the following:</p><p>(i) It has high density.&nbsp;</p><p>(ii) It can be easily identified inside the barometer tube for taking measurements.</p><p>(iii) It also has a low specific heat than other elements.&nbsp;</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2540",
+   "question": "<p>Which of the following features is NOT a characteristic of natural radioactivity?</p>",
+   "option": {
+    "a": "<p>Radioactivity is a nuclear phenomenon&nbsp;</p>",
+    "b": "<p>Radioactivity is exhibited only by a elements of mass number greater than 206</p>",
+    "c": "<p>The radioactivity of an element is affected by electric and magnetic fields in the surroundings</p>",
+    "d": "<p>Radioactive substances emit three types of radiations , a-rays , b-rays ,and y-rays&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Characteristics of radioactive elements:</p><p>(i) They have a very high mass number and an atomic number greater than or equal to 80&nbsp;</p><p>(ii) They emit radiations such are alpha rays, beta rays, and gamma rays&nbsp;</p><p>(iii)They occur in the nucleus of an atom.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2541",
+   "question": "<p>Which of the following is a correct explanation of the INERTIA of a body?</p>",
+   "option": {
+    "a": "<p>Reluctance to start moving once at rest and its reluctance to stop moving at once it has begun to move&nbsp;</p>",
+    "b": "<p>Reluctance to stop moving&nbsp;</p>",
+    "c": "<p>Readiness to start moving&nbsp;</p>",
+    "d": "<p>Reluctance to start moving and its readiness to stop moving once it has begun to move&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The inertia of a body is a property of a body by virtue of which it opposes any agency that attempts to put it in motion or, if it is moving, to change the magnitude or the direction of the velocity.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2542",
+   "question": "<p>If the force on a charge of 0.2 coulombs in an electric field is 4N , then the electric field intensity of the field is&nbsp;</p>",
+   "option": {
+    "a": "<p>0.8</p>",
+    "b": "<p>20.0N/C&nbsp;</p>",
+    "c": "<p>0.8N/C&nbsp;</p>",
+    "d": "<p>4.2N/C</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Q = 0.2C, F = 4N F = qv&nbsp;</p><p>V = filed intensity = F/Q = 4/0.2 = 20 N/C&nbsp;</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2543",
+   "question": "The point beyond which a stretched spring does not return to its original length is called the&nbsp;",
+   "option": {
+    "a": "<p>Breaking point&nbsp;</p>",
+    "b": "<p>Spring constant&nbsp;</p>",
+    "c": "<p>Elastic limit&nbsp;</p>",
+    "d": "<p>Elasticity point</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The elastic limit is the maximum stress a material can withstand before permanent deformation.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2544",
+   "question": "<p>Which of the following statements is applicable to a real image formed by a concave mirror?</p><p>[I] it&nbsp; can be observed on a screen </p><p>[ii] It is always inverted and in front of the mirror </p><p>[iii] It only seems to exist </p><p>[iv]it is formed by the actual converging of rays of light.</p>",
+   "option": {
+    "a": "<p>I,II and III only&nbsp;</p>",
+    "b": "<p>I,II and IV only&nbsp;</p>",
+    "c": "<p>I and III only&nbsp;</p>",
+    "d": "<p>I and II only&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A concave has the following properties&nbsp;</p><p>(i)forms a real or virtual image&nbsp;</p><p>(ii) It lies in front of the mirror&nbsp;</p><p>(iii)It is a converging mirror&nbsp;</p><p>(iv)It gives a magnified image of objects.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_2545",
+   "question": "<p>Which of the following does not cause a reduction of the surface tension of water?</p>",
+   "option": {
+    "a": "<p>Soap solution&nbsp;</p>",
+    "b": "<p>Detergent&nbsp;</p>",
+    "c": "<p>Alcohol&nbsp;</p>",
+    "d": "<p>Grease&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Grease does not cause the reduction of the surface tension of water.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7276",
+   "question": "<p>The diagram above shows plank Rs pivoted at its Centre of gravity O and is in equilibrium with the weights P and Q. If a weight 2P is added to P, the plank will be in equilibrium again by&nbsp;</p>",
+   "option": {
+    "a": "<p>Moving P nearer to O&nbsp;</p>",
+    "b": "<p>Moving Q nearer to O&nbsp;</p>",
+    "c": "<p>Adding a weight Q to Q&nbsp;</p>",
+    "d": "<p>Moving P further away from O&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>If 2p is added to P, the plank will bond at R side to keep it in equilibrium, P&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">should be nearer to O.</span></p>",
+   "image": "images/jambpro_physics_148a1521bb8715b3.png",
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7277",
+   "question": "<p>The energy associated with the emitted photon when a mercury atom changes from one state to another is 3.3 eV. </p><p>Calculate the frequency of the photon&nbsp;</p>",
+   "option": {
+    "a": "<p>3.2 x 10<sup>-53</sup>&nbsp;H<strike>Z</strike></p>",
+    "b": "<p>3.1 X 10<sup>52</sup>&nbsp;H<strike>Z</strike></p>",
+    "c": "<p>1.3 X 10<sup>-15</sup>&nbsp;H<strike>Z</strike></p>",
+    "d": "<p>8.0 X 10<sup>15</sup>&nbsp;H<strike>Z</strike></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Convert energy:</p><p>E = 3.3 eV = 3.3 × 1.6×10⁻¹⁹ J</p><p>= 5.28×10⁻¹⁹ J</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Use h = 6.6×10⁻³⁴ Js</span></p><p>f = E/h = (5.28×10⁻¹⁹) ÷ (6.6×10⁻³⁴)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f = 8.0 × 10¹⁴ Hz</span></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7278",
+   "question": "<p><sup>235</sup><sub>92</sub>U + <sup>1</sup><sub>0</sub>n&nbsp;➝ <sup>144</sup>&nbsp;<sub>56</sub>Ba + <sup>90</sup><sub>36</sub>Kr + 2X<br>&nbsp; &nbsp;&nbsp;</p><p>In the reaction above, X is&nbsp;</p>",
+   "option": {
+    "a": "<p>Electron&nbsp;</p>",
+    "b": "<p>Neutron&nbsp;</p>",
+    "c": "<p>Neutrino&nbsp;</p>",
+    "d": "<p>Proton&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7280",
+   "question": "<p>In the diagram above, PQ and R are vectors. Which of the following options gives the correct relationship between the vectors?</p>",
+   "option": {
+    "a": "<p>P=Q+R</p>",
+    "b": "<p>P=Q-R</p>",
+    "c": "<p>P=R-Q</p>",
+    "d": "<p>P+Q+R=O</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The direction of the arrow indicates P = Q+R&nbsp;<br></p>",
+   "image": "images/jambpro_physics_cd92b850db235170.png",
+   "examyear": "2016",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_7281",
+   "question": "<p>In the series a.c circuit shown above, the p.d across the inductor is 8 Vr.m.s, and that across the resistor is 6 V.r.m.s.</p><p>The effective voltage is&nbsp;</p>",
+   "option": {
+    "a": "<p>10V&nbsp;</p>",
+    "b": "<p>2V</p>",
+    "c": "<p>14V</p>",
+    "d": "<p>48V</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Substitute values:</p><p>V = √(6² + 8²)</p><p>= √(36 + 64)</p><p>= √100</p><p>V = 10 V</p>",
+   "image": "images/jambpro_physics_a6f154918f848b2d.png",
    "examyear": "2016",
    "subject": "physics",
    "section": ""

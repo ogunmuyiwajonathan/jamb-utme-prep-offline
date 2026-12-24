@@ -13,28 +13,23 @@ import androidx.datastore.preferences.preferencesDataStore
 import com.example.BuildConfig
 import com.example.data.model.AiProvider
 import com.example.data.model.AiProviderConfig
-import com.example.data.model.AlocSyncCheckpoint
 import com.example.data.model.ExamMode
 import com.example.data.model.JambSubject
 import com.example.data.model.StudyStreakInfo
 import com.example.data.model.ThemeMode
+import com.example.data.reminder.QuietHours
+import com.example.data.reminder.ReminderMath
+import com.example.data.reminder.ReminderTime
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import java.io.IOException
-import java.util.Calendar
-import java.util.TimeZone
 
 private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "naijaprep_prefs")
 
 class UserPreferencesRepository(private val context: Context) {
-
-    companion object {
-        // No keys are stored in source. Keys come from DataStore (entered in Settings),
-        // a local .env injected at build time, or the user's own GitHub release config.
-        const val DEFAULT_ALOC_KEY = ""
-    }
 
     /** Corrupt or unreadable prefs fall back to defaults instead of stalling every flow. */
     private val preferencesFlow: Flow<Preferences> = context.dataStore.data.catch { error ->
@@ -43,9 +38,7 @@ class UserPreferencesRepository(private val context: Context) {
 
     private object Keys {
         val SELECTED_SUBJECTS = stringPreferencesKey("selected_subjects")
-        val ALOC_TOKEN = stringPreferencesKey("aloc_access_token")
         val PREFERRED_EXAM_MODE = stringPreferencesKey("preferred_exam_mode")
-        val LAST_ALOC_SYNC_AT = longPreferencesKey("last_aloc_sync_at")
 
         // Study Streak Keys
         val STREAK_CURRENT = intPreferencesKey("study_streak_current")
@@ -69,21 +62,10 @@ class UserPreferencesRepository(private val context: Context) {
         // App Appearance Theme Mode
         val THEME_MODE = stringPreferencesKey("theme_mode")
 
-        // Resumable ALOC Sync Checkpoint Keys
-        val ALOC_SYNC_MIN_YEAR = intPreferencesKey("aloc_sync_min_year")
-        val ALOC_SYNC_ROUND_START_YEAR_IDX = intPreferencesKey("aloc_sync_round_start_year_idx")
-        val ALOC_SYNC_SUBJECT_IDX = intPreferencesKey("aloc_sync_subject_idx")
-        val ALOC_SYNC_YEAR_IDX = intPreferencesKey("aloc_sync_year_idx")
-        val ALOC_SYNC_PAUSED_MID_CYCLE = booleanPreferencesKey("aloc_sync_paused_mid_cycle")
-        val ALOC_SYNC_PAUSED_REASON = stringPreferencesKey("aloc_sync_paused_reason")
-        val ALOC_SYNC_PAUSED_TOKEN_FP = stringPreferencesKey("aloc_sync_paused_token_fp")
-        val ALOC_SYNC_KEY_SWAPPED = booleanPreferencesKey("aloc_sync_key_swapped")
-        val ALOC_SYNC_RESUMED_FROM_LABEL = stringPreferencesKey("aloc_sync_resumed_from_label")
-        val ALOC_SYNC_SUCCESSFULLY_FETCHED = intPreferencesKey("aloc_sync_successfully_fetched")
-        val ALOC_SYNC_TOTAL_EXPECTED = intPreferencesKey("aloc_sync_total_expected")
-
         // One-time import marker for the bundled ALOC asset pack.
         val BUNDLED_ALOC_IMPORT_VERSION = stringPreferencesKey("bundled_aloc_import_version")
+        // Signature of the last completed cleanup scan (policy | cycle year | import version).
+        val ALOC_CLEANUP_SIGNATURE = stringPreferencesKey("aloc_cleanup_signature")
 
         // Daily 10-question sprint history.
         val LAST_SPRINT_EPOCH_DAY = longPreferencesKey("last_sprint_epoch_day")
@@ -99,10 +81,45 @@ class UserPreferencesRepository(private val context: Context) {
 
         // 16-week plan and study reminders.
         val REMINDERS_ENABLED = booleanPreferencesKey("reminders_enabled")
+        // Legacy single-time keys kept for safe migration and backward compatibility.
         val REMINDER_HOUR = intPreferencesKey("reminder_hour")
         val REMINDER_MINUTE = intPreferencesKey("reminder_minute")
+        val REMINDER_TIMES = stringPreferencesKey("reminder_times")
+        val REMINDER_FOLLOW_UP_ENABLED = booleanPreferencesKey("reminder_follow_up_enabled")
+        val REMINDER_FOLLOW_UP_INTERVAL_MINUTES = intPreferencesKey("reminder_follow_up_interval_minutes")
+        val REMINDER_QUIET_HOURS_ENABLED = booleanPreferencesKey("reminder_quiet_hours_enabled")
+        val REMINDER_QUIET_START_MINUTE = intPreferencesKey("reminder_quiet_start_minute")
+        val REMINDER_QUIET_END_MINUTE = intPreferencesKey("reminder_quiet_end_minute")
+        val REMINDER_INACTIVITY_ENABLED = booleanPreferencesKey("reminder_inactivity_enabled")
+        val REMINDER_INACTIVITY_HOURS = intPreferencesKey("reminder_inactivity_hours")
+        val REMINDER_DISMISSED_EPOCH_DAY = longPreferencesKey("reminder_dismissed_epoch_day")
+        val REMINDER_INACTIVITY_NOTIFIED_EPOCH_DAY = longPreferencesKey("reminder_inactivity_notified_epoch_day")
+        val LAST_ACTIVE_EPOCH_MILLIS = longPreferencesKey("last_active_epoch_millis")
         val PLAN_PROGRESS = stringPreferencesKey("plan_progress")
         val FLASHCARD_INTERVALS = stringPreferencesKey("flashcard_intervals")
+    }
+
+    data class ReminderSettings(
+        val enabled: Boolean = true,
+        val times: List<ReminderTime> = listOf(ReminderTime(18, 30)),
+        val followUpEnabled: Boolean = true,
+        val followUpIntervalMinutes: Int = 30,
+        val quietHoursEnabled: Boolean = true,
+        val quietStartMinute: Int = 21 * 60,
+        val quietEndMinute: Int = 7 * 60,
+        val inactivityNudgeEnabled: Boolean = true,
+        val inactivityHours: Int = 24,
+        val dismissedEpochDay: Long = -1L,
+        val inactivityNotifiedEpochDay: Long = -1L,
+        val lastActiveEpochMillis: Long = 0L
+    ) {
+        val quietHours: QuietHours
+            get() = QuietHours(quietHoursEnabled, quietStartMinute, quietEndMinute)
+
+        fun isDismissedOn(epochDay: Long): Boolean = dismissedEpochDay == epochDay
+
+        fun wasInactivityNotifiedOn(epochDay: Long): Boolean =
+            inactivityNotifiedEpochDay == epochDay
     }
 
     data class SprintInfo(
@@ -127,20 +144,9 @@ class UserPreferencesRepository(private val context: Context) {
         }
     }
 
-    val alocToken: Flow<String> = preferencesFlow.map { prefs ->
-        // Settings overrides, then a build-time secret, then the bundled default key.
-        prefs[Keys.ALOC_TOKEN]?.takeIf { it.isNotBlank() }
-            ?: BuildConfig.ALOC_ACCESS_TOKEN.takeIf { it.isNotBlank() }
-            ?: DEFAULT_ALOC_KEY
-    }
-
     val preferredExamMode: Flow<ExamMode> = preferencesFlow.map { prefs ->
         val raw = prefs[Keys.PREFERRED_EXAM_MODE]
         ExamMode.entries.firstOrNull { it.name == raw } ?: ExamMode.FULL_UTME
-    }
-
-    val lastAlocSyncAt: Flow<Long> = preferencesFlow.map { prefs ->
-        prefs[Keys.LAST_ALOC_SYNC_AT] ?: 0L
     }
 
     val studyStreakInfo: Flow<StudyStreakInfo> = preferencesFlow.map { prefs ->
@@ -178,11 +184,30 @@ class UserPreferencesRepository(private val context: Context) {
             .toSet()
     }
 
-    val reminderSettings: Flow<Triple<Boolean, Int, Int>> = preferencesFlow.map { prefs ->
-        Triple(
-            prefs[Keys.REMINDERS_ENABLED] ?: true,
-            prefs[Keys.REMINDER_HOUR] ?: 18,
-            prefs[Keys.REMINDER_MINUTE] ?: 30
+    val reminderSettings: Flow<ReminderSettings> = preferencesFlow.map { prefs ->
+        val legacyHour = (prefs[Keys.REMINDER_HOUR] ?: 18).coerceIn(0, 23)
+        val legacyMinute = (prefs[Keys.REMINDER_MINUTE] ?: 30).coerceIn(0, 59)
+        val storedTimes = prefs[Keys.REMINDER_TIMES]
+        val times = if (storedTimes == null) {
+            // Migrate existing single-time prefs into a one-element list without losing data.
+            listOf(ReminderTime(legacyHour, legacyMinute))
+        } else {
+            ReminderTime.parseList(storedTimes)
+        }
+        ReminderSettings(
+            enabled = prefs[Keys.REMINDERS_ENABLED] ?: true,
+            times = times,
+            followUpEnabled = prefs[Keys.REMINDER_FOLLOW_UP_ENABLED] ?: true,
+            followUpIntervalMinutes = (prefs[Keys.REMINDER_FOLLOW_UP_INTERVAL_MINUTES] ?: 30).coerceIn(5, 240),
+            quietHoursEnabled = prefs[Keys.REMINDER_QUIET_HOURS_ENABLED] ?: true,
+            quietStartMinute = (prefs[Keys.REMINDER_QUIET_START_MINUTE] ?: (21 * 60)).coerceIn(0, 1439),
+            quietEndMinute = (prefs[Keys.REMINDER_QUIET_END_MINUTE] ?: (7 * 60)).coerceIn(0, 1439),
+            inactivityNudgeEnabled = prefs[Keys.REMINDER_INACTIVITY_ENABLED] ?: true,
+            inactivityHours = (prefs[Keys.REMINDER_INACTIVITY_HOURS] ?: 24)
+                .coerceIn(ReminderMath.MIN_INACTIVITY_HOURS, ReminderMath.MAX_INACTIVITY_HOURS),
+            dismissedEpochDay = prefs[Keys.REMINDER_DISMISSED_EPOCH_DAY] ?: -1L,
+            inactivityNotifiedEpochDay = prefs[Keys.REMINDER_INACTIVITY_NOTIFIED_EPOCH_DAY] ?: -1L,
+            lastActiveEpochMillis = prefs[Keys.LAST_ACTIVE_EPOCH_MILLIS] ?: 0L
         )
     }
 
@@ -194,11 +219,73 @@ class UserPreferencesRepository(private val context: Context) {
             .toSet()
     }
 
-    suspend fun saveReminderSettings(enabled: Boolean, hour: Int, minute: Int) {
+    suspend fun saveReminderSettings(settings: ReminderSettings) {
+        val times = settings.times
+            .map { it.normalized() }
+            .distinct()
+            .sortedBy { it.minuteOfDay }
         context.dataStore.edit { prefs ->
-            prefs[Keys.REMINDERS_ENABLED] = enabled
-            prefs[Keys.REMINDER_HOUR] = hour.coerceIn(0, 23)
-            prefs[Keys.REMINDER_MINUTE] = minute.coerceIn(0, 59)
+            prefs[Keys.REMINDERS_ENABLED] = settings.enabled
+            prefs[Keys.REMINDER_TIMES] = ReminderTime.encodeList(times)
+            if (times.isNotEmpty()) {
+                // Keep legacy keys coherent with the first selected time.
+                prefs[Keys.REMINDER_HOUR] = times.first().hour
+                prefs[Keys.REMINDER_MINUTE] = times.first().minute
+            }
+            prefs[Keys.REMINDER_FOLLOW_UP_ENABLED] = settings.followUpEnabled
+            prefs[Keys.REMINDER_FOLLOW_UP_INTERVAL_MINUTES] =
+                settings.followUpIntervalMinutes.coerceIn(5, 240)
+            prefs[Keys.REMINDER_QUIET_HOURS_ENABLED] = settings.quietHoursEnabled
+            prefs[Keys.REMINDER_QUIET_START_MINUTE] = settings.quietStartMinute.coerceIn(0, 1439)
+            prefs[Keys.REMINDER_QUIET_END_MINUTE] = settings.quietEndMinute.coerceIn(0, 1439)
+            prefs[Keys.REMINDER_INACTIVITY_ENABLED] = settings.inactivityNudgeEnabled
+            prefs[Keys.REMINDER_INACTIVITY_HOURS] = settings.inactivityHours
+                .coerceIn(ReminderMath.MIN_INACTIVITY_HOURS, ReminderMath.MAX_INACTIVITY_HOURS)
+            if (settings.enabled) {
+                // Changing reminder settings re-arms notifications even after "Done for Today".
+                prefs.remove(Keys.REMINDER_DISMISSED_EPOCH_DAY)
+            }
+        }
+    }
+
+    suspend fun saveReminderSettings(enabled: Boolean, hour: Int, minute: Int) {
+        val current = reminderSettings.first()
+        saveReminderSettings(
+            current.copy(
+                enabled = enabled,
+                times = listOf(ReminderTime(hour, minute).normalized())
+            )
+        )
+    }
+
+    /** Throttled activity timestamp used by the inactivity nudge. */
+    suspend fun touchLastActive(nowMillis: Long = System.currentTimeMillis()) {
+        context.dataStore.edit { prefs ->
+            val previous = prefs[Keys.LAST_ACTIVE_EPOCH_MILLIS] ?: 0L
+            if (nowMillis - previous >= 60_000L || nowMillis < previous) {
+                prefs[Keys.LAST_ACTIVE_EPOCH_MILLIS] = nowMillis
+            }
+        }
+    }
+
+    /** "Done for Today": suppress reminders for the rest of this local calendar day. */
+    suspend fun markRemindersDoneForToday(nowMillis: Long = System.currentTimeMillis()) {
+        val today = ReminderMath.localEpochDay(nowMillis)
+        context.dataStore.edit { prefs ->
+            prefs[Keys.REMINDER_DISMISSED_EPOCH_DAY] = today
+        }
+    }
+
+    suspend fun clearRemindersDoneForToday() {
+        context.dataStore.edit { prefs ->
+            prefs.remove(Keys.REMINDER_DISMISSED_EPOCH_DAY)
+        }
+    }
+
+    suspend fun markInactivityNotified(nowMillis: Long = System.currentTimeMillis()) {
+        val today = ReminderMath.localEpochDay(nowMillis)
+        context.dataStore.edit { prefs ->
+            prefs[Keys.REMINDER_INACTIVITY_NOTIFIED_EPOCH_DAY] = today
         }
     }
 
@@ -339,22 +426,6 @@ class UserPreferencesRepository(private val context: Context) {
         ThemeMode.fromName(prefs[Keys.THEME_MODE])
     }
 
-    val alocSyncCheckpoint: Flow<AlocSyncCheckpoint> = preferencesFlow.map { prefs ->
-        AlocSyncCheckpoint(
-            windowMinYear = prefs[Keys.ALOC_SYNC_MIN_YEAR] ?: 0,
-            roundStartYearIndex = prefs[Keys.ALOC_SYNC_ROUND_START_YEAR_IDX] ?: 0,
-            subjectIndex = prefs[Keys.ALOC_SYNC_SUBJECT_IDX] ?: 0,
-            yearIndex = prefs[Keys.ALOC_SYNC_YEAR_IDX] ?: 0,
-            isPausedMidCycle = prefs[Keys.ALOC_SYNC_PAUSED_MID_CYCLE] ?: false,
-            pausedReason = prefs[Keys.ALOC_SYNC_PAUSED_REASON].orEmpty(),
-            pausedTokenFingerprint = prefs[Keys.ALOC_SYNC_PAUSED_TOKEN_FP].orEmpty(),
-            keySwapped = prefs[Keys.ALOC_SYNC_KEY_SWAPPED] ?: false,
-            resumedFromLabel = prefs[Keys.ALOC_SYNC_RESUMED_FROM_LABEL].orEmpty(),
-            successfullyFetchedCount = prefs[Keys.ALOC_SYNC_SUCCESSFULLY_FETCHED] ?: 0,
-            totalExpectedCount = prefs[Keys.ALOC_SYNC_TOTAL_EXPECTED] ?: 0
-        )
-    }
-
     val bundledAlocImportVersion: Flow<String> = preferencesFlow.map { prefs ->
         prefs[Keys.BUNDLED_ALOC_IMPORT_VERSION].orEmpty()
     }
@@ -362,6 +433,16 @@ class UserPreferencesRepository(private val context: Context) {
     suspend fun saveBundledAlocImportVersion(version: String) {
         context.dataStore.edit { prefs ->
             prefs[Keys.BUNDLED_ALOC_IMPORT_VERSION] = version
+        }
+    }
+
+    val alocCleanupSignature: Flow<String> = preferencesFlow.map { prefs ->
+        prefs[Keys.ALOC_CLEANUP_SIGNATURE].orEmpty()
+    }
+
+    suspend fun saveAlocCleanupSignature(signature: String) {
+        context.dataStore.edit { prefs ->
+            prefs[Keys.ALOC_CLEANUP_SIGNATURE] = signature
         }
     }
 
@@ -373,31 +454,9 @@ class UserPreferencesRepository(private val context: Context) {
         }
     }
 
-    suspend fun saveAlocToken(token: String) {
-        val clean = token.trim()
-        val newFp = AlocSyncCheckpoint.tokenFingerprint(clean)
-        context.dataStore.edit { prefs ->
-            prefs[Keys.ALOC_TOKEN] = clean
-            val pausedFp = prefs[Keys.ALOC_SYNC_PAUSED_TOKEN_FP].orEmpty()
-            val hasCursor = (prefs[Keys.ALOC_SYNC_PAUSED_MID_CYCLE] ?: false) ||
-                (prefs[Keys.ALOC_SYNC_ROUND_START_YEAR_IDX] ?: 0) > 0 ||
-                (prefs[Keys.ALOC_SYNC_SUBJECT_IDX] ?: 0) > 0 ||
-                (prefs[Keys.ALOC_SYNC_YEAR_IDX] ?: 0) > 0
-            if (hasCursor && clean.isNotEmpty() && pausedFp.isNotEmpty() && newFp != pausedFp) {
-                prefs[Keys.ALOC_SYNC_KEY_SWAPPED] = true
-            }
-        }
-    }
-
     suspend fun savePreferredExamMode(mode: ExamMode) {
         context.dataStore.edit { prefs ->
             prefs[Keys.PREFERRED_EXAM_MODE] = mode.name
-        }
-    }
-
-    suspend fun recordAlocSyncTimestamp(timestamp: Long = System.currentTimeMillis()) {
-        context.dataStore.edit { prefs ->
-            prefs[Keys.LAST_ALOC_SYNC_AT] = timestamp
         }
     }
 
@@ -480,51 +539,6 @@ class UserPreferencesRepository(private val context: Context) {
         }
     }
 
-    suspend fun saveAlocSyncCheckpoint(checkpoint: AlocSyncCheckpoint) {
-        context.dataStore.edit { prefs ->
-            prefs[Keys.ALOC_SYNC_MIN_YEAR] = checkpoint.windowMinYear
-            prefs[Keys.ALOC_SYNC_ROUND_START_YEAR_IDX] = checkpoint.roundStartYearIndex
-            prefs[Keys.ALOC_SYNC_SUBJECT_IDX] = checkpoint.subjectIndex
-            prefs[Keys.ALOC_SYNC_YEAR_IDX] = checkpoint.yearIndex
-            prefs[Keys.ALOC_SYNC_PAUSED_MID_CYCLE] = checkpoint.isPausedMidCycle
-            prefs[Keys.ALOC_SYNC_PAUSED_REASON] = checkpoint.pausedReason
-            prefs[Keys.ALOC_SYNC_PAUSED_TOKEN_FP] = checkpoint.pausedTokenFingerprint
-            prefs[Keys.ALOC_SYNC_KEY_SWAPPED] = checkpoint.keySwapped
-            prefs[Keys.ALOC_SYNC_RESUMED_FROM_LABEL] = checkpoint.resumedFromLabel
-            prefs[Keys.ALOC_SYNC_SUCCESSFULLY_FETCHED] = checkpoint.successfullyFetchedCount
-            prefs[Keys.ALOC_SYNC_TOTAL_EXPECTED] = checkpoint.totalExpectedCount
-        }
-    }
-
-    suspend fun clearAlocSyncCheckpoint() {
-        context.dataStore.edit { prefs ->
-            prefs.remove(Keys.ALOC_SYNC_MIN_YEAR)
-            prefs.remove(Keys.ALOC_SYNC_ROUND_START_YEAR_IDX)
-            prefs.remove(Keys.ALOC_SYNC_SUBJECT_IDX)
-            prefs.remove(Keys.ALOC_SYNC_YEAR_IDX)
-            prefs.remove(Keys.ALOC_SYNC_PAUSED_MID_CYCLE)
-            prefs.remove(Keys.ALOC_SYNC_PAUSED_REASON)
-            prefs.remove(Keys.ALOC_SYNC_PAUSED_TOKEN_FP)
-            prefs.remove(Keys.ALOC_SYNC_KEY_SWAPPED)
-            prefs.remove(Keys.ALOC_SYNC_RESUMED_FROM_LABEL)
-            prefs.remove(Keys.ALOC_SYNC_SUCCESSFULLY_FETCHED)
-            prefs.remove(Keys.ALOC_SYNC_TOTAL_EXPECTED)
-        }
-    }
-
-    private fun currentLocalEpochDay(nowMillis: Long = System.currentTimeMillis()): Long {
-        val localCal = Calendar.getInstance().apply { timeInMillis = nowMillis }
-        val utcMidnight = Calendar.getInstance(TimeZone.getTimeZone("UTC")).apply {
-            clear()
-            set(
-                localCal.get(Calendar.YEAR),
-                localCal.get(Calendar.MONTH),
-                localCal.get(Calendar.DAY_OF_MONTH),
-                0,
-                0,
-                0
-            )
-        }
-        return utcMidnight.timeInMillis / 86_400_000L
-    }
+    private fun currentLocalEpochDay(nowMillis: Long = System.currentTimeMillis()): Long =
+        ReminderMath.localEpochDay(nowMillis)
 }

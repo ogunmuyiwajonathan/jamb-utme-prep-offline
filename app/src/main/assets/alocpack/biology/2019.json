@@ -1,0 +1,648 @@
+{
+ "subject": "biology",
+ "year": 2019,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "jambpro_biology_505",
+   "question": "An example of monohybrid inheritance in man is",
+   "option": {
+    "a": "Astigmatism",
+    "b": "Cretinism",
+    "c": "Hyperthyroidism",
+    "d": "Albinism"
+   },
+   "answer": "d",
+   "solution": "<p>Monohybrid inheritance is the inheritance of characteristics controlled by a single gene.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_506",
+   "question": "If a plant, homozygous for round and yellow [RR: YY], is crossed with a wrinkled green type [rr:YY] all of the resulting seeds will be",
+   "option": {
+    "a": "Blue and wrinkled",
+    "b": "Round and yellow",
+    "c": "Wrinkled and yellow",
+    "d": "Round and greenish  yellow"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_507",
+   "question": "<p>The ratio of carriers to sicklers in the F<sub>1</sub> generation derived from a parental cross of two carriers of haemoglobin S gene is</p>",
+   "option": {
+    "a": "3 : 1",
+    "b": "1 : 3",
+    "c": "2 : 1",
+    "d": "1 : 2"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_508",
+   "question": "In which of the following crosses will all the female offspring be coloured blind?",
+   "option": {
+    "a": "Colour blind mother  X colour blind father",
+    "b": "Colour blind mother  X normal father",
+    "c": "Carrier mother X colour blind father",
+    "d": "Carrier mother X normal father"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_509",
+   "question": "Which of the following relates to edaphic factors?",
+   "option": {
+    "a": "The structure of the earth surface",
+    "b": "The influence of living organisms on each other",
+    "c": "Temperature , rainfall and humidity",
+    "d": "The influence of soils on plants and animals"
+   },
+   "answer": "d",
+   "solution": "<p>The edaphic factor includes the physical, chemical, and biological properties of soil that result from biologic and geologic phenomena or anthropogenic activities.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_510",
+   "question": "Epiphytes growing on the branches of trees provide an example of the relationship known as",
+   "option": {
+    "a": "Parasitism",
+    "b": "Commensalism",
+    "c": "Saprophytism",
+    "d": "Holophytism"
+   },
+   "answer": "b",
+   "solution": "<p>Commensalism is a type of symbiosis, a biological relationship in which one species benefit from an interaction, while the host species is neither positively nor negatively affected to any tangible degree.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_511",
+   "question": "Poliomyelitis is an infectious diseases caused by",
+   "option": {
+    "a": "Virus",
+    "b": "Protozoan",
+    "c": "Bacterium",
+    "d": "Fungus"
+   },
+   "answer": "a",
+   "solution": "<p>Polio, or poliomyelitis, is a disabling and life-threatening disease caused by the poliovirus. </p><p>The virus spreads from person to person and can infect a person's spinal cord, causing paralysis (can't move parts of the body).<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_512",
+   "question": "One of the functions of UNICEF is to",
+   "option": {
+    "a": "Prevent and  control major diseases",
+    "b": "Prevent diseases outbreak by adminisitering vaccines",
+    "c": "Improve the health and nutrition of children and nursing mother",
+    "d": "Monitor environment, pollution ."
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_513",
+   "question": "Nitrifying bacteria are important because they",
+   "option": {
+    "a": "Release nitrogen to the atmosphere",
+    "b": "Convert atmospheric nitrogen to ammonia",
+    "c": "Combine ammonia with nitrogen",
+    "d": "Oxidize ammonium salts to nitrites"
+   },
+   "answer": "d",
+   "solution": "<p>They are microorganisms that are important in the nitrogen cycle as converters of soil ammonia to nitrates, compounds usable by plants.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_514",
+   "question": "One of the characteristics of plants in the savanna is the",
+   "option": {
+    "a": "Possession of thin, smooth barks",
+    "b": "Possession of large tap roots",
+    "c": "Production of seedlings on mother plant",
+    "d": "Possession of thick flaky barks"
+   },
+   "answer": "d",
+   "solution": "<p>most savanna adaptations are to drought--long tap roots to reach the deep-water table, thick bark for resistance to annual fires (thus palms are prominent in many areas), deciduousness to avoid moisture loss during the dry season, and use of the trunk as a water-storage organ (as in baobab).<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_515",
+   "question": "Which of the following diseases can be contracted in areas with fast-flowing rivers?",
+   "option": {
+    "a": "Schistosomiasis",
+    "b": "Elephantiasis",
+    "c": "Syphilis",
+    "d": "Onchocerciasis"
+   },
+   "answer": "d",
+   "solution": "<p>Onchocerciasis, also known as river blindness and Roble's disease, is a disease caused by infection with the parasitic worm Onchocerca volvulus. </p><p>Symptoms include severe itching, bumps under the skin, and blindness.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_516",
+   "question": "Which of the following causes pollution?",
+   "option": {
+    "a": "Consumption of canned drinks",
+    "b": "The addition of fertilize to farmland",
+    "c": "Respiration of living organisms",
+    "d": "Burning of refuse"
+   },
+   "answer": "d",
+   "solution": "<p>Burning prohibited materials, such as garbage, plastic and painted or treated wood, is harmful to the environment because these materials release toxic chemicals that pollute our air. </p><p>Polluted air can be inhaled by humans and animals and deposited in the soil and surface water and on plants.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_518",
+   "question": "The mineral nutrient that is most bound to the soil is",
+   "option": {
+    "a": "Phosphorous",
+    "b": "Calcium",
+    "c": "Iron",
+    "d": "Ammonia"
+   },
+   "answer": "d",
+   "solution": "<p>Ammonia occurs naturally in the environment. </p><p>A small amount of ammonia is generated when lightning strikes and reaches earth in rainfall. But most ammonia is produced by bacteria in water and soil as an end product of plant and animal waste decomposition.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_519",
+   "question": "The mineral nutrient that is easily gets leached out of the soil is",
+   "option": {
+    "a": "Phosphorous",
+    "b": "Calcium",
+    "c": "Iron",
+    "d": "Nitrate"
+   },
+   "answer": "c",
+   "solution": "<p>However, soils do not absorb the excess NO3– ions, which then move downward freely with drainage water, and are leached into groundwater, streams and oceans.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_520",
+   "question": "Most commercial fertilizers are rich in salts of",
+   "option": {
+    "a": "Sodium, Iron and calcium",
+    "b": "Nitrogen ,phosphorous and potassium",
+    "c": "Iron, copper ,and Nitrogen",
+    "d": "Calcium , sodium and phosphorous"
+   },
+   "answer": "b",
+   "solution": "<p>The three major types of commercial fertilizer used in Nigeria. </p><p>are nitrogen, phosphate, and potassium. </p><p>Nitrogen (N) is found primarily in an organic form in soils but can also occur as nitrate.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_521",
+   "question": "Dead plants and animals are decomposed by bacteria and fungi into",
+   "option": {
+    "a": "Nitrates",
+    "b": "Nitrites",
+    "c": "Amino acids",
+    "d": "Ammonia"
+   },
+   "answer": "d",
+   "solution": "<p>Dead remains of animals and plants are decomposed through microbial activity to produce ammonia.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_522",
+   "question": "Which of the following vertebrae lacks centrum?",
+   "option": {
+    "a": "Atlas",
+    "b": "Axis",
+    "c": "Thoracic",
+    "d": "Lumbar"
+   },
+   "answer": "a",
+   "solution": "<p>&nbsp;Unlike most vertebrae, there is no body or centrum on the anterior end of the atlas. </p><p>Instead, there is a thin band of bone known as the anterior arch and a small mass on its anterior surface known as the anterior tubercle.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_523",
+   "question": "The function of the epididymis in mammals is the",
+   "option": {
+    "a": "Expulsion of urine",
+    "b": "Storage of sperms",
+    "c": "Circulation of blood",
+    "d": "Activation of sperm"
+   },
+   "answer": "b",
+   "solution": "<p>epididymis refers to a highly convoluted duct behind the testis, along which sperm passes to the vas deferens.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_524",
+   "question": "A collection of achenes formed from several carpets of a flower is",
+   "option": {
+    "a": "A complex fruit",
+    "b": "An aggregate fruit",
+    "c": "A schizocarp",
+    "d": "A simple fruit"
+   },
+   "answer": "c",
+   "solution": "<p>A dry fruit that splits into single-seeded parts when ripe.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_525",
+   "question": "Vegetative propagation is described as a sexual reproduction because",
+   "option": {
+    "a": "Reproductive organs are not involved",
+    "b": "New individuals are not formed",
+    "c": "Many new plants are produced",
+    "d": "There is no exchange of genetic minerals"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_526",
+   "question": "Epigeal germination can be found in",
+   "option": {
+    "a": "Sorghum",
+    "b": "Maize",
+    "c": "Millet",
+    "d": "Groundnut"
+   },
+   "answer": "d",
+   "solution": "<p>Epigeal germination is a botanical term indicating that the germination of a plant takes place above the ground.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_527",
+   "question": "A dwarf plant can be stimulated to grow to normal height by the application of",
+   "option": {
+    "a": "Throxin",
+    "b": "Gibberellin",
+    "c": "Insulin",
+    "d": "Kinnin"
+   },
+   "answer": "b",
+   "solution": "<p>The plant hormone gibberellin (GA) controls major aspects of plant growth such as germination, elongation growth, flower development, and flowering time.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_528",
+   "question": "The greatest contribution to genetic studies was made by",
+   "option": {
+    "a": "Thomas Morgan",
+    "b": "Gregor Mendel",
+    "c": "Charles Darwin",
+    "d": "Robert Hooke"
+   },
+   "answer": "b",
+   "solution": "<p>Gregor Mendel, through his work on pea plants, discovered the fundamental laws of inheritance. He deduced that genes come in pairs and are inherited as distinct units, one from each parent. Mendel tracked the segregation of parental genes and their appearance in the offspring as dominant or recessive traits.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_529",
+   "question": "The exchange of genes between homologous chromosomes is called",
+   "option": {
+    "a": "Test cross",
+    "b": "Back cross",
+    "c": "Crossing over",
+    "d": "Mutation"
+   },
+   "answer": "c",
+   "solution": "<p>Crossing over is a cellular process that happens during meiosis when chromosomes of the same type are lined up.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_530",
+   "question": "When two heterozygotes mate, the dominant trait will appear in",
+   "option": {
+    "a": "F1 generation only",
+    "b": "F2 generation only",
+    "c": "Both the F1 and F2 generations",
+    "d": "Neither the F1 nor F2  generation"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_531",
+   "question": "Which of the following  characteristics is NOT a sex linked?",
+   "option": {
+    "a": "River blindness",
+    "b": "Baldness",
+    "c": "Haemophillia",
+    "d": "Colour blindness"
+   },
+   "answer": "a",
+   "solution": "<p>Onchocerciasis is an infection caused by the parasitic worm Onchocercid volvulus, spread by the bite of an infected Simulium blackfly. </p><p>It is also called river blindness and it's not sex linked.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_532",
+   "question": "The most important factors which influence an organism's way of life in its habitat are",
+   "option": {
+    "a": "The physical and biotic environment",
+    "b": "Food and water availability",
+    "c": "Temperature, water, light, and predator prey relationship",
+    "d": "Competition for food and space"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_533",
+   "question": "<p>A mammal with red flur and long ears was crossed with another having white fur and short ears. </p><p>If the offspring had red fur and short ears, then the</p>",
+   "option": {
+    "a": "Characters are linked",
+    "b": "Characters are not linked",
+    "c": "Parents are related",
+    "d": "Parents are not related"
+   },
+   "answer": "a",
+   "solution": "<p>sex-linked character, an observable feature of an organism controlled by the genes on the chromosomes that determine the organism's sex.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_534",
+   "question": "Pawpaw seed collected from a tree with many desirable  agronomic specialties did not give rise to plants of desirable characters as the parent because",
+   "option": {
+    "a": "Seed are not reliable for propagating plants",
+    "b": "Uncontrolled out crossing can introduce unwanted variability",
+    "c": "Vegetative propagation is the best form of reproduction for all crops",
+    "d": "Seeds were not physiologically mature at harvest"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_535",
+   "question": "Women do not suffer from colour blindness because",
+   "option": {
+    "a": "The trait is sex linked",
+    "b": "Only men are coloured blind",
+    "c": "The genes are recessive, and sex linked",
+    "d": "The genes occur on both the X and Y chromosomes"
+   },
+   "answer": "c",
+   "solution": "<p>Females have two X chromosomes so if a woman inherits one normal X chromosome and one with the mutation, she won't display the mutation since it is a recessive gene. </p><p>Males are more likely to be color blind since they don't have a second X chromosome to override the chromosome that carries the mutation.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_536",
+   "question": "The hereditary material of the cell is",
+   "option": {
+    "a": "The RNA",
+    "b": "Protein",
+    "c": "The DNA",
+    "d": "Carbohydrate"
+   },
+   "answer": "c",
+   "solution": "<p>Deoxyribonucleic acid is a polymer composed of two polynucleotide chains that coil around each other to form a double helix. </p><p>The polymer carries genetic instructions for the development, functioning, growth and reproduction of all known organisms and many viruses.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_537",
+   "question": "An examination adaptation to a xerophyte environment is represented by the development of",
+   "option": {
+    "a": "Fleshy tissues and reduced Leafs",
+    "b": "Broad canopy and extensive surface root system",
+    "c": "Thick barks and broad leaves",
+    "d": "Rough leaves and shallow root system"
+   },
+   "answer": "a",
+   "solution": "<p>Xerophyte adaptations increase water intake, limit water loss, and store water efficiently. </p><p>Water intake adaptations include deep or widespread roots, and high salt content to increase osmosis. </p><p>Xerophytes have thick cuticles, lost or finely divided leaves, reduced stomata, and CAM photosynthesis.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_538",
+   "question": "Which of the following factors is LAST to affect the animals living in a freshwater habitat?",
+   "option": {
+    "a": "Turbidity",
+    "b": "Temperature",
+    "c": "PH",
+    "d": "Salinity"
+   },
+   "answer": "d",
+   "solution": "<p>Freshwater is defined as having a low salt concentration — usually less than 1%. Plants and animals in freshwater regions are adjusted to the low salt content and would not be able to survive in areas of high salt concentration.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_539",
+   "question": "The theory of natural selection was developed by",
+   "option": {
+    "a": "Lamarck and Darwin",
+    "b": "Darwin and Wallace",
+    "c": "Wallace and Mendel",
+    "d": "Mendel and Lamarck"
+   },
+   "answer": "b",
+   "solution": "<p>Darwin, and British biologist Alfred Russel Wallace independently came up with the theory of evolution by natural selection.<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1523",
+   "question": "The structure labelled X is used by the organisms in the same way as man uses his",
+   "option": {
+    "a": "Oesophagus",
+    "b": "Trachea",
+    "c": "Stomach",
+    "d": "Intestine"
+   },
+   "answer": "a",
+   "solution": "<p>A cytostome (from cyto-, cell and stome-, mouth) or cell mouth is a part of a cell specialized for phagocytosis, usually in the form of a microtubule-supported funnel or groove which is equivalent to the esophagus. Food is directed into the cytostome and sealed into vacuoles.<br></p>",
+   "image": "images/jambpro_biology_c3448019bce985b5.jpg",
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1524",
+   "question": "The structure labelled Y is the",
+   "option": {
+    "a": "Food vacuole",
+    "b": "Nucleous",
+    "c": "Macronucleus",
+    "d": "Contractile vacuole"
+   },
+   "answer": "c",
+   "solution": "<p>A macronucleus is the larger nucleus in contrast to the smaller type of nucleus found in ciliates. The macronucleus is derived from the micronucleus by the process of DNA polytenisation.<br></p>",
+   "image": "images/jambpro_biology_c3448019bce985b5.jpg",
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1525",
+   "question": "The vertebra illustrated is",
+   "option": {
+    "a": "Lumbar",
+    "b": "Thoracic",
+    "c": "Caudal",
+    "d": "Cervical"
+   },
+   "answer": "b",
+   "solution": "<p>The thoracic vertebrae are located in the middle section of the vertebral column, specifically inferior to the cervical vertebrae and superior to the lumbar vertebrae. </p><p>These vertebrae span the large majority of the chest cavity area.<br></p>",
+   "image": "images/jambpro_biology_84e97b8e7e826ea2.jpg",
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1526",
+   "question": "The neural arch is labelled",
+   "option": {
+    "a": "I",
+    "b": "II",
+    "c": "III",
+    "d": "IV"
+   },
+   "answer": "b",
+   "solution": "<p>The neural arch is the bony structure that arises from the back of the vertebral body and encloses the spinal cord.<br></p>",
+   "image": "images/jambpro_biology_84e97b8e7e826ea2.jpg",
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_12682",
+   "question": "<p>The part that is similar to bone is labelled</p>",
+   "option": {
+    "a": "<p>IV</p>",
+    "b": "<p>III</p>",
+    "c": "<p>II</p>",
+    "d": "<p>I</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Dentin Underneath the enamel you find dentin, which is calcified and looks similar to bone.<br></p>",
+   "image": "images/jambpro_biology_5502b2ae459746f9.gif",
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_12684",
+   "question": "<p>The parts labelled I and II constitute the</p>",
+   "option": {
+    "a": "<p>Crown</p>",
+    "b": "<p>Neck</p>",
+    "c": "<p>Root</p>",
+    "d": "<p>Gum</p>"
+   },
+   "answer": "a",
+   "solution": "<p>While any teeth can be crowned, the most common teeth to receive crowns are the canine or front fang teeth. </p><p>The secondly most common teeth crowned are the upper fourth premolar teeth used to cut food into small pieces before swallowing.<br></p>",
+   "image": "images/jambpro_biology_5502b2ae459746f9.gif",
+   "examyear": "2019",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

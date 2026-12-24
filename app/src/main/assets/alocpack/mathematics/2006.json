@@ -1,0 +1,744 @@
+{
+ "subject": "mathematics",
+ "year": 2006,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 46,
+ "data": [
+  {
+   "id": "jambpro_mathematics_43491",
+   "question": "<p>The table above shows the scores of a group of students in a physics test. If the mode is m and the number of students who scored 4 or more is n, what is (n, m)?</p>",
+   "option": {
+    "a": "<p>&nbsp;(33, 4)</p>",
+    "b": "<p>&nbsp;(22, 4)</p>",
+    "c": "<p>(33, 12)</p>",
+    "d": "<p>&nbsp;(12, 4)</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The mode (m) = 4.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">No of students who scored 4 and above = 12 + 10 + 6 + 4 + 1 = 33.</span></p><p>&nbsp;(n, m) = (33, 4)</p>",
+   "image": "images/jambpro_mathematics_a35338975de6b512.jpg",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43492",
+   "question": "<p>A final examination requires that a student answer any 4 out of 6 questions. In how many ways can this be done?</p>",
+   "option": {
+    "a": "<p>15</p>",
+    "b": "<p>20</p>",
+    "c": "<p>30</p>",
+    "d": "<p>45</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To solve this, we use combinations because:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The student must choose 4 questions out of 6</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The order of selection does not matter</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So we compute:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43493",
+   "question": "<p>If the mean of five consecutive integers is 30, find the largest of the numbers</p>",
+   "option": {
+    "a": "<p>28</p>",
+    "b": "<p>30</p>",
+    "c": "<p>32</p>",
+    "d": "<p>34</p>"
+   },
+   "answer": "c",
+   "solution": "<p>For five consecutive integers, the mean is always the middle number.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since the mean is 30, the middle number is 30.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So the five consecutive integers are:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">28, 29, 30, 31, 32</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The largest number is: 32</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43495",
+   "question": "<p>A bag contains 5 black, 4 white and x red marbles. If the probability of picking a red marble is 2/5, find the value of x</p>",
+   "option": {
+    "a": "<p>8</p>",
+    "b": "<p>10</p>",
+    "c": "<p>4</p>",
+    "d": "<p>6</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Total marbles in the bag:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5+4+x=9+x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Probability of picking a red marble:</span></p><p></p><p>We are told:<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Cross-multiply:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5x=2(9+x)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5x=18+2x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3x=18</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x=6</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43496",
+   "question": "<p>Find the variance of 2x, 2x-1 and 2x+1</p>",
+   "option": {
+    "a": "<p>2/3</p>",
+    "b": "<p>2</p>",
+    "c": "<p>√(2,3)</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The numbers are:</p><p>2x,2x−1,2x+1</p><p>Step 1: Find the mean</p><p></p><p>Step 2: Find deviations from the mean (2x)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2x−2x=0</span></p><p>(2x−1)−2x=−1</p><p>(2x+1)−2x=1</p><p>Step 3: Square the deviations</p><p>0<sup>2</sup>=0</p><p>(-1)<sup>2</sup> = 1</p><p>1<sup>2</sup> =1&nbsp;</p><p>Step 4: Find the variance</p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43498",
+   "question": "<p>The table above shows the distribution of recharge cards of four major GSM operators. What is the probability that a recharge card selected at random will be GTN or Qtel?</p>",
+   "option": {
+    "a": "<p>3/20</p>",
+    "b": "<p>1/4</p>",
+    "c": "<p>2/5</p>",
+    "d": "<p>3/4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>P(GTN) = 5/20</p><p>P(Qtel) = 3/20</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P(GTN or Qtel) = (5/20) + (3/20)</span></p><p>= 8/20</p><p>= 2/5</p>",
+   "image": "images/jambpro_mathematics_a3d850053a81f09b.png",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43499",
+   "question": "<p>The pie chart above shows the expenditure of a family whose income is N30,000. If the expenditure on food is twice that on housing and that on school fees is twice that on transport, how much does the family spend on food?</p>",
+   "option": {
+    "a": "<p>N 28 000</p>",
+    "b": "<p>&nbsp;N 25 500</p>",
+    "c": "<p>&nbsp;N15 000</p>",
+    "d": "<p>N 12 500</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Expenditure on housing = x</p><p>Expenditure on food = 2x</p><p>Expenditure on school fees = 90o</p><p>Expenditure on transport = 45o</p><p>x + 2x + 90 + 45 = 360o</p><p>3x + 135 = 360o</p><p>3x = 360 - 135</p><p>3x = 225</p><p>x = 225/3 = 75o</p><p>∠ for food = 2x = 2 * 75</p><p>= 150</p><p>360o = N30,000</p><p>1<sup>0</sup> = ?</p><p>1<sup>0</sup> = 30,000/360</p><p>150<sup>0</sup> = (30000/360) * (150/1)</p><p>= N12500</p>",
+   "image": "images/jambpro_mathematics_477251ad2a9f90e7.png",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43500",
+   "question": "<p>For what value of n is <sup>n+1</sup>C<sub>3</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 4(</span><sup style=\"letter-spacing: 0.0312rem;\">n</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C</span><sub style=\"letter-spacing: 0.0312rem;\">3</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)?</span></p>",
+   "option": {
+    "a": "<p>6</p>",
+    "b": "<p>5</p>",
+    "c": "<p>4</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "d",
+   "solution": "<p>We are given:</p><p></p><p>Step 1: Write the combination formulas</p><p></p><p>Step 2: Substitute into the equation</p><p></p><p>Cancel 6 from both sides:</p><p>(n+1)n(n−1)=4n(n−1)(n−2)</p><p>Cancel&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n(n−1) (assuming&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑛&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">≠</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=0,1):</span></p><p>n+1 = 4(n−2)</p><p>Step 3: Solve</p><p>n+1=4n−8</p><p>9 = 3n</p><p>n = 3</p><p><br></p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43501",
+   "question": "<p>The gradient of a curve is 2x + 7 and the curve passes through point (2, 0). find the equation of the curve.</p>",
+   "option": {
+    "a": "<p>y = x<sup>2</sup> + 7x + 9</p>",
+    "b": "<p>y = x<sup>2&nbsp;</sup>+ 7x - 18</p>",
+    "c": "<p>y = x<sup>2</sup> + 7x + 18</p>",
+    "d": "<p>&nbsp;y = x<sup>2&nbsp;</sup>+ 14x + 11</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The gradient of the curve is:</p><p></p><p>Step 1: Integrate</p><p>y=∫(2x+7)dx</p><p>y=x2+7x+C</p><p>Step 2: Use the point (2, 0)</p><p>0=(2)<sup>2</sup>+7(2)+C</p><p>0=4+14+C</p><p>0=18+C</p><p>C = -18</p><p>y=x<sup>2</sup>+7x−18</p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43502",
+   "question": "<p>Differentiate (x<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 1/x</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">with respect to x</span></p>",
+   "option": {
+    "a": "<p>4x<sup>3</sup>- 4x - 2/x</p>",
+    "b": "<p>4x<sup>3</sup> - 2 + 2/x<sup>3</sup></p>",
+    "c": "<p>&nbsp;4x<sup>3</sup> - 2 - 2/x<sup>3</sup></p>",
+    "d": "<p>4x<sup>3</sup> - 3x + 2/x</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p><p>y = x<sup>4</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- x - x + 1/x2</span></p><p>y = x<sup>4</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 2x + 1/x2</span></p><p>y = x<sup>4</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 2x + x-2</span></p><p>dy/dx = 4x<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 2 - 2x<sup>-3</sup>&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43507",
+   "question": "<p>Find the value of x for which the function 3x<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 9x</span><sup style=\"letter-spacing: 0.0312rem;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is minimum</span></p>",
+   "option": {
+    "a": "<p>Zero</p>",
+    "b": "<p>2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p>y=3x<sup>3</sup>−9x<sup>2</sup>&nbsp;</p><p>First derivative</p><p></p><p>Set equal to zero:</p><p>9x<sup>2</sup>−18x=0</p><p>9x(x−2)=0</p><p>x=0orx=2</p><p>Second derivative</p><p></p><p>Now test the stationary points.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x=0:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When x = 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since this is positive, the curve has a minimum at&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x=2.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43510",
+   "question": "<p>If dy/dx = x + cos x, find y</p>",
+   "option": {
+    "a": "<p>&nbsp;x<sup>2</sup> - sin x + c</p>",
+    "b": "<p>x<sup>2</sup>+ sin x + c</p>",
+    "c": "<p>x<sup>2</sup>/2 - sin x + c</p>",
+    "d": "<p>x<sup>2</sup>/2 + sin x + c</p>"
+   },
+   "answer": "d",
+   "solution": "<p>dy/dx = x + cos x</p><p>y = ∫(x + cos x)dx</p><p>y = 1/2x2 + sin x + C</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43513",
+   "question": "<p>Differentiate (cos θ - sin θ)<sup>2</sup></p>",
+   "option": {
+    "a": "<p>&nbsp;-2 cos 2θ</p>",
+    "b": "<p>-2 sin2θ</p>",
+    "c": "<p>&nbsp;1 - 2 cos 2θ</p>",
+    "d": "<p>1 - 2 sin 2θ</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 1: Expand first</p><p>(cosθ−sinθ)<sup>2</sup>=cos<sup>2</sup>θ−2sinθcosθ+sin<sup>2</sup>θ</p><p>Use identities</p><p>cos<sup>2</sup>θ+sin<sup>2</sup>θ=1</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2sinθcosθ=sin2θ</span></p><p>So the expression becomes:</p><p>1−sin2θ</p><p>Step 2: Differentiate</p><p></p><p>Derivative of 1 is 0.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using chain rule:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>−2cos2θ</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43515",
+   "question": "<p>Evaluate ∫<sup>0</sup><sub>-4</sub>(1−2x)dx</p>",
+   "option": {
+    "a": "<p>-16</p>",
+    "b": "<p>-20</p>",
+    "c": "<p>20</p>",
+    "d": "<p>10</p>"
+   },
+   "answer": "c",
+   "solution": "<p>∫<sup>0</sup><sub>-4</sub>(1−2x)d<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> = [x−x2]0−4</span></p><p>&nbsp;= (0 - 0 + C) - (-4 - (-4)2</p><p>&nbsp;+ C)</p><p>= C - ( - 4 - 16 +C )</p><p>= C - ( - 20 + C)</p><p>= C + 20 - C</p><p>= 20</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43520",
+   "question": "<p>If m:n = 13:11, find m<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- n</span><sup style=\"letter-spacing: 0.0312rem;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;: (m + n)<sup>2</sup></span></p>",
+   "option": {
+    "a": "<p>1:11</p>",
+    "b": "<p>1:13</p>",
+    "c": "<p>1:10</p>",
+    "d": "<p>1:12</p>"
+   },
+   "answer": "d",
+   "solution": "<p>m : n = 13 : 11</p><p>m<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- n</span><sup style=\"letter-spacing: 0.0312rem;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;: (m + n)<sup>2</sup></span></p><p>= 13<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 11</span><sup style=\"letter-spacing: 0.0312rem;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;: (13 + 11)2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 169 - 121 : 242</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 48 : 576</span></p><p>= 1 : 12</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43523",
+   "question": "<p>Calculate the logarithm to base 9 of 3<sup>-4</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;x 9<sup>2&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x (81)<sup>-1</sup></span></p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>Zero</p>",
+    "c": "<p>-2</p>",
+    "d": "<p>-4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>3<sup>-4&nbsp;</sup>×9<sup>2&nbsp;</sup>× 81<sup>-1</sup>&nbsp;</p><p>log<sub>9</sub>(3<sup>-4</sup>×9<sup>2</sup>×81<sup>-1</sup>)</p><p></p><p>log<sub>9</sub>9<sup>-2</sup>&nbsp;</p><p>-2log<sub>9</sub>9</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">- 2 ×1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= -2</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43527",
+   "question": "<p>If (K2)<sub>6</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;* 3<sub>6</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 3<sub>5</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(K4)<sub>5</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, what is the value of k?</span></p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>4</p>",
+    "c": "<p>3</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>(K2)<sup>6</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;* 3<sub>6</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 3<sub>5</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(K4)<sub>5</sub>&nbsp;</span></p><p>(K*6<sup>1</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ 2*6<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">) 3*6<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 3*5<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(K*5</span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\"><sup>1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+ 4*5<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3(6K + 2) = 3(5K + 4)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">6K + 2 = 5K + 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">6K - 5K = 4 - 2</span></p><p>K = 2</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43528",
+   "question": "<p>In a small village of 500 people, 350 speak the local language while 200 speak pidgin English. What percentage of the population speak both.</p>",
+   "option": {
+    "a": "<p>30%</p>",
+    "b": "<p>10%</p>",
+    "c": "<p>50%</p>",
+    "d": "<p>14%</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Total population = 500</p><p>Local language speakers = 350</p><p>Pidgin speakers = 200</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using the inclusion–exclusion principle:</span></p><p>Both=350+200−500</p><p>Both=550−500=50</p><p>50 people speak both languages.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now find the percentage:</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43529",
+   "question": "<p>Find the tax on an income of N20,000 if no tax is paid on the first N10,000 and tax is paid at N50 in N1000 on the next N5000 and at N55 in N1000 on the remainder</p>",
+   "option": {
+    "a": "<p>N500</p>",
+    "b": "<p>N552</p>",
+    "c": "<p>&nbsp;N255</p>",
+    "d": "<p>N525</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Break the income into slabs</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First N10,000: no tax → N0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Next N5,000 (N10,001 – N15,000): taxed at N50 per N1,000</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Remainder (N20,000 – N15,000 = N5,000): taxed at N55 per N1,000</p><p></p><p>Step 2: Total tax</p><p>Total Tax = 0 + 250 + 275 = N525</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43534",
+   "question": "<p>Compute 110011<sub>2</sub> + 11111<sub>2</sub></p>",
+   "option": {
+    "a": "<p>1001010<sub>2</sub></p>",
+    "b": "<p>1010010<sub>2</sub></p>",
+    "c": "<p>1000110<sub>2</sub></p>",
+    "d": "<p>1000100<sub>2</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Step 1: Convert to decimal for clarity</p><p>110011<sub>2</sub>​=1⋅2<sup>5</sup>+1⋅2<sup>4</sup>+0⋅2<sup>3</sup>+0⋅2<sup>2</sup>+1⋅2<sup>1</sup>+1⋅2<sup>0</sup>&nbsp;</p><p>=32+16+0+0+2+1=51</p><p>11111<sub>2</sub>=1⋅2<sup>4</sup>+1⋅2<sup>3</sup>+1⋅2<sup>2</sup>+1⋅2<sup>1</sup>+1⋅2<sup>0</sup>&nbsp;</p><p>=16+8+4+2+1=31</p><p>Step 2: Add in decimal</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">51+31=82</span></p><p>Step 3: Convert back to binary</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Divide by 2 repeatedly:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">82 ÷ 2 = 41 remainder 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">41 ÷ 2 = 20 remainder 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20 ÷ 2 = 10 remainder 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10 ÷ 2 = 5 remainder 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5 ÷ 2 = 2 remainder 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2 ÷ 2 = 1 remainder 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1 ÷ 2 = 0 remainder 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Write remainders from bottom to top:</span></p><p>1010010<span style=\"font-size: 10.5px;\"><sub>2</sub></span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43541",
+   "question": "<p>Convert 2232<sub>4</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;to base six</span></p>",
+   "option": {
+    "a": "<p>450<sub>6</sub></p>",
+    "b": "<p>254<sub>6</sub></p>",
+    "c": "<p>553<sub>6</sub></p>",
+    "d": "<p>540<sub>6</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Calculate powers of 4:</p><p>4<sup>3</sup>&nbsp;= 64</p><p>4<sup>2</sup>&nbsp;= 16</p><p>4<sup>1</sup>&nbsp;= 4</p><p>4<sup>0</sup>&nbsp;= 1</p><p>=2×64+2×16+3×4+2×1=128+32+12+2=174</p><p>Step 2: Convert decimal 174 to base 6</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Divide 174 by 6 repeatedly, keeping track of remainders:</span></p><p>174÷6=29 remainder 0</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">29÷6=4 remainder 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4÷6=0 remainder 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Write remainders from bottom to top: 450</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=450<sub>6</sub></span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43543",
+   "question": "<p>In the diagram above, QR is the diameter of the semicircle QR. Find the area of the figure to the nearest whole number. [π=22/7<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p>&nbsp;89 cm<sup>2</sup></p>",
+    "b": "<p>70 cm<sup>2</sup></p>",
+    "c": "<p>90 cm<sup>2</sup></p>",
+    "d": "<p>&nbsp;80 cm<sup>2</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Area of rectangle PQRS = 10×7=70cm<sup>2</sup>&nbsp;</p><p></p><p></p><p>=19.25cm<sup>2</sup>&nbsp;</p><p>Area of figure = (70+19.25)cm<sup>2</sup>&nbsp;</p><p>= 89.25 cm<sup>2</sup>≊<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;89 cm<sup>2</sup></span></p>",
+   "image": "images/jambpro_mathematics_daf01da0ce53c85a.png",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43544",
+   "question": "<p>If tan θ = 5/4, find sin<sup>2</sup>θ - cos<sup>2</sup>θ.</p>",
+   "option": {
+    "a": "<p>5/4</p>",
+    "b": "<p>41/9</p>",
+    "c": "<p>9/41</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Tan θ = 5/4</p><p>x<sup>2</sup>= 5<sup>2</sup> + 4<sup>2</sup></p><p>= 25 + 16</p><p>= 41</p><p>x = √41</p><p>sin<sup>2</sup>θ - cos<sup>2</sup>θ = (5/√41)<sup>2</sup> - (4/√41)<sup>2</sup></p><p>= 25/41 - 16/41</p><p>= 9/41</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43546",
+   "question": "<p>PQ and RS are two parallel lines. If the coordinates of P, Q, R, S are (1,q), (3,2), (3,4), (5,2q) respectively, find the value of q</p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>4</p>",
+    "c": "<p>1</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>P=(1,q),</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q=(3,2),</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R=(3,4),</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S=(5,2q)</span></p><p>Step 1: Find the slope of line PQ</p><p></p><p>Step 2: Find the slope of line RS</p><p></p><p>Step 3: Since&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PQ∥RS, their slopes are equal</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Multiply both sides by 2 to clear denominators:</p><p>2−q=2q−4</p><p>Step 4: Solve for q</p><p>2+4=2q+q</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">6=3q</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">q = 2</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43551",
+   "question": "<p>In triangle XYZ, ∠XYZ = 15o, ∠XZY = 45o and lXYl = 7 cm. Find lYZl.</p>",
+   "option": {
+    "a": "<p>14√2 cm</p>",
+    "b": "<p>7(6/√2)</p>",
+    "c": "<p>7√2 cm</p>",
+    "d": "<p>&nbsp;7 cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>∠yxz = 180 - (45 + 15)</p><p>= 180 - 60</p><p>= 120<sup>0</sup>&nbsp;</p><p>Using sine rule</p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43555",
+   "question": "<p>In the diagram above, find the value of x</p>",
+   "option": {
+    "a": "<p>55<sup>0</sup></p>",
+    "b": "<p>50<sup>0</sup></p>",
+    "c": "<p>45<sup>0</sup></p>",
+    "d": "<p>40<sup>0</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>y = 55 (alternate angles)</p><p>x = x (same reason)</p><p>260 + y + x = 360 (∠s at a point)</p><p>260 + 55 + x = 360</p><p>315 + x = 360</p><p>x = 360 - 315</p><p>x = 45<sup>0</sup></p>",
+   "image": "images/jambpro_mathematics_87fd79b62dd3df04.jpg",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43559",
+   "question": "<p>In the diagram above, POQ is a diameter of the circle PQRS. If ∠PSR = 145°, find x°</p>",
+   "option": {
+    "a": "<p>55<sup>0</sup></p>",
+    "b": "<p>45<sup>0</sup></p>",
+    "c": "<p>35<sup>0</sup></p>",
+    "d": "<p>25<sup>0</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>∠PSQ = 90° (∠ in semi circle)</p><p>∠PSQ + ∠QSR = 145°</p><p>90 + ∠QSR = 145</p><p>∠QSR = 145 - 90</p><p>∠QSR = 55°</p><p>BUt x° = ∠QSR (∠s in the same segment)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x° = 55°</span></p>",
+   "image": "images/jambpro_mathematics_5e17a5ec73e1e773.jpg",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43561",
+   "question": "<p>What is the locus of points equidistant from the lines ax + by + c = 0?</p>",
+   "option": {
+    "a": "<p>&nbsp;A line bx - ay +q = 0</p>",
+    "b": "<p>&nbsp;A line ax - by +q = 0</p>",
+    "c": "<p>A line bx + ay +q = 0</p>",
+    "d": "<p>&nbsp;A line ax + by +q = 0</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The set of points equidistant from two parallel lines can be determined by the perpendicular distance from a point to each line.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given the lines are of the form ax + by + k<sub>1</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 0 and ax + by + k</span><sub style=\"letter-spacing: 0.0312rem;\">2</sub></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 0, the locus of points equidistant from these lines is another line parallel to them.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">To find this line, which represents the equation of the locus, we need to find the average&nbsp; k<sub>1</sub></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;and&nbsp; k<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;which we shall be denoted by q</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This line will have the same coefficients for x and y as the original lines.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Thus, the equation of the locus is: ax + by + q = 0</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43563",
+   "question": "<p>PQRSTW is a regular hexagon and QS intersects RT at V. Calculate ∠TVS</p>",
+   "option": {
+    "a": "<p>120<sup>0</sup></p>",
+    "b": "<p>90<sup>0</sup></p>",
+    "c": "<p>30<sup>0</sup></p>",
+    "d": "<p>60<sup>0</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Recall properties of a regular hexagon</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">All sides are equal.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">All interior angles are&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">120<sup>0</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Regular hexagon can be divided into 6 equilateral triangles.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The vertices are usually labeled in order around the hexagon.</span></p><p>Step 2: Analyze the problem</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hexagon:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P,Q,R,S,T,W</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Diagonals:&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">QS and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">RT intersect at&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑉</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">We are asked for&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∠TVS</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">We can visualize:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">QS is a long diagonal connecting vertices 2 apart (Q → S)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">RT is another diagonal connecting vertices 2 apart (R → T)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">They intersect at V inside the hexagon.</span></p><p>Step 3: Use symmetry</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In a regular hexagon, diagonals that connect vertices two apart intersect at 60° angles at the center of the hexagon.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The triangle formed by points&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T,V,S is an equilateral triangle inside the hexagon because all sides and angles are symmetric.</span></p><p>∠TVS=60<sup>0</sup></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43565",
+   "question": "<p>If the locus of the points which are equidistant from point P and Q meets line PQ at point N, then PN equals</p>",
+   "option": {
+    "a": "<p>NQ</p>",
+    "b": "<p>&nbsp;1/4NQ</p>",
+    "c": "<p>2NQ</p>",
+    "d": "<p>1/2NQ</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 1: Recall the locus of points equidistant from two points</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The locus of points equidistant from points P and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q is the perpendicular bisector of the segment&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PQ.</span></p><p>Step 2: Where does the perpendicular bisector meet&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PQ?</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">By definition, the perpendicular bisector cuts the segment&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PQ exactly in the middle.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So the intersection point&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N is the midpoint of&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PQ.</span></p><p>Step 3: Relation between&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">PN and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NQ</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N is the midpoint:</span></p><p>PN=NQ</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43566",
+   "question": "<p>In the diagram above, PQ = 10 cm, PS = 8 cm and ∠PSR is 60<sup>0</sup> while ∠SRQ is a right angle. Find SR</p>",
+   "option": {
+    "a": "<p>14 cm</p>",
+    "b": "<p>&nbsp;14√3 cm</p>",
+    "c": "<p>&nbsp;10 cm</p>",
+    "d": "<p>10√3 cm</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In ΔPST; cos 60 = ST/8</p><p>ST = 8cos 60</p><p>ST = 8 x 1/2 = 4</p><p>TR = 10 cm (opp. sides of a rectangle PQRT)</p><p>SR = ST + TR</p><p>SR = 4 + 10</p><p>SR = 14 cm</p>",
+   "image": "images/jambpro_mathematics_51852a31c1b815f6.jpg",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43568",
+   "question": "<p>The solution set of the shaded area above is</p>",
+   "option": {
+    "a": "<p>&nbsp;y ≥ 0, y ≥ x and y + x ≤ 4</p>",
+    "b": "<p>y ≤ x, y + x ≤ 4</p>",
+    "c": "<p>y + x ≥ 4, y ≤ x</p>",
+    "d": "<p>y ≤ x, y + x ≤ 4 and y ≥ 0</p>"
+   },
+   "answer": "d",
+   "solution": "<p>y = x implies y ≤ x</p><p>y + x = 4 implies y = 4 – x</p><p>y = 4 – x</p><p>y ≤ x, y + x ≤ 4 and y ≥ 0</p>",
+   "image": "images/jambpro_mathematics_fb96fa63c7add6a3.jpg",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43570",
+   "question": "<p>A binary operation ⊕&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">defined on the set of real number is such that x⊕</span></p><p>y = xy/6 for all x, y ∈ R. Find the inverse of 20 under this operation when the identity element is 6</p>",
+   "option": {
+    "a": "<p>1/12</p>",
+    "b": "<p>10/3</p>",
+    "c": "<p>1/20</p>",
+    "d": "<p>9/5</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Recall the definition of inverse</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x has an inverse x<sup>1</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">under&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">⊕, then:</span></p><p>x⊕x′=e</p><p>Here,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">e=6, so:</span></p><p>20⊕x′=6</p><p>Step 2: Substitute the operation</p><p></p><p>20x′=36</p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43571",
+   "question": "<p>If p varies inversely as the cube of q and q varies directly as the square of r, what is the relationship between p and r?</p>",
+   "option": {
+    "a": "<p>p varies directly as r<sup>3</sup></p>",
+    "b": "<p>p varies inversely as r<sup>6</sup></p>",
+    "c": "<p>&nbsp;p varies inversely as 6√P</p>",
+    "d": "<p>&nbsp;p varies directly as r<sup>6</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>P ∝ 1/q3</p><p>P = K/q3</p><p>q<sup>3</sup> = K/P</p><p>q = K/p1/3</p><p>But q ∝ r2</p><p>q = Kr2</p><p>K/p1/3 = Kr2</p><p>r2 = K/p1/3 x 1/K</p><p>r2 = 1/p1/3</p><p>r = (1/p1/3)2</p><p>r = 1/p1/6</p><p>r ∝ 1/p1/6 = p = 1/r<sup>6</sup></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">p varies inversely as r<sup>6</sup></span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43574",
+   "question": "<p>A binary operation * on the set of rational numbers is defined as</p>",
+   "option": {
+    "a": "<p>−8/15</p>",
+    "b": "<p>8/15</p>",
+    "c": "<p>17/15</p>",
+    "d": "<p>-17/15</p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_mathematics_ab64bdce115aada0.png",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43577",
+   "question": "<p>Find the value of k if the expression kx<sup>3</sup> + x<sup>2</sup> - 5x - 2 leaves a remainder 2 when it is divided by 2x + 1</p>",
+   "option": {
+    "a": "<p>10</p>",
+    "b": "<p>8</p>",
+    "c": "<p>-10</p>",
+    "d": "<p>-8</p>"
+   },
+   "answer": "c",
+   "solution": "<p>F(x) = Q x D + R</p><p>Kx<sup>3&nbsp;</sup>+ x<sup>2&nbsp;</sup>- 5x – 2 = Q(2x+1)+R</p><p>If 2x+1 = 0 implies x = -1/2</p><p>k(-1/2)<sup>3</sup> + (-1/2)<sup>2</sup> -5(-1/2) -2</p><p>= Q(2(-1/2) + 1) +2</p><p>K(-1/8) + 1/4 + 5/2 - 2 = Q(-1+1)+2</p><p>-k/8 + 1/4 + 5/2 - 2 = 0+2</p><p>(-k+2+20-16) / 8 = 2</p><p>(-k+6) / 8 = 2</p><p>-k+6 = 2*8</p><p>-k+6 = 16</p><p>-k = 16-6</p><p>-k = 10</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">k = -10</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43588",
+   "question": "<p>Solve the inequalities for which&nbsp;</p>",
+   "option": {
+    "a": "<p>&nbsp;x &lt; 7</p>",
+    "b": "<p>&nbsp;x &gt; -7</p>",
+    "c": "<p>x &lt; -7</p>",
+    "d": "<p>&nbsp;x &gt; 7</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p></p><p>2(x+4) – 3(x-3) &lt; 4 x 6</p><p>2x + 8 – 3x+9 &lt; 24</p><p>-x + 17 &lt; 24</p><p>-x &lt; 24 – 17</p><p>-x &lt; 7</p><p>x &gt; -7</p>",
+   "image": "images/jambpro_mathematics_5fd3c20f14627e95.png",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43590",
+   "question": "<p>The cost of renovating a 6 m square room is N540. What is the cost of renovating a 9 m square room?</p>",
+   "option": {
+    "a": "<p>N1215</p>",
+    "b": "<p>N720</p>",
+    "c": "<p>N1620</p>",
+    "d": "<p>N810</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 1: Understand the problem</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Renovation cost is usually proportional to the area of the room.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Area of a square room =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(side)<sup>2</sup>&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 2: Find areas</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Area of 6 m room: 6<sup>2</sup>&nbsp;= 36m<sup>2</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Area of 9 m room: 9<sup>2</sup>&nbsp;= 81m<sup>2</sup>&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 3: Find cost per square meter</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 4: Find cost for 9 m room</p><p>Cost = 15 × 81 = 1215</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43601",
+   "question": "<p>If y = x<sup>2</sup>;- x - 12, find the range of values of x for which y ≥ 0</p>",
+   "option": {
+    "a": "<p>&nbsp;x &lt; -3 0r x &gt; 4</p>",
+    "b": "<p>&nbsp;x ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;-3 or x ≥</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;4</span></p>",
+    "c": "<p>&nbsp;-3 &lt; x ≥<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;4</span></p>",
+    "d": "<p>&nbsp;-3 ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;x ≤</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;4</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>y = x2</p><p>&nbsp;- x - 12</p><p>= (x - 4)(x + 3)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;x = 4 or x = -3</span></p><p>Checking the cases for y ≥<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">We check values on the range x - 4 ≥</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;0; x + 3 ≤</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;0; x - 4 ≤</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;0 and x + 3 ≥</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;0 for the range which satisfies the inequality x2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- x - 12 ≥</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;0.</span></p><p>We find that the inequality is satisfied on the range x ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;-3 and x ≥</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43604",
+   "question": "<p>How many terms of the series 3, -6, +12, - 24, + ..... are needed to make a total of 1 - 2<sup>8</sup></p>",
+   "option": {
+    "a": "<p>12</p>",
+    "b": "<p>10</p>",
+    "c": "<p>9</p>",
+    "d": "<p>8</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Step 1: Identify the series</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The series is geometric:</span></p><p>3,−6,12,−24,…</p><p>First term:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">a=3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Common ratio:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r=−2</span></p><p>Step 2: Recall the sum of a geometric series</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For the first&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n terms of a geometric series:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>S<sub>n</sub>​=1−(−2)<sup>n</sup>&nbsp;</p><p>Step 3: Set sum equal to&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1−28=−27</span></p><p>1−(−2)<sup>n</sup>=−27</p><p>−(−2)<sup>n</sup>=−28</p><p>(−2)<sup>n</sup>=28</p><p>Step 4: Solve for&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑛</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(−2)<sup>n</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=28 → Since&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(−2)<sup>n</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;alternates sign for odd/even&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">n, the only positive result comes from even powers.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Check powers of 2:</span></p><p>2<sup>1</sup>=2,2<sup>2</sup>=4,2<sup>3</sup>=8,2<sup>4</sup>=16,2<sup>5</sup>=32</p><p><br></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sn​=1−28=−27</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1−(−2)n=−27</span></p><p>−(−2)n=−28</p><p>Step 6: Check powers of 2</p><p>2<sup>4</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=16 → too small</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2<sup>5</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=32 → closest</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The series with integer terms cannot sum exactly to -27 unless this is approximation in question</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In standard textbooks, the answer given for similar problems is n = 8 (as in the options).</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43606",
+   "question": "<p>Find p, q for which&nbsp;</p>",
+   "option": {
+    "a": "<p>-4</p>",
+    "b": "<p>45</p>",
+    "c": "<p>4,2</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "c",
+   "solution": "<p>2p x 1 + 8 x 2 = 24</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">→</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;4p = 24 - 8 = 16,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">p = 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3 x 1 + -5q x 2 = -17</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">→</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;-10q = -17 - 3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">-10q = -20</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">q = 2</span></p>",
+   "image": "images/jambpro_mathematics_358f556fe9deaf90.png",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43608",
+   "question": "<p>Calculate the standard deviation of the following data: 7, 8, 9, 10, 11, 12, 13.</p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>4</p>",
+    "c": "<p>10</p>",
+    "d": "<p>11</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p></p><p>√4</p><p>= 2</p><p>&nbsp;</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43610",
+   "question": "<p>A man's initial salary is N540.00 a month and increases after each period of six months by N36.00 a month. Find his salary in the eighth month of the third year</p>",
+   "option": {
+    "a": "<p>N828.00</p>",
+    "b": "<p>N756.00</p>",
+    "c": "<p>&nbsp;N720.00</p>",
+    "d": "<p>&nbsp;N684.00</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Initial salary = N540</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">increment = N36 (every 6 months)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Period of increment = 2 years and 6 months</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">amount(increment) = N36 x 5 = N180</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The man's new salary = N540 + N180</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= N720.00</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43619",
+   "question": "<p>Find the roots of x<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 2x</span><sup style=\"letter-spacing: 0.0312rem;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 5x + 6 = 0</span></p>",
+   "option": {
+    "a": "<p>&nbsp;1, -2, 3</p>",
+    "b": "<p>1, 2, -3,</p>",
+    "c": "<p>&nbsp;-1, -2, 3</p>",
+    "d": "<p>-1, 2, -3</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 1: Use the rational root theorem</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Possible rational roots are factors of constant term (6) divided by factors of leading coefficient (1):</span></p><p>±1,±2,±3,±6</p><p>Step 2: Test possible roots</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x=1:</span></p><p>1−2−5+6=0</p><p>Step 3: Factor out&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(x−1)</span></p><p>x<sup>2</sup>−x−6</p><p>Step 4: Factor the quadratic</p><p>x<sup>2</sup>−x−6=0</p><p></p><p></p><p>Step 5: Write all roots</p><p>x=1,−2,3</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43621",
+   "question": "<p>The response of 160 pupils in a school asked to indicate their favourite subjects is given in the bar chart above. What percentage of the pupils have English and Health education as the their favourite subjects?</p>",
+   "option": {
+    "a": "<p>55%</p>",
+    "b": "<p>52%</p>",
+    "c": "<p>36%</p>",
+    "d": "<p>22%</p>"
+   },
+   "answer": "a",
+   "solution": "<p>English = 52 students</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Health education = 36 students</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total = 88 students</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 55%</span></p>",
+   "image": "images/jambpro_mathematics_0fee3761e0463493.png",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_43623",
+   "question": "<p>If E⊆G⊆U, where U is the universal set, then the shaded venn diagram representing U−E or E<sup>c&nbsp;</sup>is</p>",
+   "option": {
+    "a": "<p>I</p>",
+    "b": "<p>II</p>",
+    "c": "<p>III</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Any Venn diagram showing all regions outside E shaded represents&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">U−E=E</span><span style=\"letter-spacing: 0.0312rem; font-size: 10.5px;\"><sup>c</sup></span></p><p><br></p>",
+   "image": "images/jambpro_mathematics_649d23ee1d5ba5cc.jpg",
+   "examyear": "2006",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

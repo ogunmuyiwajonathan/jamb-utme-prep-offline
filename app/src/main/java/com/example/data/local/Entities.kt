@@ -40,6 +40,19 @@ data class QuestionEntity(
         "d" -> optionD
         else -> ""
     }
+
+    /**
+     * Mirrors the SQL usable-question predicate in [QuestionSqlPredicate]: every
+     * option must contain visible text and the answer key must be A–D. The SQL
+     * predicate strips ASCII space/tab/LF/CR; Kotlin's isNotBlank also rejects
+     * other Unicode whitespace, so Kotlin is the stricter mirror.
+     */
+    fun isUsableForStudents(): Boolean {
+        val answer = correctOption.trim().lowercase()
+        return optionA.isNotBlank() && optionB.isNotBlank() &&
+            optionC.isNotBlank() && optionD.isNotBlank() &&
+            (answer == "a" || answer == "b" || answer == "c" || answer == "d")
+    }
 }
 
 @Entity(

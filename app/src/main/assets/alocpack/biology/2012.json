@@ -2,7 +2,7 @@
  "subject": "biology",
  "year": 2012,
  "fetchedAt": "2026-12-02T11:04:40.154647+00:00",
- "count": 39,
+ "count": 61,
  "data": [
   {
    "id": "3d753380-55df-48ce-9659-cf5ede3f36ba",
@@ -627,6 +627,358 @@
    "examyear": "2012",
    "subject": "biology",
    "section": ""
+  },
+  {
+   "id": "jambpro_biology_22327",
+   "question": "<p>Which of the following is the most advanced in the evolutionary trends of animals?</p>",
+   "option": {
+    "a": "<p>Liverfluke</p>",
+    "b": "<p>Earthworm</p>",
+    "c": "<p>Snail</p>",
+    "d": "<p>Cockroach</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The evolutionary advancement of animals can generally be considered in terms of complexity in structure and function,</p><p> especially with regard to body organization, development, and differentiation of tissues.</p><p>Cockroaches, which are insects (arthropods), show a higher degree of organizational complexity including a segmented body with specialized parts, </p><p>a well-developed nervous system, and advanced sensory organs. </p><p>They also exhibit complex behaviors such as social interactions and adaptive responses to the environment.</p><p>Therefore, among the options given, cockroaches are the most advanced in terms of evolutionary trends,</p><p> exhibiting higher levels of body organization, physiological complexity, and behavioral sophistication.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22329",
+   "question": "<p>Plants that shows secondary growth are usually found among the&nbsp;</p>",
+   "option": {
+    "a": "<p>Thallophytes</p>",
+    "b": "<p>Pteridophytes</p>",
+    "c": "<p>Monocotyledons</p>",
+    "d": "<p>Dicotyledons</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Secondary growth refers to the increase in thickness or girth of plants, which is mainly due to the activity of the vascular cambium and cork cambium. This process allows plants to produce wood and become thicker over time.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Dicotyledons (group D), on the other hand, include many trees and shrubs which typically have a vascular cambium that contributes to secondary growth, resulting in the formation of wood and thickened stems.</span><br></p><p>Dicotyledons are typically the plants that show secondary growth.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22338",
+   "question": "<p>Countershading is an adaptive feature that enables animals to</p>",
+   "option": {
+    "a": "<p>Fight enemies</p>",
+    "b": "<p>Remain undetected</p>",
+    "c": "<p>Warn enemies</p>",
+    "d": "<p>Attract mates</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Countershading is a type of camouflage that many animals have, where their underside is lighter than their topside. </p><p>This gradient of coloration helps them blend into their surroundings by reducing shadows and creating a more uniform appearance</p><p> making them harder to detect by predators or prey.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22339",
+   "question": "<p>Which of the following plant structures lacks a waterproof cuticle?</p>",
+   "option": {
+    "a": "<p>Leaf</p>",
+    "b": "<p>Stem</p>",
+    "c": "<p>Root</p>",
+    "d": "<p>Shoot</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Roots typically lack a waterproof cuticle, which is a waxy layer found on other plant parts such as leaves and stems.</p><p>The cuticle's primary function is to prevent water loss through evaporation. Since roots function mainly in water absorption from the soil, they do not require this protective layer. </p><p>Instead, roots are adapted to facilitate the uptake of water and nutrients.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22340",
+   "question": "<p>In the mammalian male reproductive system, the part that serve as the passage for both the urine and semen is the&nbsp;</p>",
+   "option": {
+    "a": "<p>Urethra</p>",
+    "b": "<p>Ureter</p>",
+    "c": "<p>Bladder</p>",
+    "d": "<p>Seminal vesicle</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The urethra in males serves a dual function as it is the passage through which both urine and semen are expelled from the body. </p><p>The urethra extends from the bladder to the external urethral orifice at the tip of the penis. </p><p>Urine is produced in the kidneys, stored in the bladder, and travels through the urethra during urination. </p><p>During ejaculation, semen, which includes sperm from the testes and fluids from the seminal vesicles, prostate gland, and other glands, </p><p>also travels through the urethra to the outside. </p><p>The urethra is the only part of the male reproductive system that carries both urine and semen, distinguishing it from the ureter (which carries urine from the kidneys to the bladder),</p><p> the bladder (which stores urine), and the seminal vesicle (which produces seminal fluid to be added to sperm).<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22341",
+   "question": "<p>In plants, which of the following is required in minute qualities for growth</p>",
+   "option": {
+    "a": "<p>Copper</p>",
+    "b": "<p>Potassium</p>",
+    "c": "<p>Phosphorous</p>",
+    "d": "<p>Sodium</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Copper is required by plants in very small amounts and is considered a micronutrient.</p><p> It plays a key role in several plant processes, including photosynthesis, enzyme activity, and chlorophyll synthesis. </p><p>Even though it is needed in only trace amounts, copper is essential for proper plant growth and development.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22343",
+   "question": "<p>Which of the following organism is both parasitic and autotrophic?<br></p>",
+   "option": {
+    "a": "<p>Sundew</p>",
+    "b": "<p>Loranthus</p>",
+    "c": "<p>Rhizopus</p>",
+    "d": "<p>Tapeworm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Loranthus is a type of mistletoe and is known to be both parasitic and autotrophic.</p><p> As a parasitic plant, Loranthus attaches itself to the branches of other trees and extracts water and nutrients from its host. </p><p>However, it also has chlorophyll, which enables it to perform photosynthesis, thus making it autotrophic as well. </p><p>This dual ability allows Loranthus to produce its own food through photosynthesis while still relying on its host for other nutritional needs.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22347",
+   "question": "<p>Which of the following is involved in secondary thickening in plants ?<br></p>",
+   "option": {
+    "a": "<p>Collenchyma and xylem cells</p>",
+    "b": "<p>Vascular cambium and&nbsp;<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Collenchyma</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">&nbsp;cells</span></p>",
+    "c": "<p>Vascular cambium and cork cambium<span style=\"letter-spacing: 0.4992px;\"></span><br></p>",
+    "d": "<p>&nbsp;Cork cambium and sclerenchyma<br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Secondary thickening in plants refers to the process by which plants increase in girth (thickness) due to the activity of secondary meristems. </p><p>process primarily involves the formation of secondary vascular tissues (secondary xylem and secondary phloem) and additional protective tissues.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Vascular cambium: This is a layer of meristematic cells located between the primary xylem and primary phloem.</span></p><p>It is responsible for producing secondary xylem (wood) inward and secondary phloem outward. </p><p>This contributes significantly to the increase in the thickness of the stems and roots.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cork cambium, </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This secondary meristem lies towards the outer side of the stem and root. It produces cork outwardly, </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">which replaces the epidermis with a thicker, protective layer as the stem or root expands.</span></p><p> This helps in protection and waterproofing.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22350",
+   "question": "<p>The autonomic nervous system consists of neutrons that controls the&nbsp;<br></p>",
+   "option": {
+    "a": "<p>Voluntary muscles</p>",
+    "b": "<p>Heart beat</p>",
+    "c": "<p>Tongue</p>",
+    "d": "<p>Hands</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The autonomic nervous system (ANS) is a component of the peripheral nervous system that regulates involuntary physiological processes including heart rate, digestion, respiratory rate, pupillary response, urination, and sexual arousal. </p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This system operates automatically (autonomously), without conscious oversight, and is primarily responsible for controlling functions over which an individual has less voluntary control, such as the beating of the heart.</span></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22351",
+   "question": "<p>Plant of temperate origin can be grown tropical areas in the vegetation zone of the&nbsp;<br></p>",
+   "option": {
+    "a": "<p>Rain forest</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Guinea savanna</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Sudan savanna</span><br></p>",
+    "d": "<p>Montane forest</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Montane forests are found in mountainous areas, which provide a cooler climate than the surrounding lowlands. </p><p>This cooler environment is more similar to temperate climates,</p><p> making it conducive for plants originally from temperate regions to survive and grow. </p><p>These forests typically have cooler temperatures and higher rainfall,</p><p> which can mimic the conditions of a temperate climate more closely than the other listed vegetation zones.</p><p> Rainforests, Guinea savanna, and Sudan savanna are generally too warm and may not provide the seasonal variability that temperate plants might require.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22357",
+   "question": "<p>The presence of stilt roots, pneumatophores, sunken stomata and salt glands are adaptive features of plant found in the&nbsp;<br></p>",
+   "option": {
+    "a": "<p>Tropical rainforest</p>",
+    "b": "<p>Mangrove swamps</p>",
+    "c": "<p>Grassland</p>",
+    "d": "<p>Montane forest</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Stilt roots help mangrove trees stand firm in the soft, unstable sediments of coastal areas.</p><p>Pneumatophores are specialized aerial roots that allow the plant to breathe in oxygen even when the soil is waterlogged.</p><p>Sunken stomata help in reducing water loss through transpiration, which is crucial in saline environments like those found in mangrove swamps.</p><p>Salt glands enable these plants to excrete excess salt absorbed from their salty water environment, which is typical of mangrove ecosystems.</p><p>These adaptations are specifically suited to the challenging conditions of mangrove swamps, where water can be both abundant and saline, and the soil can be low in oxygen.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22358",
+   "question": "<p>Which of the following animals can exist solely on the water they get from food and metabolic reactions<br></p>",
+   "option": {
+    "a": "<p>Forest arboreal dwellers</p>",
+    "b": "<p>Desert dwellers</p>",
+    "c": "<p>Forest ground dwellers</p>",
+    "d": "<p>Rainforest dwellers</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Desert-dwelling animals are often adapted to survive in arid environments where water is scarce. </p><p>Many of these animals have evolved to minimize water loss and can obtain all the water they need through their diet and the metabolic breakdown of their food. </p><p>For example, some small rodents, reptiles, and even large mammals in deserts may not drink water at all, </p><p>relying solely on the moisture contained in their food and the water produced internally from the metabolism of fats and carbohydrates. </p><p>This adaptation helps them thrive in environments where standing water is rarely available.</p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22363",
+   "question": "<p>The disease cause by waterborne pathogens include<br></p>",
+   "option": {
+    "a": "<p>Gonorrhea and poliomyelitis<br></p>",
+    "b": "<p>Typhoid and syphilis<br></p>",
+    "c": "<p>Tuberculosis and cholera<br></p>",
+    "d": "<p>Typhoid and cholera<br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Typhoid and cholera are both diseases caused by waterborne pathogens.</p><p> Typhoid fever is caused by the bacteria Salmonella typhi, which is transmitted through contaminated food and water.</p><p> Cholera is caused by the bacteria Vibrio cholerae, which is also primarily spread through water contaminated with the feces of an infected person.<br></p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_22365",
+   "question": "<p>A yellow maize is planted and all the fruit obtained are of yellow seeds. When the are cross-bred yellow seeds and white seeds are obtained in a ratio 3:1. The yellow seeds is said to be<br></p>",
+   "option": {
+    "a": "<p>Non-heritable<br></p>",
+    "b": "<p>Sex-linked<br></p>",
+    "c": "<p>A recessive trait<br></p>",
+    "d": "<p>A dominant trait<br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>When the yellow maize is crossed and the result is a 3:1 ratio of yellow seeds to white seeds, this is a classic Mendelian inheritance pattern. </p><p>The 3:1 ratio signifies that the yellow trait is dominant over the white trait. In genetic terms, if \"Y\" represents the yellow allele and \"y\" represents the white allele, the yellow maize plants likely have at least one dominant \"Y\" allele to express the yellow color. </p><p>The offspring ratio of 3 yellow to 1 white (YY or Yy vs. yy) indicates that yellow (Y) dominates over white (y) when present.</p>",
+   "image": null,
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_24989",
+   "question": "<p>The organelle responsible for heredity is labelled</p>",
+   "option": {
+    "a": "<p style=\"\">I</p>",
+    "b": "<p>II</p>",
+    "c": "<p>III</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The organelle responsible for heredity is the nucleus because it contains the cell's genetic material (DNA), </p><p>which carries the instructions for inheritance and directs all cellular activities.</p><p><br></p>",
+   "image": "images/jambpro_biology_8687e70ab9aa5bc3.jpg",
+   "examyear": "2012",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_24991",
+   "question": "<p>Transportation in the xylem is represented by</p><div><br></div>",
+   "option": {
+    "a": "<p>I</p>",
+    "b": "<p>II</p>",
+    "c": "<p>III</p>",
+    "d": "<p>IV</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Transportation in the xylem is represented by IV because the xylem is responsible for transporting water and minerals from the roots to the rest of the plant</p><p>and the arrows labeled IV show upward movement from the roots through the stem.</p>",
+   "image": "images/jambpro_biology_71fcfbb576e29595.jpg",
+   "examyear": "2012",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_24992",
+   "question": "<p>The arrow labelled \"ii\" represents the</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">release of oxygen</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">intake of carbon (IV) oxide</span><br></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">movement of photosynthates</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">movement of nutrients</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Arrow ii points outward from the leaf, so it shows a gas leaving: oxygen, the product of photosynthesis. The arrow pointing into the leaf is the intake of carbon (IV) oxide.</p>",
+   "image": "images/jambpro_biology_71fcfbb576e29595.jpg",
+   "examyear": "2012",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_24993",
+   "question": "<p>The developing embryo is usually contained in the part labelled</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">IV</p>",
+    "b": "<p>III</p>",
+    "c": "<p>II</p>",
+    "d": "<p>I</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In this diagram II points to the body of the uterus (womb), where the embryo develops. III points to the ovary and I to the oviduct.</p>",
+   "image": "images/jambpro_biology_847cfe2697c38479.jpg",
+   "examyear": "2012",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_24995",
+   "question": "<p>The graph illustrates</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">the highest frequency for height of 2 metres</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;a discontinuously varying character</p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">a continuously varying character</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">total yield in a cassava farm</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The graph illustrates a continuously varying character because </p><p>the height of cassava plants varies smoothly across a range and the data forms a bell-shaped curve,</p><p> typical of continuous variation.</p>",
+   "image": "images/jambpro_biology_b8061fb667b75ca4.jpg",
+   "examyear": "2012",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_24996",
+   "question": "<p>The largest number of cassava plants has an approximate height of</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">1.4m</p>",
+    "b": "<p>1.6m</p>",
+    "c": "<p>1.8m</p>",
+    "d": "<p>2.0m</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The largest number of cassava plants corresponds to the peak of the graph, which occurs at an approximate height of 1.6 m.</p>",
+   "image": "images/jambpro_biology_b8061fb667b75ca4.jpg",
+   "examyear": "2012",
+   "subject": "biology",
+   "section": "Use the graph to answer the question."
+  },
+  {
+   "id": "jambpro_biology_24997",
+   "question": "<p>The type of interaction shown is referred to as</p><div><br></div>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">interspecific competition</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">intraspecific competition</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">mutualism</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">cooperation</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The type of interaction shown in the graph, where the population of one species (P. aurelia) increases </p><p>while the population of another species (P. caudatum) decreases, </p><p>is referred to as interspecific competition. </p><p>This occurs when individuals of different species compete for the same resources in an ecosystem.</p><p><br></p>",
+   "image": "images/jambpro_biology_2fecc816c797e3c6.jpg",
+   "examyear": "2012",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
+  },
+  {
+   "id": "jambpro_biology_24998",
+   "question": "<p>In the diagram, which of the following statement is true of the interaction</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">P aurelia is better adapted for obtaining food than P caudatum</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;P caudatum is better adapted for obtaining food than P. aurelia</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">both organisms cannot coexist</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;both organisms cannot reproduce</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the diagram, the population of P. aurelia increases while the population of P. caudatum decreases over time, </p><p>suggesting that P. aurelia is more successful at obtaining resources and thriving in the environment compared to P. caudatum.</p><p><br></p>",
+   "image": "images/jambpro_biology_2fecc816c797e3c6.jpg",
+   "examyear": "2012",
+   "subject": "biology",
+   "section": "Use the diagram to answer the question."
   }
  ]
 }

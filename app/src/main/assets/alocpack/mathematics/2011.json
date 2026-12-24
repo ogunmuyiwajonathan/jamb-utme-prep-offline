@@ -1,0 +1,584 @@
+{
+ "subject": "mathematics",
+ "year": 2011,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 36,
+ "data": [
+  {
+   "id": "jambpro_mathematics_28129",
+   "question": "<p>If 2q3<sub>5</sub> = 77<sub>8</sub>, find q</p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>1</p>",
+    "c": "<p>4</p>",
+    "d": "<p>0</p>"
+   },
+   "answer": "a",
+   "solution": "<p>2q3<span style=\"font-size: 10.5px;\"><sub>5</sub></span> = 77<sub>8</sub></p><p>2q3<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>5</sub>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 2 × 5<sup>2</sup>&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ q × 5<sup>1&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">+3×5<sup>0</sup></span></p><p>= 2 × 25 + q × 5 + 3 × 1</p><p>= 50 + 5q + 3</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 53 + 5q</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>77<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>8&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 7 × 8</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>1</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>&nbsp;</sup>+ 7 × 8<sup>0</sup></span></p><p>=7 × 8 + 7 × 1</p><p>= 56 + 7</p><p></p><p>= 63</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">53 + 5q = 63</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5q = 63 − 53</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5q = 10</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">q = 2</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28130",
+   "question": "<p>Simplify the above</p>",
+   "option": {
+    "a": "<p>5<sup>2</sup>/<sub>3</sub></p>",
+    "b": "<p>30</p>",
+    "c": "<p>4<sup>1</sup>/<sub>3</sub></p>",
+    "d": "<p>50</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_5b133dda3da5bec6.jpg",
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28132",
+   "question": "<p>If the numbers M, N, Q are in the ratio 5 : 4 : 3, </p><p>find the value of&nbsp;</p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>3</p>",
+    "c": "<p>1</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>M = 5k, N = 4k, Q = 3k</p><p><br></p><p>2(4k) − 3k = 8k − 3k = 5k</p><p>5k/5k</p><p>= 1</p>",
+   "image": "images/jambpro_mathematics_56fed62c390230fa.png",
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28134",
+   "question": "<p>If log<sub>3</sub>18 + log<sub>3</sub>3 - log<sub>3</sub>x = 3, Find x.</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>0</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28139",
+   "question": "<p>Find the remainder when X<sup>3</sup> - 2X<sup>2 </sup>+ 3X - 3 is divided by X<sup>2</sup> + 1</p>",
+   "option": {
+    "a": "<p>2X - 1</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">X + 3</span></p>",
+    "c": "<p>2X + 1</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">X - 3</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28142",
+   "question": "<p>If x varies directly as square root of y and x = 81 when y = 9, </p><p>Find x when y = 1 <sup>7</sup>/<sub>9&nbsp;</sub></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">20<sup>1</sup>/<sub>4</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">27</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2<sup>1</sup>/<sub>4&nbsp;</sub></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">36</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28143",
+   "question": "<p>T varies inversely as the cube of R. </p><p>When R = 3, T = 2/81 , find T when R = 2</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">1/18&nbsp;</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1/12&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1/24&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1/6</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28144",
+   "question": "<p>Solve the inequality -6(x + 3) ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;4(x - 2)&nbsp;</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">&nbsp;x ≤<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;2&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">x ≥&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">-1&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">x ≥&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">-2&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">x ≤&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">-1</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>-6(x + 3) ≤ 4(x - 2)&nbsp;</p><p>−6(x + 3) = −6x − 18</p><p>4(x − 2) = 4x − 8</p><p>−6x − 18 ≤ 4x −8</p><p>−6x − 4x ≤ −8 + 18</p><p>−10x ≤ 10</p><p>x ≥ −1</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28145",
+   "question": "<p>Solve the inequality x<sup>2</sup> + 2x &gt; 15.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">x &lt; -3 or x &gt; 5</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">-5 &lt; x &lt; 3</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">x &lt; 3 or x &gt; 5</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">x &gt; 3 or x &lt; -5</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"letter-spacing: 0.4992px;\">x</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">&nbsp;+ 2x &gt; 15</span></p><p><span style=\"letter-spacing: 0.4992px;\">x</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">&nbsp;+ 2x - 15&nbsp;</span><span style=\"letter-spacing: 0.4992px;\"></span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">&gt; 0</span></p><p><span style=\"letter-spacing: 0.4992px;\">x</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">&nbsp;+ 2x - 15 =&nbsp;</span>(x + 5)(x − 3)</p><p>(x + 5)(x − 3)&nbsp;<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">&gt; 0</span></p><p><span class=\"base\"><span class=\"mopen\">(</span><span class=\"mord mathnormal\">x&nbsp;</span><span class=\"mspace\"></span><span class=\"mbin\">+&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">5</span><span class=\"mclose\">)</span><span class=\"mopen\">(</span><span class=\"mord mathnormal\">x&nbsp;</span><span class=\"mspace\"></span><span class=\"mbin\">−&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">3</span><span class=\"mclose\">)&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mopen\">(</span><span class=\"mord\">−</span><span class=\"mord\">6&nbsp;</span><span class=\"mspace\"></span><span class=\"mbin\">+&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">5</span><span class=\"mclose\">)</span><span class=\"mopen\">(</span><span class=\"mord\">−</span><span class=\"mord\">6&nbsp;</span><span class=\"mspace\"></span><span class=\"mbin\">−&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">3</span><span class=\"mclose\">)&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mopen\">(</span><span class=\"mord\">−</span><span class=\"mord\">1</span><span class=\"mclose\">)</span><span class=\"mopen\">(</span><span class=\"mord\">−</span><span class=\"mord\">9</span><span class=\"mclose\">)&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">=&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">9&nbsp;</span><span class=\"mspace\"></span><span class=\"mrel\">&gt;&nbsp;</span><span class=\"mspace\"></span></span><span class=\"base\"><span class=\"strut\"></span><span class=\"mord\">0</span></span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\"></span></p><p>(x + 5)(x − 3) = (0 + 5)(0 − 3) = (5)(−3) = −15 &lt; 0</p><p>(x + 5)(x − 3) = (4 + 5)(4 − 3) = (9)(1) = 9 &gt; 0</p><p>x &lt; −5 or x &gt; 3</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28147",
+   "question": "<p>The second term of a geometric series is 4 while the fourth term is 16. </p><p>Find the sum of the first five terms.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">60</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">62</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">54</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">64</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p><p><br></p><p><br></p><p></p><p><br></p><p><br></p><p></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28148",
+   "question": "<p>A binary operation ⊕<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;on real numbers is defined by x ⊕</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;y = xy + x + y for two real numbers x and y. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find the value of 3 ⊕</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- 2/3</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">- 1/2</p>",
+    "b": "<p>1/3</p>",
+    "c": "<p>-1</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28152",
+   "question": "<p>What is the size of each interior angle of a 12-sided regular polygon?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">120<sup>o</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">150<sup>o</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">30<sup>o</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">180<sup>o</sup></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28153",
+   "question": "<p>A chord of circle of radius 7cm is 5cm from the centre of the circle.</p><p>What is the length of the chord?</p>",
+   "option": {
+    "a": "<p>4√6 cm</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3√6 cm</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">6√6 cm</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2√6 cm</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p><p></p><p><br></p><p><br></p><p><br></p><p></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28154",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A solid metal cube of side 3 cm is placed in a rectangular tank of dimension 3, 4 and 5 cm. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What volume of water can the tank now hold</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">48 cm<sup>3</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">33 cm<sup>3</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">60 cm<sup>3</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">27 cm<sup>3</sup></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Volume of tank = Length × Width × Height</p><p>Volume of tank = 3 × 4 × 5 = 60cm</p><p>Volume of cube = Side<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span></p><p>Volume of cube=3<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 27cm</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span></p><p>Remaining volume = Volume of tank − Volume of cube</p><p>Remaining volume = 60 − 27 = 33cm<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28155",
+   "question": "<p>The perpendicular bisector of a line XY is the locus of a point&nbsp;</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">whose distance from X is always twice its distance from Y</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">whose distance from Y is always twice its distance from X.</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">which moves on the line XY</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">which is equidistant from the points X and Y</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The perpendicular bisector of a line segment is defined as the locus of a point that is equidistant from the endpoints of the line segment.</p><p>This means any point on the perpendicular bisector is at the same distance from both&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">X and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Y.</span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28156",
+   "question": "<p>The midpoint of P(x, y) and Q(8, 6) is (5, 8). </p><p>Find x and y.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">(2, 10)</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">(2, 8)</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">(2, 12)</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">(2, 6)</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28157",
+   "question": "<p>Find the equation of a line perpendicular to line 2y = 5x + 4 which passes through (4, 2).</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">5y - 2x -18 = 0</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">5y + 2x - 18 = 0</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">5y - 2x + 18 = 0</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">5y + 2x - 2 = 0</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p><p></p><p><br></p><p><br></p><p><br></p><p></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28158",
+   "question": "<p>In a right angled triangle, if tan θ<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 3/4</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What is cosθ</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;- sinθ</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">?</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2/3</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3/5</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1/5</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">4/5</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p><p></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28159",
+   "question": "<p>A man walks 100 m due West from a point X to Y, he then walks 100 m due North to a point Z. </p><p>Find the bearing of X from Z.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">195<sup>o</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">135<sup>o</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">225<sup>o</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">045<sup>o</sup></span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The man walks 100 m due west from&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">X to&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Y.</span></p><p>He then walks 100 m due north from&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Y to&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Z.</span></p><p>The triangle&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">XYZ is a right-angled triangle:</span></p><p>XY = 100m (westward distance)</p><p>YZ = 100m (northward distance)</p><p>The bearing is measured clockwise from the north direction.</p><p>We need to find the angle between the north direction at&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Z and the line&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ZX.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>The bearing of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">X from&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Z is measured clockwise from the north direction. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ZX lies in the southwest quadrant (from&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Z), the bearing is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">180&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ 45&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 225&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28160",
+   "question": "<p>The derivatives of (2x + 1)(3x + 1) is</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">12x + 1</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6x + 5</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">6x + 1</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">12x + 5</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28161",
+   "question": "<p>Find the mode of the above distribution.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">9</p>",
+    "b": "<p>8</p>",
+    "c": "<p>10</p>",
+    "d": "<p>7</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The modal class is 6-8 (highest frequency 5). Mode = L + d1/(d1 + d2) x c, with lower class boundary L = 5.5, d1 = 5 - 2 = 3, d2 = 5 - 3 = 2 and class width c = 3. Mode = 5.5 + (3/5) x 3 = 5.5 + 1.8 = 7.3, which is approximately 7.</p>",
+   "image": "images/jambpro_mathematics_131d85d0a57fec9e.png",
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28162",
+   "question": "<p>Find the value of x at the minimum point of the curve y = x<sup>3</sup> + x<sup>2</sup> - x + 1</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">1/3</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">-1/3</span></p>",
+    "c": "<p>1</p>",
+    "d": "<p>-1</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p><p></p><p><br></p><p></p><p><br></p><p><br></p><p><br></p><p></p><p><br></p><p></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28164",
+   "question": "<p>Find&nbsp;</p>",
+   "option": {
+    "a": "<p><u>&nbsp;3</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">________&nbsp;sin 4x + k<br>&nbsp;4</span></p>",
+    "b": "<p><u>-1&nbsp;</u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;sin 4x + k<br>&nbsp;4</span></p>",
+    "c": "<p><u>&nbsp;-<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">3&nbsp;</span></u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;sin 4x + k<br>&nbsp; 4</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\"><u>&nbsp;1</u></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">________&nbsp;sin 4x + k<br>&nbsp;4</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p><p></p><p><br></p><p><br></p><p><br></p>",
+   "image": "images/jambpro_mathematics_7868eb44a9a00367.png",
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28165",
+   "question": "<p>The sum of four consecutive integers is 34. </p><p>Find the least of these numbers</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">7</p>",
+    "b": "<p>6</p>",
+    "c": "<p>8</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "a",
+   "solution": "<p>x + (x + 1) + (x + 2) + (x + 3) = 34</p><p>x + x + 1 + x + 2 + x + 3 = 34</p><p>4x + 6 = 34</p><p>4x = 34 − 6</p><p>4x = 28</p><p>x =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">28/4</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 7</span></p><p>The four integers are&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">7,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">8,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">9, and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> Their sum is:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">7 + 8 + 9 + 10 = 34</span></p><p>Thus, the least number is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">7.</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28166",
+   "question": "<p>From the table above, find the median and range of the data respectively.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">(8, 5)</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">(3, 5)</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">(5 , 8)</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">(5 , 3)</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The total frequency (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N) is the sum of all the frequencies:</span></p><p>N = 1 + 4 + 3 + 8 + 2 + 5 = 23</p><p><br></p><p><br></p><p><br></p><p>The 12th value falls in the cumulative frequency&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">8 &lt; 12 ≤ 16, which corresponds to&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">No = 3. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Thus, the median is&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3.</span></p><p>The range is the difference between the largest and smallest values in the data. </p><p>The largest value is&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5, and the smallest value is 0.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Range = 5 − 0 = 5</span></p>",
+   "image": "images/jambpro_mathematics_8f95456e260ae492.png",
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28167",
+   "question": "<p>In how many was can the letters of the word ELATION be arranged?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">6!</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">7!</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">5!</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">8!</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The word \"ELATION\" consists of 7 letters, and all the letters are distinct.</p><p>The total number of arrangements of these letters is given by:</p><p>n! = 7!</p><p>7! = 7 × 6 × 5 × 4 × 3 × 2 × 1 = 5040</p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28168",
+   "question": "<p>Find the standard deviation of the above distribution.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">√5</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">√6</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">√7</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">√2</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p><p></p><p><br></p><p></p><p><br></p><p><br></p><p><br></p><p></p><p><br></p><p></p><p><br></p><p><br></p><p><br></p><p></p><p><br></p><p><br></p><p><br></p><p><br></p>",
+   "image": "images/jambpro_mathematics_ede459b8db4b70c4.png",
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28169",
+   "question": "<p>In how many ways can five people sit round a circular table?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">24</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">60</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">12</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">120</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28170",
+   "question": "<p>Find the probability that a number picked at random from the set(43, 44, 45, ..., 60) is a prime number.</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">2/3</p>",
+    "b": "<p>1/3</p>",
+    "c": "<p>2/9</p>",
+    "d": "<p>7/9</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Total numbers = 60 − 43 + 1 = 18</p><p>43, 47, 53, 59</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Number of primes = 4</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28171",
+   "question": "<p>Find the derivative of sinθ/cosθ</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">sec<sup>2</sup> θ</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">tan θ</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;cosec θ</span></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">cosec θ<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">sec θ</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">cosec<sup>2</sup>θ</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p><p><br></p><p><br></p><p><br></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28175",
+   "question": "<p>From the venn diagram above, the complement of the set P ∩&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q is given by</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">{a, b, d, e}</p>",
+    "b": "<p style=\"letter-spacing: 0.4992px;\">{b, d}</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">{a, e}</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">{c}</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>a: Outside both&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q</span></p><p>b: In&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P only</span></p><p>d: In&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q only</span></p><p>e: Outside both&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q</span></p><p>The complement of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P∩Q is:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">{a, b, d, e}</span></p>",
+   "image": "images/jambpro_mathematics_e8b4a4c33821a738.jpg",
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28176",
+   "question": "<p>The pie chart shows the distribution of courses offered by students.</p><p> What percentage of the students offer English?</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">30%</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">25%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">35%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">20%</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_6df52b487f929b6a.jpg",
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28177",
+   "question": "<p>The bar chart above shows the distribution of SS2 students in a school.</p><p>Find the total number of students</p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">180</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">135</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">210</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">105</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>First bar: 45 students</p><p>Second bar: 60 students</p><p>Third bar: 45 students</p><p>Fourth bar: 30 students</p><p>Adding these values:&nbsp;</p><p>45 + 60 + 45 + 30 = 180</p>",
+   "image": "images/jambpro_mathematics_6cae246dcde1a89e.jpg",
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28178",
+   "question": "<p>A solid metal cube of side 3cm is placed in a rectangular tank of dimensions 3, 4 and 5cm.</p><p>What volume of water can the tank now hold?</p>",
+   "option": {
+    "a": "<p>48 cm<sup>3</sup></p>",
+    "b": "<p>33&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">cm</span><sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">3</sup></p>",
+    "c": "<p>60&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">cm</span><sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">3</sup></p>",
+    "d": "<p>27&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">cm</span><sup style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">3</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Volume of the tank:</p><p>Volume of the tank = Length × Breadth × Height = 3 × 4 × 5 = 60cm<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span></p><p>Volume of the cube:</p><p>Volume of the cube = Side<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 3</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;= 27cm</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>3</sup></span></p><p>Remaining volume in the tank:</p><p>Remaining volume=Volume of the tank−Volume of the cube = 60 − 27 = 33 cm<sup>3</sup></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28179",
+   "question": "<p>In a class of 60 students, 30 offer Physics and 40 offers Chemistry.</p><p> If a student is picked at random from the class, </p><p>what is the probability hat the student offers both Physics and Chemistry.</p>",
+   "option": {
+    "a": "<p>1/3</p>",
+    "b": "<p>1/4</p>",
+    "c": "<p>1/2</p>",
+    "d": "<p>1/6</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Total number of students =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">60</span></p><p>Students offering Physics =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">30</span></p><p>Students offering Chemistry =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">40</span></p><p>Students offering both Physics and Chemistry =&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥.</span></p><p>Using the inclusion-exclusion principle:</p><p>Total students in the class = (Students offering Physics) + (Students offering Chemistry) − (Students offering both Physics and Chemistry)</p><p>60 = 30 + 40 − x</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 10</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28180",
+   "question": "<p>A rectangle has one side that is 6 cm shorter than the other. </p><p>The area of the rectangle will increase by 68 cm<sup>2</sup>,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">if we add 2 cm to each side of the rectangle. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find the length of the shorter side.</span></p>",
+   "option": {
+    "a": "<p style=\"letter-spacing: 0.4992px;\">15 cm</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">19 cm</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">13 cm</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">21 cm</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Initial Area = x ⋅ (x + 6) = x<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ 6x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"></span></p><p>Shorter side = x + 2, Longer side = (x + 6) + 2 = x + 8</p><p>New Area = (x + 2)(x + 8) = x<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ 10x + 16</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"></span></p><p>New Area − Initial Area = 68</p><p>(x<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ 10x + 16) − (x</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;+ 6x) = 68</span></p><p>10x + 16 − 6x = 68</p><p>4x + 16 = 68</p><p>4x = 52</p><p></p><p>x = 13</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2011",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

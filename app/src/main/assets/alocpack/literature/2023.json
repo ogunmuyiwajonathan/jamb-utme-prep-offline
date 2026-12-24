@@ -1,0 +1,632 @@
+{
+ "subject": "literature",
+ "year": 2023,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 39,
+ "data": [
+  {
+   "id": "jambpro_literature_20533",
+   "question": "<p>The basic outline of a story arranged in a sequential and logical order is known as</p>",
+   "option": {
+    "a": "<p>Storyline</p>",
+    "b": "<p>Plot</p>",
+    "c": "<p>Narration</p>",
+    "d": "<p>Novel</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The \"plot\" of a story refers to the sequence of events and the structure in which these events are presented to the reader or viewer. </p><p>It encompasses the main events, conflicts, and resolutions that take place within a story. The plot gives a story its coherence and direction.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on general literary principles."
+  },
+  {
+   "id": "jambpro_literature_20534",
+   "question": "<p>The repetition of the same consonant sound the start of a series of words in succession is an instance of</p>",
+   "option": {
+    "a": "<p>Exaggeration</p>",
+    "b": "<p>Simile</p>",
+    "c": "<p>Alliteration</p>",
+    "d": "<p>Recurrence</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Alliteration refers to the repetition of the same consonant sound at the beginning of words in close succession. </p><p>It is a stylistic device often used in poetry and prose to create rhythm and to draw attention to a particular section of text.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on general literary Principles."
+  },
+  {
+   "id": "jambpro_literature_20536",
+   "question": "<p>\"<mark>When the sun began to yawn</mark>\" is an instance of</p>",
+   "option": {
+    "a": "<p>Impersonation</p>",
+    "b": "<p>Hyperbole</p>",
+    "c": "<p>Comic</p>",
+    "d": "<p>Personification</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Personification is a figure of speech where non-human objects or abstract ideas are given human characteristics or qualities. </p><p>In the phrase <i>\"When the sun began to yawn,\" </i>the sun is given the human action of yawning, which is not something the sun can literally do.</p><p> This adds a vivid and imaginative quality to the description.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "This question is based on general literary principles."
+  },
+  {
+   "id": "jambpro_literature_20537",
+   "question": "<p>Flashback is a technique by which</p>",
+   "option": {
+    "a": "<p>Actors move backwards on stage</p>",
+    "b": "<p>A previous scene or action can be recalled in a play to shed light on the present action</p>",
+    "c": "<p>Actors remember pas event before taking a revenge</p>",
+    "d": "<p>Scene or series of scenes are shown</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A flashback is a literary and cinematic technique where events from the past are inserted into the current action to provide background or context to the current events of a story. </p><p>This technique provides the audience with information about a character's history, motives, or relationships that might not otherwise be apparent.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_20538",
+   "question": "<p>The study, analysis, interpretation and evaluation of literary works is referred to as</p>",
+   "option": {
+    "a": "<p>Criticism</p>",
+    "b": "<p>Summary</p>",
+    "c": "<p>Literary appreciation</p>",
+    "d": "<p>Biography</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Literary criticism involves the study, analysis, interpretation, and evaluation of literary works.</p><p> It seeks to understand the underlying themes, techniques, context, and nuances of a piece of literature.&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Through criticism, scholars and analysts provide deeper insights and understanding of literary works, often placing them in larger cultural, historical, or philosophical contexts.</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "This question is based on general Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_20539",
+   "question": "<p>Action, time and place in drama can be regarded as the</p>",
+   "option": {
+    "a": "<p>Three main unities</p>",
+    "b": "<p>Channels</p>",
+    "c": "<p>Features</p>",
+    "d": "<p>Performance</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The \"Three Unities\" is a concept derived from Aristotle's \"Poetics,\" and it refers to the unity of action, the unity of time, and the unity of place in drama.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on general Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_20540",
+   "question": "<p>A poem that does not conform to the regular rules of meter, rhyme or line length is known as</p>",
+   "option": {
+    "a": "<p>Irregular verse</p>",
+    "b": "<p>Free style</p>",
+    "c": "<p>Exemption</p>",
+    "d": "<p>Free verse</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Free verse is a type of poetry that does not conform to any fixed meter, rhyme scheme, or line length. </p><p>It allows poets to write more naturally and fluidly, often mirroring the patterns of spoken language. </p><p>In free verse, poets can focus on other elements like imagery, tone, and thematic content without being bound by traditional poetic structures.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_20541",
+   "question": "<p>A poem written to mourn the dead is know as</p>",
+   "option": {
+    "a": "<p>Dirge</p>",
+    "b": "<p>Elegy</p>",
+    "c": "<p>Eulogy</p>",
+    "d": "<p>Irony</p>"
+   },
+   "answer": "b",
+   "solution": "<p>An elegy is a poem or song that is written in honor of someone deceased. </p><p>It typically laments or mourns the loss of the individual.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_20542",
+   "question": "<p>Romantic poetry appreciates.</p>",
+   "option": {
+    "a": "<p>Love between a man and a woman</p>",
+    "b": "<p>The Roman poets</p>",
+    "c": "<p>The beauty of nature</p>",
+    "d": "<p>The work of poets</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Romanticism poetry focuses greatly on nature, emotions, imagination, and beauty.</p><p>Romantic poets admire mountains, rivers, flowers, and the natural world.</p><p>They believe nature inspires peace, creativity, and deep feelings.</p><p>Writers like William Wordsworth are famous for celebrating nature in their poems.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "This question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_20543",
+   "question": "<p><i>\"Before it was daybreak, grandpa had passed on the great beyond.\"</i></p><p>This line is an instance of the use of</p>",
+   "option": {
+    "a": "<p>Hyperbole</p>",
+    "b": "<p>Simile</p>",
+    "c": "<p>Euphemism</p>",
+    "d": "<p>Indirect</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A euphemism is a mild or indirect word or expression used in place of one considered to be too harsh, blunt, or offensive. </p><p>In the given line, \"passed on\" and \"the great beyond\" are euphemistic ways of saying that grandpa died. </p><p>Instead of directly stating the potentially upsetting fact, the sentence uses gentler terms to convey the same meaning.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on General Literary Principles."
+  },
+  {
+   "id": "jambpro_literature_20545",
+   "question": "<p>\"Baroka confided in his wife, Sadiku, about the state of his manhood and implores her to tell anyone about the secret and implores her not to tell anyone about the secret.\"</p><p>Who was the first person that Sadiku revealed the secret to?</p>",
+   "option": {
+    "a": "<p>The stranger</p>",
+    "b": "<p>Lakunle</p>",
+    "c": "<p>Sidi</p>",
+    "d": "<p>Baale</p>"
+   },
+   "answer": "c",
+   "solution": "<p>After Baroka confides in his eldest wife, Sadiku, about his apparent impotence, she cannot keep the secret to herself. </p><p>In her excitement, thinking that Baroka's age has finally caught up with him, Sadiku first reveals this secret to Sidi, the village belle.</p><p> Sadiku and Sidi then plot to mock Baroka, thinking he is no longer a threat to Sidi's chastity.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Wole Soyinka's The lion and the Jewel."
+  },
+  {
+   "id": "jambpro_literature_20546",
+   "question": "<p>One significant behavior of Baroka that depicts him as the 'lion' is</p>",
+   "option": {
+    "a": "<p>The conquering of Sidi</p>",
+    "b": "<p>Preventing development to come to the town of <i>ilujinle</i></p>",
+    "c": "<p>Organizing a wrestling</p>",
+    "d": "<p>Marring many wives</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In Wole Soyinka's \"The Lion and the Jewel,\" Baroka, the Bale of the village, is often referred to metaphorically as the 'lion'. </p><p>His cunning and strategic maneuvers to \"conquer\" Sidi, despite her initial resistance and her being courted by the modern schoolteacher, </p><p>Lakunle, serve as a testament to his prowess and craftiness. </p><p>The 'lion' metaphor is emphasized through his sly tactics and eventual success in winning over Sidi, showcasing his dominance and mastery over his domain, much like a lion in the wild.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Wole Soyinka's The lion and the Jewel."
+  },
+  {
+   "id": "jambpro_literature_20547",
+   "question": "<p><i>\"Why should that worry me? Haven't you sworn that my looks do not affect your love?\"</i></p><p><i>The above statement was the responses of?</i></p>",
+   "option": {
+    "a": "<p>Sadiku to Baroka</p>",
+    "b": "<p>Lakunle to Sadiku</p>",
+    "c": "<p>Sidi to the stranger</p>",
+    "d": "<p>Sidi to Lakunle</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sidi says this to Lakunle after her pictures appear in a magazine and she becomes proud of her beauty and popularity.</p><p>Lakunle had earlier claimed that true love should not depend on physical beauty.</p><p>When he becomes worried about her increased value and possible higher bride price, Sidi reminds him of his earlier words.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Wole Soyinka's The lion and the Jewel."
+  },
+  {
+   "id": "jambpro_literature_20548",
+   "question": "<p>The demeanor with which Sadiku collects brides for Baroka portrays her as</p>",
+   "option": {
+    "a": "<p>Very smart</p>",
+    "b": "<p>Tolerant</p>",
+    "c": "<p>Obedient</p>",
+    "d": "<p>Resourceful</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In \"The Lion and the Jewel\" by Wole Soyinka, Sadiku plays the role of Baroka's eldest wife and is instrumental in helping him find and secure new brides.&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Her ability to strategize, her understanding of people, and her capability to maneuver situations to benefit Baroka demonstrate her resourcefulness.&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">She knows how to approach potential brides and how to persuade or manipulate circumstances in favor of Baroka.</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Wole Soyinka's The lion and the Jewel."
+  },
+  {
+   "id": "jambpro_literature_20549",
+   "question": "<p>A major act that gladdens Sid's heart was</p>",
+   "option": {
+    "a": "<p>Lakunle's declaration of love</p>",
+    "b": "<p>The stranger's book of images</p>",
+    "c": "<p>The downfall of Baroka</p>",
+    "d": "<p>Marrying Baroka</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In \"The Lion and the Jewel\" by Wole Soyinka, the event that significantly gladdens Sidi's heart is the arrival of a magazine from a stranger (a photographer from the city) that features images of her. </p><p>These photographs make her the sensation of the village, and she becomes extremely proud of her beauty being recognized and immortalized in this manner. This event boosts her ego and self-worth.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Wole Soyinka's The lion and the Jewel."
+  },
+  {
+   "id": "jambpro_literature_20550",
+   "question": "<p>Unlike other blacks and Francis, Adah refused to accept</p>",
+   "option": {
+    "a": "<p>Gift from foreigners</p>",
+    "b": "<p>The label of second class citizen by the society</p>",
+    "c": "<p>Job imposition</p>",
+    "d": "<p>Low paying Jobs</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Adah is the protagonist who battles against various societal challenges as a Nigerian immigrant in London during the 1960s. </p><p>She encounters racism, sexism, and the struggles of motherhood. </p><p>While many other immigrants and even her husband, Francis, resign themselves to their fates as second-class citizens in a foreign land, Adah consistently fights against this label. </p><p>She believes in her worth, her intelligence, and her capability. </p><p>She does not want to be seen as inferior just because of her race or gender.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Second-Class Citizens by Buchi Emecheta."
+  },
+  {
+   "id": "jambpro_literature_20551",
+   "question": "<p>One of the way Francis manifests inferiority complex is in</p>",
+   "option": {
+    "a": "<p>Instructing his children to speak only English language</p>",
+    "b": "<p>His fear of taking up a better paying Job</p>",
+    "c": "<p>The way he treat his wife</p>",
+    "d": "<p>Living together with other blacks</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Francis's instruction for his children to speak only English is indicative of his inferiority complex. </p><p>He believes that assimilating into British culture and distancing oneself from Nigerian roots would give his children a better chance in the British society, reflecting his internalized feelings of inferiority regarding his own culture and heritage. </p><p>This action reveals his desire for his children to fit in and be accepted, even if it means abandoning their native language.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Second-Class Citizens by Buchi Emecheta."
+  },
+  {
+   "id": "jambpro_literature_20552",
+   "question": "<p>In the text, Adah represents a hard-working, ambitious and courageous woman, while Francis represents</p>",
+   "option": {
+    "a": "<p>A man full of wisdom</p>",
+    "b": "<p>A lazy insensitive and wicked man</p>",
+    "c": "<p>A second class citizen</p>",
+    "d": "<p>Obedient citizen</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Francis is portrayed in sharp contrast to Adah. </p><p>While Adah embodies ambition, resilience, and courage, Francis often comes across as lacking initiative, being indifferent to Adah's struggles, and sometimes even cruel in his treatment of her. </p><p>He doesn't provide the support and partnership that Adah needs in the challenging environment they find themselves in as immigrants. </p><p>His actions and behavior throughout the narrative align more with the characteristics of being lazy, insensitive, and at times wicked.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Second-Class Citizens by Buchi Emecheta."
+  },
+  {
+   "id": "jambpro_literature_20553",
+   "question": "<p>The novel can be said to</p>",
+   "option": {
+    "a": "<p>Have dual setting</p>",
+    "b": "<p>Be set in Ghana</p>",
+    "c": "<p>Be set in Nigeria</p>",
+    "d": "<p>Be set in Accra</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The novel has events taking place in more than one location.</p><p>Most of the story happens in Ghana, while some parts also connect to Nigeria and other places.</p><p>This movement between different places gives the novel a dual setting.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Alex Agyei-Agyiri's Unexpected Joy at Dawn."
+  },
+  {
+   "id": "jambpro_literature_20554",
+   "question": "<p>A central theme in the novel is</p>",
+   "option": {
+    "a": "<p>Military's rule</p>",
+    "b": "<p>Development</p>",
+    "c": "<p>Civil unrest</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Corruption</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In \"Unexpected Joy at Dawn\" by Alex Agyei-Agyiri, corruption emerges as a central theme.&nbsp;</p><p>The novel exposes corruption in different parts of society, especially in immigration and public offices.</p><p>Characters suffer because officials demand bribes and abuse their positions.</p><p>The story shows how corruption affects justice, identity, and human relationships.</p><p>This makes corruption one of the major themes in the novel.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Alex Agyei-Agyiri's Unexpected Joy at Dawn."
+  },
+  {
+   "id": "jambpro_literature_20555",
+   "question": "<p>The most troublesome individual as evident in the play is</p>",
+   "option": {
+    "a": "<p>Cliff</p>",
+    "b": "<p>Helena</p>",
+    "c": "<p>Jimmy</p>",
+    "d": "<p>Alison</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In Look Back in Anger, Jimmy Porter is the most troublesome and emotional character in the play.</p><p>He is intelligent but always angry and dissatisfied with society.</p><p>Jimmy often insults and argues with Alison, Cliff, and other people around him.</p><p>His frustration with life and society causes many conflicts in the play.</p><p>This makes him the central source of tension in the story.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Look Back in Anger by John Osborne."
+  },
+  {
+   "id": "jambpro_literature_20556",
+   "question": "<p>A major way Helena brought respite to Alison was by</p>",
+   "option": {
+    "a": "<p>Defending her against Jimmy</p>",
+    "b": "<p>Informing her parents on what their daughter was going through</p>",
+    "c": "<p>Encouraging her to stand up for her right</p>",
+    "d": "<p>Arresting Jimmy</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In \"Look Back in Anger\" by John Osborne, Helena is Alison's friend who becomes more involved in Alison and Jimmy's life as the play progresses. </p><p>Helena does take a stand against Jimmy's verbal abuse, attempting to defend Alison from his tirades. </p><p>Although Helena's own relationship with Jimmy complicates matters, her initial involvement stems from a place of concern for Alison. </p><p>While Helena's intervention does bring some temporary respite for Alison, the relationships among the characters are complex and multifaceted. </p><p>Helena's defense against Jimmy's aggression is a key way she tries to support Alison.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Look Back in Anger by John Osborne."
+  },
+  {
+   "id": "jambpro_literature_20557",
+   "question": "<p>The behavior of Helena in the play can be viewed as that of</p>",
+   "option": {
+    "a": "<p>A very loyal friend</p>",
+    "b": "<p>A care free person</p>",
+    "c": "<p>Spoilt child</p>",
+    "d": "<p>A betrayer</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In \"Look Back in Anger\" by John Osborne, Helena's actions, especially her involvement with Jimmy while he is still married to Alison (her supposed close friend), can easily be viewed as betrayal. </p><p>While she initially appears in the play as Alison's confidante and seemingly wants to help, she ends up having an affair with Alison's husband. </p><p>This affair and her subsequent actions lead to significant emotional turmoil and complications in the relationships among the characters.</p><p> Therefore, in the context of her loyalty to Alison and her decisions throughout the play, Helena can be characterized as a betrayer.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Look Back in Anger by John Osborne."
+  },
+  {
+   "id": "jambpro_literature_20558",
+   "question": "<p>Jimmy's erratic behavior of anger and hatred can be traced to</p>",
+   "option": {
+    "a": "<p>Hs fear of the unknown</p>",
+    "b": "<p>His childhood life experience</p>",
+    "c": "<p>Lack of love from his wife</p>",
+    "d": "<p>Lack of money</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In \"Look Back in Anger\" by John Osborne, much of Jimmy's anger and resentment can be traced back to his childhood experiences, particularly the trauma of watching his father die slowly and painfully over a number of years. </p><p>This deeply affected him, instilling in him feelings of loss, anger, and a general disillusionment with the world around him.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Look Back in Anger by John Osborne."
+  },
+  {
+   "id": "jambpro_literature_20559",
+   "question": "<p><i>\"Just one of those sturdy old plants left over from the Edwardian wilderness that can't understand why the sun isn't shinning anymore\" </i></p><p>Who was Jimmy referring to in the above statement.?</p>",
+   "option": {
+    "a": "<p>Cliff</p>",
+    "b": "<p>Mrs. Turner</p>",
+    "c": "<p>Colonel Redfern</p>",
+    "d": "<p>Helena</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In \"Look Back in Anger\" by John Osborne, the statement \"Just one of those sturdy old plants left over from the Edwardian wilderness that can't understand why the sun isn't shining anymore\" is Jimmy's description of Colonel Redfern, Alison's father. </p><p>Jimmy uses this metaphor to characterize the Colonel as someone out of touch with the contemporary world, a relic from a bygone era (the Edwardian period) who doesn't understand or fit into the changed society. </p><p>Colonel Redfern is portrayed as a gentleman from an older, more traditional generation, and this description by Jimmy highlights the generational and ideological gap between the two men.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Look Back in Anger by John Osborne."
+  },
+  {
+   "id": "jambpro_literature_20560",
+   "question": "<p>Lockwood experiences hostilities from the natural and the supernatural worlds when he spent a night at</p>",
+   "option": {
+    "a": "<p>At the Grange</p>",
+    "b": "<p>Old bailey</p>",
+    "c": "<p>Wuthering Heights</p>",
+    "d": "<p>The Manor</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Lockwood is forced to stay at Wuthering Heights because of bad weather.</p><p>The people in the house treat him coldly and rudely.</p><p>During the night, he also has a frightening dream about Catherine’s ghost.</p><p>This strange experience introduces the dark atmosphere of the novel.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Emily Bronte's Wuthering Heights."
+  },
+  {
+   "id": "jambpro_literature_20561",
+   "question": "<p>It can be safely assumed from the text that Lockwood's visit to <mark>Wuthering Heights</mark></p>",
+   "option": {
+    "a": "<p>Portrays him as a good man</p>",
+    "b": "<p>Was not appreciated by his host</p>",
+    "c": "<p>Was timely</p>",
+    "d": "<p>Was without invitation</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When Lockwood makes his initial visit to Wuthering Heights, he encounters an unwelcoming and surly Heathcliff along with other hostile inhabitants of the house. </p><p>The environment is grim, and the reception he receives is far from warm. </p><p>Heathcliff, though agreeing to see him due to his role as Lockwood's landlord, is not particularly hospitable or friendly. </p><p>This immediate tension suggests that Lockwood's visit was not especially appreciated by his host.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Emily Bronte's Wuthering Heights."
+  },
+  {
+   "id": "jambpro_literature_20562",
+   "question": "<p>A recurring theme in the novel is</p>",
+   "option": {
+    "a": "<p>Deceit and betrayal</p>",
+    "b": "<p>Hard work</p>",
+    "c": "<p>Patience</p>",
+    "d": "<p>Hypocrisy</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In \"Wuthering Heights\" by Emily Bronte, one of the prominent themes that runs throughout the narrative is deceit and betrayal. </p><p>Relationships in the novel are fraught with misunderstandings, manipulations, and acts of treachery. </p><p>Characters such as Heathcliff, Catherine, and others engage in various forms of deception and betrayal, which contribute to the tragic and tumultuous nature of their relationships. </p><p>For instance, Heathcliff's entire trajectory of revenge is rooted in feelings of betrayal from his youth and Catherine's perceived betrayal of their deep bond.</p><p> While other themes also emerge in the narrative, deceit and betrayal are undeniably central to the unfolding drama and the tragic consequences that ensue.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "Question based on Emily Bronte's Wuthering Heights."
+  },
+  {
+   "id": "jambpro_literature_20564",
+   "question": "<p>Wuthering Heights and Thrushcross Grange can be said to be</p>",
+   "option": {
+    "a": "<p>Similar in outlook</p>",
+    "b": "<p>In many ways, opposite to each other</p>",
+    "c": "<p>Lacking in facilities</p>",
+    "d": "<p>Convenient points for lodging</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Wuthering Heights is rough, wild, and harsh, just like the behaviour of the people living there.</p><p>Thrushcross Grange is calm, beautiful, and more civilized.</p><p>The two houses represent different lifestyles and attitudes in the novel.</p><p>Their differences help to show the contrast between passion and gentility.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Emily Bronte's Wuthering Heights."
+  },
+  {
+   "id": "jambpro_literature_20565",
+   "question": "<p>The house keeper that was able to fully narrate the story of the occupants of Wuthering Heights is called</p>",
+   "option": {
+    "a": "<p>Nelly</p>",
+    "b": "<p>Catherine</p>",
+    "c": "<p>Edgar</p>",
+    "d": "<p>Isabella</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The housekeeper named Ellen Dean, commonly referred to as Nelly, is the primary narrator who recounts the history of the Earnshaws, the Lintons, and Heathcliff to Mr. Lockwood. </p><p>Nelly has been a witness to most of the events that transpire at Wuthering Heights and Thrushcross Grange, having served both households for many years.</p><p> As a result, she is in a unique position to provide a detailed account of the personal histories, relationships, and conflicts of the novel's characters.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Emily Bronte's Wuthering Heights."
+  },
+  {
+   "id": "jambpro_literature_20566",
+   "question": "<p>\"<mark>And it sent him home</mark>\"</p><p>\"<mark>Home to rest in peace</mark>\"</p><p>The lines above from Chibuike Onu's \"A government Driver on His Retirement\" Is an example of a</p>",
+   "option": {
+    "a": "<p>Irony</p>",
+    "b": "<p>Oxymoron</p>",
+    "c": "<p>Euphemism</p>",
+    "d": "<p>Hyperbole</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Euphemism refers to a mild, indirect, or vague expression substituted for one considered to be too harsh, blunt, or offensive. </p><p>In the lines, the phrase \"sent him home\" and \"Home to rest in peace\" are euphemistic ways of referring to death or the end of one's life. </p><p>Instead of directly stating that the driver died or that his life ended, the poet uses the concept of \"home\" and \"rest in peace\" to indirectly and more gently convey the same idea.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on selected African Poems."
+  },
+  {
+   "id": "jambpro_literature_20567",
+   "question": "<p>In Lade Wosornu's \"Raider of the Treasure Trove\" the lines below are example of:</p><p><i>\"But what can be worthy of your life? / \"What dearer than the gems of your dreams; / \"The reason you are here?\"</i></p>",
+   "option": {
+    "a": "<p>Rhetorical question</p>",
+    "b": "<p>Apostrophe&nbsp;</p>",
+    "c": "<p>Personification</p>",
+    "d": "<p>Mime</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The lines in Raider of the Treasure Trove are examples of rhetorical question.</p><p>The speaker asks questions without expecting direct answers.</p><p>The questions are meant to make the reader think deeply about life and dreams.</p><p>This literary device is used to emphasize the value of purpose and ambition.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "This question is based on Selected African Poems."
+  },
+  {
+   "id": "jambpro_literature_20568",
+   "question": "<p>The \"Grieved Land\" by Agostinho Neto Focuses on</p>",
+   "option": {
+    "a": "<p>The richness of the land of Africa</p>",
+    "b": "<p>Impact of African to the world</p>",
+    "c": "<p>Pains of colonialism</p>",
+    "d": "<p>The joy of being an African</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Agostinho Neto, the first President of Angola and also a renowned poet, often wrote about the struggles of the Angolan people under Portuguese colonial rule. </p><p>\"Grieved Land\" reflects the suffering, pains, and scars that colonialism left on the African continent, particularly in Angola. </p><p>The poem highlights the devastation and exploitation of the land and its people during this period.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on Selected African Poems."
+  },
+  {
+   "id": "jambpro_literature_20569",
+   "question": "<p>Niyi Osundarae in \" The Leader of the Led\" relies heavily on the use of</p>",
+   "option": {
+    "a": "<p>Proverbs</p>",
+    "b": "<p>Imagery</p>",
+    "c": "<p>Character<br></p>",
+    "d": "<p>Symbolism</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The poem makes strong use of symbols like the lion and the lamb to represent leaders and followers in society.</p><p>These symbols help to explain power, leadership, and oppression.</p><p>Osundare uses animals and actions to stand for human behaviour and political ideas.</p><p>This heavy use of symbols makes symbolism the major literary device in the poem.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on selected African Poems."
+  },
+  {
+   "id": "jambpro_literature_20570",
+   "question": "<p>\"Like a sculpture chipping away at bits of wood\", this opening line in \"The Sesay is an instance of</p>",
+   "option": {
+    "a": "<p>Metaphor</p>",
+    "b": "<p>Simile</p>",
+    "c": "<p>Personification</p>",
+    "d": "<p>Alliteration</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The line \"Like a sculpture chipping away at bits of wood\" is a metaphor because it draws a direct comparison between two seemingly unrelated things without using \"like\" or \"as.\" </p><p>In this case, it's comparing the action or process of something (perhaps shaping a life, refining an idea, or facing challenges) to the way a sculptor shapes wood. </p><p>The metaphor suggests a careful and deliberate process of creation or transformation.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "This question is based on selected African Poems."
+  },
+  {
+   "id": "jambpro_literature_20571",
+   "question": "<p><i>\"Flower of Florence\"/ \"Twitch a twitter\"/ \"Little lumps\" </i></p><p>These lines from D.H Lawrence's \"Bats\" are instances of<br></p>",
+   "option": {
+    "a": "<p>Assonance</p>",
+    "b": "<p>Alliteration</p>",
+    "c": "<p>Simile</p>",
+    "d": "<p>Metaphor</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Alliteration is the repetition of the initial consonant sounds in words that are closely placed in a line or lines of poetry. In the provided lines from D.H. Lawrence's \"Bats,\" we see:</p><p>\"Flower of Florence\" (repetition of the \"F\" sound)</p><p>\"Twitch a twitter\" (repetition of the \"T\" sound)</p><p>\"Little lumps\" (repetition of the \"L\" sound)</p><p>Each of these examples demonstrates the repeated use of initial consonant sounds, making them instances of alliteration.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question is based on selected Non-African poem."
+  },
+  {
+   "id": "jambpro_literature_20572",
+   "question": "<p>The subject matter of \"Caged Bird\" by Maya Angelou is</p>",
+   "option": {
+    "a": "<p>Racism</p>",
+    "b": "<p>Poverty</p>",
+    "c": "<p>Gender</p>",
+    "d": "<p>Restriction</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The poem compares a free bird with a caged bird to show the difference between freedom and oppression.</p><p>The caged bird represents Black people who suffer from discrimination and lack freedom.</p><p>Maya Angelou uses the poem to speak against racial oppression and inequality.</p><p>This makes racism the central subject matter of the poem.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "The question based on selected Non-African poem."
+  },
+  {
+   "id": "jambpro_literature_20573",
+   "question": "<p><i>\"And make one little room an everywhere\"</i> This line from John Donne's \"<mark>The Good Morrow</mark>\" is an example of</p>",
+   "option": {
+    "a": "<p>Euphemism</p>",
+    "b": "<p>Imagery</p>",
+    "c": "<p>Hyperbole</p>",
+    "d": "<p>Allusion</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The line<i> \"And make one little room an everywhere\"</i> from John Donne's <i>\"The Good Morrow\"</i> uses hyperbole, a figure of speech that involves exaggeration for emphasis or effect. </p><p>In this context, Donne is emphasizing the intensity and depth of the love between the speaker and the beloved, suggesting that their love is so profound that their small room becomes as vast and significant as the entire world. </p><p>The use of hyperbole underscores the idea that true love creates a universe of its own, making external realities insignificant in comparison.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "This question is based on selected Non-African poem."
+  },
+  {
+   "id": "jambpro_literature_20574",
+   "question": "<p>\"The Journey of the Maggi\" by T.S Elliot is</p>",
+   "option": {
+    "a": "<p>A metaphor for life's journey</p>",
+    "b": "<p>A narration of people on a Journey</p>",
+    "c": "<p>About travelers</p>",
+    "d": "<p>The challenges of a long journey</p>"
+   },
+   "answer": "a",
+   "solution": "<p>\"The Journey of the Magi\" by T.S. Eliot recounts the journey of the Magi (the Three Wise Men) to witness the birth of Christ. </p><p>While it does indeed describe a literal journey, the poem delves deeper, offering spiritual and existential reflections. </p><p>The Magi's journey is symbolic of the human search for meaning, spiritual awakening, and the challenges and transformations that accompany such quests. </p><p>The hardships faced, the doubts experienced, and the changes undergone by the Magi can be seen as a metaphor for life's spiritual journey and the internal struggles that often come with profound personal revelations.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "literature",
+   "section": "This question is based on selected Non-African poem."
+  }
+ ]
+}

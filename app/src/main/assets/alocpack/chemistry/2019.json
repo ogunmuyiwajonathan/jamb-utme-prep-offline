@@ -2,7 +2,7 @@
  "subject": "chemistry",
  "year": 2019,
  "fetchedAt": "2026-12-02T10:51:57.740616+00:00",
- "count": 40,
+ "count": 79,
  "data": [
   {
    "id": "d4677e1a-554f-4e65-80b1-14496d6fd140",
@@ -640,6 +640,630 @@
    "answer": "b",
    "solution": "",
    "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2222",
+   "question": "<p>An increase in temperature causes an increase in the pressure of gas because there is an increase in the&nbsp;</p>",
+   "option": {
+    "a": "Average velocity of the molecules",
+    "b": "Nuclei of collisions between the molecules",
+    "c": "Density of the molecules",
+    "d": "Free mean path between each molecules and the other"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2223",
+   "question": "<p>The forces holding naphthalene crystals together can be overcome when naphthalene is heated to a temperature of 354k resulting in the crystals melting. </p><p>The forces are known as&nbsp;</p>",
+   "option": {
+    "a": "<p>Coulombic</p>",
+    "b": "<p>Ionic</p>",
+    "c": "Covalent",
+    "d": "<p>Van der waals</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Naphthalene is a molecular solid made of neutral molecules.</p><p>The molecules are held together by weak intermolecular forces.</p><p>These weak forces are called Van der Waals forces.</p><p>They can be easily overcome when heated, causing melting.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2224",
+   "question": "<p>A metallic ion X<sup>2+</sup>&nbsp;with an inert gas structure contains 18 electrons. </p><p>How many protons are there in this ion?</p>",
+   "option": {
+    "a": "20",
+    "b": "18",
+    "c": "16",
+    "d": "2"
+   },
+   "answer": "a",
+   "solution": "<p>The ion has 18 electrons after losing 2 electrons.</p><p>So the neutral atom originally had 20 electrons.</p><p>Number of protons equals number of electrons in a neutral atom.</p><p>Therefore, the ion has 20 protons.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2225",
+   "question": "<p>Which of the following physical properties decreases across the periodic table ?</p>",
+   "option": {
+    "a": "Ionization potential",
+    "b": "Electron affinity",
+    "c": "Electronegativity potential",
+    "d": "Atomic radius"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2226",
+   "question": "<p>What are the possible oxidation numbers for an elements if its atomic number is 17?</p>",
+   "option": {
+    "a": "-1 and 7",
+    "b": "-1 and 6",
+    "c": "-3 and 5",
+    "d": "-2 and 6"
+   },
+   "answer": "a",
+   "solution": "<p>The element is Chlorine and Chlorine has oxidation number of -1 and 7.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2227",
+   "question": "<p>The energy change accompanying the addition of an electron to a gaseous atom is called?</p>",
+   "option": {
+    "a": "First ionization energy",
+    "b": "Second ionization energy",
+    "c": "Electron affinity",
+    "d": "Electronegativity"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2228",
+   "question": "<p>The molar ratio of oxygen to nitrogen in dissolved air is 2:1 whereas the ratio is 4:1 in atmospheric because&nbsp;</p>",
+   "option": {
+    "a": "Nitrogen is less soluble than oxygen",
+    "b": "Oxygen is heavier than nitrogen",
+    "c": "Nitrogen has a higher partial pressure in air",
+    "d": "Gases are hydrated in water"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2229",
+   "question": "<p>The four classes of hydrocarbons are&nbsp;</p>",
+   "option": {
+    "a": "Ethane, ethene, ethyne and benzene",
+    "b": "Alkanes, alkenes , alkynes, and aromatics",
+    "c": "Alkanes, alkenes, alkynes, and benzene",
+    "d": "Metahane, ethane, propane,  and butane"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2230",
+   "question": "<p>Alkanes 4000C - 7000C + alkanes + hydrogen. </p><p>The above reaction is known as<br></p>",
+   "option": {
+    "a": "Photolysis",
+    "b": "Cracking",
+    "c": "Isomerization",
+    "d": "Reforming"
+   },
+   "answer": "b",
+   "solution": "<p>In thermal cracking, (above 1000<sup>o</sup>C) long-chain alkanes are converted into smaller-chain alkanes, alkenes, and hydrogen.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2231",
+   "question": "<p>In the reaction2[C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>]nH<sub>2</sub>0 diastese/600C nC<sub>12</sub>H<sub>12</sub>O<sub>11</sub>, diastase is functioning as&nbsp;</p>",
+   "option": {
+    "a": "A dehydrating agent",
+    "b": "Reducing agent",
+    "c": "An oxidizing agent",
+    "d": "A catalyst"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2232",
+   "question": "<p>Using 50cm<sup>3&nbsp;</sup>of MI potassium hydroxide and 100cm <sup>3</sup>&nbsp;of IM tetraoxosulphate [iv] acid, </p><p>calculate the respective volumes in cm<sup>3</sup>&nbsp;of base and acid that would be required to produce the maximum amount of potassium tetraoxosulphate [vi]</p>",
+   "option": {
+    "a": "50 : 50",
+    "b": "25 : 50",
+    "c": "50 : 25",
+    "d": "25 : 25"
+   },
+   "answer": "b",
+   "solution": "<p>2 KOH + H<sub>2</sub>SO<sub>4</sub>&nbsp;→ K<sub>2</sub>SO<sub>4</sub>&nbsp;+ H<sub>2</sub>O</p><p>2 vol : 1 vol</p><p>50 cm<sup>3</sup>&nbsp;: 25 cm<sup>3</sup>&nbsp;</p><p>25 : 50</p><p>So therefore, the maximum volume of base is 50 and the maximum volume of acid is 25.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2233",
+   "question": "<p>A solution of calcium bromide contains 20g/dm<sup>3</sup>. </p><p>What is the molarity of the solution with respect to calcium bromide and bromide ions </p><p>[Ca=40, Br=80]</p>",
+   "option": {
+    "a": "0.1",
+    "b": "0.1, 0.2",
+    "c": "0.1,0.05",
+    "d": "0.05,0.1"
+   },
+   "answer": "b",
+   "solution": "<p>Concentration in mol/dm<sup>3</sup>&nbsp; =</p><p>=&nbsp;<u>&nbsp; conc in g/dm<sup>3</sup>&nbsp;&nbsp;</u><br>&nbsp; &nbsp;molar mass</p><p>=<span style=\"text-decoration-line: underline; font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><u>0&nbsp;</u><br>&nbsp; 200&nbsp; &nbsp;= 0.1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">And for every mole of CaBr<sub>2</sub>&nbsp; two moles of Br<sup>-</sup>&nbsp;ion is liberated and so therefore 1 mole of CaBr<sub>2</sub>&nbsp;=</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.1 mol/dm<sup>3</sup> x 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0.2&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CaBr<sub>2</sub>&nbsp;</span>→ Ca<sup>2+</sup>&nbsp;+ Br<sup>2-</sup>&nbsp;</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2234",
+   "question": "<p>The substance ZnO dissolves in sodium hydroxide solution and mineral acid solution to give soluble products in each case . ZnO is therefore referred to as&nbsp;</p>",
+   "option": {
+    "a": "An allotropic oxide",
+    "b": "An amphoteric oxide",
+    "c": "A peroxide",
+    "d": "A dioxide"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2235",
+   "question": "<p>An acid and its conjugate vase&nbsp;</p>",
+   "option": {
+    "a": "Can neutralise each other t form a salt",
+    "b": "Differ only by a proton",
+    "c": "Differ only by the opposite charge they carry",
+    "d": "Are always neutral substances"
+   },
+   "answer": "b",
+   "solution": "<p>A conjugate base is formed when a proton is removed from its acid, so they differ by a proton.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2236",
+   "question": "<p>Alkaonic acids have low volatility compared with alkanols because they&nbsp;</p>",
+   "option": {
+    "a": "Are more poplar than alkanols",
+    "b": "Have two oxygen atoms  while alkanols have one",
+    "c": "Form hydrogen bonds while alkanols do not",
+    "d": "Form two  hydrogens bonds while alkanols form one"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2237",
+   "question": "<p>The octane number of a fuel whose performance is the same as that of a mixture of 55g of 2,2,4 trimethylpentane and 45g of n-heptane is&nbsp;</p>",
+   "option": {
+    "a": "45",
+    "b": "55",
+    "c": "80",
+    "d": "100"
+   },
+   "answer": "b",
+   "solution": "<p>The total mass of 2, 2, 4 -trimethylpentane and n-heptane =&nbsp;</p><p>= 55 + 45 = 100g</p><p>% of 2, 2, 4 -trimethylpentane =&nbsp;</p><p>=<u>&nbsp;&nbsp;55&nbsp; &nbsp;</u> x 100<br>&nbsp; &nbsp;100&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </p><p>= 55%</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">% of n-heptane =</span></p><p>=&nbsp; <u>&nbsp;45&nbsp; </u>&nbsp;x 100<br>&nbsp; &nbsp; 100&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p><p>= 45%&nbsp;</p><p>Therefore octane number = 55% of 100 = 55%</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2238",
+   "question": "<p>Which of the following is formed when maltose reacts with concentrated tetraoxosulphate [iv] acid?</p>",
+   "option": {
+    "a": "Carbon[iv] oxide",
+    "b": "Coal tar",
+    "c": "Charcoal",
+    "d": "Toxic fumes"
+   },
+   "answer": "c",
+   "solution": "<p>The dehydration reaction of maltose with concentrated tetraoxosulphate(vi) will produce a black residue of carbon</p><p>This is a characteristic reaction of carbohydrates</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2239",
+   "question": "<p>A sample of gas exerts a pressure of 8.2 atm when confined in a 2.93dm<sup>3</sup>&nbsp;container at 200C. </p><p>The number of moles of gas in the sample is [R=0.082 liter atm/ deg. mole]</p>",
+   "option": {
+    "a": "1.00",
+    "b": "2.00",
+    "c": "3.00",
+    "d": "4.00"
+   },
+   "answer": "a",
+   "solution": "<p>Ideal gas evaluation = PV = nRT</p><p>P = 8.2 atm</p><p>Volume = 2.93 dm<sup>3</sup>&nbsp;</p><p>T = 20<sup>o</sup>&nbsp;c = 273 + 20 + 293 k</p><p>R = 0.082</p><p>n =&nbsp;&nbsp;?</p><p>PV = nRt</p><p>n =&nbsp;<u> &nbsp;PV&nbsp;&nbsp;</u><br>.&nbsp; &nbsp; &nbsp; &nbsp; RT</p><p>=<u>&nbsp; &nbsp; 8.2 x 2.93&nbsp; &nbsp;&nbsp;<br></u>.&nbsp; &nbsp; 0.082 x 293&nbsp; &nbsp; &nbsp;</p><p>= 1.00</p><p>So, therefore, n&nbsp; = 1.00<br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2240",
+   "question": "<p>Atoms of element X (with two electrons in the outer shell) combine with atoms of Y (with 7 electrons in the outer shell) which of the following statements is FALSE? </p><p>The compound formed&nbsp;</p>",
+   "option": {
+    "a": "Has formula XY",
+    "b": "Is likely to be ionic",
+    "c": "Contains X2 + ions",
+    "d": "Contains Y-ions"
+   },
+   "answer": "a",
+   "solution": "<p>A compound formed from group two and group seven will form XY<sub>2,</sub>&nbsp;not XY.</p><p>It will also be an ionic compound because it involves the combination of metal and non-metal.</p><p>Element X will contain X<sup>2+</sup>&nbsp;ions because it is from group two periodic table and element Y will contain Negative ions because it is from the halogen family which is very electronegative and have negative ions.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2241",
+   "question": "<p>The ions X- and Y+ are isoelectronic, each containing a total of 10 electrons. </p><p>How many protons are in the nuclei of the neutral atoms of X and Y respectively?</p>",
+   "option": {
+    "a": "10 and 10",
+    "b": "9 and 9",
+    "c": "11 and 9",
+    "d": "9 and 11"
+   },
+   "answer": "d",
+   "solution": "<p>The ion X<sup>-</sup> contains a negation ion so it gained an extra electron and in a neutral atom, the number of electrons is 9.</p><p>The ion Y<sup>+</sup> contains a positive ion so it lost an electron and<span style=\"letter-spacing: 0.4992px;\">&nbsp;in a neutral atom, the number of electrons is 11.</span></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2242",
+   "question": "<p>How many grams of H<sub>2</sub>SO<sub>4</sub> are necessary for the preparation of 0.175dm<sup>3</sup>&nbsp;of 6.00M H<sub>2</sub>SO<sub>4</sub>? [ S=32.06, O=16.00, H=1.00]</p>",
+   "option": {
+    "a": "206.0g",
+    "b": "103.0g",
+    "c": "98.1g",
+    "d": "51.5g"
+   },
+   "answer": "b",
+   "solution": "<p>n =<u>&nbsp;&nbsp;C x V&nbsp; &nbsp;&nbsp;</u><br>&nbsp; &nbsp; &nbsp; 1000</p><p>= <u>6.00 x 175 cm</u><sup style=\"\">3</sup><br>&nbsp; &nbsp; &nbsp; &nbsp;1000</p><p>n = 1.05</p><p>H<sub>2</sub>SO<sub>4</sub> = 1 x 2 + 32 + 16 X 4 = 98</p><p>n =&nbsp;<u>&nbsp; &nbsp; &nbsp; mass&nbsp; &nbsp; &nbsp; &nbsp;</u>&nbsp;<br>&nbsp; &nbsp; &nbsp; molar mass</p><p>1.05 =&nbsp;<u>&nbsp; &nbsp;mass&nbsp; &nbsp;</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;98</p><p>mass = 102.9g</p><p>= 103g</p><p><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2244",
+   "question": "<p>Copper [II]&nbsp; tetraoxosulphate [vi] solution is electrolyzed using carbon electrodes. </p><p>Which of the following are produced at the anode and cathode respectively?</p>",
+   "option": {
+    "a": "Copper and oxygen",
+    "b": "Oxygen and copper",
+    "c": "Hydrogen and copper",
+    "d": "Copper and hydrogen"
+   },
+   "answer": "a",
+   "solution": "<p>The electrolysis of gaseous copper(II) tetraoxosulphate (vi) using carbon or platinum electrodes yields copper deposits at the cathode an oxygen at the anode.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2245",
+   "question": "<p>Calculate the mass in kilograms, of magnesium produced by the electrolysis of magnesium [II] chloride in a cell operating for 24 hours at 500 amperes</p><p>[1 faraday = 96.500 C mol<sup>-1</sup>, Mg = 24]</p>",
+   "option": {
+    "a": "2.7",
+    "b": "5.4",
+    "c": "10.8",
+    "d": "21.7"
+   },
+   "answer": "b",
+   "solution": "<p>Time = 24 hours&nbsp;</p><p>=60 x 24</p><p>= 1440 mins x 60 secs</p><p>=86400 secs</p><p>Quantity = current x time</p><p>= 500 x 86400</p><p>= 43200000 C</p><p>equation of reaction: Mg<sup>2+</sup>2e-<sup>&nbsp;</sup>&nbsp;→ Mg</p><p>1 mole of Mg<sup>2+</sup>&nbsp;= 2F = 2 x 96500</p><p>2 x 96500 of electricity will form 64g of CU</p><p>1C&nbsp; of electricity will form =</p><p><u>.&nbsp; &nbsp; &nbsp;24&nbsp; &nbsp; &nbsp; &nbsp;</u><br>2 x 96500</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">43200000 of electricity will form =</span></p><p><u>&nbsp; &nbsp; &nbsp; 24&nbsp; &nbsp; &nbsp;</u>&nbsp; x <u>43200000c</u><br>2x96500&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1</p><p>= 5372.0g</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">but in kilograms =</span></p><p><u>&nbsp; 5372.0g&nbsp; &nbsp;</u><br>&nbsp; &nbsp; 1000&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;= 5.372</p><p>=5.4kg</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2246",
+   "question": "<p>MnO<sub>2</sub>&nbsp;+ 2CI<sup>-</sup>&nbsp;+ 4H<sup>+</sup>&nbsp;→ MnO<sup>2+</sup>&nbsp;+ CI<sub>2</sub>&nbsp;+ 2H<sub>2</sub>O. </p><p>The changes in oxidation numbers when the manganese chloride and hydrogen ions react according to the above equation are respectively&nbsp;</p>",
+   "option": {
+    "a": "2, 2, 4",
+    "b": "-1, -2 ,4",
+    "c": "-2, 1, 0",
+    "d": "2, 4, 0"
+   },
+   "answer": "c",
+   "solution": "<p>Manganese changes from +4 in MnO₂ to +2 in Mn²⁺, so it decreases by 2 (−2).</p><p>Chlorine changes from −1 in Cl⁻ to 0 in Cl₂, so it increases by 1 (+1).</p><p>Hydrogen remains +1 in both H⁺ and H₂O.</p><p>So hydrogen has no change (0).</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2247",
+   "question": "<p>S<sub>2</sub>03<sup>2-</sup>+ I<sub>2</sub>&nbsp;→S<sub>4</sub>06<sup>2-</sup>+2I<sup>-</sup> In the reaction, the oxidizing agents are&nbsp;</p>",
+   "option": {
+    "a": "S<sub>2</sub>O32",
+    "b": "I<sub>2</sub>",
+    "c": "S<sub>4</sub>O62",
+    "d": "2I"
+   },
+   "answer": "b",
+   "solution": "<p>I<sup>2</sup> gains 2 electrons.</p><p>An oxidizing agent gains electron thereby reducing itself.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2248",
+   "question": "It is not desirable to use lead tetraethyl as an anti-knock agent because&nbsp;",
+   "option": {
+    "a": "It is expensive",
+    "b": "Of pollution effects from the exhaust fumes",
+    "c": "It lowers the octane  rating of petrol",
+    "d": "It is explosive"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2249",
+   "question": "<p>The carbon atoms on ethane are&nbsp;</p>",
+   "option": {
+    "a": "sp<sup>2</sup> hybridized",
+    "b": "sp<sup>3</sup> hybridized",
+    "c": "sp<sup>4 </sup>hybridized",
+    "d": "sp hybridized"
+   },
+   "answer": "b",
+   "solution": "<p>Each carbon atom forms four single bonds.</p><p>One bond is with another carbon atom and three with hydrogen atoms.</p><p>This leads to sp³ hybridization.</p><p>The shape around each carbon is tetrahedral.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2250",
+   "question": "<p>Catalytic hydrogeneration of benzenes produces&nbsp;</p>",
+   "option": {
+    "a": "Oil",
+    "b": "Margarine",
+    "c": "Cyclohexane",
+    "d": "D.D.T"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2251",
+   "question": "<p>Helium is often used in observation ballons because it is&nbsp;</p>",
+   "option": {
+    "a": "Light and combustible",
+    "b": "Light and non combustible",
+    "c": "Heavy and combustible",
+    "d": "Heavy and non combustible"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2252",
+   "question": "<p>When plastics and packaging materials made from chloroethene are burnt in the open, the mixture of gases released into the atmosphere is most likely to contain&nbsp;</p>",
+   "option": {
+    "a": "Ethane",
+    "b": "Chlorine",
+    "c": "Hydrogen chloride",
+    "d": "Ethene"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2254",
+   "question": "<p>The difference between colloids and suspensions is brought out clearly by the fact that while colloids&nbsp;</p>",
+   "option": {
+    "a": "Do not scatter light, suspensions do",
+    "b": "Can be separated by filtration, suspensions cannot be so separated",
+    "c": "Can be separated by a membrane, suspensions cannot",
+    "d": "Do not settle out on standing, suspensions do"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2255",
+   "question": "<p>In general, an increase in temperature increases the solubility of a solute in water because&nbsp;</p>",
+   "option": {
+    "a": "More solute molecules collide with each other",
+    "b": "Most solutes dissolved with the evolution of heat",
+    "c": "More solute molecules dissociate at higher temperature",
+    "d": "Most solutes dissolve with absorption of heat"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2256",
+   "question": "<p>Synthetic detergents are preferred to soap for laundry using hard water because&nbsp;</p>",
+   "option": {
+    "a": "Detergents are water soluble while soap is not",
+    "b": "The calcium salts of detergents are water soluble",
+    "c": "The magnesium salt of soap is soluble in hard water",
+    "d": "Soap does not have a hydrocarbon terminal chain"
+   },
+   "answer": "b",
+   "solution": "<p>Soaps that contain sodium salts are not soluble in water while calcium salts in detergents are soluble in water.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2257",
+   "question": "<p>The synthetic rubber obtained by the polymerization of chlorobutadiene in the presence of sodium is called&nbsp;</p>",
+   "option": {
+    "a": "Teflon",
+    "b": "Coal tar",
+    "c": "Charcoal",
+    "d": "<p>Neoprene</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Chlorobutadiene (also called chloroprene) undergoes polymerization.</p><p>This reaction forms a strong and durable rubber.</p><p>The product is known as neoprene.</p><p>It is resistant to oil, heat, and chemicals.</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2296",
+   "question": "<p>A given quantity of gas occupies a volume of 228cm<sup>3</sup> at&nbsp;a pressure of 750mmHg. </p><p>What will be its volume at atmospheric pressure?</p>",
+   "option": {
+    "a": "220cm<span style=\"font-size: 10.5px;\"><sup>3</sup></span>",
+    "b": "225cm<sup>3</sup>",
+    "c": "230cm<sup>3</sup>",
+    "d": "235cm<sup>3</sup>"
+   },
+   "answer": "b",
+   "solution": "<p>According to Boyle's law,</p><p>P<sub>1</sub>V<sub>1 </sub>= P<sub>2</sub>V<sub>2</sub></p><p>V<sub>2</sub> = <u>P1V1</u><br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;P2</p><p>P1 = 750 mmHg</p><p>P2 = 760 mmHg (at atmospheric pressure)</p><p>V1 = 228 cm<sup>3</sup></p><p>V2 = ?</p><p>V2 = <u>750 x 228</u>&nbsp;<br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;760</p><p>= 225 cm<sup>3</sup></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2297",
+   "question": "<p>Calculate the volume of carbon [iv] oxide measured at s.t.p produced when 1kg of potassium hydrogen trioxocarbonate [iv] is totally decomposed by heat&nbsp;</p>",
+   "option": {
+    "a": "<p>28dm<sup>3</sup></p>",
+    "b": "<p>56dm<sup>3</sup></p>",
+    "c": "<p>112dm<sup>3</sup></p>",
+    "d": "<p>196dm<sup>3</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>2KHCO<sub>3</sub>&nbsp;→ K<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>O + CO<sub>2</sub></p><p>2 moles of KHCO<sub>3</sub>&nbsp;→ 1 mole of Co<sub>3</sub></p><p>gas at s.t.p</p><p>2 x [30 + 1 + 12 + 48]&nbsp;→ 22.4dm<sup>3</sup> of Co<sub>2</sub> at s.t.p.</p><p>1kg = 1000g conversion of kg to g</p><p>1g of 2KHCO<sub>3</sub>&nbsp;→<u>&nbsp; 22.4&nbsp;&nbsp;</u> dm<sup>3</sup> of co<sub>2</sub>&nbsp;<br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 200</p><p><span style=\"letter-spacing: 0.4992px;\">at s.t.p</span></p><p>1000g of KHCO<sub>3</sub>&nbsp;→<u>&nbsp; 22.4&nbsp;&nbsp;</u> X<u> 1000</u> dm<sup>3</sup>&nbsp;<br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;200&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1</p><p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">of</span><span style=\"letter-spacing: 0.4992px;\">&nbsp;Co</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sub><span style=\"letter-spacing: 0.4992px;\">&nbsp;at s.t.p</span></p><p>= 112 dm<sup>3</sup> of Co<sub>2</sub> at s.t.p</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2312",
+   "question": "<p>Which of the following compounds has the highest boiling point?</p>",
+   "option": {
+    "a": "<p>CH<sub>3</sub> CH<sub>2</sub> CH<sub>2</sub> CH<sub>2</sub> OH</p>",
+    "b": "<p>CH<sub>3</sub> CH<sub>2</sub> CHO&nbsp;</p>",
+    "c": "<p>CH<sub>3</sub> CH<sub>2</sub> CH<sub>2</sub> CH <sub>3</sub></p>",
+    "d": "<p>CH<sub>3</sub> CH<sub>2</sub> OCH<sub>2</sub> CH <sub>3</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>This is due to the polar group of OH</p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_6072",
+   "question": "<p>If in the graph, 1dm<sup>3</sup> of a saturated solution of KCI is cooled from 800C to 300C, the mass of crystals deposited will be [K=39, CI=35.5]</p>",
+   "option": {
+    "a": "<p>7.45g&nbsp;</p>",
+    "b": "<p>14.90g&nbsp;</p>",
+    "c": "<p>74.50g&nbsp;</p>",
+    "d": "<p>149.00g</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Solubility in mol/dm<sub>3</sub> at 80<sup>0</sup>C = 7.00 mol/dm<sup>3</sup></p><p>Solubility in mol/dm<sub>3</sub> at 30<sup>0</sup>C = 5.00 mol/dm<sup>3</sup></p><p>Solubility difference = 7.00 - 5.00 = 2.00 mol/dm<sup>3</sup></p><p>Solubility (mol/dm<sup>3</sup>) =</p><p><u> n&nbsp;</u>&nbsp;= mol/dm<sup>3</sup><br><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">c</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">c = 1 dm3</span></p><p>Solubility = 2.00 mol/dm3</p><p>n = c x solubility</p><p>= 1dm<sup>3</sup> x <u>2mol</u><br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;dm<sup>3</sup></p><p>= 2 mol</p><p>recall;</p><p>n =<u> m&nbsp;</u><br>.&nbsp; &nbsp; &nbsp;M</p><p>m = Mn</p><p>(74.5 x 2)g</p><p>149.00g</p>",
+   "image": "images/jambpro_chemistry_e7dc7120f61fade5.png",
+   "examyear": "2019",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_15758",
+   "question": "<p>Which of the following compounds represents the polymerization product of ethyne?</p>",
+   "option": {
+    "a": "<p>A</p>",
+    "b": "<p>B</p>",
+    "c": "<p>C</p>",
+    "d": "<p>D</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/jambpro_chemistry_b9a28af6dab8cabc.jpg",
    "examyear": "2019",
    "subject": "chemistry",
    "section": ""

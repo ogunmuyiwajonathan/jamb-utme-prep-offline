@@ -1,0 +1,728 @@
+{
+ "subject": "mathematics",
+ "year": 2013,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 45,
+ "data": [
+  {
+   "id": "jambpro_mathematics_25092",
+   "question": "<p>Convert 27<sub>10</sub> to another number in base three</p>",
+   "option": {
+    "a": "<p>1001<sub>3</sub></p>",
+    "b": "<p>1010<sub>3</sub></p>",
+    "c": "<p>1100<sub>3</sub></p>",
+    "d": "<p>1000<sub>3</sub></p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25093",
+   "question": "<p>3 girls share a number of apples in the ration 5:3:2. </p><p>If the highest share is 40 apples, find the smallest share</p>",
+   "option": {
+    "a": "<p>36</p>",
+    "b": "<p>24</p>",
+    "c": "<p>16</p>",
+    "d": "<p>38</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25094",
+   "question": "<p>Calculate the time taken for <strike>N</strike>3000 to earn <strike>N</strike>600.</p><p>If invested at 8% simple interest</p>",
+   "option": {
+    "a": "<p>3<sup>1</sup>/<sub>2</sub> years</p>",
+    "b": "<p>1<sup>1</sup>/<sub>2</sub> years</p>",
+    "c": "<p>2<sup>1</sup>/<sub>2</sub> years</p>",
+    "d": "<p>3 years</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25096",
+   "question": "<p>Evaluate&nbsp;, correct to 1 decimal place</p>",
+   "option": {
+    "a": "<p>6.3</p>",
+    "b": "<p>0.5</p>",
+    "c": "<p>0.6</p>",
+    "d": "<p>6.2</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_2299eaa08bf5e7a4.png",
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25097",
+   "question": "<p>If log<sub>10</sub>4 = 0.6021, evaluate log<sub>10</sub>4<sup>1/3</sup></p>",
+   "option": {
+    "a": "<p>1.8063</p>",
+    "b": "<p>0.2007</p>",
+    "c": "<p>0.3011</p>",
+    "d": "<p>0.9021</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25099",
+   "question": "<p>if P = {x : x is odd, −1&lt;x≤20<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">} and Q is {y : y is prime, −2 &lt; y ≤ 25</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, find P ∩</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Q</span></p>",
+   "option": {
+    "a": "<p>{3, 5, 7, 11, 13, 17, 19}<br></p>",
+    "b": "<p>{2, 3, 5, 7, 11, 13, 17, 19}<br></p>",
+    "c": "<p>{3, 5, 7, 11, 17, 19}<br></p>",
+    "d": "<p>&nbsp;{3, 5, 11, 13, 17, 19}<br></p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25100",
+   "question": "<p></p><p><br></p>",
+   "option": {
+    "a": "<p>S - 2</p>",
+    "b": "<p>S<sup>2</sup> + 2</p>",
+    "c": "<p>S<sup>2</sup> - 2</p>",
+    "d": "<p>S + 2</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_mathematics_ab6566ec95be7e59.png",
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25101",
+   "question": "<p>If x - 4 is a factor of x<sup>2</sup> - x - k, then k is</p>",
+   "option": {
+    "a": "<p>20</p>",
+    "b": "<p>2</p>",
+    "c": "<p>4</p>",
+    "d": "<p>12</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25102",
+   "question": "<p>The remainder when 6p<sup>3</sup> - p<sup>2</sup> - 47p + 30 is divided by p - 3 is</p>",
+   "option": {
+    "a": "<p>21</p>",
+    "b": "<p>42</p>",
+    "c": "<p>63</p>",
+    "d": "<p>18</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25103",
+   "question": "<p>P varies jointly as m and u, and varies inversely as q. </p><p>Given that p = 4, m = 3 and u = 2 and q = 1, find the value of p when m = 6, u = 4 and q =<sup>8</sup>/<sub>5</sub></p>",
+   "option": {
+    "a": "<p>10</p>",
+    "b": "<p>28&nbsp;<u>&nbsp;8&nbsp;<br></u>&nbsp; &nbsp; &nbsp; 5</p>",
+    "c": "<p>12&nbsp;<u>&nbsp;8&nbsp;</u><br>&nbsp; &nbsp; &nbsp; 5</p>",
+    "d": "<p>15</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25104",
+   "question": "<p>If r varies inversely as the square root of s and t, how does s vary with r and t?</p>",
+   "option": {
+    "a": "<p>s varies directly as r<sup>2</sup> and t<sup>2</sup><br></p>",
+    "b": "<p>s varies directly as r and t<br></p>",
+    "c": "<p>s varies inversely as r and t<sup>2</sup><br></p>",
+    "d": "<p>s varies inversely as r<sup>2</sup> and t<br></p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25105",
+   "question": "<p>Evaluate 3(x + 2) &gt; 6(x + 3)</p>",
+   "option": {
+    "a": "<p>x &lt; -4</p>",
+    "b": "<p>x &gt; 4</p>",
+    "c": "<p>x &lt; 4</p>",
+    "d": "<p>x &gt; -4</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25106",
+   "question": "<p>Solve for x: |x - 2| &lt; 3</p>",
+   "option": {
+    "a": "<p>-1 &lt; x &lt; 5</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">x &lt; 1</span><br></p>",
+    "c": "<p>x &lt; 5</p>",
+    "d": "<p>-1 &lt; x &lt; 3</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25107",
+   "question": "<p>The nth term of the progression&nbsp;4/2, 7/3, 10/4, 13/5 is ...<br></p>",
+   "option": {
+    "a": "<p><u>3n + 1<br></u>&nbsp;n - 1</p>",
+    "b": "<p><u style=\"letter-spacing: 0.4992px;\">3n + 1<br></u><span style=\"letter-spacing: 0.4992px;\">&nbsp;n + 1</span><br></p>",
+    "c": "<p><u>1 - 3n<br></u>&nbsp;n + 1</p>",
+    "d": "<p><u style=\"letter-spacing: 0.4992px;\">3n - 1<br></u><span style=\"letter-spacing: 0.4992px;\">&nbsp;n + 1</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25108",
+   "question": "<p>If a binary operation * is defined by x * y = x + 2y, find 2 * (3 * 4)</p>",
+   "option": {
+    "a": "<p>14</p>",
+    "b": "<p>26</p>",
+    "c": "<p>24</p>",
+    "d": "<p>16</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25111",
+   "question": "<p>If y = x sin x, find δy/δx</p>",
+   "option": {
+    "a": "<p>cosx + xsinx</p>",
+    "b": "<p>sinx + xcosx</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">sinx - cosx</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">cosx - xsinx</span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25112",
+   "question": "<p>If y = (2x + 2)<sup>3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, find δy/δx</span></p>",
+   "option": {
+    "a": "<p>3(2x + 2)</p>",
+    "b": "<p>6<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">(2x + 2)<sup>2</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">3(2x + 2)<sup>2</sup></span><br></p>",
+    "d": "<p>6<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">(2x + 2)</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25113",
+   "question": "<p>The radius of a circle is increasing at the rate of 0.02cms<sup>-1</sup>. </p><p>Find the rate at which the area is increasing when the radius of the circle is 7cm.</p>",
+   "option": {
+    "a": "<p>0.35cm<sup>2</sup>s<sup>-1</sup></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.88cm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">s</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.75cm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">s</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.55cm</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">s</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">-1</sup><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25114",
+   "question": "<p>Find the mean of t + 2, 2t - 4, 3t + 2 and 2t.</p>",
+   "option": {
+    "a": "<p>2t+1</p>",
+    "b": "<p>t</p>",
+    "c": "<p>t+1</p>",
+    "d": "<p>2t</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25115",
+   "question": "<p>The mean of seven numbers is 10. If six of the numbers are 2, 4, 8, 14, 16 and 18, </p><p>find the mode.</p>",
+   "option": {
+    "a": "<p>14</p>",
+    "b": "<p>2</p>",
+    "c": "<p>6</p>",
+    "d": "<p>8</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25116",
+   "question": "<p><br></p><p>Calculate the median age of the frequency distribution in the table above</p>",
+   "option": {
+    "a": "<p>35</p>",
+    "b": "<p>20</p>",
+    "c": "<p>25</p>",
+    "d": "<p>30</p>"
+   },
+   "answer": "c",
+   "solution": "<p>There are 3+5+1+1+2+3 = 15 people, so the median is the 8th age in order. Ages 20 fill positions 1-3 and ages 25 fill positions 4-8, so the 8th age is 25.</p>",
+   "image": "images/jambpro_mathematics_0a0de587ca92888a.png",
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25117",
+   "question": "<p>In how many ways can a student select 2 subjects from 5 subjects?</p>",
+   "option": {
+    "a": "<p><u>&nbsp;5!&nbsp;<br></u>2!3!</p>",
+    "b": "<p><u style=\"letter-spacing: 0.4992px;\">&nbsp;5!&nbsp;<br></u><span style=\"letter-spacing: 0.4992px;\">&nbsp;2!</span><br></p>",
+    "c": "<p><u style=\"letter-spacing: 0.4992px;\">&nbsp;5!&nbsp;<br></u><span style=\"letter-spacing: 0.4992px;\">&nbsp;3!</span><br></p>",
+    "d": "<p><u style=\"letter-spacing: 0.4992px;\">&nbsp;5!&nbsp;<br></u><span style=\"letter-spacing: 0.4992px;\">2!2!</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25118",
+   "question": "<p>In how many ways can 3 seats be occupied if 5 people are willing to sit?</p>",
+   "option": {
+    "a": "<p>5</p>",
+    "b": "<p>120</p>",
+    "c": "<p>60</p>",
+    "d": "<p>20</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25119",
+   "question": "<p>What is the probability that an integer x (1 ≤ x ≤ 25)<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;chosen at random is divisible by both 2 and 3?</span></p>",
+   "option": {
+    "a": "<p><u>&nbsp;4&nbsp;</u><br>25</p>",
+    "b": "<p><u>&nbsp;3&nbsp;<br></u>&nbsp;4</p>",
+    "c": "<p><u>&nbsp;1&nbsp;</u><br>25</p>",
+    "d": "<p><u>&nbsp;1&nbsp;</u><br>&nbsp;5</p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25120",
+   "question": "<p>A basket contains 9 apples, 8 bananas and 7 oranges. </p><p>A fruit is picked from the basket, find the probability that it is neither an apple nor an orange.<br></p>",
+   "option": {
+    "a": "<p><u>&nbsp;7&nbsp;</u><br>24</p>",
+    "b": "<p><u>&nbsp;2&nbsp;</u><br>&nbsp;3</p>",
+    "c": "<p><u style=\"letter-spacing: 0.4992px;\">&nbsp;3&nbsp;</u><br style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px;\">&nbsp;8</span><br></p>",
+    "d": "<p><u style=\"letter-spacing: 0.4992px;\">&nbsp;1&nbsp;</u><br style=\"letter-spacing: 0.4992px;\"><span style=\"letter-spacing: 0.4992px;\">&nbsp;3</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25121",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The graph above is correctly represented by</span><br></p>",
+   "option": {
+    "a": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = x<sup>2</sup> - x - 1</span><br></p><p><br></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">y = x<sup>2</sup> + x - 2</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">y = x<sup>2</sup> - x - 2</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">y = x<sup>2</sup> - 3x + 2</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The graph cuts the x-axis at x = -1 and x = 2, so y = (x + 1)(x - 2) = x^2 - x - 2. Check: at x = 0, y = -2, which matches the y-intercept on the graph.</p>",
+   "image": "images/jambpro_mathematics_5cb9dceefb3f30db.jpg",
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25122",
+   "question": "<p>In the diagram given, find the value of x.</p>",
+   "option": {
+    "a": "<p>45<sup>o</sup></p>",
+    "b": "<p>15<sup>o</sup></p>",
+    "c": "<p>30<sup>o</sup></p>",
+    "d": "<p>40<sup>o</sup></p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/jambpro_mathematics_44c84e3e93e94b01.jpg",
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25123",
+   "question": "<p>The value x in the figure given is</p>",
+   "option": {
+    "a": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">70<sup>o</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>&nbsp;</sup></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">130<sup>o</sup></span><br></p>",
+    "c": "<p>110<sup>o</sup><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">100<sup>o</sup></span><br></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_5dc706a777dcadd3.jpg",
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25124",
+   "question": "<p>The bar chart above shows the allotment of time(in minutes) per week for selected subjects in a certain school. </p><p>What is the total time allocated to the six subjects per week?</p>",
+   "option": {
+    "a": "<p>960 mins</p>",
+    "b": "<p>200 mins</p>",
+    "c": "<p>460 mins</p>",
+    "d": "<p>720 mins</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_d18aecbb9a487698.jpg",
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25126",
+   "question": "<p>If the angles of a quadrilateral are (3y + 10)°, (2y + 30)°, (y + 20)° and 4y°. </p><p>Find the value of y.</p>",
+   "option": {
+    "a": "<p>66<sup>o</sup></p>",
+    "b": "<p>12<sup>o</sup></p>",
+    "c": "<p>30<sup>o</sup></p>",
+    "d": "<p>42<sup>o</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p><p></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25127",
+   "question": "<p>A square tile has side 30 cm. How many of these tiles will cover a rectangular floor of length 7.2m and width 4.2m?</p>",
+   "option": {
+    "a": "<p>720</p>",
+    "b": "<p>336</p>",
+    "c": "<p>420</p>",
+    "d": "<p>576</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25128",
+   "question": "<p>Find the length of a chord which subtends an angle of 90° at the centre of a circle whose radius is 8 cm.</p>",
+   "option": {
+    "a": "<p>8√3 cm</p>",
+    "b": "<p>4 cm</p>",
+    "c": "<p>8 cm</p>",
+    "d": "<p>8√2 cm</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25129",
+   "question": "<p>A chord of a circle subtends an angle of 120° at the centre of a circle of diameter 4<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">√</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3cm</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the area of the major sector.</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">32π</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cm<sup style=\"font-size: 10.5px;\">2</sup></span><br></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">4π</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cm<sup style=\"font-size: 10.5px;\">2</sup></span><br></p>",
+    "c": "<p>8<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">π</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cm<sup style=\"font-size: 10.5px;\">2</sup></span></p>",
+    "d": "<p>16<span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">π</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cm<sup style=\"font-size: 10.5px;\">2</sup></span></p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25130",
+   "question": "<p>The locus of the points which is equidistant from the line PQ forms a</p>",
+   "option": {
+    "a": "<p>&nbsp;perpendicular line to PQ</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">circle centre P</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">circle centre Q</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">pair of parallel lines to PQ</span><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The locus of points at a fixed distance from the point P is a circle with the given P at its centre.</p><p>The locus of points at a fixed distance from the point Q is a circle with the given point Q at its centre</p><p>The locus of points equidistant from two points P and Q i.e line PQ is the perpendicular bisector of the segment determined by the points</p><p>Hence, The locus of a point which is equidistant from the line PQ forms a perpendicular line to PQ</p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25131",
+   "question": "<p>If the midpoint of the line PQ is (2, 3) and the point P is (-2, 1), find the coordinate of the point Q.</p>",
+   "option": {
+    "a": "<p>(8, 6)</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">(5, 6)</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">(0, 4)</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;(6, 5)</span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25132",
+   "question": "<p>Find the equation of the perpendicular bisector of the line joining P(2, -3) to Q(-5, 1)</p>",
+   "option": {
+    "a": "<p>8y + 14x + 13 = 0</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">8y - 14x + 13 = 0</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">8y - 14x - 13 = 0</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">8y + 14x - 13 = 0</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25133",
+   "question": "<p>In triangle PQR, q = 8 cm, r = 6 cm and cos P =<sup> 1</sup>/<sub>12</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the value of p.</span></p>",
+   "option": {
+    "a": "<p>√108cm<br></p>",
+    "b": "<p>9cm</p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">√92cm</span><br></p>",
+    "d": "<p>10cm</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25134",
+   "question": "<p>If tanθ&nbsp; =<sup>3</sup>/<sub>4</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, find the value of sinθ + cosθ</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.</span></p>",
+   "option": {
+    "a": "<p>1&nbsp;<sup>1</sup>/<sub>3</sub></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1&nbsp;<span style=\"font-size: 10.5px;\"><sup>2</sup></span></span><span style=\"letter-spacing: 0.4992px;\">/</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3</sub><br></p>",
+    "c": "<p>1&nbsp;<sup>3</sup>/<sub>5</sub></p>",
+    "d": "<p>1&nbsp;<sup>2</sup>/<sub>5</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25135",
+   "question": "<p></p><p><br></p>",
+   "option": {
+    "a": "<p>-2</p>",
+    "b": "<p>2</p>",
+    "c": "<p>1</p>",
+    "d": "<p>-1</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_5f974126c61eb756.png",
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25186",
+   "question": "<p>If the sum of the first two terms of a G.P. is 3 and the sum of the second and the third terms - 6, </p><p>find the sum of the first term and the common ratio</p>",
+   "option": {
+    "a": "<p>- 5</p>",
+    "b": "<p>5</p>",
+    "c": "<p>- 2</p>",
+    "d": "<p>- 3</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25187",
+   "question": "<p>If the variance of 3 + x, 6, 4, x and 7 - x is 4 and the mean is 5, </p><p>find the standard deviation.</p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>√2<br></p>",
+    "c": "<p>√3<br></p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p><p></p><p><br></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28172",
+   "question": "<p>A woman bought a grinder for N60,000. She sold it at a loss of 15%. How much did she sell it?</p>",
+   "option": {
+    "a": "<p>N53,000</p>",
+    "b": "<p>N52,000</p>",
+    "c": "<p>N51,000</p>",
+    "d": "<p>N50,000</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28173",
+   "question": "<p>If log7.5 = 0.8751, evaluate 2 log75 + log750</p>",
+   "option": {
+    "a": "<p>6.6252</p>",
+    "b": "<p>6.6253</p>",
+    "c": "<p>66.252</p>",
+    "d": "<p>66.253</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_28174",
+   "question": "<p></p><p><br></p>",
+   "option": {
+    "a": "<p>3</p>",
+    "b": "<p>4</p>",
+    "c": "<p>5</p>",
+    "d": "<p>6</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_1b0828a9eb53d52c.png",
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_25125",
+   "question": "The pie chart above shows the statistical distribution of 80 students in five subjects in an examination.   Calculate how many student offer Mathematics.",
+   "option": {
+    "a": "<p>30</p>",
+    "b": "<p>11</p>",
+    "c": "<p>50</p>",
+    "d": "<p>20</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The five sectors add up to 360°: 5x + (16x − 24) + 5x + (4x + 12) + (6x + 12) = 36x = 360, so x = 10. Mathematics is 5x = 50°. Students offering Mathematics = 50/360 × 80 ≈ 11.</p>",
+   "image": "images/jambpro_mathematics_e7cf26690675b9ce.jpg",
+   "examyear": "2013",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
+}

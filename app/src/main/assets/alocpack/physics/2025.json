@@ -1,0 +1,648 @@
+{
+ "subject": "physics",
+ "year": 2025,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 40,
+ "data": [
+  {
+   "id": "jambpro_physics_38744",
+   "question": "<p>What is the primary purpose of the depletion&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">region in a p-n junction diode?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">To increase the diode's current-carrying capacity</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">To reduce the diode's reverse saturation current</span></p>",
+    "c": "<span style=\"color: rgb(235, 237, 242); letter-spacing: 0.4992px;\">To create a potential barrier for majority charge carriers&nbsp;</span>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">To enhance the diode's switching speed</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>In a p–n junction diode, when the p-type and n-type materials join, electrons and holes diffuse across the junction and recombine. </p><p>This leaves behind charged ions, forming the depletion region, which has no free charge carriers. This region creates a potential barrier that prevents majority carriers from crossing the junction unless sufficient forward voltage is applied. </p><p>This barrier is what allows the diode to conduct in one direction and block current in the other.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38745",
+   "question": "<p>Which of the following quantities is a scalar?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Velocity&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Acceleration&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Displacement</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Temperature</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A scalar has only magnitude, while a vector has both magnitude and direction. Temperature has magnitude only and no direction, making it a scalar quantity. Velocity, acceleration, and displacement are all vector quantities.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38746",
+   "question": "<p>What is the implication of the Heisenberg Uncertainty Principle for a particle's position and momentum?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Both position and momentum can be precisely known simultaneously.</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The more precisely you know a particle's position, the less precisely you can know its momentum.</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;The more precisely you know a particle's momentum, the more precisely you can know its position.</span></p>",
+    "d": "<p>Position and momentum are completely unrelated.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The Heisenberg Uncertainty Principle states that it is fundamentally impossible to measure both the exact position and exact momentum of a particle at the same time. </p><p>Increasing the accuracy of one measurement decreases the accuracy of the other. This is a fundamental property of quantum systems, not a limitation of measurement tools.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38747",
+   "question": "<p>What is force?&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Joule&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Newton&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Pascal&nbsp;</span></p>",
+    "d": "<span style=\"color: rgb(235, 237, 242); letter-spacing: 0.4992px;\">Watt</span>"
+   },
+   "answer": "b",
+   "solution": "<p>Force is measured in Newtons (N). One Newton is the force required to accelerate a 1 kg mass by 1 m/s<sup>2</sup>. </p><p>The other options are units of energy (Joule), pressure (Pascal), and power (Watt).</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38748",
+   "question": "<p>Pressure is defined as</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Force per unit area</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Mass per unit volume</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Energy per unit time</span></p>",
+    "d": "<p>Work done per unit distance</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Pressure is the amount of force acting per unit area on a surface. It tells how concentrated a force is over a given area.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38749",
+   "question": "<p>A 2 kg block is attached to a spring with a spring constant of 100 N/m. If the block is displaced by 0.2 m from its equilibrium position, what is the magnitude of the restoring force exerted by the spring?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">10 N</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;20 N</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;40 N</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;50 N</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38750",
+   "question": "<p>A body is said to be in motion if it</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Is at rest</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Changes position with time</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Remains in the same position</span></p>",
+    "d": "<p>Has constant velocity</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A body is said to be in motion if its position changes with time relative to a reference point. If it remains in the same position or is at rest, it is not in motion.</p><p> Constant velocity still means it is moving, but the definition of motion is simply a change in position over time.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38751",
+   "question": "<p>The law of conservation of energy states that</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Energy can be created and destroyed</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The total energy in an isolated system remains constant</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Energy changes from one form to another</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">All of the above</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The law of conservation of energy states that energy cannot be created or destroyed; it can only be transformed from one form to another. In an isolated system, the total amount of energy always remains constant.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38752",
+   "question": "<p>Which of the following statements about waves is true?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Waves cannot transfer energy</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Waves require a medium to travel</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">All waves are transverse</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Waves can be seen when they pass through</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Although electromagnetic waves (like light) do not need a medium, most waves studied at this level, especially mechanical waves, require a medium such as air, water, or a solid to travel.</p><p>Option A is false because waves do transfer energy, option C is false because waves can be transverse or longitudinal, and option D is false because waves are not always visible.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38753",
+   "question": "<p>What is the primary function of a fuse in an electric circuit?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">To increase voltage</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">To decrease resistance</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">To protect against overcurrent</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">To filter out AC</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A fuse is a safety device that melts and breaks the circuit when too much current flows through it. This prevents damage to appliances and reduces the risk of fire.</p><p> It does not change the voltage, resistance, or filter AC.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38754",
+   "question": "<p>What is the principle behind the operation of a transformer?&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Electromagnetic induction</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Electromagnetic radiation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Electrostatic induction</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Magnetic resonance</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A transformer works on the principle of electromagnetic induction, where a changing magnetic field in one coil induces a voltage in another coil.</p><p> This allows the transformer to step the voltage up or down without direct electrical contact.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38755",
+   "question": "<p>A car travels 200 km in 4 hours. What is its average speed?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">25 km/h</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">50 km/h</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">75 km/h</span></p>",
+    "d": "<p>&nbsp;100 km/h</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38756",
+   "question": "<p>The process of converting a gas to solid is known as</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">Melting&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Deposition&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Freezing&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Condensation</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Deposition is the process by which a gas changes directly into a solid without becoming a liquid first. An example is frost forming from water vapour.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38757",
+   "question": "<p>In a vacuum, all electromagnetic waves travel at&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Different speeds</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Light speed</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Sound speed</span></p>",
+    "d": "<p>Varying speeds depending on wavelength</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In a vacuum, all electromagnetic waves, such as light, radio waves, X-rays, travel at the same speed, known as the speed of light.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Their speeds do not depend on wavelength in a vacuum.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38758",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What type of lens is used to correct hyperopia (farsightedness)?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Concave lens</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Convex lens</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Plane lens</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Cylindrical lens</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Hyperopia (farsightedness) occurs when light focuses behind the retina. A convex (converging) lens bends the light rays inward so they can focus correctly on the retina, restoring clear vision.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38759",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Water moves up a plant because of</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Surface tension</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Capillarity&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Adhesion&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Osmosis</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Water rises through the tiny tubes in plant stems (xylem vessels) mainly due to capillarity, which is the combined effect of cohesion (water molecules sticking together) and adhesion (water sticking to the walls of the vessels). </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This helps transport water upward from roots to leaves.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38760",
+   "question": "<p>If the acceleration due to gravity on the Moon is 1/6 of that on Earth, what will the mass of a ball be on Earth?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Equal&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6 times its mass on Earth&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1/6 of its mass on Earth</span></p>",
+    "d": "<p>36 times its weight on Earth</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass is a constant and does not depend on gravity. Whether on Earth, the Moon, or anywhere else, an object’s mass remains the same. What changes with gravity is weight, not mass.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38761",
+   "question": "<p>If the capacitance is 2F, what is the capacitance when the dielectric constant is doubled?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">4F</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6F</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">16F</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">2F</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38762",
+   "question": "<p>In the diagram of a beam balance, 50N is placed 3m from the pivot to the left, and 80N is placed 4m from the pivot to the right. What are the moments about point O?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">150 Nm and 320&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Nm</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">160 Nm and 300 Nm</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">120 Nm and 340 Nm</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">140 Nm and 320 Nm</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Moment = Force x Distance from Pivot&nbsp;</p><p>Left Side: 50N x&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3m = 150Nm</span></p><p>Right Side: 80N x 4m = 320Nm</p><p>So, the moments about point O are 150 Nm (left) and 320 Nm (right).</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38763",
+   "question": "<p>Which instrument is used to measure potential difference?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Ammeter&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Voltmeter&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Galvanometer&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Hygrometer</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A voltmeter is specifically designed to measure potential difference (voltage) across two points in an electric circuit. </p><p>An ammeter measures current, a galvanometer detects small currents, and a hygrometer measures humidity.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38764",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which of the following is a vector quantity?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Speed</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Distance&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Displacement&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Energy</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A vector quantity has both magnitude and direction.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Displacement includes direction, so it is a vector.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Speed, distance, and energy are scalars, having only magnitude.</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38765",
+   "question": "<p>Which law states that the extension of a spring is proportional to the force applied?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pascal's Law&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Hooke's Law</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Boyle's Law</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Newton's First Law</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Hooke’s Law states that the extension of a spring is directly proportional to the force applied, provided the elastic limit is not exceeded. The relationship is expressed as:</p><p>F = kx</p><p>Where F is the force, K is the spring constant, and x is the extension.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38766",
+   "question": "<p>What type of mirror is used in car rear-view mirrors?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Convex mirror</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Concave mirror</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Plane mirror</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Parabolic mirror</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Car rear-view mirrors use convex mirrors because they provide a wider field of view, allowing drivers to see more of the road behind them. </p><p>Although images appear smaller, they help in spotting vehicles approaching from the rear more easily.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38767",
+   "question": "<p>The slope of a velocity-time graph gives</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Speed&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Displacement&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Acceleration&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Distance</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The slope (gradient) of a velocity–time graph represents how quickly velocity changes with time. This rate of change of velocity is called acceleration.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38768",
+   "question": "<p>An object floats on water if</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Its density is greater than water</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Its density is less than water</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Its mass is equal to its volume</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Its pressure is greater than that of water</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>An object floats when its density is lower than the density of water. This makes the buoyant force greater than the weight of the object, allowing it to stay on the surface.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38769",
+   "question": "<p>What is the SI unit of pressure?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Newton</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Pascal&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Joule&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Watt</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The SI unit of pressure is the Pascal (Pa), which is defined as 1 Newton per square meter (N/m<sup>2</sup>).</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38770",
+   "question": "<p>The device used to change the voltage of an alternating current is called</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Motor&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Generator</span></p>",
+    "c": "<span style=\"color: rgb(235, 237, 242); letter-spacing: 0.4992px;\">Transformer&nbsp;</span>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Capacitor</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A transformer is an electrical device used to increase (step up) or decrease (step down) the voltage of an alternating current (AC) supply. </p><p>Motors convert electrical energy to mechanical energy, generators do the reverse, and capacitors store electric charge.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38771",
+   "question": "<p>What happens to the resistance of a conductor when its temperature increases?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">It decreases</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">It remains the same</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">It increases</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">It becomes zero</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>For most conductors (like metals), when the temperature increases, the atoms vibrate more. This causes more collisions with electrons moving through the material, leading to an increase in electrical resistance.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38772",
+   "question": "<p>The ability of a material to return to its original shape after deformation is known as&nbsp;</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Plasticity</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Elasticity&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Viscosity&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Density</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Elasticity is the property of a material that allows it to return to its original shape and size after the deforming force is removed. Plasticity is the opposite—permanent deformation.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38773",
+   "question": "<p>Sound waves are examples of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Transverse waves</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Longitudinal waves&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Electromagnetic waves&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Mechanical waves</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Sound waves travel through a medium by causing particles to vibrate back and forth in the same direction the wave moves, which makes them longitudinal waves.</p><p>(They are also mechanical waves, but the BEST answer from the options is longitudinal.)</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38774",
+   "question": "<p>A particle of mass m is attached to a massless spring with spring constant k. The particle is displaced by a distance A from its equilibrium position and then released from rest. </p><p>What is the speed of the particle&nbsp;when it is at a distance A/2 from its equilibrium position?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;√ (3kA</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"letter-spacing: 0.4992px;\">&nbsp;/4m)&nbsp;&nbsp;</span></p>",
+    "b": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;√ (kA</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;/2m)&nbsp;</span></p>",
+    "c": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">√ (3kA</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;/m)</span></p>",
+    "d": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">√ (kA</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">&nbsp;/4m)</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38775",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A physical pendulum consists of a uniform rod of length L and mass M. What is the period of small oscillations of the pendulum?</span></p>",
+   "option": {
+    "a": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"letter-spacing: 0.4992px;\">𝞹</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">√(L/3g)</span></p>",
+    "b": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">𝞹</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">√(2L/3g)</span></p>",
+    "c": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">𝞹</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">√(L/g)</span></p>",
+    "d": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">𝞹</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">√(3L/2g)</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38776",
+   "question": "<p>A 10 μF capacitor is charged to 100 V and then discharged through a 1000Ω resistor. What is the time constant of the circuit?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">0.01s</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.1s</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1s</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">10s</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38777",
+   "question": "<p>What is the value of the acceleration on the surface of the Earth?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;9.8 m/s<sup>2</sup></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">10 m/s<sup>2</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">9.81 m/s<sup>2</sup></span></p>",
+    "d": "<p>8.9 m/s<sup>2</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The standard value of acceleration due to gravity on Earth's surface is&nbsp;<span style=\"letter-spacing: 0.4992px;\">9.81 m/s</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2</sup>&nbsp;(often rounded to 9.8 or 10 in calculations).</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38778",
+   "question": "<p>A 10 kg block is lifted vertically upwards by 2 m.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What is the work done? (g = 10 m/s^2)</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">100 J</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">200 J&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">196 J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">400 J</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Work done = m × g × h</p><p>= 10 × 10 × 2</p><p>= 200 J</p><p>Force is weight acting upward.</p><p>Work done is 200 J</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38779",
+   "question": "<p>Which of the following represents Einstein's&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">mass-energy relation?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">E = mv</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2&nbsp;</sup><span style=\"letter-spacing: 0.4992px;\">&nbsp;&nbsp;</span></p>",
+    "b": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = mc<sup style=\"font-size: 10.5px;\">2</sup></span><span style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">&nbsp;</span></p>",
+    "c": "<span style=\"color: rgb(235, 237, 242); font-size: 0.875rem; letter-spacing: 0.0312rem;\">½mv</span><span style=\"color: rgb(235, 237, 242); letter-spacing: 0.0312rem; font-size: 10.5px;\"><sup style=\"font-size: 7.875px;\">2&nbsp;</sup></span>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">E = mc</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Einstein’s famous mass–energy relation states that mass can be converted into energy, and the amount of energy released is given by:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = mc<sup style=\"font-size: 10.5px;\">2</sup></span><span style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">&nbsp;</span></p><p>where c is the speed of light in a vacuum.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38780",
+   "question": "<p>A boy pushes a wall with a force of 50N, but the wall does not move. What is the work done?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">50J</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">25J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">5J</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Work is done only when a force causes displacement.</p><p>Here, the wall does not move, so displacement = 0</p><p>W = F x d</p><p>50 x 0 = 0J</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Thus, no work is done.</span></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38781",
+   "question": "<p>Calculate the final temperature of 1kg of a substance taken from 100°C of steam, and heat of 2.36 x 10<sup>6</sup> J.</p><p> Latent heat of fusion = 2.3x10<sup>6</sup> J/kg, Specific heat capacity = 4200 J/kg°C.</p>",
+   "option": {
+    "a": "<p>90°C&nbsp;</p>",
+    "b": "<p>95°C</p>",
+    "c": "<p>94°C</p>",
+    "d": "<p>100°C</p>"
+   },
+   "answer": "a",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38782",
+   "question": "<p>A ball is kicked with an initial velocity of 25ms<sup>-1</sup>. </p><p>If it comes to rest after 5 seconds. Calculate the distance traveled.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">31.25m</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">125m&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">52.5m</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">62.5m&nbsp;</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>u = 25 m/s, v = 0, t = 5 s</p><p>Use: s = (u + v)/2 × t</p><p>s = (25 + 0)/2 × 5</p><p>= 12.5 × 5</p><p>Distance = 62.5 m</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_38783",
+   "question": "<p>What is the phenomenon where a particle passes through a potential energy barrier even if it doesn't have enough energy to classically overcome the barrier.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Tunnelling&nbsp;</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Reflection&nbsp;</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Refraction&nbsp;</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Diffraction</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Quantum tunneling is when a particle crosses a potential barrier </p><p>even though it doesn't have enough classical energy to overcome it.</p><p> This happens because particles behave like waves in quantum mechanics.</p>",
+   "image": null,
+   "examyear": "2025",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

@@ -1,0 +1,792 @@
+{
+ "subject": "chemistry",
+ "year": 2006,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 49,
+ "data": [
+  {
+   "id": "jambpro_chemistry_41872",
+   "question": "<p>The raw materials used for the smelting of iron ore in a furnace is</p>",
+   "option": {
+    "a": "<p>&nbsp;CaSO<sub>4</sub></p>",
+    "b": "<p>&nbsp;CaCO<sub>3</sub></p>",
+    "c": "<p>CuSO<sub>4</sub></p>",
+    "d": "<p>Zn(NO<sub>3</sub>)<sub>2</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Calcium carbonate (CaCO₃) is used as a flux in the smelting of iron ore in a furnace to remove impurities like silica.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41874",
+   "question": "<p>On heating, which of the following compounds will decompose to the free metal, nitrogen (IV) oxide and oxygen?</p>",
+   "option": {
+    "a": "<p>Ca(NO<sub>3</sub>)<sub>2</sub></p>",
+    "b": "<p>&nbsp;Cu(NO<sub>3</sub>)<sub>2</sub></p>",
+    "c": "<p>AgNO<sub>3</sub></p>",
+    "d": "<p>NaNO<sub>3</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When silver nitrate (AgNO₃) is heated, it decomposes to form free silver (Ag), nitrogen dioxide (NO₂), and oxygen (O₂). The decomposition reaction is:</p><p>2AgNO3<sub>3</sub>→2Ag+2NO<sub>2</sub>+O<sub>2</sub></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41876",
+   "question": "<p>The group IA metals are not found free in nature because they</p>",
+   "option": {
+    "a": "<p>Are very reactive and unstable</p>",
+    "b": "<p>Are malleable and ductile</p>",
+    "c": "<p>Have high melting and boiling point</p>",
+    "d": "<p>Conduct heat and electricity</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Group IA metals, also known as alkali metals (like lithium, sodium, potassium, etc.), are highly reactive with water, oxygen, and other substances. Their high reactivity makes them unstable and they don't occur naturally in their pure, free form. Instead, they are usually found in compounds like salts.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41877",
+   "question": "<p>Carbon exist naturally in the combined state as?</p>",
+   "option": {
+    "a": "<p>Graphite</p>",
+    "b": "<p>Coal</p>",
+    "c": "<p>Diamond</p>",
+    "d": "<p>Wood</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Carbon exists naturally in the combined state in various forms, and one of the most common forms is coal. Coal is primarily composed of carbon in a combined state with other elements such as hydrogen, oxygen, and nitrogen. While graphite and diamond are forms of pure carbon, coal contains carbon combined with other elements. Wood is also a natural source of carbon but it is in an organic, combined form.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41878",
+   "question": "<p>The efficiency of a solid catalyst to increase reaction rates depends on its</p>",
+   "option": {
+    "a": "<p>Surface area</p>",
+    "b": "<p>Solubility</p>",
+    "c": "<p>Concentration</p>",
+    "d": "<p>Quantity</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The efficiency of a solid catalyst in increasing reaction rates depends on its surface area. A larger surface area allows more reactant molecules to interact with the catalyst, which increases the reaction rate. This is because catalysts work by providing a surface for the reactants to adsorb onto, making the reaction more efficient.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41879",
+   "question": "<p>Dynamic equilibrium describes a situation where</p>",
+   "option": {
+    "a": "<p>A&nbsp;&nbsp;reaction gives back the reactant</p>",
+    "b": "<p>The concentration of the reactant and products is equal</p>",
+    "c": "<p>Both forward and reverse reactions proceed at the same rate</p>",
+    "d": "<p>Reactants are converted to products</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Dynamic equilibrium occurs when the rates of the forward and reverse reactions are equal. This means the concentrations of the reactants and products remain constant over time, but the reactions are still occurring. It doesn't mean that the concentrations are necessarily equal, just that they no longer change.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41882",
+   "question": "<p>The ion that will give a white precipitate with aqueous NaOH and soluble in excess of the base is</p>",
+   "option": {
+    "a": "<p>Ca<sup>2+</sup></p>",
+    "b": "<p>Mg<span style=\"font-size: 10.5px;\"><sup>2+</sup></span></p>",
+    "c": "<p>Zn<sup>2+</sup></p>",
+    "d": "<p>Cu<sup>2+</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When zinc ions (Zn²⁺) are added to aqueous sodium hydroxide (NaOH), they form a white precipitate of zinc hydroxide (Zn(OH)₂). This precipitate dissolves in excess NaOH to form a colorless solution, which is a characteristic behavior of zinc ions.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41886",
+   "question": "<p><br></p><p>Which of the following pairs of substance will react further with oxygen to form a higher oxide?</p>",
+   "option": {
+    "a": "<p>&nbsp;CO<sub>2&nbsp;</sub>and H<sub>2</sub>O</p>",
+    "b": "<p>&nbsp;NO and H<sub>2</sub>O</p>",
+    "c": "<p>CO and CO<sub>2</sub></p>",
+    "d": "<p>SO<sub>2</sub> and NO</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Both sulfur dioxide (SO₂) and nitric oxide (NO) can react further with oxygen to form higher oxides:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">SO₂ reacts with oxygen to form sulfur trioxide (SO₃), which is a higher oxide of sulfur.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">NO reacts with oxygen to form nitrogen dioxide (NO₂), which is a higher oxide of nitrogen.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41888",
+   "question": "<p>The characteristic colour of the flame shown when a copper salt moistened with concentrated hydrochloric acid on a platinum wire is put on bunsen burner is</p>",
+   "option": {
+    "a": "<p>Lilac</p>",
+    "b": "<p>Green</p>",
+    "c": "<p>Yellow</p>",
+    "d": "<p>Brick-red</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a copper salt, such as copper(II) chloride, is moistened with concentrated hydrochloric acid and placed on a platinum wire in a Bunsen burner flame, it produces a characteristic green flame. This is due to the copper ions emitting light at specific wavelengths when heated.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41891",
+   "question": "<p>In the industrial production of H<sub>2</sub> from natural gas the CO<sub>2</sub> produced along with the H<sub>2</sub> is removed by</p>",
+   "option": {
+    "a": "<p>Washing under pressure</p>",
+    "b": "<p>Drying over phosphorus (V) oxide</p>",
+    "c": "<p>Passing the mixture into lime water</p>",
+    "d": "<p>Using ammonical copper (I) chloride</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In the industrial production of hydrogen gas (H₂) from natural gas (methane, CH₄), carbon dioxide (CO₂) is produced as a byproduct. The CO₂ is typically removed by passing the gas mixture into lime water (a solution of calcium hydroxide, Ca(OH)₂). This reacts with CO₂ to form calcium carbonate (CaCO₃), which precipitates out, effectively removing CO₂ from the gas mixture.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41896",
+   "question": "<p>Which of the following typically represents a photochemical reaction?</p>",
+   "option": {
+    "a": "<p>Formation of water from hydrogen and oxygen molecules</p>",
+    "b": "<p>&nbsp;Conversion of dinitrogen (IV) oxide to nitrogen (IV) oxide</p>",
+    "c": "<p>&nbsp;Decomposition of calcium hydroxide to its oxide</p>",
+    "d": "<p>Conversion of silver halides to grey metallic silver</p>"
+   },
+   "answer": "d",
+   "solution": "<p>This is a classic example of a photochemical reaction. When silver halides (such as silver chloride) are exposed to light, they decompose to form metallic silver (Ag) and halogen gas (Cl₂). This process is fundamental in photographic development, where light causes the silver halide crystals to break down, leaving grey metallic silver on the film.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41898",
+   "question": "<p>The gas obtained as a product of anaerobic action on organic matter buried in the earth is?</p>",
+   "option": {
+    "a": "<p>Ethene</p>",
+    "b": "<p>Methane</p>",
+    "c": "<p>Carbon (IV) oxide</p>",
+    "d": "<p>Nitrogen (IV) oxide</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When organic matter is buried in the earth and undergoes anaerobic (without oxygen) decomposition, methane (CH₄) is typically produced. This process occurs in environments like swamps, marshes, and landfills, where microorganisms break down organic materials in the absence of oxygen, releasing methane as a byproduct.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41900",
+   "question": "<p>Nigerian crude oil is described as light crude because of its</p>",
+   "option": {
+    "a": "<p>Low sulphur content</p>",
+    "b": "<p>High natural gas content</p>",
+    "c": "<p>High octane number</p>",
+    "d": "<p>Low aliphatic-hydrocarbon content</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Nigerian crude oil is often described as \"light crude\" because it has a low sulfur content, making it easier and more desirable to refine into various products like gasoline and diesel. The term \"light\" also refers to the oil's lower density, which is characteristic of sweeter (less sulfur-rich) crude oils.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41903",
+   "question": "<p>An example of aliphatic unsaturated hydrocarbon is</p>",
+   "option": {
+    "a": "<p>Pentane</p>",
+    "b": "<p>Butanol</p>",
+    "c": "<p>Propene</p>",
+    "d": "<p>Benzene</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Propene (C₃H₆) is an example of an aliphatic unsaturated hydrocarbon because it contains a carbon-carbon double bond, making it unsaturated. Aliphatic hydrocarbons are those that are not aromatic and consist of straight or branched chains. Pentane (A), butanol (B), and benzene (D) are not aliphatic unsaturated hydrocarbons.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41905",
+   "question": "<p>Which of the following has an isomer?</p>",
+   "option": {
+    "a": "<p>&nbsp;C<sub>6</sub>H<sub>6</sub></p>",
+    "b": "<p>&nbsp;C<sub>2</sub>H<sub>6</sub></p>",
+    "c": "<p>&nbsp;C<sub>4</sub>H<sub>10</sub></p>",
+    "d": "<p>&nbsp;C<sub>2</sub>H<sub>4</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p>C₄H₁₀ (butane) has an isomer. The two isomers of butane are n-butane and isobutane (also known as methylpropane).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The other compounds do not have isomers</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41906",
+   "question": "<p>CH<sub>3</sub> - CH<sub>2</sub>- C≡CH</p><p>The hybridization in the compound above is</p>",
+   "option": {
+    "a": "<p>&nbsp;Sp<sup>2</sup></p>",
+    "b": "<p>sp</p>",
+    "c": "<p>&nbsp;sp<sup>3</sup> and sp<sup>2</sup></p>",
+    "d": "<p>sp<sup>3</sup> and sp</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In the compound CH₃-CH₂-C≡CH (butyne), the hybridization of the atoms varies:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The carbon atoms in the CH₃ and CH₂ groups are sp³ hybridized, as they are involved in single bonds with other atoms (hydrogen or carbon).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The carbon atoms involved in the triple bond (C≡C) are sp hybridized, as they form two pi bonds and one sigma bond.</span></p><p>The compound has both sp³ and sp hybridization.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41910",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">One mole of a hydrocarbon contains 36g of carbon and its vapour density is 20. The structure of the hydrocarbon is</span></p>",
+   "option": {
+    "a": "<p>CH<sub>3</sub>C ≡ CH</p>",
+    "b": "<p>CH<sub>3</sub>CH = CH<sub>2</sub></p>",
+    "c": "<p>CH<sub>3</sub>CH<sub>2</sub>C ≡ CH</p>",
+    "d": "<p>CH<sub>3</sub>CH<sub>2</sub> CH<sub>3</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given that the molar mass is 40g/mol and it contains 36g of carbon (3 moles), the hydrocarbon's empirical formula is C₃H₄. This matches propyne (CH₃C≡CH), which is an alkyne.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41912",
+   "question": "<p>An emulsion may be produced by shaking a detergent solution with</p>",
+   "option": {
+    "a": "<p>Palm wine</p>",
+    "b": "<p>Ethanoic acid</p>",
+    "c": "<p>Palm oil</p>",
+    "d": "<p>Water</p>"
+   },
+   "answer": "c",
+   "solution": "<p>An emulsion is formed when two immiscible liquids (like oil and water) are mixed, with the help of an emulsifier such as a detergent. Palm oil is an example of an oil that can form an emulsion when shaken with water and a detergent.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41914",
+   "question": "<p>The products of the combustion of candle wax are?</p>",
+   "option": {
+    "a": "<p>Hydrogen and water</p>",
+    "b": "<p>Oxygen and water</p>",
+    "c": "<p>Carbon (IV) oxide and water</p>",
+    "d": "<p>Carbon (II) oxide and water</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The combustion of candle wax (which is primarily made of hydrocarbons) in the presence of sufficient oxygen produces carbon dioxide (CO₂) and water (H₂O) as the main products.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41922",
+   "question": "<p>Which of the following results in the fall of acid rain?</p>",
+   "option": {
+    "a": "<p>Oxides of lead</p>",
+    "b": "<p>&nbsp;Particulate matter</p>",
+    "c": "<p>Oxides of sulphur</p>",
+    "d": "<p>Gaseous hydrocarbon</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Acid rain is primarily caused by the presence of sulfur dioxide (SO₂) and nitrogen oxides (NOₓ) in the atmosphere. These gases react with water vapor in the air to form sulfuric acid (H₂SO₄) and nitric acid (HNO₃), which fall as acid rain.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41924",
+   "question": "<p>Water has the ability to dissolve almost all substance because its molecules has a structure with</p>",
+   "option": {
+    "a": "<p>One positive end and one neutral end</p>",
+    "b": "<p>One positive end and one negative end</p>",
+    "c": "<p>Two negative ends</p>",
+    "d": "<p>Two positive ends</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Water molecules have a polar structure where one end (hydrogen) is positively charged, and the other end (oxygen) is negatively charged. This polarity allows water to dissolve many substances, especially ionic compounds and polar molecules, by interacting with their charges.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41926",
+   "question": "<p>When a crystal was added to the clear solution of its salt, the crystal did not dissolve and the solution remained unchanged. This showed that the solution was</p>",
+   "option": {
+    "a": "<p>Supersaturated</p>",
+    "b": "<p>Concentrated</p>",
+    "c": "<p>Unsaturated</p>",
+    "d": "<p>Saturated</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A saturated solution is one in which no more solute can dissolve at a given temperature. When a crystal of the salt is added to a clear solution of its salt and does not dissolve, it indicates that the solution has reached its maximum capacity for dissolving that solute, meaning it is saturated.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41928",
+   "question": "<p>A particle that contains 11 protons, 12 neutrons and 10 electrons is probably a</p>",
+   "option": {
+    "a": "<p>Neutral non-metal</p>",
+    "b": "<p>Metallic ion</p>",
+    "c": "<p>Non-metallic ion</p>",
+    "d": "<p>Neutral metal</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A particle with 11 protons (atomic number 11) is sodium (Na), and sodium normally has 11 electrons to be neutral. However, this particle has only 10 electrons, indicating it has lost one electron, making it a positively charged ion (Na⁺). Since sodium is a metal and the particle carries a positive charge, it is a metallic ion, specifically a sodium ion (Na⁺).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41930",
+   "question": "<p>A difference between chemical and physical change is that in a chemical change</p>",
+   "option": {
+    "a": "<p>Oxygen is consumed</p>",
+    "b": "<p>Heat is supplied</p>",
+    "c": "<p>A&nbsp;reversible process occurs</p>",
+    "d": "<p>A&nbsp;new substance is formed</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a chemical change, the original substance(s) are transformed into one or more new substances with different properties. This is different from a physical change, where the substance may change form (e.g., from solid to liquid), but no new substances are formed.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41933",
+   "question": "<p>The volume of 2.5 moles of oxygen at s.t.p is</p><p>[Molar volume of a gas at s.t.p = 22.4 dm<sup>3</sup>]</p>",
+   "option": {
+    "a": "<p>50.0 dm<sup>3</sup></p>",
+    "b": "<p>84.0dm3</p>",
+    "c": "<p>28.0dm<sup>3</sup></p>",
+    "d": "<p>56.0dm<sup>3</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Volume = moles x molar volume = 2.5 x 22.4 = 56.0 dm3.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41935",
+   "question": "<p>Nuclear fission involves the splitting of a heavy element into two nuclei of</p>",
+   "option": {
+    "a": "<p>Nearly equal masses with a release of energy and radiation</p>",
+    "b": "<p>Equal masses with a release of energy</p>",
+    "c": "<p>Equal masses with a release of energy and radiation</p>",
+    "d": "<p>Unequal masses without any release of energy</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Nuclear fission involves the splitting of a heavy nucleus (like uranium or plutonium) into two smaller nuclei of nearly equal masses. This process releases a significant amount of energy and radiation, which is why it is used in nuclear reactors and atomic bombs.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41938",
+   "question": "<p>What is the molar mass of a substance, if 0.4 mole of the substance has a mass of 25.0g?</p>",
+   "option": {
+    "a": "<p>62.5 g</p>",
+    "b": "<p>40.0 g</p>",
+    "c": "<p>6.3 g</p>",
+    "d": "<p>2.5 g</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To calculate the molar mass, use the formula:</p><p></p><p>Given:</p><p>Mass = 25.0 g</p><p>Moles = 0.4 mol</p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41942",
+   "question": "<p>The element with the electron configuration 1S<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2S<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2P<sup>3&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">is</span></p>",
+   "option": {
+    "a": "<p>Calcium</p>",
+    "b": "<p>Chlorine</p>",
+    "c": "<p>Oxygen</p>",
+    "d": "<p>Nitrogen</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The electron configuration 1s² 2s² 2p³ corresponds to nitrogen (N). Nitrogen has an atomic number of 7, which means it has 7 electrons. This configuration shows 2 electrons in the first shell (1s²) and 5 electrons in the second shell (2s² 2p³).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41945",
+   "question": "<p>A decrease in atomic size and an increase in nuclear charge across a period lead to&nbsp;</p>",
+   "option": {
+    "a": "<p>An increase in the tendency to lose electron</p>",
+    "b": "<p>An increase in chemical reactivity</p>",
+    "c": "<p>A decrease in electro positivity</p>",
+    "d": "<p>A decrease in covalency in bond formation</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As you move across a period in the periodic table, the atomic size decreases and the nuclear charge increases. This leads to a stronger attraction between the nucleus and the electrons, making it more difficult for an atom to lose electrons. As a result, electropositivity (the tendency to lose electrons) decreases across a period.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41948",
+   "question": "<p>The order in which a mixture of sand, ammonium chloride and sodium chloride can be separated is</p>",
+   "option": {
+    "a": "<p>&nbsp;dissolution → dryness → filtration → evaporation</p>",
+    "b": "<p>filtration → sublimation → evaporation → dryness</p>",
+    "c": "<p>&nbsp;sublimation → dissolution → filtration → evaporation</p>",
+    "d": "<p>dissolution → filtration → sublimation → evaporation</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Sublimation: Ammonium chloride can be separated first by sublimation, as it can directly change from a solid to a gas when heated, leaving behind the sand and sodium chloride.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Dissolution: The remaining mixture of sand and sodium chloride can be dissolved in water. Sodium chloride will dissolve, but sand will not.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Filtration: The sand can then be separated by filtration, leaving behind the sodium chloride solution.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Evaporation: Finally, the water can be evaporated from the sodium chloride solution, leaving the sodium chloride behind as solid crystals.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41949",
+   "question": "<p>The idea of planetary electron was that of</p>",
+   "option": {
+    "a": "<p>Rutherford</p>",
+    "b": "<p>Thompson</p>",
+    "c": "<p>&nbsp;Bohr</p>",
+    "d": "<p>Dalton</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The planetary model of the atom was proposed by Niels Bohr in 1913. According to this model, electrons orbit the nucleus in fixed paths or \"shells,\" similar to how planets orbit the sun.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41963",
+   "question": "<p>The ion that can be used as an oxidizing agent is</p>",
+   "option": {
+    "a": "<p>Au<sup>3+</sup></p>",
+    "b": "<p>Fe<sup>3+</sup></p>",
+    "c": "<p>CIO<sup>-</sup></p>",
+    "d": "<p>Ca<sup>2+</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The Fe³⁺ ion is a strong oxidizing agent because it can readily accept electrons and be reduced to Fe²⁺. In general, ions with a high positive charge (like Fe³⁺) are often good oxidizing agents because they can attract electrons.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41967",
+   "question": "<p>H<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) + Br<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) → 2HBr(g)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The above reaction is carried out at 25<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C. ΔH is -72 kJ mol-1 and ΔS is - 106 J mol-1K-1, the reaction will?</span></p>",
+   "option": {
+    "a": "<p>Not proceed spontaneously at the given</p>",
+    "b": "<p>Proceed spontaneously at the given temperature</p>",
+    "c": "<p>Proceed in the reverse direction at the given temperature</p>",
+    "d": "<p>Proceed spontenously at lower temperature</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The reaction will proceed spontaneously at the given temperature because the value of Gibbs free energy (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔG) is negative.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This means that the combination of the enthalpy change (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔH) and the entropy change (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔS) at 250°C results in a favorable (spontaneous) reaction.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41970",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Zinc and carbon rods are used as anode and cathode respectively in a</span></p>",
+   "option": {
+    "a": "<p>&nbsp;Leclanche cell</p>",
+    "b": "<p>&nbsp;lead accumulator</p>",
+    "c": "<p>Daniel cell</p>",
+    "d": "<p>voltaic cell</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a Leclanché cell, zinc is used as the anode, and carbon is used as the cathode. This is a type of dry cell commonly used in batteries, where the zinc rod serves as the negative electrode and the carbon rod as the positive electrode.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41971",
+   "question": "<p>The solution that will conduct the highest amount of electricity is?</p>",
+   "option": {
+    "a": "<p>&nbsp;0.5 mol dm<sup>-3</sup> of hydrochloric acid</p>",
+    "b": "<p>&nbsp;2.0 mol dm<sup>-3</sup> of hydrochloric acid</p>",
+    "c": "<p>&nbsp;0.5 mol dm<sup>-3</sup> ethanoic acid</p>",
+    "d": "<p>2.0 mol dm<sup>-3</sup> ethanoic acid</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Hydrochloric acid (HCl) is a strong acid and dissociates completely in water, meaning it produces a high number of ions that can conduct electricity. The higher the concentration of the solution, the greater the number of ions, and hence, the higher the conductivity.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.5 mol dm⁻³ of hydrochloric acid will conduct electricity, but 2.0 mol dm⁻³ of hydrochloric acid will</span></p><p>conduct more due to its higher concentration.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ethanoic acid (acetic acid) is a weak acid and does not dissociate completely, meaning it will have lower conductivity compared to hydrochloric acid at the same concentration.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41972",
+   "question": "<p>In which of the following is the oxidation number of sulphur equal to - 2?</p>",
+   "option": {
+    "a": "<p>SO<sub>3</sub></p>",
+    "b": "<p>S<sub>8</sub></p>",
+    "c": "<p>H<sub>2</sub>S</p>",
+    "d": "<p>SO<sub>2</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Hydrogen (H) has an oxidation number of +1.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since there are two hydrogens, the total oxidation number for hydrogen is +2.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The molecule is neutral, so the oxidation number of sulfur must balance the +2 from hydrogen. Therefore, the oxidation number of sulfur in H₂S is -2.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41976",
+   "question": "<p>In the electrolysis of CuSO<sub>4</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) using platinum electrodes, the reaction at the anode is</span></p>",
+   "option": {
+    "a": "<p>4H+ + 4e- → 2H<sub>2</sub></p>",
+    "b": "<p>&nbsp;4OH- + 4e- → 2H2O + O2</p>",
+    "c": "<p>2OH - 2e- → 2OH</p>",
+    "d": "<p>2OH- + 2OH- → 2H2O + O2</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In the electrolysis of CuSO₄ (copper(II) sulfate) using platinum electrodes, the reaction at the anode involves the oxidation of hydroxide ions (OH⁻) to produce oxygen gas (O₂) and water (H₂O).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The overall half-reaction at the anode is:</span></p><p>4OH<sup>-</sup>→2H<sub>2</sub>​O+O<sub>2</sub>+4e<sup>-</sup></p><p>This is the oxidation of hydroxide ions to oxygen gas, which occurs in aqueous solutions of copper sulfate.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41989",
+   "question": "<p>Na<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CO<sub>3</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g) + 2HCl(aq) → 2NaCl(aq) + H<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O(l) + CO<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(g)</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">How many moles of sodium trioxocarbonate (IV) are there in a 25 cm<sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;solution </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">which required 10cm3</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;of 0.05 mol dm<sup>3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;hydrochloric acid solution to neutralize it?</span></p>",
+   "option": {
+    "a": "<p>1.000 mole</p>",
+    "b": "<p>0.100 mole</p>",
+    "c": "<p>&nbsp;0.010 mole</p>",
+    "d": "<p>0.111 mole</p>"
+   },
+   "answer": "c",
+   "solution": "<p>To solve this problem, we will use the stoichiometry of the reaction between sodium carbonate (</p><p>Na<sub>2</sub>CO<sub>3</sub> and&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;hydrochloric acid (</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HCl).</span></p><p>The balanced equation is:</p><p>Na<sub>2</sub>​CO<sub>3</sub>(aq)+2HCl(aq)→2NaCl(aq)+H<sub>2</sub>O​(l)+CO<sub>2</sub>(g)</p><p>Step 1: Moles of HCl used</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given that the concentration of&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HCl is 0.05 mol/dm³ and the volume used is 10 cm³, we can calculate the moles of&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HCl used in the reaction:</span></p><p>Convert volume from cm³ to dm³:</p><p>10cm<sup>3</sup>=0.010dm<sup>3 </sup>S</p><p>Now calculate the moles of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HCl</span></p><p>Moles of HCl=Concentration of HCl × Volume of HCl = 0.05mol/dm<sup>3</sup></p><p>Step 2: Moles of&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Na<sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CO<sub>3</sub></span></p><p>From the balanced equation, we see that 2 moles of HCI<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;neutralize 1 mole Na<sub>2</sub>CO<sub>3</sub>. Therefore the moles of Na<sub>2</sub>CO<sub>3</sub>can be calculated as:</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem; white-space: pre;\">\t</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">​</span></p><div><br></div><div></div><div><br></div>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41991",
+   "question": "<p>If the heat of combustion of hydrogen is -285.8kJ,</p><p>What is the heat of formation of water?</p>",
+   "option": {
+    "a": "<p>+571.6 kJ</p>",
+    "b": "<p>&nbsp;-571.6 kJ</p>",
+    "c": "<p>&nbsp;-285.8 kJ</p>",
+    "d": "<p>+285.8 kJ</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The heat of combustion of hydrogen is given as -285.8 kJ for 1 mole of hydrogen. Since the balanced equation shows that 2 moles of hydrogen produce 2 moles of water, the heat released for the formation of 2 moles of water is -571.6 kJ.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_41999",
+   "question": "<p>In the diagram above, gas X is</p>",
+   "option": {
+    "a": "<p>Hydrogen</p>",
+    "b": "<p>Chlorine</p>",
+    "c": "<p>Oxygen</p>",
+    "d": "<p>Hydrogen chloride</p>"
+   },
+   "answer": "c",
+   "solution": "<p>X is oxygen (O₂). Oxygen is commonly involved in various reactions, such as combustion or supporting life processes, and it has distinct characteristics compared to other gases like hydrogen or chlorine.</p>",
+   "image": "images/jambpro_chemistry_a95e4fae1e46d3df.png",
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42002",
+   "question": "<p>In the diagram above, mixture Y is</p>",
+   "option": {
+    "a": "<p>NH<sub>4</sub>NO<sub>3</sub>(s) + CaSO<sub>4</sub>(s),/sub&gt;</p>",
+    "b": "<p>NH<sub>4</sub>Cl(s) + NaNO<sub>2</sub>(s)</p>",
+    "c": "<p>&nbsp;NH<sub>4</sub>NO<sub>2</sub>(s) + Na<sub>2</sub>SO<sub>4</sub>(s)</p>",
+    "d": "<p>NH<sub>4</sub>Cl(s) + Ca(OH)<sub>2</sub>(s)</p>"
+   },
+   "answer": "d",
+   "solution": "<p>This is a common laboratory setup for the preparation of ammonia gas. In this setup, heating ammonium chloride (NH₄Cl) with calcium hydroxide (Ca(OH)₂) releases ammonia gas (NH₃). The quicklime (CaO) in the diagram also helps absorb water, supporting the reaction to produce ammonia gas.</p>",
+   "image": "images/jambpro_chemistry_167ef9fa672be8bd.png",
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42005",
+   "question": "<p>The oxidation of the compound above produces</p>",
+   "option": {
+    "a": "<p>&nbsp;2-butanone</p>",
+    "b": "<p>2-butanal</p>",
+    "c": "<p>&nbsp;3-butanal</p>",
+    "d": "<p>3-butanone</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The structure you have uploaded appears to be butanol (C₄H₉OH). The oxidation of this compound will depend on the position of the hydroxyl group and the type of oxidation.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When butanol (C₄H₉OH) is oxidized, it can form an aldehyde or a ketone, depending on the conditions:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxidation of 1-butanol (the structure shown) would yield butanal (an aldehyde), typically as 3-butanal.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Oxidation of a secondary alcohol (like 2-butanol) would yield butanone (a ketone).</span></p>",
+   "image": "images/jambpro_chemistry_305c8bc22ad39f79.png",
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42007",
+   "question": "<p>2-methylbut-2-ene has the structure</p>",
+   "option": {
+    "a": "<p>A</p>",
+    "b": "<p>B</p>",
+    "c": "<p>C</p>",
+    "d": "<p>D</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The double bond is at the second carbon (C=C).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">There is a methyl group (-CH₃) attached to the second carbon</span></p><p>CH₃ - CH = C - CH₃</p>",
+   "image": "images/jambpro_chemistry_bd4a4e85fa303334.png",
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42012",
+   "question": "<p>Which of the following functional groups will give gas bubbles when treated with a saturated solution of sodium hydrogen trioxocarbonate (IV)?</p>",
+   "option": {
+    "a": "<p>A</p>",
+    "b": "<p>B</p>",
+    "c": "<p>C</p>",
+    "d": "<p>D</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A functional group that will release gas bubbles when treated with a saturated solution of sodium hydrogen trioxocarbonate (IV) (NaHCO₃, also known as sodium bicarbonate) is typically one that is acidic. The most common functional groups that react with sodium bicarbonate to release gas.</p><p>carboxyl group (-COOH), then that would explain why B is the correct answer, as it will produce gas bubbles when treated with sodium bicarbonate</p>",
+   "image": "images/jambpro_chemistry_6d1ca646a81a588d.png",
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_42017",
+   "question": "<p>In the diagram above, the respective activation energies for the catalyzed and uncatalyzed reactions in kJ are</p>",
+   "option": {
+    "a": "<p>45 and 50</p>",
+    "b": "<p>50 and 45</p>",
+    "c": "<p>30 and 35</p>",
+    "d": "<p>40 and 45</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The activation energy for both the catalyzed and uncatalyzed reactions:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Catalyzed Reaction:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Activation Energy (Ea) = Transition State Energy (T.E) - Reactant Energy (R.E)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ea (catalyzed) = 45 - 15 = 30</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Uncatalyzed Reaction:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Activation Energy (Ea) = Transition State Energy (T.E) - Reactant Energy (R.E)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ea (uncatalyzed) = 50 - 15 = 35</span></p><p><br></p>",
+   "image": "images/jambpro_chemistry_05929a66cded961b.png",
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48275",
+   "question": "<p>When 50cm<sup>3</sup> of a saturated solution of sugar of molar mass 342 g at 40<sup>0</sup>C was evaporated to dryness, 34.2g of dry solid was obtained.</p><p> The solubility of sugar at 400C is</p>",
+   "option": {
+    "a": "<p>2.0 mol dm<sup>-3</sup></p>",
+    "b": "<p>3.5 mol dm<sup>-3</sup></p>",
+    "c": "<p>7.0 mol dm<sup>-3</sup></p>",
+    "d": "<p>10.0 mol dm<sup>-3</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>To calculate the solubility of sugar at 40°C, we need to follow these steps:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Calculate the number of moles of sugar</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The mass of the dry sugar obtained is 34.2g, and the molar mass of sugar is 342 g/mol.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The number of moles of sugar is:</span></p><p></p><p>Step 2: Calculate the concentration in mol/dm³</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The volume of the saturated solution is 50 cm³, which is equivalent to 0.050 dm³.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now, to find the concentration of the solution in mol/dm³:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48276",
+   "question": "<p>2C<sub>2</sub>H<sub>2</sub>(g) + 5O<sub>2</sub>(g) → 4CO<sub>2</sub>(g) + 2H<sub>2</sub>O(g)In the reaction above, the mass of</p><p> carbon(IV)oxide produced on burning 78 g of ethyne is[C =12, O = 16, H = 1]</p>",
+   "option": {
+    "a": "<p>264g</p>",
+    "b": "<p>39g</p>",
+    "c": "<p>352g</p>",
+    "d": "<p>156g</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To solve this, we will use stoichiometry based on the given balanced equation:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2C2​H2​(g)+5O2​(g)→4CO2​(g)+2H2​O(g)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Moles of Ethyne (C₂H₂)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The molar mass of ethyne (C₂H₂) is calculated as</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of C2​H2=(2×12)+(2×1)=24+2 = 26g/mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now, calculate the number of moles of ethyne in 78 g:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 2: Moles of CO₂ Produced</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the balanced equation, we see that 2 moles of C₂H₂ produce 4 moles of CO₂. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So, 3 moles of C₂H₂ will produce:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>Step 3: Mass of CO₂ Produced</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The molar mass of CO₂ is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of CO2​=12+(2×16) = 12+32=44g/mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now, calculate the mass of CO₂ produced:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass of CO2​= 6mol × 44g/mol=264g</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_48277",
+   "question": "<p>If 30cm<sup>3</sup> of gas at 50<sup>0</sup>C is warmed to 80<sup>0</sup>C at a fixed pressure, the fractional increase in volume is</p>",
+   "option": {
+    "a": "<p>0.009</p>",
+    "b": "<p>0.393</p>",
+    "c": "<p>0.910</p>",
+    "d": "<p>1.090</p>"
+   },
+   "answer": "b",
+   "solution": "<p>To find the fractional increase in volume, we can use Charles' Law, which states that for a fixed pressure, </p><p>the volume of a gas is directly proportional to its temperature in Kelvin.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The formula is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p>V1=30cm<sup>3</sup> (initial volume)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T1​=500°C+273 = 773K</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T2​=800°C+273 = 1073K</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now, we can find the final volume V2&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Now, the fractional increase in volume is:</span></p><p></p><p>Now, the fractional increase in volume is:</p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  },
+  {
+   "id": "jambpro_chemistry_48278",
+   "question": "<p>5SO<sub>3</sub>(g) + 2KMnO<sub>4</sub>(aq) + 2HO(l) → K<sub>2</sub>SO<sub>4</sub>+ 2MnSO4(aq) + 2H<sub>2</sub>SO<sub>4</sub>(aq)In the reaction above, the products give a</p><p><br></p>",
+   "option": {
+    "a": "<p>Purple solution</p>",
+    "b": "<p>Purple precipitate</p>",
+    "c": "<p>Colourless precipitate</p>",
+    "d": "<p>Colourless solution</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In the given reaction:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5SO2<sub>2</sub>(g) + 2KMnO<sub>4</sub>​(aq) + 2H<sub>2</sub>​O(l) → K2​SO<sub>4&nbsp;</sub>​+ 2MnSO<sub>4</sub>(aq) + 2H<sub>2</sub>​SO<sub>4</sub>​(aq)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Potassium permanganate (KMnO₄) is reduced to manganese(II) sulfate (MnSO₄),</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">which is colorless in solution. The potassium sulfate (K₂SO₄) and sulfuric acid (H₂SO₄)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">produced are also colorless in aqueous solution. Therefore, the products of the reaction give a colorless solution.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "chemistry",
+   "section": "<p><br></p>"
+  }
+ ]
+}

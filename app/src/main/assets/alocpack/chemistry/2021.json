@@ -2,7 +2,7 @@
  "subject": "chemistry",
  "year": 2021,
  "fetchedAt": "2026-12-02T10:43:17.290801+00:00",
- "count": 40,
+ "count": 77,
  "data": [
   {
    "id": "fa87479c-3389-404e-82ef-3d8257312761",
@@ -639,6 +639,598 @@
    },
    "answer": "c",
    "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_407",
+   "question": "When steam is passed through red hot carbon, which of the following are produced?",
+   "option": {
+    "a": "Hydrogen, oxygen and carbon[iv] oxide",
+    "b": "Hydrogen and carbon [iv] oxide",
+    "c": "Hydrogen and carbon [ii] oxide",
+    "d": "Hydrogen and trioxocarbonate [ii] oxide"
+   },
+   "answer": "c",
+   "solution": "<p>H<sub>2</sub>&nbsp;O<sub>g</sub>&nbsp;+ C (s)&nbsp;&nbsp;→ Co<sub>(g)</sub>&nbsp;+ H<sub>2(g)</sub>&nbsp;= water gas&nbsp;&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_410",
+   "question": "<p>Oxygen demanding wastes are considered to be a water pollutant because they</p>",
+   "option": {
+    "a": "<p>Deplete oxygen which is necessary for the survival of aquatic organisms</p>",
+    "b": "<p>Increase oxygen which is necessary for the survival of aquatic organisms</p>",
+    "c": "<p>Increase other gaseous substances which are necessary for the survival of aquatic organisms</p>",
+    "d": "<p>Deplete other gaseous species which are necessary for the survival of aquatic organisms</p>"
+   },
+   "answer": "a",
+   "solution": "<p>They deplete oxygen needed for aquatic life</p><p>These wastes are broken down by microorganisms.</p><p>During decomposition, dissolved oxygen in water is used up.</p><p>This reduces the oxygen available for fish and other organisms.</p><p>Low oxygen levels can lead to death of aquatic life.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_413",
+   "question": "<p>If the quantity of oxygen occupying a 2.76 litre container at a pressure of 0.825 atmospheres and 300k is reduced by one-half</p><p> what is the pressure exerted by the remaining gas?</p>",
+   "option": {
+    "a": "<p>1.650atm</p>",
+    "b": "<p>0.825atm</p>",
+    "c": "<p>0.413atm</p>",
+    "d": "<p>0.275atm</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Using Boyle's law&nbsp;</p><p>P1 V1= P2 V2&nbsp;</p><p>V1= 2.76&nbsp;</p><p>V2= we were told the volume was reduced by one half&nbsp;</p><p>V2=<u> 2.76</u>&nbsp;= 1.38&nbsp;<br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2</p><p>P1=0.65&nbsp;</p><p>P2= ?&nbsp;</p><p>P2=&nbsp;<u> P1V1&nbsp; </u>&nbsp; &nbsp; = <u>0.65 x 2.76</u><br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;V2&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1.38&nbsp;</p><p>= 1.650 atm&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_414",
+   "question": "Which of the following substances has the lowest vapour density? [O = 16 ,CI = 35.5, H = 1, C = 12]",
+   "option": {
+    "a": "Ethanoic acid",
+    "b": "Propanol",
+    "c": "Dichloromethane",
+    "d": "Ethanol&nbsp;"
+   },
+   "answer": "d",
+   "solution": "<p>i) Ethanoic acid = CH<sub>3</sub>&nbsp;COOH&nbsp;</p><p>Molecular mass of ethanoic acid= 12+1 [1+3] +12+16+16+1&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 60</span></p><p>Vapour density= <u>molecular mass<br></u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2</span></p><p>60/2= 30</p><p><br></p><p>ii) Propanol= C<sub>3</sub>&nbsp;H<sub>7</sub>&nbsp;OH</p><p>Molecular mass of propanol acid= CH<sub>3</sub>&nbsp;H<sub>7</sub>&nbsp;OH</p><p>Molecular mass of propanol = [12x 3]&nbsp; + [1 x 7] + 16+ 1</p><p>=36+7+16+1=60</p><p>Vapour density=<u> molecular mass</u><br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2&nbsp;</p><p>=60/2=30</p><p><br></p><p>iii) Dichloromethane = CH<sub>2</sub>&nbsp;CL<sub>2</sub>&nbsp;</p><p>Molecular mass of CH<sub>2</sub>&nbsp;CL<sub>2</sub>&nbsp;</p><p>=12+[1x2] + [35.5 x 2]&nbsp;</p><p>=12+2+ 71=85</p><p>Vapour density=<u> molecular mass</u><br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 2</p><p>=<u>85&nbsp;</u>&nbsp;= 42.5<br>.&nbsp; 2</p><p><br></p><p>iv)Ethanol=C<sub>2</sub>&nbsp;H<sub>5</sub>&nbsp;OH&nbsp;</p><p>Molecular mass of ethanol = [12x 2] + [ 1 x 5] + 16 + 1</p><p>= 24 + 5 + 1 + 16 = 46</p><p>Vapour density =<u> molecular mass</u><br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2</p><p>= 46/2= 23.<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_415",
+   "question": "If d represents the density of a gas and k is a constant, the rate of gaseous diffusion  r is elated to d by the equation",
+   "option": {
+    "a": "r=k/√d",
+    "b": "r=kd",
+    "c": "r=k/d",
+    "d": "r= k√d"
+   },
+   "answer": "a",
+   "solution": "<p>According to Graham's law of diffusion, the rate of diffusion of a gas is inversely proportional to the sea root of its density.</p><p>So, therefore,&nbsp;</p><p>R&nbsp;∝<u> 1&nbsp;<br></u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp;&nbsp;√d&nbsp; &nbsp; &nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">introducing k as a constant</span></p><p>R =<u>&nbsp; &nbsp;K&nbsp;&nbsp;<br></u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp; &nbsp;√d</span></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_416",
+   "question": "<p>Ethanol reacts with aqueous sodium monooxoiodate [i] to give a bright yellow solid with a characteristic smell. </p><p>The product is</p>",
+   "option": {
+    "a": "Trichloromethane",
+    "b": "Triodomethane<br>",
+    "c": "Iodoethanene",
+    "d": "Ethanal"
+   },
+   "answer": "b",
+   "solution": "<p>When ethanol is gently warmed with iodine and alkaline solution it forms yellow crystals of&nbsp;<span style=\"color: rgb(136, 142, 168); letter-spacing: 0.4992px;\">Triodomethane</span>(CHI<sub>3</sub>) and is commonly called iodoform.&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_417",
+   "question": "The most volatile fraction obtained from fractional distillation of crude petroleum contains",
+   "option": {
+    "a": "Butane, propane and kerosene",
+    "b": "Butane propane and petrol",
+    "c": "Ethane methane and benzene",
+    "d": "Methane ethane and propane"
+   },
+   "answer": "d",
+   "solution": "<p>Methane, ethane, and propane have lower boiling points and the lower the boiling point the higher the volatility.&nbsp;&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_418",
+   "question": "<p>Local black soap is made by boiling palm oil with liquid extract of ash. </p><p>The function of the ash is to provide the</p>",
+   "option": {
+    "a": "Acid",
+    "b": "Ester of alkanoic acid",
+    "c": "Alkali",
+    "d": "Alkanol"
+   },
+   "answer": "c",
+   "solution": "<p>Local black soaps are obtained by treating vegetable or animal oils and fats with a strong alkaline solution, we get an alkali from a liquid extract of ash.&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_419",
+   "question": "Synthetic rubber is  made by polymerization of",
+   "option": {
+    "a": "2-methyl buta  -1,3-diene",
+    "b": "2 methyl buta -1,2-diene",
+    "c": "2methyl but -1-ene",
+    "d": "2 methyl but -2-ene"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_420",
+   "question": "<p>An increase in temperatrue causes an increase in the pressure of gas because there is an increase in the</p>",
+   "option": {
+    "a": "<p>Average velocity of the molecules</p>",
+    "b": "<p>Nuclei of collisions between the molecules</p>",
+    "c": "<p>Density of the molecules</p>",
+    "d": "<p>Free mean path between each molecules and the other</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Faster-moving particles will collide with the container walls more frequently and with greater force.&nbsp;</p><p>Thus increasing the pressure of the gas.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_421",
+   "question": "<p>The forces holding naphthalene crystals together can be overcome when naphthalene is heated to a temperature of 354 K resulting in the crystals melting. </p><p>These forces are known as</p>",
+   "option": {
+    "a": "Coulombic",
+    "b": "Ionic",
+    "c": "Covalent",
+    "d": "Vander Waals"
+   },
+   "answer": "d",
+   "solution": "<p>The forces in the crystals of naphthalene are Vander Waal forces&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_423",
+   "question": "<p>What are the possible oxidation numbers for an element if its atomic number is 17?</p><p><br></p>",
+   "option": {
+    "a": "-1 and 7",
+    "b": "<p>-1 and 6</p><p><br></p>",
+    "c": "<p>-3 and 5</p><p><br></p>",
+    "d": "<p>-2 and 6</p><p><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Other oxidation numbers of chlorine are -1 , 0 , +1 , +3 , +4 , +5 , or +7&nbsp; which depend on the substance containing the chlorine.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_424",
+   "question": "<p>The energy change accompanying the addition of an electron to gaseous atom is called</p><p><br></p>",
+   "option": {
+    "a": "<p>First ionization energy</p>",
+    "b": "Second ionization energy",
+    "c": "Electron affinity",
+    "d": "Electronegativity"
+   },
+   "answer": "c",
+   "solution": "<p>Electron affinity involves the gain of electrons, while ionization energy involves the loss of electrons.&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_425",
+   "question": "<p>Chlorine is produced commercially by</p>",
+   "option": {
+    "a": "Electrolysis of dilute hydrochloric acid",
+    "b": "<p>Chlorine is produced commercially by</p>",
+    "c": "<p>Neutralization of hydrogen chloride</p><p><br></p>",
+    "d": "<p>Heating potassium trioxochlorate [v]</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Electrolysis of brine (aqueous NaCl)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2NaCl + 2H₂O → Cl₂ + H₂ + 2NaOH</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Brine (concentrated sodium chloride solution) is used.</span></p><p>Electric current is passed through the solution.</p><p>Chlorine gas is released at the anode.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_426",
+   "question": "<p>Which of the following is used in the manufacture of glass?</p>",
+   "option": {
+    "a": "<p>Sodium chloride</p>",
+    "b": "<p>Sodium trioxocarbonate[iv]</p>",
+    "c": "<p>Sodium tetraoxosulphate [vi]</p>",
+    "d": "<p>Sodium trixonitrate[v]</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Na₂CO₃ is commonly called soda ash.</p><p>It is used with silica (SiO₂) and limestone (CaCO₃) in glass making.</p><p>It lowers the melting point of silica.</p><p>This makes the glass easier to form.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_427",
+   "question": "<p>Aluminium is extracted commercially from its ore by</p>",
+   "option": {
+    "a": "<p>Heating aluminium oxide with with coke in a furnace</p>",
+    "b": "<p>By electrolysis of fused aluminium silicate to a high temperature</p>",
+    "c": "<p>None of the above</p>",
+    "d": "<p>Silicon</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Aluminium is extracted commercially by electrolysis of Aluminium oxide (AL<sub>2</sub>O<sub>3</sub>).&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_428",
+   "question": "<p>Crude copper can be purified by the electrolysis of CuSO(<sub>aq</sub>) if</p>",
+   "option": {
+    "a": "<p>Platinum electrodes are used</p>",
+    "b": "<p>The crude copper is made the anode of the cell</p>",
+    "c": "<p>The crude copper is made the cathode of the cell</p>",
+    "d": "<p>Crude copper electrodes are used</p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;The crude copper is made the anode of the cell</p><p>In electrorefining, impure copper is used as the anode.</p><p>Pure copper is used as the cathode.</p><p>Copper atoms from the anode dissolve into the solution as Cu²⁺ ions.</p><p>These ions are deposited as pure copper on the cathode.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_431",
+   "question": "<p>An acid and its conjugate base can?</p>",
+   "option": {
+    "a": "<p>Can neutralize each other and form a salt</p>",
+    "b": "<p>Differ only by a proton</p>",
+    "c": "<p>Differ only by the opposite charge they carry</p>",
+    "d": "<p>Are always neutral substances</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A conjugate base is formed when a proton is removed from its acid, so they differ by a proton.&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_432",
+   "question": "<p>The scale of a chemical balance is made of iron plate and coated with copper electrolytically because</p>",
+   "option": {
+    "a": "<p>Iron is less susceptible to corrosion than copper</p>",
+    "b": "<p>Copper is twice as susceptible to corrosion as iron</p>",
+    "c": "<p>Copper is less susceptible to corrosion than iron</p>",
+    "d": "<p>Copper and iron are equally susceptible to corrosion</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Copper forms oxide layers that adhere to the metal, and prevent atmospheric corrosion from penetrating below the oxide layer.&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_433",
+   "question": "A metal is extracted from its iron ore by the electrolysis of its molten chloride and its displaces leads [ii]Trioxonirate [v]solution. The metal is",
+   "option": {
+    "a": "Copper",
+    "b": "Aluminium",
+    "c": "Zinc",
+    "d": "Sodium"
+   },
+   "answer": "d",
+   "solution": "<p>Sodium is extracted from its molten chloride by electrolysis using the down's cells.&nbsp;</p><p>The molten chloride is sodium chloride (NACL).</p><p>Sodium also displaces lead from lead[i] trioxonate[v] from its solution because it has higher reactivity than lead.&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_434",
+   "question": "<p>Mortar is NOT used for under water construction because</p>",
+   "option": {
+    "a": "<p>It hardens by loss of water</p>",
+    "b": "<p>Its hardens does not depend upon evaporation</p>",
+    "c": "<p>Its requires concretes to harden</p>",
+    "d": "<p>It will be washed away by the flow of water</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Mortar sets by losing water to the surroundings.</p><p>Underwater, water cannot evaporate easily.</p><p>This prevents proper hardening of mortar.</p><p>So, mortar is not suitable for underwater construction.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2300",
+   "question": "<p>The exhaust fumes from a garage in a place that contains high Sulphur content are bound to contain&nbsp;</p>",
+   "option": {
+    "a": "<p>CO and SO<span style=\"font-size: 10.5px;\"><sub>3</sub></span></p>",
+    "b": "<p>CO and SO<sub>2</sub></p>",
+    "c": "<p>CO<sub>3,</sub>SO and SO<sub>2</sub></p>",
+    "d": "<p>CO and H<sub>2</sub>S</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Carbon monoxide (CO) is formed from incomplete combustion of fuel.</p><p>Sulphur in the fuel burns to form sulphur dioxide (SO₂).</p><p>Both gases are released in exhaust fumes.</p><p>They are common pollutants in such environments.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2301",
+   "question": "<p>Which of the following will react further with oxygen to form a higher oxide?</p>",
+   "option": {
+    "a": "<p>NO and H<sub>2</sub>O</p>",
+    "b": "<p>CO and CO<sub>2</sub></p>",
+    "c": "<p>SO<sub>2</sub>&nbsp;and NO</p>",
+    "d": "<p>CO<sub>4 </sub>and H<sub>2</sub>O</p>"
+   },
+   "answer": "c",
+   "solution": "<p>So<sub>2</sub>&nbsp;and No react with oxygen to give higher oxides as follows&nbsp;</p><p>2 SO<sub>2(g)</sub>&nbsp;+ O<sub>2(g)</sub>&nbsp;&nbsp;⇌ 2SO<sub>3(g)</sub>&nbsp;+ heat&nbsp;</p><p>2 NO<sub>(g)</sub>&nbsp;+ O<sub>2(g)</sub>&nbsp;&nbsp;→ 2NO<sub>2(g)</sub></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2302",
+   "question": "<p>In the course of an experiment, two gases X and Y were produced. </p><p>X turned wet lead to ethanoate to black and Y bleached moist litmus paper. </p><p>What are the elements in each of the gases&nbsp; X and Y respectively?</p>",
+   "option": {
+    "a": "<p>H and S;C I</p>",
+    "b": "<p>H and O; CI</p>",
+    "c": "<p>H and S ; C and O</p>",
+    "d": "<p>H and CI; S and O</p>"
+   },
+   "answer": "a",
+   "solution": "<p>H and S; Cl</p><p>Hydrogen sulphide (H₂S) turns lead(II) ethanoate black by forming lead sulphide.</p><p>This shows gas X contains hydrogen and sulphur.</p><p>Chlorine gas bleaches moist litmus paper.</p><p>This shows gas Y contains chlorine.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2303",
+   "question": "<p>In the reaction </p><p>CaC<sub>2[s]</sub>&nbsp;+ 2H<sub>2</sub>O → Ca [OH] <sub>2[s]&nbsp;</sub>+ C<span style=\"font-size: 10.5px;\"><sub>2</sub></span>H<sub>2[g].</sub></p><p>What is the mass of solid calcium needed to produce 1000cm<sup>3</sup>&nbsp;of acetylene gas at S.T.P?[ C =12, Ca=40, G.M.V=2240Ocm<sup>3</sup>]</p>",
+   "option": {
+    "a": "<p>3.8g</p>",
+    "b": "<p>2.9g</p>",
+    "c": "<p>2.0g</p>",
+    "d": "<p>1.0g</p>"
+   },
+   "answer": "b",
+   "solution": "<p>1000cm<sup>3</sup>&nbsp;of acetylene = <u>1000cm</u><br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 22400</p><p><span style=\"letter-spacing: 0.4992px;\">&nbsp;= 0.045 moles&nbsp;</span></p><p>Nb: No of moles = <u>volume&nbsp;<br></u><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; molar volume&nbsp;</span></p><p>1 mole of calcium carbide produces 1 mole of acetylene&nbsp;</p><p>So 0.045 moles of calcium carbide will produce 0.045 moles of acetylene.</p><p>Nb: No of moles=&nbsp;<u> &nbsp;mass&nbsp; &nbsp; &nbsp; &nbsp; </u>&nbsp;<br>.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; molar mass</p><p>Molar mass of CaC<sub>2</sub>&nbsp;= 40 + 24= 64g&nbsp;</p><p>Therefore,&nbsp;</p><p><u>Mass&nbsp; &nbsp;</u>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; = <u>volume&nbsp; &nbsp;&nbsp;</u><br>molar mass&nbsp; &nbsp; &nbsp; &nbsp; molar volume&nbsp;<br><br><u>Mass&nbsp;</u>&nbsp;= 0.045&nbsp;<br>&nbsp;64&nbsp;</p><p>Mass = 2.88g = 2.9g&nbsp;</p><p>The mass of calcium carbide is <b>2.9 g</b></p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2304",
+   "question": "<p>Which of the following compounds will give a precipitate with an aqueous ammoniacal solution of copper[i] chloride?</p>",
+   "option": {
+    "a": "<p>CH<sub>3</sub>CH=CHCH<sub>3</sub></p>",
+    "b": "<p>CH<sub>3</sub>C=CH<sub>3</sub></p>",
+    "c": "HC=C-CH<sub>2</sub>CH<sub>3</sub>",
+    "d": "<p>CH<sub>2</sub>=CH-CH=CH</p>"
+   },
+   "answer": "b",
+   "solution": "<p>It is only alkalene members that give a precipitate with ammonical copper[i] chloride.&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2306",
+   "question": "<p>A solution of calcium bromide contains 20gIdm<sup>3</sup>.</p><p>What is the molarity of the solution with respect to calcium bromide and bromide ions?[Ca =40, Br=80]</p>",
+   "option": {
+    "a": "<p>0.1</p>",
+    "b": "<p>0.1, 0.2</p>",
+    "c": "<p>0.1, 0.05</p>",
+    "d": "<p>0.05,0.01</p>"
+   },
+   "answer": "b",
+   "solution": "<p>CaBr₂ → Ca²⁺ + 2Br⁻</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of CaBr₂ = 40 + (2 × 80) = 200 g/mol.</span></p><p>Molarity of CaBr₂ = 20/200 = 0.1 M.</p><p>Each mole gives 2 moles of Br⁻, so bromide ion concentration = 0.2 M.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2307",
+   "question": "<p>The same current is passed for the same time through solutions of AgNO<sub>3</sub> and CuSO<sub>4</sub> connected in series. </p><p>How much silver will be deposited if 1.0g of copper is produced?</p><p>[Cu = 36.5, S = 32,O = 16, Ag = 108,N = 14]</p>",
+   "option": {
+    "a": "<p>1.7g</p>",
+    "b": "<p>3.4g&nbsp;</p>",
+    "c": "<p>6.8g</p>",
+    "d": "<p>13.6g</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Cu²⁺ + 2e⁻ → Cu</p><p>Ag⁺ + e⁻ → Ag</p><p>1 mole of Cu needs 2 moles of electrons, while 1 mole of Ag needs 1 mole of electron.</p><p>Mass of Ag = (2 × 108 × 1.0) / 63.5 = 3.4 g.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2308",
+   "question": "<p>What is the discharge at the cathode during the electrolysis of copper (II) tetraoxosulphate (vi) solution?</p>",
+   "option": {
+    "a": "<p>Cu<sup>2+</sup>&nbsp;only&nbsp;</p>",
+    "b": "<p>H<sup>+</sup>&nbsp;only&nbsp;</p>",
+    "c": "<p>Cu<sup>2+</sup>&nbsp;and H<sup>+</sup></p>",
+    "d": "<p>Cu<sup>2+</sup>&nbsp;and So<sup>2</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Cu²⁺ (copper ions)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">At the cathode, reduction takes place.</span></p><p>Copper(II) ions gain electrons to form solid copper.</p><p>The reaction is: Cu²⁺ + 2e⁻ → Cu(s).</p><p>Copper is deposited on the cathode.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2309",
+   "question": "<p>The product of the thermal decomposition of ammonium trioxonitrate (V) are&nbsp;</p>",
+   "option": {
+    "a": "<p>NO<sub>2</sub>&nbsp;and oxygen&nbsp;</p>",
+    "b": "<p>NH<sub>3</sub>&nbsp;and oxygen&nbsp;</p>",
+    "c": "<p>Nitrogen and water&nbsp;</p>",
+    "d": "<p>N<sub>2</sub>&nbsp;O and water&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;N₂O and H₂O</p><p>NH₄NO₃ → N₂O + 2H₂O</p><p>Ammonium trioxonitrate (V) decomposes when heated.</p><p>It produces nitrous oxide gas and water vapour.</p><p>This reaction is a common laboratory preparation of N₂O.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2310",
+   "question": "<p>Given the reactions </p><p>[i]&nbsp; Fe<sub>(s)</sub>&nbsp;+ X(NO<sub>3</sub><span style=\"font-size: 14px;\">)</span><sub>2aq</sub>&nbsp;→ Fe(NO<sub>3</sub>) + X<sub>(s)</sub>&nbsp;</p><p>[ii] H<sub>2(g)</sub>&nbsp;+ XO&nbsp;→ X&nbsp;+ H<sub>2</sub>O<sub>(s)&nbsp;</sub>&nbsp;</p><p>X is likely to be&nbsp;</p>",
+   "option": {
+    "a": "<p>Copper&nbsp;</p>",
+    "b": "<p>Zinc&nbsp;</p>",
+    "c": "<p>Calcium&nbsp;</p>",
+    "d": "<p>Lead&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Iron is more reactive than copper, so it displaces copper from its nitrate solution in reaction (i).</p><p>Hydrogen can reduce copper(II) oxide to copper in reaction (ii).</p><p>Both reactions fit copper’s position below iron and hydrogen in the reactivity series.</p><p>Therefore, X is copper.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2311",
+   "question": "<p>Bleaching powder, CaOCI<sub>2 </sub>, H<sub>2</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">O, deteriorates on exposure to air because&nbsp;</span></p>",
+   "option": {
+    "a": "<p>It loses its water of crystallization&nbsp;</p>",
+    "b": "<p>Atmospheric nitrogen displaces crystallization&nbsp;</p>",
+    "c": "<p>Atmospheric nitrogen displaces chlorine from it&nbsp;</p>",
+    "d": "<p>Bleaching agents should be stored in solution&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>This is because when bleaching powder reacts with carbon dioxide from the atmosphere it produces calcium carbonate and chlorine gas.&nbsp;</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2328",
+   "question": "<p>Which of the following contains an efflorescent, a deliquescent, and a hygroscopic substance respectively?</p>",
+   "option": {
+    "a": "<p>Na<sub>2</sub>SO<sub>4</sub> concentrated H<sub>2</sub>SO<sub>4</sub>, CaCI<sub>2</sub></p>",
+    "b": "<p>Na<sub>2</sub>CO<sub>3</sub> H<sub>2</sub> O, FeSO<sub>4</sub>, 7H<sub>2</sub>O concentrated H<sub>2</sub>SO<sub>4</sub></p>",
+    "c": "<p>Na<sub>2</sub> CO<sub>3</sub> IOH<sub>2</sub>O, FeCI<sub>3</sub>, concentrated H<sub>2</sub>SO<sub>4</sub></p>",
+    "d": "<p>Concentrated H<sub>2</sub>SO<sub>4</sub>, FeSO<sub>4</sub>,&nbsp;7H<sub>2</sub>OMgCI<sub>2</sub></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Na₂CO₃·10H₂O, FeCl₃, concentrated H₂SO₄</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Na₂CO₃·10H₂O (washing soda) is efflorescent because it loses water of crystallization in air.</span></p><p>FeCl₃ is deliquescent because it absorbs moisture and dissolves in it.</p><p>Concentrated H₂SO₄ is hygroscopic because it absorbs water from the atmosphere without forming a solution.</p><p>The order matches efflorescent, deliquescent, and hygroscopic respectively.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2329",
+   "question": "<p>The number of molecules of carbon (iv) oxide produced when 10.0g of CaCO<sup>3</sup> is treated with 0.2dm<sup>3</sup> of 1M HCI in the equation </p><p>CaCO<sub>3&nbsp;</sub>+ 2HCI = CaCI<sub>2</sub> + H<sub>2</sub>O + CO<sub>2</sub> is </p><p>[Ca = 40, O = 16 ,C= 12) [Na= 6.02x 10<sup>23</sup>, H = 1 , CI = 35,5 ]</p>",
+   "option": {
+    "a": "<p>1.00 x 10<sup>23</sup></p>",
+    "b": "<p>6.02 x 10<sup>23</sup></p>",
+    "c": "<p>6.02 x 10<sup>22</sup></p>",
+    "d": "<p>6.02 x 10<sup>24</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The answer is 6.02 × 10²² molecules.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Molar mass of CaCO₃ = 40 + 12 + 48 = 100 g/mol.</span></p><p>Moles of CaCO₃ = 10.0/100 = 0.1 mol.</p><p>From the equation, 1 mole of CaCO₃ gives 1 mole of CO₂.</p><p>Molecules of CO₂ = 0.1 × 6.02 × 10²³ = 6.02 × 10²² molecules.</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_2330",
+   "question": "<p>A palm wine seller stopped a bottle of his palm wine in his stall and after a few hours, the bottle exploded. </p><p>Which of the following equations represents the enzyme reaction that occurred?</p>",
+   "option": {
+    "a": "<p>C<sub>6</sub>H<sub>12</sub>O &nbsp;→ 2C<sub>2</sub>H<sub>5</sub>OH&nbsp; + 2CO + 2CO<sub>2(g)</sub></p>",
+    "b": "<p>C<sub>2</sub>H<sub>5</sub>OH&nbsp;→ CH<sub>2</sub>=CH<sub>2(g)</sub>&nbsp;+ H<sub>2</sub>O</p>",
+    "c": "<p>C<sub>2</sub>H<sub>5</sub>OH + dil H<sub>2</sub>SO<sub>4</sub>&nbsp;→ C<sub>2</sub>H<sub>5</sub>O, SO<sub>2</sub>OH&nbsp;</p>",
+    "d": "<p>2C<sub>6</sub> H<sub>12</sub> O<sub>6</sub>&nbsp;→ C<sub>12</sub>H<sub>2</sub>O<sub>13</sub>&nbsp; + H<sub>2</sub>O</p>"
+   },
+   "answer": "a",
+   "solution": "<p>C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Palm wine contains natural yeast which carries out fermentation.</span></p><p>The enzyme from yeast converts glucose into ethanol and carbon dioxide gas.</p><p>The carbon dioxide gas accumulates inside the sealed bottle.</p><p>Pressure builds up until the bottle explodes</p>",
+   "image": null,
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_6073",
+   "question": "<p>The tabulated results below were obtained by titrating 10.0 cm <sup>3</sup>&nbsp;of water with soap. </p><p>The titration was repeated with the same sample of water after boiling. The ratio of permanent to temporary hardness is&nbsp;</p>",
+   "option": {
+    "a": "<p>1:5&nbsp;</p>",
+    "b": "<p>1:4&nbsp;</p>",
+    "c": "<p>4:1&nbsp;</p>",
+    "d": "<p>5:1</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Permanent hardness = hardness left after boiling.</p><p>Temporary hardness = hardness removed by boiling.</p><p>From the titration values, subtract the boiled value from the unboiled value to get temporary hardness.</p><p>Then compare permanent hardness with temporary hardness.</p><p>The ratio is 4 : 1.</p>",
+   "image": "images/jambpro_chemistry_d76ced2859496a04.png",
+   "examyear": "2021",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13825",
+   "question": "<p>The efficiency of petrol as a fuel in high-compression internal combustion engines improves with an increase in the amount of&nbsp;</p>",
+   "option": {
+    "a": "<p>Branched chains alkanes&nbsp;</p>",
+    "b": "<p>Straight chains alkanes&nbsp;</p>",
+    "c": "<p>Cycloalkanes&nbsp;</p>",
+    "d": "<p>Halogenated hydrocarbons</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Petrol efficiency depends on its octane rating.</p><p>Branched-chain alkanes have higher octane numbers.</p><p>They burn more smoothly without knocking.</p><p>This improves engine performance at high compression.</p><p>So more branched alkanes increase efficiency.</p>",
    "image": null,
    "examyear": "2021",
    "subject": "chemistry",

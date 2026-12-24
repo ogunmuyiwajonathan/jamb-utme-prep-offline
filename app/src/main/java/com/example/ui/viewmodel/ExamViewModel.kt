@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import com.example.data.ai.AiStreamChunk
+import com.example.data.ai.drillNoticeForQuestions
 import com.example.data.local.QuestionEntity
 import com.example.data.model.SubjectScoreSummary
 import com.example.data.model.UiState
@@ -46,7 +47,9 @@ data class ExamScreenState(
     val pomodoroContinuousSeconds: Int = 0,
     val showPomodoroBreakPrompt: Boolean = false,
     val isOnPomodoroBreak: Boolean = false,
-    val pomodoroBreakRemainingSeconds: Int = ExamViewModel.POMODORO_BREAK_SECONDS
+    val pomodoroBreakRemainingSeconds: Int = ExamViewModel.POMODORO_BREAK_SECONDS,
+    /** Non-null when this session's questions are an offline sample / live-AI fallback drill. */
+    val drillNotice: String? = null
 ) {
     val activeQuestions: List<QuestionEntity>
         get() = questionsBySubject[activeSubject].orEmpty()
@@ -135,7 +138,8 @@ class ExamViewModel(private val repository: StudyRepository) : ViewModel() {
                         pomodoroContinuousSeconds = 0,
                         showPomodoroBreakPrompt = false,
                         isOnPomodoroBreak = false,
-                        pomodoroBreakRemainingSeconds = POMODORO_BREAK_SECONDS
+                        pomodoroBreakRemainingSeconds = POMODORO_BREAK_SECONDS,
+                        drillNotice = drillNoticeForQuestions(session.questionsBySubject.values.flatten())
                     )
                 }
 

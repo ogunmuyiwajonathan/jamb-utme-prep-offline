@@ -1,0 +1,792 @@
+{
+ "subject": "physics",
+ "year": 2003,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 49,
+ "data": [
+  {
+   "id": "jambpro_physics_41138",
+   "question": "<p>On top of a spiral spring of the force constant 500Nm<sup>-1</sup> is placed a mass of 5 x 10<sup>-3</sup> kg. </p><p>If the spring is compressed downwards by a length of 0.02m and then released, calculate the height to which the mass is projected.</p><div><br></div>",
+   "option": {
+    "a": "<p>8m</p>",
+    "b": "<p>4m</p>",
+    "c": "<p>2m</p>",
+    "d": "<p>1m</p>"
+   },
+   "answer": "c",
+   "solution": "<p>We can solve this using energy conservation.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Spring&nbsp; constant :&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">k = 500N/m</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">5</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10<sup>-3</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">kg</span></p><p>m = 5×10<sup>-3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">kg</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Compression:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑥&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.02</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> </span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m</span></p><p>Step 1: Elastic potential energy of spring</p><p></p><p>Step 2: Convert to gravitational potential energy</p><p><br></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41140",
+   "question": "<p>A test tube of radius 1.0cm is loaded to 8.8g. If is placed upright in water, find the depth to which it would sink.</p>",
+   "option": {
+    "a": "<p>2.8cm</p><p><br></p>",
+    "b": "<p>&nbsp;5.2cm</p>",
+    "c": "<p>25.5cm</p>",
+    "d": "<p>&nbsp;28.0cm</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cylinder radius&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑟&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">8.8</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;g</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Water density&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ρ =1 g/cm³ (using cm units for simplicity)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Floating condition</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Weight of tube=Weight of displaced water</span></p><p>m = ρ⋅V<sub>displaced</sub></p><p>8.8 = 1⋅(πr<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">h)</span></p><p>Step 2: Solve for&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ℎ</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41147",
+   "question": "<p>A hose of cross-sectional area 0.5m2 is used to discharge water from a water tanker at a velocity of 60ms-1 in 20s into a container.</p><p> If the container is filled completely, the volume of the container is?</p>",
+   "option": {
+    "a": "<p>250m<sup>3</sup></p>",
+    "b": "<p>600m<sup>3</sup></p>",
+    "c": "<p>2400m<sup>3</sup></p>",
+    "d": "<p>6000m<sup>3</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Cross-sectional area of hose :&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A=0.5m²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Water velocity :&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑣&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">60</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m/s</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Time :&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑡&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 20s</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">We are asked for volume of water discharged,</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑉</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Use the formula for volume flow</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V = A ⋅ v ⋅ t</span></p><p>Step 2: Substitute values</p><p>V = 0.5⋅60⋅20</p><p>𝑉&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.5</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">⋅</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1200&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">600</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m³</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p><br></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41151",
+   "question": "<p>If an object just begins to slide on a surface inclined at 30o to the horizontal, the coefficient of friction is?</p>",
+   "option": {
+    "a": "<p>&nbsp;√3</p>",
+    "b": "<p>&nbsp;√3/2</p>",
+    "c": "<p>1/√2</p>",
+    "d": "<p>1/√3</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Inclined plane angle:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜃&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">30∘</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Object just begins to slide → static friction is at maximum</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Condition for impending motion</span></p><p>𝑓<sub>max</sub><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span>μ<sub>s</sub>N</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">On an incline:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Component of weight along plane:&nbsp;</span></p><p>𝑚<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑔</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sin</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜃</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Normal force:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑁&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑔&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cos</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">At the point of sliding:</span></p><p></p><p>Step 2: Substitute&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜃&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">30<sup>o</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41154",
+   "question": "<p>Water does not drop through an open umbrella of silk materials unless the inside of the umbrella is touched. This is due to?</p>",
+   "option": {
+    "a": "<p>Capilarity</p>",
+    "b": "<p>Osmotic pressure</p>",
+    "c": "<p>Viscosity</p>",
+    "d": "<p>&nbsp;Surface tension</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Water doesn’t fall through the silk because surface tension holds the water molecules together, forming a thin film over the fibers.</p><p> Touching the inside breaks the film, letting water drop through.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41158",
+   "question": "<p>The stylus of a phonograph record exerts a force of 7.7 x 10<sup>-2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N on a groove of radius 10</span><sup style=\"letter-spacing: 0.0312rem;\">-5</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Compute the pressure exerted by the stylus on the groove.</span></p>",
+   "option": {
+    "a": "<p>2.45 x 10<sup>8</sup> Nm<sup>-2</sup></p>",
+    "b": "<p>&nbsp;3.45 x 10<sup>8</sup> Nm<sup>-2</sup></p>",
+    "c": "<p>4.90 x 10<sup>8</sup> Nm<sup>-2</sup></p>",
+    "d": "<p>2.42 x 10<sup>8</sup> Nm<sup>-2</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Force, F = 7.7 × 10⁻² N</p><p>Radius, r = 10⁻⁵ m</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Area of groove:</span></p><p>A = πr²</p><p>= 3.14 × (10⁻⁵)²</p><p>= 3.14 × 10⁻¹⁰ m²</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Pressure:</span></p><p>P = F / A</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = (7.7 × 10⁻²) / (3.14 × 10⁻¹⁰)</span></p><p>≈ 2.45 × 10⁸ Nm⁻²</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41159",
+   "question": "<p>A piece of stone attached to one end of a string is whirled round in a horizontal circle and the string suddenly cuts. </p><p>The stone will fly off in a direction?</p>",
+   "option": {
+    "a": "<p>Perpendicular to the circular path</p>",
+    "b": "<p>Parallel to the circular path</p>",
+    "c": "<p>&nbsp;Tangential to the circular path</p>",
+    "d": "<p>Towards the center of the circle</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The stone moves in a circle because the string pulls it toward the center. When the string breaks.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It keeps moving in the direction it was going at that instant, which is tangential to the circle.</span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41160",
+   "question": "<p>A 90cm uniform lever has a load of 30N suspended at 15cm from one of its ends. </p><p>If the fulcrum is at the center of gravity, the force that must be applied at its other end to keep it in horizontal equilibrium is?</p>",
+   "option": {
+    "a": "<p>15N</p>",
+    "b": "<p>20N</p>",
+    "c": "<p>30N</p>",
+    "d": "<p>60N</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Lever length&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐿</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">90</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Load&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑊</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=30N at&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">15</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cm</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;from one end</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Fulcrum at center of gravity → lever is uniform → center at&nbsp;</span></p><p>𝐿<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">/</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">45</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cm</span></p><p>We need the force&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐹&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">at the other end to keep lever horizontal.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step 1: Use the principle of moments</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For equilibrium:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Clockwise moment</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Anticlockwise moment</span></p><p>𝑊&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">distance from fulcrum to load&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐹&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">distance from fulcrum to applied force</span></p><p>Step 2: Compute distances from fulcrum</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Distance of load from fulcrum:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">45&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">−&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">15&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">30</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Distance of applied force from fulcrum:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">45</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41161",
+   "question": "<p>A satellite is in a parking orbit if its period is?</p><div><br></div>",
+   "option": {
+    "a": "<p>&nbsp;Less than the period of the earth</p>",
+    "b": "<p>More than the period of the earth</p>",
+    "c": "<p>Equal to the period of the earth</p>",
+    "d": "<p>&nbsp;The square of the period of the earth</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A satellite in a parking (geostationary) orbit must rotate once every 24 hours to match the Earth’s rotation. </p><p>This way, it stays above the same point on Earth, appearing stationary.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41163",
+   "question": "<p>A turning fork of frequency 340Hz is vibrated just above a cylindrical tube of height 1.2m. If water is slowly poured into the tube.</p><p>At what maximum height will resonance occur.<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[speed of sound in air = 340ms</span><sup style=\"letter-spacing: 0.0312rem;\">-1</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p>0.95m</p>",
+    "b": "<p>0.60m</p>",
+    "c": "<p>0.50m</p>",
+    "d": "<p>&nbsp;0.45m</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:&nbsp;</p><p>𝑓&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">340</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Hz</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">,</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑣&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">340</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m/s ,</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">L<sub>tube</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1.2m</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Wavelength :&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">λ = v/f = 1m</span></p><p>Closed tube resonance&nbsp;</p><p>Maximum air column ≤ tube height → first resonance from top:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐿</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">air&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.75</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Water height :&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">h = 1.2−0.75 = 0.45m</span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41209",
+   "question": "<p>By what factor will the size of an object placed 10cm from a convex lens be increased if the image is seen on a screen placed 25cm from the lens?</p>",
+   "option": {
+    "a": "<p>15.0</p>",
+    "b": "<p>&nbsp;2.5</p>",
+    "c": "<p>1.5</p>",
+    "d": "<p>&nbsp;0.4</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Magnification:</p><p>m = Image distance / Object distance</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Image distance = 25 cm</span></p><p>Object distance = 10 cm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m = 25 / 10</span></p><p>= 2.5</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the object is enlarged by a factor of 2.5</span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41211",
+   "question": "<p>Thermal equilibrium between two object exist when?</p>",
+   "option": {
+    "a": "<p>The temperature of both objects are equal</p>",
+    "b": "<p>The quantity of heat of both objects is the same</p>",
+    "c": "<p>The heat capacities of both objects are the same</p>",
+    "d": "<p>&nbsp;One object losses heat continuously to the other</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Thermal equilibrium exists when two objects have the same temperature, so no net heat flows between them. </p><p>If their temperatures were different, heat would flow from the hotter object to the cooler one until they become equal.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41215",
+   "question": "<p>An open pipe closed at one end produces its first fundamental note.</p><p> If the velocity of sound in air is P and t the length of the pipe, the frequency of the note is?</p>",
+   "option": {
+    "a": "<p>&nbsp;2v/t</p>",
+    "b": "<p>&nbsp;v/5t</p>",
+    "c": "<p>&nbsp;v/4t</p>",
+    "d": "<p>&nbsp;v/2t</p>"
+   },
+   "answer": "c",
+   "solution": "<p>For a pipe closed at one end, the fundamental mode has:</p><p></p><p>So,</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">λ = 4t</span></p><p>Using the wave relation:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑣</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑓</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜆</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41223",
+   "question": "<p>On a fairly cool rainy day when the temperature is 20<sup>o</sup>C, the length of a steel railroad track is 20m. </p><p>What will be its length on a hot a dry day when the temperature is 40<sup>0</sup>C?</p><p>[coefficient of linear expansion of steel = 11 x 10-6K-1]</p>",
+   "option": {
+    "a": "<p>20.013m</p>",
+    "b": "<p>20.009m</p>",
+    "c": "<p>20.004m</p>",
+    "d": "<p>&nbsp;20.002m</p>"
+   },
+   "answer": "c",
+   "solution": "<p>ΔL = αLΔT&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">11&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10<sup>-6</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20</span></p><p>=&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.0044 m</span></p><p>New length :</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">20 + 0.0044 = 20.0044 m</span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41224",
+   "question": "<p>If an object is placed between two parallel plane mirrors with their reflecting surfaces facing each other.</p><p>How many images of the object will be formed?</p>",
+   "option": {
+    "a": "<p>Infinite</p>",
+    "b": "<p>Eight</p>",
+    "c": "<p>Four</p>",
+    "d": "<p>Two</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Light reflects repeatedly back and forth between the two parallel mirrors.</p><p> Since the reflections never stop, images keep forming without end, producing infinitely many images.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41225",
+   "question": "<p>The phenomenon where by the water droplets in the atmosphere combines with dust particles in the air to reduce visibility is?</p>",
+   "option": {
+    "a": "<p>Cloud</p>",
+    "b": "<p>Mist</p>",
+    "c": "<p>Hail</p>",
+    "d": "<p>Fog</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Fog forms when tiny water droplets condense around dust particles in the air near the ground, reducing visibility.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41226",
+   "question": "<p>At what position will an object be placed in front of a concave mirror in order to obtain an image at infinity?</p>",
+   "option": {
+    "a": "<p>At the pole of the mirror</p>",
+    "b": "<p>At the principal focus</p>",
+    "c": "<p>At&nbsp;&nbsp;the center of the curvature</p>",
+    "d": "<p>Between the principal focus and the center of curvature</p><div><br></div>"
+   },
+   "answer": "b",
+   "solution": "<p>In a concave mirror, rays from an object at the principal focus reflect parallel to the principal axis.</p><p> Parallel rays never meet, so the image forms at infinity.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41232",
+   "question": "<p>If the distance from a point source of sound is doubled, by what factor does the intensity decrease?</p>",
+   "option": {
+    "a": "<p>4.00</p>",
+    "b": "<p>2.00</p>",
+    "c": "<p>&nbsp;0.50</p>",
+    "d": "<p>0.25</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The intensity of sound follows the inverse square law:</p><p></p><p>If the distance is doubled (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r→2r):</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41279",
+   "question": "<p>A 2000W electric heater is used to heat a metal object of mass 5kg initially at 10oC.</p><p>If a temperature rise of 30oC is obtained after 10min, the heat capacity of the material is?</p>",
+   "option": {
+    "a": "<p>6.0 x 10<sup>4</sup>JoC<sup>-1</sup></p>",
+    "b": "<p>4.0 x 10<sup>4</sup>JoC<sup>-1</sup></p>",
+    "c": "<p>1.2 x 10<sup>4</sup>JoC<sup>-1</sup></p>",
+    "d": "<p>8.0 x 10<sup>3</sup>JoC<sup>-1</sup></p><div><br></div>"
+   },
+   "answer": "b",
+   "solution": "<p>Power, P = 2000 W</p><p>Time, t = 10 min = 600 s</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Heat supplied:</span></p><p>Q = Pt</p><p>= 2000 × 600</p><p>= 1.2 × 10⁶ J</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Temperature rise, θ = 30°C</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Heat capacity:</span></p><p>C = Q / θ</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">C = (1.2 × 10⁶) / 30</span></p><p>= 4.0 × 10⁴ J°C⁻¹</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41280",
+   "question": "<p>If 1.2 x 10^6J of heat energy is given off in 1 sec from a vessel maintained at a temperature gradient of 30Km<sup>-1</sup></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The surface area of the vessel is&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[ thermal conductivity of the vessel = 400Wm-1K-1].</span></p>",
+   "option": {
+    "a": "<p>1.0 x 10<sup>2</sup>m<sup>2</sup></p>",
+    "b": "<p>&nbsp;9. 0 x 10<sup>2</sup>m<sup>2</sup></p>",
+    "c": "<p>1.0 x 10<sup>3</sup>m<sup>2</sup></p>",
+    "d": "<p>&nbsp;9.0 x 10<sup>4</sup>m<sup>2</sup></p><div><br></div>"
+   },
+   "answer": "a",
+   "solution": "<p>Heat conducted per second (power):</p><p></p><p>Using the heat conduction formula:</p><p></p><p>Where:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑘&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 400 Wm<sup>-1&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">K<sup>-1</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Temperature gradient&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 30 Km<sup>-1</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substitute:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41281",
+   "question": "<p>A positive charged rod X is brought near as uncharged metal sphere Y and is then touched by a finger with X still in place. </p><p>When the finger is removed, the result is that y has?</p>",
+   "option": {
+    "a": "<p>&nbsp;No charge and a zero potential</p>",
+    "b": "<p>A positive charge and zero potential</p>",
+    "c": "<p>&nbsp;A negative charge and positive potential</p>",
+    "d": "<p>A negative charge and a negative potential</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The positive rod attracts electrons into the sphere from the earth when it is touched, so the sphere gains excess electrons.</p><p>After the rod is removed, the sphere retains these excess electrons, giving it a negative charge and therefore a negative potential.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41282",
+   "question": "<p>The operation of an optical fibre is based on the principal of?</p>",
+   "option": {
+    "a": "<p>Dispersion of light</p>",
+    "b": "<p>Interference of light</p>",
+    "c": "<p>Refraction of light</p>",
+    "d": "<p>&nbsp;Polarization of light</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Optical fibres work by total internal reflection, which is a direct consequence of the laws of refraction.</p><p><br></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41283",
+   "question": "<p>A wire of 5Ω resistance is drawn out so that its new length is two times the original length. </p><p>If the resistivity of the wire remains the same and the cross-sectional area is halved, the new resistance is?</p>",
+   "option": {
+    "a": "<p>&nbsp;40Ω</p>",
+    "b": "<p>2</p>",
+    "c": "<p>10Ω</p>",
+    "d": "<p>&nbsp;5Ω</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Resistance:</p><p>R = ρL / A</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Original resistance, R₁ = 5 Ω</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">New length = 2L</span></p><p>New area = A/2</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">New resistance:</span></p><p>R₂ = ρ(2L) / (A/2)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R₂ = ρ × 2L × 2 / A</span></p><p>= 4ρL / A</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">R₂ = 4R₁</span></p><p>= 4 × 5</p><p>= 20 Ω</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41284",
+   "question": "<p>An electron of charge 1.6 x 10-19C is accelerated between two metal plates. </p><p>If the kinetics energy of the electron is 4.8 x 10-17J, the potential difference between the plate is?</p>",
+   "option": {
+    "a": "<p>30V</p>",
+    "b": "<p>40V</p>",
+    "c": "<p>300V</p>",
+    "d": "<p>400V</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Electrical energy:</p><p>E = qV</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = 4.8 × 10⁻¹⁷ J</span></p><p>q = 1.6 × 10⁻¹⁹ C</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V = E / q</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">V = (4.8 × 10⁻¹⁷) / (1.6 × 10⁻¹⁹)</span></p><p>= 3 × 10²</p><p>= 300 V</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41285",
+   "question": "<p>A magnetic field is said to exist at a point if a force is?</p>",
+   "option": {
+    "a": "<p>Exerted on a stationary charge at the point</p>",
+    "b": "<p>Exerted on a moving charge at the point</p>",
+    "c": "<p>Deflected at the point</p>",
+    "d": "<p>Strengthened at the point</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A magnetic field exists at a point because it exerts a force on a moving charge, while stationary charges feel no force.&nbsp;</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41286",
+   "question": "<p>I It retains its magnetic much longer than steel.</p><p>II It is more easily magnetized than steel</p><p>III It is more easily demagnetized than steel</p><p>IV It produces a stronger magnet than steel</p><p>Which combination of the above makes iron preferable to steel in the making of electromagnets?</p>",
+   "option": {
+    "a": "<p>&nbsp;I and II only</p>",
+    "b": "<p>&nbsp;II and III only</p>",
+    "c": "<p>&nbsp;I, III, and IV only</p>",
+    "d": "<p>&nbsp;II, III and IV only</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Iron is preferred for electromagnets because it magnetizes and demagnetizes more easily than steel.</p><p>Making it responsive to electric currents.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41287",
+   "question": "<p>Which of the following pairs of light rays show the widest separation in the spectrum of white light?</p>",
+   "option": {
+    "a": "<p>Blue and red</p>",
+    "b": "<p>Green and yellow</p>",
+    "c": "<p>&nbsp;Indigo and violet</p>",
+    "d": "<p>&nbsp;Orange and red</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Red and blue light have the largest wavelength difference, so they show the widest separation in the white light spectrum.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41288",
+   "question": "<p>The most suitable cell used for short interval switches in electric bells is a?</p>",
+   "option": {
+    "a": "<p>&nbsp;Lead- acid accumulator</p>",
+    "b": "<p>&nbsp;Daniel cell</p>",
+    "c": "<p>Leclanche cell</p>",
+    "d": "<p>Nickel iron accumulator</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A Leclanché cell is suitable because it can supply short bursts of current efficiently for devices like electric bells.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41289",
+   "question": "<p>A ray incident on a glass prism undergoes minimum deviation when the?</p>",
+   "option": {
+    "a": "<p>Incident angle is equal to the angle of refraction</p>",
+    "b": "<p>Refraction angle equals 90<sup>0</sup></p>",
+    "c": "<p>Incident angle equals 90<sup>0</sup></p>",
+    "d": "<p>Incident angle is equal to the angle of emergence</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A prism shows minimum deviation when the path of light inside the prism is symmetric.</p><p>Meaning the angle of incidence equals the angle of emergence.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41290",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The count rate of a radioactive material is 800 count/min.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the half-life of the material is 4 days.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What would the count rate be in 16 days later?</span></p>",
+   "option": {
+    "a": "<p>200 count / min</p>",
+    "b": "<p>100 count / min</p>",
+    "c": "<p>&nbsp;50 count / min</p>",
+    "d": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">25 count / min</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The decay formula is:</p><p></p><p>Where:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑁<sub>0&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 800 count/min</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑇</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=4 days (half-life)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑡&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 16 days</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Number of half-lives:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41291",
+   "question": "<p>A circuit has an area of 0.4m2 and consists of 50 loops of wire.</p><p> If the loops are twisted and allowed to rotate at a constant angular velocity of 10 rad s-1 in a uniform magnetic field of 0.4T.</p><p>The amplitude of the induced voltage is?</p>",
+   "option": {
+    "a": "<p>8V</p>",
+    "b": "<p>16V</p>",
+    "c": "<p>20V</p>",
+    "d": "<p>80V</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Use the formula&nbsp;</p><p>𝐸<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">max&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑁</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">BAω:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐸</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">max&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">50&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.4&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.4&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">80V</span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41292",
+   "question": "<p>The force on a charge moving with velocity v in a magnetic field B is half of the maximum force when the angle between v and B is?</p>",
+   "option": {
+    "a": "<p>90<sup>0</sup></p>",
+    "b": "<p>45<sup>0</sup></p>",
+    "c": "<p>30<sup>0</sup></p>",
+    "d": "<p>O<sup>0</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The magnetic force on a moving charge is:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐹</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= qvB sinθ</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Maximum force occurs at&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">θ = 90<sup>0</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">:&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐹</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">max&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑞</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑣</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐵</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">We are given&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐹&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1/</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐹</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">max</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">so:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41293",
+   "question": "<p>The maximum kinetic energy of the photoelectron emitted from a metal surface is 0.34eV. </p><p>If the work function of the metal surface is 1.83eV,find the stopping potential.</p>",
+   "option": {
+    "a": "<p>2.17V</p>",
+    "b": "<p>&nbsp;1.49V</p>",
+    "c": "<p>1.09V</p>",
+    "d": "<p>&nbsp;0.34V</p><div><br></div>"
+   },
+   "answer": "d",
+   "solution": "<p>The stopping potential&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑉</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑠</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is related to the maximum kinetic energy of photoelectrons:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑒</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑉</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑠</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=K</span><span style=\"font-size: 10.5px; letter-spacing: 0.0312rem;\">max</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Here,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐾</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">max</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.34</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">eV</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;so:</span></p><p></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41294",
+   "question": "<p>When an alternating current given by I = 10sin (120π)t passes through a 12Ω resistor, the power dissipated in the resistor is?</p>",
+   "option": {
+    "a": "<p>&nbsp;1200W</p>",
+    "b": "<p>&nbsp;600W</p>",
+    "c": "<p>120W</p>",
+    "d": "<p>&nbsp;30W</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The power dissipated in a resistor with AC is:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑃</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐼<sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">rms&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑅</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given current:&nbsp;</span></p><p>𝐼&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10sin (120πt) →&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐼</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;A</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41295",
+   "question": "<p>In a semi conductor junction diode, as the depletion or barrier layer is forward-biased, the layer?</p>",
+   "option": {
+    "a": "<p>&nbsp;Widens</p>",
+    "b": "<p>&nbsp;Narrows</p>",
+    "c": "<p>Remains constant</p>",
+    "d": "<p>Widens then narrows</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In a forward-biased semiconductor diode, the applied voltage pushes carriers toward the junction, reducing the depletion region.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41296",
+   "question": "<p>The major difference between a pure semiconductor and a pure metal is that?</p>",
+   "option": {
+    "a": "<p>Metals are harder than semiconductor</p>",
+    "b": "<p>While resistance of metals decrease with temperature , the reverse is the case for semiconductor</p>",
+    "c": "<p>The resistance of metals increases with temperature, while for semiconductors, it is the reverse</p>",
+    "d": "<p>Metals have forbidden gaps while semiconductors have not</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Metals have more free electrons, so their resistance rises with temperature.</p><p>While semiconductors gain more charge carriers at higher temperatures, reducing resistance.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41297",
+   "question": "<p>When a nucleus is formed by bringing protons and neutrons together.</p><p>The actual mass of the formed nucleus is less than the sum of the masses of the energy equivalent of this mass difference is the?</p>",
+   "option": {
+    "a": "<p>&nbsp;Lost energy</p>",
+    "b": "<p>Work function</p>",
+    "c": "<p>&nbsp;Binding energy</p>",
+    "d": "<p>Stability energy</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The mass difference when nucleons form a nucleus appears as energy that holds the nucleus together, is called the binding energy.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41298",
+   "question": "<p>A ray of light is incident on an equilateral triangular glass prism of refractive index 3/2.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Calculate the angle through which the ray is minimally deviated in the prism.</span></p>",
+   "option": {
+    "a": "<p>30.0<sup>0</sup></p>",
+    "b": "<p>37.2<sup>0</sup></p>",
+    "c": "<p>42.0<sup>0</sup></p>",
+    "d": "<p>48.6<sup>0</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>For an equilateral prism:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Angle of prism, A = 60°</span></p><p>Refractive index, n = 3/2 = 1.5</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Formula:</span></p><p>n = sin[(A + D)/2] / sin(A/2)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1.5 = sin[(60 + D)/2] / sin30°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sin30° = 0.5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1.5 × 0.5 = sin[(60 + D)/2]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0.75 = sin[(60 + D)/2]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(60 + D)/2 = 48.6°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">60 + D = 97.2°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">D = 97.2 − 60</span></p><p>= 37.2°</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41299",
+   "question": "<p>In the calibration of an ammeter using faraday's laws of electrolysis, the ammeter reading is kept constant at 1.2A. </p><p>If 0.990g of copper is deposited in 40 minutes , the correction to be applied to the ammeter is?</p>",
+   "option": {
+    "a": "<p>0.03A</p>",
+    "b": "<p>0.04A</p>",
+    "c": "<p>0.05A</p>",
+    "d": "<p>&nbsp;0.06A</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Using Faraday’s law:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m = ZIt</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For copper:</span></p><p>Z = 0.00034 gC⁻¹</p><p>m = 0.990 g</p><p>t = 40 min = 2400 s</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I = m / Zt</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">I = 0.990 / (0.00034 × 2400)</span></p><p>≈ 1.25 A</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Ammeter reading = 1.20 A</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Correction = 1.25 − 1.20</span></p><p>= 0.05 A</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41300",
+   "question": "<p>An electron makes a transition from a certain energy level E<sub>k</sub> to the ground state E0. </p><p>If the frequency of emission is 8.0 x 10<sup>14</sup>Hz The energy emitted is?</p>",
+   "option": {
+    "a": "<p>8.25 x 10<sup>-19</sup>J</p>",
+    "b": "<p>5.28 x 10<sup>-19</sup>J</p>",
+    "c": "<p>&nbsp;5.28 x 10<sup>19</sup>J</p>",
+    "d": "<p>8.25 x 10<sup>19</sup>J</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The energy of a photon emitted is given :</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = hν</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Where:</span></p><p>h = 6.626 × 10<sup>-34</sup>Js</p><p>ν = 8.0 × 10<sup>14&nbsp;</sup>Hz</p><p>E = 6.626 × 10<sup>-34&nbsp;</sup>× 8.0 × 10<sup>14</sup></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Step by step:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">6.626 × 8.0 = 53.008 ≈ 5.30 × 101</span></p><p>Combine powers of 10 :&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10<sup>-34&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10<sup>14&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">10<sup>-20</sup></span></p><p>E ≈ 5.30 × 10<sup>-19</sup>J ≈ 5.28 × 10<sup>-19</sup>J</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41328",
+   "question": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A force of 100N was used to kick a football of mass 0.8kg. Find the velocity with which the ball moves if it takes 0.8s to be kicked?</span></p>",
+   "option": {
+    "a": "<p>32ms<sup>-1</sup></p>",
+    "b": "<p>50ms<sup>-1</sup></p>",
+    "c": "<p>&nbsp;64ms<sup>-1</sup></p>",
+    "d": "<p>100ms<sup>-1</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>To solve this, use Newton’s second law and the relationship between force, acceleration, and velocity:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Newton’s second law:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐹&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑎</span></p><p>So acceleration&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑎&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐹/</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑚</span></p><p>Then the final velocity&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v (starting from rest) after time&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑡 :</span></p><p>v = u + at, with initial velocity&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑢&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0</span></p><p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Force&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F = 100 N</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Mass&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m = 0.8 kg</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Time&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">t = 0.8 s</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Compute acceleration:</span></p><p></p><p>Then final velocity:&nbsp;v = 0 + (125 × 0.8) = 100 m/s</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41333",
+   "question": "<p></p><p>In the diagram above, if each of the resistors can dissipate a maximum of 18W without becoming excessively heated.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What is the maximum power the circuit can dissipate?</span></p><p><br></p>",
+   "option": {
+    "a": "<p>27W</p>",
+    "b": "<p>18W</p>",
+    "c": "<p>9W</p>",
+    "d": "<p>5W</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In this configuration:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The series resistor carries the full current.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The parallel resistors split the current equally.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The series resistor dissipates more power than either of the parallel resistors.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">When each resistor is rated at 18 W maximum, the series resistor reaches 18 W first.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">At this point:</span></p><p>Each parallel resistor is dissipating 4.5 W</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total power =&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">18 W (series) + 4.5 W + 4.5 W&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 27 W</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So the maximum total power the circuit can dissipate without exceeding 18 W in any resistor is: 27W</span></p>",
+   "image": "images/jambpro_physics_7eb5daa1cb9d4c61.png",
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41346",
+   "question": "<p></p><p>The table above shows the saturation vapour pressure against temperature in a certain town.</p><p> If the vapour pressure in this town at 20oC is 10mmHg, what is the relative humidity?</p>",
+   "option": {
+    "a": "<p>170.0%</p>",
+    "b": "<p>&nbsp;57.0%</p>",
+    "c": "<p>&nbsp;17.5%</p>",
+    "d": "<p>&nbsp;10.0%</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Relative humidity (RH) is calculated using:</p><p></p><p>From standard saturation tables, the saturation vapour pressure at 20°C is approximately 17.5 mmHg.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Actual vapour pressure = 10 mmHg</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Saturation vapour pressure = 17.5 mmHg</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": "images/jambpro_physics_ee94e2ee34dd0fde.png",
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41350",
+   "question": "<p></p><p>The length of piece of glass block was measured by means of a vernier calliper as shown above. The length of the glass block is ?</p><p><br></p>",
+   "option": {
+    "a": "<p>&nbsp;1.63 cm</p>",
+    "b": "<p>1.64 cm</p>",
+    "c": "<p>1.65 cm</p>",
+    "d": "<p>&nbsp;1. 66 cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Main scale reading = 1.60 cm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4th vernier division aligns with a main scale mark</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Least count = 0.01 cm</span></p><p></p><p><br></p>",
+   "image": "images/jambpro_physics_07c1a6861d153e93.png",
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41360",
+   "question": "<p>Given that Young's modulus for aluminium is 7.0 x 10<sup>10</sup>Nm<sup>-2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;and density is 2.7 x 10</span><sup style=\"letter-spacing: 0.0312rem;\">3</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">kgm<sup>-3&nbsp;</sup></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find the speed of the sound produced if a solid bar is struck at one end with a hammer</span></p>",
+   "option": {
+    "a": "<p>5.1 x 10<sup>3</sup>ms<sup>-1</sup></p><p><br></p>",
+    "b": "<p>&nbsp;4.2 x 10<sup>3</sup>ms<sup>-1</sup></p>",
+    "c": "<p>3.6 x 10<sup>3</sup>ms<sup>-1</sup></p>",
+    "d": "<p>2.8 x 10<sup>3</sup>ms<sup>-1</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Using this formula :</p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41366",
+   "question": "<p>If the uncertainty in the measurement of the position of a particle is 5.0 x 10-10m,</p><p> the uncertainty in the momentum of the particle is?</p>",
+   "option": {
+    "a": "<p>1.32 x 10<sup>-44</sup>Ns</p>",
+    "b": "<p>3.30 x 10<sup>-44</sup>Ns</p>",
+    "c": "<p>1.32 x 10<sup>-24</sup>Ns</p>",
+    "d": "<p>3.30 x 10<sup>-24</sup>Ns</p>"
+   },
+   "answer": "c",
+   "solution": "<p>From Heisenberg uncertainty principle:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ΔxΔp = h / 4π</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Δx = 5.0 × 10⁻¹⁰ m</span></p><p>h = 6.6 × 10⁻³⁴ Js</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Δp = h / 4πΔx</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Δp = (6.6 × 10⁻³⁴) / [4 × 3.14 × 5.0 × 10⁻¹⁰]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Δp ≈ 1.05 × 10⁻²⁵ Ns</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">≈ 1.32 × 10⁻²⁵ Ns</span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41373",
+   "question": "<p>In a fission process, the decrease in mass is 0.01%. How much energy could be obtained from the fission of 0.1g of the material?</p>",
+   "option": {
+    "a": "<p>&nbsp;9.0×10<sup>9</sup>J</p>",
+    "b": "<p>9.0×10<sup>10</sup>J</p>",
+    "c": "<p>6.3×10<sup>11</sup>J</p>",
+    "d": "<p>9.0×10<sup>11</sup>J</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Δm = 0.1g × 0.0001 = 1.0×10<sup>-8</sup>kg</p><p>E = Δmc<sup>2</sup> = 1.0 × 10<sup>-8</sup>× (3 × 10<sup>8</sup>)<sup>2</sup></p><p>E = 9.0 × 10<sup>9</sup>J</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41382",
+   "question": "<p>When a nucleus is formed by bringing protons and neutrons together, the actual mass of the formed nucleus is less than&nbsp;</p><p>The sum of the masses of the constituent protons and neutrons .</p><p>The energy equivalent of this mass difference is the ?</p><p><br></p>",
+   "option": {
+    "a": "<p>Lost energy</p>",
+    "b": "<p>Work function</p>",
+    "c": "<p>Building energy</p>",
+    "d": "<p>Stability energy</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Because the mass difference between the nucleus and its nucleons is converted into energy that binds the nucleus together.</p><p>This is called the stability (binding) energy.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_41393",
+   "question": "<p></p><p>In the diagram above, the ratio of he electric power dissipated in the 6Ω and the 3Ω resistor respectively is?</p>",
+   "option": {
+    "a": "<p>2:1</p>",
+    "b": "<p>&nbsp;2:2</p>",
+    "c": "<p>&nbsp;1:3</p>",
+    "d": "<p>&nbsp;1:2</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In parallel, the voltage across each resistor is the same, so</p><p></p><p>Let’s take<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;across both:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></p>",
+   "image": "images/jambpro_physics_edab2471cc7480c7.png",
+   "examyear": "2003",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

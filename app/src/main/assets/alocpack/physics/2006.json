@@ -1,0 +1,808 @@
+{
+ "subject": "physics",
+ "year": 2006,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 50,
+ "data": [
+  {
+   "id": "jambpro_physics_40622",
+   "question": "<p>A uniform solid cube material 10cm on each side of mass 700g is submerged in water.</p><p>Which of the following best described the behavior of the cube water?</p>",
+   "option": {
+    "a": "<p>The cube will melt after a period of time</p>",
+    "b": "<p>The cube will float</p>",
+    "c": "<p>The cube will sink in water</p>",
+    "d": "<p>The cube will rest at an equilibrium position in water</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Let’s compare the cube’s density with water.</p><p>Side = 10cm - volume 10 * 10 * 10 - 100cm<sup>3</sup></p><p>Mass = 700g</p><p></p><p>Density of water = 1.0g / cm<sup>3</sup></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since 0.7 &lt; 1.0, the cube is less dense than water, so it will float.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40625",
+   "question": "<p>At low humidity in an environment, the human skin is usually?</p>",
+   "option": {
+    "a": "<p>Damp and rough</p>",
+    "b": "<p>Damp and smooth</p>",
+    "c": "<p>Dry and rough</p>",
+    "d": "<p>Dry and smooth</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Low humidity means the air is dry, so it pulls moisture from your skin.</p><p> That makes the skin dry and often rough (can even look flaky).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40627",
+   "question": "<p>If the relative density of gold is 19.2, the volume of 2.4kg of gold is?</p>",
+   "option": {
+    "a": "<p>8.00 x 10-3<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;m</span><sup style=\"letter-spacing: 0.0312rem;\">3</sup></p>",
+    "b": "<p>1.25 x 10-4 m<sup>3</sup></p>",
+    "c": "<p>1.92 x 10-4 m<sup>3</sup></p>",
+    "d": "<p>4.61 x 10-3 m<sup>3</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p>P<span style=\"font-size: 10.5px;\"><sub>gold </sub>= 19.2 * 1000 = 19200kg/m<sup>3</sup></span></p><p></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40628",
+   "question": "<p>The thermometric property of a constant volume thermometer is?</p>",
+   "option": {
+    "a": "<p>Change in volume</p>",
+    "b": "<p>Differential expansions</p>",
+    "c": "<p>Change in pressure</p>",
+    "d": "<p>Change in length</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In a constant volume gas thermometer, the volume is kept fixed. </p><p>So temperature changes show up as changes in the gas pressure.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40635",
+   "question": "<p>An immersion heater rated 2.0A, 240V is used to boil water from temperature 52°c to 100°c. </p><p>If the mass of the water is 2.5kg. determine the time taken to boil the water.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[specific heat capacity of water = 4.2 x 10<sup>3</sup> jkg<sup>-1</sup> k<sup>-1</sup></span></p>",
+   "option": {
+    "a": "<p>1.05 x 10<sup>3</sup><span style=\"font-size: 10.5px; letter-spacing: 0.0312rem;\">S</span></p>",
+    "b": "<p>1.05 x 10<sup>5</sup>s</p>",
+    "c": "<p>1.05 x 10<sup>2</sup>s</p>",
+    "d": "<p>1.05 x 10<sup>4</sup>s</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Power of the heater:</p><p>P = VI = 240 × 2.0 = 480 W</p><p>Heat needed to raise the water temperature:</p><p>Q = mcΔT</p><p>m=2.5 kg ,c = 4.2×103 Jkg−1K<sup>-1</sup> , ΔT =100−52 = 48 K</p><p>Now calculate&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q step-by-step:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q = 2.5 * (4.2 * 10<sup>3</sup>) * 48</span></p><p>First <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2.5</mn><mo>×</mo><mn>4.2</mn><mo>=</mo><mn>10.5</mn></mrow><annotation encoding=\"application/x-tex\">2.5 \\times 4.2 = 10.5</annotation></semantics></math></span></span></p><p><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><annotation encoding=\"application/x-tex\"></annotation></semantics></math><br></span>Q = 10.5 * 10<sup>3</sup>* 48</span></p><p><span class=\"katex\">Q = 504 * 10<sup>3 </sup>= 5.04 * 10<sup>5</sup>J</span></p><p><span class=\"katex\">Time taken</span></p><p></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"></span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40640",
+   "question": "<p>The thermos flask is designed to?</p>",
+   "option": {
+    "a": "<p>Prevent heat loss or gain by conduction, convection and radiation</p>",
+    "b": "<p>Store hot tea or water</p>",
+    "c": "<p>Prevent heat gain by conduction, convection and radiation</p>",
+    "d": "<p>Prevent heat lost by conduction, convention and radiation</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A thermos flask is meant to reduce heat transfer in both directions.</p><p> (so it keeps hot things hot and cold things cold) by reducing conduction, convection, and radiation.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40642",
+   "question": "<p>What is likely to happen if the glass of a thermometer expands more upon heating than the liquid inside?</p>",
+   "option": {
+    "a": "<p>The glass will break</p>",
+    "b": "<p>The glass will shrink</p>",
+    "c": "<p>The liquid will rise up in the stem</p>",
+    "d": "<p>The liquid will go down in the stem</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a thermometer, the level depends on how much the liquid expands compared to the glass container.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the glass expands more than the liquid when heated, the container’s volume increases more than the liquid’s volume. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So the liquid has more space and its level will fall in the stem.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40646",
+   "question": "<p>A drop of petrol makes a finger colder than a drop of water would because?</p>",
+   "option": {
+    "a": "<p>Petrol takes its latent heat of vaporization from the finger</p>",
+    "b": "<p>Petrol takes its latent heat of fusion from the finger</p>",
+    "c": "<p>Water is more viscous than petrol</p>",
+    "d": "<p>Water has higher surface tension dan petrol</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Petrol evaporates much faster than water. During evaporation.</p><p>It needs energy (latent heat of vaporization), and it takes that heat from your finger, making it feel colder.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40649",
+   "question": "<p>A cell of internal resistance r is connected to an external resistor R.</p><p> The condition for maximum power transfer is?</p>",
+   "option": {
+    "a": "<p>R &lt; r</p>",
+    "b": "<p>R = r</p>",
+    "c": "<p>R = 2r</p>",
+    "d": "<p>&nbsp;R &gt; r</p>"
+   },
+   "answer": "b",
+   "solution": "<p>For maximum power to be transferred from a cell (source) to an external resistor.</p><p>The external resistance must equal the internal resistance.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40652",
+   "question": "<p>The production and type of charge of a body can only be accounted for by the?</p>",
+   "option": {
+    "a": "<p>Deficiency or surplus of electrons</p>",
+    "b": "<p>Equibrium in protons and neutrons</p>",
+    "c": "<p>Deficiency or surplus of protons</p>",
+    "d": "<p>Deficiency or surplus of neutrons</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Only electrons can easily move from one body to another during charging. </p><p>Protons and neutrons are locked inside the nucleus, so they don’t transfer in ordinary charging.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A body becomes charged because it has a surplus (extra) or deficiency (loss) of electrons.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40654",
+   "question": "<p>The main purpose of the transformer in an a.c radio set is to?</p>",
+   "option": {
+    "a": "<p>Increase power to the radio</p>",
+    "b": "<p>Step up the voltage</p>",
+    "c": "<p>Convert energy from a.c to d.c</p>",
+    "d": "<p>Dtep down the voltage</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In an a.c radio set, the transformer’s job is to reduce the high mains voltage (like 220–240 V) to a lower. </p><p>Safer voltage needed by the radio’s circuits before it is later rectified to d.c.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40657",
+   "question": "<p>An electric heater with a p.d of 240 V connected across its terminals has a total resistance of 960Ω. </p><p>Find the power rating of the heater.</p>",
+   "option": {
+    "a": "<p>0.25 W</p>",
+    "b": "<p>&nbsp;4.00 W</p>",
+    "c": "<p>38.40W</p>",
+    "d": "<p>60.00W</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Voltage, V = 240 V</p><p>Resistance, R = 960 Ω</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Power, P = V² / R</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">P = 240² / 960</span></p><p>= 57600 / 960</p><p>= 60 W</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the power rating of the heater is 60.00 W</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40661",
+   "question": "<p>If the capacitance of a capacitor is C = (εA) / d</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;Which of the following parameters is varied when a variable capacitors is used for tuning radio sets?</span></p>",
+   "option": {
+    "a": "<p>Constant (ε) and area</p>",
+    "b": "<p>Area and distance</p>",
+    "c": "<p>Constant (ε) only</p>",
+    "d": "<p>Distance only</p>"
+   },
+   "answer": "b",
+   "solution": "<p>For a parallel-plate capacitor, the capacitance is</p><p></p><p>In variable capacitors used for tuning radio sets, the plates rotate to change how much they overlap, so the overlapping area&nbsp;</p><p>𝐴&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">changes, while&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑑 and&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜀</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;stay (almost) constant.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So the parameter varied is the area (and the option that matches that idea is the one involving area).</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40663",
+   "question": "<p>When an a.c. voltage is applied to a capacitor, no power is consumed because the current</p>",
+   "option": {
+    "a": "<p>Leads the voltage by 90°</p>",
+    "b": "<p>Lags behind the voltage by 90°</p>",
+    "c": "<p>And voltage are in phase</p>",
+    "d": "<p>And voltage are 180° out of phase</p>"
+   },
+   "answer": "a",
+   "solution": "<p>For a pure capacitor on a.c., the current leads the voltage by 90<sup>0</sup></p><p>That makes the average power over a full cycle zero (energy is stored and then returned).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40666",
+   "question": "<p>The electrolyte in the Nickei-iron (Nife) accumulator is</p>",
+   "option": {
+    "a": "<p>Potassium hydroxide solution</p>",
+    "b": "<p>Dilute tetraoxosulphate(VI)acid</p>",
+    "c": "<p>Copper tetraoxosulphate(VI)solution</p>",
+    "d": "<p>Ammonium chloride solution</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A Nickel–iron (NiFe) accumulator (Edison cell) uses an alkaline electrolyte.</p><p>Specifically potassium hydroxide (KOH) solution</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40673",
+   "question": "<p>During electrolysis, 2.0 g of a metal is deposited using a current of 0.5 A in 3 hours.</p><p> The mass of the same metal which can be deposited using a current of 1.5 A in 1 hour is?</p>",
+   "option": {
+    "a": "<p>1.0 g</p>",
+    "b": "<p>0.5 g</p>",
+    "c": "<p>3.0 g</p>",
+    "d": "<p>2.0 g</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The more electricity you pass, the more metal you deposit.</p><p>Electricity passed&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Q depends on: Q = I&nbsp;</span>× t</p><p>So mass deposited&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">∝&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐼&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑡</span>(current × time).</p><p>First case</p><p>Mass m<span style=\"font-size: 10.5px;\"><sub>1 </sub>= 2.0 g</span></p><p>Current I<sub>1</sub> = 0.5A</p><p>Time t<sub>1</sub> = 3h</p><p>I<sub>1</sub>T<sub>1</sub> = 0.5&nbsp;× 3 = 1.5</p><p>Second case</p><p>Current I<sub>2</sub> = 1.5A</p><p>Time t<sub>2</sub> = 1 h&nbsp;</p><p>I<sub>2</sub>t<sub>2</sub>= 1.5&nbsp;×1 = 1.5</p><p>Compare them b<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">oth have the same&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝐼&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑡</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;(same total electricity), so they deposit the same mass.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40675",
+   "question": "<p>When a certain a.c supply is connected to a lamp, it lights with the same brightness as it does with a 12 V d.c battery.</p><p> Then r.m.s value of the a.c supply is?</p>",
+   "option": {
+    "a": "<p>12.0 V</p>",
+    "b": "<p>3.5 V</p>",
+    "c": "<p>17.0 V</p>",
+    "d": "<p>8.5 V</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A lamp’s brightness depends on how much heat its filament produces.</p><p>More heat → brighter light.</p><p>If the lamp is equally bright on the a.c supply and on a 12 V d.c battery.</p><p>It means they are giving the lamp the same heating effect.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For a.c, the voltage that gives the same heating effect as d.c is the r.m.s voltage.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40681",
+   "question": "<p>An ammeter of resistance 5Ω has a full-scale deflection when a current of 50 mA flows in it. </p><p>The value of the resistor required to adapt it to measure a current of 5 A is?</p>",
+   "option": {
+    "a": "<p>0.25Ω</p>",
+    "b": "<p>5.00Ω</p>",
+    "c": "<p>19.80Ω</p>",
+    "d": "<p>0.05Ω</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Current through the shunt = 5 - 0.05 = 4.95 A. Voltage across the meter at full scale = 0.05 x 5 = 0.25 V, and the shunt (in parallel) has the same voltage. Shunt resistance = 0.25/4.95 = 0.0505, about 0.05 ohm.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40683",
+   "question": "<p>The motion of smoke particles from a chimney is typical of?</p>",
+   "option": {
+    "a": "<p>Random motion</p>",
+    "b": "<p>Circular motion</p>",
+    "c": "<p>Rotational motion</p>",
+    "d": "<p>Oscillatory motion</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Smoke particles in air move in a zig-zag, irregular way because air molecules keep hitting them from different directions </p><p>(this is like Brownian motion).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40685",
+   "question": "<p>In an experiment to determine terminal velocity, as the pressure increases, the viscosity off a liquid</p>",
+   "option": {
+    "a": "<p>Increases</p>",
+    "b": "<p>Decreases</p>",
+    "c": "<p>Increases then decreases</p>",
+    "d": "<p>Remains constant</p>"
+   },
+   "answer": "a",
+   "solution": "<p>For liquids, when you increase pressure, the molecules are pushed closer together. </p><p>That makes it harder for the layers of the liquid to slide past each other, </p><p>So the liquid becomes “thicker” (more resistant to flow).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40691",
+   "question": "<p>If the radius of the Earth is 6.4 x 10<sup>6</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m, the escape velocity of a satellite from the Earth is?</span></p><p>[g = 10 ms<sup>-2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p>1.13 x 10<sup>4</sup> ms<sup>-1</sup></p>",
+    "b": "<p>&nbsp;9.00 x 10<sup>3</sup> ms<sup>-1</sup></p>",
+    "c": "<p>&nbsp;8.00 x 10<sup>3</sup> ms<sup>-1</sup></p>",
+    "d": "<p>&nbsp;1.27 x 10<sup>4</sup> ms<sup>-1</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Escape velocity from Earth is</p><p></p><p>Given</p><p>g = 10ms<sup>-2</sup></p><p>R = 6.4&nbsp;× 10<sup>6</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">m</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2gR = 2&nbsp;</span>× 10 × (6.4×10<sup>6</sup>)</p><p>= 128&nbsp;× 10<sup>6</sup></p><p>Now take the square root</p><p><span style=\"font-size: 10.5px; vertical-align: super; letter-spacing: 0.0312rem;\"><br></span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">v<sub>e</sub> = 1.13&nbsp;</span>× 10<sup>4</sup>ms<sup>-1</sup></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40693",
+   "question": "<p>The component of vector X along the direction of vector Y is zero when</p>",
+   "option": {
+    "a": "<p>X and Y are in opposite directions to each other</p>",
+    "b": "<p>X is at an angle of 45° to Y</p>",
+    "c": "<p>X is perpendicular to Y</p>",
+    "d": "<p>X and Y are parallel to each other</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The “component of X along Y” means the part of X that points in the same direction as Y.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">That component is:&nbsp;</span>Xcosθ</p><p>where&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜃&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">is the angle between X and Y.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For it to be zero,&nbsp;</span>cosθ = 0</p><p>That happens when:&nbsp;θ = 90</p><p>X must be perpendicular to Y.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40695",
+   "question": "<p>The correct unit of energy density is?</p>",
+   "option": {
+    "a": "<p>kgm<sup>3</sup>s<sup>-2</sup></p>",
+    "b": "<p>kg m<sup>2</sup>s<sup>-2</sup></p>",
+    "c": "<p>kg m<sup>-3</sup>s<sup>-2</sup></p>",
+    "d": "<p>kg m<sup>-1</sup>s<sup>-2</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Energy density means energy per unit volume:</p><p></p><p>unt of volume 1 m<sup>3</sup></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40698",
+   "question": "<p>I. Work done by load is always less than the work done by effort.</p><p>II. All machines are made of levers, pulleys, screws and gear wheels.</p><p>III. A fishing rod is a machine.</p><p>Iv. Effort is always larger than load.</p><p>which of statements above about machines are true?</p>",
+   "option": {
+    "a": "<p>&nbsp;II and III</p>",
+    "b": "<p>&nbsp;III and IV</p>",
+    "c": "<p>&nbsp;I and III</p>",
+    "d": "<p>II and IV</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Work done by load is always less than the work done by effort.</p><p>In real machines, some energy is lost (friction), so the effort does more work than the load gets out.</p><p>It acts like a lever (it helps you lift a load—fish—using effort).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40706",
+   "question": "<p>The energy associated with the emitted photon when a mercury atom changes from one state to another is 3.3 ev. </p><p>calculate the frequency of the photon.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[e = 1.6 x 10-19c ; h = 6.6 x 10-34js]</span></p>",
+   "option": {
+    "a": "<p>1.3 x 10<sup>-15</sup> Hz</p>",
+    "b": "<p>&nbsp;3.1 x 10<sup>52</sup> Hz</p>",
+    "c": "<p>&nbsp;3.2 x 10<sup>-53</sup> Hz</p>",
+    "d": "<p>&nbsp;8.0 x 10<sup>14</sup> Hz</p>"
+   },
+   "answer": "d",
+   "solution": "<p>We use the photon energy formula:</p><p></p><p>Step 1: Convert 3.3 eV to joules</p><p>1 eV = 1.6 × 10<sup>-19</sup>&nbsp;J</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">E = 3.3 × 1.6 × 10</span><sup style=\"letter-spacing: 0.0312rem;\">-19</sup></p><p>3.3 × 1.6 = 5.28</p><p>E = 5.28 × 10<sup>-19</sup> J</p><p>Find the frequency</p><p></p><p>Divide the numbers&nbsp;</p><p>5.28 ÷ 6.6 = 0.8</p><p>Subtract powers of ten:</p><p>10<sup>-19&nbsp;</sup>÷ 10<sup>-34&nbsp;</sup>= 10<sup>15</sup></p><p>f = 0.8 × 10<sup>15&nbsp;</sup>= 8.0 × 10<sup>14</sup> Hz</p><p><sup><br></sup></p><p><sup><br></sup></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40708",
+   "question": "<p>The process through which free electrons leave the surface of hot metal is known as?</p>",
+   "option": {
+    "a": "<p>Photon emission</p>",
+    "b": "<p>Photo emission</p>",
+    "c": "<p>Thermionic emission</p>",
+    "d": "<p>Electron emission</p>"
+   },
+   "answer": "c",
+   "solution": "<p>When a metal is heated, its electrons gain enough energy to escape from the surface.</p><p> That specific process is called thermionic emission.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40710",
+   "question": "<p>The battery connection that permits current to flow across a p-n junction is called?</p>",
+   "option": {
+    "a": "<p>Reverse baised</p>",
+    "b": "<p>Forward baised</p>",
+    "c": "<p>Amplification.</p>",
+    "d": "<p>Rectification</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A p–n junction allows current to flow easily only when it is connected in forward bias (positive to p-side, negative to n-side).</p><p>Reverse bias blocks current.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40712",
+   "question": "<p>One of the properties of gamma rays is that they are?</p>",
+   "option": {
+    "a": "<p>Neutral</p>",
+    "b": "<p>Massive</p>",
+    "c": "<p>Positively charged</p>",
+    "d": "<p>Negatively charged</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Gamma rays are electromagnetic waves (like very strong X-rays).</p><p> They are not particles with charge, so they carry no charge.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40715",
+   "question": "<p>A radioactive element has a half life of 4 days. The fraction that has decayed in 16 days is?</p>",
+   "option": {
+    "a": "<p>15 / 16</p>",
+    "b": "<p>1 / 16</p>",
+    "c": "<p>3 / 4</p>",
+    "d": "<p>1 / 4</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Half-life = 4 days means: every 4 days, half of what’s left remains.</p><p>16 days ÷ 4 days = 4 half-lives</p><p>Fraction remaining after 4 half-lives:</p><p></p><p>&nbsp;</p><p>= 15 / 16</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40716",
+   "question": "<p>The theory of electronic conduction in solids, which satisfactorily. </p><p>Explains the properties of conductors, insulators and semi-conductor,is?</p>",
+   "option": {
+    "a": "<p>String theory</p>",
+    "b": "<p>Particle theory</p>",
+    "c": "<p>Group theory</p>",
+    "d": "<p>Band theory</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The theory that explains why some solids are conductors, some are insulators, and others are semiconductors is the band theory</p><p> (it talks about energy bands: valence band and conduction band).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40718",
+   "question": "<p>I. The number of neutrons released exceeds the number that caused the fission.</p><p>II. There is loss of mass.</p><p>III. Energy is produced.</p><p>IV. Smaller nuclei merge to form larger nuclei</p><p>which of the statement above are correct about nuclear fission?</p>",
+   "option": {
+    "a": "<p>&nbsp;II,III and IV only</p>",
+    "b": "<p>&nbsp;I, II and IV only</p>",
+    "c": "<p>&nbsp;I,II and III only</p>",
+    "d": "<p>&nbsp;I, III and IV only</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Nuclear fission is when a heavy nucleus splits into smaller nuclei, releasing neutrons and energy.</p><p>The number of neutrons released exceeds the number that caused the fission.</p><p>one neutron can trigger fission, but fission usually releases 2 or 3 neutrons, allowing a chain reaction.</p><p>fission releases a lot of energy.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40720",
+   "question": "<p>A certain manufacturer wishes to make an n-type semiconductor.</p><p> Which materials would he select for doping?</p>",
+   "option": {
+    "a": "<p>Boron and antimony</p>",
+    "b": "<p>Boron and sodium</p>",
+    "c": "<p>Aluminum and indium</p>",
+    "d": "<p>Arsenic and antimony</p>"
+   },
+   "answer": "d",
+   "solution": "<p>To make an n-type semiconductor, you dope silicon/germanium with pentavalent (Group 5) atoms.</p><p>These atoms have 5 outer electrons, so they donate an extra electron → more free electrons → n-type.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Group 5 dopants include: phosphorus, arsenic, antimony.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40722",
+   "question": "<p>A p-n junction diode is used as?</p>",
+   "option": {
+    "a": "<p>A rectifier in a d.c circuit</p>",
+    "b": "<p>An amplifier in d.c circuit</p>",
+    "c": "<p>An amplifier in an a.c circuit</p>",
+    "d": "<p>A rectifier in an a.c circuit&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A p–n junction diode mainly allows current to flow in one direction. </p><p>That’s why it’s used to convert a.c (alternating current) to d.c (direct current) — this process is called rectification.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40725",
+   "question": "<p>An object placed 10cm from a concave mirror of focal length 5cm would have its image</p>",
+   "option": {
+    "a": "<p>At the centre of curvature</p>",
+    "b": "<p>At the radius of curvature</p>",
+    "c": "<p>At infinity</p>",
+    "d": "<p>10 cm from the focus</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Object distance, u = 10 cm</p><p>Focal length, f = 5 cm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">For a concave mirror:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Centre of curvature, C = 2f</span></p><p>= 2 × 5</p><p>= 10 cm</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Since the object is placed at 10 cm, it is at the centre of curvature.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">An object at the centre of curvature forms its image at the centre of curvature.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40730",
+   "question": "<p>A submarine is observed to rise from a real depth of 80 m to 60 m in water.</p><p> Calculate the change in apparent depth.</p><p>[Refraction index of water 4 / 3<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">]</span></p>",
+   "option": {
+    "a": "<p>45 m</p>",
+    "b": "<p>80 m</p>",
+    "c": "<p>15 m</p>",
+    "d": "<p>60 m</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use this simple rule for looking into water from the air:</p><p></p><p></p><p>When the submarine is at 80 m (real depth)</p><p></p><p>When it rises to 60 m (real depth)</p><p></p><p>Change in apparent depth</p><p>60 − 45 = 15 m</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40732",
+   "question": "<p>Non-luminous object can be seen because they</p>",
+   "option": {
+    "a": "<p>Reflect light</p>",
+    "b": "<p>Are near</p>",
+    "c": "<p>Are polished</p>",
+    "d": "<p>Emit light&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Non-luminous objects don’t make their own light. </p><p>We see them because light from a source falls on them and they reflect it into our eyes.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40737",
+   "question": "<p>The wavelength of the first overtone of a note in a closed pipe of length 33 cm is?</p>",
+   "option": {
+    "a": "<p>33 cm</p>",
+    "b": "<p>44 cm</p>",
+    "c": "<p>22 cm</p>",
+    "d": "<p>17 cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Fundamental:&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜆<sub>1&nbsp;</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4L</span></p><p>First overtone is the next allowed mode, which is the 3rd harmonic:</p><p></p><p>L = 33 cm</p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40741",
+   "question": "<p>A person can focus objects when they lie beyond 75 cm from his eyes.</p><p> The focal length of the lens required to reduce his least distance of distinct vision to 25 cm is?</p>",
+   "option": {
+    "a": "<p>37.50 cm</p>",
+    "b": "<p>75.00 cm</p>",
+    "c": "<p>18.75 cm</p>",
+    "d": "<p>25. 00 cm</p>"
+   },
+   "answer": "a",
+   "solution": "<p>He can only see clearly when an object is 75 cm or farther (so his near point = 75 cm).</p><p>We want him to see an object at 25 cm clearly,</p><p> so we use a lens that makes the object at 25 cm appear to be at 75 cm (a virtual image at the near point).</p><p>Use the lens formula:</p><p></p><p>For a virtual image on the same side as the object:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑢&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= -25 cm</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝑣&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= -75 cm</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40746",
+   "question": "<p>The diagram above represents the stress-strain graph for a typical metal rod. </p><p>What does the X represent?</p>",
+   "option": {
+    "a": "<p>Breaking point</p>",
+    "b": "<p>Yield point</p>",
+    "c": "<p>&nbsp;Elastic limit</p>",
+    "d": "<p>&nbsp;Proportional limit</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a typical stress-strain graph for a metal rod, X represents the breaking point (or fracture point). </p><p>This is the final point on the curve where the material physically fails and breaks after undergoing maximum plastic deformation.&nbsp;</p>",
+   "image": "images/jambpro_physics_4ad26596ec110070.png",
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40748",
+   "question": "<p>A conductor has a diameter of 1.00 mm and length 2.00m. </p><p>If the resistance of the material is 0.1Ω, its resistivity is</p>",
+   "option": {
+    "a": "<p>2.55 x 105 Ωm</p>",
+    "b": "<p>2.55 x 102 Ωm</p>",
+    "c": "<p>3.93 x 10-6 Ωm</p>",
+    "d": "<p>3.93 x 10-8 Ωm</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p>Diameter = 1.00mm r = 0.50mm = 5.0&nbsp;×10<sup>-4</sup>m</p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40753",
+   "question": "<p>In the diagram above, the mercury in the open limb stands 10 cm above the level on the gas side. The pressure of the gas is</p>",
+   "option": {
+    "a": "<p>&nbsp;86 cm of mercury</p>",
+    "b": "<p>66 cm of mercury</p>",
+    "c": "<p>&nbsp;96 cm of mercury</p>",
+    "d": "<p>76 cm mercury</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Pressure of the gas&nbsp; P = A + h</p><p>= 76 + 10</p><p>= 86 cm Hg</p>",
+   "image": "images/jambpro_physics_7e22bc5eb789e560.png",
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40757",
+   "question": "<p>A mirror of weight 75N is hung by a cord from a hook on the wall. If the cord makes an angle of 30<sup>0</sup> with horizontal. </p><p>The tension in the cord&nbsp;</p>",
+   "option": {
+    "a": "<p>100N</p>",
+    "b": "<p>1500N</p>",
+    "c": "<p>250N</p>",
+    "d": "<p>150N</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Weight of mirror = 75 N</p><p>Angle with horizontal = 30°</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The vertical component of tension balances the weight.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T sin30° = 75</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sin30° = 0.5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T × 0.5 = 75</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T = 75 / 0.5</span></p><p>= 150 N</p><p><br></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40762",
+   "question": "<p>In a gas experiment, if the volume of the gas is plotted against the reciprocal of the pressure.</p><p>The unit of the slope of the resulting curve is</p>",
+   "option": {
+    "a": "<p>Force</p>",
+    "b": "<p>Temperature</p>",
+    "c": "<p>Power</p>",
+    "d": "<p>Work</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Slope Unit</p><p></p><p>Now change Pa</p><p></p><p></p><p>And&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">N . m&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is Joule (J), which is the unit of work (energy).</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40775",
+   "question": "<p>A shooter wants to fire a bullet in such a way that its horizontal range is equal to three times its maximum height.</p><p> At the what angle should he fire the bullet to achieve this?</p>",
+   "option": {
+    "a": "<p>68<sup>0</sup></p>",
+    "b": "<p>53<sup>0</sup></p>",
+    "c": "<p>30<sup>0</sup></p>",
+    "d": "<p>45<sup>0</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Use the projectile formulas</p><p></p><p>Given R = 3H</p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40783",
+   "question": "<p>An engine of a car of power 80 kW moves on a rough road with a velocity of 32 ms<sup>-1</sup></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The forces required to bring it to rest is</span></p>",
+   "option": {
+    "a": "<p>2.56 x 10<sup>6</sup>N</p>",
+    "b": "<p>2.50 x 10<sup>6</sup>N</p>",
+    "c": "<p>2.80 x 10<sup>3</sup>N</p>",
+    "d": "<p>&nbsp;2.50 x 10<sup>3</sup>N</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Use the power formula P = Fv</p><p>so the force&nbsp;</p><p></p><p>Step 1: Convert power to watts</p><p>80 kW=80×10<sup>3</sup>&nbsp;</p><p></p><p>80,000 ÷ 32 = 2,500</p><p>F = 2.5&nbsp;×10<sup>3</sup> N</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40789",
+   "question": "<p>A progressive wave equation is represented by y = a sin(150 πt - πx / 4 </p><p>I<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f the phase difference of a progressive wave is 45°, the value of x in the equation is</span></p>",
+   "option": {
+    "a": "<p>3 cm</p>",
+    "b": "<p>4 cm</p>",
+    "c": "<p>1 cm</p>",
+    "d": "<p>2 cm</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Wave equation:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = a sin(150πt − πx/4)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Phase difference, φ = πx/4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Given:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Phase difference = 45°</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">45° = π/4 radians</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">πx/4 = π/4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 1 cm</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40793",
+   "question": "<p>The frequency of the wave in the diagram above is</p>",
+   "option": {
+    "a": "<p>0.17 HZ</p>",
+    "b": "<p>0.25 HZ</p>",
+    "c": "<p>1.57 HZ</p>",
+    "d": "<p>1.05 HZ</p>"
+   },
+   "answer": "b",
+   "solution": "<p>4 s is the period&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T (the time for one complete wave).</span></p><p><br></p>",
+   "image": "images/jambpro_physics_0142bdc543759aaf.png",
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40795",
+   "question": "<p>Use the diagram above to answer the question below.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which of the following diagrams represents the magnetic field of two isolated unlike poles</span></p>",
+   "option": {
+    "a": "<p>A</p>",
+    "b": "<p>B</p>",
+    "c": "<p>C</p>",
+    "d": "<p>D</p>"
+   },
+   "answer": "d",
+   "solution": "<p>field lines leave N and enter S,</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">many lines connect directly across the gap,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">and the lines are densest between the poles (strongest field there).</span></p>",
+   "image": "images/jambpro_physics_70adfb3324d6c10b.png",
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40802",
+   "question": "<p>Use the figures above to answer the question below</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which of the following diagrams represents correctly an n-p-n transistor?</span></p>",
+   "option": {
+    "a": "<p>A</p>",
+    "b": "<p>B</p>",
+    "c": "<p>C</p>",
+    "d": "<p>D</p>"
+   },
+   "answer": "b",
+   "solution": "<p>An n-p-n transistor is correctly represented by a symbol where:&nbsp;</p><p>The arrow is located on the emitter lead.</p><p>The arrow points outward (away from the base), indicating that the conventional current flows from the p-type base to the n-type emitter.</p>",
+   "image": "images/jambpro_physics_1ec488615e80b6a9.png",
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40817",
+   "question": "<p>When the base current of a common-emitter transistor is kept at zero, it operates in the ?</p>",
+   "option": {
+    "a": "<p>Active-on region</p>",
+    "b": "<p>Breakdown region</p>",
+    "c": "<p>Saturation region</p>",
+    "d": "<p>Cut-off region.</p><div><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><br></span></div>"
+   },
+   "answer": "d",
+   "solution": "<p>If the base current is zero in a common-emitter transistor, the transistor is basically not being turned on, so no collector current flows (except a tiny leakage current).</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">That operating condition is called the cut-off region.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

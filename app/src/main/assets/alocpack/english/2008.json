@@ -1,0 +1,1384 @@
+{
+ "subject": "english",
+ "year": 2008,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 86,
+ "data": [
+  {
+   "id": "jambpro_english_37844",
+   "question": "<p>Which type of this paper are you answering?</p>",
+   "option": {
+    "a": "<p>Type A</p>",
+    "b": "<p>Type B</p>",
+    "c": "<p>Type E</p>",
+    "d": "<p>Type K</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The header clearly states “USE OF ENGLISH QUESTION PAPER TYPE B.”</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>USE OF ENGLISH QUESTION PAPER TYPE B.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">As a candidate for this examination, you are being examined on one type of this paper, namely Type A, Туре B, Type E, and Type K.</span></p><p> Success is one of the words in the English language that is defined and illustrated in various ways by many. Even though all of those definitions and illustrations are often understood by people, they present various and complex perspectives of the people who define them. Considering the definitions of the concept, a wide spectrum of their evaluation&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">may be provided. This provision is from the perspective of people who may be seen as materialistic to that of those seen as spiritual.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">One definition of a successful person is someone who has all that he or she wants in life - a beautiful wife or a handsome husband, a lovely family with very attractive children, a standard education, a well-paid job, a well-furnished house, sufficient money and investments to guarantee a comfortable life even after retirement. All of these possessions and materials are symbolic of a successful person. Another definition of success is the gift of health. The argument is that whatever possessions or material things one may have, without good health, they become totally irrelevant and worthless. After all, 'Health is wealth' as the popular adage goes.&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Another point is that no one can really know whether or not he is successful because success is a relative term. By this, the concept of success varies not only from person to person, but also from culture to culture. In other words, what the people from one culture might regard as success may not be so regarded by people from another culture. Furthermore, there is the point of view that in some cultures, material possession is not indicative of real success. There are examples of some rich people in various societies whose tremendous material possessions were squandered by those who inherited them just years after the original owners had died. Most of the material possessions of people in several societies might have been acquired not by hard work but by fraudulent means. This cannot be success, because success means a true and honest life devoid of any fraudulent practices.</span></p><p>From the spiritual dimension, success may mean the fulfillment of divine purpose in one's life. That appears to be a complex statement! One needs, perhaps, a spiritual leader to interpret the relationship between God and success.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Whether or not one believes in divine power as a phenomenon should not bother us here. What is certain is that the physical world itself presents to any discerning heart evidence that there must be an unseen hand behind one's success or failure.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">All said and done, true success may be one's ability to be satisfied with one's position in life.</span></p>"
+  },
+  {
+   "id": "jambpro_english_37846",
+   "question": "<p>The expression \"success is a relative term\" suggests that it:</p>",
+   "option": {
+    "a": "<p>has one meaning.</p>",
+    "b": "<p>has different meaning.</p>",
+    "c": "<p>is not comprehensible.</p>",
+    "d": "<p>can be defined materially.</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>USE OF ENGLISH QUESTION PAPER TYPE B.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">As a candidate for this examination, you are being examined on one type of this paper, namely Type A, Туре B, Type E, and Type K.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Success is one of the words in the English language that is defined and illustrated in various ways by many. Even though all of those definitions and illustrations are often understood by people, they present various and complex perspectives of the people who define them. Considering the definitions of the concept, a wide spectrum of their evaluation may be provided. This provision is from the perspective of people who may be seen as materialistic, to that of those seen as spiritual.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">One definition of a successful person is someone who has all that he or she wants in life - a beautiful wife or a handsome husband, a lovely family with very attractive children, a standard education, a well-paid job, a well-furnished house, sufficient money and investments to guarantee a comfortable life even after retirement. All of these possessions and materials are symbolic of a successful person. Another definition of success is the gift of health. The argument is that whatever possessions or material things one may have, without good health, they become totally irrelevant and worthless. After all, 'Health is wealth' as the popular adage goes.&nbsp;</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Another point is that no one can really know whether or not he is successful because success is a relative term. By this, the concept of success varies not only from person to person, but also from culture to culture. In other words, what the people from one culture might regard as success may not be so regarded by people from another culture. Furthermore, there is the point of view that in some cultures, material possession is not indicative of real success. There are examples of some rich people in various societies whose tremendous material possessions were squandered by those who inherited them just years after the original owners had died. Most of the material possessions of people in several societies might have been acquired not by hard work but by fraudulent means. This cannot be success, because success means a true and honest life devoid of any fraudulent practices.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From the spiritual dimension, success may mean the fulfillment of divine purpose in one's life. That appears to be a complex statement! One needs, perhaps, a spiritual leader to interpret the relationship between God and success. Whether or not one believes in divine power as a phenomenon should not bother us here. What is certain is that the physical world itself presents to any discerning heart evidence that there must be an unseen hand behind one's success or failure. All said and done, true success may be one's ability to be satisfied with one's position in life.</span></p>"
+  },
+  {
+   "id": "jambpro_english_37847",
+   "question": "<p>From the passage, a successful person is described as one who&nbsp;</p>",
+   "option": {
+    "a": "<p>believes in divine intervention.</p>",
+    "b": "<p>enjoys life after retirement.</p>",
+    "c": "<p>has a good family.</p>",
+    "d": "<p>is content with life.</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>USE OF ENGLISH QUESTION PAPER TYPE B.</p><p>As a candidate for this examination, you are being examined on one type of this paper, namely Type A, Туре B, Type E, and Type K.</p><p>Success is one of the words in the English language that is defined and illustrated in various ways by many. Even though all of those definitions and illustrations are often understood by people, they present various and complex perspectives of the people who define them. Considering the definitions of the concept, a wide spectrum of their evaluation may be provided. This provision is from the perspective of people who may be seen as materialistic, to that of those seen as spiritual.</p><p>One definition of a successful person is someone who has all that he or she wants in life - a beautiful wife or a handsome husband, a lovely family with very attractive children, a standard education, a well-paid job, a well-furnished house, sufficient money and investments to guarantee a comfortable life even after retirement. All of these possessions and materials are symbolic of a successful person. Another definition of success is the gift of health. The argument is that whatever possessions or material things one may have, without good health, they become totally irrelevant and worthless. After all, 'Health is wealth' as the popular adage goes.&nbsp;</p><p>Another point is that no one can really know whether or not he is successful because success is a relative term. By this, the concept of success varies not only from person to person, but also from culture to culture. In other words, what the people from one culture might regard as success may not be so regarded by people from another culture. Furthermore, there is the point of view that in some cultures, material possession is not indicative of real success. There are examples of some rich people in various societies whose tremendous material possessions were squandered by those who inherited them just years after the original owners had died. Most of the material possessions of people in several societies might have been acquired not by hard work but by fraudulent means. This cannot be success, because success means a true and honest life devoid of any fraudulent practices.</p><p>From the spiritual dimension, success may mean the fulfillment of divine purpose in one's life. That appears to be a complex statement! One needs, perhaps, a spiritual leader to interpret the relationship between God and success. Whether or not one believes in divine power as a phenomenon should not bother us here. What is certain is that the physical world itself presents to any discerning heart evidence that there must be an unseen hand behind one's success or failure. All said and done, true success may be one's ability to be satisfied with one's position in life.</p>"
+  },
+  {
+   "id": "jambpro_english_37848",
+   "question": "<p>The word \"squandered\" as used in the passage means to be</p>",
+   "option": {
+    "a": "<p>frugal.</p>",
+    "b": "<p>spendthrift.</p>",
+    "c": "<p>a glutton.</p>",
+    "d": "<p>a teetotaler.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Squandered means wasted recklessly; a spendthrift is someone who spends/wastes money extravagantly.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>USE OF ENGLISH QUESTION PAPER TYPE B.</p><p>As a candidate for this examination, you are being examined on one type of this paper, namely Type A, Туре B, Type E, and Type K.</p><p>Success is one of the words in the English language that is defined and illustrated in various ways by many. Even though all of those definitions and illustrations are often understood by people, they present various and complex perspectives of the people who define them. Considering the definitions of the concept, a wide spectrum of their evaluation may be provided. This provision is from the perspective of people who may be seen as materialistic, to that of those seen as spiritual.</p><p>One definition of a successful person is someone who has all that he or she wants in life - a beautiful wife or a handsome husband, a lovely family with very attractive children, a standard education, a well-paid job, a well-furnished house, sufficient money and investments to guarantee a comfortable life even after retirement. All of these possessions and materials are symbolic of a successful person. Another definition of success is the gift of health. The argument is that whatever possessions or material things one may have, without good health, they become totally irrelevant and worthless. After all, 'Health is wealth' as the popular adage goes.&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Another point is that no one can really know whether or not he is successful because success is a relative term. By this, the concept of success varies not only from person to person, but also from culture to culture. In other words, what the people from one culture might regard as success may not be so regarded by people from another culture. Furthermore, there is the point of view that in some cultures, material possession is not indicative of real success. There are examples of some rich people in various societies whose tremendous material possessions were squandered by those who inherited them just years after the original owners had died. Most of the material possessions of people in several societies might have been acquired not by hard work but by fraudulent means. This cannot be success, because success means a true and honest life devoid of any fraudulent practices.</span></p><p>From the spiritual dimension, success may mean the fulfillment of divine purpose in one's life. That appears to be a complex statement! One needs, perhaps, a spiritual leader to interpret the relationship between God and success. Whether or not one believes in divine power as a phenomenon should not bother us here. What is certain is that the physical world itself presents to any discerning heart evidence that there must be an unseen hand behind one's success or failure. All said and done, true success may be one's ability to be satisfied with one's position in life.</p>"
+  },
+  {
+   "id": "jambpro_english_37849",
+   "question": "<p>According to the passage, which of the following describes the perception of speech sound?</p>",
+   "option": {
+    "a": "<p>Acoustic</p>",
+    "b": "<p>Auditory</p>",
+    "c": "<p>Articulatory</p>",
+    "d": "<p>Forensic</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The passage says auditory (perceptual) phonetics studies how we perceive speech sounds via the ears.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Every human language may be described as a system at each of the four levels of linguistic description, namely morphology, phonology, syntax, and semantics. At each of these levels, a linguistic system comprises a number of subsystems which make up its structure. Thus, a language may also be described as a system of systems. At the level of phonetics and phonology, a language selects, from a general pool of speech sounds, a finite number of vocal sounds&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">which are combined and used for its communicative and other purposes.</span></p><p>Looking at the human vocal organs, it appears that their primary functions are biological. Even though they are also used for breathing, chewing, cutting, swallowing, and smelling, they have been adapted for the production of the speech sounds of any human language. But human languages are different in terms of their sound inventories. The point is, each language has its own number of sounds which are combined in a number of indefinite patterns according to its own phonological rules. This is what makes each language unique as systematic patterns of structure, and perhaps why English uses forty-four sound segments, French forty, Italian twenty-seven, Yoruba twenty-seven, and Hawaiian only thirteen.</p><p>There are four basic approaches to the study of speech sounds. These are articulatory, acoustic, auditory, and forensic.&nbsp;Articulatory phonetics studies how speech sounds are made or articulated. Acoustic phonetics studies the physical properties of speech as sound waves in air. Auditory or perceptual phonetics studies the perception of speech sounds via the ears. The forensic phonetics studies speech sounds in the form of recorded utterances used for identifying a particular speaker, especially in a legal case.</p><p>The articulatory approach helps user of English as a second language to understand how the sounds of English are articulated as well as their basic characteristics. This knowledge may help to improve their pronunciation competence or fluency in the actual use of the language. It may also improve the degree of intelligibility of their utterances and therefore their communicative competence.</p><p>According to Yule in his book Introduction to Language, phonology is concerned with the abstract or theoretical aspect of speech sounds, while phonetics is concerned with their actual physical articulation. Thus, by studying the systems and patterns of speech sounds in a language, we are actually studying phonology. It is phonology that explains the underlying design, the blueprint of the sound type, which provides the basis for all the variations in different physical articulations of that sound type in different contexts.</p>"
+  },
+  {
+   "id": "jambpro_english_37850",
+   "question": "<p>From the passage, the purpose of describing a language as a system is to show that&nbsp;</p>",
+   "option": {
+    "a": "<p>all human languages are the same in every sense.</p>",
+    "b": "<p>human languages are different at the phonological level.</p>",
+    "c": "<p>every human language has its own separate patterns of structure all levels.</p>",
+    "d": "<p>human languages are too complex to understand at any level.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The passage says a language is a “system of systems” and each language has unique patterns at each level (morphology, phonology, syntax, semantics), highlighting structural distinctiveness across all levels.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Every human language may be described as a system at each of the four levels of linguistic description, namely morphology, phonology, syntax, and semantics. At each of these levels, a linguistic system comprises a number of subsystems which make up its structure. Thus, a language may also be described as a system of systems. At the level of phonetics and phonology, a language selects, from a general pool of speech sounds, a finite number of vocal sounds&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">which are combined and used for its communicative and other purposes.</span></p><p style=\"letter-spacing: 0.4992px;\">Looking at the human vocal organs, it appears that their primary functions are biological. Even though they are also used for breathing, chewing, cutting, swallowing, and smelling, they have been adapted for the production of the speech sounds of any human language. But human languages are different in terms of their sound inventories. The point is, each language has its own number of sounds which are combined in a number of indefinite patterns according to its own phonological rules. This is what makes each language unique as systematic patterns of structure, and perhaps why English uses forty-four sound segments, French forty, Italian twenty-seven, Yoruba twenty-seven, and Hawaiian only thirteen.</p><p style=\"letter-spacing: 0.4992px;\">There are four basic approaches to the study of speech sounds. These are articulatory, acoustic, auditory, and forensic.&nbsp;Articulatory phonetics studies how speech sounds are made or articulated. Acoustic phonetics studies the physical properties of speech as sound waves in air. Auditory or perceptual phonetics studies the perception of speech sounds via the ears. The forensic phonetics studies speech sounds in the form of recorded utterances used for identifying a particular speaker, especially in a legal case.</p><p style=\"letter-spacing: 0.4992px;\">The articulatory approach helps user of English as a second language to understand how the sounds of English are articulated as well as their basic characteristics. This knowledge may help to improve their pronunciation competence or fluency in the actual use of the language. It may also improve the degree of intelligibility of their utterances and therefore their communicative competence.</p><p style=\"letter-spacing: 0.4992px;\">According to Yule in his book Introduction to Language, phonology is concerned with the abstract or theoretical aspect of speech sounds, while phonetics is concerned with their actual physical articulation. Thus, by studying the systems and patterns of speech sounds in a language, we are actually studying phonology. It is phonology that explains the underlying design, the blueprint of the sound type, which provides the basis for all the variations in different physical articulations of that sound type in different contexts.</p>"
+  },
+  {
+   "id": "jambpro_english_37851",
+   "question": "<p>What distinguishes language from others, according to the passage,&nbsp; is</p>",
+   "option": {
+    "a": "<p>its finite number of sound.</p>",
+    "b": "<p>the indefinite nature of its patterns.</p>",
+    "c": "<p>its communicative and has other purposes.</p>",
+    "d": "<p>its linguistic description at all levels.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The passage says each language combines its sounds “in a number of indefinite patterns according to its own phonological rules,” and adds, “This is what makes each language unique as systematic patterns of structure.”</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Every human language may be described as a system at each of the four levels of linguistic description, namely morphology, phonology, syntax, and semantics. At each of these levels, a linguistic system comprises a number of subsystems which make up its structure. Thus, a language may also be described as a system of systems. At the level of phonetics and phonology, a language selects, from a general pool of speech sounds, a finite number of vocal sounds which are combined and used for its communicative and other purposes.</p><p>Looking at the human vocal organs, it appears that their primary functions are biological. Even though they are also used for breathing, chewing, cutting, swallowing, and smelling, they have been adapted for the production of the speech sounds of any human language. But human languages are different in terms of their sound inventories. The point is, each language has its own number of sounds which are combined in a number of indefinite patterns according to its own phonological rules. This is what makes each language unique as systematic patterns of structure, and perhaps why English uses forty-four sound segments, French forty, Italian twenty-seven, Yoruba twenty-seven, and Hawaiian only thirteen.</p><p>There are four basic approaches to the study of speech sounds. These are articulatory, acoustic, auditory, and forensic. Articulatory phonetics studies how speech sounds are made or articulated. Acoustic phonetics studies the physical properties of speech as sound waves in air. Auditory or perceptual phonetics studies the perception of speech sounds via the ears. The forensic phonetics studies speech sounds in the form of recorded utterances used for identifying a particular speaker, especially in a legal case.</p><p>The articulatory approach helps user of English as a second language to understand how the sounds of English are articulated as well as their basic characteristics. This knowledge may help to improve their pronunciation competence or fluency in the actual use of the language. It may also improve the degree of intelligibility of their utterances and therefore their communicative competence.</p><p>According to Yule in his book Introduction to Language, phonology is concerned with the abstract or theoretical aspect of speech sounds, while phonetics is concerned with their actual physical articulation. Thus, by studying the systems and patterns of speech sounds in a language, we are actually studying phonology. It is phonology that explains the underlying design, the blueprint of the sound type, which provides the basis for all the variations in different physical articulations of that sound type in different contexts.</p>"
+  },
+  {
+   "id": "jambpro_english_37852",
+   "question": "<p>The style of the passage could best be described as&nbsp;</p>",
+   "option": {
+    "a": "<p>expository.</p>",
+    "b": "<p>descriptive.</p>",
+    "c": "<p>narrative.</p>",
+    "d": "<p>argumentative.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The passage explains concepts (phonetics/phonology, approaches, purposes) and informs the reader with definitions and examples—not storytelling, description, or debate.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Every human language may be described as a system at each of the four levels of linguistic description, namely morphology, phonology, syntax, and semantics. At each of these levels, a linguistic system comprises a number of subsystems which make up its structure. Thus, a language may also be described as a system of systems. At the level of phonetics and phonology, a language selects, from a general pool of speech sounds, a finite number of vocal sounds which are combined and used for its communicative and other purposes.</p><p style=\"letter-spacing: 0.4992px;\">Looking at the human vocal organs, it appears that their primary functions are biological. Even though they are also used for breathing, chewing, cutting, swallowing, and smelling, they have been adapted for the production of the speech sounds of any human language. But human languages are different in terms of their sound inventories. The point is, each language has its own number of sounds which are combined in a number of indefinite patterns according to its own phonological rules. This is what makes each language unique as systematic patterns of structure, and perhaps why English uses forty-four sound segments, French forty, Italian twenty-seven, Yoruba twenty-seven, and Hawaiian only thirteen.</p><p style=\"letter-spacing: 0.4992px;\">There are four basic approaches to the study of speech sounds. These are articulatory, acoustic, auditory, and forensic. Articulatory phonetics studies how speech sounds are made or articulated. Acoustic phonetics studies the physical properties of speech as sound waves in air. Auditory or perceptual phonetics studies the perception of speech sounds via the ears. The forensic phonetics studies speech sounds in the form of recorded utterances used for identifying a particular speaker, especially in a legal case.</p><p style=\"letter-spacing: 0.4992px;\">The articulatory approach helps user of English as a second language to understand how the sounds of English are articulated as well as their basic characteristics. This knowledge may help to improve their pronunciation competence or fluency in the actual use of the language. It may also improve the degree of intelligibility of their utterances and therefore their communicative competence.</p><p style=\"letter-spacing: 0.4992px;\">According to Yule in his book Introduction to Language, phonology is concerned with the abstract or theoretical aspect of speech sounds, while phonetics is concerned with their actual physical articulation. Thus, by studying the systems and patterns of speech sounds in a language, we are actually studying phonology. It is phonology that explains the underlying design, the blueprint of the sound type, which provides the basis for all the variations in different physical articulations of that sound type in different contexts.</p>"
+  },
+  {
+   "id": "jambpro_english_37853",
+   "question": "The expression \"systematic patterns of structure,\" as used in the passage, means that language",
+   "option": {
+    "a": "<p>is an interconnecting network of structures.</p>",
+    "b": "<p>is made up of organised phonetics and phonology.</p>",
+    "c": "<p>is a network or morphology, syntax, and semantics.</p>",
+    "d": "<p>comprises similar phonetics, phonology, morphology, and semantics.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The passage describes language as a “system of systems” with organized, interrelated patterns across levels—i.e., an interconnected structural network.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Every human language may be described as a system at each of the four levels of linguistic description, namely morphology, phonology, syntax, and semantics. At each of these levels, a linguistic system comprises a number of subsystems which make up its structure. Thus, a language may also be described as a system of systems. At the level of phonetics and phonology, a language selects, from a general pool of speech sounds, a finite number of vocal sounds which are combined and used for its communicative and other purposes.</p><p style=\"letter-spacing: 0.4992px;\">Looking at the human vocal organs, it appears that their primary functions are biological. Even though they are also used for breathing, chewing, cutting, swallowing, and smelling, they have been adapted for the production of the speech sounds of any human language. But human languages are different in terms of their sound inventories. The point is, each language has its own number of sounds which are combined in a number of indefinite patterns according to its own phonological rules. This is what makes each language unique as systematic patterns of structure, and perhaps why English uses forty-four sound segments, French forty, Italian twenty-seven, Yoruba twenty-seven, and Hawaiian only thirteen.</p><p style=\"letter-spacing: 0.4992px;\">There are four basic approaches to the study of speech sounds. These are articulatory, acoustic, auditory, and forensic. Articulatory phonetics studies how speech sounds are made or articulated. Acoustic phonetics studies the physical properties of speech as sound waves in air. Auditory or perceptual phonetics studies the perception of speech sounds via the ears. The forensic phonetics studies speech sounds in the form of recorded utterances used for identifying a particular speaker, especially in a legal case.</p><p style=\"letter-spacing: 0.4992px;\">The articulatory approach helps user of English as a second language to understand how the sounds of English are articulated as well as their basic characteristics. This knowledge may help to improve their pronunciation competence or fluency in the actual use of the language. It may also improve the degree of intelligibility of their utterances and therefore their communicative competence.</p><p style=\"letter-spacing: 0.4992px;\">According to Yule in his book Introduction to Language, phonology is concerned with the abstract or theoretical aspect of speech sounds, while phonetics is concerned with their actual physical articulation. Thus, by studying the systems and patterns of speech sounds in a language, we are actually studying phonology. It is phonology that explains the underlying design, the blueprint of the sound type, which provides the basis for all the variations in different physical articulations of that sound type in different contexts.</p>"
+  },
+  {
+   "id": "jambpro_english_37854",
+   "question": "<p>One conclusion that can be drawn from the first paragraph is that</p>",
+   "option": {
+    "a": "<p>only children suffer from schizophrenia disorder.</p>",
+    "b": "<p>the time of occurrence in men and woman differs.</p>",
+    "c": "<p>women suffer the disorder in their early twenties.</p>",
+    "d": "<p>men suffer the disorder in their early thirties.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The passage states it appears earlier in men (late teens/early 20s) than in women (20s–early 30s).</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Schizophrenia is a chronic,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">severe, and disabling brain disease. Approximately one per cent of the population&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">develops the disease during their lifetime. Although schizophrenia affects men and women with equal frequency, the disorder often appears earlier in men, usually in the late teens or early twenties, than in women, who are generally affected in their twenties to early thirties. People with the disorder often suffer terrifying symptoms such as hearing internal voices not heard by others or believing that other people are reading their minds, controlling their thoughts, or plotting to harm them. These symptoms may leave them fearful and withdrawn. Children over the age of five can develop the disease, but it is very rare before adolescence.</span></p><p>People with schizophrenia may have perceptions of reality that are strikingly different from those seen and shared by others around them. Living in a world distorted by hallucinations and delusions, individuals with the disease may feel frightened, anxious, and confused. Hallucinations are perceptions that occur without connection to an appropriate source.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Delusions are false personal beliefs that are not subject to reason or contradictory evidence.</span></p><p>Substance abuse is a common concern of the family and friends of people with schizophrenia, as it can reduce the effectiveness of treatment for the disease. Stimulants such as cocaine and marijuana may cause major problems for patients with schizophrenia. In fact, some people experience a worsening of the symptoms when they take such drugs.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substance abuse also reduces the likelihood that patients will follow the treatment plans recommended by their doctors.</span></p><p>The most common form of substance use disorder in people with schizophrenia is nicotine dependence due to smoking. Quitting smoking may be especially difficult for people with schizophrenia because the symptoms of nicotine withdrawal may cause a temporary worsening of the disorder's symptoms. However, smoking cessation strategies that include nicotine replacement methods may be effective. Doctors should carefully monitor medication dosage and response when patients with the disease either start or stop smoking. The large majority of people with the disease show substantial improvement when treated with antipsychotic drugs. Some patients, however, are not helped very much by the medications, and a few do not seem to need them. It is difficult to predict which patients will fall into these two groups. Antipsychotic drugs, like virtually all medications, have unwanted effects along with other symptoms.</p><p>During the early phases of drug treatment, patients may be troubled by side effects such as drowsiness, restlessness, tremor, dry mouth, or blurred vision. Most of these can be corrected by lowering the dosage or controlled by other medications.</p>"
+  },
+  {
+   "id": "jambpro_english_37856",
+   "question": "<p>Which of the following statements is true of the concepts of delusions in the second paragraph?</p>",
+   "option": {
+    "a": "<p>They believe in distorted claims</p>",
+    "b": "<p>The expression of personal beliefs.</p>",
+    "c": "<p>The evidence of reasoning and contradictions.</p>",
+    "d": "<p>They believe in unsubstantiated claims.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The passage defines delusions as false personal beliefs not subject to reason or contradictory evidence—i.e., beliefs held without supporting evidence.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Schizophrenia is a chronic,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">severe, and disabling brain disease. Approximately one per cent of the population&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">develops the disease during their lifetime. Although schizophrenia affects men and women with equal frequency, the disorder often appears earlier in men, usually in the late teens or early twenties, than in women, who are generally affected in their twenties to early thirties. People with the disorder often suffer terrifying symptoms such as hearing internal voices not heard by others or believing that other people are reading their minds, controlling their thoughts, or plotting to harm them. These symptoms may leave them fearful and withdrawn. Children over the age of five can develop the disease, but it is very rare before adolescence.</span></p><p style=\"letter-spacing: 0.4992px;\">People with schizophrenia may have perceptions of reality that are strikingly different from those seen and shared by others around them. Living in a world distorted by hallucinations and delusions, individuals with the disease may feel frightened, anxious, and confused. Hallucinations are perceptions that occur without connection to an appropriate source.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Delusions are false personal beliefs that are not subject to reason or contradictory evidence.</span></p><p style=\"letter-spacing: 0.4992px;\">Substance abuse is a common concern of the family and friends of people with schizophrenia, as it can reduce the effectiveness of treatment for the disease. Stimulants such as cocaine and marijuana may cause major problems for patients with schizophrenia. In fact, some people experience a worsening of the symptoms when they take such drugs.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substance abuse also reduces the likelihood that patients will follow the treatment plans recommended by their doctors.</span></p><p style=\"letter-spacing: 0.4992px;\">The most common form of substance use disorder in people with schizophrenia is nicotine dependence due to smoking. Quitting smoking may be especially difficult for people with schizophrenia because the symptoms of nicotine withdrawal may cause a temporary worsening of the disorder's symptoms. However, smoking cessation strategies that include nicotine replacement methods may be effective. Doctors should carefully monitor medication dosage and response when patients with the disease either start or stop smoking. The large majority of people with the disease show substantial improvement when treated with antipsychotic drugs. Some patients, however, are not helped very much by the medications, and a few do not seem to need them. It is difficult to predict which patients will fall into these two groups. Antipsychotic drugs, like virtually all medications, have unwanted effects along with other symptoms.</p><p style=\"letter-spacing: 0.4992px;\">During the early phases of drug treatment, patients may be troubled by side effects such as drowsiness, restlessness, tremor, dry mouth, or blurred vision. Most of these can be corrected by lowering the dosage or controlled by other medications.</p>"
+  },
+  {
+   "id": "jambpro_english_37858",
+   "question": "<p>The expression \"living in the world distorted by hallucinations\" means</p>",
+   "option": {
+    "a": "<p>the world of sound and intellectual thought.</p>",
+    "b": "<p>the expression of ideas that do not have bases.</p>",
+    "c": "<p>a patient's expression of connected ideas.</p>",
+    "d": "<p>the world is very unfair to Schizophrenic patients.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The passage says patients’ reality is distorted by hallucinations and delusions—perceptions/beliefs without real sources or evidence.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">Schizophrenia is a chronic,&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">severe, and disabling brain disease. Approximately one per cent of the population&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">develops the disease during their lifetime. Although schizophrenia affects men and women with equal frequency, the disorder often appears earlier in men, usually in the late teens or early twenties, than in women, who are generally affected in their twenties to early thirties. People with the disorder often suffer terrifying symptoms such as hearing internal voices not heard by others or believing that other people are reading their minds, controlling their thoughts, or plotting to harm them. These symptoms may leave them fearful and withdrawn. Children over the age of five can develop the disease, but it is very rare before adolescence.</span></p><p style=\"letter-spacing: 0.4992px;\">People with schizophrenia may have perceptions of reality that are strikingly different from those seen and shared by others around them. Living in a world distorted by hallucinations and delusions, individuals with the disease may feel frightened, anxious, and confused. Hallucinations are perceptions that occur without connection to an appropriate source.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Delusions are false personal beliefs that are not subject to reason or contradictory evidence.</span></p><p style=\"letter-spacing: 0.4992px;\">Substance abuse is a common concern of the family and friends of people with schizophrenia, as it can reduce the effectiveness of treatment for the disease. Stimulants such as cocaine and marijuana may cause major problems for patients with schizophrenia. In fact, some people experience a worsening of the symptoms when they take such drugs.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substance abuse also reduces the likelihood that patients will follow the treatment plans recommended by their doctors.</span></p><p style=\"letter-spacing: 0.4992px;\">The most common form of substance use disorder in people with schizophrenia is nicotine dependence due to smoking. Quitting smoking may be especially difficult for people with schizophrenia because the symptoms of nicotine withdrawal may cause a temporary worsening of the disorder's symptoms. However, smoking cessation strategies that include nicotine replacement methods may be effective. Doctors should carefully monitor medication dosage and response when patients with the disease either start or stop smoking. The large majority of people with the disease show substantial improvement when treated with antipsychotic drugs. Some patients, however, are not helped very much by the medications, and a few do not seem to need them. It is difficult to predict which patients will fall into these two groups. Antipsychotic drugs, like virtually all medications, have unwanted effects along with other symptoms.</p><p style=\"letter-spacing: 0.4992px;\">During the early phases of drug treatment, patients may be troubled by side effects such as drowsiness, restlessness, tremor, dry mouth, or blurred vision. Most of these can be corrected by lowering the dosage or controlled by other medications.</p>"
+  },
+  {
+   "id": "jambpro_english_37869",
+   "question": "<p>The court brought out the fact that the elections were not free and fair.</p>",
+   "option": {
+    "a": "<p>The court said that the elections were not rigged.</p>",
+    "b": "<p>The court explained that the elections were not marred.</p>",
+    "c": "<p>The court made it clear that the elections were not flawless.</p>",
+    "d": "<p>The court saw that the elections were properly conducted.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“Not free and fair” means the elections were flawed; “brought out the fact” = made it clear/revealed.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37870",
+   "question": "<p>The computer operator was sacked for incompetence.</p>",
+   "option": {
+    "a": "<p>The computer operator was sacked for his foolishness.</p>",
+    "b": "<p>The computer operator was sacked for his laziness</p>",
+    "c": "<p>The computer operator was sacked for lack of skill.</p>",
+    "d": "<p>The computer operator was sacked for lateness.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Incompetence means not having the necessary ability/skill to do the job.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37871",
+   "question": "<p>He was a member of the think tank of the previous administration.</p>",
+   "option": {
+    "a": "<p>As an expert, he criticised government.</p>",
+    "b": "<p>He was an expert who gave advice to government.</p>",
+    "c": "<p>He was an expert that government did not listen to.</p>",
+    "d": "<p>As an expert, the government must have taken his advice.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A “think tank” is a group of experts that researches and advises policymakers.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37872",
+   "question": "<p>In spite of various criticisms, Bala sticks to his guns.&nbsp;</p>",
+   "option": {
+    "a": "<p>Bala always goes out with his guns, ready to kill.</p>",
+    "b": "<p>People do not like Bala because he is violent.</p>",
+    "c": "<p>Bala is criticised because of his bad behaviour towards people.</p>",
+    "d": "<p>Bala adheres to his beliefs even when others do not agree with him.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>“Stick to your guns” is an idiom meaning to refuse to change your position despite criticism.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37873",
+   "question": "<p>Chike plays to the gallery whenever he meets a group of people.</p>",
+   "option": {
+    "a": "<p>Chike plays well with people at the gallery.</p>",
+    "b": "<p>Chike seeks cheap popularity.</p>",
+    "c": "<p>Chike shows distrust and hatred towards peole.</p>",
+    "d": "<p>Chike plays well to the gallery.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>“Play to the gallery” means acting just to impress the crowd or win easy applause.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37874",
+   "question": "<p>He kept a stiff upper lip over the accident.</p>",
+   "option": {
+    "a": "<p>He sustained injury on his upper lip.</p>",
+    "b": "<p>He endured the misfortune with courage.</p>",
+    "c": "<p>He could not talk because of the accident.</p>",
+    "d": "<p>His friends deserted him because of the accident.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>“Keep a stiff upper lip” means to stay brave and unemotional in the face of trouble.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37875",
+   "question": "<p>He had travelled the length and breadth of Africa.</p>",
+   "option": {
+    "a": "<p>He must have travelled to some big cities of Africa.</p>",
+    "b": "<p>He has travelled to many parts of Africa.</p>",
+    "c": "<p>He had travelled to all parts of Africa.</p>",
+    "d": "<p>He had travelled to all the villages and towns of Africa.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>“The length and breadth of” is an idiom meaning extensively, not literally every single place.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37876",
+   "question": "<p>She wriggled out of her wedding gown.</p>",
+   "option": {
+    "a": "<p>She could not take off her gown herself, so she was assisted.</p>",
+    "b": "<p>Her dress got torn cause of the snake-like pattern.</p>",
+    "c": "<p>No one could have imagined that her dress was so tight.</p>",
+    "d": "<p>It took her some time to remove her cloth-fitting dress.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>“Wriggled out of” implies twisting/struggling to remove a tight, form-fitting garment.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37877",
+   "question": "<p>Visitors who are observant do not outstay their welcome.</p>",
+   "option": {
+    "a": "<p>All visitors must be alert so as to know when to leave a place.</p>",
+    "b": "<p>Some visitors know when to leave a place so as to make their hosts happy.</p>",
+    "c": "<p>Some visitors are unable to know when their hosts do not want them again.</p>",
+    "d": "<p>All visitors, except a few, know when to leave a place.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Observant” visitors read the room and don’t overstay, i.e., they know the right time to leave.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37878",
+   "question": "<p>The group had been made a scapegoat during the event.</p>",
+   "option": {
+    "a": "<p>Members of the group had been punished for a sin that they did not commit.</p>",
+    "b": "<p>Members of the group had been blamed for a sin that they committed.</p>",
+    "c": "<p>The group had been punished so that no one would commit the sin again.</p>",
+    "d": "<p>The group had been blamed merely to serve as a deterrent to others.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>To be a scapegoat is to be unfairly blamed/punished for others’ wrongdoing.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_37879",
+   "question": "<p>Sola is <mark>apathetic</mark> about his work.</p>",
+   "option": {
+    "a": "<p>indifferent</p>",
+    "b": "<p>enthusiastic</p>",
+    "c": "<p>half-hearted</p>",
+    "d": "<p>bored</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Apathetic means lacking interest or feeling;<b> enthusiastic </b>means full of interest and excitement—the clear opposite.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37880",
+   "question": "<p>The members of the family had a <mark>hasty</mark> breakfast before starting out on their journey.</p>",
+   "option": {
+    "a": "<p>hurried</p>",
+    "b": "<p>leisurely</p>",
+    "c": "<p>tasty</p>",
+    "d": "<p>nasty</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Hasty means rushed; leisurely means unhurried and relaxed—the direct opposite.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37881",
+   "question": "<p>The <mark>poverty</mark> level among the masses is unbearable.</p>",
+   "option": {
+    "a": "<p>arrogance</p>",
+    "b": "<p>saturation</p>",
+    "c": "<p>affluence</p>",
+    "d": "<p>influence</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Poverty = lack of money/resources; <b>affluence</b> = abundance of wealth—the direct opposite.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37882",
+   "question": "<p>The chairman was accused of implementing policies that favoured the <mark>elite</mark>.</p>",
+   "option": {
+    "a": "<p>oppressed.</p>",
+    "b": "<p>executives.</p>",
+    "c": "<p>jobless.</p>",
+    "d": "<p>citizens</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Elite refers to the privileged few at the top; the clearest contrasting group among the options is the <b>oppressed</b>—those lacking power or privilege.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37883",
+   "question": "<p>The manager was impressed by the man's <mark>eagerness</mark>.</p>",
+   "option": {
+    "a": "<p>impatience</p>",
+    "b": "<p>indifference</p>",
+    "c": "<p>negligence</p>",
+    "d": "<p>calmness</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Eagerness = keen interest/enthusiasm; <b>indifference =</b> lack of interest or concern—the clear opposite.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37884",
+   "question": "<p>He is known for making <mark>threadbare</mark> arguments as a scholar.</p>",
+   "option": {
+    "a": "<p>justifiable</p>",
+    "b": "<p>baseless</p>",
+    "c": "<p>empty</p>",
+    "d": "<p>militant</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Threadbare (of an argument) means worn-out/feeble; the opposite is <b>justifiable</b>—sound and defensible.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37885",
+   "question": "<p>The lecturer's <mark>obscure</mark> publications counted against him during the promotion exercise.</p>",
+   "option": {
+    "a": "<p>widespread</p>",
+    "b": "<p>closed</p>",
+    "c": "<p>circulated</p>",
+    "d": "<p>restricted</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Obscure means little-known or hidden; the opposite is <b>widespread</b>—well-known and widely seen.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37886",
+   "question": "<p>The man found his wife physically <mark>repellent</mark>.</p>",
+   "option": {
+    "a": "<p>attractive.</p>",
+    "b": "<p>fatuous.</p>",
+    "c": "<p>unpleasant.</p>",
+    "d": "<p>flamboyant.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Repellent means distasteful or off-putting; the opposite is <b>attractive</b>—appealing and pleasing.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37887",
+   "question": "<p>As an <mark>absolute ruler</mark>, Adayi brooks no opposition from his subordinates.</p>",
+   "option": {
+    "a": "<p>a despotic dictator</p>",
+    "b": "<p>a shameless king</p>",
+    "c": "<p>a benevolent leader</p>",
+    "d": "<p>a magnanimous democrat</p>"
+   },
+   "answer": "d",
+   "solution": "<p>An absolute ruler holds unchecked power; a democrat governs with popular consent and limits—clear opposites.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37888",
+   "question": "<p>The response to the advertisement has been <mark>phenomenal</mark>.</p>",
+   "option": {
+    "a": "<p>spiritual.</p>",
+    "b": "<p>frightening.</p>",
+    "c": "<p>unimpressive.</p>",
+    "d": "<p>catastrophic.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Phenomenal means outstanding or extraordinary; the opposite is <b>unimpressive</b>—ordinary, not remarkable.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37889",
+   "question": "<p>My father lived a <mark>Spartan</mark> life before his death.</p>",
+   "option": {
+    "a": "<p>extravagant</p>",
+    "b": "<p>peaceful</p>",
+    "c": "<p>quiet</p>",
+    "d": "<p>luxurious</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Spartan means austere/very simple; the opposite is <b>luxurious</b>—rich, comfortable, and lavish.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37890",
+   "question": "<p>Bola's parents went through an <mark>acrimonious</mark> divorce.</p>",
+   "option": {
+    "a": "<p>a bitter</p>",
+    "b": "<p>an acrid</p>",
+    "c": "<p>sour</p>",
+    "d": "<p>a peaceful</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Acrimonious means bitter/hostile (e.g., an acrimonious debate); the opposite tone is <b>peaceful</b>/amicable.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37891",
+   "question": "<p>Iliya's account of the incident is <mark>appalling</mark>.</p>",
+   "option": {
+    "a": "<p>tasking.</p>",
+    "b": "<p>fascinating.</p>",
+    "c": "<p>horrifying.</p>",
+    "d": "<p>ridiculous.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Appalling means shocking/terrible;<b> fascinating</b> is positive and engaging—the clearest opposite here.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37892",
+   "question": "<p>She <mark>encapsulated</mark> her view of the nature of the life in a poem.</p>",
+   "option": {
+    "a": "<p>summed</p>",
+    "b": "<p>explained</p>",
+    "c": "<p>expatiated on</p>",
+    "d": "<p>reflected</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Encapsulated means summarized/condensed; <b>expatiated on</b> means to elaborate at length—the clear opposite.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37893",
+   "question": "<p>We were held <mark>spellbound</mark> by his eloquence.</p>",
+   "option": {
+    "a": "<p>unimpressed</p>",
+    "b": "<p>freed</p>",
+    "c": "<p>deceived&nbsp;</p>",
+    "d": "<p>unenlightened.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Spellbound means captivated or enthralled; the opposite is <b>unimpressed</b>—not captivated at all.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37894",
+   "question": "<p>We were at a loss to understand why Oli should <mark>retract</mark> his statement before the judge.</p>",
+   "option": {
+    "a": "<p>assert</p>",
+    "b": "<p>repeat</p>",
+    "c": "<p>withdraw</p>",
+    "d": "<p>reiterate</p>"
+   },
+   "answer": "c",
+   "solution": "<p>To retract a statement is to <b>withdraw </b>it—take it back.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37895",
+   "question": "<p>The workers hope to appear before the <mark>arbitration</mark> panel to resolve the lingering dispute.</p>",
+   "option": {
+    "a": "<p>trial</p>",
+    "b": "<p>legislative</p>",
+    "c": "<p>investigative</p>",
+    "d": "<p>reconciliatory</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Arbitration is a dispute-settlement process aimed at reaching an agreement between parties—i.e., reconciling them.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37896",
+   "question": "<p>He went to the polls in defiance of sound advice and recorded an <mark>abysmal</mark> performance.&nbsp;</p>",
+   "option": {
+    "a": "<p>surprisingly good</p>",
+    "b": "<p>disappointedly bad</p>",
+    "c": "<p>mediocre</p>",
+    "d": "<p>landslide</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Abysmal means extremely bad/terrible, so “<b>disappointedly bad</b>” is the closest fit.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37897",
+   "question": "<p>He was not able to <mark>withstand</mark> the attack from his immediate family.</p>",
+   "option": {
+    "a": "<p>survive</p>",
+    "b": "overcome",
+    "c": "<p>match</p>",
+    "d": "<p>resist</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Withstand means to stand up to or <b>resist</b> something without being harmed.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37898",
+   "question": "<p>Your effort to bring peace between us is futile because you are <mark>biased</mark>.</p>",
+   "option": {
+    "a": "<p>convinced</p>",
+    "b": "<p>clever</p>",
+    "c": "<p>prejudiced</p>",
+    "d": "<p>worried</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Biased means having an unfair or one-sided preference—i.e., <b>prejudiced.</b></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37899",
+   "question": "<p>Our front door is always kept <mark>ajar</mark>.</p>",
+   "option": {
+    "a": "<p>locked.</p>",
+    "b": "<p>sealed.</p>",
+    "c": "<p>half-closed.</p>",
+    "d": "<p>permanently open.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Ajar means a door/window is slightly open—i.e., <b>half-closed.</b></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37900",
+   "question": "<p>His embroidery was an <mark>exacting</mark> task for the tailor.</p>",
+   "option": {
+    "a": "<p>an unwanted</p>",
+    "b": "<p>an exciting</p>",
+    "c": "<p>demanding</p>",
+    "d": "<p>a disturbing</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Exacting describes tasks or standards that require great effort, care, or precision—i.e., <b>demanding</b>.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37901",
+   "question": "<p>The student's <mark>remonstrances</mark> were rebuffed by the authority.</p>",
+   "option": {
+    "a": "<p>protests</p>",
+    "b": "<p>suggestions</p>",
+    "c": "<p>complaints</p>",
+    "d": "<p>regrets</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Remonstrances are strong objections or<b> protests </b>against something.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37902",
+   "question": "<p>I had to make my way through the <mark>throng</mark> of people in the church.</p>",
+   "option": {
+    "a": "<p>group</p>",
+    "b": "<p>crowd</p>",
+    "c": "<p>gathering</p>",
+    "d": "<p>theme</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Throng means a large, densely packed<b> crowd</b> of people.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37903",
+   "question": "<p>The man's wife has her <mark>misgivings</mark> about him.</p>",
+   "option": {
+    "a": "<p>fears for</p>",
+    "b": "<p>distrust of</p>",
+    "c": "<p>hatred for</p>",
+    "d": "<p>love for</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Misgivings are doubts or reservations—i.e., a sense of suspicion/<b>distrust </b>about something.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37904",
+   "question": "<p>Violent crime is only one of the <mark>maladies</mark> afflicting modern society.</p>",
+   "option": {
+    "a": "<p>damages</p>",
+    "b": "<p>illnesses</p>",
+    "c": "<p>wounds</p>",
+    "d": "<p>crises</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Maladies means diseases or ailments—i.e., <b>illnesses.</b></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37906",
+   "question": "<p>Everyone was talking about the <mark>camaraderie</mark> in the club.</p>",
+   "option": {
+    "a": "<p>companionship</p>",
+    "b": "<p>quarrelsomeness</p>",
+    "c": "<p>commissioning</p>",
+    "d": "<p>disunity</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Camaraderie means friendly trust and goodwill among people—i.e., <b>companionship</b>.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37907",
+   "question": "<p>'You're <mark>impossible</mark>, ' she said to me.</p>",
+   "option": {
+    "a": "<p>unreasonable</p>",
+    "b": "<p>unforgiving</p>",
+    "c": "<p>daft</p>",
+    "d": "<p>strong</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Of the options, “<b>unreasonable</b>” is the closest in sense—something not feasible or practicable, even if not strictly “cannot be done.”</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37908",
+   "question": "<p>I was being directed by my <mark>sixth sense</mark> all through the ordeal.</p>",
+   "option": {
+    "a": "<p>intelligence</p>",
+    "b": "<p>judgement</p>",
+    "c": "<p>intuition</p>",
+    "d": "<p>imagination</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A “sixth sense” refers to gut feeling/instinctive awareness—i.e., <b>intuition</b>.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_37909",
+   "question": "<p>They&nbsp;________&nbsp;wet if they had gone out in the rain.</p>",
+   "option": {
+    "a": "<p>would get</p>",
+    "b": "<p>would have got</p>",
+    "c": "<p>will have got</p>",
+    "d": "<p>had got</p>"
+   },
+   "answer": "b",
+   "solution": "<p>It’s a third conditional (past unreal): If they had gone out… they <b>would have got </b>wet.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37910",
+   "question": "<p>The students are still&nbsp;________&nbsp;in the dark regarding the principal's decision.</p>",
+   "option": {
+    "a": "<p>very so</p>",
+    "b": "<p>much too</p>",
+    "c": "<p>very much</p>",
+    "d": "<p>much so</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The idiomatic phrase is “still <b>very much</b> in the dark” (meaning completely unaware).</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37911",
+   "question": "<p>When I came in, I&nbsp;<u>&nbsp; &nbsp; .</u></p>",
+   "option": {
+    "a": "<p>laid on the floor.</p>",
+    "b": "<p>lie on the floor.</p>",
+    "c": "<p>lain on the floor.</p>",
+    "d": "<p>lay on the floor.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The intransitive verb lie (recline) has past lay and past participle lain → “When I came in, I <b>lay on the floor</b>.”</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37912",
+   "question": "<p>Either the teacher or the students&nbsp;________&nbsp;to blame.</p>",
+   "option": {
+    "a": "<p>is</p>",
+    "b": "<p>are</p>",
+    "c": "<p>has being</p>",
+    "d": "<p>are being</p>"
+   },
+   "answer": "b",
+   "solution": "<p>With either/or, the verb agrees with the nearest subject. Here that’s students (plural) ⇒ “<b>are </b>to blame.”</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37913",
+   "question": "<p>I will pay the debt&nbsp;________&nbsp;.</p>",
+   "option": {
+    "a": "<p>instalmentally</p>",
+    "b": "<p>by instalmentally</p>",
+    "c": "<p>in instalments</p>",
+    "d": "<p>in instalmentally</p>"
+   },
+   "answer": "c",
+   "solution": "The correct prepositional phrase is <strong data-start=\"81\" data-end=\"108\" data-is-only-node=\"\">“pay …</strong><span data-start=\"81\" data-end=\"108\" data-is-only-node=\"\"><b> in instalments</b></span><strong data-start=\"81\" data-end=\"108\" data-is-only-node=\"\">,”</strong> not <em data-start=\"113\" data-end=\"129\">instalmentally</em> or <em data-start=\"133\" data-end=\"152\">by instalmentally</em>.",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37914",
+   "question": "<p>You should anticipate and prepare for changes&nbsp;________&nbsp;in the office.</p>",
+   "option": {
+    "a": "<p>that has taken place</p>",
+    "b": "<p>which takes place</p>",
+    "c": "<p>taking place</p>",
+    "d": "<p>that would take place</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Use a reduced relative clause to modify the plural noun “changes”: “changes <b>taking place</b> in your office.” The other options have agreement or tense issues.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37915",
+   "question": "<p>The scholar examined&nbsp;________&nbsp;of the subject.</p>",
+   "option": {
+    "a": "<p>three a part analysis</p>",
+    "b": "<p>a part-three of the analysis</p>",
+    "c": "<p>a three-part analysis</p>",
+    "d": "<p>three part analysis</p>"
+   },
+   "answer": "c",
+   "solution": "<p>As a compound adjective before a noun, it needs hyphens: three-part; and the article “a” is required.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37916",
+   "question": "<p>The litigants finally opted&nbsp;________&nbsp;settlement.</p>",
+   "option": {
+    "a": "<p>by an out of court</p>",
+    "b": "<p>in an out-of-court</p>",
+    "c": "<p>to an out of court</p>",
+    "d": "<p>for an out-of-court</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The idiom is “opt for” something, and the compound adjective needs hyphens: an out-of-court settlement.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37917",
+   "question": "<p>&nbsp; She refrained&nbsp;________&nbsp;smoking.</p>",
+   "option": {
+    "a": "<p>at</p>",
+    "b": "<p>off</p>",
+    "c": "<p>from</p>",
+    "d": "<p>in</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The fixed collocation is “refrain from (doing) something.”</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37918",
+   "question": "<p>Birds whistle while bears&nbsp;________&nbsp;.</p>",
+   "option": {
+    "a": "<p>gibber</p>",
+    "b": "<p>purr</p>",
+    "c": "<p>growl</p>",
+    "d": "<p>bellow</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The typical verb for a bear’s sound is <b>growl </b>(monkeys gibber, cats purr, bulls bellow).</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37919",
+   "question": "<p>I am not surprised that Zali had a road accident; he was always driving too fast&nbsp;________&nbsp;?</p>",
+   "option": {
+    "a": "<p>isn't he</p>",
+    "b": "<p>wasn't he</p>",
+    "c": "<p>didn't he</p>",
+    "d": "<p>did he</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The statement is in the past tense (“he was always driving too fast”) and positive, so the tag is negative past: “wasn’t he?”.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37920",
+   "question": "Oduma had&nbsp;________&nbsp;enough money to pay the fines, so he went to jail for distributing libelous&nbsp;________&nbsp;.",
+   "option": {
+    "a": "<p>no/brochures.</p>",
+    "b": "<p>not/circulars.</p>",
+    "c": "<p>no/publications.</p>",
+    "d": "<p>not/pamphlets.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The structure is “had not enough money” (i.e., didn’t have enough), and pamphlets is a natural collocation for distributed, potentially libelous printed material.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37921",
+   "question": "<p>The principal said he&nbsp;________&nbsp;so many visitors that day that he&nbsp;________&nbsp;exhausted.</p>",
+   "option": {
+    "a": "<p>had been having/felt</p>",
+    "b": "<p>has been having/feels</p>",
+    "c": "<p>was having/feels</p>",
+    "d": "<p>is having/felt</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In reported past time, use past perfect continuous for the ongoing visits (had been having) and past simple for the resulting state (felt).</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37922",
+   "question": "<p>His mother always reprimands him for being a&nbsp;________&nbsp; reader of cheap novels.</p><p><br></p>",
+   "option": {
+    "a": "<p>vicious</p>",
+    "b": "<p>veracious</p>",
+    "c": "<p>vivacious</p>",
+    "d": "<p>voracious</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Voracious reader is the idiom for someone who reads eagerly and in large amounts—fitting the context of cheap novels.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37923",
+   "question": "<p>Femi has been&nbsp;________&nbsp;behind in classwork.</p>",
+   "option": {
+    "a": "<p>lacking</p>",
+    "b": "<p>lagging</p>",
+    "c": "<p>larking</p>",
+    "d": "<p>lurking</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The fixed phrase is “lagging behind”—falling behind in progress or performance.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37924",
+   "question": "<p>Judging&nbsp;________&nbsp;his face, he is not guilty.</p>",
+   "option": {
+    "a": "<p>at</p>",
+    "b": "<p>through</p>",
+    "c": "<p>with</p>",
+    "d": "<p>by</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The idiom is “judging by…” when inferring from a sign (here, his face).</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37925",
+   "question": "<p>What were the&nbsp;________&nbsp;served in the restaurant?</p>",
+   "option": {
+    "a": "<p>spices</p>",
+    "b": "<p>desserts&nbsp;</p>",
+    "c": "<p>diets</p>",
+    "d": "<p>condiments</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Restaurants serve desserts (e.g., cake, ice cream). Spices/condiments are accompaniments, and diets doesn’t fit the context.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37926",
+   "question": "<p>She&nbsp;________&nbsp;her hair&nbsp;________&nbsp;in the room before they left.</p>",
+   "option": {
+    "a": "<p>smoothened/off</p>",
+    "b": "<p>smoothed/on</p>",
+    "c": "<p>smoothened/up</p>",
+    "d": "<p>smoothed/down</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The natural collocation is “smooth down (one’s) hair”; the correct past tense is smoothed, not smoothened.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37927",
+   "question": "<p>This is a village where&nbsp;________&nbsp;knows&nbsp;________&nbsp;.</p>",
+   "option": {
+    "a": "<p>everyone/everyone else.</p>",
+    "b": "<p>anyone/anyone.</p>",
+    "c": "<p>every person/themselves.</p>",
+    "d": "<p>someone/someone else.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The idiomatic expression is “a place where everyone knows everyone else,” meaning a small, close-knit community.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37928",
+   "question": "<p>Did you say that you saw him&nbsp;________&nbsp;the road yesterday?</p>",
+   "option": {
+    "a": "<p>crossed</p>",
+    "b": "<p>cross</p>",
+    "c": "<p>to be crossing</p>",
+    "d": "<p>crosses</p>"
+   },
+   "answer": "b",
+   "solution": "<p>With perception verbs (see, hear, watch), use the bare infinitive: “saw him cross the road.”</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_37929",
+   "question": "<p>k<mark>e</mark>y</p>",
+   "option": {
+    "a": "<p>sit</p>",
+    "b": "<p>bet</p>",
+    "c": "<p>seat</p>",
+    "d": "<p>tread</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Key has the long vowel /iː/ (like “ee”); seat also has /iː/. The others have different vowels.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37930",
+   "question": "<p>t<mark>au</mark>ght</p>",
+   "option": {
+    "a": "<p>law</p>",
+    "b": "<p>aunt</p>",
+    "c": "<p>count</p>",
+    "d": "<p>plateau</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Taught has the vowel /ɔː/; law shares the same /ɔː/ sound. The others have different vowels.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37931",
+   "question": "<p>d<mark>ut</mark>ch</p>",
+   "option": {
+    "a": "<p>lottery</p>",
+    "b": "<p>love</p>",
+    "c": "<p>loud</p>",
+    "d": "<p>lurch</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Dutch has the vowel /ʌ/ (as in love). The others have different vowels (/ɒ/ in lottery, /aʊ/ in loud, /ɜː/ in lurch).</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37932",
+   "question": "<p>bo<mark>th</mark></p>",
+   "option": {
+    "a": "<p>bother</p>",
+    "b": "<p>thaw</p>",
+    "c": "<p>the</p>",
+    "d": "<p>there</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Both uses the voiceless “th” sound /θ/; thaw also has /θ/, while bother, the, and there use the voiced /ð/.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37933",
+   "question": "<p>bou<mark>q</mark>uet</p>",
+   "option": {
+    "a": "<p>bucket</p>",
+    "b": "<p>banquet</p>",
+    "c": "<p>liquid</p>",
+    "d": "<p>squeeze</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In bouquet (/buːˈkeɪ/), the underlined q (from qu) sounds like /k/.</p><p>Only bucket has the same /k/ sound (spelled ck).</p><p>banquet = /kw/, liquid = /kw/, squeeze = /skw/.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37934",
+   "question": "<p>hou<mark>s</mark>es</p>",
+   "option": {
+    "a": "<p>rice</p>",
+    "b": "<p>rise</p>",
+    "c": "<p>curse</p>",
+    "d": "<p>course</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In houses (/ˈhaʊzɪz/), the underlined s sounds like the voiced /z/.</p><p>Only rise has s = /z/. (rice, curse, course all have /s/.)</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_37935",
+   "question": "<p>say</p>",
+   "option": {
+    "a": "<p>treason</p>",
+    "b": "<p>weigh</p>",
+    "c": "<p>fright</p>",
+    "d": "<p>saw</p>"
+   },
+   "answer": "b",
+   "solution": "<p>saysay ends with the long /eɪ/ sound (like “say”).</p><p>weigh also ends with /eɪ/, so they rhyme. (treason /-zən/, fright /-aɪt/, saw /-ɔː/ don’t.)</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_37936",
+   "question": "<p>knew</p>",
+   "option": {
+    "a": "<p>tool</p>",
+    "b": "<p>dawn</p>",
+    "c": "<p>night</p>",
+    "d": "<p>queue</p>"
+   },
+   "answer": "d",
+   "solution": "<p>: knew is pronounced /njuː/ (often /nuː/), ending with the long /uː/ sound.</p><p>queue (/kjuː/) ends with the same /uː/ sound, so they rhyme. (tool /tuːl/, dawn /dɔːn/, night /naɪt/ don’t.)</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_37937",
+   "question": "<p>toy</p>",
+   "option": {
+    "a": "<p>torn</p>",
+    "b": "<p>take</p>",
+    "c": "<p>foil</p>",
+    "d": "<p>tour</p>"
+   },
+   "answer": "c",
+   "solution": "<p>toy has the diphthong /ɔɪ/.</p><p>Only foil also contains /ɔɪ/ (though it ends with -l, making it a near rhyme). torn /tɔːn/, take /teɪk/, tour /tʊə/ don’t rhyme.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the option that rhymes with the given word."
+  },
+  {
+   "id": "jambpro_english_37938",
+   "question": "<p>comfortable</p>",
+   "option": {
+    "a": "<p>COMfortable</p>",
+    "b": "<p>comFORtable</p>",
+    "c": "<p>comfortaBLE</p>",
+    "d": "comforTAble"
+   },
+   "answer": "a",
+   "solution": "<p>comfortable is typically pronounced /ˈkʌmf-tə-bəl/ (often three syllables), with primary stress on the first syllable “COM-”. The remaining syllables are reduced (schwa-like), not stressed.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters."
+  },
+  {
+   "id": "jambpro_english_37939",
+   "question": "<p>incapacitate</p>",
+   "option": {
+    "a": "<p>inCApacitate</p>",
+    "b": "<p>incaPAcitate</p>",
+    "c": "<p>INcapacitate</p>",
+    "d": "<p>incapaciTATE</p>"
+   },
+   "answer": "b",
+   "solution": "<p>incapacitate is pronounced /ˌɪn.kəˈpæs.ɪ.teɪt/ with primary stress on the third syllable “PA” and a secondary stress on the first (“in”).</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters."
+  },
+  {
+   "id": "jambpro_english_37940",
+   "question": "encouragement",
+   "option": {
+    "a": "<p>Encouragement</p>",
+    "b": "<p>enCOUragement</p>",
+    "c": "<p>encouRAgement</p>",
+    "d": "<p>encourageMENT</p>"
+   },
+   "answer": "b",
+   "solution": "<p>encouragement is pronounced /ɪnˈkʌrɪdʒmənt/ with primary stress on “COUR” (second syllable). The other syllables are unstressed/reduced.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters."
+  },
+  {
+   "id": "jambpro_english_37941",
+   "question": "<p>THEIR children speak better French than English.</p>",
+   "option": {
+    "a": "<p>Do their husbands speak better French than English?</p>",
+    "b": "<p>What language do their children speak better than English?</p>",
+    "c": "<p>Do their children speak better French than English?</p>",
+    "d": "<p>Whose children speak better French than English?</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Emphatic stress on THEIR focuses the owner/possessor. The natural clarifying question is “Whose children…?”, not about the language or a yes/no check.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_37942",
+   "question": "<p>They RAN to the playground.</p>",
+   "option": {
+    "a": "<p>Where did they run to playground?</p>",
+    "b": "<p>Did they walk to the playground?</p>",
+    "c": "<p>Who ran to the playground?</p>",
+    "d": "<p>Did they run to the playground?</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Emphatic stress on RAN highlights the manner of movement (the action). The contrasting question checks the verb (“walk” vs “run”), which matches the focus of the stress.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  },
+  {
+   "id": "jambpro_english_37943",
+   "question": "<p>Timi BOUGHT a new car.</p>",
+   "option": {
+    "a": "<p>Did Timi hire a new car?</p>",
+    "b": "<p>Does Timi deal in cars?</p>",
+    "c": "<p>Has Timi acquired a new car?</p>",
+    "d": "<p>Does Timi have a new car?</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The emphatic stress on BOUGHT contrasts the manner of acquisition. It corrects an alternative like hired (“No—Timi BOUGHT a new car”), so the related question is the one proposing a different action.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "english",
+   "section": "The word in capital letters has the emphatic stress. Choose the option to which the given sentence relates."
+  }
+ ]
+}

@@ -17,18 +17,10 @@ android {
     applicationId = "com.aistudio.naijaprep.jambqx"
     minSdk = 24
     targetSdk = 36
-    versionCode = 2
-    versionName = "1.1.0"
+    versionCode = 3
+    versionName = "1.1.1"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-
-    // Empty by default; the app prefers the token saved in DataStore.
-    // A real value can be injected at build time via -P or a local .env entry.
-    buildConfigField(
-        "String",
-        "ALOC_ACCESS_TOKEN",
-        "\"${(project.findProperty("ALOC_ACCESS_TOKEN") as String?) ?: ""}\""
-    )
 
     // Built-in AI keys are read only from the git-ignored local.properties.
     // Missing keys default to "" so CI and other machines still build cleanly.
@@ -97,8 +89,6 @@ secrets {
   propertiesFileName = ".env"
   defaultPropertiesFileName = ".env.example"
   ignoreList.add("FIREBASE_APPCHECK_DEBUG_TOKEN")
-  // Supplied explicitly via buildConfigField above to avoid empty-value generation.
-  ignoreList.add("ALOC_ACCESS_TOKEN")
 }
 
 googleServices { missingGoogleServicesStrategy = MissingGoogleServicesStrategy.WARN }

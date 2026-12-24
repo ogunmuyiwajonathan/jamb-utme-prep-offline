@@ -1,648 +1,1256 @@
 {
-  "subject": "chemistry",
-  "year": 2022,
-  "fetchedAt": "2026-12-02T10:43:30.317333+00:00",
-  "count": 40,
-  "data": [
-    {
-      "id": "64908502-f4d8-4619-908e-11e8dae662a1",
-      "question": "The sub-atomic particles located in the nucleus of an atom are?",
-      "option": {
-        "a": "neutron and proton",
-        "b": "proton and electron",
-        "c": "proton and ions",
-        "d": "neutron and electron"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "674fe444-f418-4c9f-8323-1c89d50ded71",
-      "question": "The IUPAC nomenclature of the structure CH₃-C(Cl)(CH₃)-CH₂-CH₃ is?",
-      "option": {
-        "a": "3-chloro-3-methylbutane",
-        "b": "2,2-dichloro-3-methylbutane",
-        "c": "3-methylchlorobutane",
-        "d": "2-chloro-2-methylbutane"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/chemistry_chemistry_674fe444-f418-4c9f-8323-1c89d50ded71.png",
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "c8a46d83-b573-49b9-9279-ff7af2b072a7",
-      "question": "SO₂ + O₂ → 2SO₃. In the reaction above, the most suitable catalyst is?",
-      "option": {
-        "a": "chromium(vi)oxide",
-        "b": "iron(iii)oxide",
-        "c": "copper(i)oxide",
-        "d": "vanadium(v)oxide"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "0c786614-9f13-476d-8f43-aed1c96865b0",
-      "question": "In the preparation of salts, the method employed will depend on the?",
-      "option": {
-        "a": "composition",
-        "b": "dissociating ability",
-        "c": "stability to heat",
-        "d": "precipitating ability"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "10c6e64b-62f9-4dfb-8788-e353a26adf53",
-      "question": "The following non-metals form acidic oxides with oxygen except?",
-      "option": {
-        "a": "phosphorus",
-        "b": "sulphur",
-        "c": "carbon",
-        "d": "chlorine"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "21f9129d-5f6f-49aa-be85-2f8cdf3e56c7",
-      "question": "How many neutrons are present in an atom with mass number and atomic number 37 and 17 respectively?",
-      "option": {
-        "a": "18",
-        "b": "20",
-        "c": "37",
-        "d": "17"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "63803e7b-067b-4434-86a5-a3b31c76dbb7",
-      "question": "The sulphide that is commonly used in coating electric fluorescent tubes is?",
-      "option": {
-        "a": "iron(ii)sulphide",
-        "b": "tin(ii)sulphide",
-        "c": "Zinc sulphide",
-        "d": "lead(iv)sulphide"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "97ace5d0-7b66-48a3-bc0a-41c1d2dc1302",
-      "question": "An organic compound which liberates carbon(iv)oxide from trioxocarbonate(iv) solution is likely to be?",
-      "option": {
-        "a": "C₂H₅OH",
-        "b": "C₃H₄",
-        "c": "C₆H₆",
-        "d": "CH₃COOH"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "a83fff05-0898-4bdd-b3f7-00230f0a1379",
-      "question": "Addition of sodium chloride to water to form a solution would lead to?",
-      "option": {
-        "a": "increase in freezing point and increase the boiling point",
-        "b": "increase in freezing point and decrease the boiling point",
-        "c": "decrease in freezing point and decrease the boiling point",
-        "d": "decrease in freezing point and increase the boiling point"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "c79b04fd-a67e-4975-be17-8fe44ef8f176",
-      "question": "A chemical widely used as a fertilizer is?",
-      "option": {
-        "a": "galena",
-        "b": "bauxite",
-        "c": "emerald",
-        "d": "nitrochalk"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "64bac24e-05ce-4569-8894-d94b973fb6a1",
-      "question": "On the basis of the electrochemical series, which of these ions will show the greater tendency to be discharged at the cathode in an electrolytic cell?",
-      "option": {
-        "a": "Cu²⁺",
-        "b": "Sn²⁺",
-        "c": "Fe²⁺",
-        "d": "Zn²⁺"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "815bd6f3-b7ce-41d3-8368-585d880316ed",
-      "question": "Addition of charcoal to the filter bed of sand during water treatment for township supply is to?",
-      "option": {
-        "a": "prevent goiter",
-        "b": "prevent tooth decay",
-        "c": "remove odour",
-        "d": "kill germs"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "93d9abdc-aa70-4b53-b60a-0ff1fe87be04",
-      "question": "Using the metal activity series, the metal that can liberate hydrogen gas from steam is?",
-      "option": {
-        "a": "iron",
-        "b": "copper",
-        "c": "tin",
-        "d": "lead"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "6243b0c3-6bdc-4385-8c68-bf41afd7232a",
-      "question": "An organic compound with fishy smell is likely to have a general formula?",
-      "option": {
-        "a": "RCONHR¹",
-        "b": "RCONH₂",
-        "c": "RNH₂",
-        "d": "RCOR¹"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "bfdbf806-7561-401b-9d37-ce9044a6e7c9",
-      "question": "N₂O₄ ⇌ 2NO₂ (Δ = -ve). From the reaction above, which of these conditions would produce the highest equilibrium yield for N₂O₄?",
-      "option": {
-        "a": "Low temperature and high pressure",
-        "b": "Low temperature and low pressure",
-        "c": "High temperature and low pressure",
-        "d": "High temperature and high pressure"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "76dacb9a-3b56-476d-9f9a-15c96ef4e83c",
-      "question": "Zn + 2HCl → ZnCl₂ + H₂. What happens to zinc in the above reaction?",
-      "option": {
-        "a": "oxidized",
-        "b": "a reactant",
-        "c": "reduced",
-        "d": "a metal"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "f07af00e-0774-4325-96fe-87d47a4b62ef",
-      "question": "An organic functional group which can likely decolourise ammoniacal silver nitrate is?",
-      "option": {
-        "a": "alkene",
-        "b": "alkane",
-        "c": "alkyne",
-        "d": "alkanol"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "5d7a3598-756c-447b-b2a2-f91df50d657c",
-      "question": "A coloured gas that is known to be poisonous and can readily damage the mucous lining of the lungs is?",
-      "option": {
-        "a": "hydrogen sulphide",
-        "b": "carbon(ii)oxide",
-        "c": "chlorine",
-        "d": "sulphur(iv)oxide"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "1f005d7c-9d64-4c0d-b651-ea2a3943f87c",
-      "question": "In order to electroplate a spoon with silver, the arrangement of the electrolytic cell is?",
-      "option": {
-        "a": "the anode is a silver rod and the cathode is the spoon",
-        "b": "the anode is the spoon and the cathode is a silver rod",
-        "c": "the electrolyte is silver trioxonitrate(v) solution and the cathode is a silver rod",
-        "d": "the electrolyte is silver trioxonitrate(v) solution and the anode is the spoon"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "8d98a8eb-c9bd-4b5e-9fbe-23e57f0dbe33",
-      "question": "An organic compound which decolourises bromine water is likely to be?",
-      "option": {
-        "a": "C₃H₈",
-        "b": "C₂H₆",
-        "c": "C₄H₁₀",
-        "d": "C₂H₄"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "4b44f2a0-9b64-4e79-8c2a-e709341812f1",
-      "question": "Crude petroleum is converted to useful products by the process of?",
-      "option": {
-        "a": "fractional crystallization",
-        "b": "fractional distillation",
-        "c": "filtration",
-        "d": "chromatography"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "87c94c80-3af6-4781-907f-0c390028038e",
-      "question": "An organic compound contains 69% carbon, 15.3% hydrogen and 30.7% oxygen. Calculate the empirical formula [C=12, H=1, O=16]",
-      "option": {
-        "a": "C₄H₁₂O",
-        "b": "C₃H₉O",
-        "c": "C₄H₉O",
-        "d": "C₃H₈O"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "9a8b5b8e-bb45-4515-a904-f8dacfac5900",
-      "question": "2H₂ + O₂ → 2H₂O. From the equation above, calculate the volume of unreacted oxygen gas if a mixture of 50cm³ of hydrogen and 75cm³ of oxygen are involved.",
-      "option": {
-        "a": "85cm³",
-        "b": "50cm³",
-        "c": "125cm³",
-        "d": "55cm³"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "44d92b90-9323-4d37-ad05-ddaba9e9e592",
-      "question": "In which of the following will hydrogen form an ionic compound?",
-      "option": {
-        "a": "HCl",
-        "b": "NaH",
-        "c": "NH₃",
-        "d": "CH₄"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "1ad83e44-7dec-41cd-9ab2-abae996216a5",
-      "question": "If the volume of a given mass of a gas at 0°C is 29.5cm³. What will be the volume of the gas at 15°C, given that the pressure remains constant?",
-      "option": {
-        "a": "31.6",
-        "b": "62.2",
-        "c": "32.7",
-        "d": "31.1"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "04e80783-d02d-4a6c-8852-ba2f36c588ba",
-      "question": "The reactions below represent neutralization reactions. In which of them is the value of ΔH highest? A. CH₃CH₂COOH + KOH → CH₃CH₂COOK + H₂O  B. NH₄OH + HCl → NH₄Cl + H₂O  C. NaOH + HCl → NaCl + H₂O  D. CH₃COOH + NaOH → CH₃COONa + H₂O",
-      "option": {
-        "a": "CH₃CH₂COOH + KOH → CH₃CH₂COOK + H₂O",
-        "b": "NH₄OH + HCl → NH₄Cl + H₂O",
-        "c": "NaOH + HCl → NaCl + H₂O",
-        "d": "CH₃COOH + NaOH → CH₃COONa + H₂O"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "9399c237-8d53-4a04-99fb-445d5b9cc89f",
-      "question": "The pollutant usually present in a city which generates its electricity from coal?",
-      "option": {
-        "a": "fog",
-        "b": "carbon(ii)oxide",
-        "c": "smog",
-        "d": "sulphur(iv)oxide"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "580966b3-bc41-4bdd-a189-1f0456f792c7",
-      "question": "The dehydration of CH₃CH₂CH₂CH₂OH will give?",
-      "option": {
-        "a": "HC≡CCH₂CH₃",
-        "b": "CH₂=CCH₂CH₃",
-        "c": "CH₃C≡CCH₃",
-        "d": "CH₃CH=CHCH₃"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "6a28c68d-b464-47b6-a906-b1dea09dfb17",
-      "question": "When heat is absorbed during a chemical reaction, the reaction is said to be?",
-      "option": {
-        "a": "thermodynamic",
-        "b": "exothermic",
-        "c": "isothermal",
-        "d": "endothermic"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "f56255a5-2ec9-40f5-84e1-48edc7d3c5b0",
-      "question": "Which of the following best represents a solid-gas mixture?",
-      "option": {
-        "a": "milk",
-        "b": "kerosene",
-        "c": "soil",
-        "d": "smoke"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "7d26c53d-d990-43a3-a936-12a24c727b2e",
-      "question": "H⁺ + OH⁻ → H₂O. The equation above illustrates?",
-      "option": {
-        "a": "precipitation",
-        "b": "hydration",
-        "c": "hydrolysis",
-        "d": "neutralization"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "e5cf2ff7-39f8-46bb-9098-0d48bb516a62",
-      "question": "Electrons enter into orbitals in order of increasing energy as exemplified by?",
-      "option": {
-        "a": "1S²2S²2PX²2py²2pz⁰3s⁰",
-        "b": "1S²2S²2PX²2py¹2pz¹3s⁰",
-        "c": "1S²2S²2PX¹2py¹2pz¹3s¹",
-        "d": "1S²2S²2PX²2py²2pz⁰3s¹"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "308e93c6-8407-4d29-8669-8d2e2083d836",
-      "question": "Wrought iron is obtained by heating cast iron in a furnace with?",
-      "option": {
-        "a": "magnetite",
-        "b": "haematite",
-        "c": "carbon(ii)oxide",
-        "d": "calcium trioxosilicate(iv)"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "ae784352-a713-475c-9c74-0c18fc63d575",
-      "question": "In the extraction of iron, hot air is introduced into the blast furnace through?",
-      "option": {
-        "a": "valves",
-        "b": "open-hearths",
-        "c": "arcs",
-        "d": "tuyeres"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "6653d0a6-211d-4358-a0a9-6b619b99d035",
-      "question": "How many bonding pairs are present in carbon(iv)oxide?",
-      "option": {
-        "a": "4",
-        "b": "3",
-        "c": "2",
-        "d": "1"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "9a52ef5e-9927-4acd-872e-219aef2a580d",
-      "question": "2-methylprop-1-ene is a structural isomer of?",
-      "option": {
-        "a": "But-1-yne",
-        "b": "2-methyl But-1-ene",
-        "c": "3-methyl prop-1-yne",
-        "d": "But-2-ene"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "17b9a35c-2f2b-44ad-919c-71b8541fd856",
-      "question": "Alkanes are used mainly?",
-      "option": {
-        "a": "in the textile industry",
-        "b": "in the hydrogenation of oils",
-        "c": "as domestic and industrial fuels",
-        "d": "as fine chemicals"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "c57b1460-0b98-441f-9c7f-c1220925f40c",
-      "question": "What volume (dm³) of water will be added to 10dm³ of 2.0 mol/dm³ HCl acid solution to give a final solution of 0.5 mol/dm³?",
-      "option": {
-        "a": "30",
-        "b": "40",
-        "c": "20",
-        "d": "50"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "a0237e80-389c-4025-801b-1032c5ad61b0",
-      "question": "The table shows the compositions of the atmosphere of planet X: CO₂ = 4%, N₂ = 72%, O₂ = 24%. Which of these gases are present in higher percentages on earth?",
-      "option": {
-        "a": "CO₂ and O₂",
-        "b": "N₂ and CO₂",
-        "c": "CO₂, O₂ and N₂",
-        "d": "O₂ and N₂"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/chemistry_chemistry_a0237e80-389c-4025-801b-1032c5ad61b0.png",
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    },
-    {
-      "id": "72c47cc1-0bfd-4cb0-b5e6-bcd385e448e8",
-      "question": "Hard water is water with high concentrations of dissolved ions, in particular calcium and?",
-      "option": {
-        "a": "magnesium ions",
-        "b": "nitrogen ions",
-        "c": "phosphorus ions",
-        "d": "helium ions"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2022",
-      "subject": "chemistry",
-      "section": ""
-    }
-  ]
+ "subject": "chemistry",
+ "year": 2022,
+ "fetchedAt": "2026-12-02T10:43:30.317333+00:00",
+ "count": 78,
+ "data": [
+  {
+   "id": "64908502-f4d8-4619-908e-11e8dae662a1",
+   "question": "The sub-atomic particles located in the nucleus of an atom are?",
+   "option": {
+    "a": "neutron and proton",
+    "b": "proton and electron",
+    "c": "proton and ions",
+    "d": "neutron and electron"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "674fe444-f418-4c9f-8323-1c89d50ded71",
+   "question": "The IUPAC nomenclature of the structure CH₃-C(Cl)(CH₃)-CH₂-CH₃ is?",
+   "option": {
+    "a": "3-chloro-3-methylbutane",
+    "b": "2,2-dichloro-3-methylbutane",
+    "c": "3-methylchlorobutane",
+    "d": "2-chloro-2-methylbutane"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/chemistry_chemistry_674fe444-f418-4c9f-8323-1c89d50ded71.png",
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c8a46d83-b573-49b9-9279-ff7af2b072a7",
+   "question": "SO₂ + O₂ → 2SO₃. In the reaction above, the most suitable catalyst is?",
+   "option": {
+    "a": "chromium(vi)oxide",
+    "b": "iron(iii)oxide",
+    "c": "copper(i)oxide",
+    "d": "vanadium(v)oxide"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "0c786614-9f13-476d-8f43-aed1c96865b0",
+   "question": "In the preparation of salts, the method employed will depend on the?",
+   "option": {
+    "a": "composition",
+    "b": "dissociating ability",
+    "c": "stability to heat",
+    "d": "precipitating ability"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "10c6e64b-62f9-4dfb-8788-e353a26adf53",
+   "question": "The following non-metals form acidic oxides with oxygen except?",
+   "option": {
+    "a": "phosphorus",
+    "b": "sulphur",
+    "c": "carbon",
+    "d": "chlorine"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "21f9129d-5f6f-49aa-be85-2f8cdf3e56c7",
+   "question": "How many neutrons are present in an atom with mass number and atomic number 37 and 17 respectively?",
+   "option": {
+    "a": "18",
+    "b": "20",
+    "c": "37",
+    "d": "17"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "63803e7b-067b-4434-86a5-a3b31c76dbb7",
+   "question": "The sulphide that is commonly used in coating electric fluorescent tubes is?",
+   "option": {
+    "a": "iron(ii)sulphide",
+    "b": "tin(ii)sulphide",
+    "c": "Zinc sulphide",
+    "d": "lead(iv)sulphide"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "97ace5d0-7b66-48a3-bc0a-41c1d2dc1302",
+   "question": "An organic compound which liberates carbon(iv)oxide from trioxocarbonate(iv) solution is likely to be?",
+   "option": {
+    "a": "C₂H₅OH",
+    "b": "C₃H₄",
+    "c": "C₆H₆",
+    "d": "CH₃COOH"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a83fff05-0898-4bdd-b3f7-00230f0a1379",
+   "question": "Addition of sodium chloride to water to form a solution would lead to?",
+   "option": {
+    "a": "increase in freezing point and increase the boiling point",
+    "b": "increase in freezing point and decrease the boiling point",
+    "c": "decrease in freezing point and decrease the boiling point",
+    "d": "decrease in freezing point and increase the boiling point"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c79b04fd-a67e-4975-be17-8fe44ef8f176",
+   "question": "A chemical widely used as a fertilizer is?",
+   "option": {
+    "a": "galena",
+    "b": "bauxite",
+    "c": "emerald",
+    "d": "nitrochalk"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "64bac24e-05ce-4569-8894-d94b973fb6a1",
+   "question": "On the basis of the electrochemical series, which of these ions will show the greater tendency to be discharged at the cathode in an electrolytic cell?",
+   "option": {
+    "a": "Cu²⁺",
+    "b": "Sn²⁺",
+    "c": "Fe²⁺",
+    "d": "Zn²⁺"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "815bd6f3-b7ce-41d3-8368-585d880316ed",
+   "question": "Addition of charcoal to the filter bed of sand during water treatment for township supply is to?",
+   "option": {
+    "a": "prevent goiter",
+    "b": "prevent tooth decay",
+    "c": "remove odour",
+    "d": "kill germs"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "93d9abdc-aa70-4b53-b60a-0ff1fe87be04",
+   "question": "Using the metal activity series, the metal that can liberate hydrogen gas from steam is?",
+   "option": {
+    "a": "iron",
+    "b": "copper",
+    "c": "tin",
+    "d": "lead"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6243b0c3-6bdc-4385-8c68-bf41afd7232a",
+   "question": "An organic compound with fishy smell is likely to have a general formula?",
+   "option": {
+    "a": "RCONHR¹",
+    "b": "RCONH₂",
+    "c": "RNH₂",
+    "d": "RCOR¹"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "bfdbf806-7561-401b-9d37-ce9044a6e7c9",
+   "question": "N₂O₄ ⇌ 2NO₂ (Δ = -ve). From the reaction above, which of these conditions would produce the highest equilibrium yield for N₂O₄?",
+   "option": {
+    "a": "Low temperature and high pressure",
+    "b": "Low temperature and low pressure",
+    "c": "High temperature and low pressure",
+    "d": "High temperature and high pressure"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "76dacb9a-3b56-476d-9f9a-15c96ef4e83c",
+   "question": "Zn + 2HCl → ZnCl₂ + H₂. What happens to zinc in the above reaction?",
+   "option": {
+    "a": "oxidized",
+    "b": "a reactant",
+    "c": "reduced",
+    "d": "a metal"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "f07af00e-0774-4325-96fe-87d47a4b62ef",
+   "question": "An organic functional group which can likely decolourise ammoniacal silver nitrate is?",
+   "option": {
+    "a": "alkene",
+    "b": "alkane",
+    "c": "alkyne",
+    "d": "alkanol"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "5d7a3598-756c-447b-b2a2-f91df50d657c",
+   "question": "A coloured gas that is known to be poisonous and can readily damage the mucous lining of the lungs is?",
+   "option": {
+    "a": "hydrogen sulphide",
+    "b": "carbon(ii)oxide",
+    "c": "chlorine",
+    "d": "sulphur(iv)oxide"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "1f005d7c-9d64-4c0d-b651-ea2a3943f87c",
+   "question": "In order to electroplate a spoon with silver, the arrangement of the electrolytic cell is?",
+   "option": {
+    "a": "the anode is a silver rod and the cathode is the spoon",
+    "b": "the anode is the spoon and the cathode is a silver rod",
+    "c": "the electrolyte is silver trioxonitrate(v) solution and the cathode is a silver rod",
+    "d": "the electrolyte is silver trioxonitrate(v) solution and the anode is the spoon"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "8d98a8eb-c9bd-4b5e-9fbe-23e57f0dbe33",
+   "question": "An organic compound which decolourises bromine water is likely to be?",
+   "option": {
+    "a": "C₃H₈",
+    "b": "C₂H₆",
+    "c": "C₄H₁₀",
+    "d": "C₂H₄"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "4b44f2a0-9b64-4e79-8c2a-e709341812f1",
+   "question": "Crude petroleum is converted to useful products by the process of?",
+   "option": {
+    "a": "fractional crystallization",
+    "b": "fractional distillation",
+    "c": "filtration",
+    "d": "chromatography"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "87c94c80-3af6-4781-907f-0c390028038e",
+   "question": "An organic compound contains 69% carbon, 15.3% hydrogen and 30.7% oxygen. Calculate the empirical formula [C=12, H=1, O=16]",
+   "option": {
+    "a": "C₄H₁₂O",
+    "b": "C₃H₉O",
+    "c": "C₄H₉O",
+    "d": "C₃H₈O"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9a8b5b8e-bb45-4515-a904-f8dacfac5900",
+   "question": "2H₂ + O₂ → 2H₂O. From the equation above, calculate the volume of unreacted oxygen gas if a mixture of 50cm³ of hydrogen and 75cm³ of oxygen are involved.",
+   "option": {
+    "a": "85cm³",
+    "b": "50cm³",
+    "c": "125cm³",
+    "d": "55cm³"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "44d92b90-9323-4d37-ad05-ddaba9e9e592",
+   "question": "In which of the following will hydrogen form an ionic compound?",
+   "option": {
+    "a": "HCl",
+    "b": "NaH",
+    "c": "NH₃",
+    "d": "CH₄"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "1ad83e44-7dec-41cd-9ab2-abae996216a5",
+   "question": "If the volume of a given mass of a gas at 0°C is 29.5cm³. What will be the volume of the gas at 15°C, given that the pressure remains constant?",
+   "option": {
+    "a": "31.6",
+    "b": "62.2",
+    "c": "32.7",
+    "d": "31.1"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "04e80783-d02d-4a6c-8852-ba2f36c588ba",
+   "question": "The reactions below represent neutralization reactions. In which of them is the value of ΔH highest? A. CH₃CH₂COOH + KOH → CH₃CH₂COOK + H₂O  B. NH₄OH + HCl → NH₄Cl + H₂O  C. NaOH + HCl → NaCl + H₂O  D. CH₃COOH + NaOH → CH₃COONa + H₂O",
+   "option": {
+    "a": "CH₃CH₂COOH + KOH → CH₃CH₂COOK + H₂O",
+    "b": "NH₄OH + HCl → NH₄Cl + H₂O",
+    "c": "NaOH + HCl → NaCl + H₂O",
+    "d": "CH₃COOH + NaOH → CH₃COONa + H₂O"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9399c237-8d53-4a04-99fb-445d5b9cc89f",
+   "question": "The pollutant usually present in a city which generates its electricity from coal?",
+   "option": {
+    "a": "fog",
+    "b": "carbon(ii)oxide",
+    "c": "smog",
+    "d": "sulphur(iv)oxide"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "580966b3-bc41-4bdd-a189-1f0456f792c7",
+   "question": "The dehydration of CH₃CH₂CH₂CH₂OH will give?",
+   "option": {
+    "a": "HC≡CCH₂CH₃",
+    "b": "CH₂=CCH₂CH₃",
+    "c": "CH₃C≡CCH₃",
+    "d": "CH₃CH=CHCH₃"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6a28c68d-b464-47b6-a906-b1dea09dfb17",
+   "question": "When heat is absorbed during a chemical reaction, the reaction is said to be?",
+   "option": {
+    "a": "thermodynamic",
+    "b": "exothermic",
+    "c": "isothermal",
+    "d": "endothermic"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "f56255a5-2ec9-40f5-84e1-48edc7d3c5b0",
+   "question": "Which of the following best represents a solid-gas mixture?",
+   "option": {
+    "a": "milk",
+    "b": "kerosene",
+    "c": "soil",
+    "d": "smoke"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "7d26c53d-d990-43a3-a936-12a24c727b2e",
+   "question": "H⁺ + OH⁻ → H₂O. The equation above illustrates?",
+   "option": {
+    "a": "precipitation",
+    "b": "hydration",
+    "c": "hydrolysis",
+    "d": "neutralization"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "e5cf2ff7-39f8-46bb-9098-0d48bb516a62",
+   "question": "Electrons enter into orbitals in order of increasing energy as exemplified by?",
+   "option": {
+    "a": "1S²2S²2PX²2py²2pz⁰3s⁰",
+    "b": "1S²2S²2PX²2py¹2pz¹3s⁰",
+    "c": "1S²2S²2PX¹2py¹2pz¹3s¹",
+    "d": "1S²2S²2PX²2py²2pz⁰3s¹"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "308e93c6-8407-4d29-8669-8d2e2083d836",
+   "question": "Wrought iron is obtained by heating cast iron in a furnace with?",
+   "option": {
+    "a": "magnetite",
+    "b": "haematite",
+    "c": "carbon(ii)oxide",
+    "d": "calcium trioxosilicate(iv)"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "ae784352-a713-475c-9c74-0c18fc63d575",
+   "question": "In the extraction of iron, hot air is introduced into the blast furnace through?",
+   "option": {
+    "a": "valves",
+    "b": "open-hearths",
+    "c": "arcs",
+    "d": "tuyeres"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "6653d0a6-211d-4358-a0a9-6b619b99d035",
+   "question": "How many bonding pairs are present in carbon(iv)oxide?",
+   "option": {
+    "a": "4",
+    "b": "3",
+    "c": "2",
+    "d": "1"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "9a52ef5e-9927-4acd-872e-219aef2a580d",
+   "question": "2-methylprop-1-ene is a structural isomer of?",
+   "option": {
+    "a": "But-1-yne",
+    "b": "2-methyl But-1-ene",
+    "c": "3-methyl prop-1-yne",
+    "d": "But-2-ene"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "17b9a35c-2f2b-44ad-919c-71b8541fd856",
+   "question": "Alkanes are used mainly?",
+   "option": {
+    "a": "in the textile industry",
+    "b": "in the hydrogenation of oils",
+    "c": "as domestic and industrial fuels",
+    "d": "as fine chemicals"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "c57b1460-0b98-441f-9c7f-c1220925f40c",
+   "question": "What volume (dm³) of water will be added to 10dm³ of 2.0 mol/dm³ HCl acid solution to give a final solution of 0.5 mol/dm³?",
+   "option": {
+    "a": "30",
+    "b": "40",
+    "c": "20",
+    "d": "50"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "a0237e80-389c-4025-801b-1032c5ad61b0",
+   "question": "The table shows the compositions of the atmosphere of planet X: CO₂ = 4%, N₂ = 72%, O₂ = 24%. Which of these gases are present in higher percentages on earth?",
+   "option": {
+    "a": "CO₂ and O₂",
+    "b": "N₂ and CO₂",
+    "c": "CO₂, O₂ and N₂",
+    "d": "O₂ and N₂"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/chemistry_chemistry_a0237e80-389c-4025-801b-1032c5ad61b0.png",
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "72c47cc1-0bfd-4cb0-b5e6-bcd385e448e8",
+   "question": "Hard water is water with high concentrations of dissolved ions, in particular calcium and?",
+   "option": {
+    "a": "magnesium ions",
+    "b": "nitrogen ions",
+    "c": "phosphorus ions",
+    "d": "helium ions"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13488",
+   "question": "<p>What is the color of methyl orange in an alkaline medium?</p>",
+   "option": {
+    "a": "<p>Pink&nbsp;</p>",
+    "b": "<p>Yellow&nbsp;</p>",
+    "c": "<p>Red&nbsp;</p>",
+    "d": "<p>Orange&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Methyl orange is an acid-base indicator.</p><p>It changes color depending on the pH of the solution.</p><p>In acidic medium, it is red.</p><p>In alkaline medium, it turns yellow.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13489",
+   "question": "<p>The effect of thermal pollution on water bodies is that the&nbsp;</p>",
+   "option": {
+    "a": "<p>The volume of chemical waste increases&nbsp;</p>",
+    "b": "<p>The volume of water reduces&nbsp;</p>",
+    "c": "<p>The level of oxygen reduces&nbsp;</p>",
+    "d": "<p>The level of oxides of nitrogen increases&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Thermal pollution raises the temperature of water.</p><p>Warm water holds less dissolved oxygen.</p><p>Aquatic organisms need oxygen to survive.</p><p>So oxygen levels decrease in the water.</p><p>Therefore, thermal pollution reduces oxygen levels.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13490",
+   "question": "<p>A chemical reaction in which the lattice energy is lower than the hydration energy is referred to as&nbsp;</p>",
+   "option": {
+    "a": "<p>An endothermic reaction&nbsp;</p>",
+    "b": "<p>A spontaneous reaction&nbsp;</p>",
+    "c": "<p>A reversible reaction&nbsp;</p>",
+    "d": "<p>An exothermic reaction&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Lattice energy is the energy needed to break the ionic lattice.</p><p>Hydration energy is the energy released when ions dissolve in water.</p><p>If hydration energy is greater than lattice energy, more energy is released.</p><p>This results in a net release of heat.</p><p>So the process is exothermic.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13491",
+   "question": "<p>Hydrogen sulphide gas serves as&nbsp;</p>",
+   "option": {
+    "a": "<p>A dehydrating agent&nbsp;</p>",
+    "b": "<p>An oxidizing agent&nbsp;</p>",
+    "c": "<p>A precipitating agent&nbsp;</p>",
+    "d": "<p>A bleaching agent&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A precipitation reaction is a reaction that occurs in an aqueous solution where two ionic bonds combine resulting in the formation of insoluble salt.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13492",
+   "question": "<p>The process involved in the conversion of starch to ethanol is&nbsp;</p>",
+   "option": {
+    "a": "<p>Distillation&nbsp;</p>",
+    "b": "<p>Cracking&nbsp;</p>",
+    "c": "<p>Oxidation&nbsp;</p>",
+    "d": "<p>Fermentation&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Fermentation is the breakdown of glucose into alcohol in the absence of oxygen.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13493",
+   "question": "<p>How can Iron(II) oxide an impurity in bauxite be removed&nbsp;</p>",
+   "option": {
+    "a": "<p>Dissolution in sodium hydroxide and filtration&nbsp;</p>",
+    "b": "<p>Fractional crystallization in acid solution&nbsp;</p>",
+    "c": "<p>Electrolysis of molten mixture&nbsp;</p>",
+    "d": "<p>Extraction with concentrated ammonia and reprecipitation&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Bauxite is treated with sodium hydroxide in the Bayer process.</p><p>Aluminium oxide dissolves to form sodium aluminate.</p><p>Iron(II) oxide does not dissolve in the alkali.</p><p>It remains as an insoluble residue.</p><p>It is removed by filtration.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13494",
+   "question": "<p>Which of the following flames is used by welders in the cutting of metals?</p>",
+   "option": {
+    "a": "<p>Acetylene flame&nbsp;</p>",
+    "b": "<p>Butane gas flame&nbsp;</p>",
+    "c": "<p>Oxy-acetylene flame&nbsp;</p>",
+    "d": "<p>Kerosine flame&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Oxygen combines with ethyne to produce oxyethene flame which has a temperature of 2000<sup>o</sup>c and is used to cut through metals like steel.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13495",
+   "question": "<p>Boiling takes place in a liquid when&nbsp;</p>",
+   "option": {
+    "a": "<p>Molecules start escaping from its surface&nbsp;</p>",
+    "b": "<p>Its vapour pressure is equal to the vapour of its solid at the given temperature&nbsp;</p>",
+    "c": "<p>Its volume is slightly increased&nbsp;</p>",
+    "d": "<p>Its vapour pressure equals the atmospheric pressure</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Boiling occurs when a liquid forms bubbles throughout.</p><p>This happens when its vapour pressure increases.</p><p>At the boiling point, vapour pressure equals atmospheric pressure.</p><p>So bubbles can form inside the liquid.</p><p>Therefore, boiling occurs at that point.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13496",
+   "question": "<p>The gas that cannot be dried with concentrated sulphuric acid is?</p>",
+   "option": {
+    "a": "<p>NH<sub>3</sub></p>",
+    "b": "<p>HCI</p>",
+    "c": "<p>SO<sub>2</sub></p>",
+    "d": "<p>CI<sub>2</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Concentrated sulphuric acid is a strong drying agent.</p><p>It removes water from many gases.</p><p>However, it reacts with ammonia gas.</p><p>This forms ammonium sulphate instead of just drying it.</p><p>So ammonia (NH₃) cannot be dried with it.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13497",
+   "question": "<p>Which of the following will decolourized the purple colour of tetraoxomanganate(vii) ion?</p>",
+   "option": {
+    "a": "<p>Alkanols&nbsp;</p>",
+    "b": "<p>Alkenes&nbsp;</p>",
+    "c": "<p>Alkanes&nbsp;</p>",
+    "d": "<p>Alkanals&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a purple solution of the oxidizing agent KMnO4 is added to an alkene, the alkene is oxidized to a diol, and KMnO<sub>4</sub> is converted to brown MnO<sub>2</sub></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13498",
+   "question": "<p>What is the pH of an anhydride made from oxygen and non-metal when dissolved in water</p>",
+   "option": {
+    "a": "<p>pH &gt; 7</p>",
+    "b": "<p>pH = 7&nbsp;</p>",
+    "c": "<p>It will not dissolve in water&nbsp;</p>",
+    "d": "<p>pH &lt; 7&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Non-metal oxides are acidic anhydrides.</p><p>When they dissolve in water, they form acids.</p><p>Acids have pH values less than 7.</p><p>So the solution becomes acidic.</p><p>Therefore, pH &lt; 7.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13499",
+   "question": "<p>A type of chemical reaction that alkanes undergo is?</p>",
+   "option": {
+    "a": "<p>Addition&nbsp;</p>",
+    "b": "<p>Substitution&nbsp;</p>",
+    "c": "<p>Polymerization&nbsp;</p>",
+    "d": "<p>Condensation&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A substitution reaction is a reaction in which one of the hydrogen atoms of an organic compound </p><p>E.g. Alkane is replaced by a halogen atom in the presence of light.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13500",
+   "question": "<p>An organic compound T has the following properties:</p><p><b>I.</b> It is not miscible with water.&nbsp;</p><p><b>II.</b> It has a boiling of 77<sup>0</sup>&nbsp;C.</p><p><b>III.</b> It has a sweet odour.&nbsp;</p><p><b>IV. </b>It does not decolourize bromine water.</p><p>T is, therefore,</p>",
+   "option": {
+    "a": "<p>Ethanoic acid&nbsp;</p>",
+    "b": "<p>Methane&nbsp;</p>",
+    "c": "<p>Ethyl ethanoate&nbsp;</p>",
+    "d": "<p>Ethene&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The compound is not miscible with water, which is common for esters.</p><p>A boiling point around 77°C also fits ethyl ethanoate.</p><p>A sweet smell is a key property of esters.</p><p>It does not decolourize bromine water, so it is not unsaturated.</p><p>Therefore, the compound is ethyl ethanoate.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13501",
+   "question": "<p>The only pair that contains two amphoteric oxides is the?</p>",
+   "option": {
+    "a": "<p>Aluminium oxide, calcium oxide, and zinc oxide&nbsp;</p>",
+    "b": "<p>Sodium oxide, zinc oxide, and magnesium oxide&nbsp;</p>",
+    "c": "<p>Silver oxide, lead oxide, and sodium oxide&nbsp;</p>",
+    "d": "<p>Potassium oxide, lithium oxide, and carbon oxide</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Amphoteric oxides are metallic oxides that can behave both as basic oxides and as acidic oxides.&nbsp;</p><p>E.g. Aluminum oxide [Al<sub>2</sub>O<sub>3</sub>, ZnO]</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13502",
+   "question": "<p>Why is duralumin used for the building of an aeroplane?</p>",
+   "option": {
+    "a": "<p>It reflects sunlight readily thereby keeping the inside of the aeroplane&nbsp;</p>",
+    "b": "<p>It absorbs heat readily from the sun thereby preventing the inside of the aeroplane from getting too cold at high altitude</p>",
+    "c": "<p>It possesses both strength and lightness</p>",
+    "d": "<p>It is the lightest building material</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Duralumin is an alloy consisting of Aluminium, Copper, Manganese, and Magnesuim.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13503",
+   "question": "<p>Which of these is a strong electrolyte?</p>",
+   "option": {
+    "a": "<p>Ethyl acetate&nbsp;</p>",
+    "b": "<p>Ethanol&nbsp;</p>",
+    "c": "<p>Sodium formate&nbsp;</p>",
+    "d": "<p>Glucose&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A strong electrolyte is a solution that completely or almost completely ionizes or dissociates in a solution</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13504",
+   "question": "<p>Oxidation can be defined as&nbsp;</p>",
+   "option": {
+    "a": "<p>Loss of electrons&nbsp;</p>",
+    "b": "<p>Gain of electrons&nbsp;</p>",
+    "c": "<p>Loss of oxygen&nbsp;</p>",
+    "d": "<p>Gain of hydrogen&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Oxidation is defined as the loss of electrons.</p><p>When a substance loses electrons, its oxidation state increases.</p><p>This often happens together with reduction in another substance.</p><p>The process is called a redox reaction.</p><p>So oxidation means loss of electrons.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13505",
+   "question": "<p>An oxygen gas whose volume is 100cm<span style=\"font-size: 10.5px;\"><sup>3</sup></span> at a pressure of 750mm Hg.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find the volume of the gas if the temperature is constant and the pressure is increased to 1000mmHg.</span></p>",
+   "option": {
+    "a": "<p>85cm<sup>3</sup></p>",
+    "b": "<p>136.6cm<sup>3</sup></p>",
+    "c": "<p>65cm<sup>3</sup></p>",
+    "d": "<p>75cm<sup>3</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>P1V1 = P2V2</p><p>P1 = 750 mmHg</p><p>P2 = 1000 mmHg</p><p>V1 = 100cm<sup>3</sup></p><p>V2 = ?</p><p>P1V1 = P2V2</p><p><u>P1V1</u> =&nbsp;<span style=\"letter-spacing: 0.4992px;\">V2</span><br>&nbsp;P2</p><p><u>750 x 100</u><br>1000</p><p>= 75cm<sup>3</sup></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13506",
+   "question": "<p>Cotton consists almost pure&nbsp;</p>",
+   "option": {
+    "a": "<p>Starch&nbsp;</p>",
+    "b": "<p>Protein&nbsp;</p>",
+    "c": "<p>Cellulose&nbsp;</p>",
+    "d": "<p>Animal fibre&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Cotton is a natural fibre obtained from plants.</p><p>It is made up almost entirely of cellulose.</p><p>Cellulose is a complex carbohydrate polymer.</p><p>It gives cotton its strength and structure.</p><p>So cotton consists almost pure cellulose.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13507",
+   "question": "<p>Alkanol obtained from the manufacture of soap is called&nbsp;</p>",
+   "option": {
+    "a": "<p>Ethanol&nbsp;</p>",
+    "b": "<p>Glycerol&nbsp;</p>",
+    "c": "<p>Propanol&nbsp;</p>",
+    "d": "<p>Glycol&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Fats (or oil) + NaOH → soap + glycerol</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13508",
+   "question": "<p>Stainless steel consists of&nbsp;</p>",
+   "option": {
+    "a": "<p>Carbon, iron, and lead&nbsp;</p>",
+    "b": "<p>Carbon, iron, and chromium&nbsp;</p>",
+    "c": "<p>Carbon and iron only&nbsp;</p>",
+    "d": "<p>Carbon, iron, and copper</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Stainless steel is an alloy made mainly from iron.</p><p>It contains chromium, which gives it resistance to rust.</p><p>A small amount of carbon is also present.</p><p>Other elements may be added to improve properties.</p><p>So it consists of carbon, iron, and chromium.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13509",
+   "question": "<p>Calculate the percentage of sulphur in sulphur (iv)oxide. </p><p>[S = 32, O = 16]</p>",
+   "option": {
+    "a": "<p>25%&nbsp;</p>",
+    "b": "<p>66%</p>",
+    "c": "<p>50%&nbsp;</p>",
+    "d": "<p>40%</p>"
+   },
+   "answer": "c",
+   "solution": "<p>S = 32</p><p>R.M.M. of So<sub>2</sub> = 32 + 16 x 2</p><p> = 64g</p><p><u>&nbsp;32&nbsp; </u>&nbsp;x 100<br>&nbsp;64&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p><p>= 50%</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13510",
+   "question": "<p>The general formula of an organic compound with a pleasant smell is&nbsp;</p>",
+   "option": {
+    "a": "<p>C<sub>n</sub>&nbsp;H<sub>2n+1</sub>&nbsp;COOH</p>",
+    "b": "<p>C<sub>n</sub>&nbsp;H<sub>2n-1</sub>&nbsp;CHO</p>",
+    "c": "<p>CnH<sub>2n+1</sub>&nbsp;COC<sub>n</sub>&nbsp;H<sub>2n+1</sub></p>",
+    "d": "<p>C<sub>n</sub>&nbsp;H<sub>2n+1</sub>&nbsp;COOC<sub>n</sub>&nbsp;H<sub>2n+1</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The family above is Ester.&nbsp;</p><p>Esters are derivatives of carboxylic acids and they have a pleasant smell.</p><p>They can be produced by a reversible reaction of carboxylic acid and alcohol.</p><p>RCooH + ROH&nbsp;→ RCooR +&nbsp; H<sub>2</sub>O</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13511",
+   "question": "<p>A gas that has a pungent smell, turns red litmus paper blue and forms dense white</p><p> fumes with hydrogen chloride is&nbsp;</p>",
+   "option": {
+    "a": "<p>N<sub>2</sub>&nbsp;O</p>",
+    "b": "<p>N<sub>2</sub></p>",
+    "c": "<p>NH<sub>3</sub></p>",
+    "d": "<p>CI<span style=\"font-size: 15.75px;\"><sub>2</sub></span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The gas has a pungent smell, which is typical of ammonia.</p><p>It turns red litmus paper blue, showing it is basic.</p><p>Ammonia reacts with hydrogen chloride to form dense white fumes.</p><p>These fumes are ammonium chloride.</p><p>So the gas is ammonia (NH₃).</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13512",
+   "question": "<p>Calculate&nbsp;the number of moles of CU<sub>(s)</sub>&nbsp;that will be deposited by 360 coulombs of electricity during the electrolysis of CuSO<sub>4(aq)</sub>&nbsp;using graphite electrodes&nbsp;</p>",
+   "option": {
+    "a": "<p>1.87 x 10<sup>-3</sup>&nbsp;mole&nbsp;</p>",
+    "b": "<p>5.36 x 10<sup>-4</sup>&nbsp;mole&nbsp;</p>",
+    "c": "<p>3.37 x 10<sup>-3</sup>&nbsp;mole&nbsp;</p>",
+    "d": "<p>3.95 x 10<sup>-4</sup>&nbsp;mole&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Cu<sup>2+</sup> + 2e<sup>-</sup>&nbsp;→ Cu</p><p>Liberating 1 mole of Cu</p><p>2 x 1 F = 2 x 96500&nbsp;</p><p>= 193,000 c of electricity is needed</p><p><u>360 x 1 mol</u> =&nbsp;<span style=\"letter-spacing: 0.4992px;\">360c of electricity</span><br>193,000</p><p>= 0.001865 mol</p><p>= 1.87 x 10<sup>-3</sup> moles</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13513",
+   "question": "<p>It is dangerous to inhale CO<sub>(g)</sub>&nbsp;mainly because it&nbsp;</p>",
+   "option": {
+    "a": "<p>Competes with oxygen in the blood&nbsp;</p>",
+    "b": "<p>Can cause injury to the nervous system&nbsp;</p>",
+    "c": "<p>Can cause lung cancer&nbsp;</p>",
+    "d": "<p>Competes with CO<sub>2(g)</sub>&nbsp;in the blood&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Carbon monoxide (CO) is very dangerous when inhaled.</p><p>It binds strongly to haemoglobin in the blood.</p><p>This prevents oxygen from binding and being transported.</p><p>So tissues do not get enough oxygen.</p><p>Therefore, CO competes with oxygen in the blood.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13514",
+   "question": "<p>If 21.0g of lead (ii) trioxonitrate (v) is dissolved in 40cm<sup>3</sup>&nbsp;of distilled water at 18<sup>0</sup>&nbsp;C, the solubility of the solute in moldm<sup>-3</sup>&nbsp;is </p><p>[pb = 207, N = 14, O = 16]</p>",
+   "option": {
+    "a": "<p>5.25</p>",
+    "b": "<p>1.60</p>",
+    "c": "<p>525.00</p>",
+    "d": "<p>16.00</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Molar mass of Pb(NO3)2 = 207 + 2(14 + 48) = 331. 21.0 g in 40 cm3 is 21.0 x 1000/40 = 525 g per dm3. Solubility = 525/331 = 1.59, about 1.60 mol dm-3.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13515",
+   "question": "<p>The process whereby Na<sub>2</sub>CO<sub>3</sub>10H<sub>2</sub>O loses its water of crystallization to the atmosphere is called&nbsp;</p>",
+   "option": {
+    "a": "<p>Efflorescence&nbsp;</p>",
+    "b": "<p>Deliquencene&nbsp;</p>",
+    "c": "<p>Effervescence&nbsp;</p>",
+    "d": "<p>Hygroscopic</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Na₂CO₃·10H₂O contains water of crystallization.</p><p>When exposed to air, it loses this water.</p><p>The crystals become dry and powdery.</p><p>This process is called efflorescence.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13516",
+   "question": "<p>Na<sub>2</sub>&nbsp;S<sub>2</sub>&nbsp;O<sub>3</sub>&nbsp;(aq) + 2HCI(aq)&nbsp;→2NacI(aq) + H<sub>2</sub>&nbsp;O + SO<sub>2</sub>&nbsp;(g)+ S (s).</p><p>In the above reaction, the greatest increase in the rate of the chemical reaction can be affected by&nbsp;</p>",
+   "option": {
+    "a": "<p>A decrease in volume and an increase in pressure of the reactants&nbsp;</p>",
+    "b": "<p>An increase in temperature and a decrease in the concentration of the reactants&nbsp;</p>",
+    "c": "<p>An increase in temperature and an increase in the concentration of the reactants&nbsp;</p>",
+    "d": "<p>A decrease in temperature and an increase in the concentration of the reactants&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Increasing temperature gives particles more kinetic energy.</p><p>This makes collisions faster and more effective.</p><p>Increasing concentration gives more particles per unit volume.</p><p>This increases the number of collisions.</p><p>So both increase the rate of reaction.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13517",
+   "question": "<p>The soft solder, an alloy used for welding and plumbing consists of&nbsp;</p>",
+   "option": {
+    "a": "<p>Iron and tin&nbsp;</p>",
+    "b": "<p>Lead and tin&nbsp;</p>",
+    "c": "<p>Iron and zinc&nbsp;</p>",
+    "d": "<p>Lead and zinc&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Soft solder is an alloy used for joining metals.</p><p>It is commonly made from lead and tin.</p><p>The mixture melts at a low temperature.</p><p>This makes it suitable for plumbing and wiring.</p><p>So it consists of lead and tin.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13518",
+   "question": "<p>By heating, which of the following compounds will decompose to the free metal,</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">nitrogen (iv) oxide, and oxygen?</span></p>",
+   "option": {
+    "a": "<p>Cu(NO<sub>3</sub>)<sub>2</sub></p>",
+    "b": "<p>Ca(NO<sub>3</sub>)<sub>2</sub></p>",
+    "c": "<p>NaNO<sub>3</sub></p>",
+    "d": "<p>AgNO<sub>3</sub></p>"
+   },
+   "answer": "d",
+   "solution": "<p>2AgNO<sub>3&nbsp;</sub>→ 2Ag + O<sub>2</sub> + 2NO<sub>2</sub></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_13519",
+   "question": "<p>Which of the following is the raw material for the smelting of iron-ore in a furnace?</p>",
+   "option": {
+    "a": "<p>CaCO<sub>3</sub></p>",
+    "b": "<p>CaSO<sub>4</sub></p>",
+    "c": "<p>Zn(NO<sub>3</sub>)<sub>2</sub></p>",
+    "d": "<p>CUSO<sub>4</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>In the blast furnace, iron ore is smelted with coke and limestone.</p><p>Limestone (CaCO₃) is used as a flux.</p><p>It helps remove impurities like silica.</p><p>The other options are not used in iron smelting.</p><p>So the correct raw material is CaCO₃.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_14863",
+   "question": "<p>The diagram illustrates the electron sub-level for</p>",
+   "option": {
+    "a": "<p>Nitrogen</p>",
+    "b": "<p>Carbon</p>",
+    "c": "<p>Fluorine</p>",
+    "d": "<p>Oxygen</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The diagram shows orbitals with paired and unpaired electrons.</p><p>Oxygen has 8 electrons with configuration 1s² 2s² 2p⁴.</p><p>In the 2p sub-level, electrons occupy three orbitals with pairing.</p><p>This arrangement matches the pattern shown in the diagram.</p><p>So the diagram represents oxygen.</p>",
+   "image": "images/jambpro_chemistry_f6d01fa73f235508.png",
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_14868",
+   "question": "<p><sup>23</sup><sub>11</sub>Na + <sup>1</sup><sub>0</sub>n&nbsp;→ <sup>24</sup><sub>11</sub>Na</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The above reaction is an example of</span></p>",
+   "option": {
+    "a": "<p>Nuclear fusion</p>",
+    "b": "<p>Nuclear fission</p>",
+    "c": "<p>Beta decay</p>",
+    "d": "<p>Artificial transmutation</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A neutron is added to sodium.</p><p>This changes the nucleus to a heavier isotope.</p><p>The change is caused by a nuclear reaction.</p><p>This process is called artificial transmutation.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_14876",
+   "question": "<p>In the diagram Z represents&nbsp;</p>",
+   "option": {
+    "a": "<p>Activation energy</p>",
+    "b": "<p>Heat of reaction&nbsp;</p>",
+    "c": "<p>Entropy of Reaction</p>",
+    "d": "<p>Free energy&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Z is the difference between the energy of reactants and products.</p><p>This is the enthalpy change (ΔH) of the reaction.</p><p>Enthalpy change is also called the heat of reaction.</p><p>It shows heat absorbed or released during the reaction.</p>",
+   "image": "images/jambpro_chemistry_2210a061da853cd8.jpg",
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_14879",
+   "question": "<p>An element Y has two isotopes <sup>20</sup><sub>10</sub>Y and <sup>22</sup><sub>10</sub>Y present in a ratio 1 : 3.&nbsp;</p><p>The relative atomic mass of Y would be&nbsp;</p>",
+   "option": {
+    "a": "<p>21.0</p>",
+    "b": "<p>20.5</p>",
+    "c": "<p>22.0</p>",
+    "d": "<p>21.5</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Isotopes are 20 and 22 in ratio 1 : 3.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Relative atomic mass = (20 × 1 + 22 × 3) ÷ (1 + 3).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (20 + 66) ÷ 4 </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 86 ÷ 4 </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 21.5.</span></p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_14883",
+   "question": "<p>In the below redox equation&nbsp;</p><p>H<sub>2</sub>O + 2Fe<sup>2+ </sup>+ Cl<sub>2</sub>&nbsp;⇌ 2F<sup>3+ </sup>+ 2Cl<sup>-</sup>&nbsp;+ H<sub>2</sub>O</p><p>Which of the following behaves as an oxidizing agent?</p>",
+   "option": {
+    "a": "<p>Cl<sub>2</sub></p>",
+    "b": "<p>Fe<sup>2+</sup></p>",
+    "c": "<p>Cl<sup>-</sup></p>",
+    "d": "<p>Fe<sup>3+</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>An oxidizing agent is a substance that gains electrons.</p><p>Fe²⁺ changes to Fe³⁺, so it loses electrons (oxidation).</p><p>Cl₂ changes to Cl⁻, so it gains electrons (reduction).</p><p>The substance reduced is the oxidizing agent.</p><p>Therefore, Cl₂ is the oxidizing agent.</p>",
+   "image": null,
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_14884",
+   "question": "<p>In the experiment Y is&nbsp;</p>",
+   "option": {
+    "a": "<p>A Pure Nitrogen</p>",
+    "b": "<p>A Mixture of Nitrogen and carbon dioxide</p>",
+    "c": "<p>A mixture of Nitrogen and carbon dioxide&nbsp;</p>",
+    "d": "<p>A mixture of Nitrogen and Inert gases</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Air is first passed through alkaline pyrogallol.</p><p>This removes oxygen from the air.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The gas then passes through CaCl₂, which removes water vapour.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So the remaining gas is mainly nitrogen with small amounts of noble (inert) gases like argon.</span></p>",
+   "image": "images/jambpro_chemistry_b236e3f944f1fb28.jpg",
+   "examyear": "2022",
+   "subject": "chemistry",
+   "section": ""
+  }
+ ]
 }

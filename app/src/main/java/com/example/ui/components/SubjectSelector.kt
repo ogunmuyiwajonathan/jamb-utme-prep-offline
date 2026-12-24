@@ -25,7 +25,7 @@ import com.example.data.model.JambSubject
 @Composable
 fun SubjectSelector(
     selectedSubjects: List<String>,
-    isExamMode: Boolean, // true for Full UTME / Custom Exam (English compulsory, exactly 4 subjects), false for Practice (1-4 subjects free)
+    isExamMode: Boolean, // true for Full UTME / Custom Exam (English locked + max 3 electives = 4), false for Practice (any number of subjects)
     onSubjectsChanged: (List<String>) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -41,13 +41,13 @@ fun SubjectSelector(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
-                text = if (isExamMode) "Selected Subjects (English Locked + 3 Electives)" else "Select Subjects (1 to 4)",
+                text = if (isExamMode) "Selected Subjects (English Locked + 3 Electives)" else "Select Subjects (pick any)",
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.onSurface,
                 modifier = Modifier.weight(1f)
             )
             Text(
-                text = "${selectedSubjects.size}/4",
+                text = if (isExamMode) "${selectedSubjects.size}/4" else "${selectedSubjects.size}/${allSubjects.size}",
                 style = MaterialTheme.typography.labelMedium,
                 color = MaterialTheme.colorScheme.primary,
                 fontWeight = FontWeight.Bold
@@ -78,7 +78,7 @@ fun SubjectSelector(
                                 mutable.remove(sub.slug)
                             }
                         } else {
-                            if (mutable.size < 4) {
+                            if (!isExamMode || mutable.size < 4) {
                                 mutable.add(sub.slug)
                             }
                         }

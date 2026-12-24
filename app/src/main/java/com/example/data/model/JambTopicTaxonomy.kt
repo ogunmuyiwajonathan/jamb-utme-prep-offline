@@ -1,7 +1,7 @@
 package com.example.data.model
 
 /**
- * Official JAMB UTME syllabus topics for the five supported subjects.
+ * Official JAMB UTME syllabus topics for the eight supported subjects.
  * Topic Study Guides and past-question drills use these exact names so they
  * align one-to-one. Source: exammasterpro.com/syllabus (JAMB 2027 syllabus).
  */
@@ -122,6 +122,40 @@ object JambTopicTaxonomy {
             "Mendelian Genetics",
             "Variation & Heredity",
             "Theories of Evolution"
+        ),
+        "crk" to listOf(
+            "The Bible & Authorship",
+            "Creation & The Fall",
+            "The Patriarchs & Covenant",
+            "Kingship & Prophets",
+            "The Life & Teachings of Jesus",
+            "Miracles & Parables",
+            "The Passion & Resurrection",
+            "The Early Church & Christian Living",
+            "Christian Ethics & Contemporary Issues"
+        ),
+        "government" to listOf(
+            "Basic Concepts of Government",
+            "Constitution & Constitutionalism",
+            "Federalism",
+            "Arms of Government",
+            "Public Administration",
+            "Citizenship & Human Rights",
+            "Electoral Systems & Political Parties",
+            "Military Rule & Nigerian Democracy",
+            "Nigerian Foreign Policy",
+            "Local Government System"
+        ),
+        "literature" to listOf(
+            "Drama & Dramatic Techniques",
+            "Poetry & Poetic Devices",
+            "Prose & Narrative Techniques",
+            "Figures of Speech",
+            "Characterisation & Themes",
+            "Literary Appreciation & Criticism",
+            "African Literature",
+            "Non-African Literature",
+            "Oral Literature"
         )
     )
 
@@ -218,6 +252,162 @@ object JambTopicTaxonomy {
         )
     )
 
+    /** Explicit CRK keywords, scored before the generic topic-name heuristic. */
+    private val CRK_KEYWORDS: Map<String, List<String>> = mapOf(
+        "The Bible & Authorship" to listOf(
+            "bible", "scripture", "authorship", "pentateuch", "canon", "inspiration",
+            "old testament", "new testament", "gospel", "book of", "psalm", "genesis"
+        ),
+        "Creation & The Fall" to listOf(
+            "creation", "adam", "eve", "the fall", "garden of eden", "serpent",
+            "cain", "abel", "noah", "flood", "original sin", "tower of babel"
+        ),
+        "The Patriarchs & Covenant" to listOf(
+            "abraham", "isaac", "jacob", "esau", "covenant", "patriarch", "circumcis",
+            "joseph", "moses", "exodus", "sinai", "ten commandments", "passover"
+        ),
+        "Kingship & Prophets" to listOf(
+            "kingship", "king saul", "saul", "david", "solomon", "monarchy",
+            "prophet", "elijah", "elisha", "isaiah", "jeremiah", "amos", "hosea",
+            "rehoboam", "jeroboam", "anointed"
+        ),
+        "The Life & Teachings of Jesus" to listOf(
+            "jesus", "christ", "sermon on the mount", "beatitude", "disciple",
+            "messiah", "lord's prayer", "teachings of jesus", "nicodemus",
+            "love your neighbour", "love your neighbor", "kingdom of god"
+        ),
+        "Miracles & Parables" to listOf(
+            "miracle", "parable", "heal", "feeding", "loaves", "fishes",
+            "water into wine", "lazarus", "sower", "good samaritan", "prodigal",
+            "mustard seed", "walking on water"
+        ),
+        "The Passion & Resurrection" to listOf(
+            "crucifix", "resurrection", "passion", "gethsemane", "judas", "calvary",
+            "trial of jesus", "empty tomb", "ascension", "last supper", "betrayal",
+            "pontius pilate", "easter"
+        ),
+        "The Early Church & Christian Living" to listOf(
+            "pentecost", "early church", "apostle", "peter", "paul", "stephen",
+            "barnabas", "fellowship", "christian living", "justification",
+            "salvation", "grace", "baptism", "persecution", "epistle"
+        ),
+        "Christian Ethics & Contemporary Issues" to listOf(
+            "ethic", "moral", "marriage", "divorce", "abortion", "euthanasia",
+            "corruption", "justice", "peace", "forgiveness", "stewardship",
+            "human dignity", "racism", "poverty", "drug abuse"
+        )
+    )
+
+    /** Explicit Government keywords, scored before the generic topic-name heuristic. */
+    private val GOVERNMENT_KEYWORDS: Map<String, List<String>> = mapOf(
+        "Basic Concepts of Government" to listOf(
+            "sovereignty", "legitimacy", "social contract", "authority", "power",
+            "anarch", "nation-state", "nation state", "politics", "political system",
+            "max weber", "coercion"
+        ),
+        "Constitution & Constitutionalism" to listOf(
+            "constitution", "constitutionalism", "rigid", "flexible", "bill of rights",
+            "amendment", "fundamental human rights", "fundamental rights", "clause",
+            "written constitution", "unwritten"
+        ),
+        "Federalism" to listOf(
+            "federal", "federalism", "federation", "confederation", "unitary system",
+            "division of powers", "exclusive list", "concurrent list", "residual",
+            "state creation", "intergovernmental"
+        ),
+        "Arms of Government" to listOf(
+            "legislature", "executive", "judiciary", "judicial", "legislative",
+            "parliamentary", "separation of powers", "checks and balances",
+            "parliament", "national assembly", "senate", "house of representatives",
+            "impeach", "judicial review", "governor", "president", "cabinet"
+        ),
+        "Public Administration" to listOf(
+            "public administration", "bureaucracy", "civil service", "public corporation",
+            "parastatal", "permanent secretary", "public service", "policy implementation",
+            "budget", "department", "ministry", "civil servant"
+        ),
+        "Citizenship & Human Rights" to listOf(
+            "citizenship", "citizen", "naturalization", "naturalisation", "alien",
+            "immigrant", "human rights", "fundamental rights", "freedom of",
+            "duties", "obligation", "civic rights", "stateless"
+        ),
+        "Electoral Systems & Political Parties" to listOf(
+            "election", "electoral", "franchise", "ballot", "suffrage", "political party",
+            "political parties", "proportional representation", "constituency", "inec",
+            "electoral commission", "vote", "voting", "single member", "rigging"
+        ),
+        "Military Rule & Nigerian Democracy" to listOf(
+            "military", "coup", "martial law", "military rule", "dictatorship",
+            "oligarchy", "democratization", "democratisation", "second republic",
+            "babangida", "abacha", "transition programme", "khaki"
+        ),
+        "Nigerian Foreign Policy" to listOf(
+            "foreign policy", "foreign relations", "foreign affairs", "diplomacy",
+            "diplomat", "ecowas", "african union", "united nations", "non-aligned",
+            "treaty", "international relations", "consular", "african unity"
+        ),
+        "Local Government System" to listOf(
+            "local government", "grassroots", "local council", "decentrali",
+            "devolution", "autonomy", "local administration", "ward", "councillor",
+            "chairman of the council"
+        )
+    )
+
+    /** Explicit Literature-in-English keywords, scored before the generic topic-name heuristic. */
+    private val LITERATURE_KEYWORDS: Map<String, List<String>> = mapOf(
+        "Drama & Dramatic Techniques" to listOf(
+            "drama", "playwright", "play", "tragedy", "comedy", "dialogue", "stage",
+            "scene", "soliloquy", "aside", "dramatic irony", "tragic hero",
+            "chorus", "monologue", "farce", "stage direction", "one-act"
+        ),
+        "Poetry & Poetic Devices" to listOf(
+            "poem", "poet", "poetry", "stanza", "metre", "meter", "rhyme",
+            "sonnet", "verse", "couplet", "quatrain", "ballad", "elegy",
+            "refrain", "enjambment", "lyric"
+        ),
+        "Prose & Narrative Techniques" to listOf(
+            "novel", "prose", "narrator", "narrative", "characterisation",
+            "characterization", "plot", "setting", "protagonist", "antagonist",
+            "flashback", "first person", "third person", "omniscient", "short story",
+            "fiction", "climax", "epilogue"
+        ),
+        "Figures of Speech" to listOf(
+            "metaphor", "simile", "personification", "hyperbole", "irony",
+            "alliteration", "onomatopoeia", "oxymoron", "euphemism", "pun",
+            "synecdoche", "metonymy", "paradox", "litotes", "apostrophe",
+            "imagery", "symbolism", "allegory"
+        ),
+        "Characterisation & Themes" to listOf(
+            "character", "theme", "motif", "round character", "flat character",
+            "foil", "hero", "heroine", "villain", "moral of", "trait", "central idea"
+        ),
+        "Literary Appreciation & Criticism" to listOf(
+            "appreciat", "critic", "criticism", "literary", "analysis", "interpret",
+            "evaluate", "diction", "tone", "mood", "point of view", "literary device",
+            "style", "context"
+        ),
+        "African Literature" to listOf(
+            "african", "africa", "nigerian", "nigeria", "yoruba", "igbo", "hausa",
+            "achebe", "soyinka", "wole", "ngugi", "osundare", "clark", "bayo",
+            "african writer", "colonial"
+        ),
+        "Non-African Literature" to listOf(
+            "shakespeare", "british", "american", "european", "victorian",
+            "dickens", "shelley", "hemingway", "orwell", "western", "english poet",
+            "english novelist", "non-african"
+        ),
+        "Oral Literature" to listOf(
+            "oral tradition", "oral literature", "folktale", "folklore", "myth",
+            "legend", "proverb", "riddle", "folk song", "fable", "griot", "folktales"
+        )
+    )
+
+    private fun bestKeywordTopic(keywordsByTopic: Map<String, List<String>>, combined: String): String? =
+        keywordsByTopic.mapNotNull { (topic, keywords) ->
+            val hits = keywords.count { keyword -> combined.contains(keyword.lowercase()) }
+            if (hits > 0) topic to hits else null
+        }.maxByOrNull { it.second }?.first
+
     /** Quick labels shown as chips in the Topic AI screen. */
     fun topicsFor(subjectSlug: String): List<String> =
         SYLLABUS[subjectSlug.lowercase()].orEmpty() + GENERAL_TOPIC
@@ -266,14 +456,17 @@ object JambTopicTaxonomy {
             }
         }
 
-        // Chemistry questions use terms that never appear in the syllabus topic names
-        // (mole, Avogadro, electronegativity, enthalpy...). Score explicit keywords first.
-        if (normSubject == "chemistry") {
-            val best = CHEMISTRY_KEYWORDS.mapNotNull { (topic, keywords) ->
-                val hits = keywords.count { keyword -> combined.contains(keyword.lowercase()) }
-                if (hits > 0) topic to hits else null
-            }.maxByOrNull { it.second }
-            if (best != null) return best.first
+        // Some subjects use terms that never appear in the syllabus topic names
+        // (mole, Avogadro, covenant, sovereignty, simile...). Score explicit keywords first.
+        val explicitKeywords = when (normSubject) {
+            "chemistry" -> CHEMISTRY_KEYWORDS
+            "crk" -> CRK_KEYWORDS
+            "government" -> GOVERNMENT_KEYWORDS
+            "literature" -> LITERATURE_KEYWORDS
+            else -> null
+        }
+        if (explicitKeywords != null) {
+            bestKeywordTopic(explicitKeywords, combined)?.let { return it }
         }
 
         val haystack = combined

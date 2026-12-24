@@ -2,7 +2,7 @@
  "subject": "chemistry",
  "year": 2023,
  "fetchedAt": "2026-12-02T10:43:40.708970+00:00",
- "count": 40,
+ "count": 78,
  "data": [
   {
    "id": "7f69132c-b093-41dc-a6e4-b075c27ee5cd",
@@ -639,6 +639,614 @@
    },
    "answer": "b",
    "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20689",
+   "question": "<p>Which of the following separation techniques is extensively employed in the garri processing industry?&nbsp;</p>",
+   "option": {
+    "a": "<p>Filtration&nbsp;</p>",
+    "b": "<p>Crystallisation&nbsp;</p>",
+    "c": "<p>Sieving&nbsp;</p>",
+    "d": "<p>Distillation&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Garri is a popular West African food made from cassava tubers. The processing of garri involves grating the cassava, fermenting it to reduce its cyanide content and then sieving to separate the fine garri particles from the larger chaff.</p><p> After sieving, the fine garri particles are then fried to produce the final product. Sieving is the major separation technique used in this process to ensure the consistency of the garri granules and to separate them from unwanted materials.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20690",
+   "question": "<p>The presence of common salt as an impurity in water will cause the boiling point of water to&nbsp;________</p>",
+   "option": {
+    "a": "<p>Be the same</p>",
+    "b": "<p>Be 100<sup>o</sup>C</p>",
+    "c": "<p>Increase</p>",
+    "d": "<p>Reduce</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Common salt (sodium chloride) dissolved in water raises its boiling point. This phenomenon is called boiling point elevation.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20691",
+   "question": "<p>The electronic configuration of an element E is 1S<sup>2</sup> 2S<sup>2</sup> 2P<sup>6</sup> 3S<sup>2</sup> 3P<sup>6</sup> 4S<sup>1</sup>. The element E&nbsp;________</p>",
+   "option": {
+    "a": "<p>Is a halogen&nbsp;</p>",
+    "b": "<p>Is an alkaline earth&nbsp;</p>",
+    "c": "<p>Has a stable octet structure</p>",
+    "d": "<p>Is an alkali metal</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The given electronic configuration ends with 4S1. Elements with one electron in their outermost shell (s-block) and particularly in the first column of the periodic table are alkali metals.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20692",
+   "question": "<p>A salt which loses mass when exposed to air is&nbsp;</p>",
+   "option": {
+    "a": "<p>Hygroscopic&nbsp;</p>",
+    "b": "<p>Deliquescent&nbsp;</p>",
+    "c": "<p>Efflorescent&nbsp;</p>",
+    "d": "<p>Fluorescent&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Efflorescent salts lose water of crystallization when exposed to air, resulting in a loss of mass.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20693",
+   "question": "<p>A sample of permanently hard water contains&nbsp;________</p>",
+   "option": {
+    "a": "<p>CaSO<sub>4</sub> and MgCO<sub>3</sub> salts</p>",
+    "b": "<p>CaSO<sub>4</sub> and Ca(HCO<sub>3</sub>)<sub>2</sub> salts</p>",
+    "c": "<p>Ca(HCO<sub>3</sub>)<sub>2</sub> and Mg(HCO<sub>3</sub>)<sub>2</sub> salts</p>",
+    "d": "<p>Mg(HCO<sub>3</sub>)<sub>2</sub> and CaCO<sub>3</sub> salts</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Permanently hard water cannot be softened by boiling. Temporary hardness is caused by bicarbonates (like Ca(HCO₃)₂ and Mg(HCO₃)₂) which can be removed by boiling. </p><p>CaSO₄ and MgCO₃ do not precipitate out upon boiling and thus contribute to permanent hardness.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20696",
+   "question": "<p>On exposure to the atmosphere, NaOH pellets absorb moisture and dissolve in it to form a solution. This phenomenon is known as&nbsp;________</p>",
+   "option": {
+    "a": "<p>Deliquescence&nbsp;</p>",
+    "b": "<p>Efflorescence&nbsp;</p>",
+    "c": "<p>Hydrolysis</p>",
+    "d": "<p>Hygroscopy&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Deliquescence is the process by which a substance absorbs moisture from the atmosphere until it dissolves in the absorbed water and forms a solution. </p><p>NaOH pellets show this behavior when exposed to air.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20697",
+   "question": "<p>The basicity of CH<sub>3</sub>COOH and H<sub>2</sub>SO<sub>4</sub> acids, respectively, are</p>",
+   "option": {
+    "a": "<p>1 and 2</p>",
+    "b": "<p>4 and 1</p>",
+    "c": "<p>3 and 2</p>",
+    "d": "<p>4 and 2</p>"
+   },
+   "answer": "a",
+   "solution": "<p>CH<sub>3</sub>COOH (acetic acid) is a monoprotic acid; it can donate only one proton (H+). Thus, its basicity is 1.</p><p>H<sub>2</sub>SO<sub>4</sub> (sulfuric acid) is a diprotic acid; it can donate two protons (2H+). Thus, its basicity is 2.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20699",
+   "question": "<p>Which of the following salts will dissolve in water to give a solution with PH less than 7?</p>",
+   "option": {
+    "a": "<p>KHSO<sub>4</sub></p>",
+    "b": "<p>Zn(OH)Cl</p>",
+    "c": "<p>Na<sub>2</sub>CO<sub>3</sub></p>",
+    "d": "<p>NaCl</p>"
+   },
+   "answer": "a",
+   "solution": "<p>KHSO<sub>4</sub> dissociates in water to give HSO<sub>4</sub><sup>-</sup> ions, which can donate a proton (H<sup>+</sup>) to water, making the solution acidic. </p><p>Thus, the pH will be less than 7.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20701",
+   "question": "<p>When an element can exist in two or more forms in the same physical state, the element is said to exhibit&nbsp;</p>",
+   "option": {
+    "a": "<p>Isotopy</p>",
+    "b": "<p>Isomerism&nbsp;</p>",
+    "c": "<p>Allotropy</p>",
+    "d": "<p>Hydroscopy&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Allotropy refers to the property of some chemical elements to exist in two or more different forms, in the same physical state, due to differences in the arrangement of atoms. </p><p>For example, carbon can exist as graphite, diamond, and fullerene in the solid state.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20702",
+   "question": "<p>Determine the number of unpaired electrons in the p-orbitals of an O<sub>2</sub> atom.</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Oxygen has an atomic number of 8, which means it has 8 electrons. Its electron configuration is&nbsp;</p><p>1s<sup>2</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2s</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>2</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2p</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>4</sup></span></p><p>In the 2p orbitals, there are four electrons, two of which are unpaired. </p><p>Hence, O2 molecule has 2 x 2 = 4 unpaired electrons in total, but if we're talking about just one O2 atom, it has 2 unpaired electrons in its p-orbitals.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20722",
+   "question": "<p>The bond type formed between two elements with electronic configurations 1S<sup>2</sup> 2S<sup>2</sup> 2P<sup>6</sup> 3S<sup>1</sup> and 1S<sup>2</sup> 2S<sup>2</sup> 2P<sup>5</sup>, is&nbsp;________</p>",
+   "option": {
+    "a": "<p>Covalent&nbsp;</p>",
+    "b": "<p>Dative</p>",
+    "c": "<p>Ionic&nbsp;</p>",
+    "d": "<p>Metallic&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>1s2 2s2 2p6 3s1 is sodium, which loses one electron to form Na+. 1s2 2s2 2p5 is fluorine, which gains one electron to form F-. The oppositely charged ions are held by an ionic (electrovalent) bond, as in NaF.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20727",
+   "question": "<p>Two elements X and Y have electronic configurations 1S<sup>2</sup> 2S<sup>2</sup> 2P<sup>6</sup> 3S<sup>2</sup> and 1S<sup>2</sup> 2S<sup>2</sup> 2P<sup>4</sup> respectively. The chemical formula of the compound formed by X and Y is&nbsp;________&nbsp;</p>",
+   "option": {
+    "a": "<p>X<sub>2</sub>Y<sub>3</sub></p>",
+    "b": "<p>XY<sub>2</sub></p>",
+    "c": "<p>X<sub>3</sub>Y<sub>3</sub></p>",
+    "d": "<p>XY</p>"
+   },
+   "answer": "d",
+   "solution": "<p>X (2 electrons in the outer shell, magnesium) forms X2+; Y (6 outer electrons, oxygen) forms Y2-. The charges balance 1:1, so the formula is XY.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20729",
+   "question": "<p>Which of the following pollutants is biodegradable?&nbsp;</p>",
+   "option": {
+    "a": "<p>Sewage</p>",
+    "b": "<p>Plastics</p>",
+    "c": "<p>Metal scraps</p>",
+    "d": "<p>Lead compounds</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Sewage consists of organic waste which can be broken down by natural processes, making it biodegradable. The other options are not easily broken down in the environment.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20731",
+   "question": "<p>Which of the following is not correct of glucose and fructose? They</p>",
+   "option": {
+    "a": "<p>Are structural Isomers</p>",
+    "b": "<p>Reduce Fehling's solution</p>",
+    "c": "<p>Can be obtained by the hydrolysis of starch</p>",
+    "d": "<p>Are readily fermented by enzymes</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Glucose and fructose are not structural isomers; they are functional isomers. </p><p>Both are hexoses (six-carbon sugars) but have different functional groups; glucose is an aldose (contains an aldehyde group) while fructose is a ketose (contains a ketone group).<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20733",
+   "question": "<p>Which of the following statements is not correct? Group 7 elements</p>",
+   "option": {
+    "a": "<p>Are diatomic</p>",
+    "b": "<p>Are good oxidizing agents&nbsp;</p>",
+    "c": "<p>Are highly electronegative&nbsp;</p>",
+    "d": "<p>Have relatively low ionization potentials</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Group 7 elements, also known as halogens, have a high ionization potential because they only need one more electron to complete their outer shell.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20736",
+   "question": "<p>Which of the following is suitable for determining different isotopes present in an element which exhibits isotopy?&nbsp;</p>",
+   "option": {
+    "a": "<p>Sensitive weighing balance</p>",
+    "b": "<p>Cathode ray tube</p>",
+    "c": "<p>Mass spectrometer&nbsp;</p>",
+    "d": "<p>Geiger muiler counter&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A mass spectrometer is used to separate ions based on their mass-to-charge ratio, which makes it suitable for determining different isotopes of an element, as isotopes have the same number of protons and electrons but different numbers of neutrons, leading to different masses.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20738",
+   "question": "<p>The hydrogen isotope, deuterium which has lost one electron now contains&nbsp;________</p>",
+   "option": {
+    "a": "<p>1 electron only</p>",
+    "b": "<p>1 electron and 1 proton</p>",
+    "c": "<p>0 electron, 1 proton and 1 neutron</p>",
+    "d": "<p>1 electron, 1 proton and 2 neutrons</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Deuterium is an isotope of hydrogen and contains 1 proton, 1 neutron, and 1 electron. </p><p>If deuterium loses 1 electron, it will have 0 electrons, 1 proton, and 1 neutron.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20741",
+   "question": "<p>The electronic configuration of fluoride ion, F<sup>-</sup> is&nbsp;________</p>",
+   "option": {
+    "a": "<p>1S<sup>2</sup> 2S<sup>2</sup> 2P<sup>5</sup></p>",
+    "b": "<p>1S<sup>2</sup> 2S<sup>2</sup> 2P<sup>6</sup></p>",
+    "c": "<p>1S<sup>2</sup> 2S<sup>2</sup> 2P6 3S<sup>2</sup> 3P<sup>5</sup></p>",
+    "d": "<p>1S<sup>2</sup> 2S<sup>2</sup> 2P<sup>6</sup> 3S<sup>2</sup> 3P<sup>6</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Fluorine atom has the electronic configuration 1S2 2S2 2P5. </p><p>When it gains one electron to form F- ion, the extra electron fills the 2P orbital, making it 1S2 2S2 2P6.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20742",
+   "question": "<p>Elements of group 1, in the periodic table, are&nbsp;________</p>",
+   "option": {
+    "a": "<p>Diatomic&nbsp;</p>",
+    "b": "<p>Highly electronegative</p>",
+    "c": "<p>Electron acceptors&nbsp;</p>",
+    "d": "<p>Good reducing agents</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Group 1 elements, also known as alkali metals, have one electron in their outermost shell. </p><p>They tend to lose this electron to achieve a noble gas configuration, thereby getting oxidized themselves. </p><p>In the process, they reduce other substances. Hence, they are good reducing agents.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20743",
+   "question": "<p>I. The constituents vary in composition&nbsp;</p><p>II. The constituents can be separated by physical methods</p><p>III. It contains unreactive rare gases</p><p>Which of the following combinations entirely consists of reasons why air is classified as a mixture?</p>",
+   "option": {
+    "a": "<p>I and II only</p>",
+    "b": "<p>I and III only&nbsp;</p>",
+    "c": "<p>II and III only</p>",
+    "d": "<p>I, II and III</p>"
+   },
+   "answer": "a",
+   "solution": "<p>I. Air is made up of various gases (like nitrogen, oxygen, carbon dioxide) in different proportions.</p><p>II. These gases in air can be separated by physical methods (e.g., fractional distillation).</p><p>III. While air does contain rare gases (noble gases), their presence doesn't determine whether something is a mixture or not.</p><p>So, I and II are the reasons why air is classified as a mixture, but III is not.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20762",
+   "question": "<p>In the treatment of water for town supply, chlorine is usually used to&nbsp;________</p>",
+   "option": {
+    "a": "<p>Add good taste to the water</p>",
+    "b": "<p>Kill germs in the water</p>",
+    "c": "<p>Remove bad odour from the water</p>",
+    "d": "<p>Decolourise the water&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Chlorine is added to water primarily as a disinfectant to kill harmful bacteria and other pathogens to ensure the water is safe to drink.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20765",
+   "question": "<p>How many hydrogen ions (H<sup>+</sup>) are contained in 100cm<sup>3</sup> of 0.40moldm<sup>-3</sup> H<sub>2</sub>SO<sub>4</sub> acid?&nbsp;</p><p>[N<sub>A</sub> = 6.02 x 10<sup>23</sup>]</p>",
+   "option": {
+    "a": "<p>2.4 x 10<sup>23</sup></p>",
+    "b": "<p>4.8 x 10<sup>22</sup></p>",
+    "c": "<p>2.4 x 10<sup>22</sup></p>",
+    "d": "<p>4.8 x 10<sup>23</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>H₂SO₄ dissociates as:</p><p>H₂SO₄ → 2H<sup>+</sup> + SO₄²<sup>-</sup></p><p>For every 1 mole of H₂SO₄, you get 2 moles of H⁺.</p><p>Number of moles of H<sup>+</sup> in 100cm³ (0.1dm³) of 0.40moldm<span style=\"font-size: 10.5px; letter-spacing: 0.4992px;\"><sup>-</sup></span>³ H₂SO₄ is:</p><p>2 x 0.40 x 0.1 = 0.08 moles</p><p>Number of H<sup>+</sup> ions = 0.08 moles x 6.02 x 10²³ = 4.816 x 10²² ≈ 4.8 x 10²².</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20768",
+   "question": "<p>Which of the following gases is the most suitable for performing the fountain experiment?</p>",
+   "option": {
+    "a": "<p>N<sub>2</sub>O<sub>(g)</sub></p>",
+    "b": "<p>HCL<sub>(g)</sub></p>",
+    "c": "<p>N<sub>2(g)</sub></p>",
+    "d": "<p>Cl<sub>2(g)</sub></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The fountain experiment needs a gas that is extremely soluble in water, such as hydrogen chloride or ammonia. HCl dissolves so fast that it creates a partial vacuum and water rushes up as a fountain. N2O, N2 and Cl2 are not soluble enough.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20770",
+   "question": "<p>Moist chlorine gas bleaches by&nbsp;________</p>",
+   "option": {
+    "a": "<p>Hydration&nbsp;</p>",
+    "b": "<p>Reduction&nbsp;</p>",
+    "c": "<p>Neutralization&nbsp;</p>",
+    "d": "<p>Oxidation</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Moist chlorine gas acts as an oxidizing agent and can bleach substances by removing their color through oxidation.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20780",
+   "question": "<p>In an acid-base titration experiment, 23.40cm<sup>3</sup> of 0.106moldm<sup>-3</sup> HNO<sub>3</sub> acid completely neutralized 20.00cm<sup>3</sup> of Ca(OH)<sub>2(aq)</sub>.&nbsp;</p><p>Calculate the molar concentration of the basic solution.</p>",
+   "option": {
+    "a": "<p>0.026moldm<sup>-3</sup></p>",
+    "b": "<p>0.060moldm<sup>-3</sup></p>",
+    "c": "<p>0.062moldm<sup>-3</sup></p>",
+    "d": "<p>0.620moldm<sup>-3</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The balanced equation for the reaction between HNO₃ and Ca(OH)₂ is:</p><p>HNO + Ca(OH)<sub>2</sub>&nbsp;→ Ca(NO<sub>3</sub>)<sub>2</sub> + 2H<sub>2</sub>O</p><p>From the equation, 2 moles of HNO₃ react with 1 mole of Ca(OH)₂.</p><p>Moles of HNO₃ used = Volume (dm³) × Concentration (mol/dm³)</p><p>= 23.40/1000 × 0.106 = 0.0024814 moles</p><p>So, moles of Ca(OH)₂ = 0.0024814 ÷ 2 = 0.0012407 moles</p><p>To find the concentration of Ca(OH)₂:</p><p>Concentration = Moles / Volume(in dm<sup>3</sup>)</p><p>= 0.0012407 ÷ (20.00/1000) = 0.062035 mol/dm³</p><p>≈ 0.062 mol/dm³</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20782",
+   "question": "<p>Elements of the same group in the periodic table have the same&nbsp;________</p>",
+   "option": {
+    "a": "<p>Number of shells</p>",
+    "b": "<p>Chemical properties&nbsp;</p>",
+    "c": "<p>Atomic number</p>",
+    "d": "<p>Number of valence electrons&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Elements in the same group of the periodic table have the same number of valence electrons, which largely determines their chemical properties.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20783",
+   "question": "<p>Which of the following gases is used as a preservative in carbonated drinks?</p>",
+   "option": {
+    "a": "<p>Chlorine</p>",
+    "b": "<p>Carbon (II) oxide</p>",
+    "c": "<p>Carbon (IV) oxide</p>",
+    "d": "<p>Oxygen</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20786",
+   "question": "<p>The oxidation number of Mn in the radical, MnO<sub>4</sub><sup>-</sup>&nbsp;is&nbsp; ________</p>",
+   "option": {
+    "a": "<p>+1</p>",
+    "b": "<p>+3</p>",
+    "c": "<p>+6</p>",
+    "d": "<p>+7</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In MnO₄⁻, each oxygen has an oxidation number of -2. </p><p>Since there are four oxygens, their total oxidation number is -8. </p><p>For the charge of the radical to be -1, Mn must have an oxidation number of +7.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20787",
+   "question": "<p>5.30g of sodium trioxocarbonate (IV) exactly dissoved in 250cm<sup>3</sup> of distilled water at 27<sup>o</sup>C to make a solution. </p><p>The solubility of sodium trioxocarbonate (IV)(in moldm<sup>-3</sup>) at 27<sup>o</sup>C is&nbsp;________&nbsp;</p><p>[Na = 23, C = 12, O = 16]</p>",
+   "option": {
+    "a": "<p>0.20 moldm<sup>-3</sup></p>",
+    "b": "<p>0.15 moldm<sup>-3</sup></p>",
+    "c": "<p>0.10 moldm<sup>-3</sup></p>",
+    "d": "<p>0.05moldm<sup>-3</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Sodium trioxocarbonate(IV),&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Na</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>2</sub></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">CO</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sub>3</sub>&nbsp;</span>&nbsp;</p><p>Its molar mass is (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2 × 23) + 12 + (3 × 16) = 106g/mol.</span></p><p>Number of moles = mass/molar mass =&nbsp; 5.30/106 = 0.05mol</p><p>Concentration = number of moles/volume(dm<sup>3</sup>) = 0.05/0.250 = 0.20moldm<sup>-3</sup></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20788",
+   "question": "<p>Calculate the percentage by mass of water of crystallization in CuSO<sub>4</sub>.5H<sub>2</sub>O</p>",
+   "option": {
+    "a": "<p>18%</p>",
+    "b": "<p>20%</p>",
+    "c": "<p>36%</p>",
+    "d": "<p>72%</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Molar mass of CuSO₄ = 63.5 (Cu) + 32.1 (S) + 4(16) (O) = 159.6 g/mol</p><p>Molar mass of 5H₂O = 5(2(1) + 16) = 90 g/mol</p><p>Total molar mass of CuSO₄.5H₂O = 159.6 + 90 = 249.6 g/mol</p><p>Percentage by mass of water = (90/249.6) × 100% = 36%.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20790",
+   "question": "<p>Which of the following is NOT a basic assumption of the kinetic theory of gases?</p>",
+   "option": {
+    "a": "<p>Molecules of a gas are in continuous random motion&nbsp;</p>",
+    "b": "<p>The collisions between the gaseous molecules are perfectly inelastic</p>",
+    "c": "<p>Gaseous molecules can occupy any available space</p>",
+    "d": "<p>The cohesive or adhesive forces between the gaseous molecules are negligible&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;In the kinetic theory of gases</p><p>collisions between molecules are assumed to be perfectly elastic</p><p>meaning that there is no loss of kinetic energy during collisions.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20791",
+   "question": "<p>I. Production of some elements and compounds</p><p>II. Electroplating of one metal by another</p><p>III. Purification of some metals</p><p>Which of the following combinations entirely consists of applications of electrolysis?</p>",
+   "option": {
+    "a": "<p>I and II only</p>",
+    "b": "<p>I and III only&nbsp;</p>",
+    "c": "<p>II and III only</p>",
+    "d": "<p>I, II and III</p>"
+   },
+   "answer": "d",
+   "solution": "<p>All three processes (production of elements and compounds, electroplating, and metal purification) involve the use of electrolysis.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20792",
+   "question": "<p>If 8.62g of a metal M was deposited when a 2.50Amp current was passed through an aqueous solution containing a salt of M for 2 hours 30minutes</p><p>determine the valency of M [M = 74, 1F = 96 500C]</p>",
+   "option": {
+    "a": "<p>+1</p>",
+    "b": "<p>+2</p>",
+    "c": "<p>-1</p>",
+    "d": "<p>-2</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Charge (Q) = Current (I) x Time (t)</p><p>Q = 2.50 A x 2.5 h x 3600 s/h = 22,500 C</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">From Faraday's laws of electrolysis:</span></p><p>Number of moles of M = (Q x Valency) / (n x Faraday constant)</p><p>Given:</p><p>Mass of M = 8.62g</p><p>Molar mass of M = 74g/mol</p><p>1F = 96,500C</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Moles of M = 8.62/74 = 0.1165 mol</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, Valency = (0.1165 x 96,500) / 22,500 = 2 (approx)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So, the valency of M is +2.</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20794",
+   "question": "<p>What volume of 2.5M HNO<sub>3(aq)</sub>&nbsp;will contain exactly 0.05 moles of the acid?</p>",
+   "option": {
+    "a": "<p>5.0cm<sup>3</sup></p>",
+    "b": "<p>10.0cm<sup>3</sup></p>",
+    "c": "<p>15.0cm<sup>3</sup></p>",
+    "d": "<p>20.0cm<sup>3</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>To find the volume (V) containing 0.05 moles, use the formula</p><p><u>n&nbsp;</u>&nbsp;=&nbsp;<span style=\"letter-spacing: 0.4992px;\">C&nbsp;</span><br>V</p><p>Rearranging for V, we get</p><p><u>n&nbsp;</u> =&nbsp;<span style=\"letter-spacing: 0.4992px;\">V</span><br>C</p><p>Plugging in the values</p><p><u>0.05</u> =&nbsp;<span style=\"letter-spacing: 0.4992px;\">V&nbsp;</span><br>2.5</p><p>V =&nbsp;0.02 L which is equivalent to 20.0cm³.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20795",
+   "question": "<p>The gaseous product of the reaction between dilute trioxonitrate (V) acid and copper turnings is&nbsp;________</p>",
+   "option": {
+    "a": "<p>NO<sub>2(g)</sub></p>",
+    "b": "<p>NO<sub>(g)</sub></p>",
+    "c": "<p>N<sub>2</sub>O<sub>(g)</sub></p>",
+    "d": "<p>H<sub>2</sub>O<sub>(g)</sub></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The reaction between dilute nitric acid (HNO₃, also known as trioxonitrate(V) acid) and copper produces nitrogen dioxide (NO₂) gas, along with water and copper nitrate.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20798",
+   "question": "<p>Which of the following organic compounds is insoluble in distilled water?</p>",
+   "option": {
+    "a": "<p>C<sub>2</sub>H<sub>5</sub>OH</p>",
+    "b": "<p>CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub></p>",
+    "c": "<p>CH<sub>3</sub>COOH</p>",
+    "d": "<p>CH<sub>3</sub>OH</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Ethyl acetate is a nonpolar solvent and does not mix well with polar solvents like water.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20799",
+   "question": "<p>Propan-2-ol is a&nbsp;________&nbsp;</p>",
+   "option": {
+    "a": "<p>Primary alkanol</p>",
+    "b": "<p>Secondary alkanol</p>",
+    "c": "<p>Tertiary alkanol&nbsp;</p>",
+    "d": "<p>Dihydric alkanol</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Propan-2-ol has the OH group attached to a carbon that is itself attached to two other carbon atoms, </p><p>classifying it as a secondary alcohol.<br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "chemistry",
+   "section": ""
+  },
+  {
+   "id": "jambpro_chemistry_20801",
+   "question": "<p>The catalylic hydrogenation of vegetable oil to fat is used in the industrial production of&nbsp;</p>",
+   "option": {
+    "a": "<p>Butter</p>",
+    "b": "<p>Esters</p>",
+    "c": "<p>Margarine&nbsp;</p>",
+    "d": "<p>Soap</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The catalytic hydrogenation of vegetable oil converts unsaturated fats to saturated fats, </p><p>solidifying the oil to create margarine.<br></p>",
    "image": null,
    "examyear": "2023",
    "subject": "chemistry",

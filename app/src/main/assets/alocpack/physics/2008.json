@@ -1,0 +1,776 @@
+{
+ "subject": "physics",
+ "year": 2008,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 48,
+ "data": [
+  {
+   "id": "jambpro_physics_40042",
+   "question": "<p>I. Force (N)</p><p>II.Torque (Nm)</p><p>III. Current (A)</p><p>IV. Power (W)</p><p>Which of the above are the correct S. I: units of the quantities indicated?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I and II only</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I and III only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I, II, and III only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I, II, III, and IV only</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Force is measured in newtons (N), torque is measured in newton-metres (N·m), electric current is measured in amperes (A), and power is measured in watts (W). All the quantities listed, therefore, have correct SI units.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40044",
+   "question": "<p>If a wheel 1.2 m in diameter rotates at one revolution per second, calculate the velocity of the wheel.</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">3.6 ms<sup>-1</sup></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">3.77 ms<sup>-1</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">4.0 ms<sup>-1</sup></span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">7.5 ms<sup>-1</sup></span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The linear velocity of a point on the rim of the wheel is given by</p><p>v = 2πrf</p><p>The diameter is 1.2m, so the radius r = 0.6m.</p><p>The wheel rotates at 1 revolution per second, so f = 1 s<sup>-1</sup>&nbsp;so,</p><p>v = 2&nbsp;π x 0.6 x 1&nbsp;</p><p>v = 1.2π</p><p>v = 3.77ms<sup>-1</sup></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40045",
+   "question": "<p>I. All the three forces must be concurrent.</p><p>II. The upward force is equal to the downward force.</p><p>III. The algebraic sum of the moment about any point must be zero.</p><p>Which of the above conditions must hold for a body acted upon by a system of three coplanar forces in equilibrium?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">I and II only</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I and III only</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">II and III only</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I, II, and III</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>For a body acted upon by three coplanar forces to be in equilibrium, the forces must act at a common point (be concurrent), the total upward force must balance the total downward force so that the net force is zero, and the algebraic sum of the moments about any point must also be zero. </p><p>All three conditions must therefore hold.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40046",
+   "question": "<p>What is the frequency of vibration if the balance wheel of a wrist watch makes 90 revolutions in 25s?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">0.01 Hz</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">0.04 Hz</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">2.27 Hz</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">3.60 Hz</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>frequency is the number of revolutions per second.</p><p>f = number of revolutions / time</p><p>f = 90 / 25</p><p>f = 3.6hz</p><p>Since a balance wheel completes half a vibration per revolution, the frequency of vibration is:</p><p>f = 3.6 /&nbsp;π = 2.27 Hz</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40047",
+   "question": "<p>If a body with a mass of 5kg is thrown vertically upwards with velocity u, at what height will the potential energy equal the kinetic energy?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">h =(u)<sup>2</sup>/g</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">h = (u)<sup>2</sup>/4g</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">h = (2u)<sup>2</sup>/g</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">h = (u)2/<sup>2</sup>g</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>At&nbsp; height h, let the speed be v. By conservation of energy,</p><p>1/2 mu<sup>2</sup>&nbsp;= 1/2 mv<sup>2</sup>&nbsp;+ mgh</p><p>Given that potential energy equals kinetic energy at that point,</p><p>mgh = 1/2 mv<sup>2</sup></p><p>So the total energy there is&nbsp;</p><p>1/2mv<sup>2</sup>&nbsp;+ mgh = 2mgh</p><p>Hence,</p><p>2mgh = 1/2 mu<sup>2</sup>&nbsp;</p><p>h = u<sup>2</sup>&nbsp;/ 4g</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40048",
+   "question": "<p>Counting of currency notes with moist fingers is based on the principles of?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Diffusion</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Cohesion</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Adhesion</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Viscosity</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Moistening the fingers creates a thin film of water that helps the notes stick slightly to the skin, increasing grip. </p><p>That sticking between unlike surfaces (water/skin and paper) is adhesion.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40049",
+   "question": "<p>A motorcycle of mass 100kg moves round in a circle of radius 10m with a velocity of 5 ms−1<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find the coefficient of friction between the road and the tyres.</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">25.00</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">2.50</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">0.50</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">0.25</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Friction supplies the centripetal force: umg = mv^2/r, so u = v^2/(rg) = 25/(10 x 10) = 0.25.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40050",
+   "question": "<p>A spring of force constant 500 Nm<sup>−1</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;is compressed such that its length shortens by 5cm. The energy stored in the spring is?</span></p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">0.625 J</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">6.250 J</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">62.500 J</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">625.000 J</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Energy stored in a compressed spring is</p><p>E = 1/2 kx<span style=\"font-size: 10.5px;\"><sup>2</sup></span></p><p>Here k = 500Nm<sup>-1</sup>&nbsp;and x = 5 cm = 0.05m.</p><p>E = 1/2 x 500 x (0.05)<sup>2</sup></p><p>E = 250 x 0.0025 = 0.625J</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40051",
+   "question": "<p>In the hare's apparatus, water rises to a height of 26.5 cm in one limb. if a liquid rises to a height of 20.4 cm in the other limb, what is the relative density of the liquid?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">0.8</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">1.1</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">1.2</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">1.3</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In Hare's apparatus, both limbs are under the same pressure difference, so</p><p>p<sub>w</sub>h<sub>w</sub>&nbsp;= p<sub>l</sub>h<sub>l</sub></p><p>Hence the relative density (R.D) of the liquid is</p><p>R.D = p<sub>l&nbsp;&nbsp;</sub>/ p<sub>w</sub>&nbsp;= h<sub>w&nbsp;</sub>&nbsp;/&nbsp; h<sub>l&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</sub>so,</p><p>R.D = 26.5 / 20.4</p><p>R.D = 1.30</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40052",
+   "question": "<p>When cold water is poured on a can containing hot water, the can collapses because the?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Steam condenses and occupies the partial vacuum in the can</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">External air pressure counterbalances the pressure within the can</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Steam expands to occupy the vacuum remaining in the can</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">External pressure becomes greater than the pressure within the can</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>When cold water is poured on the can, the steam inside condenses quickly, so the pressure inside drops sharply. </p><p>The outside atmospheric pressure then becomes greater than the pressure inside and crushes the can.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40053",
+   "question": "<p>An empty density bottle weighs 2 N. if it weighs 5 N when filled with water and 4 N when filled with olive oil, the relative density of olive oil is?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">(1)/3</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">(2)/3</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">(1)/5</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">(2)/5</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Weight of water in the bottle = 5 - 2 = 3 N</p><p>Weight of olive in the bottle = 4 - 2 = 2 N</p><p>For the same bottle (same volume), relative density:</p><p>R.D = weight of oil / weight of water</p><p>R.D = 2/3</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40054",
+   "question": "<p>The thermometric properties of a thermocouple are the change in?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Equivalent resistance</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Electromotive force</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Colour</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Pressure</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>A thermocouple works because a temperature change produces a change in the emf (voltage) across the junctions (Seebeck effect).</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40055",
+   "question": "<p>During summer, the balance wheel of a clock expands. What effect does this have on the accuracy of the clock?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">The clock gains time</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">The accuracy of the clock is not affected</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">The clock loses time</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The clock stops working</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>When the balance wheel expands in summer, its radius increases, so its moment of inertia increases. </p><p>This makes the wheel oscillate more slowly (period increases), so the clock runs slow and loses time.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40058",
+   "question": "<p>A sealed flask contains 600cm3 of air at 27°C and is heated to 35°C at constant pressure.</p><p>The new volume is?</p>",
+   "option": {
+    "a": "<p>508 cm3</p>",
+    "b": "<p>516 cm3</p>",
+    "c": "<p>608 cm3</p>",
+    "d": "<p>616 cm3</p>"
+   },
+   "answer": "d",
+   "solution": "<p>This is a Charles’ law question (volume ∝ absolute temperature at constant pressure).</p><p>Step 1: Write the formula</p><p></p><p>Step 2: Convert temperatures to Kelvin</p><p>T<sub>1</sub>&nbsp;= 27<sup>o</sup>&nbsp;C = 27 + 273 = 300K</p><p>T<sub>2</sub>&nbsp;= 35<sup>o</sup>&nbsp;C = 35 + 273 = 308K</p><p>Step 3: Substitute values</p><p></p><p>V<sub>2</sub>&nbsp;= 616cm<sup>3</sup></p><p><br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40059",
+   "question": "<p>A block of aluminum is heated electrically by a 25 W heater. </p><p>if the temperature rises by 10°C in 5 minutes, the heat capacity of the aluminum is?</p>",
+   "option": {
+    "a": "<p>850 JK<sup>-1</sup></p>",
+    "b": "<p>750 JK<sup>-1</sup></p>",
+    "c": "<p>650 JK<sup>-1</sup></p>",
+    "d": "<p>500 JK<sup>-1</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p>power of heater, P = 25W</p><p>Time, t = 5 minutes = 300s</p><p>Temperature rise,&nbsp;ΔT = 10 °C</p><p>Step 1: Find the heat supplied</p><p>Q = Pt = 25 x 300 </p><p>Q = 7500 J</p><p>Step 2: Use the heat capacity formula</p><p>C = Q /&nbsp;ΔT</p><p>C = 7500 / 10</p><p>C = 750 JK<sup>-1</sup></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40060",
+   "question": "<p>If the partial pressure of water vapour at 27°C is 18 mm Hg and the saturated vapour pressure of the atmosphere at the same temperature is 24 mm Hg.</p><p>The relative humidity at this temperature is?</p>",
+   "option": {
+    "a": "<p>25%</p>",
+    "b": "<p>33%</p>",
+    "c": "<p>&nbsp;75%</p>",
+    "d": "<p>82%</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Relative humidity tells us how much water vapour is in the air compared to how much the air can hold at that temperature.</p><p>The formula is:</p><p>Relative Humidity = (Actual water vapour pressure / Maximum (saturated) vapour pressure)&nbsp; X 100</p><p>Actual (given) water vapour pressure = 18 mm Hg</p><p>Saturated vapour pressure (maximum possible) = 24 mm Hg</p><p>Relative Humidity = 18/24&nbsp; X 100</p><p>0.75×100=75%</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40061",
+   "question": "<p>In a good thermos flask, heat loss is reduced through the following features EXCEPT?<br></p>",
+   "option": {
+    "a": "<p>the lens surface<br></p>",
+    "b": "<p>&nbsp;the insulating cork<br></p>",
+    "c": "<p>&nbsp;silvered walls<br></p>",
+    "d": "<p>&nbsp;the cork lid<br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>A good thermos flask reduces heat loss by:<br><br>Insulating cork → reduces conduction<br><br>Cork lid → reduces conduction and convection<br><br>Silvered walls → reduce heat loss by radiation</p><p>A lens surface is not a feature used to prevent heat loss in a thermos flask, so it’s the exception.<br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40063",
+   "question": "<p>Given the progressive wave equation y = 5 sin (2000 πt - 0.4x).</p><p>calculate wavelength</p>",
+   "option": {
+    "a": "<p>12.4 m</p>",
+    "b": "<p>15.7 m</p>",
+    "c": "<p>17.5 m</p>",
+    "d": "<p>18.6 m</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A normal progressive wave looks like this:</p><p>y = Asin(ωt−kx)</p><p>ω = angular frequency</p><p>k = wave number</p><p>Wavelength&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜆&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">=&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">𝜋/k</span></p><p>y = 5sin( 2000πt − 0.4x )</p><p>The number multiplying x is k = 0.4</p><p>λ = 2π​/k</p><p>λ= 2π​/0.4</p><p>λ = 5 x 3.14 = 15.7 m</p><p><br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40064",
+   "question": "<p>The fundamental property of a propagating wave which depends only on the source and not the medium of propagation is the?</p>",
+   "option": {
+    "a": "<p>wavelength<br></p>",
+    "b": "<p>&nbsp;harmonics<br></p>",
+    "c": "<p>frequency</p>",
+    "d": "<p>velocity</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The frequency of a wave is determined by the source of vibration and remains the same even when the wave travels through different media.</p><p>Wavelength and velocity change with the medium.</p><p>Harmonics are related to standing waves and the system, not a basic propagation property.</p><p><br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40065",
+   "question": "<p>I. Total internal reflection of light.</p><p>II. Conservation of light energy.</p><p>III. Relative motion of the earth, sun and moon.</p><p>IV. Rectilinear propagation of light.</p><p>which of the above is a phenomenon of total solar eclipse?</p>",
+   "option": {
+    "a": "<p>&nbsp;I and IV only</p>",
+    "b": "<p>II and IV only</p>",
+    "c": "<p>I and III only</p>",
+    "d": "<p>III and IV only</p><div><br></div>"
+   },
+   "answer": "d",
+   "solution": "<p>A total solar eclipse happens when:</p><p>The Moon comes between the Sun and the Earth</p><p>The Moon blocks the Sun’s light, so part of Earth becomes dark</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40066",
+   "question": "<p>An object of height 4cm is placed in front of a cuboid pinhole camera of size 6 cm.</p><p> if the image formed is 2 cm high, how far is the object from the pinhole?</p><p><br></p><p><br></p>",
+   "option": {
+    "a": "<p>3.0 CM</p>",
+    "b": "<p>8.0 CM</p>",
+    "c": "<p>12.0 CM</p>",
+    "d": "<p>16.0 CM</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Let's do this step-by-step</p><p></p><p>2 / 4 = 6 / u</p><p>1 / 2 = 6 / u</p><p>u = 12 cm</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40067",
+   "question": "<p>An object of heights 5 cm is placed at 20 cm from a concave mirror of focal length 10 cm. the image height is?<br></p>",
+   "option": {
+    "a": "<p>20 cm <br></p>",
+    "b": "<p>15 cm<br></p>",
+    "c": "<p>10 cm<br></p>",
+    "d": "<p>5 cm<br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:<br>Object height h<sub>0</sub> = 5cm</p><p>Object distance u&nbsp; = 20 cm</p><p>Focal length f = 10 cm (concave mirror)</p><p>1/f = 1/u + 1/v</p><p>1/10 = 1/20 + 1/v</p><p>1/v = 1/10 - 1/20</p><p>1/v = 1/20</p><p>v = 20cm</p><p>So the image is formed 20 cm in front of the mirror.</p><p>Find magnification: m = v/u,&nbsp; m = 20/20 = 1.</p><p>m = h<sub>i&nbsp;</sub>/ h<sub>o</sub>&nbsp;</p><p><span style=\"letter-spacing: 0.4992px;\">h</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">i&nbsp;</sub><span style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">&nbsp;=&nbsp;&nbsp;</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">m</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">&nbsp;x h<sub>o</sub>&nbsp;= 1 x 5</span></p><p><span style=\"letter-spacing: 0.4992px;\">h</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">i </sub><span style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">=&nbsp;</span><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">5cm</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40068",
+   "question": "<p>Convex mirror are used as driving mirrors because images formed are?</p>",
+   "option": {
+    "a": "<p>erect, virtual and diminished</p>",
+    "b": "<p>erect, real and diminished</p>",
+    "c": "<p>erect, virtual and magnified</p>",
+    "d": "<p>inverted virtual and diminished</p><p>&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A convex mirror always makes images that are:</p><p>Erect → image is straight (not upside down)</p><p>Virtual → image cannot be caught on a screen</p><p>Diminished → image looks smaller</p><p>Why smaller?</p><p>Because smaller images let you see more area behind you, which is perfect for driving</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40069",
+   "question": "<p>An object placed at the bottom of a well full of clear water appears closer to the surface due to?<br></p>",
+   "option": {
+    "a": "<p>diffraction\r\n        </p>",
+    "b": "<p>&nbsp;reflection <br></p>",
+    "c": "<p>refraction <br></p>",
+    "d": "<p>&nbsp;polarization <br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>That happens due to refraction.</p><p>When light travels from water (denser medium) to air (rarer medium), it bends away from the normal. Because of this bending, the object at the bottom of the well appears raised or closer to the surface than it actually is.<br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40070",
+   "question": "<p>In the microscope, the eyepiece lens merely acts as?</p>",
+   "option": {
+    "a": "<p>an inverter</p>",
+    "b": "<p>a refiner</p>",
+    "c": "<p>a diminisher</p>",
+    "d": "<p>a magnifier</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A microscope has two lenses</p><p>Objective lens → makes a big real image of the object</p><p>Eyepiece lens → looks at that image</p><p>The eyepiece works just like a magnifying glass.</p><p>It does not flip the image or make it smaller.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40071",
+   "question": "<p>Short sightedness can be corrected by what type of lens?<br></p>",
+   "option": {
+    "a": "<p>&nbsp;Concave lens<br></p>",
+    "b": "<p>Convex lens<br></p>",
+    "c": "<p>Converging lens</p>",
+    "d": "Mirrors"
+   },
+   "answer": "a",
+   "solution": "<p>In short-sightedness, you can see near objects clearly but far objects look blurry.</p><p>This happens because light from far objects is focused in front of the retina.</p><p>A concave lens spreads the light rays out a little before they enter the eye.</p><p>This moves the focus back onto the retina, making far objects clear</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40072",
+   "question": "<p>A short chain is sometimes attached to the back of a petrol tanker to?<br></p>",
+   "option": {
+    "a": "<p>generate more friction <br></p>",
+    "b": "<p>ensure the balancing of the tanker<br></p>",
+    "c": "<p>caution the driver when over speeding <br></p>",
+    "d": "<p>conduct excess charges to the earth <br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>It’s done to conduct excess electric charges safely to the earth.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">As the tanker moves, friction can build up static electricity,&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">which is dangerous around petrol vapors.&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The metal chain touches the ground and allows these&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">charges to discharge harmlessly.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40073",
+   "question": "<p>An electric generator has an e.m.f. of 240 V and an internal resistance of 1Ω.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">If the current supplied by the generator is 20A when the terminal voltage is 220 V.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Find the ratio of the power supplied to the power dissipated.</span></p>",
+   "option": {
+    "a": "<p>11:1</p>",
+    "b": "<p>1:11</p>",
+    "c": "<p>12:11</p>",
+    "d": "<p>11:12</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Lost volts = 240 - 220 = 20 V, consistent with I x r = 20 x 1. Power supplied to the external circuit = VI = 220 x 20 = 4400 W. Power dissipated in the internal resistance = I^2 r = 20^2 x 1 = 400 W. Ratio = 4400 : 400 = 11 : 1.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40074",
+   "question": "<p>A generator is on daily use and in the process, ten 60 W and five 40 W&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">tungsten bulbs are on for the same time interval.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The energy consumed daily is?</span></p>",
+   "option": {
+    "a": "<p>&nbsp;0.96 kWh<br></p>",
+    "b": "<p>1.92 kWh<br></p>",
+    "c": "<p>&nbsp;9.60 kWh<br></p>",
+    "d": "<p>19.20 kWh<br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>First, find the total power used:</p><p>Ten 60 W bulbs →<br>10 x 60 = 600 W<br><br>Five 40 W bulbs →<br>5 x 40 = 200 W</p><p>Total power<br>P = 600 + 200 = 800 W = 0.8 kW</p><p>Since the generator is in daily use, the bulbs are assumed to be on for 24 hours.<br>Energy consumed per day:</p><p>E = P x t = 0.8 × 24 = 19.2 kWh<br><br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40075",
+   "question": "<p>The d.c generator has essentially the same components as the a.c generator except the presence of?<br></p>",
+   "option": {
+    "a": "<p>Slip-ring<br></p>",
+    "b": "<p>Carbon brushes<br></p>",
+    "c": "<p>Split ring<br></p>",
+    "d": "<p>Armature</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A D.C. generator is essentially the same as an A.C. generator, except that it uses a split-ring commutator instead of slip rings.</p><p>The split ring converts the alternating current induced in the coil into direct current.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40076",
+   "question": "<p>A step-down transformer has a power output of 50 W and efficiency of 80%. if the mains supply voltage is 200 v.</p><p>Calculate the primary current of the transformer.</p>",
+   "option": {
+    "a": "<p>0.31 A</p>",
+    "b": "<p>3.20 A</p>",
+    "c": "<p>3.40 A</p>",
+    "d": "<p>5.00 A</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Power output = 50 W</p><p>Efficiency = 80%</p><p>Primary (mains) voltage = 200 V</p><p></p><p>Find input power</p><p></p><p>P<span style=\"font-size: 10.5px;\"><sub>in</sub>&nbsp;=&nbsp; V<sub>P</sub>&nbsp;I</span><span style=\"font-size: 7.875px;\"><sub>p</sub></span></p><p><br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40077",
+   "question": "<p>Caesium has a work function of 3 x 10<sup>-18</sup>J.</p><p>The maximum energy of liberated electrons when it is illuminated&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">by light of frequency 6.7 x 10</span><sup style=\"letter-spacing: 0.0312rem;\">14</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">HZ is? [h = 6.6 x 10</span><sup style=\"letter-spacing: 0.0312rem;\">-34</sup><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Js]</span></p>",
+   "option": {
+    "a": "<p>1.42 x 10<sup>-19</sup>J <br></p>",
+    "b": "<p>3.00 x 10<sup>-19</sup>J <br></p>",
+    "c": "<p>4.42 x 1010<sup>-19</sup>J <br></p>",
+    "d": "<p>&nbsp;7.42 x 10<sup>-19</sup>J <br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>E<sub>max&nbsp; </sub>= hf − Φ</p><p>Given:</p><p>h = 6.6x10<sup>-34</sup>Js<br></p><p>f = 6.7 x 10<sup>14</sup>Hz</p><p>Work function <br>Φ = 3.0 x 10<sup>-19</sup> J<br>First, calculate the photon energy:</p><p>hf = ( 6.6 x 10<sup>-34</sup>) ( 6.7 x 10<sup>14</sup>) </p><p>hf= 44.22 x 10<sup>-20</sup></p><p>hf= 4.42 x 10<sup>-19</sup>J</p><p>Now subtract the work function:</p><p>E<sub>max </sub>​= (4.42 x 10<sup>-19</sup>)− (3.00 x 10<sup>-19</sup>) </p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">E</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">max</sub>= 1.42 x 10<sup>-19</sup>J <br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40078",
+   "question": "<p>Zener diode is used for?<br></p>",
+   "option": {
+    "a": "<p>Current amplification</p>",
+    "b": "<p>&nbsp;Power amplification<br></p>",
+    "c": "<p>&nbsp;Voltage regulation<br></p>",
+    "d": "<p>&nbsp;Energy conversion<br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>A Zener diode is specifically designed to maintain a constant voltage across a circuit, even when the input voltage or load conditions change.<br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40079",
+   "question": "<p>When a pure semiconductor is heated, its resistance?<br></p>",
+   "option": {
+    "a": "<p>&nbsp;Increases <br></p>",
+    "b": "<p>Decreases <br></p>",
+    "c": "<p>&nbsp;Remains the same <br></p>",
+    "d": "<p>&nbsp;Increases and then decreases<br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>When a pure (intrinsic) semiconductor is heated, more charge carriers (electrons and holes) are generated. </p><p>This increases conductivity, so the resistance decreases.<br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40080",
+   "question": "<p>I. for current amplification.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">II. for voltage stabilization.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">III. for power amplification.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">IV. as a switch.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">which of the above are the uses of transistor?</span></p>",
+   "option": {
+    "a": "<p>&nbsp;I,II,III and IV</p>",
+    "b": "<p>&nbsp;I,III, and IV only</p>",
+    "c": "<p>&nbsp;I, II and III only</p>",
+    "d": "<p>I,II and IV only</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A transistor is an electronic component that can:</p><p>Current amplification:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It can take a small current and make it bigger.</span></p><p>Voltage stabilization:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">With the help of a simple circuit, a transistor can help keep the voltage steady.</span></p><p>Power amplification:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">It can increase power (used in speakers, amplifiers, etc.).</span></p><p>As a switch:&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A transistor can work like an ON/OFF switch.</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40081",
+   "question": "<p>The dimension of electromotive force are?<br></p>",
+   "option": {
+    "a": "<p>ML<sup>2</sup>T<sup>-3</sup>I<sup>-1</sup><br></p>",
+    "b": "<p>&nbsp;ML<sup>2</sup>T<sup>-3</sup>I<sup>-2</sup><br></p>",
+    "c": "<p>&nbsp;M<sup>2</sup>LT<sup>-2</sup>I<sup>-1</sup><br></p>",
+    "d": "<p>M<sup>2</sup>L<sup>2</sup>T<sup>-1</sup>I<sup>-1</sup><br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Electromotive force (emf) has the same dimension as voltage, which is energy per unit charge. </p><p>The dimensional formula works out to ML²T⁻³I⁻¹.</p><p><br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40082",
+   "question": "<p>The resultant of two forces 12N and 5N is 13N. What is the angle between the two forces?</p>",
+   "option": {
+    "a": "<p>&nbsp;0<sup>0</sup></p>",
+    "b": "<p>45<sup>0</sup></p>",
+    "c": "<p>90<sup>0</sup></p>",
+    "d": "<p>180<sup>0</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>First force = 12 N</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Second force = 5 N</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Resultant force = 13 N</span></p><p>122 + 52 = 144 +25 = 169</p><p>√169 = 13</p><p>This is exactly like a right-angled triangle (the famous 5–12–13 triangle).</p><p>When the resultant of two forces follows this pattern, it means the forces are perpendicular to each other.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Perpendicular angle = 90°</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40083",
+   "question": "<p>A force F is required to keep a 5 kg mass moving round a cycle of radius 3.5 m at a speed of 7 ms<sup>-1</sup>. </p><p>What is the speed if the force is tripled?<br></p>",
+   "option": {
+    "a": "<p>&nbsp;4.0 ms<sup>-1</sup><br></p>",
+    "b": "<p>6.6 ms<sup>-1</sup><br></p>",
+    "c": "<p>&nbsp;12.1 ms<sup>-1</sup><br></p>",
+    "d": "<p>&nbsp;21.0 ms<sup>-1</sup><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>For circular motion, the centripetal force is</p><p></p><p>Since mass (m) and radius (r) stay constant, force is proportional to v<sup>2</sup>:</p><p><sup> </sup>F ∝ v<sup>2<br></sup>If the force is tripled:<br>F<sub>2 </sub>= 3F<sub>1</sub></p><p></p><p>v<sup>2</sup><sub>2&nbsp;</sub>= v<span style=\"font-size: 10.5px;\"><sub>1</sub><sup>2&nbsp;</sup></span>3</p><p>v<sub>2</sub> = v<sub>1 </sub>√ 3<br></p><p>Given v1 = 7 m/s:</p><p>v<sub>2</sub> ​= 7√ 3 </p><p>v<sub>2</sub>​= 7 x 1.732</p><p>v<sub>2</sub> ​= 12.1m/s<br></p><p><br><br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40084",
+   "question": "<p>A body of mass 4 kg resting on a smooth horizontal plane is simultaneously acted upon by two perpendicular forces 6N and 8N.</p><p> Calculate the acceleration of the motion</p>",
+   "option": {
+    "a": "<p>2.5 ms-<sup>1</sup></p>",
+    "b": "<p>3.0 ms<sup>-1</sup></p>",
+    "c": "<p>4.0ms<sup>-1</sup></p>",
+    "d": "<p>4.5ms<sup>-1</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Mass of the body, m = 4 kg</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Two forces acting perpendicular to each other:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F₁ = 6 N</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">F₂ = 8 N</span></p><p>Since the forces are perpendicular, we use Pythagoras:</p><p><span style=\"font-size: 14px;\">F = √(</span><span style=\"letter-spacing: 0.0312rem;\">6</span><sup style=\"letter-spacing: 0.0312rem;\">2</sup><span style=\"letter-spacing: 0.0312rem;\">+8</span><sup style=\"letter-spacing: 0.0312rem;\">2</sup><sup style=\"letter-spacing: 0.0312rem;\">&nbsp;</sup><span style=\"letter-spacing: 0.0312rem;\">)</span></p><p><span style=\"letter-spacing: 0.0312rem;\">F =&nbsp;</span><span style=\"font-size: 14px;\">√(36 + 64) =&nbsp;√100</span><span style=\"letter-spacing: 0.0312rem;\">&nbsp;</span></p><p><span style=\"font-size: 14px;\">Use Newton’s Second Law F = ma</span></p><p><span style=\"letter-spacing: 0.0312rem;\">a = F/m = 10/4 = 2.5 ms-1</span></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40085",
+   "question": "<p>The diagram above shows a plank RS pivoted its center of gravity O and is in equilibrium with the weight P and Q. </p><p>If a weight 2P is added to P the plank will be in equilibrium again by?<br></p>",
+   "option": {
+    "a": "<p>&nbsp;Moving Q nearer to O <br></p>",
+    "b": "<p>&nbsp;Moving P nearer to O <br></p>",
+    "c": "<p>&nbsp;Adding a weight Q to Q <br></p>",
+    "d": "<p>&nbsp;Moving P further away from O<br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>When 2P is added to P, the weight on P’s side becomes 3P.<br>This makes the moment on P’s side larger, so to restore equilibrium, we must reduce the moment on P’s side or increase the moment on Q’s side.<br>Moment = Force × Distance from pivot<br>To reduce P’s moment, we can reduce its distance from the pivot O.<br>So the plank will balance again by moving P nearer to O.<br></p>",
+   "image": "images/jambpro_physics_c06514388a9ede19.png",
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40086",
+   "question": "<p>The efficiency of the pulley system shown above is 80%. find the effort E required to lift the load of 1200N</p>",
+   "option": {
+    "a": "<p><span style=\"font-size: 14px;\">275N</span></p>",
+    "b": "<p><span style=\"font-size: 14px;\">325N</span></p>",
+    "c": "<p><span style=\"font-size: 14px;\">375N</span></p>",
+    "d": "<p><span style=\"font-size: 14px;\">573N</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size: 14px;\">In this type of pulley system, the velocity ratio (VR) equals the number of rope segments supporting the load.</span></p><p><span style=\"font-size: 14px;\">For 4 pulleys (2 fixed + 2 movable):</span></p><p><span style=\"letter-spacing: 0.0312rem;\">&nbsp;VR = 4</span></p><p><span style=\"font-size: 14px;\">Find Mechanical Advantage (MA)&nbsp;&nbsp;η =MA / VR</span></p><p><span style=\"font-size: 14px;\">MA = η&nbsp;</span><span style=\"letter-spacing: 0.4992px;\">&nbsp;×</span><span style=\"font-size: 14px;\">&nbsp;VR = 0.8 × 4 = 3.2</span></p><p><span style=\"font-size: 14px;\">Find the Effort MA = Load / Effort&nbsp;</span></p><p><span style=\"font-size: 14px;\">Effort = 1200 / 3.2</span></p><p><span style=\"font-size: 14px;\">Effort = 375N</span></p>",
+   "image": "images/jambpro_physics_6a80d4c6d9ecfd10.png",
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40087",
+   "question": "<p>The diagram above is the heating curve for a solid, QR is the?<br></p>",
+   "option": {
+    "a": "<p>Melting region<br></p>",
+    "b": "<p>&nbsp;Boiling region <br></p>",
+    "c": "<p>&nbsp;Sublimation region <br></p>",
+    "d": "<p>Evaporating process <br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>On a heating curve for a solid:<br><br>QR is the flat section after the solid has heated up, where temperature stays constant while the solid changes to liquid.<br><br>This is the melting (fusion) region.<br></p>",
+   "image": "images/jambpro_physics_a6bdd3154b074a7a.png",
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40088",
+   "question": "<p>The above figure shows the motion of a progressive wave along a string. </p><p>The particle motion of the medium is in the direction?</p>",
+   "option": {
+    "a": "<p><span style=\"font-size: 14px;\">&nbsp;Parallel to OX</span></p>",
+    "b": "<p><span style=\"font-size: 14px;\">Parallel to OY</span></p>",
+    "c": "<p><span style=\"font-size: 14px;\">&nbsp;60<sup>0</sup> to OX</span></p>",
+    "d": "<p><span style=\"font-size: 14px;\">&nbsp;60v to OY</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"letter-spacing: 0.0312rem;\">A wave on a string is a transverse wave.&nbsp;</span><span style=\"letter-spacing: 0.0312rem;\">The wave moves along the string&nbsp; usually shown along OX.</span></p><p><span style=\"letter-spacing: 0.0312rem; font-size: 0.875rem;\">But the particles of the string move up and down, not forward</span></p><p><span style=\"font-size: 14px;\">Wave direction: along OX</span></p><p><span style=\"letter-spacing: 0.0312rem;\">Particle motion: perpendicular to OX, i.e. along OY</span></p>",
+   "image": "images/jambpro_physics_25469950d28d2863.png",
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40089",
+   "question": "<p>If a convex lens of focal length 12cm is used to produce a real image four times the size of the object, how far from the lens must the object be placed?</p>",
+   "option": {
+    "a": "<p>10 cm<br></p>",
+    "b": "<p>15 cm <br></p>",
+    "c": "<p>&nbsp;20 cm <br></p>",
+    "d": "<p>&nbsp;25 cm <br></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Only a converging (convex) lens can form a real, magnified image, so the lens is convex with f = 12 cm. Real image 4 times the size means v = 4u. 1/u + 1/(4u) = 1/12, so 5/(4u) = 1/12 and u = 15 cm.</p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40090",
+   "question": "<p>Find the effective resistance in the diagram above</p>",
+   "option": {
+    "a": "<p><span style=\"font-size: 14px;\">&nbsp;6 Ω</span></p>",
+    "b": "<p><span style=\"font-size: 14px;\">12 Ω</span></p>",
+    "c": "<p><span style=\"font-size: 14px;\">18 Ω</span></p>",
+    "d": "<p><span style=\"font-size: 14px;\">24 Ω</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"font-size: 14px;\">All are connected in series</span></p><p><span style=\"font-size: 14px;\">R1+ R2 +R3 +R4 +R5 + R6 = 4 + 4 + 4 + 4 + 4 + 4 = 24&nbsp;Ω</span></p>",
+   "image": "images/jambpro_physics_b3c70550869ee3d7.png",
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40091",
+   "question": "<p>Given the inductor of inductance 5mH, 10mH and 20mH connected in series, the effective inductance is<br></p>",
+   "option": {
+    "a": "<p>&nbsp;0.35mH <br></p>",
+    "b": "<p>3.50mH <br></p>",
+    "c": "<p>&nbsp;2.90mH <br></p>",
+    "d": "<p>35.0mH <br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>For inductors in series, the effective inductance is the sum of the individual inductances:<br><br>L<sub>total </sub>= L <sub>1 </sub>+ L<sub>2 </sub>+ L<sub>3</sub></p><p>Given:<br>L<sub>1 </sub>= 5 mH,&nbsp;&nbsp; L<sub>2 </sub>= 10 mH, &nbsp; L<sub>3 </sub>= 20 mH<br>L<sub>total </sub>= 5 + 10 +20 = 35 mH<br></p>",
+   "image": "images/jambpro_physics_c59d25b212b05dc5.png",
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40092",
+   "question": "<p>If electron are accelerated from rest through a potential difference of 10kv.</p><p>What is the wavelength of the associated electron?&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">[m = 9.1 x 10-31kg, e = 1.6 x 10-19C, h = 6.6 x 10-34Js]</span></p>",
+   "option": {
+    "a": "<p><span style=\"font-size: 14px;\">&nbsp;1.22 x 10<sup>-11</sup>m</span></p>",
+    "b": "<p><span style=\"font-size: 14px;\">3.87 x 10<sup>-10</sup>m</span></p>",
+    "c": "<p><span style=\"font-size: 14px;\">2.27 x 10<sup>11</sup>m</span></p>",
+    "d": "<p><span style=\"font-size: 14px;\">2.27 x 10<sup>14</sup>m</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"letter-spacing: 0.0312rem;\">We use the de Broglie wavelength formula for an electron accelerated through a voltage:</span></p><p><span style=\"letter-spacing: 0.0312rem;\">we use Broglie equation</span></p><p><span style=\"font-size: 14px;\">λ= h / p</span></p><p><span style=\"font-size: 14px;\"><br></span></p><p><span class=\"katex-display\"><span class=\"katex-html\" aria-hidden=\"true\"></span></span></p><p>Given</p><p>h = 6.6 x 10<sup>-34</sup>Js</p><p>m = 9.1 x 10<sup>-31</sup>Kg</p><p>e = 1.6 x 10<sup>-19</sup>C</p><p></p><p></p><p><br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_physics_40093",
+   "question": "<p><sup>14</sup><sub>7</sub>N +&nbsp; <sup>4</sup><sub>2</sub>He&nbsp; → <sup>17</sup><sub>8</sub> O + X </p><p>In the equation above, the particles X is?<br></p><p><br></p>",
+   "option": {
+    "a": "<p>&nbsp;a proton <br></p>",
+    "b": "<p>a neutron <br></p>",
+    "c": "<p>&nbsp;an α - particle<br></p>",
+    "d": "<p>&nbsp;a β - particle<br></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Step 1: Balance mass numbers (A)<br>14 + 4 = 17 + A<sub>X</sub><br>18 = 17 + A<sub>X</sub>  ⟹  A<sub>X </sub>= 1<br><br>Step 2: Balance atomic numbers (Z)<br>7 + 2 = 8 + Z<sub>X</sub><br>9 = 8 + Z<sub>X</sub>  ⟹  Z<sub>X </sub>= 1</p><p><br>Step 3: Identify the particle<br><br>Mass number = 1, atomic number = 1 → proton<br></p>",
+   "image": null,
+   "examyear": "2008",
+   "subject": "physics",
+   "section": ""
+  }
+ ]
+}

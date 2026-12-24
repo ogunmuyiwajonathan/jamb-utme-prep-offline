@@ -2,7 +2,7 @@
  "subject": "biology",
  "year": 2003,
  "fetchedAt": "2026-12-02T11:02:58.512364+00:00",
- "count": 40,
+ "count": 68,
  "data": [
   {
    "id": "590fe37f-f66c-4a5e-99d0-3f614f8f5ae6",
@@ -639,6 +639,454 @@
    },
    "answer": "d",
    "solution": "",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39896",
+   "question": "<p>The structures that are common to both plant and animal cells are labelled</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">IV and I</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">II and IV</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">II and III</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">I and II</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The parts labelled II and III represent structures found in both plant and animal cells (e.g., cytoplasm and nucleus). </p><p>The other labelled parts include plant-specific structures (like the cell wall).</p>",
+   "image": "images/jambpro_biology_dd325ebea32af9e1.gif",
+   "examyear": "2003",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39897",
+   "question": "<p>Food is stored in the structure labelled</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">III</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">I</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">IV</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">II</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The part labelled III is the vacuole, which serves as a storage site for cell sap and stored food materials in plant cells.</p>",
+   "image": "images/jambpro_biology_dd325ebea32af9e1.gif",
+   "examyear": "2003",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39899",
+   "question": "<p>A noticeable adaptation of the animal to its aquatic habitat is the possession of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">A wide mouth</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Large eyes</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Webbed digits</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Fore limbs</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Webbed digits act like paddles, helping the animal swim efficiently in water.</p>",
+   "image": "images/jambpro_biology_74fc937c8cc336ba.gif",
+   "examyear": "2003",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39900",
+   "question": "<p>The process of water loss and intake, indicated by the arrows labelled I and II are respectively</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Exhalation and osmosis</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Urination and diffusion</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Osmosis and diffusion</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Evaporation and osmosis</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>In frogs, water is lost mainly through the skin by evaporation, and water is taken in through the skin by osmosis (especially when in water).</p>",
+   "image": "images/jambpro_biology_74fc937c8cc336ba.gif",
+   "examyear": "2003",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39902",
+   "question": "<p>The similarity among organisms belonging to the same group will be least within each</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Family</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Order</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Kingdom</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Species</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Kingdom is the broadest group listed, so organisms in the same kingdom are least similar compared to those in family, order, or species.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39906",
+   "question": "<p>The stunted growth of a leguminous plant suffering from nitrogen deficiency may be corrected by inoculating the soil with</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Denitrifying bacteria</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Saprophytic bacteria</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Rhizobium</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Nitrosomonas</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Rhizobium bacteria live in root nodules of legumes and fix atmospheric nitrogen into usable forms, improving growth in nitrogen-deficient soil.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39907",
+   "question": "<p>If water that has been coloured red is poured at the base of a wilting plant, it will appear as a red stain in the cells of the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Xylem</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Epidermis</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Phloem</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Parenchyma</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Water (and dyes dissolved in it) is transported from roots to leaves through the xylem, so the red stain appears in xylem cells.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39908",
+   "question": "<p>The aim of the experiment is to demonstrate</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">That in mammal, gaseous exchange takes place in the lungs</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">The part played by the pleural cavity and diaphragm in respiration</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">That a large amount of oxygen is absorbed by the lungs</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">The presence of carbon (IV) oxide in the exhaled air</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The model (bell jar, rubber sheet, balloons) shows how changing chest cavity volume (like the diaphragm movement) creates pressure changes that make the lungs inflate and deflate.</p>",
+   "image": "images/jambpro_biology_74ed40c1ccef24aa.gif",
+   "examyear": "2003",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39909",
+   "question": "<p>In the experimental setup, the rubber sheet represents the organ called</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Pleural cavity</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Lungs</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Diaphragm</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Intercostal muscles</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The rubber sheet is pulled down/up to change the “chest” volume, just like the diaphragm does during breathing.</p>",
+   "image": "images/jambpro_biology_74ed40c1ccef24aa.gif",
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39911",
+   "question": "<p>The experiment is used to demonstrate that</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Plants lose water through guttation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Transpiration occurs through the leaves</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Water is necessary for photosynthesis</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Leaves are important to photosynthesis</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Water droplets collect inside the setup because the fresh leafy shoot releases water vapour from its leaves, which condenses—showing transpiration through leaves.</p>",
+   "image": "images/jambpro_biology_c9afea1b0185754a.gif",
+   "examyear": "2003",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39912",
+   "question": "<p>In the experiment, the layer of oil serves to prevent water loss</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Transpiration</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">E</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">vaporation</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Osmosis</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Guttation</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The oil forms a thin layer on the water surface, so water cannot evaporate directly from the beaker. </p><p>That way, any water droplets collected come from transpiration.</p>",
+   "image": "images/jambpro_biology_c9afea1b0185754a.gif",
+   "examyear": "2003",
+   "subject": "biology",
+   "section": "Use the diagram below to answer the question."
+  },
+  {
+   "id": "jambpro_biology_39913",
+   "question": "<p>Organisms I, II, III, and IV have surface/volume ratios of 1:2, 1:3, 1:4, and 1:5 respectively. </p><p>The organism that is likely to have the most complex transport system is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">IV</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">III</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">I</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">II</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>As the surface area to volume ratio decreases (from 1:2 to 1:5), diffusion becomes less efficient, so the organism needs a more complex transport system. IV (1:5) has the lowest ratio.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39915",
+   "question": "<p>The best method of propagating sugarcane is by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Seeding sowing</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Layering</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Grafting</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Stem cuttings</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sugarcane is commonly propagated vegetatively using stem cuttings (setts) because they sprout quickly and produce plants identical to the parent.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39924",
+   "question": "<p>A density-dependent factor that regulates the population size of an organism is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Disease</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Sudden flood</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Drought</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Fire outbreak</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Disease spreads more easily when population density is high, so its effect increases with crowding, making it density-dependent.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39925",
+   "question": "<p>One example of fossil fuels is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Limestone</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Coral</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Coal</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Firewood</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Coal is a fossil fuel formed from ancient plant remains over millions of years.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39926",
+   "question": "<p>The most effective method of dealing with non-biodegradable pollutants is by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Dumping</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Recycling</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Incineration</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Burying</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Non-biodegradable pollutants don’t break down easily</p><p>So the best approach is to reuse/process them into new products through recycling, reducing waste buildup.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39928",
+   "question": "<p>Mycorriza is an association between fungi and</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Protozoans</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Roots of higher plants</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Bacteria</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Filamentous algae</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Mycorrhiza is a mutual association between fungi and the roots of higher plants, helping the plant absorb water and minerals while the fungus gets sugars.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39929",
+   "question": "<p>A limited factor in a plant population near a chemical factory is likely to be</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Light</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Humidity</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Wind</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">pH</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Chemical factories can release pollutants that alter soil or water acidity/alkalinity</p><p>So pH becomes a limiting factor affecting plant growth and survival.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39930",
+   "question": "<p>Soil fertility can best be conserved by the activities of</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Earthworm</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Man</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Rodent</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Microbes</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>Microbes (bacteria and fungi) decompose organic matter to form humus and recycle nutrients (like nitrogen), </p><p>This is best maintains soil fertility.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39931",
+   "question": "<p>The pioneer organisms in ecological succession are usually the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Mosses</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Lichens</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Ferns</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Algae</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Lichens can grow on bare rocks and withstand harsh conditions, helping to break down rock into soil, so they are typical pioneer organisms.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39933",
+   "question": "<p>A man and his wife are both heterozygous for the sickle-cell trait. </p><p>The likely percentage of their offspring that will be either carriers or sicklers is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">75%</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">50%</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">25%</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">100%</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>If both parents are heterozygous (AS × AS), the offspring ratio is 1 AA : 2 AS : 1 SS.</p><p>So carriers (AS) = 50%&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sicklers (SS) = 25% → 50% + 25% = 75%.</span></p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39934",
+   "question": "<p>If the pair of alleles for baldness is given as Bb, a female carrier will be denoted by</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">X<sup>b</sup>Y<sup>B</sup></span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">X<sup>B</sup>X<sup>B</sup></span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">&nbsp;X<sup>B</sup>Y</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">X<sup>B</sup>X<sup>b</sup></span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>A female carrier must have two X chromosomes and be heterozygous—one carrying the dominant allele and the other carrying the recessive allele: XᴮXᵇ.</p><p> (Options A and C are males because they have Y.)</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39935",
+   "question": "<p>An organism that has been extensively used to test the chromosome theory of heredity is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Drosophila melanogaster</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Musca domestica</span></p>",
+    "c": "<p style=\"letter-spacing: 0.4992px;\">Zea mays</p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Homo sapiens</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The fruit fly (<i>Drosophila)</i> was widely used in genetics because it has few chromosomes, breeds quickly, and shows clear inherited traits, making it ideal for testing the chromosome theory of heredity.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39936",
+   "question": "<p>A feature associated with the Y-chromosome in humans is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Long eyelashes</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Prominent fingernails</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Facial hairs</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Enlarged breast</span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>The Y chromosome carries the SRY gene, </p><p>This triggers male development and influences male secondary sexual characteristics, including facial hair.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39937",
+   "question": "<p>The type of reproduction that leads to variation in animal and plant populations is</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Budding</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Sexual</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Vegetative</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Asexual</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Sexual reproduction mixes genes from two parents (through meiosis and fertilization)</p><p>creating genetic variation in offspring.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39940",
+   "question": "<p>The presence of sunken stomata and the folding of leaves are adaptations to</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Prevent entry of pathogens</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Reduce water loss</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Remove excess water</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Prevent guttation</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Sunken stomata and folded leaves trap moist air and reduce exposure to wind/heat, thereby reducing transpiration and water loss.</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39944",
+   "question": "<p>The inactive state exhibited by an animal during hot, dry seasons is termed</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Aestivation</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Dormancy</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Resting</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Hibernation</span></p>"
+   },
+   "answer": "a",
+   "solution": "<p>Aestivation is a state of reduced activity (summer Aestivation is a state of reduced activity (summer sleep) during hot, dry conditions to conserve water and energy.&nbsp;</p>",
+   "image": null,
+   "examyear": "2003",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_39945",
+   "question": "<p>In the egg of a bird, the embryo is located in the</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">Yolk</span></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">Embryo disc IV</span></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">Chalaza</span></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">Albumen</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The embryo develops from the germinal/embryo disc</p><p>A small spot on the surface of the yolk where cell division starts.</p>",
    "image": null,
    "examyear": "2003",
    "subject": "biology",

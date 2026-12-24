@@ -1,648 +1,1128 @@
 {
-  "subject": "mathematics",
-  "year": 2016,
-  "fetchedAt": "2026-12-02T10:41:03.711245+00:00",
-  "count": 40,
-  "data": [
-    {
-      "id": "6c32fb3c-55f9-40a3-b000-989222d220a8",
-      "question": "Integrate (2x<sup>3</sup>+2x)/x\n with respect to x",
-      "option": {
-        "a": "2x<sup>3</sup>/3 - 2x + k",
-        "b": "x<sup>3</sup> + 2x + k",
-        "c": "2x<sup>3</sup>/3 + 2x + k",
-        "d": "x<sup>3</sup> - 2x + k"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mo>&#x222B;<!-- ∫ --></mo>\n</math>"
-    },
-    {
-      "id": "a0e5c588-3915-4d36-8b46-b9e61d6114b1",
-      "question": "If the mean of 4, y, 8 and 10 is 7. Find Y?",
-      "option": {
-        "a": "6",
-        "b": "10",
-        "c": "7",
-        "d": "9"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "0f22d22a-503a-4ca7-a953-a20426cba5f4",
-      "question": "Find the derivative of y = (1/3X + 6)<sup>2</sup>",
-      "option": {
-        "a": "2( 1/3X + 6)",
-        "b": "2/3 ( 1/3x 6)",
-        "c": "2/3(1/3X + 6)<sup>2</sup>",
-        "d": "1/3(1/3X + 6)<sup>2</sup>"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "e80bb899-0181-45a0-852c-eaa798361820",
-      "question": "In a school of 150 students, 80 offer French while 60 offer Arabic and 20 offer neither. How many students offer both subjects?",
-      "option": {
-        "a": "45",
-        "b": "10",
-        "c": "35",
-        "d": "30"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "07829365-c6df-4a28-ad4b-b496bf61f11f",
-      "question": "If the 2nd term of a G.P is 8/9\n and the 6th term is 4(1/2)\n. Find the common ratio.",
-      "option": {
-        "a": "2",
-        "b": "3/2",
-        "c": "2/3",
-        "d": "3"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "e3106255-7836-481c-9dae-a1282bdf30c2",
-      "question": "From the diagram above, find the value of < OTQ",
-      "option": {
-        "a": "230°",
-        "b": "55°",
-        "c": "115°",
-        "d": "65°"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/mathematics_mathematics_e3106255-7836-481c-9dae-a1282bdf30c2.jpg",
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "4c1c404d-27dd-46fa-94d3-7afa8be943fa",
-      "question": "The sum of the interior angles of a polygon is a given as 1080o. Find the number of the sides of the polygon.",
-      "option": {
-        "a": "5",
-        "b": "7",
-        "c": "6",
-        "d": "8"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "10f79327-aa79-439a-85ec-43a99d578ad9",
-      "question": "In the diagram above, l<sub>1</sub> is parallel to l<sub>2</sub>, Find the value of < PMT",
-      "option": {
-        "a": "82°",
-        "b": "36°",
-        "c": "72°",
-        "d": "118°"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_10f79327-aa79-439a-85ec-43a99d578ad9.jpg",
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "f23baec7-9854-4fbc-a8b3-82ff2bea9624",
-      "question": "From the diagram above, Find the value of < ROP",
-      "option": {
-        "a": "110°",
-        "b": "70°",
-        "c": "95°",
-        "d": "85°"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/mathematics_mathematics_f23baec7-9854-4fbc-a8b3-82ff2bea9624.jpg",
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "5e4e076c-10f7-4b99-ade9-9a9fc1ccc257",
-      "question": "The venn diagram shows a class of 50 students with the games they play. How many students play only two games?",
-      "option": {
-        "a": "15",
-        "b": "16",
-        "c": "20",
-        "d": "18"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_5e4e076c-10f7-4b99-ade9-9a9fc1ccc257.jpg",
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "92a4c305-f4a8-43e9-8bd8-2735ca0eee04",
-      "question": "If line p = 5x + 3 is parallel to line p = wx + 5. Find the value of w.",
-      "option": {
-        "a": "7",
-        "b": "3",
-        "c": "6",
-        "d": "5"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "cd368f1f-954c-409a-930e-5a733b6891d8",
-      "question": "Evaluate ∫\n(cos4x + sin3x)dx",
-      "option": {
-        "a": "sin4x - cos3x + k",
-        "b": "sin4x + cos3x + k",
-        "c": "1/4 sin4x - 1/3cos3x + k",
-        "d": "1/4sin4x + 1/3 cos3x + k"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "aeee86af-b18f-428f-b3f3-c3c752e22eed",
-      "question": "If x<sub>10</sub> = 23<sub>5</sub>. Find x",
-      "option": {
-        "a": "15",
-        "b": "12",
-        "c": "14",
-        "d": "13"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "50a90f8f-2726-4901-a3fa-e60278bbbd37",
-      "question": "The pie chart above shows the distribution of subjects offered by students in SSS III level. If 80 students enrolled in the class. What is the size of the angle of the sector in economics?",
-      "option": {
-        "a": "24°",
-        "b": "39°",
-        "c": "32°",
-        "d": "36°"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/mathematics_mathematics_50a90f8f-2726-4901-a3fa-e60278bbbd37.jpg",
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "300f8ea5-4b06-47bc-b7a3-edd28c479fe1",
-      "question": "Calculate the range of 20, -6, 25, 30, 21, 28, 32, 33, 34, 5, 3, 2, and 1.",
-      "option": {
-        "a": "32",
-        "b": "36",
-        "c": "33",
-        "d": "40"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a218912f-2f6c-46aa-80b4-6a6e99a2e5cf",
-      "question": "The bar chart above shows the number of visitors received in a week. How many visitors were received on Friday, Tuesday and Sunday?",
-      "option": {
-        "a": "17",
-        "b": "22",
-        "c": "20",
-        "d": "16"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": "images/mathematics_mathematics_a218912f-2f6c-46aa-80b4-6a6e99a2e5cf.jpg",
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "53fba7e9-828f-429c-9624-481027ddda10",
-      "question": "Factorize k<sup>2</sup> - 2kp + p<sup>2</sup>",
-      "option": {
-        "a": "(k +p)<sup>2</sup>",
-        "b": "(k - p)<sup>2</sup>",
-        "c": "k<sup>2</sup> + p<sup>2</sup>",
-        "d": "k<sup>2</sup> - p<sup>2</sup>"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "573d1168-835f-4ad4-85bf-b7c3a658450e",
-      "question": "Calculate the perimeter of a sector of a circle of raduis 12cm and angle 60°.",
-      "option": {
-        "a": "(12 + 4π)cm",
-        "b": "(24 + 4π)cm",
-        "c": "(12 + 6π)cm",
-        "d": "(24 + 6π)cm"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "538144e2-e52b-400b-8cc5-67f5ad1cd0af",
-      "question": "The table above shows the frequency distribution of marks obtained by a group of students. If the total mark is 48, find the value of y.",
-      "option": {
-        "a": "6",
-        "b": "8",
-        "c": "7",
-        "d": "5"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/mathematics_mathematics_538144e2-e52b-400b-8cc5-67f5ad1cd0af.jpg",
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mtable columnalign=\"center center\" rowspacing=\"4pt\" columnspacing=\"1em\" rowlines=\"solid\" columnlines=\"solid\">\n    <mtr>\n      <mtd>\n        <mi>M</mi>\n        <mi>a</mi>\n        <mi>r</mi>\n        <mi>k</mi>\n        <mi>s</mi>\n      </mtd>\n      <mtd>\n        <mn>2</mn>\n      </mtd>\n      <mtd>\n        <mn>3</mn>\n      </mtd>\n      <mtd>\n        <mn>4</mn>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mi>F</mi>\n        <mi>r</mi>\n        <mi>e</mi>\n        <mi>q</mi>\n        <mi>u</mi>\n        <mi>e</mi>\n        <mi>n</mi>\n        <mi>c</mi>\n        <mi>y</mi>\n      </mtd>\n      <mtd>\n        <mn>4</mn>\n      </mtd>\n      <mtd>\n        <mn>4</mn>\n      </mtd>\n      <mtd>\n        <mi>y</mi>\n      </mtd>\n    </mtr>\n  </mtable>\n</math>"
-    },
-    {
-      "id": "1de03f48-a58d-44d4-b9f0-6e559de7aa00",
-      "question": "Given U = {x: x is a positive integer less than 15} and P = {x: x is even number from 1 to 14}. Find the compliment of P.",
-      "option": {
-        "a": "{1, 3, 5, 7, 9, 11, 13, 15}",
-        "b": "{2, 3, 5, 7, 9, 11, 13}",
-        "c": "{1, 3, 5, 7, 9, 11, 13}",
-        "d": "{2, 3, 5, 7, 11, 15}"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "c91dc9f6-6615-4099-8d7d-f9beee6496ad",
-      "question": "Simplify (0.026 × 0.36)/0.69\n. Leave your answer in standard form",
-      "option": {
-        "a": "1.36 x 10-4",
-        "b": "1.36 x 10-3",
-        "c": "1.36 x 10-1",
-        "d": "1.36 x 10-2"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "edf40740-c7d0-46de-b3ab-e7731760c2a2",
-      "question": "A number of pencils were shared out among Bisi, Sola and Tunde in the ratio of 2:3:5 respectively. If Bisi got 5, how many were shared out?",
-      "option": {
-        "a": "15",
-        "b": "25",
-        "c": "30",
-        "d": "50"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "fca3f088-36ed-482e-b60b-190ce5f7b18e",
-      "question": "Calculate the perimeter of a sector of a circle of raduis 9cm and angle 36o.",
-      "option": {
-        "a": "18cm",
-        "b": "(18 + 9π/5)cm",
-        "c": "(9 + 9π/5)cm",
-        "d": "9π/5cm"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "f4703ff1-dfa5-41b6-ad46-81de80574e04",
-      "question": "Evaluate (〖27〗<sup>(1/3)</sup> -8<sup>(2/3)</sup>)/(〖16〗^<sup>(2/4)</sup> × 2)",
-      "option": {
-        "a": "23/5",
-        "b": "-(23/5)",
-        "c": "=B27-(1/8)",
-        "d": "21/7"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msup>\n        <mn>27</mn>\n        <mfrac>\n          <mn>1</mn>\n          <mn>3</mn>\n        </mfrac>\n      </msup>\n      <mo>&#x2212;<!-- − --></mo>\n      <msup>\n        <mn>8</mn>\n        <mfrac>\n          <mn>2</mn>\n          <mn>3</mn>\n        </mfrac>\n      </msup>\n    </mrow>\n    <mrow>\n      <msup>\n        <mn>16</mn>\n        <mfrac>\n          <mn>2</mn>\n          <mn>4</mn>\n        </mfrac>\n      </msup>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>2</mn>\n    </mrow>\n  </mfrac>\n</math>"
-    },
-    {
-      "id": "f386da8f-a885-48a4-ad33-df9f1bfb7918",
-      "question": "From the table above, find the median",
-      "option": {
-        "a": "3",
-        "b": "5",
-        "c": "4",
-        "d": "6"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": "images/mathematics_mathematics_f386da8f-a885-48a4-ad33-df9f1bfb7918.jpg",
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "dc60b0e9-fbf3-4141-97f6-dbdf79062213",
-      "question": "Find dy/dx, if y = 2/3 x<sup>3</sup> - 4/x",
-      "option": {
-        "a": "3x<sup>2</sup> - 4/x",
-        "b": "2x<sup>2</sup> +4/x2",
-        "c": "3x<sup>2</sup> + 4/x2",
-        "d": "2x<sup>2</sup> - 4/x"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "8b275d70-5ba0-4f11-a121-f11d8bc69166",
-      "question": "Evaluate (0.8×0.43×0.031)/(0.05×0.72×0.021)\n. Correct to four significant figures.",
-      "option": {
-        "a": "14.09",
-        "b": "14.1",
-        "c": "14.12",
-        "d": "14.11"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "37333d7b-de5f-429f-a9dd-d811a84971c5",
-      "question": "An arc subtends an angle of 30o at the centre of a circle radius 12cm. Calculate the length of the arc.",
-      "option": {
-        "a": "6π cm",
-        "b": "2π cm",
-        "c": "3π cm",
-        "d": "9π cm"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "3eddfa07-0a28-4ac2-9ed4-037761984ec9",
-      "question": "Evaluate ∫<sub>0</sub><sup>π/2</sup> sin xdx",
-      "option": {
-        "a": "2",
-        "b": "-1",
-        "c": "1",
-        "d": "-2"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <munderover>\n    <mo>&#x222B;<!-- ∫ --></mo>\n    <mn>0</mn>\n    <mfrac>\n      <mi>&#x03C0;<!-- π --></mi>\n      <mn>2</mn>\n    </mfrac>\n  </munderover>\n</math>"
-    },
-    {
-      "id": "6e2d530e-c467-44ae-86f4-c61f290d3a0c",
-      "question": "An arc of the length 16π cm subtends an angle of 80° at the centre of the circle. Find the radius of the circle.",
-      "option": {
-        "a": "24cm",
-        "b": "28cm",
-        "c": "36cm",
-        "d": "32cm"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a2eb5366-76b9-4ad4-b9f3-63230c16f5f1",
-      "question": "The mean of 2-t, 4+t, 3-2t, 2+t and t-1 is",
-      "option": {
-        "a": "2",
-        "b": "t",
-        "c": "-t",
-        "d": "-2"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "ecdd92bb-7a9d-4ed5-9ed0-08d083e08797",
-      "question": "Evaluate (12.02×20.06)/(26.04×60.06)\n, correct to three significant figures.",
-      "option": {
-        "a": "0.157",
-        "b": "0.154",
-        "c": "0.155",
-        "d": "0.158"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>12.02</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>20.06</mn>\n    </mrow>\n    <mrow>\n      <mn>26.04</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>60.06</mn>\n    </mrow>\n  </mfrac>\n</math>"
-    },
-    {
-      "id": "6d164408-93ec-4e6d-b771-be2d033fbd81",
-      "question": "If y = 2x<sup>3</sup> + 6x<sup>2</sup> + 6x + 1, Find dy/dx",
-      "option": {
-        "a": "6x<sup>2</sup> + 12x + 1",
-        "b": "6x<sup>2</sup> + 6x + 1",
-        "c": "6x<sup>2</sup> + 6x + 6",
-        "d": "6x<sup>2</sup> + 12x + 6"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "824a5afd-ada4-4691-a35d-3195d1267e0a",
-      "question": "The nth term of the sequence 3, 9, 27, 81.....is",
-      "option": {
-        "a": "3 x 3n-2",
-        "b": "3 x 3n-1",
-        "c": "3 x 3n+2",
-        "d": "3 x 3n+1"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "bbc20eba-9edc-4b19-b2b8-10f662ff3fd5",
-      "question": "Simplify 1 - (1/7 x 3(1/2) ÷\n 3/4",
-      "option": {
-        "a": "2",
-        "b": "1/3",
-        "c": "1",
-        "d": "2/3"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "0801d9ef-0f07-44d6-b4b5-4ef6ac64f062",
-      "question": "If a car travels 120km on 45 litres of petrol, how much petrol is needed for a journey of 600km?",
-      "option": {
-        "a": "720 litres",
-        "b": "160 litres",
-        "c": "225 litres",
-        "d": "960 litres"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "e66ff29f-84f0-4508-9f88-df0c664c0f20",
-      "question": "Find dy/dx. If y = 3x<sup>3</sup> + 2x<sup>2</sup> + 3x + 1",
-      "option": {
-        "a": "9x<sup>2</sup>  + 4x + 3",
-        "b": "9x<sup>2</sup>  - 4x - 3",
-        "c": "9x<sup>2</sup>  + 4x - 3",
-        "d": "9x<sup>2</sup>  - 4x + 3"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "d93a5af3-3e78-497c-a7fb-f2a879cb38c3",
-      "question": "Evaluate ∫\n(sinx - 5x<sup>2</sup>)dx",
-      "option": {
-        "a": "-cosx - 10x + k",
-        "b": "cosx - 5x<sup>3</sup>/3\n + k",
-        "c": "-cosx - 5x<sup>3</sup>/3 + k",
-        "d": "cosx - 10x + k"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "1f0e016d-5a49-4830-af92-653eb0ec24b2",
-      "question": "If N = p/2((T<sub>1</sub> −T<sub>2</sub> )/T<sub>1</sub> ). Find P when N = 12, T<sub>1</sub>  = 27 and T<sub>2</sub>  = 24.",
-      "option": {
-        "a": "48",
-        "b": "108",
-        "c": "54",
-        "d": "216"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a95896b0-9c05-4b1e-adf1-83c0dd2c3834",
-      "question": "Solve for x and y respectively\n3x - 5y = 9\n6x - 4y = 12",
-      "option": {
-        "a": "3/4 , 1",
-        "b": "4/3 , 1",
-        "c": "3/4 , -1",
-        "d": "4/3 , -1"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2016",
-      "subject": "mathematics",
-      "section": ""
-    }
-  ]
+ "subject": "mathematics",
+ "year": 2016,
+ "fetchedAt": "2026-12-02T10:41:03.711245+00:00",
+ "count": 70,
+ "data": [
+  {
+   "id": "6c32fb3c-55f9-40a3-b000-989222d220a8",
+   "question": "Integrate (2x<sup>3</sup>+2x)/x\n with respect to x",
+   "option": {
+    "a": "2x<sup>3</sup>/3 - 2x + k",
+    "b": "x<sup>3</sup> + 2x + k",
+    "c": "2x<sup>3</sup>/3 + 2x + k",
+    "d": "x<sup>3</sup> - 2x + k"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mo>&#x222B;<!-- ∫ --></mo>\n</math>"
+  },
+  {
+   "id": "a0e5c588-3915-4d36-8b46-b9e61d6114b1",
+   "question": "If the mean of 4, y, 8 and 10 is 7. Find Y?",
+   "option": {
+    "a": "6",
+    "b": "10",
+    "c": "7",
+    "d": "9"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "0f22d22a-503a-4ca7-a953-a20426cba5f4",
+   "question": "Find the derivative of y = (1/3X + 6)<sup>2</sup>",
+   "option": {
+    "a": "2( 1/3X + 6)",
+    "b": "2/3 ( 1/3x 6)",
+    "c": "2/3(1/3X + 6)<sup>2</sup>",
+    "d": "1/3(1/3X + 6)<sup>2</sup>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e80bb899-0181-45a0-852c-eaa798361820",
+   "question": "In a school of 150 students, 80 offer French while 60 offer Arabic and 20 offer neither. How many students offer both subjects?",
+   "option": {
+    "a": "45",
+    "b": "10",
+    "c": "35",
+    "d": "30"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "07829365-c6df-4a28-ad4b-b496bf61f11f",
+   "question": "If the 2nd term of a G.P is 8/9\n and the 6th term is 4(1/2)\n. Find the common ratio.",
+   "option": {
+    "a": "2",
+    "b": "3/2",
+    "c": "2/3",
+    "d": "3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e3106255-7836-481c-9dae-a1282bdf30c2",
+   "question": "From the diagram above, find the value of < OTQ",
+   "option": {
+    "a": "230°",
+    "b": "55°",
+    "c": "115°",
+    "d": "65°"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/mathematics_mathematics_e3106255-7836-481c-9dae-a1282bdf30c2.jpg",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "4c1c404d-27dd-46fa-94d3-7afa8be943fa",
+   "question": "The sum of the interior angles of a polygon is a given as 1080o. Find the number of the sides of the polygon.",
+   "option": {
+    "a": "5",
+    "b": "7",
+    "c": "6",
+    "d": "8"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "10f79327-aa79-439a-85ec-43a99d578ad9",
+   "question": "In the diagram above, l<sub>1</sub> is parallel to l<sub>2</sub>, Find the value of < PMT",
+   "option": {
+    "a": "82°",
+    "b": "36°",
+    "c": "72°",
+    "d": "118°"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_10f79327-aa79-439a-85ec-43a99d578ad9.jpg",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f23baec7-9854-4fbc-a8b3-82ff2bea9624",
+   "question": "From the diagram above, Find the value of < ROP",
+   "option": {
+    "a": "110°",
+    "b": "70°",
+    "c": "95°",
+    "d": "85°"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/mathematics_mathematics_f23baec7-9854-4fbc-a8b3-82ff2bea9624.jpg",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "5e4e076c-10f7-4b99-ade9-9a9fc1ccc257",
+   "question": "The venn diagram shows a class of 50 students with the games they play. How many students play only two games?",
+   "option": {
+    "a": "15",
+    "b": "16",
+    "c": "20",
+    "d": "18"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_5e4e076c-10f7-4b99-ade9-9a9fc1ccc257.jpg",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "92a4c305-f4a8-43e9-8bd8-2735ca0eee04",
+   "question": "If line p = 5x + 3 is parallel to line p = wx + 5. Find the value of w.",
+   "option": {
+    "a": "7",
+    "b": "3",
+    "c": "6",
+    "d": "5"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "cd368f1f-954c-409a-930e-5a733b6891d8",
+   "question": "Evaluate ∫\n(cos4x + sin3x)dx",
+   "option": {
+    "a": "sin4x - cos3x + k",
+    "b": "sin4x + cos3x + k",
+    "c": "1/4 sin4x - 1/3cos3x + k",
+    "d": "1/4sin4x + 1/3 cos3x + k"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "aeee86af-b18f-428f-b3f3-c3c752e22eed",
+   "question": "If x<sub>10</sub> = 23<sub>5</sub>. Find x",
+   "option": {
+    "a": "15",
+    "b": "12",
+    "c": "14",
+    "d": "13"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "50a90f8f-2726-4901-a3fa-e60278bbbd37",
+   "question": "The pie chart above shows the distribution of subjects offered by students in SSS III level. If 80 students enrolled in the class. What is the size of the angle of the sector in economics?",
+   "option": {
+    "a": "24°",
+    "b": "39°",
+    "c": "32°",
+    "d": "36°"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/mathematics_mathematics_50a90f8f-2726-4901-a3fa-e60278bbbd37.jpg",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "300f8ea5-4b06-47bc-b7a3-edd28c479fe1",
+   "question": "Calculate the range of 20, -6, 25, 30, 21, 28, 32, 33, 34, 5, 3, 2, and 1.",
+   "option": {
+    "a": "32",
+    "b": "36",
+    "c": "33",
+    "d": "40"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a218912f-2f6c-46aa-80b4-6a6e99a2e5cf",
+   "question": "The bar chart above shows the number of visitors received in a week. How many visitors were received on Friday, Tuesday and Sunday?",
+   "option": {
+    "a": "17",
+    "b": "22",
+    "c": "20",
+    "d": "16"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": "images/mathematics_mathematics_a218912f-2f6c-46aa-80b4-6a6e99a2e5cf.jpg",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "53fba7e9-828f-429c-9624-481027ddda10",
+   "question": "Factorize k<sup>2</sup> - 2kp + p<sup>2</sup>",
+   "option": {
+    "a": "(k +p)<sup>2</sup>",
+    "b": "(k - p)<sup>2</sup>",
+    "c": "k<sup>2</sup> + p<sup>2</sup>",
+    "d": "k<sup>2</sup> - p<sup>2</sup>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "573d1168-835f-4ad4-85bf-b7c3a658450e",
+   "question": "Calculate the perimeter of a sector of a circle of raduis 12cm and angle 60°.",
+   "option": {
+    "a": "(12 + 4π)cm",
+    "b": "(24 + 4π)cm",
+    "c": "(12 + 6π)cm",
+    "d": "(24 + 6π)cm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "538144e2-e52b-400b-8cc5-67f5ad1cd0af",
+   "question": "The table above shows the frequency distribution of marks obtained by a group of students. If the total mark is 48, find the value of y.",
+   "option": {
+    "a": "6",
+    "b": "8",
+    "c": "7",
+    "d": "5"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/mathematics_mathematics_538144e2-e52b-400b-8cc5-67f5ad1cd0af.jpg",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mtable columnalign=\"center center\" rowspacing=\"4pt\" columnspacing=\"1em\" rowlines=\"solid\" columnlines=\"solid\">\n    <mtr>\n      <mtd>\n        <mi>M</mi>\n        <mi>a</mi>\n        <mi>r</mi>\n        <mi>k</mi>\n        <mi>s</mi>\n      </mtd>\n      <mtd>\n        <mn>2</mn>\n      </mtd>\n      <mtd>\n        <mn>3</mn>\n      </mtd>\n      <mtd>\n        <mn>4</mn>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mi>F</mi>\n        <mi>r</mi>\n        <mi>e</mi>\n        <mi>q</mi>\n        <mi>u</mi>\n        <mi>e</mi>\n        <mi>n</mi>\n        <mi>c</mi>\n        <mi>y</mi>\n      </mtd>\n      <mtd>\n        <mn>4</mn>\n      </mtd>\n      <mtd>\n        <mn>4</mn>\n      </mtd>\n      <mtd>\n        <mi>y</mi>\n      </mtd>\n    </mtr>\n  </mtable>\n</math>"
+  },
+  {
+   "id": "1de03f48-a58d-44d4-b9f0-6e559de7aa00",
+   "question": "Given U = {x: x is a positive integer less than 15} and P = {x: x is even number from 1 to 14}. Find the compliment of P.",
+   "option": {
+    "a": "{1, 3, 5, 7, 9, 11, 13, 15}",
+    "b": "{2, 3, 5, 7, 9, 11, 13}",
+    "c": "{1, 3, 5, 7, 9, 11, 13}",
+    "d": "{2, 3, 5, 7, 11, 15}"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c91dc9f6-6615-4099-8d7d-f9beee6496ad",
+   "question": "Simplify (0.026 × 0.36)/0.69\n. Leave your answer in standard form",
+   "option": {
+    "a": "1.36 x 10-4",
+    "b": "1.36 x 10-3",
+    "c": "1.36 x 10-1",
+    "d": "1.36 x 10-2"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "edf40740-c7d0-46de-b3ab-e7731760c2a2",
+   "question": "A number of pencils were shared out among Bisi, Sola and Tunde in the ratio of 2:3:5 respectively. If Bisi got 5, how many were shared out?",
+   "option": {
+    "a": "15",
+    "b": "25",
+    "c": "30",
+    "d": "50"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "fca3f088-36ed-482e-b60b-190ce5f7b18e",
+   "question": "Calculate the perimeter of a sector of a circle of raduis 9cm and angle 36o.",
+   "option": {
+    "a": "18cm",
+    "b": "(18 + 9π/5)cm",
+    "c": "(9 + 9π/5)cm",
+    "d": "9π/5cm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "f4703ff1-dfa5-41b6-ad46-81de80574e04",
+   "question": "Evaluate (〖27〗<sup>(1/3)</sup> -8<sup>(2/3)</sup>)/(〖16〗^<sup>(2/4)</sup> × 2)",
+   "option": {
+    "a": "23/5",
+    "b": "-(23/5)",
+    "c": "=B27-(1/8)",
+    "d": "21/7"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msup>\n        <mn>27</mn>\n        <mfrac>\n          <mn>1</mn>\n          <mn>3</mn>\n        </mfrac>\n      </msup>\n      <mo>&#x2212;<!-- − --></mo>\n      <msup>\n        <mn>8</mn>\n        <mfrac>\n          <mn>2</mn>\n          <mn>3</mn>\n        </mfrac>\n      </msup>\n    </mrow>\n    <mrow>\n      <msup>\n        <mn>16</mn>\n        <mfrac>\n          <mn>2</mn>\n          <mn>4</mn>\n        </mfrac>\n      </msup>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>2</mn>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "f386da8f-a885-48a4-ad33-df9f1bfb7918",
+   "question": "From the table above, find the median",
+   "option": {
+    "a": "3",
+    "b": "5",
+    "c": "4",
+    "d": "6"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/mathematics_mathematics_f386da8f-a885-48a4-ad33-df9f1bfb7918.jpg",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "dc60b0e9-fbf3-4141-97f6-dbdf79062213",
+   "question": "Find dy/dx, if y = 2/3 x<sup>3</sup> - 4/x",
+   "option": {
+    "a": "3x<sup>2</sup> - 4/x",
+    "b": "2x<sup>2</sup> +4/x2",
+    "c": "3x<sup>2</sup> + 4/x2",
+    "d": "2x<sup>2</sup> - 4/x"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8b275d70-5ba0-4f11-a121-f11d8bc69166",
+   "question": "Evaluate (0.8×0.43×0.031)/(0.05×0.72×0.021)\n. Correct to four significant figures.",
+   "option": {
+    "a": "14.09",
+    "b": "14.1",
+    "c": "14.12",
+    "d": "14.11"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "37333d7b-de5f-429f-a9dd-d811a84971c5",
+   "question": "An arc subtends an angle of 30o at the centre of a circle radius 12cm. Calculate the length of the arc.",
+   "option": {
+    "a": "6π cm",
+    "b": "2π cm",
+    "c": "3π cm",
+    "d": "9π cm"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3eddfa07-0a28-4ac2-9ed4-037761984ec9",
+   "question": "Evaluate ∫<sub>0</sub><sup>π/2</sup> sin xdx",
+   "option": {
+    "a": "2",
+    "b": "-1",
+    "c": "1",
+    "d": "-2"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <munderover>\n    <mo>&#x222B;<!-- ∫ --></mo>\n    <mn>0</mn>\n    <mfrac>\n      <mi>&#x03C0;<!-- π --></mi>\n      <mn>2</mn>\n    </mfrac>\n  </munderover>\n</math>"
+  },
+  {
+   "id": "6e2d530e-c467-44ae-86f4-c61f290d3a0c",
+   "question": "An arc of the length 16π cm subtends an angle of 80° at the centre of the circle. Find the radius of the circle.",
+   "option": {
+    "a": "24cm",
+    "b": "28cm",
+    "c": "36cm",
+    "d": "32cm"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a2eb5366-76b9-4ad4-b9f3-63230c16f5f1",
+   "question": "The mean of 2-t, 4+t, 3-2t, 2+t and t-1 is",
+   "option": {
+    "a": "2",
+    "b": "t",
+    "c": "-t",
+    "d": "-2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ecdd92bb-7a9d-4ed5-9ed0-08d083e08797",
+   "question": "Evaluate (12.02×20.06)/(26.04×60.06)\n, correct to three significant figures.",
+   "option": {
+    "a": "0.157",
+    "b": "0.154",
+    "c": "0.155",
+    "d": "0.158"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>12.02</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>20.06</mn>\n    </mrow>\n    <mrow>\n      <mn>26.04</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>60.06</mn>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+   "id": "6d164408-93ec-4e6d-b771-be2d033fbd81",
+   "question": "If y = 2x<sup>3</sup> + 6x<sup>2</sup> + 6x + 1, Find dy/dx",
+   "option": {
+    "a": "6x<sup>2</sup> + 12x + 1",
+    "b": "6x<sup>2</sup> + 6x + 1",
+    "c": "6x<sup>2</sup> + 6x + 6",
+    "d": "6x<sup>2</sup> + 12x + 6"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "824a5afd-ada4-4691-a35d-3195d1267e0a",
+   "question": "The nth term of the sequence 3, 9, 27, 81.....is",
+   "option": {
+    "a": "3 x 3n-2",
+    "b": "3 x 3n-1",
+    "c": "3 x 3n+2",
+    "d": "3 x 3n+1"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "bbc20eba-9edc-4b19-b2b8-10f662ff3fd5",
+   "question": "Simplify 1 - (1/7 x 3(1/2) ÷\n 3/4",
+   "option": {
+    "a": "2",
+    "b": "1/3",
+    "c": "1",
+    "d": "2/3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "0801d9ef-0f07-44d6-b4b5-4ef6ac64f062",
+   "question": "If a car travels 120km on 45 litres of petrol, how much petrol is needed for a journey of 600km?",
+   "option": {
+    "a": "720 litres",
+    "b": "160 litres",
+    "c": "225 litres",
+    "d": "960 litres"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e66ff29f-84f0-4508-9f88-df0c664c0f20",
+   "question": "Find dy/dx. If y = 3x<sup>3</sup> + 2x<sup>2</sup> + 3x + 1",
+   "option": {
+    "a": "9x<sup>2</sup>  + 4x + 3",
+    "b": "9x<sup>2</sup>  - 4x - 3",
+    "c": "9x<sup>2</sup>  + 4x - 3",
+    "d": "9x<sup>2</sup>  - 4x + 3"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d93a5af3-3e78-497c-a7fb-f2a879cb38c3",
+   "question": "Evaluate ∫\n(sinx - 5x<sup>2</sup>)dx",
+   "option": {
+    "a": "-cosx - 10x + k",
+    "b": "cosx - 5x<sup>3</sup>/3\n + k",
+    "c": "-cosx - 5x<sup>3</sup>/3 + k",
+    "d": "cosx - 10x + k"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1f0e016d-5a49-4830-af92-653eb0ec24b2",
+   "question": "If N = p/2((T<sub>1</sub> −T<sub>2</sub> )/T<sub>1</sub> ). Find P when N = 12, T<sub>1</sub>  = 27 and T<sub>2</sub>  = 24.",
+   "option": {
+    "a": "48",
+    "b": "108",
+    "c": "54",
+    "d": "216"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a95896b0-9c05-4b1e-adf1-83c0dd2c3834",
+   "question": "Solve for x and y respectively\n3x - 5y = 9\n6x - 4y = 12",
+   "option": {
+    "a": "3/4 , 1",
+    "b": "4/3 , 1",
+    "c": "3/4 , -1",
+    "d": "4/3 , -1"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2684",
+   "question": "<p>Integrate <mark>2x<sup>3</sup>&nbsp;+ 2x</mark>&nbsp; &nbsp;with respect to x&nbsp;<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; x&nbsp;&nbsp;</p>",
+   "option": {
+    "a": "<p><u>2x</u><sup>3&nbsp;</sup>- 2x + k<br>3&nbsp;</p>",
+    "b": "<p>x<span style=\"font-size: 10.5px;\"><sup>3&nbsp;</sup>&nbsp;+ 2x +k&nbsp;</span></p>",
+    "c": "<p><u>2</u>x<sup>3</sup>&nbsp;+ 2x + k<br>3<br></p>",
+    "d": "<p>x<sup>3</sup>&nbsp;- 2x + k&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2688",
+   "question": "<p> </p><p>Find the common ratio&nbsp;</p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>3/2</p>",
+    "c": "<p>2/3</p>",
+    "d": "<p>3</p>"
+   },
+   "answer": "b",
+   "solution": "<p>For a G.p.;</p><p>Tn = ar<sup>n-1</sup></p><p>When n = 2 and 6 we have;</p><p>T<sup>2</sup> = ar = 8/9 ------(1)</p><p>T<sup>6</sup> = ar5 = 9/2 ------(2)</p><p>Equation (2) divided by (1) then;</p><p>r<sup>4</sup> = <u>9 x 9</u> = <u>81</u><br>&nbsp; &nbsp; &nbsp; &nbsp;8 x 2&nbsp; &nbsp; 16&nbsp;</p><p>r<sup>4</sup> = (3/2)<sup>4</sup></p><p>r = 3/2</p>",
+   "image": "images/jambpro_mathematics_2ae2a9f1629404e1.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2689",
+   "question": "<p>The sum of the interior angles of a&nbsp; polygon is given as 1080<sup>o</sup>. </p><p>Find the number of the sides of the polygon&nbsp;</p>",
+   "option": {
+    "a": "<p>5</p>",
+    "b": "<p>7</p>",
+    "c": "<p>6</p>",
+    "d": "<p>8</p>"
+   },
+   "answer": "d",
+   "solution": "<p>(n - 2)180 = 1080</p><p>(n - 2) = <u>1080</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;180</p><p>= 6</p><p>n = 6 + 2</p><p>n = 8</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2692",
+   "question": "<p>Calculate the range of 20, 6, 25, 30, 21, 28, 32, 34, 5, 3, 2, and 1&nbsp;</p>",
+   "option": {
+    "a": "<p>32</p>",
+    "b": "<p>36</p>",
+    "c": "<p>33</p>",
+    "d": "<p>40</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Range = Highest number - lowest number</p><p>= 34 - 1</p><p>= 33</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2694",
+   "question": "<p>Simplify&nbsp;&nbsp;leave your answer in standard form<br></p>",
+   "option": {
+    "a": "<p>1.36 x 10<sup>-4</sup></p>",
+    "b": "<p>1.36 x 10<sup>-3</sup></p>",
+    "c": "<p>1.36 x 10<sup>-1</sup></p>",
+    "d": "<p>1.36 x 10<sup>-2</sup></p>"
+   },
+   "answer": "d",
+   "solution": "<p>0.026 = 2.6 x 10<sup>-2</sup></p><p>0.36 = 3.6 x 10<sup>-1</sup></p><p>0.69 = 6.9 x 10<sup>-1</sup></p><p>= <u>0.026 x 0.36</u>&nbsp;<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0.69</p><p>= <u>2.6 x 3.6</u> x 10<sup>-2</sup><br>&nbsp; &nbsp; &nbsp; 6.9</p><p>= <u>9.36</u> x 10<sup>-2</sup><br>&nbsp; &nbsp; 6.9</p><p>= 1.36 x 10<sup>-2</sup></p>",
+   "image": "images/jambpro_mathematics_e4f5559c7cb5a994.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2695",
+   "question": "<p></p>",
+   "option": {
+    "a": "<p><u>23</u><br>&nbsp;5&nbsp;</p>",
+    "b": "<p><u>-23</u><br>&nbsp; 6</p>",
+    "c": "<p><u>&nbsp;-1&nbsp;&nbsp;</u><br>&nbsp; 8</p>",
+    "d": "<p><u>&nbsp;21&nbsp;</u><br>&nbsp; 7</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/jambpro_mathematics_4214c51dc51d5491.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2696",
+   "question": "<p></p>",
+   "option": {
+    "a": "<p>3x<sup>2</sup>&nbsp;-&nbsp;<u> 4&nbsp;</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; x</p>",
+    "b": "<p>2x<sup>2</sup>+&nbsp;<u>&nbsp;4&nbsp;&nbsp;</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;x<sup>2</sup></p>",
+    "c": "<p>3x<sup>2&nbsp;</sup>+&nbsp;<u>&nbsp;4&nbsp;</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; x<sup>2</sup></p>",
+    "d": "<p>2x<sup>2</sup>&nbsp;-&nbsp;<u> 4&nbsp;</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; x&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_36c03ecba36816b8.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2697",
+   "question": "<p>Evaluate&nbsp;&nbsp;correct to four significant figures<br></p>",
+   "option": {
+    "a": "<p>14.09&nbsp;</p>",
+    "b": "<p>14.1</p>",
+    "c": "<p>14.12</p>",
+    "d": "<p>14.11</p>"
+   },
+   "answer": "d",
+   "solution": "<p><u>&nbsp;0.8 x 0.43 x 0.031&nbsp;</u><br>0.05 x 0.72 x 0.021</p><p>=&nbsp;<u> 0.010664<br></u>&nbsp; &nbsp;0.000756</p><p>= 14.11 (4 significant figures)</p>",
+   "image": "images/jambpro_mathematics_b3eaa83ddc207426.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2699",
+   "question": "<p>Evaluate &nbsp;<u></u>correct to three significant figures&nbsp;</p>",
+   "option": {
+    "a": "<p>0.157&nbsp;</p>",
+    "b": "<p>0.154&nbsp;</p>",
+    "c": "<p>0.155&nbsp;</p>",
+    "d": "<p>0.158&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p><u>12.02 x 20.06</u><br>26.04 x 60.06</p><p>=&nbsp;<u> 241.5224</u><br>&nbsp; &nbsp;1563.9624</p><p>= 0.154 (3 significant figures)</p>",
+   "image": "images/jambpro_mathematics_c8a638288bf728e0.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2700",
+   "question": "<p></p>",
+   "option": {
+    "a": "<p>6x<sup>2</sup>&nbsp;+ 12x + 1</p>",
+    "b": "<p>6x<sup>2</sup>&nbsp;+ 6x + 1</p>",
+    "c": "<p>6x<sup>2</sup>&nbsp;+ 6x + 6&nbsp;</p>",
+    "d": "<p>6x<sup>2</sup>&nbsp;+ 12x + 6&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>y = 2x<sup>3</sup> + 6x<sup>2</sup> + 6x + 1</p><p><u>dy&nbsp;</u>&nbsp;= 6x<sup>2</sup> + 12x + 6<br>dx</p>",
+   "image": "images/jambpro_mathematics_98b44a6f764abf90.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2702",
+   "question": "<p></p><p><br></p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>1/3</p>",
+    "c": "<p>1</p>",
+    "d": "<p>2/3</p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_mathematics_0e5b50db748a8b25.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2705",
+   "question": "<p>If </p><p>Find p when N =12, T<sub>1</sub>&nbsp;=27 and T<sub>2</sub>&nbsp;= 24&nbsp;<br></p>",
+   "option": {
+    "a": "<p>48</p>",
+    "b": "<p>108</p>",
+    "c": "<p>54</p>",
+    "d": "<p>216</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The formula in the image is N = (p/2)(T1 - T2)/T1. Substitute: 12 = (p/2)(27 - 24)/27 = (p/2)(3/27) = p/18. So p = 12 x 18 = 216.</p>",
+   "image": "images/jambpro_mathematics_e3c87097c6be2f5a.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2707",
+   "question": "<p>If Q is a factor of 18 and T is prime numbers between 2 and 18, what is Q&nbsp;∩ T&nbsp;</p>",
+   "option": {
+    "a": "<p>{2, 3}</p>",
+    "b": "<p>{2, 3, 18 }</p>",
+    "c": "<p>{2, 3, 9}</p>",
+    "d": "<p>{2, 3, 6}</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Q = {1, 2, 3, 6, 9, 18}</p><p>T = {2, 3, 5, 7, 11, 13, 17}</p><p>Q&nbsp;∩ T = {2, 3}</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2708",
+   "question": "<p>Find the mean of 10, 8, 5, 11, 12, 9, 6, 3, 15 and 23</p>",
+   "option": {
+    "a": "<p>11.2</p>",
+    "b": "<p>10</p>",
+    "c": "<p>10.2</p>",
+    "d": "<p>11.3</p>"
+   },
+   "answer": "c",
+   "solution": "<p></p><p><br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_2709",
+   "question": "<p>OGIVE is constructed using&nbsp;</p>",
+   "option": {
+    "a": "<p>Third quartile range&nbsp;</p>",
+    "b": "<p>Semi quartile range&nbsp;</p>",
+    "c": "<p>Cummulative frequency table</p>",
+    "d": "<p>Inter quartile table&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Cummulative frequency table</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7367",
+   "question": "<p>From the diagram above, find ∠ROP&nbsp;</p>",
+   "option": {
+    "a": "<p>110<sup>o</sup></p>",
+    "b": "<p>70<sup>o</sup></p>",
+    "c": "<p>95<sup>o</sup></p>",
+    "d": "<p>85<sup>o</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>∠ROP = 95° (in a cyclic quadrilateral, external angle is equal to the opposite interior angle)<br></p>",
+   "image": "images/jambpro_mathematics_155370633c8cde4f.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7371",
+   "question": "<p>Calculate the perimeter of a circle of radius 12cm and angle 60<sup>o</sup></p>",
+   "option": {
+    "a": "<p>(12+4𝝅)cm&nbsp;</p>",
+    "b": "<p>(24+4𝝅)cm&nbsp;</p>",
+    "c": "<p>(12+6𝝅)cm&nbsp;</p>",
+    "d": "<p>(24+6𝝅)cm&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>For a sector of a circle:</p><p>Perimeter =&nbsp;<u> &nbsp;θ&nbsp; </u>&nbsp;x 2πr + 2r<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;360</p><p>=&nbsp;<u> 60&nbsp; </u>x 2π x 12 + 2(12)<br>&nbsp; &nbsp;360</p><p>= 4π + 24</p><p>= (24 + 4π) cm</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7373",
+   "question": "<p>Calculate the perimeter of a sector of a circle of radius 9cm and angle 36<sup>o</sup>&nbsp;</p>",
+   "option": {
+    "a": "<p>18cm&nbsp;</p>",
+    "b": "<p>(18 +&nbsp;<u>9</u>𝝅) cm<br>&nbsp; &nbsp; &nbsp; &nbsp; 5</p>",
+    "c": "<p>(9 +<u> 9𝝅&nbsp;</u>&nbsp;) cm&nbsp;<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;5</p>",
+    "d": "<p><u>&nbsp;9𝝅</u>&nbsp;cm<br>&nbsp; &nbsp;5</p>"
+   },
+   "answer": "b",
+   "solution": "<p>For a sector of a circle&nbsp;</p><p>Perimeter =&nbsp;<u> &nbsp;θ&nbsp;&nbsp;</u>&nbsp;x 2πr + 2r<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;360</p><p>=&nbsp; 36&nbsp; x 2π(9) + 2(9)</p><p>= (18 + <u>9</u>π) cm<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7374",
+   "question": "<p>An arc subtends an angle of 30<sup>o</sup>&nbsp;at the centre of a circle radius 12cm. Calculate the length of the arc&nbsp;</p>",
+   "option": {
+    "a": "<p>6𝝅cm</p>",
+    "b": "<p>2𝝅cm</p>",
+    "c": "<p>3𝝅cm</p>",
+    "d": "<p>9𝝅cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Length of arc =&nbsp;<u> &nbsp;θ&nbsp;</u> x 2πr<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;360</p><p>=<u>&nbsp; 30&nbsp;</u> x 2π(12)<br>&nbsp; &nbsp;360</p><p>= 2π cm</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7375",
+   "question": "<p><br></p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>-1</p>",
+    "c": "<p>1</p>",
+    "d": "<p>-2</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The integral of sin x is -cos x. Evaluate from 0 to pi/2: (-cos(pi/2)) - (-cos 0) = 0 + 1 = 1.</p>",
+   "image": "images/jambpro_mathematics_066e5c672eea73e5.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7376",
+   "question": "<p>An arc of length 16𝝅cm subtends an angle of 80<sup>o</sup>&nbsp;at the centre of the circle. </p><p>Find the radius of the circle&nbsp;</p>",
+   "option": {
+    "a": "<p>24cm</p>",
+    "b": "<p>28cm</p>",
+    "c": "<p>36cm</p>",
+    "d": "<p>32cm</p>"
+   },
+   "answer": "c",
+   "solution": "<p>For an arc of a circle</p><p>Length =&nbsp;<u> θ&nbsp;</u> x 2πr<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 360</p><p>16π =&nbsp;<u> 80</u>&nbsp; x 2πr<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;360</p><p>r = <u>360 x 16π</u><br>&nbsp; &nbsp; &nbsp; &nbsp;80 x 2π</p><p>r = 36 cm</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7377",
+   "question": "<p>From the cycle quadrilateral above ∠TVS</p>",
+   "option": {
+    "a": "<p>60<sup>o</sup></p>",
+    "b": "<p>80<sup>o</sup></p>",
+    "c": "<p>70<sup>o</sup></p>",
+    "d": "<p>50<sup>o</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>∠TVS = ∠UVS(angles in the same segment are equal)</p><p>∠TVS= 80°<br></p>",
+   "image": "images/jambpro_mathematics_ce6843c72226882d.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7378",
+   "question": "<p>Rationalize&nbsp;<mark>√6 -&nbsp;√4</mark><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;√6 +√4</p>",
+   "option": {
+    "a": "<p>5+2√6</p>",
+    "b": "<p>5-4√6</p>",
+    "c": "<p>5 + 4√6</p>",
+    "d": "<p>5-2√6</p>"
+   },
+   "answer": "d",
+   "solution": "<p><u>√6 -&nbsp;√4</u> =<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;<u>√6 - 2</u></span><br>√<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">6 +&nbsp;</span>√4&nbsp; &nbsp;√6 + 2</p><p>=&nbsp;<u>√6 - 2</u> x&nbsp;<u>√6 - 2</u><br>&nbsp;&nbsp;√6 + 2&nbsp; &nbsp;&nbsp;√6 - 2</p><p>= <u>6 - 2√6 - 2√6 + 4</u><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6 -4</p><p>= <u>10 - 4√6</u><br>&nbsp; &nbsp; &nbsp; &nbsp;2</p><p>= 5 - 2√6</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7403",
+   "question": "<p>The table above shows the frequency distribution marks obtained by a group of students. </p><p>If the total mark is 48, find the value of y&nbsp;</p>",
+   "option": {
+    "a": "<p>6</p>",
+    "b": "<p>8</p>",
+    "c": "<p>7</p>",
+    "d": "<p>5</p>"
+   },
+   "answer": "c",
+   "solution": "<p>48 = 2(4) + 3(4) + 4( y)</p><p>48 = 8 + 12 + 4y</p><p>48 = 20 + 4y</p><p>4y = 48 - 20</p><p>4y = 28</p><p>y = 28/4</p><p>y = 7</p>",
+   "image": "images/jambpro_mathematics_46f54d7c2bd90b66.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7406",
+   "question": "<p>Use the graph of the curve y = f(x) to solve the inequality f(x) <mark>&gt;</mark>&nbsp;0</p>",
+   "option": {
+    "a": "<p>1 <u>&lt;</u> -1, x <u>&gt;</u>4</p>",
+    "b": "<p>x <u>&lt;</u>&nbsp;1; 1 <u>&gt;</u> x <u>&gt;</u> 2</p>",
+    "c": "<p>-1 <u>&lt;</u> x <u>&lt;</u> 4</p>",
+    "d": "<p>x <u>&lt;</u> -1, 0 <u>&lt;</u> x <u>&lt;</u>4</p>"
+   },
+   "answer": "b",
+   "solution": "<p>-<u>&gt;</u> x <u>&gt;</u> 1 , 1 &lt; x <u>&gt;</u> 2</p><p>Combining solutions we have;</p><p>x <u>&lt;</u> 1; 1 <u>&gt;</u> x <u>&gt;</u> 2</p>",
+   "image": "images/jambpro_mathematics_a7360a42fb03ca78.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7407",
+   "question": "<p>In the cyclic quadrilateral above, find ∠PRO</p>",
+   "option": {
+    "a": "<p>70<sup>o</sup></p>",
+    "b": "<p>20<sup>o</sup></p>",
+    "c": "<p>50<sup>o</sup></p>",
+    "d": "<p>30<sup>o</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>∠PQO =&nbsp;∠PRO ( Angles in the same segment are equal)</p><p>110 + 50 + y = 180 (Opposite angles in a cyclic quadrilateral are equal)</p><p>y = 180 - 160&nbsp;</p><p>y = 20°</p>",
+   "image": "images/jambpro_mathematics_fcd86e53fc1adde4.png",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_7408",
+   "question": "<p>&nbsp;The bar chart above shows the marks obtained by students in a mathematics test&nbsp;<br>How many students in all took the test?</p>",
+   "option": {
+    "a": "<p>40</p>",
+    "b": "<p>30</p>",
+    "c": "<p>10</p>",
+    "d": "<p>20</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Number of students that took the test = 3 + 2 + 5 + 5 + 5 + 10 + 4 + 3 + 1 + 2</p><p>= 40</p>",
+   "image": "images/jambpro_mathematics_a1dc0fa36af802ea.jpg",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": "Use the bar chart above to answer the question."
+  },
+  {
+   "id": "jambpro_mathematics_7410",
+   "question": "<p>In how many ways can 7 directors sit round a table?</p>",
+   "option": {
+    "a": "<p>720</p>",
+    "b": "<p>120</p>",
+    "c": "<p>24</p>",
+    "d": "<p>5040</p>"
+   },
+   "answer": "a",
+   "solution": "<p>They can be seated in:</p><p>(n - 1)! ways = (7 - 1)!</p><p>= 6!</p><p>= 6 x 5 x 4 x 3 x 2 x 1</p><p>= 720 ways</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_27053",
+   "question": "<p>Determine the mean score of the student that took the mathematics test?</p>",
+   "option": {
+    "a": "<p>4.5</p>",
+    "b": "<p>4.3</p>",
+    "c": "<p>4.2</p>",
+    "d": "<p>4.6</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_mathematics_a1dc0fa36af802ea.jpg",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": "Use the bar chart above to answer the question."
+  },
+  {
+   "id": "jambpro_mathematics_27054",
+   "question": "<p>From the diagram above. Find the fraction of the shaded position?</p>",
+   "option": {
+    "a": "<p><u>&nbsp;1&nbsp;</u><br>&nbsp;3</p>",
+    "b": "<p><u>&nbsp;1&nbsp;</u><br>&nbsp;5</p>",
+    "c": "<p><u>&nbsp;1&nbsp;</u><br>&nbsp;4</p>",
+    "d": "<p><u>&nbsp;1&nbsp;</u><br>&nbsp;6</p>"
+   },
+   "answer": "d",
+   "solution": "<p></p><p><br></p>",
+   "image": "images/jambpro_mathematics_f69b5012b02d596c.jpg",
+   "examyear": "2016",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
 }

@@ -1,648 +1,1208 @@
 {
-  "subject": "mathematics",
-  "year": 2023,
-  "fetchedAt": "2026-12-02T10:47:20.340580+00:00",
-  "count": 40,
-  "data": [
-    {
-      "id": "07a28ce1-e24b-48fd-957a-4e9117ee2e3f",
-      "question": "How many different 8 letter words are possible using the letters of the word SYLLABUS?",
-      "option": {
-        "a": "(8 - 1)!",
-        "b": "8!/2!",
-        "c": "8!/2!2!",
-        "d": "8!"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "40cd24db-0c19-4b61-a9a7-9c43e8588832",
-      "question": "Evaluate: 16<sup>(0.16)</sup>\n × 16<sup>(0.04)</sup>(0.04) × 2<sup>(0.2)</sup>",
-      "option": {
-        "a": "2",
-        "b": "0",
-        "c": "2<sup>0</sup>",
-        "d": "1/2"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "48970460-0cb2-42be-9227-e66c2039e1f4",
-      "question": "Let '*' and '^' be two binary operations such that a * b = a<sup>2</sup>b and a ^ b = 2a + b. Find (-4 * 2) ^ (7 * -1).",
-      "option": {
-        "a": "-49",
-        "b": "64",
-        "c": "113",
-        "d": "15"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "37ad5ef8-d33f-4107-a643-fd80eafa02f5",
-      "question": "Evaluate ∫<sup>1</sup> <sub>0</sub> 4x−6<sup>3</sup>√x<sup>2</sup>−dx",
-      "option": {
-        "a": "- 5/8",
-        "b": "-8/5",
-        "c": "8/5",
-        "d": "5/8"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msubsup>\n    <mo>&#x222B;<!-- ∫ --></mo>\n    <mn>0</mn>\n    <mn>1</mn>\n  </msubsup>\n  <mn>4</mn>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>6</mn>\n  <mroot>\n    <msup>\n      <mi>x</mi>\n      <mn>2</mn>\n    </msup>\n    <mn>3</mn>\n  </mroot>\n  <mi>d</mi>\n  <mi>x</mi>\n</math>"
-    },
-    {
-      "id": "f2fdbdec-eb61-43ef-a84f-81023c3463da",
-      "question": "The population of a village decreased from 1,230 to 1,040 due to breakout of an epidemic. What is the percentage decrease in the population?",
-      "option": {
-        "a": "15.44%",
-        "b": "15.43%",
-        "c": "15.42%",
-        "d": "15.45%"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "2a596a12-f62a-4419-a862-df1543420a62",
-      "question": "The interior angle of a regular polygon is five times the size of its exterior angle. Identify the polygon.",
-      "option": {
-        "a": "dodecagon",
-        "b": "enneadecagon",
-        "c": "icosagon",
-        "d": "hendecagon"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "62405f55-c7e8-4ffb-8507-bcf1a931d8f9",
-      "question": "The area A of a circle is increasing at a constant rate of 1.5 cm <sup>2</sup>s<sup>−1</sup>\n. Find, to 3 significant figures, the rate at which the radius r of the circle is increasing when the area of the circle is 2 cm<sup>2</sup>\n.",
-      "option": {
-        "a": "0.200 cms<sup>−1</sup>",
-        "b": "0.798 cms<sup>−1</sup>",
-        "c": "0.300 cms<sup>−1</sup>",
-        "d": "0.299 cms<sup>−1</sup>"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "8c04775f-a441-487f-89f8-7d2558a7be58",
-      "question": "Make x the subject of the formula: y = (3x−9c)/(4x+5d)",
-      "option": {
-        "a": "x = −(9c−5dy)/4y−3",
-        "b": "x = 9c + 5dy/4y − 3",
-        "c": "x = 9c−5dy/4y−3",
-        "d": "x = −(9c+5dy)/4y−3"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "3d4bb4c9-ca7d-4b2f-bae4-d8d7afb61fe3",
-      "question": "Solve for x: 3(x – 1) ≤ 2 (x – 3)",
-      "option": {
-        "a": "x ≤ -3",
-        "b": "x ≥ -3",
-        "c": "x ≤ 3",
-        "d": "x ≥ 3"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "0f8118fe-07cd-41ab-8f8a-23ff1b4d6d27",
-      "question": "The diagram above is a circle with centre C. P, Q and S are points on the circumference. PS and SR are tangents to the circle. ∠PSR = 36<sup>o</sup>\n. Find ∠PQR",
-      "option": {
-        "a": "72<sup>o</sup>",
-        "b": "36<sup>o</sup>",
-        "c": "144<sup>o</sup>",
-        "d": "54<sup>o</sup>"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_0f8118fe-07cd-41ab-8f8a-23ff1b4d6d27.png",
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "6e00f030-5886-4a0b-bb32-d7e8868d9544",
-      "question": "If a car runs at a constant speed and takes 4.5 hrs to run a distance of 225 km, what time will it take to run 150 km?",
-      "option": {
-        "a": "2 hrs",
-        "b": "4 hrs",
-        "c": "3 hrs",
-        "d": "1 hr"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "6b8ebf25-b157-406e-8fa5-9c83ec80d04f",
-      "question": "Divide 1101001<sub>two</sub> by 101<sub>two</sub>",
-      "option": {
-        "a": "11101<sub>two</sub>",
-        "b": "111<sub>two</sub>",
-        "c": "10111<sub>two</sub>",
-        "d": "10101<sub>two</sub>"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "e8349d82-bc57-4e69-be6c-79cbed653a6d",
-      "question": "If (3−√3)/(2+√3) = a + b√3, what are the values a and b?",
-      "option": {
-        "a": "a = 9, b = -5",
-        "b": "a = 5, b = 9",
-        "c": "a = 9, b = 5",
-        "d": "a = -5, b = 9"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "a063a5ad-281f-4782-8fe2-19d7b4bc3478",
-      "question": "Find the value of t, if the distance between the points P(–3, –14) and Q(t, –5) is 9 units.",
-      "option": {
-        "a": "3",
-        "b": "2",
-        "c": "- 3",
-        "d": "- 2"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "912c06c5-5deb-49b7-95fc-8144f0f681d8",
-      "question": "At simple interest, a man made a deposit of some money in the bank. The amount in his bank account after 10 years is three times the money deposited. If the interest rate stays the same, after how many years will the amount be five times the money deposited?",
-      "option": {
-        "a": "15 years",
-        "b": "25 years",
-        "c": "20 years",
-        "d": "30 years"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "b6a9f899-3987-4ebf-856d-1178bff41ac6",
-      "question": "Evaluate the following limit: lim <sub>(x→2)</sub> (x<sup>2</sup> + 4x − 12)/(x<sup>2</sup> − 2x)",
-      "option": {
-        "a": "4",
-        "b": "8",
-        "c": "0",
-        "d": "2"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "51065221-2cf2-480a-98da-611fe27552ad",
-      "question": "The ages of students in a small primary school were recorded in the table below.  Estimate the mean",
-      "option": {
-        "a": "7.7",
-        "b": "7.5",
-        "c": "7.8",
-        "d": "7.6"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_51065221-2cf2-480a-98da-611fe27552ad.jpg",
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "3d0ebe66-dd2e-4dc7-b725-0c165f041c79",
-      "question": "A committee of 5 people is to be chosen from a group of 6 men and 4 women. How many committees are possible if there is to be a majority of women?",
-      "option": {
-        "a": "60",
-        "b": "15",
-        "c": "66",
-        "d": "4"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "b9a8de27-aff0-4dc3-9597-77a7da8a1817",
-      "question": "If D = [241−11−3321]\nFind |D|",
-      "option": {
-        "a": "16",
-        "b": "14",
-        "c": "-23",
-        "d": "-37"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": "images/mathematics_mathematics_b9a8de27-aff0-4dc3-9597-77a7da8a1817.png",
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow>\n    <mo>[</mo>\n    <mtable rowspacing=\"4pt\" columnspacing=\"1em\">\n      <mtr>\n        <mtd>\n          <mn>2</mn>\n        </mtd>\n        <mtd>\n          <mo>&#x2212;<!-- − --></mo>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mn>3</mn>\n        </mtd>\n      </mtr>\n      <mtr>\n        <mtd>\n          <mn>4</mn>\n        </mtd>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mn>2</mn>\n        </mtd>\n      </mtr>\n      <mtr>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mo>&#x2212;<!-- − --></mo>\n          <mn>3</mn>\n        </mtd>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n      </mtr>\n    </mtable>\n    <mo>]</mo>\n  </mrow>\n</math>"
-    },
-    {
-      "id": "7d214a6b-3ba2-496a-88fc-20c3f0ad526a",
-      "question": "A boat sails 8 km north from P to Q and then sails 6 km west from Q to R. Calculate the bearing of R from P. Give your answer to the nearest degree.",
-      "option": {
-        "a": "217<sup>o</sup>",
-        "b": "323<sup>o</sup>",
-        "c": "037<sup>o</sup>",
-        "d": "053<sup>o</sup>"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "3a414fe2-9ffb-4b0f-9164-8a4eb508d518",
-      "question": "A coin is thrown 3 times. What is the probability that atleast one head is obtained?",
-      "option": {
-        "a": "7/8",
-        "b": "3/8",
-        "c": "None the above",
-        "d": "1/8"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "1813b220-e3e6-4605-b39b-0ec82c2e76d9",
-      "question": "Find the equation of straight line passing through (2, 3) and perpendicular to the line 3x+2y+4=0",
-      "option": {
-        "a": "3y = 5x - 2",
-        "b": "y = 5/3× − 2",
-        "c": "None of these",
-        "d": "3y = 2x + 5"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "06767f0e-297f-443e-93a5-bc4fd7369e1b",
-      "question": "Differentiate the function y = <sup>3</sup>√x<sup>2</sup>(2x − x<sup>2</sup>)",
-      "option": {
-        "a": "dy/dx=10x<sup>5/3</sup>/3−8x<sup>2/3</sup>/3",
-        "b": "dy/dx=10x<sup>2/3</sup>/3−8x<sup>5/3</sup>/3",
-        "c": "dy/dx=10x<sup>5/3</sup>/3−8x<sup>5/3</sup>/3",
-        "d": "dy/dx=10x<sup>2/3</sup>/3−8x<sup>5/3</sup>/3"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mroot>\n    <msup>\n      <mi>x</mi>\n      <mn>2</mn>\n    </msup>\n    <mn>3</mn>\n  </mroot>\n  <mo stretchy=\"false\">(</mo>\n  <mn>2</mn>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo stretchy=\"false\">)</mo>\n</math>"
-    },
-    {
-      "id": "b28be595-a8ab-4503-a597-e5acfa5cdc3d",
-      "question": "Calculate the mean deviation of the first five prime numbers.",
-      "option": {
-        "a": "2.72",
-        "b": "5.6",
-        "c": "5.25",
-        "d": "13.6"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "755b1ed1-99cc-463c-8bb8-c8114e93d0f0",
-      "question": "Determine the area of the region bounded by y = 2x<sup>2</sup> + 10 and Y = 4x + 16\n.",
-      "option": {
-        "a": "18",
-        "b": "−10/3",
-        "c": "44/3",
-        "d": "64/3"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "ad98ffdf-e248-43c4-a1b8-ded7922e906a",
-      "question": "Find the value of y if 402<sub>y</sub> =102<sub>ten</sub>",
-      "option": {
-        "a": "4",
-        "b": "2",
-        "c": "5",
-        "d": "3"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "c95369b0-cd6e-4113-a6fd-610d694df28c",
-      "question": "Find the value of y, if log (y + 8) + log (y - 8) = 2log 3 + 2log 5",
-      "option": {
-        "a": "y = ±5",
-        "b": "y = ±10",
-        "c": "y = ±17",
-        "d": "y = ±13"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "6d3096cf-2e11-41d7-aa71-710b7d17d770",
-      "question": "In a group of 500 people, 350 people can speak English, and 400 people can speak French. Find how many people can speak both languages.",
-      "option": {
-        "a": "750",
-        "b": "850",
-        "c": "250",
-        "d": "150"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "d693bf1b-5aac-408f-a7e4-c3052040e588",
-      "question": "Factorize: 16x<sup>4</sup>−y<sup>4</sup>",
-      "option": {
-        "a": "(2x−y)(2x+y)(4x<sup>2</sup>+y<sup>2</sup>)",
-        "b": "(2x+y)(2x+y)(4x<sup>2</sup>+y<sup>2</sup>)",
-        "c": "(2x−y)(2x−y)(4x<sup>2</sup>+y<sup>2</sup>)",
-        "d": "(2x−y)(2x+y)(4x<sup>2</sup>−y<sup>2</sup>)"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>16</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>4</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>y</mi>\n    <mn>4</mn>\n  </msup>\n</math>                                                                                                                                                                                            =                                            <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow>\n    <mo>[</mo>\n    <mtable rowspacing=\"4pt\" columnspacing=\"1em\">\n      <mtr>\n        <mtd>\n          <mn>2</mn>\n        </mtd>\n        <mtd>\n          <mo>&#x2212;<!-- − --></mo>\n          <mn>1</mn>\n        </mtd>\n      </mtr>\n      <mtr>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mn>0</mn>\n        </mtd>\n      </mtr>\n    </mtable>\n    <mo>]</mo>\n  </mrow>\n</math>"
-    },
-    {
-      "id": "431b80c0-325e-4581-a68a-404d4333627e",
-      "question": "If A = { 1, 2, 3, 4, 5, 6}, B = { 2, 4, 6, 8 }. Find (A – B) ⋃ (B – A).",
-      "option": {
-        "a": "{1, 3, 5, 8}",
-        "b": "{8}",
-        "c": "{1, 2, 3, 4, 5, 6, 8}",
-        "d": "{1, 3, 5}"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "580a1a2f-31bf-4793-9e07-731a491f9dcc",
-      "question": "A bag contains 8 red balls and some white balls. If the probability of drawing a white ball is half of the probability of drawing a red ball then find the probability of drawing a red ball and a white ball if the balls are drawn without replacement.",
-      "option": {
-        "a": "1/3",
-        "b": "2/9",
-        "c": "2/3",
-        "d": "8/33"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "9dfd1cdd-2bcb-4aa0-9eae-869b185b80db",
-      "question": "The ages of students in a small primary school were recorded in the table below.                                                                               Estimate the median.",
-      "option": {
-        "a": "7.725",
-        "b": "6.225",
-        "c": "7.5",
-        "d": "6.5"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_9dfd1cdd-2bcb-4aa0-9eae-869b185b80db.jpg",
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "e6851985-8779-4cd6-bb57-5deb1b5a20ed",
-      "question": "How many students scored at least 25%",
-      "option": {
-        "a": "16",
-        "b": "19",
-        "c": "3",
-        "d": "8"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": "images/mathematics_mathematics_e6851985-8779-4cd6-bb57-5deb1b5a20ed.jpg",
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "5c917708-36b5-4090-a648-e197f19286c1",
-      "question": "If −2x<sup></sup> +6x<sup>2</sup> +17x - 21 is divided by (x+1), then the remainder is",
-      "option": {
-        "a": "32",
-        "b": "30",
-        "c": "-30",
-        "d": "-32"
-      },
-      "answer": "c",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "79553d64-38b2-4176-ad5d-b7a64719a74a",
-      "question": "Let a binary operation '*' be defined on a set A. The operation will be commutative if",
-      "option": {
-        "a": "a*b = b*a",
-        "b": "(a*b)*c = a*(b*c)",
-        "c": "(b ο c)*a = (b*a) ο (c*a)",
-        "d": "None of the above"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "94e0e6f9-d64a-47ce-99d2-9b3e2b6419b0",
-      "question": "Solve the following quadratic inequality: x<sup>2</sup> − x - 4 ≤ 2",
-      "option": {
-        "a": "−3 < x < 2",
-        "b": "−2 ≤ x ≤ 3",
-        "c": "x ≤ −2, x ≤ 3",
-        "d": "−2 < x < 3"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "46ce095d-ed0a-414c-8f09-1512720b029c",
-      "question": "What is the general term of the sequence 3, 8, 13, 18, ...?",
-      "option": {
-        "a": "5n - 2",
-        "b": "5n + 2",
-        "c": "5",
-        "d": "5n"
-      },
-      "answer": "a",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "8169ba49-73b2-477f-a179-ee921b18f4f9",
-      "question": "The locus of a point equidistant from two intersecting lines is",
-      "option": {
-        "a": "where the sum of the distances of two focal points is fixed",
-        "b": "the collection of points that are equally distant from a fixed point and a line",
-        "c": "the perpendicular bisector of the lines",
-        "d": "pair of bisectors of the angles between the two lines"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "d7d2377f-0b79-493b-a2bf-66583876454e",
-      "question": "Two numbers are respectively 35% and 80% more than a third number. The ratio of the two numbers is",
-      "option": {
-        "a": "7 : 16",
-        "b": "3 : 4",
-        "c": "16 : 7",
-        "d": "4 : 3"
-      },
-      "answer": "b",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    },
-    {
-      "id": "494f4bec-7644-49d5-a442-56d1d01a5eca",
-      "question": "The angle of elevation and depression of the top and bottom of another building, measured from the top of a 24 m tall building, is 30° and 60°, respectively. Determine the second building's height.",
-      "option": {
-        "a": "24 m",
-        "b": "32√3m",
-        "c": "24√3",
-        "d": "32 m"
-      },
-      "answer": "d",
-      "solution": "",
-      "image": null,
-      "examyear": "2023",
-      "subject": "mathematics",
-      "section": ""
-    }
-  ]
+ "subject": "mathematics",
+ "year": 2023,
+ "fetchedAt": "2026-12-02T10:47:20.340580+00:00",
+ "count": 75,
+ "data": [
+  {
+   "id": "07a28ce1-e24b-48fd-957a-4e9117ee2e3f",
+   "question": "How many different 8 letter words are possible using the letters of the word SYLLABUS?",
+   "option": {
+    "a": "(8 - 1)!",
+    "b": "8!/2!",
+    "c": "8!/2!2!",
+    "d": "8!"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "40cd24db-0c19-4b61-a9a7-9c43e8588832",
+   "question": "Evaluate: 16<sup>(0.16)</sup>\n × 16<sup>(0.04)</sup>(0.04) × 2<sup>(0.2)</sup>",
+   "option": {
+    "a": "2",
+    "b": "0",
+    "c": "2<sup>0</sup>",
+    "d": "1/2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "48970460-0cb2-42be-9227-e66c2039e1f4",
+   "question": "Let '*' and '^' be two binary operations such that a * b = a<sup>2</sup>b and a ^ b = 2a + b. Find (-4 * 2) ^ (7 * -1).",
+   "option": {
+    "a": "-49",
+    "b": "64",
+    "c": "113",
+    "d": "15"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "37ad5ef8-d33f-4107-a643-fd80eafa02f5",
+   "question": "Evaluate ∫<sup>1</sup> <sub>0</sub> 4x−6<sup>3</sup>√x<sup>2</sup>−dx",
+   "option": {
+    "a": "- 5/8",
+    "b": "-8/5",
+    "c": "8/5",
+    "d": "5/8"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msubsup>\n    <mo>&#x222B;<!-- ∫ --></mo>\n    <mn>0</mn>\n    <mn>1</mn>\n  </msubsup>\n  <mn>4</mn>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>6</mn>\n  <mroot>\n    <msup>\n      <mi>x</mi>\n      <mn>2</mn>\n    </msup>\n    <mn>3</mn>\n  </mroot>\n  <mi>d</mi>\n  <mi>x</mi>\n</math>"
+  },
+  {
+   "id": "f2fdbdec-eb61-43ef-a84f-81023c3463da",
+   "question": "The population of a village decreased from 1,230 to 1,040 due to breakout of an epidemic. What is the percentage decrease in the population?",
+   "option": {
+    "a": "15.44%",
+    "b": "15.43%",
+    "c": "15.42%",
+    "d": "15.45%"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "2a596a12-f62a-4419-a862-df1543420a62",
+   "question": "The interior angle of a regular polygon is five times the size of its exterior angle. Identify the polygon.",
+   "option": {
+    "a": "dodecagon",
+    "b": "enneadecagon",
+    "c": "icosagon",
+    "d": "hendecagon"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "62405f55-c7e8-4ffb-8507-bcf1a931d8f9",
+   "question": "The area A of a circle is increasing at a constant rate of 1.5 cm <sup>2</sup>s<sup>−1</sup>\n. Find, to 3 significant figures, the rate at which the radius r of the circle is increasing when the area of the circle is 2 cm<sup>2</sup>\n.",
+   "option": {
+    "a": "0.200 cms<sup>−1</sup>",
+    "b": "0.798 cms<sup>−1</sup>",
+    "c": "0.300 cms<sup>−1</sup>",
+    "d": "0.299 cms<sup>−1</sup>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8c04775f-a441-487f-89f8-7d2558a7be58",
+   "question": "Make x the subject of the formula: y = (3x−9c)/(4x+5d)",
+   "option": {
+    "a": "x = −(9c−5dy)/4y−3",
+    "b": "x = 9c + 5dy/4y − 3",
+    "c": "x = 9c−5dy/4y−3",
+    "d": "x = −(9c+5dy)/4y−3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3d4bb4c9-ca7d-4b2f-bae4-d8d7afb61fe3",
+   "question": "Solve for x: 3(x – 1) ≤ 2 (x – 3)",
+   "option": {
+    "a": "x ≤ -3",
+    "b": "x ≥ -3",
+    "c": "x ≤ 3",
+    "d": "x ≥ 3"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "0f8118fe-07cd-41ab-8f8a-23ff1b4d6d27",
+   "question": "The diagram above is a circle with centre C. P, Q and S are points on the circumference. PS and SR are tangents to the circle. ∠PSR = 36<sup>o</sup>\n. Find ∠PQR",
+   "option": {
+    "a": "72<sup>o</sup>",
+    "b": "36<sup>o</sup>",
+    "c": "144<sup>o</sup>",
+    "d": "54<sup>o</sup>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_0f8118fe-07cd-41ab-8f8a-23ff1b4d6d27.png",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6e00f030-5886-4a0b-bb32-d7e8868d9544",
+   "question": "If a car runs at a constant speed and takes 4.5 hrs to run a distance of 225 km, what time will it take to run 150 km?",
+   "option": {
+    "a": "2 hrs",
+    "b": "4 hrs",
+    "c": "3 hrs",
+    "d": "1 hr"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6b8ebf25-b157-406e-8fa5-9c83ec80d04f",
+   "question": "Divide 1101001<sub>two</sub> by 101<sub>two</sub>",
+   "option": {
+    "a": "11101<sub>two</sub>",
+    "b": "111<sub>two</sub>",
+    "c": "10111<sub>two</sub>",
+    "d": "10101<sub>two</sub>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e8349d82-bc57-4e69-be6c-79cbed653a6d",
+   "question": "If (3−√3)/(2+√3) = a + b√3, what are the values a and b?",
+   "option": {
+    "a": "a = 9, b = -5",
+    "b": "a = 5, b = 9",
+    "c": "a = 9, b = 5",
+    "d": "a = -5, b = 9"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "a063a5ad-281f-4782-8fe2-19d7b4bc3478",
+   "question": "Find the value of t, if the distance between the points P(–3, –14) and Q(t, –5) is 9 units.",
+   "option": {
+    "a": "3",
+    "b": "2",
+    "c": "- 3",
+    "d": "- 2"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "912c06c5-5deb-49b7-95fc-8144f0f681d8",
+   "question": "At simple interest, a man made a deposit of some money in the bank. The amount in his bank account after 10 years is three times the money deposited. If the interest rate stays the same, after how many years will the amount be five times the money deposited?",
+   "option": {
+    "a": "15 years",
+    "b": "25 years",
+    "c": "20 years",
+    "d": "30 years"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "b6a9f899-3987-4ebf-856d-1178bff41ac6",
+   "question": "Evaluate the following limit: lim <sub>(x→2)</sub> (x<sup>2</sup> + 4x − 12)/(x<sup>2</sup> − 2x)",
+   "option": {
+    "a": "4",
+    "b": "8",
+    "c": "0",
+    "d": "2"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "51065221-2cf2-480a-98da-611fe27552ad",
+   "question": "The ages of students in a small primary school were recorded in the table below.  Estimate the mean",
+   "option": {
+    "a": "7.7",
+    "b": "7.5",
+    "c": "7.8",
+    "d": "7.6"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_51065221-2cf2-480a-98da-611fe27552ad.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3d0ebe66-dd2e-4dc7-b725-0c165f041c79",
+   "question": "A committee of 5 people is to be chosen from a group of 6 men and 4 women. How many committees are possible if there is to be a majority of women?",
+   "option": {
+    "a": "60",
+    "b": "15",
+    "c": "66",
+    "d": "4"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "b9a8de27-aff0-4dc3-9597-77a7da8a1817",
+   "question": "If D = [241−11−3321]\nFind |D|",
+   "option": {
+    "a": "16",
+    "b": "14",
+    "c": "-23",
+    "d": "-37"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": "images/mathematics_mathematics_b9a8de27-aff0-4dc3-9597-77a7da8a1817.png",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow>\n    <mo>[</mo>\n    <mtable rowspacing=\"4pt\" columnspacing=\"1em\">\n      <mtr>\n        <mtd>\n          <mn>2</mn>\n        </mtd>\n        <mtd>\n          <mo>&#x2212;<!-- − --></mo>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mn>3</mn>\n        </mtd>\n      </mtr>\n      <mtr>\n        <mtd>\n          <mn>4</mn>\n        </mtd>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mn>2</mn>\n        </mtd>\n      </mtr>\n      <mtr>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mo>&#x2212;<!-- − --></mo>\n          <mn>3</mn>\n        </mtd>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n      </mtr>\n    </mtable>\n    <mo>]</mo>\n  </mrow>\n</math>"
+  },
+  {
+   "id": "7d214a6b-3ba2-496a-88fc-20c3f0ad526a",
+   "question": "A boat sails 8 km north from P to Q and then sails 6 km west from Q to R. Calculate the bearing of R from P. Give your answer to the nearest degree.",
+   "option": {
+    "a": "217<sup>o</sup>",
+    "b": "323<sup>o</sup>",
+    "c": "037<sup>o</sup>",
+    "d": "053<sup>o</sup>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "3a414fe2-9ffb-4b0f-9164-8a4eb508d518",
+   "question": "A coin is thrown 3 times. What is the probability that atleast one head is obtained?",
+   "option": {
+    "a": "7/8",
+    "b": "3/8",
+    "c": "None the above",
+    "d": "1/8"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "1813b220-e3e6-4605-b39b-0ec82c2e76d9",
+   "question": "Find the equation of straight line passing through (2, 3) and perpendicular to the line 3x+2y+4=0",
+   "option": {
+    "a": "3y = 5x - 2",
+    "b": "y = 5/3× − 2",
+    "c": "None of these",
+    "d": "3y = 2x + 5"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "06767f0e-297f-443e-93a5-bc4fd7369e1b",
+   "question": "Differentiate the function y = <sup>3</sup>√x<sup>2</sup>(2x − x<sup>2</sup>)",
+   "option": {
+    "a": "dy/dx=10x<sup>5/3</sup>/3−8x<sup>2/3</sup>/3",
+    "b": "dy/dx=10x<sup>2/3</sup>/3−8x<sup>5/3</sup>/3",
+    "c": "dy/dx=10x<sup>5/3</sup>/3−8x<sup>5/3</sup>/3",
+    "d": "dy/dx=10x<sup>2/3</sup>/3−8x<sup>5/3</sup>/3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mroot>\n    <msup>\n      <mi>x</mi>\n      <mn>2</mn>\n    </msup>\n    <mn>3</mn>\n  </mroot>\n  <mo stretchy=\"false\">(</mo>\n  <mn>2</mn>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo stretchy=\"false\">)</mo>\n</math>"
+  },
+  {
+   "id": "b28be595-a8ab-4503-a597-e5acfa5cdc3d",
+   "question": "Calculate the mean deviation of the first five prime numbers.",
+   "option": {
+    "a": "2.72",
+    "b": "5.6",
+    "c": "5.25",
+    "d": "13.6"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "755b1ed1-99cc-463c-8bb8-c8114e93d0f0",
+   "question": "Determine the area of the region bounded by y = 2x<sup>2</sup> + 10 and Y = 4x + 16\n.",
+   "option": {
+    "a": "18",
+    "b": "−10/3",
+    "c": "44/3",
+    "d": "64/3"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "ad98ffdf-e248-43c4-a1b8-ded7922e906a",
+   "question": "Find the value of y if 402<sub>y</sub> =102<sub>ten</sub>",
+   "option": {
+    "a": "4",
+    "b": "2",
+    "c": "5",
+    "d": "3"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "c95369b0-cd6e-4113-a6fd-610d694df28c",
+   "question": "Find the value of y, if log (y + 8) + log (y - 8) = 2log 3 + 2log 5",
+   "option": {
+    "a": "y = ±5",
+    "b": "y = ±10",
+    "c": "y = ±17",
+    "d": "y = ±13"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "6d3096cf-2e11-41d7-aa71-710b7d17d770",
+   "question": "In a group of 500 people, 350 people can speak English, and 400 people can speak French. Find how many people can speak both languages.",
+   "option": {
+    "a": "750",
+    "b": "850",
+    "c": "250",
+    "d": "150"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d693bf1b-5aac-408f-a7e4-c3052040e588",
+   "question": "Factorize: 16x<sup>4</sup>−y<sup>4</sup>",
+   "option": {
+    "a": "(2x−y)(2x+y)(4x<sup>2</sup>+y<sup>2</sup>)",
+    "b": "(2x+y)(2x+y)(4x<sup>2</sup>+y<sup>2</sup>)",
+    "c": "(2x−y)(2x−y)(4x<sup>2</sup>+y<sup>2</sup>)",
+    "d": "(2x−y)(2x+y)(4x<sup>2</sup>−y<sup>2</sup>)"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>16</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>4</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>y</mi>\n    <mn>4</mn>\n  </msup>\n</math>                                                                                                                                                                                            =                                            <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow>\n    <mo>[</mo>\n    <mtable rowspacing=\"4pt\" columnspacing=\"1em\">\n      <mtr>\n        <mtd>\n          <mn>2</mn>\n        </mtd>\n        <mtd>\n          <mo>&#x2212;<!-- − --></mo>\n          <mn>1</mn>\n        </mtd>\n      </mtr>\n      <mtr>\n        <mtd>\n          <mn>1</mn>\n        </mtd>\n        <mtd>\n          <mn>0</mn>\n        </mtd>\n      </mtr>\n    </mtable>\n    <mo>]</mo>\n  </mrow>\n</math>"
+  },
+  {
+   "id": "431b80c0-325e-4581-a68a-404d4333627e",
+   "question": "If A = { 1, 2, 3, 4, 5, 6}, B = { 2, 4, 6, 8 }. Find (A – B) ⋃ (B – A).",
+   "option": {
+    "a": "{1, 3, 5, 8}",
+    "b": "{8}",
+    "c": "{1, 2, 3, 4, 5, 6, 8}",
+    "d": "{1, 3, 5}"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "580a1a2f-31bf-4793-9e07-731a491f9dcc",
+   "question": "A bag contains 8 red balls and some white balls. If the probability of drawing a white ball is half of the probability of drawing a red ball then find the probability of drawing a red ball and a white ball if the balls are drawn without replacement.",
+   "option": {
+    "a": "1/3",
+    "b": "2/9",
+    "c": "2/3",
+    "d": "8/33"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "9dfd1cdd-2bcb-4aa0-9eae-869b185b80db",
+   "question": "The ages of students in a small primary school were recorded in the table below.                                                                               Estimate the median.",
+   "option": {
+    "a": "7.725",
+    "b": "6.225",
+    "c": "7.5",
+    "d": "6.5"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_9dfd1cdd-2bcb-4aa0-9eae-869b185b80db.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "e6851985-8779-4cd6-bb57-5deb1b5a20ed",
+   "question": "How many students scored at least 25%",
+   "option": {
+    "a": "16",
+    "b": "19",
+    "c": "3",
+    "d": "8"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": "images/mathematics_mathematics_e6851985-8779-4cd6-bb57-5deb1b5a20ed.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "5c917708-36b5-4090-a648-e197f19286c1",
+   "question": "If −2x<sup></sup> +6x<sup>2</sup> +17x - 21 is divided by (x+1), then the remainder is",
+   "option": {
+    "a": "32",
+    "b": "30",
+    "c": "-30",
+    "d": "-32"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "79553d64-38b2-4176-ad5d-b7a64719a74a",
+   "question": "Let a binary operation '*' be defined on a set A. The operation will be commutative if",
+   "option": {
+    "a": "a*b = b*a",
+    "b": "(a*b)*c = a*(b*c)",
+    "c": "(b ο c)*a = (b*a) ο (c*a)",
+    "d": "None of the above"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "94e0e6f9-d64a-47ce-99d2-9b3e2b6419b0",
+   "question": "Solve the following quadratic inequality: x<sup>2</sup> − x - 4 ≤ 2",
+   "option": {
+    "a": "−3 < x < 2",
+    "b": "−2 ≤ x ≤ 3",
+    "c": "x ≤ −2, x ≤ 3",
+    "d": "−2 < x < 3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "46ce095d-ed0a-414c-8f09-1512720b029c",
+   "question": "What is the general term of the sequence 3, 8, 13, 18, ...?",
+   "option": {
+    "a": "5n - 2",
+    "b": "5n + 2",
+    "c": "5",
+    "d": "5n"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "8169ba49-73b2-477f-a179-ee921b18f4f9",
+   "question": "The locus of a point equidistant from two intersecting lines is",
+   "option": {
+    "a": "where the sum of the distances of two focal points is fixed",
+    "b": "the collection of points that are equally distant from a fixed point and a line",
+    "c": "the perpendicular bisector of the lines",
+    "d": "pair of bisectors of the angles between the two lines"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "d7d2377f-0b79-493b-a2bf-66583876454e",
+   "question": "Two numbers are respectively 35% and 80% more than a third number. The ratio of the two numbers is",
+   "option": {
+    "a": "7 : 16",
+    "b": "3 : 4",
+    "c": "16 : 7",
+    "d": "4 : 3"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "494f4bec-7644-49d5-a442-56d1d01a5eca",
+   "question": "The angle of elevation and depression of the top and bottom of another building, measured from the top of a 24 m tall building, is 30° and 60°, respectively. Determine the second building's height.",
+   "option": {
+    "a": "24 m",
+    "b": "32√3m",
+    "c": "24√3",
+    "d": "32 m"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21217",
+   "question": "<p>If X<sub>4</sub> + 34<sub>5</sub> = 54<sub>6</sub>, find the value of X</p>",
+   "option": {
+    "a": "<p>15</p>",
+    "b": "<p>33</p>",
+    "c": "<p>34</p>",
+    "d": "<p>43</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The given equation is in different bases:</span></p><p><span style=\"letter-spacing: 0.4992px;\">&nbsp;X</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4</sub><span style=\"letter-spacing: 0.4992px;\">&nbsp;+ 34</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">5</sub><span style=\"letter-spacing: 0.4992px;\">&nbsp;= 54</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">6</sub><span style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">&nbsp;</span></p><p>To solve for&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">X, we need to convert each number to base 10 (decimal):</span></p><p>34<sub>5</sub> = 3 x 5<sup>1</sup> + 4 x 5<sup>0</sup> = 15 + 4 = 19 in base 10</p><p>​54<sub>6 </sub>= 5 x 6<sup>1</sup> + 4 x 6<sup>0</sup> = 30 + 4 = 34 in base 10</p><p>Now, we can write the equation in base 10:</p><p>X<sub>4</sub> + 19 = 34</p><p>subtracting 19 from both sides to solve for X in base 10:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.4992px;\">X</span><sub style=\"letter-spacing: 0.4992px; font-size: 10.5px;\">4</sub>&nbsp;= 34 - 19</p><p><span style=\"letter-spacing: 0.4992px;\">X</span><sub style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">4&nbsp;</sub><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">= 15</span></p><p>However, we need to ensure that&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">15</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp;can be represented in base 4.</span></p><p>The decimal number 15 in base 4 is 3 x 4<sup>1</sup> + 3 x 4<sup>0</sup> = 12 + 3 = 15 in base 10, which is written as 33<sub>4</sub></p><p><span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\"></span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21218",
+   "question": "<p>A dealer bought a second-hand car for&nbsp;<font color=\"#bdc1c6\" face=\"arial, sans-serif\"><span style=\"letter-spacing: normal;\">₦</span></font><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">720,000.00. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">He later sold it at a profit of 20%. How much did he sell the car?</span></p>",
+   "option": {
+    "a": "<p>₦784,000<br></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">₦862,000</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">₦864,000</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">₦894,000</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>To find the selling price, calculate a 20% profit on the purchase price of ₦720,000.00:</p><p>20% of ₦720,000.00 = 0.20 × ₦720,000.00 = ₦144,000.00</p><p>Add this profit to the purchase price to get the selling price:</p><p>₦720,000.00 + ₦144,000.00 = ₦864,000.00</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21219",
+   "question": "<p>Evaluate log<sub>3</sub> 9 + log<sub>3&nbsp;</sub>81 - log<sub>3&nbsp;</sub>27</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Using the laws of logarithms, where log base&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">b of&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">b</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>x&nbsp;</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">equals&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">log<sub>3</sub>(9) = log<sub>3</sub>(3<sup>2</sup>) = 2</span></p><p>log<sub>3</sub>(81) = log<sub>3</sub>(3<sup>4</sup>) = 4</p><p>log<sub>3</sub>(27) = log<sub>3</sub>(3<sup>3</sup>) = 3</p><p>Now, add and substract the values:</p><p>2 + 4 - 3 = 3</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21272",
+   "question": "<p>If y varies directly as the square root of x and y = 6 when x = 9. </p><p>Find x when y = 8.</p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>4</p>",
+    "c": "<p>8</p>",
+    "d": "<p>16</p>"
+   },
+   "answer": "d",
+   "solution": "<p>When two variables, y and x, vary directly as the square root of each other, we can express this relationship as:</p><p>y = k * √x</p><p>where k is the constant of variation.</p><p>Given that y = 6 when x = 9, we can use this information to find the value of k:</p><p>6 = k x √9</p><p>6 = k x 3</p><p>k = 6 / 3</p><p>k = 2</p><p>Now that we have the value of k, we can use it to find x when y = 8:</p><p>8 = 2 * √x</p><p>Dividing both sides by 2:</p><p>4 = √x</p><p>Squaring both sides to solve for x:</p><p>4<sup>2</sup> = (√x)<sup>2</sup></p><p>16 = x</p><p>So, x = 16 when y = 8.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21273",
+   "question": "<p>Three boys shared a number of oranges in the ratio 5 : 4 : 3. If the least share was 9 oranges, find the number of oranges shared.</p>",
+   "option": {
+    "a": "<p>24</p>",
+    "b": "<p>36</p>",
+    "c": "<p>40</p>",
+    "d": "<p>48</p>"
+   },
+   "answer": "b",
+   "solution": "<p>To find the total number of oranges shared, you can set up a proportion based on the given ratio and the least share:</p><p>The ratio of shares is 5 : 4 : 3, and the least share is 9.</p><p>Let the common multiplier be x:</p><p>5x = the first boy's share</p><p>4x = the second boy's share</p><p>3x = the third boy's share</p><p>According to the problem, the least share is 9, so:</p><p>3x = 9</p><p>Now, solve for x:</p><p>x = 9 / 3</p><p>x = 3</p><p>Now that you have the value of x, you can find the total number of oranges:</p><p>Total = 5x + 4x + 3x</p><p>Total = 5(3) + 4(3) + 3(3)</p><p>Total = 15 + 12 + 9</p><p>Total = 36</p><p>So, the total number of oranges shared is 36.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21274",
+   "question": "<p>A civil servant earns ₦72,000.00 per month out of which he spends 12% on his children's education. </p><p>If he spends additional 15% on food, how much does he have left?</p>",
+   "option": {
+    "a": "<p><span style=\"letter-spacing: 0.4992px;\">₦49,560.00</span><br></p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">₦50,760.00</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">₦52,560.00</span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">₦62,560.00</span><br></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Calculate the amount spent on children's education: 12% of ₦72,000.00 = 0.12 x ₦72,000.00 = ₦8,640.00.</p><p>Calculate the amount spent on food: 15% of ₦72,000.00 = 0.15 x ₦72,000.00 = ₦10,800.00.</p><p>Subtract the amounts spent on education and food from the total income to find the amount left:</p><p>₦72,000.00 - ₦8,640.00 - ₦10,800.00 = ₦52,560.00.</p><p>So, the civil servant has ₦52,560.00 left.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21275",
+   "question": "<p>Find the equation of the straight line through (3, -1) and perpendicular to the line 2x + 3y = 3.</p>",
+   "option": {
+    "a": "<p>2x + 3y = 11</p>",
+    "b": "<p>3x - 2y = 11</p>",
+    "c": "<p>3x + 2y = 7&nbsp;</p>",
+    "d": "<p>3x - 2y = 7</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given the line:</p><p>2x + 3y = 3</p><p>Rewrite in slope-intercept form:</p><p>3y = -2x + 3</p><p>y = -2x/3 + 1</p><p>Slope = -2/3</p><p>A line perpendicular to it has slope:</p><p>m = 3/2</p><p>Using the point (3, -1) and the point-slope formula:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y - (-1) = 3/2(x - 3)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y + 1 = 3/2(x - 3)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2(y + 1) = 3(x - 3)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2y + 2 = 3x - 9</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3x - 2y = 11</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21276",
+   "question": "<p>Which of the equation of the straight line through the points (-1, 3) and (2, -1)?</p>",
+   "option": {
+    "a": "<p>4y + 3x - 5 = 0</p>",
+    "b": "<p>3y + 2x + 5 = 0</p>",
+    "c": "<p>3y + 4x - 5 = 0</p>",
+    "d": "<p>4y + 3x + 5 = 0</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given the points (-1, 3) and (2, -1)</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Slope, m = (-1 - 3)/(2 - (-1))</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= -4/3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using the point-slope formula:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y - 3 = (-4/3)(x + 1)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Multiply through by 3:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3y - 9 = -4x - 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Bring all terms to one side:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">3y + 4x - 5 = 0</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21277",
+   "question": "<p>If the ends of a diameter of a circle are (-1, 2) and (9, 4). </p><p>Find the length of its radius.</p>",
+   "option": {
+    "a": "<p>5.0 units</p>",
+    "b": "<p>5.1 units</p>",
+    "c": "<p>6.0 units</p>",
+    "d": "<p>26.0 units</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The centre of the circle is the midpoint of the diameter.</p><p>Midpoint = ((-1 + 9)/2, (2 + 4)/2)</p><p>= (8/2, 6/2)</p><p>= (4, 3)</p><p>Radius = distance between (4, 3) and (-1, 2)</p><p>= √[(4 - (-1))² + (3 - 2)²]</p><p>= √(5² + 1²)</p><p>= √26</p><p>≈ 5.1 units</p><p>Therefore, the radius is 5.1 units.</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21278",
+   "question": "<p>The angle of depression of a boat from the top of a cliff 60metres high is 30<sup>o</sup>. </p><p>What is the shortest distance between the boat and the top of the cliff?</p>",
+   "option": {
+    "a": "<p>60m</p>",
+    "b": "<p>60√3m</p>",
+    "c": "<p>120m</p>",
+    "d": "<p>120√3m</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given:</p><p>Height of cliff = 60 m</p><p>Angle of depression = 30°</p><p>Let the shortest distance between the boat and the top of the cliff be x.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using sine ratio:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">sin 30° = Opposite/Hypotenuse</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1/2 = 60/x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 60 × 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 120 m</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21279",
+   "question": "<p>What is the sum of multiples of 7 from 28 to 196?</p>",
+   "option": {
+    "a": "<p>2800</p>",
+    "b": "<p>2900</p>",
+    "c": "<p>3200</p>",
+    "d": "<p>3800</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The multiples of 7 from 28 to 196 are:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">28, 35, 42, ..., 196</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This is an arithmetic progression (A.P.).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">First term, a = 28</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Last term, l = 196</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Common difference, d = 7</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Number of terms, n = (196 - 28)/7 + 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 168/7 + 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 24 + 1</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 25</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Sum of the series:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">S = n(a + l)/2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 25(28 + 196)/2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 25(224)/2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 25 × 112</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 2800</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21280",
+   "question": "<p>The diameter of a circle is 26cm. A chord of the circle is 24cm long.&nbsp;</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">What is the distance of the midpoint of the chord from the centre of the circle?</span></p>",
+   "option": {
+    "a": "<p>4cm</p>",
+    "b": "<p>5cm</p>",
+    "c": "<p>6cm</p>",
+    "d": "<p>7cm</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Diameter = 26 cm</p><p>Radius = 26/2</p><p>= 13 cm</p><p>Half of the chord = 24/2</p><p>= 12 cm</p><p>Using Pythagoras' theorem:</p><p>Distance² + 12² = 13²</p><p>Distance² + 144 = 169</p><p>Distance² = 169 - 144</p><p>= 25</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Distance = √25</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 5 cm</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21281",
+   "question": "<p>In how many ways can a family of six be seated at a round table. </p><p>If the father and mother must not sit next to each other.</p>",
+   "option": {
+    "a": "<p>72</p>",
+    "b": "<p>60</p>",
+    "c": "<p>48</p>",
+    "d": "<p>36</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In a round table arrangement with 6 people, we consider the seating to be the same when rotated, so we fix one person's position (say, the father) and arrange the remaining 5.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This gives 5!&nbsp;ways. However, we must subtract the arrangements where the mother sits next to the father. There are 2 positions next to the father and 4! ways to arrange the other 4 family members, resulting in&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">2&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">!&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">such arrangements. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Thus, the total number of valid arrangements . Thus, the total number of valid arrangements 5! - 2 x 4! = 72.</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21282",
+   "question": "<p>The 3rd and 7th terms of a GP are 24 and 8/27 respectively. </p><p>Find the positive value of the value of the common ration.&nbsp;</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given:</p><p>T₃ = 24 and T₇ = 8/27</p><p>For a G.P.</p><p>Tₙ = arⁿ⁻¹</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">So,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T₃ = ar² = 24</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">T₇ = ar⁶ = 8/27</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Divide the equations:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">ar⁶/ar² = (8/27)/24</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r⁴ = 8/648</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1/81</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Taking the fourth root of both sides:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">r = 1/3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the positive value of the common ratio is 3.</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21283",
+   "question": "<p>The nth term of the sequence -3, 9, -27, ....... is</p>",
+   "option": {
+    "a": "<p>T<sub>n</sub> = (-3)<sup>n</sup></p>",
+    "b": "<p>T<sub>n </sub>= 2<sup>n</sup></p>",
+    "c": "<p>T<sub>n</sub> = (-2)<sup>n</sup></p>",
+    "d": "<p>T<sub>n</sub> = 3<sup>n</sup></p>"
+   },
+   "answer": "a",
+   "solution": "<p>The sequence is:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">-3, 9, -27, ...</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The common ratio is:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">9 ÷ (-3) = -3</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Using the formula:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Tₙ = a(r)ⁿ⁻¹</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substitute a = -3 and r = -3:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Tₙ = (-3)(-3)ⁿ⁻¹</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (-3)ⁿ</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, Tₙ = (-3)ⁿ.</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21284",
+   "question": "<p>In a pie chart representing 5%, 15%, 25% ........., 80%.</p><p>What is the sectorial angle for 25%?</p>",
+   "option": {
+    "a": "<p>45<sup>o</sup></p>",
+    "b": "<p>90<sup>o</sup></p>",
+    "c": "<p>135<sup>o</sup></p>",
+    "d": "<p>180<sup>o</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;In a pie chart, the entire circle represents 100%. To find the sectorial angle for 25%, you calculate (<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">25/</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">100)&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">×&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">36</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">0</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"><sup>∘</sup></span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">, which equals 90°. </span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">This means 25% of a pie chart is represented by a 90-degree angle.</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21285",
+   "question": "<p>Evaluate the above, leaving the answer in standard form</p>",
+   "option": {
+    "a": "<p>1.0 x 10<sup>3</sup></p>",
+    "b": "<p>1.5 x 10<sup>3</sup></p>",
+    "c": "<p>1.0 x 10<sup>-3</sup></p>",
+    "d": "<p>1.5 x 10<sup>-3</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(0.21 × 4.8)/(0.96 × 0.0007)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1.008/0.000672</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1500</span></p><p>Expressing in standard form:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">1500 = 1.5 × 10³</span></p>",
+   "image": "images/jambpro_mathematics_a9d9371449f09d42.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21287",
+   "question": "<p>The shaded region of the Venn diagram above represents</p>",
+   "option": {
+    "a": "<p><b>X</b> n (<b>Y</b> u <b>Z</b>)</p>",
+    "b": "<p><b>X</b> n (<b>Y</b> n <b>Z</b>)</p>",
+    "c": "<p>(<b>X</b> n <b>Y</b>) u <b>Z</b></p>",
+    "d": "<p><b>X</b> u (<b>Y</b> n <b>Z</b>)</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_mathematics_577029cc8363fc9b.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21288",
+   "question": "<p>if f(x) = 2x<sup>3</sup> + 3x<sup>2</sup> - 8x + 3 and f(1) = 0, solve f(x) = 0 completely.&nbsp;</p>",
+   "option": {
+    "a": "<p>1, 1/2, 3</p>",
+    "b": "<p>-1, -1/2, 3</p>",
+    "c": "<p>-1, -1/2, -3</p>",
+    "d": "<p>1, 1/2, -3</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:</p><p>f(x) = 2x³ + 3x² - 8x + 3</p><p>Since f(1) = 0, then (x - 1) is a factor.</p><p>Divide 2x³ + 3x² - 8x + 3 by (x - 1):</p><p>2x³ + 3x² - 8x + 3 = (x - 1)(2x² + 5x - 3)</p><p>Factorize the quadratic:</p><p>2x² + 5x -&nbsp;</p><p>= (2x - 1)(x + 3)</p><p>Therefore,</p><p>f(x) = (x - 1)(2x - 1)(x + 3)</p><p>Equating each factor to zero:</p><p>x - 1 = 0, so x = 1</p><p>2x - 1 = 0, so x = 1/2</p><p>x + 3 = 0, so x = -3</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, the solutions are 1, 1/2, -3.</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21289",
+   "question": "<p>If the matrix is singular, find the value of x&nbsp;</p>",
+   "option": {
+    "a": "<p>2</p>",
+    "b": "<p>1</p>",
+    "c": "<p>-1</p>",
+    "d": "<p>-2</p>"
+   },
+   "answer": "c",
+   "solution": "<p>For a singular matrix, the determinant is zero.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">| 4 x 3 |</span></p><p>| 1 0 2 |</p><p>| -2 1 1 | = 0</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Expanding along the first row:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4(0×1 - 2×1) - x(1×1 - 2×(-2)) + 3(1×1 - 0×(-2)) = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">4(0 - 2) - x(1 + 4) + 3(1 - 0) = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">-8 - 5x + 3 = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">-5 - 5x = 0</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">-5x = 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = -1</span></p>",
+   "image": "images/jambpro_mathematics_74a1e1ab32e13d77.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21292",
+   "question": "<p>Which of the following functions correctly represents the curve above?</p>",
+   "option": {
+    "a": "<p>y = x<sup>2</sup> - x - 6</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">y = x<sup>2</sup>&nbsp;+ x - 6</span><br></p>",
+    "c": "<p><span style=\"letter-spacing: 0.4992px;\">y = 6 - x - x<sup>2</sup></span><br></p>",
+    "d": "<p><span style=\"letter-spacing: 0.4992px;\">y = 6 + x - x<sup>2</sup></span><br></p>"
+   },
+   "answer": "d",
+   "solution": "<p>The curve cuts the x-axis at two points where x = -2 and x = 3.</p><p>Thus, (x + 2)(x -3) = 0</p><p>x<sup>2</sup> - 3x + 2x - 6 = 0&nbsp;</p><p>x<sup>2</sup> - x - 6 = 0</p><p>Multiply through by -1 to change -6 to +6</p><p>-1(x<sup>2</sup> - x - 6) = -1 x 0</p><p>-x<sup>2</sup>+ x + 6 = 0</p><p>which gives</p><p>y = 6 + x - x<sup>2</sup></p>",
+   "image": "images/jambpro_mathematics_1f46347b7298cc6e.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21295",
+   "question": "<p>If f(x) = x<sup>3 </sup>+ kx<sup>2 </sup>- x - 2 and f(1) = 0, find k</p>",
+   "option": {
+    "a": "<p>-2</p>",
+    "b": "<p>-1</p>",
+    "c": "<p>1</p>",
+    "d": "<p>2</p>"
+   },
+   "answer": "d",
+   "solution": "<p><span style=\"letter-spacing: 0.4992px;\">If f(x) = x</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">3&nbsp;</sup><span style=\"letter-spacing: 0.4992px;\">+ kx</span><sup style=\"font-size: 10.5px; letter-spacing: 0.4992px;\">2&nbsp;</sup><span style=\"letter-spacing: 0.4992px;\">- x - 2 given</span></p><p><span style=\"letter-spacing: 0.4992px;\">then f(1) = (1)<sup>3</sup> + k(1)<sup>2</sup> - (1) - 2 = 0</span></p><p><span style=\"letter-spacing: 0.4992px;\">= 1 + k - 1 - 2 = 0</span></p><p><span style=\"letter-spacing: 0.4992px;\">= k - 2 = 0</span></p><p><span style=\"letter-spacing: 0.4992px;\">= k = 2</span><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21302",
+   "question": "<p>where a and b are rational numbers. Find a - b</p>",
+   "option": {
+    "a": "<p>1</p>",
+    "b": "<p>2</p>",
+    "c": "<p>3</p>",
+    "d": "<p>4</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(2√5 + 4√2)/(√5 − √2) = a + b√10</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Multiply numerator and denominator by (√5 + √2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= [(2√5 + 4√2)(√5 + √2)] / [(√5 − √2)(√5 + √2)]</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (10 + 2√10 + 4√10 + 8)/(5 − 2)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (18 + 6√10)/3</span></p><p>= 6 + 2√10</p><p>Comparing with a + b√10:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">a = 6</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">b = 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">a − b = 6 − 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 4</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Therefore, a − b = 4.</span></p>",
+   "image": "images/jambpro_mathematics_9b46c942b0566357.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21303",
+   "question": "<p>A binary operation* on the set, R of real numbers is defined by a * b = ab - b + 7 for all a, b ∈ R. Find (2 * 3) * 4</p>",
+   "option": {
+    "a": "<p>-43</p>",
+    "b": "<p>-23</p>",
+    "c": "<p>23</p>",
+    "d": "<p>43</p>"
+   },
+   "answer": "d",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21305",
+   "question": "<p>Find y, if dy/dx = 2cos2x</p>",
+   "option": {
+    "a": "<p>y = 2sin2x + c</p>",
+    "b": "<p>y = sin2x + c</p>",
+    "c": "<p>y = cos2x + c</p>",
+    "d": "<p>y = 2cos2x + c</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">dy/dx = 2cos2x</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">To find y, integrate both sides:</span></p><p>y = ∫2cos2x dx</p><p>Let u = 2</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Then du = 2dx</span></p><p>So,</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = ∫cosu du</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= sinu + c</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substituting u = 2x,</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">y = sin2x + c</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21327",
+   "question": "<p>If f(x + 3) x<sup>2</sup> + 2x + 7, find f(5)</p>",
+   "option": {
+    "a": "<p>15</p>",
+    "b": "<p>16</p>",
+    "c": "<p>17</p>",
+    "d": "<p>18</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f(x + 3) = x² + 2x + 7</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">To find f(5), let:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x + 3 = 5</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">x = 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Substitute x = 2 into the function:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">f(5) = 2² + 2(2) + 7</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 4 + 4 + 7</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 15</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21352",
+   "question": "<p>When a polynomial p(x) is divided by (x + 2), the quotient is x<sup>2</sup> + x + 5 and the remainder is 3. Find p(x)</p>",
+   "option": {
+    "a": "<p>x<sup>3</sup> - 3x<sup>2</sup> + 7x + 13</p>",
+    "b": "<p>x<sup>3</sup> + 3x<sup>2</sup> - 7x + 10</p>",
+    "c": "<p>x<sup>3</sup> + 3x<sup>2</sup> + 7x + 13</p>",
+    "d": "<p>x<sup>3</sup> + 3x<sup>2</sup> + 7x - 7</p>"
+   },
+   "answer": "c",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21356",
+   "question": "<p>In the diagram, O is the centre of circle PQRT. </p><p>If the reflex angle POR = 240<sup>o</sup>, Find ∠PTR</p>",
+   "option": {
+    "a": "<p>210<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\"><sup>o</sup></span></p>",
+    "b": "<p>100<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\"><sup>o</sup></span></p>",
+    "c": "<p>60<sup>o</sup></p>",
+    "d": "<p>45<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\"><sup>o</sup></span></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Reflex angle POR = 240°.</p><p>So, the smaller angle POR = 360° - 240°.</p><p>= 120°.</p><p>Angle PTR is an angle at the circumference standing on arc PR.</p><p>Angle at the circumference is half the angle at the centre.</p><p>∠PTR = 120°/2.</p><p>∠PTR = 60°.</p><p>Therefore, ∠PTR = 60°.</p>",
+   "image": "images/jambpro_mathematics_dfea3a5cb138d6dd.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21357",
+   "question": "<p>In the diagram, O is the centre of the circle. </p><p>Find the angle marked x<sup>o</sup></p>",
+   "option": {
+    "a": "<p>22<sup>o</sup></p>",
+    "b": "<p>32<sup>o</sup></p>",
+    "c": "<p>38<sup>o</sup></p>",
+    "d": "<p>58<sup>o</sup></p>"
+   },
+   "answer": "b",
+   "solution": "<p>The angle 58° is an angle at the circumference.</p><p>It stands on the same chord as angle x.</p><p>Angles standing on the same chord are equal.</p><p>Therefore, x = 58°.</p><p>But since the line through O is a diameter, the angle in the semicircle is 90°.</p><p>So, x = 90° - 58°.</p><p>x = 32°.</p><p>Therefore, x = 32°.</p>",
+   "image": "images/jambpro_mathematics_837faa5fc641080f.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21359",
+   "question": "<p>Find the angle marked x<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">°</span></p>",
+   "option": {
+    "a": "<p>80°</p>",
+    "b": "<p>100<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">°</span></p>",
+    "c": "<p>120<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">°</span></p>",
+    "d": "<p>130<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">°</span></p>"
+   },
+   "answer": "b",
+   "solution": "<p><br></p>",
+   "image": "images/jambpro_mathematics_67189ca4995e748d.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21368",
+   "question": "<p>Find the sum of infinity of the series, S<sub>n</sub> = 1 + sin60<sup>o</sup> + sin<sup>2</sup>60<sup>o</sup> + ......</p>",
+   "option": {
+    "a": "<p>2(2 + √3)</p>",
+    "b": "<p>2 +&nbsp;√3</p>",
+    "c": "<p>2(2 - √3)</p>",
+    "d": "<p>2 -&nbsp;√3</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Given the series:</p><p>S∞ = 1 + sin60° + sin²60° + ...</p><p>This is a geometric progression.</p><p>First term, a = 1</p><p>Common ratio, r = sin60° = √3/2</p><p>Using S∞ = a / (1 - r)</p><p>S∞ = 1 / (1 - √3/2)</p><p>S∞ = 1 / ((2 - √3)/2)</p><p>S∞ = 2 / (2 - √3)</p><p>Rationalize the denominator:</p><p>S∞ = 2(2 + √3) / (4 - 3)</p><p>S∞ = 2(2 + √3)</p><p>Therefore, the sum to infinity is 2(2 + √3).</p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21371",
+   "question": "<p>A = {1, 2, 3, 4, 5} and B = {20, 21, 22, ...... 30}. </p><p>If a number is selected at random from A U B, Find the probability that it is a multiple of 5</p>",
+   "option": {
+    "a": "<p>1/4</p>",
+    "b": "<p>1/2</p>",
+    "c": "<p>3/4</p>",
+    "d": "<p>1</p>"
+   },
+   "answer": "a",
+   "solution": "<p><br></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21374",
+   "question": "<p>The frequency distribution above shows that ages(in years) of some children at a birthday party. Find the variance of the distribution</p>",
+   "option": {
+    "a": "<p>3.75</p>",
+    "b": "<p>4.75</p>",
+    "c": "<p>5.35</p>",
+    "d": "<p>6.35</p>"
+   },
+   "answer": "b",
+   "solution": "<p></p>",
+   "image": "images/jambpro_mathematics_dc177f1cec152cb0.jpg",
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21377",
+   "question": "<p>Simplify and express in standard form (0.00275 x 0.00640)/(0.025 x 0.08)</p>",
+   "option": {
+    "a": "<p>8.8 x 10<sup>-2</sup></p>",
+    "b": "<p>8.8 x 10<sup>2</sup></p>",
+    "c": "<p>8.8 x 10<sup>-3</sup></p>",
+    "d": "<p>8.8 x 10<sup>3</sup></p>"
+   },
+   "answer": "c",
+   "solution": "<p>Given:</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">(0.00275 × 0.00640)/(0.025 × 0.08)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (2.75 × 10⁻³ × 6.40 × 10⁻³)/(2.5 × 10⁻² × 8 × 10⁻²)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (17.6 × 10⁻⁶)/(20 × 10⁻⁴)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= (17.6/20) × 10⁻⁶⁺⁴</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 0.88 × 10⁻²</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 8.8 × 10⁻³</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  },
+  {
+   "id": "jambpro_mathematics_21380",
+   "question": "<p>Find the probability that a number selected at random from 41 to 56 is a multiple of 9.</p>",
+   "option": {
+    "a": "<p>1/8</p>",
+    "b": "<p>2/15</p>",
+    "c": "<p>3/16</p>",
+    "d": "<p>7/8</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The numbers from 41 to 56 are:</p><p>41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Total numbers = 16</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The multiples of 9 are:</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">45, 54</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Number of multiples of 9 = 2</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Probability = Number of multiples of 9 / Total numbers</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 2/16</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">= 1/8</span></p>",
+   "image": null,
+   "examyear": "2023",
+   "subject": "mathematics",
+   "section": ""
+  }
+ ]
 }

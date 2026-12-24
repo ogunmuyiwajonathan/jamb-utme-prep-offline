@@ -1,0 +1,728 @@
+{
+ "subject": "biology",
+ "year": 2016,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 45,
+ "data": [
+  {
+   "id": "jambpro_biology_1156",
+   "question": "Which of the following structures is a protective adaptive feature of the Agama lizard to the environment?",
+   "option": {
+    "a": "Nuchal crest",
+    "b": "Claws",
+    "c": "Scaly skin",
+    "d": "Gular fold"
+   },
+   "answer": "c",
+   "solution": "<p>The scaly skin protects it from water loss in a hot and dry environment.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1157",
+   "question": "Which of the following adapts an insect for feeding?",
+   "option": {
+    "a": "Suitable mouthparts",
+    "b": "Paired antennae",
+    "c": "Segmented body",
+    "d": "Jointed appendages"
+   },
+   "answer": "a",
+   "solution": "<p>This helps them eat their favorite foods better. </p><p>There are chewing, sucking, lapping, and sponging mouthparts.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1158",
+   "question": "Which of the following results form the cross between Yy and  Yy?",
+   "option": {
+    "a": "2Yy-2yy",
+    "b": "2Yy:yy:YY",
+    "c": "YV:2Yy:yy",
+    "d": "YY:Yy:2yy"
+   },
+   "answer": "b",
+   "solution": "<p>Each Yy parent gives Y or y gametes. Crossing them gives YY, Yy, yY and yy, i.e. 1 YY : 2 Yy : 1 yy. Option B (2Yy : yy : YY) is this same ratio written in a different order.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1159",
+   "question": "Which of the following is not part of the carbon cycle?",
+   "option": {
+    "a": "Organic carbon",
+    "b": "Decomposition",
+    "c": "Nitrates formation",
+    "d": "Photosynthesis"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1160",
+   "question": "<p>I Tissue </p><p>II System </p><p>III Cell </p><p>IV Organs </p><p>\r\nWhich of the above is the level of organization of a leaf?</p>",
+   "option": {
+    "a": "IV",
+    "b": "I",
+    "c": "III",
+    "d": "II"
+   },
+   "answer": "a",
+   "solution": "<p>A leaf is made of several tissues (epidermis, mesophyll, xylem and phloem) working together for photosynthesis, so it is at the organ level of organisation. Organs is option IV.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1161",
+   "question": "In cellular respiration, energy is stored in the form of",
+   "option": {
+    "a": "Heat energy",
+    "b": "Adenosine diphosphate",
+    "c": "Adenosine monophosphate",
+    "d": "Adenosine trisphosphate"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1162",
+   "question": "The principal organ for the manufacture of food in the autotrophy is the",
+   "option": {
+    "a": "Root hair",
+    "b": "Growing root",
+    "c": "Mature friut",
+    "d": "Green leaf"
+   },
+   "answer": "d",
+   "solution": "<p>The green leaf contains chlorophyll, which can make food the plant can use from carbon dioxide, water, supplement, and energy from sunlight.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1163",
+   "question": "A disease that results from lack of iodine in the diet of humans is",
+   "option": {
+    "a": "Beriberi",
+    "b": "Scurvy",
+    "c": "Rickets",
+    "d": "Goiter"
+   },
+   "answer": "d",
+   "solution": "<p>Abnormal enlargement of the butterfly-shaped gland below Adam's apple (thyroid).<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1164",
+   "question": "The process whereby some organism with certain favorable features get established in an area is",
+   "option": {
+    "a": "Gene mutation",
+    "b": "Dispersal",
+    "c": "Overcrowding",
+    "d": "Natural selection"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1166",
+   "question": "<p>Which of the following organism is a producer in an aquatic habitat?</p>",
+   "option": {
+    "a": "Nymphaea",
+    "b": "Dryopteris",
+    "c": "Planarian",
+    "d": "Similium"
+   },
+   "answer": "a",
+   "solution": "<p>Producers make their own food by photosynthesis. Nymphaea (water lily) is a green aquatic plant, so it is a producer. Dryopteris is a fern of land habitats, Planaria is a flatworm (consumer) and Simulium is the blackfly (consumer).</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1167",
+   "question": "The relationship that exists between a shark and remora is",
+   "option": {
+    "a": "Parasitism",
+    "b": "Commensalism",
+    "c": "Saprophytism",
+    "d": "Symbiosis"
+   },
+   "answer": "b",
+   "solution": "<p>The remora attaches to the shark and feeds on scraps of the shark's food and gets free transport and protection. The shark is neither helped nor harmed, so the relationship is commensalism.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1170",
+   "question": "Which of the fingerprint types occur most frequently in the population of human beings",
+   "option": {
+    "a": "Double-loop",
+    "b": "Whorl",
+    "c": "Arch",
+    "d": "Loop"
+   },
+   "answer": "d",
+   "solution": "<p>The loop is the most common type of fingerprint. </p><p>The ridges form elongated loops.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1171",
+   "question": "Beriberi results from a deficiency of",
+   "option": {
+    "a": "Vitamin A",
+    "b": "Vitamin E",
+    "c": "Vitamin B",
+    "d": "Vitamin C"
+   },
+   "answer": "c",
+   "solution": "<p>Beriberi is a disease in which the body does not have enough thiamine (vitamin B1).<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1172",
+   "question": "Bacteria which add atmospheric nitrogen to the soil are",
+   "option": {
+    "a": "Putrefying bacteria",
+    "b": "Nitrifying bacteria",
+    "c": "Nitrogen fixing bacteria",
+    "d": "Denitrifying bacteria"
+   },
+   "answer": "c",
+   "solution": "<p>Nitrogen-fixing bacteria, microorganisms capable of transforming atmospheric nitrogen into fixed nitrogen (inorganic compounds usable by plants).<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1173",
+   "question": "The spine of the hedgehog is an adaptive feature for",
+   "option": {
+    "a": "Courtship",
+    "b": "Defense",
+    "c": "Water conservation",
+    "d": "Obtaining food"
+   },
+   "answer": "b",
+   "solution": "<p>Hedgehogs have a coat of sharp, stiff spines which they use to deter attackers and predators.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1174",
+   "question": "Which of the following instruments is used for measuring temperature?",
+   "option": {
+    "a": "Thermometer",
+    "b": "Hygrometer",
+    "c": "Anemometer",
+    "d": "Hydrometer"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1175",
+   "question": "In human, puffiness and water retention in the body is  a possible symptom of",
+   "option": {
+    "a": "Bladder malfunction",
+    "b": "Poor digestion",
+    "c": "Kidney malfunction",
+    "d": "Obesity"
+   },
+   "answer": "c",
+   "solution": "<p>The kidneys remove excess water and salts from the blood. When they malfunction, water and salt are retained in the tissues, causing swelling and puffiness (oedema), especially around the eyes and ankles.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1176",
+   "question": "The theory of evolution which postulates that all living organisms have a common ancestor was proposed by",
+   "option": {
+    "a": "Linnaeus",
+    "b": "Darwin",
+    "c": "Lamarck",
+    "d": "Mendel"
+   },
+   "answer": "b",
+   "solution": "<p>Darwin proposed that species can change over time, that new species come from pre-existing species, and that all species share a common ancestor.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1177",
+   "question": "Mammals requires  roughage in their food to",
+   "option": {
+    "a": "Provide energy",
+    "b": "Slow down ageing",
+    "c": "Ease digestion",
+    "d": "Prevent disease"
+   },
+   "answer": "c",
+   "solution": "<p>Roughages help in the retaining of water in the body and also prevent constipation.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1178",
+   "question": "Variation can occur among offspring of living organism because",
+   "option": {
+    "a": "Seeds are produced by self pollination",
+    "b": "Zygotes are produced by cross fertilization",
+    "c": "They are produced by binary fission",
+    "d": "They are produced without fertilization"
+   },
+   "answer": "b",
+   "solution": "<p>Both parents contribute genes into gametes and new gene combination flow to the offspring, increasing offspring diversity.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1179",
+   "question": "The most important abiotic factors which affects plants and animals in the habitat are",
+   "option": {
+    "a": "Temperature and rainfall",
+    "b": "Temperature and turbidity",
+    "c": "Salinity and relative humidity",
+    "d": "Rainfall and relative humidity"
+   },
+   "answer": "a",
+   "solution": "<p>The most important abiotic factors include water, sunlight, oxygen, soil and temperature.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1180",
+   "question": "The lowest unit of classification is the",
+   "option": {
+    "a": "Kingdom",
+    "b": "Class",
+    "c": "Phylum",
+    "d": "Species"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1181",
+   "question": "Two important processes involved in the absorption and transport of materials in plants are",
+   "option": {
+    "a": "Flaccidity and  turgidity",
+    "b": "Diffusion and plasmolysis",
+    "c": "Plasmolysis and capillarity",
+    "d": "Osmosis and diffusion"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1182",
+   "question": "A series of organism existing in an ecosystem through which an energy is transformed can be referred to as",
+   "option": {
+    "a": "Food cycle",
+    "b": "Food chain",
+    "c": "Pyramid on numbers",
+    "d": "Food web"
+   },
+   "answer": "b",
+   "solution": "<p>A food chain is a linear sequence of organisms through which nutrients and energy pass as one organism eats another.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1184",
+   "question": "In which part of Nigeria are mangrove swamps found?",
+   "option": {
+    "a": "Chad Basin",
+    "b": "Niger Delta",
+    "c": "Benue valley",
+    "d": "Mambilla Plateau"
+   },
+   "answer": "b",
+   "solution": "<p>Nigeria has extensive mangrove forests in the coastal region of the Niger Delta.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1185",
+   "question": "The breeding methods that are useful in selective breeding of animals and plants are",
+   "option": {
+    "a": "Inbreeding and crossbreeding",
+    "b": "Inbreeding and heterobreeding",
+    "c": "Inbreeding and out breeding",
+    "d": "Inbreeding and self breeding"
+   },
+   "answer": "c",
+   "solution": "<p>It involves the choosing of parents with particular characteristics to breed together and produce offspring with more desirable characteristics.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1186",
+   "question": "In a small unicellular organism, diffusion is sufficient for transport because",
+   "option": {
+    "a": "The surface area to volume ratio is small",
+    "b": "They have lungs for diffusion",
+    "c": "Materials nave to move over long distance",
+    "d": "The surface area to volume ratio is large"
+   },
+   "answer": "d",
+   "solution": "<p>Its surface area is large compared to its volume, so nutrients and other substances can pass quickly through the membrane and around its body.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1187",
+   "question": "The function of the spinal cord is to",
+   "option": {
+    "a": "Stand the body structure erect",
+    "b": "Control involuntary actions",
+    "c": "Transmit impulses to the brain",
+    "d": "Regulates developmental changes"
+   },
+   "answer": "c",
+   "solution": "<p>The nervous system uses tiny cells called neurons to send messages back and forth from the brain, through the spinal cord, to the nerves throughout the body.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1188",
+   "question": "The first vertebrates to ventures out of water and lives on land are the",
+   "option": {
+    "a": "Pisces",
+    "b": "Amphibians",
+    "c": "Reptiles",
+    "d": "Aves"
+   },
+   "answer": "b",
+   "solution": "<p>The Amphibians evolved from the jawless fishes and could survive on land.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1189",
+   "question": "Which of the following factors mostly determine the major biomes of the world",
+   "option": {
+    "a": "Pressure and wind speed",
+    "b": "Temperature and wind speed",
+    "c": "Pressure and rainfall",
+    "d": "Temperature and rainfall"
+   },
+   "answer": "d",
+   "solution": "<p>The primary factor which determines a biome is the climate.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1190",
+   "question": "<p>I Strong winds </p><p>II High temperature </p><p> III Dry and porous soils.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">Which group of plants are specially adapted to grow under environmental conditions stated above?</span></p>",
+   "option": {
+    "a": "Thallophytic",
+    "b": "Mesophytes",
+    "c": "Xerophytes",
+    "d": "Hydrophytes"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1191",
+   "question": "The lowest unit of biogeographical plant species is",
+   "option": {
+    "a": "Micro flora",
+    "b": "Macro fauna",
+    "c": "Micro fauna",
+    "d": "Macro flora"
+   },
+   "answer": "a",
+   "solution": "<p>These micro floras are mainly algae and phytoplankton which are microscopic geographical plant.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1192",
+   "question": "Which of the following is rich source of vitamin K?",
+   "option": {
+    "a": "Tomato",
+    "b": "Guava",
+    "c": "Milk",
+    "d": "Onion"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1193",
+   "question": "Severe diarrhea, dehydration and weakness are symptoms of",
+   "option": {
+    "a": "Cholera",
+    "b": "Chicken pox",
+    "c": "Malaria",
+    "d": "Yellow fever"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1194",
+   "question": "A common characteristic found among the crustaceans is the possession of",
+   "option": {
+    "a": "A pair of antennae",
+    "b": "A pair of working legs on each segment",
+    "c": "Four pairs of walking legs on the cephalothorax",
+    "d": "Two pairs of antennae"
+   },
+   "answer": "d",
+   "solution": "<p>Crustaceans (crabs, prawns, crayfish, woodlice) are the only arthropods with two pairs of antennae. Insects have one pair, and arachnids have none; four pairs of walking legs is an arachnid feature.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1195",
+   "question": "In which of the following groups of invertebrates are flagella and cilia found",
+   "option": {
+    "a": "Annelids",
+    "b": "Protists",
+    "c": "Coelenterates",
+    "d": "Anthropods"
+   },
+   "answer": "b",
+   "solution": "<p>A protist is any eukaryotic organism that is not an animal, plant, or fungus. </p><p>Cilia and flagella are found in eukaryotic cells.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1196",
+   "question": "Physiological variation in human population is evidenced in the",
+   "option": {
+    "a": "Difference in fingerprints",
+    "b": "Physical appearance of individuals",
+    "c": "Difference in heights and weight",
+    "d": "Ability to roll the tongue"
+   },
+   "answer": "d",
+   "solution": "<p>physiological variation has to do with the function of the body parts.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1197",
+   "question": "In photosynthesis, oxygen is liberated during",
+   "option": {
+    "a": "Conversion of energy",
+    "b": "Photolysis",
+    "c": "Splitting of carbon IV oxide",
+    "d": "Glycolysis"
+   },
+   "answer": "b",
+   "solution": "<p>A type of photosynthetic pigment that converts the light to chemical energy which react with water (H2O) and split hydrogen and oxygen molecules apart releasing oxygen.</p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1531",
+   "question": "The type of vertebra represented in the diagram is",
+   "option": {
+    "a": "Atlas",
+    "b": "Lumbar",
+    "c": "Axis",
+    "d": "Sacrum"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": "images/jambpro_biology_b7a776f02bddad61.jpg",
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1532",
+   "question": "<p>The structure labelled A is</p>",
+   "option": {
+    "a": "Centrum",
+    "b": "Neutral canal",
+    "c": "Thoracic",
+    "d": "caudal"
+   },
+   "answer": "b",
+   "solution": "<p>It is the space in the vertebral column formed from the vertebrae through which the spinal cord passes.<br></p>",
+   "image": "images/jambpro_biology_b7a776f02bddad61.jpg",
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1538",
+   "question": "What is the total height of rice that grew within the years of cultivation?",
+   "option": {
+    "a": "240cm",
+    "b": "239cm",
+    "c": "340cm",
+    "d": "339cm"
+   },
+   "answer": "a",
+   "solution": "<p>Read each bar against the grid: 55, 50, 60, 40 and 35 cm. Total height grown = 55 + 50 + 60 + 40 + 35 = 240 cm.</p>",
+   "image": "images/jambpro_biology_bc14671e4bad3c3e.png",
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_1539",
+   "question": "What is the average of the heights of rice within the period of cultivation?",
+   "option": {
+    "a": "68cm",
+    "b": "47.8cm",
+    "c": "48cm",
+    "d": "67.8cm"
+   },
+   "answer": "c",
+   "solution": "<p>sum of the heights for the years of cultivation/total number of the year of cultivation, that's 240/5=48.<br></p>",
+   "image": "images/jambpro_biology_f3a49c209732b33b.jpg",
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_4992",
+   "question": "<p>The rise of ocean water during the day is referred to as</p>",
+   "option": {
+    "a": "<p>Gravity&nbsp;</p>",
+    "b": "<p>A pull&nbsp;</p>",
+    "c": "<p>Tide&nbsp;</p>",
+    "d": "<p>Ozone&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_4993",
+   "question": "<p>The cell organelle solely responsible for respirator is the</p>",
+   "option": {
+    "a": "<p>Nucleus&nbsp;</p>",
+    "b": "<p>Nucleolus&nbsp;</p>",
+    "c": "<p>Endoplasmic reticu&nbsp;</p>",
+    "d": "<p>Mitochondrion&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The main organelle involved in respiration is the mitochondria. </p><p>It's known as the powerhouse of the cell.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  },
+  {
+   "id": "jambpro_biology_6075",
+   "question": "<p>Which of the following use diffusion as the principal method of gaseous exchange?</p>",
+   "option": {
+    "a": "<p>Grasshopper&nbsp;</p>",
+    "b": "<p>Rat&nbsp;</p>",
+    "c": "<p>Lizard&nbsp;</p>",
+    "d": "<p>Earthworm&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Earthworms do not have specialized respiratory organs like we do; Oxygen diffuses through the earthworm's body surface and diffuses inward to the network of capillaries lying just under the body surface.<br></p>",
+   "image": null,
+   "examyear": "2016",
+   "subject": "biology",
+   "section": ""
+  }
+ ]
+}

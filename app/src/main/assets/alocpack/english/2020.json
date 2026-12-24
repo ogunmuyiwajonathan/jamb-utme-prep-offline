@@ -2,7 +2,7 @@
  "subject": "english",
  "year": 2020,
  "fetchedAt": "2026-12-21T22:41:20.055132+00:00",
- "count": 58,
+ "count": 108,
  "data": [
   {
    "id": "d13390b3-23e8-42f7-854b-f2e3b88d99a8",
@@ -939,6 +939,806 @@
    "subject": "english",
    "section": "From the list of words or group of words lettered A to D, choose the one that is most nearest opposite in meaning to the underlined word or group of words and that will, at the same time correctly fill in the gap in the sentence.",
    "source": "aloc_v1"
+  },
+  {
+   "id": "jambpro_english_11678",
+   "question": "<p>The hospital was closed&nbsp;________&nbsp;because there were no beds to put patients&nbsp;________</p>",
+   "option": {
+    "a": "<p>Again/ upon&nbsp;</p>",
+    "b": "<p>Off/ on&nbsp;</p>",
+    "c": "<p>Down/ at&nbsp;</p>",
+    "d": "<p>Up/in&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11681",
+   "question": "<p>The judge with his son&nbsp;________&nbsp;travelling to Lagos now&nbsp;</p>",
+   "option": {
+    "a": "<p>Were&nbsp;</p>",
+    "b": "<p>Shall&nbsp;</p>",
+    "c": "<p>Is&nbsp;</p>",
+    "d": "<p>Are&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“IS” is known as state of being verb and verbs do not express any specific activity or action but instead describe existence.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11684",
+   "question": "<p>A university teacher is an&nbsp;________</p>",
+   "option": {
+    "a": "<p>Academic&nbsp;</p>",
+    "b": "<p>Academics&nbsp;</p>",
+    "c": "<p>Academician&nbsp;</p>",
+    "d": "<p>Academia&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>An academic is someone who belongs to an academy or other higher institution of learning.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11687",
+   "question": "<p>The adventures ran into many&nbsp;________&nbsp;in the forest&nbsp;</p>",
+   "option": {
+    "a": "<p>Dear&nbsp;</p>",
+    "b": "<p>Dears&nbsp;</p>",
+    "c": "<p>Deer&nbsp;</p>",
+    "d": "<p>Der</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11688",
+   "question": "<p>The argument between two neighbours degenerated into&nbsp;________&nbsp;&nbsp;</p>",
+   "option": {
+    "a": "<p>A free for all&nbsp;</p>",
+    "b": "<p>A free fight&nbsp;</p>",
+    "c": "<p>A flee for all&nbsp;</p>",
+    "d": "<p>A free for all fight&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>No direct explanation but with an example we will understand better. </p><p>It just like when people are in a place watching a movie or a show and everyone choose who to support and who not to support, no one is forced to support any group in particular.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11690",
+   "question": "<p>The class&nbsp;________&nbsp;more girls than boys this session</p>",
+   "option": {
+    "a": "<p>Comprised&nbsp;</p>",
+    "b": "<p>Comprises of&nbsp;</p>",
+    "c": "<p>Comprise&nbsp;</p>",
+    "d": "<p>Comprises&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Comprises is a verb and it means to be made of to consist of (especially a comprehensive list of parts).<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11693",
+   "question": "<p>The tourist bought&nbsp;________&nbsp;</p>",
+   "option": {
+    "a": "<p>A brown small Nigerian earthen pot&nbsp;</p>",
+    "b": "<p>A small brown Nigerian earthen pot&nbsp;</p>",
+    "c": "<p>An earthen brown small Nigerian pot</p>",
+    "d": "<p>A Nigerian small brown earthen pot&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Going by the arrangement, B is the correct answer. </p><p>All of the adjectives are correctly arranged and then finally the noun,which is pot, size comes before colour and then other follow.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11694",
+   "question": "<p>I have already&nbsp;________&nbsp;the picture on the sitting-room wall&nbsp;</p>",
+   "option": {
+    "a": "<p>Hanged&nbsp;</p>",
+    "b": "<p>Hunged&nbsp;</p>",
+    "c": "<p>Hang&nbsp;</p>",
+    "d": "<p>Hung&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The statement is in past tense that why the right answer is hung because, hung is the simple past tense and past participle of hang.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11696",
+   "question": "<p>Most of us will attend the conference&nbsp;________&nbsp;at Ibadan later this year&nbsp;</p>",
+   "option": {
+    "a": "<p>Holding&nbsp;</p>",
+    "b": "<p>Held&nbsp;</p>",
+    "c": "<p>Being held&nbsp;</p>",
+    "d": "<p>To hold&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>TO HOLD is the correct answer because all other options are in the past, or in the present while the statement is talking about the future i.e to hold later.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11698",
+   "question": "<p>I shall work hard so that I can&nbsp;________&nbsp;a distinction in English&nbsp;</p>",
+   "option": {
+    "a": "<p>Secure&nbsp;</p>",
+    "b": "<p>Make&nbsp;</p>",
+    "c": "<p>Receive&nbsp;</p>",
+    "d": "<p>Grub&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The correct answer is make because make in the sentence is transitive ( to produce or create something out of work/effect)&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11702",
+   "question": "<p>The baby was rather&nbsp;________&nbsp;than I could bear&nbsp;</p>",
+   "option": {
+    "a": "<p>Much more troublesome&nbsp;</p>",
+    "b": "<p>Much too troublesome&nbsp;</p>",
+    "c": "<p>So much troublesome&nbsp;</p>",
+    "d": "<p>Very much troublesome&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Much is used as an adverb( comparative ) showing the level of comparison while MORE is a determiner( comparative of many).<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11709",
+   "question": "<p>It is clear to me that you won't visit Okoro this holiday, will you?</p>",
+   "option": {
+    "a": "<p>Yes I won't</p>",
+    "b": "<p>Yes, I will visit&nbsp;</p>",
+    "c": "<p>No, I won't&nbsp;</p>",
+    "d": "<p>No, I will not visit&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>NO, I WON’T question tag, they are rules; POSITIVE sentence a NEGATIVE question tag is needed, and in a NEGATIVE one a POSITIVE.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11712",
+   "question": "<p>Sa'adatu as well as the maids&nbsp;________</p>",
+   "option": {
+    "a": "<p>Like plantain chips&nbsp;</p>",
+    "b": "<p>Are liking plantain chips&nbsp;</p>",
+    "c": "<p>Is liking plantain chips&nbsp;</p>",
+    "d": "<p>Likes plantain chips&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>‘’Likes’’ is a third person plural simple present inductive form of like.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11715",
+   "question": "<p>Measles&nbsp;________&nbsp;no longer impossible to manage these days&nbsp;</p>",
+   "option": {
+    "a": "<p>Is&nbsp;</p>",
+    "b": "<p>Are&nbsp;</p>",
+    "c": "<p>Were&nbsp;</p>",
+    "d": "<p>Was&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>“IS” is known as a state of being a verb, and verbs do not express any specific activity or action but instead describe existence.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11718",
+   "question": "<p>People dislike Jobe because he is a&nbsp;________&nbsp;young man&nbsp;</p>",
+   "option": {
+    "a": "<p>Trickery&nbsp;</p>",
+    "b": "<p>Trickful&nbsp;</p>",
+    "c": "<p>Trick&nbsp;</p>",
+    "d": "<p>Trickly&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>This means deception or underhanded behavior.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11719",
+   "question": "<p>If the boys arrived early enough, the match&nbsp;________</p>",
+   "option": {
+    "a": "<p>Would have been played&nbsp;</p>",
+    "b": "<p>Will be played&nbsp;</p>",
+    "c": "<p>Will have to be played&nbsp;</p>",
+    "d": "<p>Would be played&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Would is something that would happen. </p><p>Or would be the case, under different circumstances, is past tense of will, usually followed by a bare infinitive.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11728",
+   "question": "<p>There are&nbsp;________&nbsp;on spelling and pronunciation at the end of the book&nbsp;</p>",
+   "option": {
+    "a": "<p>Appendexes&nbsp;</p>",
+    "b": "<p>Appendix&nbsp;</p>",
+    "c": "<p>Appendices&nbsp;</p>",
+    "d": "<p>Appendixes&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>An appendix contains supplementary material that is not an essential part of the text itself but which may be helpful in proving a more comprehensive understanding of the researching.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11730",
+   "question": "<p>She usually works hard; but&nbsp;________&nbsp;she could be very lazy&nbsp;</p>",
+   "option": {
+    "a": "<p>At times&nbsp;</p>",
+    "b": "<p>Atimes&nbsp;</p>",
+    "c": "<p>Attimes&nbsp;</p>",
+    "d": "<p>At time</p>"
+   },
+   "answer": "a",
+   "solution": "<p>This is a phrase used when something happens or is true on some occasion or at some moment.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11732",
+   "question": "<p>The keepers themselves are sometimes&nbsp;________&nbsp;by the bees&nbsp;</p>",
+   "option": {
+    "a": "<p>Stinged</p>",
+    "b": "<p>Stang</p>",
+    "c": "<p>Stung&nbsp;</p>",
+    "d": "<p>Sting&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Past tense of sting meaning a puncture made by an insect.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11733",
+   "question": "<p>I now realize I&nbsp;________&nbsp;</p>",
+   "option": {
+    "a": "<p>Had met</p>",
+    "b": "<p>Have met&nbsp;</p>",
+    "c": "<p>Met&nbsp;</p>",
+    "d": "<p>Meet&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>It’s a past tense statement for example; I now realized I had met the old man before.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11736",
+   "question": "<p>The patient was&nbsp;________&nbsp;by a group of surgeons last week&nbsp;</p>",
+   "option": {
+    "a": "<p>Operated on&nbsp;</p>",
+    "b": "<p>Operated&nbsp;</p>",
+    "c": "<p>Operated for&nbsp;</p>",
+    "d": "<p>Operated with&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11737",
+   "question": "<p>The old man couldn't help&nbsp;________&nbsp;at his grandson's habbling&nbsp;</p>",
+   "option": {
+    "a": "<p>To laugh</p>",
+    "b": "<p>That he laughed</p>",
+    "c": "<p>Laughing&nbsp;</p>",
+    "d": "<p>In laughing&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11738",
+   "question": "<p>A range of options&nbsp;________&nbsp;available to the political parties during the recently concluded elections&nbsp;</p>",
+   "option": {
+    "a": "<p>Were made&nbsp;</p>",
+    "b": "<p>Is made&nbsp;</p>",
+    "c": "<p>Are made&nbsp;</p>",
+    "d": "<p>Was made&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The sentence is the past and grammatically was is used in expressing something in the past.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11741",
+   "question": "<p>He claimed that Mr. Okoli's utterance was tantamount to defamation of character, so he sued for&nbsp;________</p>",
+   "option": {
+    "a": "<p>Damaged&nbsp;</p>",
+    "b": "<p>Some damaged&nbsp;</p>",
+    "c": "<p>A damage&nbsp;</p>",
+    "d": "<p>Damages&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11743",
+   "question": "<p>I don't think he can&nbsp;________</p>",
+   "option": {
+    "a": "<p>Can't he&nbsp;</p>",
+    "b": "<p>Isn't it&nbsp;</p>",
+    "c": "<p>Can he&nbsp;</p>",
+    "d": "<p>Don't&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In question tag, they are rules ; POSITIVE sentence a NEGATIVE question tag is needed and in NEGATIVE one a POSITIVE .<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11745",
+   "question": "<p>The handset was faulty and so it was impossible to&nbsp;________&nbsp;them by phone&nbsp;</p>",
+   "option": {
+    "a": "<p>Get at&nbsp;</p>",
+    "b": "<p>Get over&nbsp;</p>",
+    "c": "<p>Get through&nbsp;</p>",
+    "d": "Get on to&nbsp;"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Fill the gap(s) with the most appropriate option."
+  },
+  {
+   "id": "jambpro_english_11754",
+   "question": "<p>People may not pick flowers in this park&nbsp;</p>",
+   "option": {
+    "a": "<p>People can pick flowers in this park&nbsp;</p>",
+    "b": "<p>People may not wish to pick flowers in this park&nbsp;</p>",
+    "c": "<p>People are prohibited from picking flowers in this park&nbsp;</p>",
+    "d": "<p>People cannot pick flowers from this park&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_11757",
+   "question": "<p>Tom ought not to have told me&nbsp;</p>",
+   "option": {
+    "a": "<p>Tom did not tell me but he should&nbsp;</p>",
+    "b": "<p>Perhaps Tom was wrong to have told me&nbsp;</p>",
+    "c": "<p>Tom told me but it was wrong of him&nbsp;</p>",
+    "d": "<p>It was necessary for Tom not to tell me&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The word ought is used to indicate duty or correctness, typically when criticizing someone’s action.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_11760",
+   "question": "<p>He can't be swimming all-day&nbsp;</p>",
+   "option": {
+    "a": "<p>It's possible he is not swimming now&nbsp;</p>",
+    "b": "<p>It's very likely he is swimming now</p>",
+    "c": "<p>He does not have the ability to swim all-day&nbsp;</p>",
+    "d": "<p>He could not like to swim all-day&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Can’t is a verb often followed by be: is logically impossible.&nbsp;<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_11762",
+   "question": "<p>Bolade would make a mess of cooking the rice&nbsp;</p>",
+   "option": {
+    "a": "<p>It was typical of Bolade to make a mess of things&nbsp;</p>",
+    "b": "<p>Bolade cannot cook&nbsp;</p>",
+    "c": "<p>Bolade will not cook the rice well&nbsp;</p>",
+    "d": "<p>Bolade does not like cooking rice&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Because it best describes the word mess. and mess means disordered, untidy, offensive, or unpleasant state or condition of something.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_11766",
+   "question": "<p>If I were the captain, I would have led the team to victory&nbsp;</p>",
+   "option": {
+    "a": "<p>I was not the captain but I lead the team to victory&nbsp;</p>",
+    "b": "<p>I was the captain but I did not lead the team to victory&nbsp;</p>",
+    "c": "<p>I was not the captain and I did not lead the team to victory&nbsp;</p>",
+    "d": "<p>I was the captain and I lead the team to victory&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_11768",
+   "question": "<p>Ayo takes his studies <mark>rather lightly</mark>&nbsp;</p>",
+   "option": {
+    "a": "<p>Humorously&nbsp;</p>",
+    "b": "<p>Tediously&nbsp;</p>",
+    "c": "<p>Carefully&nbsp;</p>",
+    "d": "<p>Seriously&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Because Ayo studies seriously instead of joking with his studies.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11769",
+   "question": "<p>The doctor was very <mark>gentle</mark> with his patient in the examing room&nbsp;</p>",
+   "option": {
+    "a": "<p>Harsh&nbsp;</p>",
+    "b": "<p>Rude&nbsp;</p>",
+    "c": "<p>Rough&nbsp;</p>",
+    "d": "<p>Unkind&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The meaning of the underlined word ( gentle) is having or showing a mild,&nbsp; kind, or tender temperament or character.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11773",
+   "question": "<p>I am so happy to inform you that your boys are <mark>conscientious</mark>&nbsp;</p>",
+   "option": {
+    "a": "<p>Industrious&nbsp;</p>",
+    "b": "<p>Carefree</p>",
+    "c": "<p>Careful&nbsp;</p>",
+    "d": "<p>Corrupt&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The underlined word means wishing to do one’s work or duty well and thoroughly.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11775",
+   "question": "<p>My father is a very&nbsp;&nbsp;<mark>prosperous</mark> businessman</p>",
+   "option": {
+    "a": "<p>Ungrateful&nbsp;</p>",
+    "b": "<p>Unscrupulous&nbsp;</p>",
+    "c": "<p>Unskillful&nbsp;</p>",
+    "d": "<p>Unsuccessful&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The underlined word means successful in material terms, flourishing financially.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11777",
+   "question": "<p>The hostess greeted her guest in a very <mark>relaxed</mark> manner&nbsp;</p>",
+   "option": {
+    "a": "<p>Energetic&nbsp;</p>",
+    "b": "<p>Athletic&nbsp;</p>",
+    "c": "<p>Stiff&nbsp;</p>",
+    "d": "<p>Perplexed&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The underlined word relaxed means free from tension and anxiety.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11778",
+   "question": "<p>The judge blamed the <mark>plaintiff</mark> for misleading the court</p>",
+   "option": {
+    "a": "<p>Defendant&nbsp;</p>",
+    "b": "<p>Complainant&nbsp;</p>",
+    "c": "<p>Accused&nbsp;</p>",
+    "d": "<p>Prosecusion&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The plaintiff is the person who brings a case to court. The opposite party is the defendant, the person the case is brought against.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_11780",
+   "question": "<p>The thieves <mark>vandalized</mark> the vault's lock&nbsp;</p>",
+   "option": {
+    "a": "<p>Repaired&nbsp;</p>",
+    "b": "<p>Arranged&nbsp;</p>",
+    "c": "<p>Serviced&nbsp;</p>",
+    "d": "<p>Actuated&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Because vandalized means deliberately destroying or damaging property.<br></p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s)."
+  },
+  {
+   "id": "jambpro_english_15740",
+   "question": "<p>Mary is <mark>jealous</mark> of her sister's success</p>",
+   "option": {
+    "a": "<p>Suspicious&nbsp;</p>",
+    "b": "<p>Bitter&nbsp;</p>",
+    "c": "<p>Envious&nbsp;</p>",
+    "d": "<p>Mindful&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_15741",
+   "question": "<p>In some parts of India, people are <mark>ostracised</mark> simply because of their ancestry&nbsp;</p>",
+   "option": {
+    "a": "<p>Abandoned&nbsp;</p>",
+    "b": "<p>Shut off from the society&nbsp;</p>",
+    "c": "<p>Refused education&nbsp;</p>",
+    "d": "<p>Rendered unhappy&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_15744",
+   "question": "<p>Adamu is rather <mark>meddlesome</mark> in dealing with his friend&nbsp;</p>",
+   "option": {
+    "a": "<p>Impertinent&nbsp;</p>",
+    "b": "<p>Intimidating&nbsp;</p>",
+    "c": "<p>Quarrelsome&nbsp;</p>",
+    "d": "<p>Uncaring&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_15745",
+   "question": "<p>I am yet to write the <mark>penultimate</mark> paragraph of my essay&nbsp;</p>",
+   "option": {
+    "a": "<p>Last but one</p>",
+    "b": "<p>Third to the last&nbsp;</p>",
+    "c": "<p>Second&nbsp;</p>",
+    "d": "<p>Concluding&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_15746",
+   "question": "<p><mark>To be above board</mark> is to be&nbsp;</p>",
+   "option": {
+    "a": "<p>Afloat&nbsp;</p>",
+    "b": "<p>On top of a plank&nbsp;</p>",
+    "c": "<p>Above suspicion&nbsp;</p>",
+    "d": "<p>Raised above aboard</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_15747",
+   "question": "<p>What is the difference between an old-fashioned military band on the one hand and discotheque and rock 'n' rolls joint on the other ?</p>",
+   "option": {
+    "a": "<p>One is old-fashioned while the other is modern&nbsp;</p>",
+    "b": "<p>One produces sounds for marching, the other for disco&nbsp;</p>",
+    "c": "<p>One has drums, the other has guitar&nbsp;</p>",
+    "d": "<p>One produces amplified sounds the other does not&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>The young are not listening to their elders, and perhaps they never have. But now it happens that, with many of them, the reason may be medical. The young aren't listening because they can't hear. Just as nagging parents have long suspected, otologists (hearing specialists) now report that youngsters are going deaf as a result of blasting their eardrums with electronically amplified rock 'n' roll.</p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The hearing specialists used to worry about loud noise as a cause of deafness only in industrial and military situations. They knew that eight hours of daily exposure, year in and year out, to the din of the proverbial boiler factory, would eventually result in permanent hearing loss. Riveters were particularly susceptible. Then they learned that the same thing happen to aviators. After the advent of jets, the hazard applied to ground crews at airport and flight-deck personnel abroad aircraft carriers hence the introduction of insulated, noise-absorbing plastic carmuffs.</p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; In discotheques and rock 'n' roll joints, the trouble is not so much in the instruments themselves or the close quarters. The blame goes to the electronic amplifiers. An old-fashioned military band, playing a match in Ramat park, generated as much sound. But the sound was not amplified and was dissipated in the open air. A trombonist sitting in front of a tuba player might be a bit deaf for an hour or so after a concert, then his hearing returned to normal. A microphone hooked up to a public address system did not appreciably increasing the hearing hazard. What he did was multiple microphones and speakers, and the installation of internal microphones in such instruments as guitars and bousoukis.</p>"
+  },
+  {
+   "id": "jambpro_english_15748",
+   "question": "<p>What is the result of being subjected to the din of the proverbial boiler of factory for a prolonged length of time?</p>",
+   "option": {
+    "a": "<p>Loss of hearing which will never improve&nbsp;</p>",
+    "b": "<p>Total deafness eight hours a day&nbsp;</p>",
+    "c": "<p>Temporary deafness&nbsp;</p>",
+    "d": "<p>Having loss which can be corrected by medical treatment&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">The young are not listening to their elders, and perhaps they never have. But now it happens that, with many of them, the reason may be medical. The young aren't listening because they can't hear. Just as nagging parents have long suspected, otologists (hearing specialists) now report that youngsters are going deaf as a result of blasting their eardrums with electronically amplified rock 'n' roll.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The hearing specialists used to worry about loud noise as a cause of deafness only in industrial and military situations. They knew that eight hours of daily exposure, year in and year out, to the din of the proverbial boiler factory, would eventually result in permanent hearing loss. Riveters were particularly susceptible. Then they learned that the same thing happen to aviators. After the advent of jets, the hazard applied to ground crews at airport and flight-deck personnel abroad aircraft carriers hence the introduction of insulated, noise-absorbing plastic carmuffs.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; In discotheques and rock 'n' roll joints, the trouble is not so much in the instruments themselves or the close quarters. The blame goes to the electronic amplifiers. An old-fashioned military band, playing a match in Ramat park, generated as much sound. But the sound was not amplified and was dissipated in the open air. A trombonist sitting in front of a tuba player might be a bit deaf for an hour or so after a concert, then his hearing returned to normal. A microphone hooked up to a public address system did not appreciably increasing the hearing hazard. What he did was multiple microphones and speakers, and the installation of internal microphones in such instruments as guitars and bousoukis.</p>"
+  },
+  {
+   "id": "jambpro_english_15749",
+   "question": "<p>The same thing happened to aviators. This excerpt according to the passage means&nbsp;</p>",
+   "option": {
+    "a": "<p>That riveters were particularly susceptible&nbsp;</p>",
+    "b": "<p>Industrial and military deafness&nbsp;</p>",
+    "c": "<p>That continued loud noise resulted in deafness&nbsp;</p>",
+    "d": "<p>That working in a boiler factory affected one's hearing&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">The young are not listening to their elders, and perhaps they never have. But now it happens that, with many of them, the reason may be medical. The young aren't listening because they can't hear. Just as nagging parents have long suspected, otologists (hearing specialists) now report that youngsters are going deaf as a result of blasting their eardrums with electronically amplified rock 'n' roll.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The hearing specialists used to worry about loud noise as a cause of deafness only in industrial and military situations. They knew that eight hours of daily exposure, year in and year out, to the din of the proverbial boiler factory, would eventually result in permanent hearing loss. Riveters were particularly susceptible. Then they learned that the same thing happen to aviators. After the advent of jets, the hazard applied to ground crews at airport and flight-deck personnel abroad aircraft carriers hence the introduction of insulated, noise-absorbing plastic carmuffs.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; In discotheques and rock 'n' roll joints, the trouble is not so much in the instruments themselves or the close quarters. The blame goes to the electronic amplifiers. An old-fashioned military band, playing a match in Ramat park, generated as much sound. But the sound was not amplified and was dissipated in the open air. A trombonist sitting in front of a tuba player might be a bit deaf for an hour or so after a concert, then his hearing returned to normal. A microphone hooked up to a public address system did not appreciably increasing the hearing hazard. What he did was multiple microphones and speakers, and the installation of internal microphones in such instruments as guitars and bousoukis.</p>"
+  },
+  {
+   "id": "jambpro_english_15750",
+   "question": "<p>The young are not listening to their elders because&nbsp;</p>",
+   "option": {
+    "a": "<p>They never have&nbsp;</p>",
+    "b": "<p>Their parents nag constantly&nbsp;</p>",
+    "c": "<p>They are permanently deaf&nbsp;</p>",
+    "d": "<p>They appear to be going deaf&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The passage says the young are not listening because they cannot hear: hearing specialists report that youngsters are going deaf from loud amplified music. So the reason is that they appear to be going deaf.</p>",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">The young are not listening to their elders, and perhaps they never have. But now it happens that, with many of them, the reason may be medical. The young aren't listening because they can't hear. Just as nagging parents have long suspected, otologists (hearing specialists) now report that youngsters are going deaf as a result of blasting their eardrums with electronically amplified rock 'n' roll.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The hearing specialists used to worry about loud noise as a cause of deafness only in industrial and military situations. They knew that eight hours of daily exposure, year in and year out, to the din of the proverbial boiler factory, would eventually result in permanent hearing loss. Riveters were particularly susceptible. Then they learned that the same thing happen to aviators. After the advent of jets, the hazard applied to ground crews at airport and flight-deck personnel abroad aircraft carriers hence the introduction of insulated, noise-absorbing plastic carmuffs.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; In discotheques and rock 'n' roll joints, the trouble is not so much in the instruments themselves or the close quarters. The blame goes to the electronic amplifiers. An old-fashioned military band, playing a match in Ramat park, generated as much sound. But the sound was not amplified and was dissipated in the open air. A trombonist sitting in front of a tuba player might be a bit deaf for an hour or so after a concert, then his hearing returned to normal. A microphone hooked up to a public address system did not appreciably increasing the hearing hazard. What he did was multiple microphones and speakers, and the installation of internal microphones in such instruments as guitars and bousoukis.</p>"
+  },
+  {
+   "id": "jambpro_english_15751",
+   "question": "<p>'Just as nagging parents have long suspected' that&nbsp;</p>",
+   "option": {
+    "a": "<p>Their children did not listen to them&nbsp;</p>",
+    "b": "<p>Children could not hear properly after listening to the amplified music&nbsp;</p>",
+    "c": "<p>Otologists were always right&nbsp;</p>",
+    "d": "<p>Children were disobedient because they did not listen to their parents&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>The young are not listening to their elders, and perhaps they never have. But now it happens that, with many of them, the reason may be medical. The young aren't listening because they can't hear. Just as nagging parents have long suspected, otologists (hearing specialists) now report that youngsters are going deaf as a result of blasting their eardrums with electronically amplified rock 'n' roll.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp; &nbsp; The hearing specialists used to worry about loud noise as a cause of deafness only in industrial and military situations. They knew that eight hours of daily exposure, year in and year out, to the din of the proverbial boiler factory, would eventually result in permanent hearing loss. Riveters were particularly susceptible. Then they learned that the same thing happen to aviators. After the advent of jets, the hazard applied to ground crews at airport and flight-deck personnel abroad aircraft carriers hence the introduction of insulated, noise-absorbing plastic carmuffs.</span><br></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;In discotheques and rock 'n' roll joints, the trouble is not so much in the instruments themselves or the close quarters. The blame goes to the electronic amplifiers. An old-fashioned military band, playing a match in Ramat park, generated as much sound. But the sound was not amplified and was dissipated in the open air. A trombonist sitting in front of a tuba player might be a bit deaf for an hour or so after a concert, then his hearing returned to normal. A microphone hooked up to a public address system did not appreciably increasing the hearing hazard. What he did was multiple microphones and speakers, and the installation of internal microphones in such instruments as guitars and bousoukis.</span><br></p>"
+  },
+  {
+   "id": "jambpro_english_15754",
+   "question": "<p>Which of the following statements captures the family approach to housework?</p>",
+   "option": {
+    "a": "<p>The boys were not allowed to do girl's work</p>",
+    "b": "<p>The mother did the cooking and cleaning willingly&nbsp;</p>",
+    "c": "<p>No jobs were reserved for anyone on the basis of gender&nbsp;</p>",
+    "d": "<p>The water needed was provided by everyone&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">We knew early in our life that the atmosphere in our home was different from that in many other homes, where husbands and wives quarrel and where there was drunkness, laziness or indifference things we never saw in our family. We chafed and grumbled at the strictness of my father's regime. We went to hide whenever we broke the rules too visibly. We knew, nevertheless, that our parents wanted good things for us. Some of these, such as the insistence on our going to school and never missing a day, we accepted readily enough, although, like most of the children, we occasionally yielded to the temptation to play truant. However, in other cases as their effort to keep us out of contact with the difficult life-the drinking and fighting and beer-brewing and gambling, their failure was inevitable. They could not keep us insulated. By the time we moved about, we were already seeing things with their eyes and judging things by the standards we had absorbed from them.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; It was borne in on me and my brothers at a very early age that our father was an&nbsp;<i><span style=\"font-weight: bolder;\">uncommon man</span></i>. For one thing in most African families, work around the home was women's work. So we were vastly impressed by the fact that whenever my mother was away, my father could and did do all her jobs- cooking, cleaning, and looking after us. We lived in this way in a community in which housework was regarded as being beneath male dignity. Even in families which, like ours produced boy after boy, our sister came fifth- it simply meant that the mother carried a greater and greater burden of work. In our family, nevertheless, the boys did girl work and my father did it with us.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; One of the prime chores of life in the family was fetching water from the pump down the street, some two hundred metres from our door. Since the pump was not unlocked until six in the morning and there was always crowding, a system had developed whereby you get out before dawn, placed your twenty-litre tin in line, and went home, returning later take your place. Often, of course, tins would be moved back in line and others moved ahead. This could be corrected if none of those in front were too big a challenge.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; When taps were substituted, the first one installed was nearly a kilometre away from our house, and we had to make the trek with the water tins balanced on our heads- an indignity because this was the way girls, not proud males, carried their burdens. All the children in their neighbourhood knew we did women's work and I can still hear their derisive laughter. We did our jobs doggedly, that notwithstanding because our father and mother expected it of us. Out of choice, our father did everything we did, including fetching water on occasion, and commended us by sheer force of his example.</p>"
+  },
+  {
+   "id": "jambpro_english_15756",
+   "question": "<p>By describing his father as an <mark>uncommon man</mark>, the writer means that he is&nbsp;</p>",
+   "option": {
+    "a": "<p>Strict&nbsp;</p>",
+    "b": "<p>Kind&nbsp;</p>",
+    "c": "<p>Amenable&nbsp;</p>",
+    "d": "<p>Remarkable&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "",
+   "image": null,
+   "examyear": "2020",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">We knew early in our life that the atmosphere in our home was different from that in many other homes, where husbands and wives quarrel and where there was drunkness, laziness or indifference things we never saw in our family. We chafed and grumbled at the strictness of my father's regime. We went to hide whenever we broke the rules too visibly. We knew, nevertheless, that our parents wanted good things for us. Some of these, such as the insistence on our going to school and never missing a day, we accepted readily enough, although, like most of the children, we occasionally yielded to the temptation to play truant. However, in other cases as their effort to keep us out of contact with the difficult life-the drinking and fighting and beer-brewing and gambling, their failure was inevitable. They could not keep us insulated. By the time we moved about, we were already seeing things with their eyes and judging things by the standards we had absorbed from them.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; It was borne in on me and my brothers at a very early age that our father was an&nbsp;<i><span style=\"font-weight: bolder;\">uncommon man</span></i>. For one thing in most African families, work around the home was women's work. So we were vastly impressed by the fact that whenever my mother was away, my father could and did do all her jobs- cooking, cleaning, and looking after us. We lived in this way in a community in which housework was regarded as being beneath male dignity. Even in families which, like ours produced boy after boy, our sister came fifth- it simply meant that the mother carried a greater and greater burden of work. In our family, nevertheless, the boys did girl work and my father did it with us.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; One of the prime chores of life in the family was fetching water from the pump down the street, some two hundred metres from our door. Since the pump was not unlocked until six in the morning and there was always crowding, a system had developed whereby you get out before dawn, placed your twenty-litre tin in line, and went home, returning later take your place. Often, of course, tins would be moved back in line and others moved ahead. This could be corrected if none of those in front were too big a challenge.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; When taps were substituted, the first one installed was nearly a kilometre away from our house, and we had to make the trek with the water tins balanced on our heads- an indignity because this was the way girls, not proud males, carried their burdens. All the children in their neighbourhood knew we did women's work and I can still hear their derisive laughter. We did our jobs doggedly, that notwithstanding because our father and mother expected it of us. Out of choice, our father did everything we did, including fetching water on occasion, and commended us by sheer force of his example.</p>"
   }
  ]
 }

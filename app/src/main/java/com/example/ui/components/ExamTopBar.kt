@@ -25,13 +25,14 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.example.ui.theme.ExamGreenOnPrimary
 import com.example.ui.theme.FlaggedAmber
 import com.example.ui.theme.NaijaPrepThemeTokens
+import com.example.ui.theme.SlateInk
 import com.example.ui.theme.TimerMonospaceStyle
 import com.example.ui.theme.WrongCrimson
 
@@ -49,20 +50,24 @@ fun ExamTopBar(
     val isUrgent = !isPracticeMode && !isSubmitted && remainingSeconds <= 300
     val isWarning = !isPracticeMode && !isSubmitted && remainingSeconds in 301..600
 
+    val semantic = NaijaPrepThemeTokens.semantic
     val timerBadgeColor by animateColorAsState(
         targetValue = when {
-            isSubmitted -> Color(0xFF1E293B)
+            // Neutral slate for the submitted state; dark brand green for the running timer
+            // (heroEnd is dark in both themes, so white timer text keeps >= 5:1 contrast).
+            isSubmitted -> SlateInk
             isUrgent -> WrongCrimson
             isWarning -> FlaggedAmber
-            else -> Color(0xFF0C3B1F)
+            else -> semantic.heroEnd
         },
         label = "timerBadgeColor"
     )
 
-    val semantic = NaijaPrepThemeTokens.semantic
     Surface(
         color = semantic.headerContainer,
-        contentColor = Color.White,
+        // The header container is dark green in both themes, so its content is always
+        // the palette's white "on primary" token rather than the scheme-dependent onPrimary.
+        contentColor = ExamGreenOnPrimary,
         shadowElevation = 4.dp
     ) {
         Row(
@@ -83,13 +88,13 @@ fun ExamTopBar(
                     Icon(
                         imageVector = Icons.AutoMirrored.Filled.ArrowBack,
                         contentDescription = "Exit exam screen",
-                        tint = Color.White
+                        tint = ExamGreenOnPrimary
                     )
                 }
                 Text(
                     text = title,
                     style = MaterialTheme.typography.titleMedium,
-                    color = Color.White,
+                    color = ExamGreenOnPrimary,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
@@ -110,14 +115,14 @@ fun ExamTopBar(
                     Icon(
                         imageVector = Icons.Default.Timer,
                         contentDescription = "Exam timer",
-                        tint = Color.White,
+                        tint = ExamGreenOnPrimary,
                         modifier = Modifier.size(16.dp)
                     )
                     Spacer(modifier = Modifier.width(5.dp))
                     Text(
                         text = if (isSubmitted) "DONE" else if (isPracticeMode) formatCountdown(elapsedSeconds) else formatCountdown(remainingSeconds),
                         style = TimerMonospaceStyle,
-                        color = Color.White
+                        color = ExamGreenOnPrimary
                     )
                 }
 
@@ -129,7 +134,7 @@ fun ExamTopBar(
                     Icon(
                         imageVector = Icons.Default.Calculate,
                         contentDescription = "Open UTME calculator",
-                        tint = Color.White
+                        tint = ExamGreenOnPrimary
                     )
                 }
 
@@ -138,7 +143,7 @@ fun ExamTopBar(
                         onClick = onSubmitClick,
                         colors = ButtonDefaults.buttonColors(
                             containerColor = WrongCrimson,
-                            contentColor = Color.White
+                            contentColor = ExamGreenOnPrimary
                         ),
                         shape = RoundedCornerShape(10.dp),
                         modifier = Modifier.testTag("exam_submit_button")

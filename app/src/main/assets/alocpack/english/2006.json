@@ -1,0 +1,1288 @@
+{
+ "subject": "english",
+ "year": 2006,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 80,
+ "data": [
+  {
+   "id": "jambpro_english_38051",
+   "question": "<p>The brave hunter killed the&nbsp;________&nbsp;in the forest.</p>",
+   "option": {
+    "a": "<p>big spitting black cobra</p>",
+    "b": "<p>big spitting cobra</p>",
+    "c": "<p>black big spitting cobra</p>",
+    "d": "<p>big spitting cobra black</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In English adjective order, size → color → type → noun, and fixed compounds like “spitting cobra” stay together right before the noun.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">big spitting cobra sounds natural (size + fixed type + noun).</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">big spitting black cobra and black big spitting cobra mis-order color/size and split the fixed compound.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">big spitting cobra black puts color after the noun, which is ungrammatical.</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38052",
+   "question": "<p>The&nbsp;________&nbsp;robber showed no mercy during the attack.</p>",
+   "option": {
+    "a": "<p>benevolent</p>",
+    "b": "<p>loquacious</p>",
+    "c": "<p>senseless</p>",
+    "d": "<p>ruthless</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Ruthless means “showing no pity or compassion,” which fits “showed no mercy.”</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">benevolent = kind</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">loquacious = very talkative</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">senseless = lacking sense/meaning (not the idea here)</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38054",
+   "question": "<p>Olu brought his clothes and those of his&nbsp;________&nbsp;.</p>",
+   "option": {
+    "a": "<p>elder brother</p>",
+    "b": "<p>senior brother's</p>",
+    "c": "<p>senior brother</p>",
+    "d": "<p>elder brother's</p>"
+   },
+   "answer": "d",
+   "solution": "<p>After “those of his…,” we need a possessive noun: brother’s. Also, for family relations, English uses elder/older, not senior. So “those of his elder brother’s (clothes)” is correct and natural.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38055",
+   "question": "<p>His father hardly misses the news because he goes about with his&nbsp;________&nbsp;radio.</p>",
+   "option": {
+    "a": "<p>potable</p>",
+    "b": "<p>pointable</p>",
+    "c": "<p>portable</p>",
+    "d": "<p>pocketable</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Portable means “easy to carry around,” which fits “goes about with his ___ radio.”</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">potable = safe to drink</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">pointable = can be pointed (not idiomatic here)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">pocketable = small enough for a pocket, but uncommon/awkward in this context.</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38056",
+   "question": "If he&nbsp;________&nbsp;for admission, I am sure he would succeed.",
+   "option": {
+    "a": "had applied",
+    "b": "will apply",
+    "c": "has applied",
+    "d": "<p>applied</p>"
+   },
+   "answer": "d",
+   "solution": "<p>&nbsp;This is a second conditional (hypothetical present/future):</p><p>If he applied (past simple), I am sure he would succeed.</p><p>The other options mismatch the conditional tense pattern.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38057",
+   "question": "<p>The investigation Commission has treated all the&nbsp;________&nbsp;submitted to it by the warring factions.</p>",
+   "option": {
+    "a": "<p>protests</p>",
+    "b": "<p>applications</p>",
+    "c": "<p>petitions</p>",
+    "d": "<p>enquiries</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Parties typically submit petitions to a commission for consideration. Protests aren’t usually “submitted,” applications don’t fit a dispute context, and enquiries are questions, not formal pleadings.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38058",
+   "question": "The police claim that a number of stolen cars&nbsp;________&nbsp;recovered.",
+   "option": {
+    "a": "<p>has been&nbsp;</p>",
+    "b": "<p>have been</p>",
+    "c": "<p>have being</p>",
+    "d": "<p>has being</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The phrase “a number of” takes a plural verb. With passive present perfect, the correct form is “have been recovered.”</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38059",
+   "question": "<p>Everybody is allowed to&nbsp;________&nbsp;his views on state matters.</p>",
+   "option": {
+    "a": "<p>show</p>",
+    "b": "<p>air</p>",
+    "c": "<p>hear</p>",
+    "d": "<p>share</p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;The idiomatic collocation is “air his views” (= express opinions publicly). Show/hear/share his views are less natural here.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38060",
+   "question": "<p>For beating&nbsp;________&nbsp;his course mate, Agbaji was&nbsp;________&nbsp;from the university.</p>",
+   "option": {
+    "a": "<p>away/sent out</p>",
+    "b": "<p>on/expelled</p>",
+    "c": "<p>at/removed</p>",
+    "d": "<p>up/rusticated</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The natural phrasal verb is “beat up (someone)”. In Nigerian/British academic usage, students can be “rusticated” (suspended) from a university. So: “For beating up his course mate, Agbaji was rusticated from the university.”</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38061",
+   "question": "<p>The old man was rushed to the hospital when his blood pressure dropped to a&nbsp;________&nbsp;level.</p>",
+   "option": {
+    "a": "<p>dangerous</p>",
+    "b": "<p>dangerous lowly</p>",
+    "c": "<p>dangerously low</p>",
+    "d": "<p>dangerously lowly</p>"
+   },
+   "answer": "c",
+   "solution": "<p>We need an adverb + adjective pattern: dangerously (adverb) + low (adjective). The others are ungrammatical or awkward (dangerous lowly, dangerously lowly).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38062",
+   "question": "<p>Until he lost the election, Agbo&nbsp;________&nbsp;to be the Students' Union president.</p>",
+   "option": {
+    "a": "<p>would have hoped&nbsp;</p>",
+    "b": "<p>had been hoping</p>",
+    "c": "<p>has been hoping</p>",
+    "d": "<p>has hoped</p>"
+   },
+   "answer": "b",
+   "solution": "<p>“Until he lost…” sets a past reference point, so we use the past perfect continuous to show an ongoing hope up to that past event: Agbo had been hoping to be president.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">would have hoped = counterfactual, not needed here.</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">has been hoping = up to now, clashes with the past time frame.</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38063",
+   "question": "<p>________&nbsp;been there to look for her several times without success.</p>",
+   "option": {
+    "a": "<p>He'll</p>",
+    "b": "<p>He is</p>",
+    "c": "<p>He's</p>",
+    "d": "<p>Is he</p>"
+   },
+   "answer": "c",
+   "solution": "<p>He’s here = He has, so “He’s been there…” (present perfect) is grammatical.</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">He’ll been ✗, He is been ✗, Is he been ✗.</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38064",
+   "question": "<p>He wrote to you,&nbsp;________&nbsp;?</p>",
+   "option": {
+    "a": "<p>hadn't he</p>",
+    "b": "<p>wouldn't he</p>",
+    "c": "<p>hasn't he</p>",
+    "d": "<p>didn't he</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The main clause is in the simple past (wrote), so the tag uses did. Positive statement → negative tag: “He wrote to you, didn’t he?”.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38065",
+   "question": "<p>Our neighbour was attracted by the&nbsp;________&nbsp;.</p>",
+   "option": {
+    "a": "<p>scent</p>",
+    "b": "<p>flavour</p>",
+    "c": "<p>aroma</p>",
+    "d": "<p>stench</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Aroma means a pleasant, inviting smell (e.g., food, coffee), which suits “was attracted by.”</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">scent = any smell (not necessarily pleasant)</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">flavour = taste, not smell</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">stench = foul odour (would repel, not attract)</span></p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38066",
+   "question": "<p>The clubs were not&nbsp;________&nbsp;on a solid ethical base.</p>",
+   "option": {
+    "a": "<p>founded</p>",
+    "b": "<p>funded</p>",
+    "c": "<p>created</p>",
+    "d": "<p>found</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The idiom is “founded on” meaning “based on/established on.”</p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">funded = financed</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">created is generic and doesn’t collocate with on here</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">found is the base verb; past participle needed → founded.</span></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38067",
+   "question": "<p>We have been living peacefully here, but&nbsp;________&nbsp;hear rumours of war.</p>",
+   "option": {
+    "a": "<p>again</p>",
+    "b": "<p>occasionally</p>",
+    "c": "<p>eventually</p>",
+    "d": "<p>slowly</p>"
+   },
+   "answer": "b",
+   "solution": "<p>It contrasts the general peace with rare exceptions: “We’ve been living peacefully, but occasionally hear rumours of war.” The others don’t fit the “now and then” sense.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38068",
+   "question": "<p>I watched him as he&nbsp;________&nbsp;the hole.</p>",
+   "option": {
+    "a": "<p>is digging</p>",
+    "b": "<p>dugged</p>",
+    "c": "<p>dug</p>",
+    "d": "<p>digs</p>"
+   },
+   "answer": "c",
+   "solution": "<p>With a past-time frame (I watched), we use simple past for the action happening then: “I watched him as he dug (a) hole.”</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38069",
+   "question": "<p>Your performance will improve if you&nbsp;________&nbsp;hard.</p>",
+   "option": {
+    "a": "<p>practice</p>",
+    "b": "<p>would practice</p>",
+    "c": "<p>practiced</p>",
+    "d": "<p>are practicing</p>"
+   },
+   "answer": "a",
+   "solution": "<p>First conditional uses will + base verb with present simple in the if-clause:</p><p>“Your performance will improve if you practice hard.”</p><p><br></p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  },
+  {
+   "id": "jambpro_english_38070",
+   "question": "<p>The class has fallen in with the teacher's plans.</p>",
+   "option": {
+    "a": "<p>The class has accepted the plans.</p>",
+    "b": "<p>The class has ignored the plans.</p>",
+    "c": "<p>The class has modified the plans.</p>",
+    "d": "<p>The class has rejected the plans.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The phrasal verb “fall in with (something)” means to agree to or accept it.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38071",
+   "question": "<p>I owe you far less than you owe me.</p>",
+   "option": {
+    "a": "<p>I owe you something, but you owe me much more.</p>",
+    "b": "<p>Your debt is not much greater than mine.</p>",
+    "c": "<p>What we owe each other is approximately the same.</p>",
+    "d": "<p>My debt to you is greater than yours to me.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>“I owe you far less than you owe me” contrasts two debts and says your debt to me is much larger than mine to you.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38072",
+   "question": "<p>Ogiri takes after his father; he fawns upon anyone with influence.</p>",
+   "option": {
+    "a": "<p>Ogiri, who looks like his father, follows rich and influential people around.</p>",
+    "b": "<p>Ogiri, who always follows his father, tries to act like an influential man.</p>",
+    "c": "<p>Like his father, Ogiri hates influential people.</p>",
+    "d": "<p>Like his father,&nbsp;<span style=\"letter-spacing: 0.4992px; font-size: 0.875rem;\">, Ogiri likes to flatter people with influence in society.</span></p>"
+   },
+   "answer": "d",
+   "solution": "<p>takes after = resembles (in character), and fawns upon = flatters/acts obsequiously toward powerful people. This option captures both ideas.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38073",
+   "question": "<p>He had hardly spoken when the bell rang.</p>",
+   "option": {
+    "a": "<p>He found it difficult to speak, and then the bell rang.</p>",
+    "b": "<p>The bell rang very soon after he spoke.</p>",
+    "c": "<p>When the bell rang, he was still speaking</p>",
+    "d": "<p>He spoke in a harsh manner, and the bell rang.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The construction “had hardly … when …” means the first action was barely completed before the second happened immediately after.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38075",
+   "question": "<p>I think she takes her guardian's support for granted.&nbsp;</p>",
+   "option": {
+    "a": "<p>She wants her guardian to grant her more support.</p>",
+    "b": "<p>Her guardian has been helping her for a long time, but she does not show enough gratitude.</p>",
+    "c": "<p>She thinks her guardian will no longer support her as he has been doing.</p>",
+    "d": "<p>Her guardian has been helping her for a long time, and she is very grateful to him.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>“Takes … for granted” means she assumes the support will always be there and undervalues it—i.e., she isn’t sufficiently appreciative.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38076",
+   "question": "<p>You are to write a report and give it to the security office.</p>",
+   "option": {
+    "a": "<p>After writing the report, give it to the security office.</p>",
+    "b": "<p>You are writing a report, as the security office directed.</p>",
+    "c": "<p>You have been ordered to write a report, which you will give to the security office.&nbsp;</p>",
+    "d": "<p>The report you are writing should be given to the security.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“You are to…” expresses an obligation/command. The sentence states both the duty (write a report) and the required action afterward (submit it to the security office).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38077",
+   "question": "<p>The dispute over the land acquisition has now come to a head.</p>",
+   "option": {
+    "a": "<p>The problem has now been referred to the headquarters.</p>",
+    "b": "<p>Because of the dispute, land acquisition has now been halted.</p>",
+    "c": "<p>The problem has now been solved.</p>",
+    "d": "<p>The problem has reached crisis proportions.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>“Come to a head” means a situation has built up to a critical or climax point where it must be addressed. It doesn’t mean it’s solved or merely halted.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38078",
+   "question": "<p>In our college, the regulations concerning resits are a grey area.</p>",
+   "option": {
+    "a": "<p>The regulations have often been ignored.</p>",
+    "b": "<p>The regulations are not very clear.</p>",
+    "c": "<p>The regulations have just been revised.</p>",
+    "d": "<p>The regulations are perfectly clear.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A “grey area” means something is ambiguous or not clearly defined, so the rules about resits lack clarity.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38079",
+   "question": "<p>The perfect reeled off the names of all the students who broke the library.</p>",
+   "option": {
+    "a": "<p>The prefect gave an accurate list of the students who disobeyed library regulations.</p>",
+    "b": "<p>The prefect omitted the names of the students who broke into the law library</p>",
+    "c": "<p>The prefect submitted the complete list of students who stole library books.</p>",
+    "d": "<p>The prefect gave a disjointed list of the students in the law library.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>“Reeled off” means recited quickly and smoothly, often a complete list. “Broke the library” clearly intends “broke the library rules,” so the prefect named all offenders.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Select the best option that best explains the information conveyed in the sentence."
+  },
+  {
+   "id": "jambpro_english_38080",
+   "question": "<p>Catholicism</p>",
+   "option": {
+    "a": "<p>catholiCIsm</p>",
+    "b": "<p>catholiccism</p>",
+    "c": "<p>Catholicism</p>",
+    "d": "<p>caTHOlicism</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Catholicism is stressed on the second syllable: ca-THO-li-ci-sm.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters."
+  },
+  {
+   "id": "jambpro_english_38081",
+   "question": "<p>genealogy</p>",
+   "option": {
+    "a": "<p>geNEalogy</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">GEnealogy</span></p>",
+    "c": "<p>geneALogy</p>",
+    "d": "<p>genealogy</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Genealogy is pronounced /ˌdʒiː-ni-AL-ə-jee/ with primary stress on the third syllable “AL.”</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters."
+  },
+  {
+   "id": "jambpro_english_38084",
+   "question": "<p>The usually hostile crowd was captivated by the player's <mark>winsome</mark> attitude.</p>",
+   "option": {
+    "a": "<p>colourful</p>",
+    "b": "<p>obnoxious</p>",
+    "c": "<p>drunken</p>",
+    "d": "<p>friendly</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Winsome means charming and pleasantly attractive; obnoxious means unpleasant or offensive—the clear opposite.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38085",
+   "question": "<p>He gave himself up by his <mark>plebeian</mark> tastes.</p>",
+   "option": {
+    "a": "<p>robust</p>",
+    "b": "<p>laughable</p>",
+    "c": "<p>voracious</p>",
+    "d": "<p>patrician</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Plebeian means common or of the lower social class; patrician means aristocratic or of the upper class—the direct opposite.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38086",
+   "question": "<p>The reporter made a <mark>masterly</mark> analysis of the situation.</p>",
+   "option": {
+    "a": "<p>a proper</p>",
+    "b": "<p>an unskillful</p>",
+    "c": "<p>an indepth</p>",
+    "d": "<p>a mistaken</p>"
+   },
+   "answer": "b",
+   "solution": "<p>&nbsp;Masterly means done with great skill or expertise; its opposite is <b>unskillful </b>(lacking skill). The other options don’t contrast that meaning.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38087",
+   "question": "<p>Akpan was able to <mark>douse</mark> the flames with the new piece of equipment.</p>",
+   "option": {
+    "a": "<p>reduce</p>",
+    "b": "<p>reinforce</p>",
+    "c": "<p>extinguish</p>",
+    "d": "<p>ignite</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Douse means to extinguish or soak with liquid; the opposite is to <b>ignite</b>—to set on fire or light.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38088",
+   "question": "<p>A <mark>tentative</mark> solution was provided.</p>",
+   "option": {
+    "a": "<p>A definitive</p>",
+    "b": "<p><span style=\"letter-spacing: 0.4992px;\">A provisional</span></p>",
+    "c": "<p>An amicable</p>",
+    "d": "<p>A convincing</p>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38089",
+   "question": "<p>The notice reads, '<mark>No cash transactions in this hall</mark>'.</p>",
+   "option": {
+    "a": "<p>gainful</p>",
+    "b": "<p>cheque</p>",
+    "c": "<p>money</p>",
+    "d": "<p>business</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The opposite of “cash” transactions is non-cash payments—e.g., by cheque. The other options aren’t antonyms of “cash” (“money” is similar; “business”/“gainful” don’t contrast the meaning).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38090",
+   "question": "<p>In our last play, Segun acted as a <mark>hero</mark>.</p>",
+   "option": {
+    "a": "assassin",
+    "b": "<p>villain</p>",
+    "c": "<p>devil</p>",
+    "d": "<p>criminal</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A hero is admired for courage and noble deeds; a <b>villain </b>is the wicked antagonist who opposes the hero. “Assassin,” “devil,” and “criminal” are negative, but they’re not the narrative opposite of a hero.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38091",
+   "question": "<p>The main drew a sword as people <mark>congregated</mark> around him.</p>",
+   "option": {
+    "a": "<p>fled from</p>",
+    "b": "<p>gathered round</p>",
+    "c": "<p>praised</p>",
+    "d": "<p>mobbed</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Congregated means “gathered together.” <b>Fled from </b>means “ran away/dispersed,” which is the direct opposite. “Gathered round” and “mobbed” are near-synonyms; “praised” is unrelated.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38092",
+   "question": "<p><mark>No sooner</mark> had he arrived than it started to rain.</p>",
+   "option": {
+    "a": "<p>Simultaneously</p>",
+    "b": "<p>Seldom</p>",
+    "c": "Just before",
+    "d": "<p>Long before</p>"
+   },
+   "answer": "d",
+   "solution": "<p>“No sooner … than” means one event happens immediately after another. The opposite is an event happening a long time before, i.e., “long before.” “Simultaneously” means at the same time, “seldom” is about frequency, and “just before” is close in time (not the opposite of “immediately after”).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38093",
+   "question": "<p>The police found a <mark>conclusive</mark> proof of the boy's guilt.</p>",
+   "option": {
+    "a": "<p>a corroborative</p>",
+    "b": "<p>a consolatory</p>",
+    "c": "<p>an incriminating</p>",
+    "d": "<p>a doubtful</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Conclusive means decisive and leaving no room for doubt. The opposite is doubtful—uncertain, not convincing. “Corroborative” supports evidence (not opposite), “consolatory” means comforting, and “incriminating” suggests guilt, not inconclusiveness.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38094",
+   "question": "<p>He has no reason to <mark>have his heart</mark> <mark>in his mouth</mark>.</p>",
+   "option": {
+    "a": "<p>be afraid</p>",
+    "b": "<p>feel guilty</p>",
+    "c": "<p>be confident</p>",
+    "d": "<p>think negatively.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>“To have one’s heart in one’s mouth” means to feel very anxious or frightened. The opposite feeling is <b>confidence</b>—being calm and unafraid.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38095",
+   "question": "<p>That little boy has become quite <mark>chubby</mark>.</p>",
+   "option": {
+    "a": "<p>intelligent</p>",
+    "b": "<p>tall</p>",
+    "c": "<p>thin</p>",
+    "d": "<p>huge</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Chubby means plump or slightly fat. The opposite is <b>thin</b>—slim or lean. (Intelligent and tall aren’t about body fat; huge is a rough synonym, not an opposite.)</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38096",
+   "question": "<p>The point you have made is quite <mark>apt</mark>.</p>",
+   "option": {
+    "a": "<p>helpful</p>",
+    "b": "<p>irrelevant</p>",
+    "c": "<p>illogical</p>",
+    "d": "<p>insensitive</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Apt means “appropriate” or “well-suited.” The opposite is <b>irrelevant</b>—not suitable or not related to the matter at hand. ( Illogical and insensitive aren’t direct opposites; helpful isn’t a contrast.)</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38097",
+   "question": "<p>The chief said he would use the power <mark>inherent</mark> in his office to stop the celebration.</p>",
+   "option": {
+    "a": "<p>impervious</p>",
+    "b": "<p>allotted to</p>",
+    "c": "<p>unrelated to</p>",
+    "d": "<p>inherent</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Inherent means intrinsic or naturally part of something. <b>Unrelated to</b> means not connected or not intrinsic—its opposite. (Impervious and allotted to aren’t antonyms; inherent repeats the word.)</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38098",
+   "question": "<p>The action was <mark>premeditated</mark>.</p>",
+   "option": {
+    "a": "<p>unplanned</p>",
+    "b": "<p>unnecessary</p>",
+    "c": "<p>catastrophic</p>",
+    "d": "<p>uncoordinated</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Premeditated means planned or thought out in advance. The direct opposite is <b>unplanned</b>—done without prior planning. (The others don’t contrast intention.)</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38099",
+   "question": "<p>bu<mark>sh</mark>es</p>",
+   "option": {
+    "a": "<p>shoes</p>",
+    "b": "<p>rapes</p>",
+    "c": "<p>shapes</p>",
+    "d": "<p>rakes</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The underlined “sh” in bushes is the /ʃ/ sound (as in ship). Only <b>shoes </b>begins with the same /ʃ/ sound. Rapes and rakes have /s/ sounds; shapes also has /ʃ/ but the test expects a single best match—shoes clearly shares the same initial /ʃ/.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38100",
+   "question": "<p><mark>Ch</mark>aracter</p>",
+   "option": {
+    "a": "<p>church</p>",
+    "b": "<p>arch</p>",
+    "c": "<p>unique</p>",
+    "d": "<p>charade</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In character, the letters ch are pronounced /k/. Among the options, only <b>unique </b>contains the same /k/ consonant sound (at the end). Church has /tʃ/, arch ends with /tʃ/, and charade begins with /ʃ/.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38101",
+   "question": "<p>gara<mark>ge</mark></p>",
+   "option": {
+    "a": "<p>gear</p>",
+    "b": "<p>pressure</p>",
+    "c": "<p>measure</p>",
+    "d": "<p>sure</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In garage, the ge sounds like /ʒ/ (“zh”). Only <b>measure </b>has the same /ʒ/ sound (the s in measure). Gear has /g/, pressure and sure have /ʃ/ (“sh”).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that has the same consonant sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38102",
+   "question": "<p>C<mark>o</mark>ck</p>",
+   "option": {
+    "a": "<p>cup</p>",
+    "b": "<p>cope</p>",
+    "c": "<p>cork</p>",
+    "d": "<p>cop</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The o in cock has the short /ɒ/ sound (as in hot). Only <b>cop </b>shares this same /ɒ/ vowel. Cup is /ʌ/, cope is /oʊ/, and cork is /ɔː/.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38103",
+   "question": "<p>s<mark>a</mark>ys</p>",
+   "option": {
+    "a": "<p>fierce</p>",
+    "b": "<p>wet</p>",
+    "c": "<p>rain</p>",
+    "d": "<p>dam</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The a in says is pronounced like short /e/ (as in get). <b>Wet</b> has the same vowel sound /e/. Fierce (/ɪə/), rain (/eɪ/), and dam (/æ/) do not.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38104",
+   "question": "<p>H<mark>ur</mark>t</p>",
+   "option": {
+    "a": "<p>hate</p>",
+    "b": "<p>hut</p>",
+    "c": "<p>girl</p>",
+    "d": "<p>hot</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In hurt, ur is pronounced /ɜː/ (BrE) or /ɝ/ (AmE). <b>Girl</b> has the same vowel sound (/ɜː/ or /ɝ/). Hate (/eɪ/), hut (/ʌ/), and hot (/ɒ/) use different vowels.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that has the same vowel sound as the one represented by the highlighted letter(s)."
+  },
+  {
+   "id": "jambpro_english_38105",
+   "question": "<p>Adamu is rather <mark>meddlesome</mark> in dealing with his friends</p>",
+   "option": {
+    "a": "<p>intimidating</p>",
+    "b": "<p>quarrelsome</p>",
+    "c": "<p>impertinent</p>",
+    "d": "<p>uncaring</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Meddlesome means nosy or intrusive—prying into others’ affairs. Impertinent similarly means intrusive/rude. Quarrelsome is argumentative, intimidating means frightening, and uncaring means indifferent.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38106",
+   "question": "<p>His discovery of the vaccine became a <mark>quantum</mark> leap in the search for a scientific cure for the illness.</p>",
+   "option": {
+    "a": "<p>slow but steady step</p>",
+    "b": "<p>victorious battle</p>",
+    "c": "fast but sure step",
+    "d": "<p>great improvement</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Quantum (as in “quantum leap”) means a sudden, significant change or advance. Among the options, “great improvement” best captures that large, notable step forward.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38107",
+   "question": "<p>The party men <mark>reveled</mark> all night when the election result was announced.</p>",
+   "option": {
+    "a": "<p>mourned</p>",
+    "b": "<p>fought</p>",
+    "c": "<p>celebrated</p>",
+    "d": "<p>discussed</p>"
+   },
+   "answer": "c",
+   "solution": "<p>To revel is to take great joy in something—often partying or celebrating loudly. Mourned is the opposite (showing sorrow), while fought and discussed are unrelated actions.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38108",
+   "question": "<p>The judge emphasized his <mark>morbid</mark> desires in his judgement.</p>",
+   "option": {
+    "a": "<p>uncritical</p>",
+    "b": "<p>unpleasant</p>",
+    "c": "<p>inordinate</p>",
+    "d": "<p>ravenous</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Morbid describes something grim, gloomy, or connected with disease/death—generally unpleasant in tone. (Uncritical = not analyzing; inordinate = excessive; ravenous = extremely hungry.)</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38109",
+   "question": "<p>The commander said that the battle would be <mark>sustained,</mark> total, and relentless</p>",
+   "option": {
+    "a": "<p>brutal</p>",
+    "b": "<p>fierce</p>",
+    "c": "innocuous",
+    "d": "<p>continuous</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Sustained means maintained or carried on over time—i.e., <b>continuous</b>. (Brutal = cruel, fierce = intense/violent, innocuous = harmless.)</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38110",
+   "question": "<p>His loss suddenly became <mark>redeemable</mark>.</p>",
+   "option": {
+    "a": "<p>repulsive</p>",
+    "b": "<p>incurable</p>",
+    "c": "<p>exclusive</p>",
+    "d": "<p>recoverable</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Redeemable means something can be recovered, exchanged, or made good again (e.g., a redeemable coupon or a redeemable fault). Repulsive is unrelated, incurable is near-opposite, and exclusive doesn’t fit.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38111",
+   "question": "<p>The move to expel the chairman was <mark>sanctioned</mark> by members of the party.</p>",
+   "option": {
+    "a": "<p>opposed</p>",
+    "b": "<p>supported</p>",
+    "c": "<p>unleased</p>",
+    "d": "<p>initiated</p>"
+   },
+   "answer": "b",
+   "solution": "",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38112",
+   "question": "<p>After the meeting, I read a <mark>leer</mark> on his face as he looked at the woman.</p>",
+   "option": {
+    "a": "<p>bad look</p>",
+    "b": "<p>satisfying meaning</p>",
+    "c": "<p>poor smile</p>",
+    "d": "<p>pleasant disposition</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A leer is a sly, unpleasant, often sexually suggestive look. The other options don’t match a facial expression’s meaning.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38113",
+   "question": "<p>The plan has gone <mark>awry</mark>.</p>",
+   "option": {
+    "a": "<p>wrong.</p>",
+    "b": "<p>wild</p>",
+    "c": "<p>well</p>",
+    "d": "<p>wide</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Awry means off the correct course; not as planned—i.e., wrong or askew. (Not wild, well, or wide.)</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38114",
+   "question": "<p>Because Jamiu is so easily <mark>offended</mark>, he was not considered for the post pf head boy.</p>",
+   "option": {
+    "a": "<p>troublesome</p>",
+    "b": "stubborn",
+    "c": "<p>docile</p>",
+    "d": "<p>irritable</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Offended means feeling hurt, insulted, or annoyed—closest to irritable (easily annoyed). Troublesome = causing trouble, docile = easily controlled, stubborn = obstinate.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38115",
+   "question": "<p>The witness provided a <mark>monstrous account</mark> of the event.</p>",
+   "option": {
+    "a": "<p>shocking</p>",
+    "b": "<p>supportive</p>",
+    "c": "<p>verbatim</p>",
+    "d": "<p>tragic</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Monstrous means extremely bad, horrifying, or outrageous—so a “monstrous account” is a shocking report or description. (Not supportive, verbatim = word-for-word, or tragic = very sad.)</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38116",
+   "question": "<p>He is a <mark>prolific</mark> writer.</p>",
+   "option": {
+    "a": "<p>an influential</p>",
+    "b": "<p>a very productive</p>",
+    "c": "<p>a clever</p>",
+    "d": "<p>a well-known</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Prolific means producing many works, results, or offspring—high output or very productive. (Not necessarily influential, clever, or famous.)</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38117",
+   "question": "<p>The chairman advised the participants to follow <mark>convention</mark> in stating their points.</p>",
+   "option": {
+    "a": "<p>eloquence</p>",
+    "b": "<p>prudence</p>",
+    "c": "<p>tradition</p>",
+    "d": "<p>advice</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A convention is a customary practice or accepted way of doing things—i.e., a tradition. (Not prudence = caution, eloquence = fluent speech, advice = guidance.)</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38118",
+   "question": "<p>The recommended novel has a <mark>convoluted</mark> theme.</p>",
+   "option": {
+    "a": "<p>an attractive</p>",
+    "b": "<p>a simple</p>",
+    "c": "<p>a complicated</p>",
+    "d": "<p>a disgusting</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Convoluted means very complex or intricately twisted—hard to follow because it’s complicated, not simple or straightforward.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38119",
+   "question": "<p>The government has announced its <mark>preparedness</mark> for the scheme.</p>",
+   "option": {
+    "a": "<p>determination</p>",
+    "b": "<p>pleasure</p>",
+    "c": "<p>readiness</p>",
+    "d": "<p>regret</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Preparedness means being ready and equipped in advance—i.e., readiness. (Not determination = resolve, pleasure = enjoyment, regret = sorrow.)</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word(s) or phrase."
+  },
+  {
+   "id": "jambpro_english_38120",
+   "question": "<p>dovetail</p>",
+   "option": {
+    "a": "<p>proviso</p>",
+    "b": "<p>jargon</p>",
+    "c": "<p>simplicity</p>",
+    "d": "<p>psychiatry</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Dovetail has two syllables with stress on the first (DOV-tail). Jargon matches this first-syllable stress (JAR-gon), while proviso, simplicity, and psychiatry are stressed on later syllables.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that has the same stress pattern as the given word."
+  },
+  {
+   "id": "jambpro_english_38121",
+   "question": "<p>apparent&nbsp;</p>",
+   "option": {
+    "a": "<p>paragraph</p>",
+    "b": "<p>appetite</p>",
+    "c": "<p>arrested</p>",
+    "d": "<p>telephone</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Apparent is three syllables with stress on the second (a-PAR-ent). Arrested matches this pattern (a-REST-ed), while paragraph, appetite, and telephone are first-syllable stressed.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that has the same stress pattern as the given word."
+  },
+  {
+   "id": "jambpro_english_38122",
+   "question": "<p>unfair</p>",
+   "option": {
+    "a": "<p>first-class</p>",
+    "b": "<p>instant</p>",
+    "c": "<p>insight</p>",
+    "d": "<p>towards</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Unfair is two syllables with stress on the second (un-FAIR). Towards (BrE: to-WARDS) matches this second-syllable stress. First-class, instant, and insight are stressed on the first syllable.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that has the same stress pattern as the given word."
+  },
+  {
+   "id": "jambpro_english_38125",
+   "question": "<p>The expression 'as capital is the product of human work' seems to support the argument that&nbsp;</p>",
+   "option": {
+    "a": "<p>rural people are poor because they lack work opportunities to fight poverty.</p>",
+    "b": "<p>urban productivity is affected by mass migration from the rural areas.</p>",
+    "c": "<p>urban areas will continue to experience overcrowding as long as workplaces are concentrated there.</p>",
+    "d": "<p>rural dwellers who move to capital cities often overcome poverty.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The passage states that work opportunities in rural areas are so restricted that people “cannot work their way out of poverty,” making this the most directly supported option. The others are either not stated or contradicted (e.g., migrants often face urban unemployment, not guaranteed escape from poverty).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>The root of the problems that bedevil rural dwellers in Nigeria can be traced to the sad fact that work opportunities are so restricted that they cannot work their way out of poverty and misery. Though a great number of Nigerians still live in&nbsp;the villages and small towns, work opportunities exist mainly in the big cities where development efforts are concentrated.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The reason usually given for this obvious lapse is that it is easier to establish industries and to find finance and markets </span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">to keep them going in the big cities and towns than in the rural areas, where productivity is low because of mass illiteracy and poverty.</span></p><p>As capital is the product of human work, rural dwellers who are desperate enough to overcome poverty often leave the villages in search of some kind of existence in the big cities and towns. Therefore, rural unemployment in Nigeria produces mass migration into the cities, leading to a rate of urban growth that seriously taxes the resources of even the biggest cities like Ibadan, Lagos, Abuja, and Kano. From the sad experiences of these cities, it is easy to see how rural unemployment can become urban unemployment with the attendant social problems like robbery, overcrowding, and the growth of shanties or slums.</p><p>Such problems cannot be wished away but will remain with us until deliberate efforts are made to bring health to economic life outside the big cities in order to check the migration of destitute rural dwellers into towns and cities that cannot absorb them.</p><p>It is necessary, therefore, that at least an important part of the development effort should bypass the big cities and be concerned with the provision of viable infrastructure in the small towns and villages. In this connection, it is necessary to emphasize that the primary need is for workplaces. The task should be to bring into existence thousands or millions of new workplaces in the rural areas and small towns in order to maximize work opportunities for rural dwellers.</p><p>For this proposition to make sense, first, the work opportunities should be created in the rural areas where the majority of the people live, not where they tend to migrate for lack of opportunities. Second, the production methods employed must be relatively simple, so that the demands for high skills are minimized, not only in the production process itself but also in matters of organization, raw materials, and local use. Lastly, financing, marketing, and so forth. Third, production should be mainly from local materials and for local use. Lastly, rural workplaces should be cheap enough so that they can be created in large numbers. These four requirements together meet the description of what is usually called 'cottage industry'. Millions of them are needed for rural transformation in Nigeria and to check the dangerous process of mutual positioning between urban and rural areas in the country.</p>"
+  },
+  {
+   "id": "jambpro_english_38126",
+   "question": "<p>The expression 'mutual poisoning', as used in the passage, suggests that&nbsp;</p>",
+   "option": {
+    "a": "<p>migration negates effective urban and rural life.</p>",
+    "b": "<p>migration can make urban and rural people sick.</p>",
+    "c": "<p>rural and urban areas complement each other,</p>",
+    "d": "<p>rural people violate urban hygiene.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>“Mutual poisoning” implies harm on both sides: cities get overcrowded and strained, while rural areas are drained of people and investment—so both urban and rural life deteriorate.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">The root of the problems that bedevil rural dwellers in Nigeria can be traced to the sad fact that work opportunities are so restricted that they cannot work their way out of poverty and misery. Though a great number of Nigerians still live in&nbsp;the villages and small towns, work opportunities exist mainly in the big cities where development efforts are concentrated.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The reason usually given for this obvious lapse is that it is easier to establish industries and to find finance and markets&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">to keep them going in the big cities and towns than in the rural areas, where productivity is low because of mass illiteracy and poverty.</span></p><p style=\"letter-spacing: 0.4992px;\">As capital is the product of human work, rural dwellers who are desperate enough to overcome poverty often leave the villages in search of some kind of existence in the big cities and towns. Therefore, rural unemployment in Nigeria produces mass migration into the cities, leading to a rate of urban growth that seriously taxes the resources of even the biggest cities like Ibadan, Lagos, Abuja, and Kano. From the sad experiences of these cities, it is easy to see how rural unemployment can become urban unemployment with the attendant social problems like robbery, overcrowding, and the growth of shanties or slums.</p><p style=\"letter-spacing: 0.4992px;\">Such problems cannot be wished away but will remain with us until deliberate efforts are made to bring health to economic life outside the big cities in order to check the migration of destitute rural dwellers into towns and cities that cannot absorb them.</p><p style=\"letter-spacing: 0.4992px;\">It is necessary, therefore, that at least an important part of the development effort should bypass the big cities and be concerned with the provision of viable infrastructure in the small towns and villages. In this connection, it is necessary to emphasize that the primary need is for workplaces. The task should be to bring into existence thousands or millions of new workplaces in the rural areas and small towns in order to maximize work opportunities for rural dwellers.</p><p style=\"letter-spacing: 0.4992px;\">For this proposition to make sense, first, the work opportunities should be created in the rural areas where the majority of the people live, not where they tend to migrate for lack of opportunities. Second, the production methods employed must be relatively simple, so that the demands for high skills are minimized, not only in the production process itself but also in matters of organization, raw materials, and local use. Lastly, financing, marketing, and so forth. Third, production should be mainly from local materials and for local use. Lastly, rural workplaces should be cheap enough so that they can be created in large numbers. These four requirements together meet the description of what is usually called 'cottage industry'. Millions of them are needed for rural transformation in Nigeria and to check the dangerous process of mutual positioning between urban and rural areas in the country.</p>"
+  },
+  {
+   "id": "jambpro_english_38127",
+   "question": "<p>The writer describes the features of a 'cottage industry' as&nbsp;</p>",
+   "option": {
+    "a": "<p>remedying urban migration, available employment, simplicity of operations, and affordable products.</p>",
+    "b": "<p>rural location, simplicity, local sourcing of raw materials, and affordability of products.</p>",
+    "c": "<p>affordable energy sources, availability of marketing of products.</p>",
+    "d": "<p>availability of capital, high productivity, low capital demand, and simplicity of operations.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The passage defines “cottage industry” by: (1) creating workplaces in rural areas, (2) using simple production methods, (3) producing mainly from local materials for local use, and (4) keeping workplaces cheap so they can be created in large numbers. Option B best matches these features (though strictly, the text stresses cheap workplaces rather than product price).</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">The root of the problems that bedevil rural dwellers in Nigeria can be traced to the sad fact that work opportunities are so restricted that they cannot work their way out of poverty and misery. Though a great number of Nigerians still live in&nbsp;the villages and small towns, work opportunities exist mainly in the big cities where development efforts are concentrated.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The reason usually given for this obvious lapse is that it is easier to establish industries and to find finance and markets&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">to keep them going in the big cities and towns than in the rural areas, where productivity is low because of mass illiteracy and poverty.</span></p><p style=\"letter-spacing: 0.4992px;\">As capital is the product of human work, rural dwellers who are desperate enough to overcome poverty often leave the villages in search of some kind of existence in the big cities and towns. Therefore, rural unemployment in Nigeria produces mass migration into the cities, leading to a rate of urban growth that seriously taxes the resources of even the biggest cities like Ibadan, Lagos, Abuja, and Kano. From the sad experiences of these cities, it is easy to see how rural unemployment can become urban unemployment with the attendant social problems like robbery, overcrowding, and the growth of shanties or slums.</p><p style=\"letter-spacing: 0.4992px;\">Such problems cannot be wished away but will remain with us until deliberate efforts are made to bring health to economic life outside the big cities in order to check the migration of destitute rural dwellers into towns and cities that cannot absorb them.</p><p style=\"letter-spacing: 0.4992px;\">It is necessary, therefore, that at least an important part of the development effort should bypass the big cities and be concerned with the provision of viable infrastructure in the small towns and villages. In this connection, it is necessary to emphasize that the primary need is for workplaces. The task should be to bring into existence thousands or millions of new workplaces in the rural areas and small towns in order to maximize work opportunities for rural dwellers.</p><p style=\"letter-spacing: 0.4992px;\">For this proposition to make sense, first, the work opportunities should be created in the rural areas where the majority of the people live, not where they tend to migrate for lack of opportunities. Second, the production methods employed must be relatively simple, so that the demands for high skills are minimized, not only in the production process itself but also in matters of organization, raw materials, and local use. Lastly, financing, marketing, and so forth. Third, production should be mainly from local materials and for local use. Lastly, rural workplaces should be cheap enough so that they can be created in large numbers. These four requirements together meet the description of what is usually called 'cottage industry'. Millions of them are needed for rural transformation in Nigeria and to check the dangerous process of mutual positioning between urban and rural areas in the country.</p>"
+  },
+  {
+   "id": "jambpro_english_38129",
+   "question": "<p>In the first sentence of the passage, the word work, used differently, can be explained as&nbsp;</p>",
+   "option": {
+    "a": "<p>industrial and earn</p>",
+    "b": "<p>job and struggle</p>",
+    "c": "<p>employment and insure</p>",
+    "d": "<p>career and prepare</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In “work opportunities,” work means job/employment; in “work their way out,” work means to strive/struggle to achieve something.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">The root of the problems that bedevil rural dwellers in Nigeria can be traced to the sad fact that work opportunities are so restricted that they cannot work their way out of poverty and misery. Though a great number of Nigerians still live in&nbsp;the villages and small towns, work opportunities exist mainly in the big cities where development efforts are concentrated.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The reason usually given for this obvious lapse is that it is easier to establish industries and to find finance and markets&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">to keep them going in the big cities and towns than in the rural areas, where productivity is low because of mass illiteracy and poverty.</span></p><p style=\"letter-spacing: 0.4992px;\">As capital is the product of human work, rural dwellers who are desperate enough to overcome poverty often leave the villages in search of some kind of existence in the big cities and towns. Therefore, rural unemployment in Nigeria produces mass migration into the cities, leading to a rate of urban growth that seriously taxes the resources of even the biggest cities like Ibadan, Lagos, Abuja, and Kano. From the sad experiences of these cities, it is easy to see how rural unemployment can become urban unemployment with the attendant social problems like robbery, overcrowding, and the growth of shanties or slums.</p><p style=\"letter-spacing: 0.4992px;\">Such problems cannot be wished away but will remain with us until deliberate efforts are made to bring health to economic life outside the big cities in order to check the migration of destitute rural dwellers into towns and cities that cannot absorb them.</p><p style=\"letter-spacing: 0.4992px;\">It is necessary, therefore, that at least an important part of the development effort should bypass the big cities and be concerned with the provision of viable infrastructure in the small towns and villages. In this connection, it is necessary to emphasize that the primary need is for workplaces. The task should be to bring into existence thousands or millions of new workplaces in the rural areas and small towns in order to maximize work opportunities for rural dwellers.</p><p style=\"letter-spacing: 0.4992px;\">For this proposition to make sense, first, the work opportunities should be created in the rural areas where the majority of the people live, not where they tend to migrate for lack of opportunities. Second, the production methods employed must be relatively simple, so that the demands for high skills are minimized, not only in the production process itself but also in matters of organization, raw materials, and local use. Lastly, financing, marketing, and so forth. Third, production should be mainly from local materials and for local use. Lastly, rural workplaces should be cheap enough so that they can be created in large numbers. These four requirements together meet the description of what is usually called 'cottage industry'. Millions of them are needed for rural transformation in Nigeria and to check the dangerous process of mutual positioning between urban and rural areas in the country.</p>"
+  },
+  {
+   "id": "jambpro_english_38130",
+   "question": "<p>Which of the following best summarizes the argument in the passage?</p>",
+   "option": {
+    "a": "<p>There are three laudable though unequal ways of news presentation by a daily paper.</p>",
+    "b": "<p>Press freedom is an important feature of a daily newspaper.</p>",
+    "c": "<p>There are three obvious functions of a daily newspaper.</p>",
+    "d": "<p>A good newspaper is one that is simple, logical, and balanced in its news coverage.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The last paragraph says an ideal daily should present news clearly and simply, include well-reasoned articles showing varied viewpoints, and keep sections/ads in proportion—i.e., simple, logical, and balanced.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The obvious function of the daily paper is to give news to the people, but this, at the moment, may be done in three ways, which are not all equally laudable. First, there is the paper which sets out to give a brief resume of the news, and backs this up by well-written articles on current affairs by leading writers and experts. Secondly, there is the 'daily' which caters to popular taste, and contains only the most sensational and exciting bits of news, supporting them with comic strips, pictures, children's corners, women's sections, and readers' letters on anything but weighty topics. Thirdly, there is the propaganda type of paper, which presents only those versions of the news that agree with its own particular political outlook. All these give news in different ways, but what deeper function can the ideal daily paper have?</span></p><p><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\"> In the case of the Nigerian daily newspapers, the first type gives the thinking reader an unbiased view of the world situation, so that he can judge the importance of recent events for himself, but it does not indicate to him what he ought to think. The drawback to this is that the semi-literate or uneducated find it dull or difficult, and so are discouraged from&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">reading such a paper regularly, because it demands too much thought and effort from them. The main advantage of this type of paper, however, is its soundness, excellent English expression, and general effect of widening the readers' knowledge on a variety of subjects.</span></p><p>The second type interests the majority and gives them the more striking items of news in an easily comprehensible way, accompanied by lavish photographs and usually with some slight political bias towards the left and the interests of the working class, from which most of its readers come. The drawback of this type is that there is not enough solid thinking matter, and the English is often faulty in style, tending towards journalese. The advantage is that it is quickly and easily read, on the bus or train or over the breakfast table, and gives a superficial knowledge of current affairs to people who would not have the time or inclination to read 'heavier literature. Also, it is a 'family' paper, which every member of the household can enjoy, since there is something to please all their tastes.</p><p>The third type, to some extent, appeals to emotion, not reason. It instructs the readers in exactly what that particular editor believes he ought to think and does not give him a chance to have a mind of his own by letting him hear the other person's point of view. The drawback is that it prevents people from thinking for themselves and causes political hysteria rather than logical thinking. The only advantage is that it does represent the 'freedom of the press' to publish whatever it likes, and allows discontented people to air their grievances instead of letting them smoulder underground.</p><p>From these examples, it should be clear that the ideal function of a daily paper would be to present the news clearly and simply and to support it with articles in good English which show the points of view of various competent people of different outlooks on current problems. The reader could then choose which line of thought appealed to him most.&nbsp;Women's and children's sections would be good so long as they did not grow so out of proportion that the paper depended solely upon them for its popularity. Good pictures would add to the paper's instructive value as well as to its interest; and advertisements, kept in bounds, might be helpful, both as shopping guides and as a financial help to the paper itself. All these points seem to be desirable in a daily paper now that the radio helps in giving news headlines.</p>"
+  },
+  {
+   "id": "jambpro_english_38132",
+   "question": "<p>The phrase 'political hysteria', as used in the passage, means&nbsp;</p>",
+   "option": {
+    "a": "<p>tension and ill feeling</p>",
+    "b": "<p>hatred and rivalries</p>",
+    "c": "<p>anxiety and misunderstanding</p>",
+    "d": "<p>crisis and confusion</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Here, political hysteria implies whipped-up, irrational mass emotion—panic, frenzy, and confusion in politics rather than calm, logical thinking.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The obvious function of the daily paper is to give news to the people, but this, at the moment, may be done in three ways, which are not all equally laudable. First, there is the paper which sets out to give a brief resume of the news, and backs this up by well-written articles on current affairs by leading writers and experts. Secondly, there is the 'daily' which caters to popular taste, and contains only the most sensational and exciting bits of news, supporting them with comic strips, pictures, children's corners, women's sections, and readers' letters on anything but weighty topics. Thirdly, there is the propaganda type of paper, which presents only those versions of the news that agree with its own particular political outlook. All these give news in different ways, but what deeper function can the ideal daily paper have?</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the case of the Nigerian daily newspapers, the first type gives the thinking reader an unbiased view of the world situation, so that he can judge the importance of recent events for himself, but it does not indicate to him what he ought to think. The drawback to this is that the semi-literate or uneducated find it dull or difficult, and so are discouraged from&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">reading such a paper regularly, because it demands too much thought and effort from them. The main advantage of this type of paper, however, is its soundness, excellent English expression, and general effect of widening the readers' knowledge on a variety of subjects.</span></p><p style=\"letter-spacing: 0.4992px;\">The second type interests the majority and gives them the more striking items of news in an easily comprehensible way, accompanied by lavish photographs and usually with some slight political bias towards the left and the interests of the working class, from which most of its readers come. The drawback of this type is that there is not enough solid thinking matter, and the English is often faulty in style, tending towards journalese. The advantage is that it is quickly and easily read, on the bus or train or over the breakfast table, and gives a superficial knowledge of current affairs to people who would not have the time or inclination to read 'heavier literature. Also, it is a 'family' paper, which every member of the household can enjoy, since there is something to please all their tastes.</p><p style=\"letter-spacing: 0.4992px;\">The third type, to some extent, appeals to emotion, not reason. It instructs the readers in exactly what that particular editor believes he ought to think and does not give him a chance to have a mind of his own by letting him hear the other person's point of view. The drawback is that it prevents people from thinking for themselves and causes political hysteria rather than logical thinking. The only advantage is that it does represent the 'freedom of the press' to publish whatever it likes, and allows discontented people to air their grievances instead of letting them smoulder underground.</p><p style=\"letter-spacing: 0.4992px;\">From these examples, it should be clear that the ideal function of a daily paper would be to present the news clearly and simply and to support it with articles in good English which show the points of view of various competent people of different outlooks on current problems. The reader could then choose which line of thought appealed to him most.&nbsp;Women's and children's sections would be good so long as they did not grow so out of proportion that the paper depended solely upon them for its popularity. Good pictures would add to the paper's instructive value as well as to its interest; and advertisements, kept in bounds, might be helpful, both as shopping guides and as a financial help to the paper itself. All these points seem to be desirable in a daily paper now that the radio helps in giving news headlines.</p>"
+  },
+  {
+   "id": "jambpro_english_38133",
+   "question": "<p>According to the passage, the desirable newspaper is that which</p>",
+   "option": {
+    "a": "<p>is eclectic and modest.</p>",
+    "b": "<p>is popular and sensational and has a slight political flavour.</p>",
+    "c": "<p>does not create political hysteria.</p>",
+    "d": "<p>is intellectual and unbiased.</p>"
+   },
+   "answer": "b",
+   "solution": "<p>This describes the second type of daily in the passage: it caters to popular taste, highlights sensational items, uses photos/comics, and shows a slight political bias toward working-class interests.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">The obvious function of the daily paper is to give news to the people, but this, at the moment, may be done in three ways, which are not all equally laudable. First, there is the paper which sets out to give a brief resume of the news, and backs this up by well-written articles on current affairs by leading writers and experts. Secondly, there is the 'daily' which caters to popular taste, and contains only the most sensational and exciting bits of news, supporting them with comic strips, pictures, children's corners, women's sections, and readers' letters on anything but weighty topics. Thirdly, there is the propaganda type of paper, which presents only those versions of the news that agree with its own particular political outlook. All these give news in different ways, but what deeper function can the ideal daily paper have?</span></p><p style=\"letter-spacing: 0.4992px;\"><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">In the case of the Nigerian daily newspapers, the first type gives the thinking reader an unbiased view of the world situation, so that he can judge the importance of recent events for himself, but it does not indicate to him what he ought to think. The drawback to this is that the semi-literate or uneducated find it dull or difficult, and so are discouraged from&nbsp;</span><span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">reading such a paper regularly, because it demands too much thought and effort from them. The main advantage of this type of paper, however, is its soundness, excellent English expression, and general effect of widening the readers' knowledge on a variety of subjects.</span></p><p style=\"letter-spacing: 0.4992px;\">The second type interests the majority and gives them the more striking items of news in an easily comprehensible way, accompanied by lavish photographs and usually with some slight political bias towards the left and the interests of the working class, from which most of its readers come. The drawback of this type is that there is not enough solid thinking matter, and the English is often faulty in style, tending towards journalese. The advantage is that it is quickly and easily read, on the bus or train or over the breakfast table, and gives a superficial knowledge of current affairs to people who would not have the time or inclination to read 'heavier literature. Also, it is a 'family' paper, which every member of the household can enjoy, since there is something to please all their tastes.</p><p style=\"letter-spacing: 0.4992px;\">The third type, to some extent, appeals to emotion, not reason. It instructs the readers in exactly what that particular editor believes he ought to think and does not give him a chance to have a mind of his own by letting him hear the other person's point of view. The drawback is that it prevents people from thinking for themselves and causes political hysteria rather than logical thinking. The only advantage is that it does represent the 'freedom of the press' to publish whatever it likes, and allows discontented people to air their grievances instead of letting them smoulder underground.</p><p style=\"letter-spacing: 0.4992px;\">From these examples, it should be clear that the ideal function of a daily paper would be to present the news clearly and simply and to support it with articles in good English which show the points of view of various competent people of different outlooks on current problems. The reader could then choose which line of thought appealed to him most.&nbsp;Women's and children's sections would be good so long as they did not grow so out of proportion that the paper depended solely upon them for its popularity. Good pictures would add to the paper's instructive value as well as to its interest; and advertisements, kept in bounds, might be helpful, both as shopping guides and as a financial help to the paper itself. All these points seem to be desirable in a daily paper now that the radio helps in giving news headlines.</p>"
+  },
+  {
+   "id": "jambpro_english_38135",
+   "question": "<p>One argument in support of women's liberation is that it&nbsp;</p>",
+   "option": {
+    "a": "<p>compels men to take over the tasks of cooking, cleaning, and other household chores.</p>",
+    "b": "<p>encourages Nigerian women to eke out a living independently of the men.</p>",
+    "c": "<p>enables more women to attain higher positions.</p>",
+    "d": "<p>brings improvement at home, at work, and in politics.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The passage concludes that women’s liberation has caused sweeping positive changes in society—transforming family roles, expanding job opportunities, and increasing women’s participation in governance—showing that it benefits multiple areas of life.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>In recent times, women in Nigeria have been seeking greater independence and recognition. No longer content with their traditional roles as housewives and mothers, the women have joined together to create a kind of women liberation movement, first under the umbrella of WRAPA, an acronym for Women's Rights and Privileges Agency, and later under several other bodies including non-governmental agencies like Women in Nigeria (Win), Association of Northern Women in Science and Technology (ANWIST) and Convention for the Elimination of all Forms of Discrimination Against Women (CEDAW). A whole federal ministry called the Ministry for Women Affairs has been established since 1995 for the development and advancement of Nigerian women towards what they call 'gender equality.</p><p>Through all these bodies, Nigerian women hope to acquire the freedom to pursue interests outside the home, like&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">the opportunity to acquire an education or pursue a career, instead of spending all their time doing housework.</span></p><p>The effects of the changes brought about by these bodies are already being felt in some families. For instance, the traditional husband-wife relationship appears to be undergoing a radical transformation. Because so many women are now working, men are learning to share the household tasks of cooking, cleaning, and even caring for the children. In some families, there appears to be a complete reversal of the traditional roles: the husband stays home while the wife earns the family's income. It should be pointed out, however, that this is the exception, not the rule.</p><p>The effects of women's liberation are being felt not only in the home but also on the job. More and more women are working, and they are demanding equal responsible positions. It is not uncommon these days for a woman to head major government ministries and parastatals. Many businesses now encourage women to advance to high management positions, and every year, the nation's higher institutions produce more women doctors, lawyers, and accountants.</p><p>Politics and government are other areas that are feeling the impact of the women's movement. Although Nigerians do not appear ready to accept a woman president, women are already being elected to public offices in increasing numbers as senators and members of national and state assemblies. Although Nigeria is yet to have a woman governor, which is the highest office in a state, there have been a few women deputy governors and house speakers.&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">A few years ago, this would have been unthinkable.</span></p><p>In conclusion, women in Nigeria are acquiring greater independence, which is causing sweeping changes in society, at home, at work, and in politics. Some men may not be happy with these changes, but the women are always quick to point out that it was they, the men, who created the conditions leading to the reaction of the women.</p>"
+  },
+  {
+   "id": "jambpro_english_38136",
+   "question": "<p>Which of the following captures the vision of the writer on the future of Nigerian women?</p>",
+   "option": {
+    "a": "<p>It is possible for Nigerian women to attain equal status with men.</p>",
+    "b": "Nigerians will never accept a woman as president for their country.",
+    "c": "<p>Nigerian higher institutions can produce more women doctors, lawyers, and accountants than men.</p>",
+    "d": "<p>If the present trend is not checked, Nigerian women will take over the roles of men.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The passage highlights the steady progress of Nigerian women in education, work, and politics, showing that gender equality is increasingly achievable. The writer’s tone is optimistic, suggesting that women can reach equal status with men through continued empowerment and opportunity.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In recent times, women in Nigeria have been seeking greater independence and recognition. No longer content with their traditional roles as housewives and mothers, the women have joined together to create a kind of women liberation movement, first under the umbrella of WRAPA, an acronym for Women's Rights and Privileges Agency, and later under several other bodies including non-governmental agencies like Women in Nigeria (Win), Association of Northern Women in Science and Technology (ANWIST) and Convention for the Elimination of all Forms of Discrimination Against Women (CEDAW). A whole federal ministry called the Ministry for Women Affairs has been established since 1995 for the development and advancement of Nigerian women towards what they call 'gender equality.</p><p style=\"letter-spacing: 0.4992px;\">Through all these bodies, Nigerian women hope to acquire the freedom to pursue interests outside the home, like&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">the opportunity to acquire an education or pursue a career, instead of spending all their time doing housework.</span></p><p style=\"letter-spacing: 0.4992px;\">The effects of the changes brought about by these bodies are already being felt in some families. For instance, the traditional husband-wife relationship appears to be undergoing a radical transformation. Because so many women are now working, men are learning to share the household tasks of cooking, cleaning, and even caring for the children. In some families, there appears to be a complete reversal of the traditional roles: the husband stays home while the wife earns the family's income. It should be pointed out, however, that this is the exception, not the rule.</p><p style=\"letter-spacing: 0.4992px;\">The effects of women's liberation are being felt not only in the home but also on the job. More and more women are working, and they are demanding equal responsible positions. It is not uncommon these days for a woman to head major government ministries and parastatals. Many businesses now encourage women to advance to high management positions, and every year, the nation's higher institutions produce more women doctors, lawyers, and accountants.</p><p style=\"letter-spacing: 0.4992px;\">Politics and government are other areas that are feeling the impact of the women's movement. Although Nigerians do not appear ready to accept a woman president, women are already being elected to public offices in increasing numbers as senators and members of national and state assemblies. Although Nigeria is yet to have a woman governor, which is the highest office in a state, there have been a few women deputy governors and house speakers.</p><p style=\"letter-spacing: 0.4992px;\">A few years ago, this would have been unthinkable.</p><p style=\"letter-spacing: 0.4992px;\">In conclusion, women in Nigeria are acquiring greater independence, which is causing sweeping changes in society, at home, at work, and in politics. Some men may not be happy with these changes, but the women are always quick to point out that it was they, the men, who created the conditions leading to the reaction of the women.</p>"
+  },
+  {
+   "id": "jambpro_english_38137",
+   "question": "<p>The expression 'causing sweeping changes', as used in the passage, means</p>",
+   "option": {
+    "a": "<p>producing far-reaching effects</p>",
+    "b": "<p>cleaning up the Nigerian society.</p>",
+    "c": "<p>improving husband-wife relationship</p>",
+    "d": "<p>resulting in unpalatable consequences.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The phrase “causing sweeping changes” means bringing about major, wide-ranging transformations that affect many aspects of life. In the passage, it refers to how women’s liberation is reshaping society—in homes, workplaces, and politics—showing its broad and lasting impact.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In recent times, women in Nigeria have been seeking greater independence and recognition. No longer content with their traditional roles as housewives and mothers, the women have joined together to create a kind of women liberation movement, first under the umbrella of WRAPA, an acronym for Women's Rights and Privileges Agency, and later under several other bodies including non-governmental agencies like Women in Nigeria (Win), Association of Northern Women in Science and Technology (ANWIST) and Convention for the Elimination of all Forms of Discrimination Against Women (CEDAW). A whole federal ministry called the Ministry for Women Affairs has been established since 1995 for the development and advancement of Nigerian women towards what they call 'gender equality.</p><p style=\"letter-spacing: 0.4992px;\">Through all these bodies, Nigerian women hope to acquire the freedom to pursue interests outside the home, like&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">the opportunity to acquire an education or pursue a career, instead of spending all their time doing housework.</span></p><p style=\"letter-spacing: 0.4992px;\">The effects of the changes brought about by these bodies are already being felt in some families. For instance, the traditional husband-wife relationship appears to be undergoing a radical transformation. Because so many women are now working, men are learning to share the household tasks of cooking, cleaning, and even caring for the children. In some families, there appears to be a complete reversal of the traditional roles: the husband stays home while the wife earns the family's income. It should be pointed out, however, that this is the exception, not the rule.</p><p style=\"letter-spacing: 0.4992px;\">The effects of women's liberation are being felt not only in the home but also on the job. More and more women are working, and they are demanding equal responsible positions. It is not uncommon these days for a woman to head major government ministries and parastatals. Many businesses now encourage women to advance to high management positions, and every year, the nation's higher institutions produce more women doctors, lawyers, and accountants.</p><p style=\"letter-spacing: 0.4992px;\">Politics and government are other areas that are feeling the impact of the women's movement. Although Nigerians do not appear ready to accept a woman president, women are already being elected to public offices in increasing numbers as senators and members of national and state assemblies. Although Nigeria is yet to have a woman governor, which is the highest office in a state, there have been a few women deputy governors and house speakers.</p><p style=\"letter-spacing: 0.4992px;\">A few years ago, this would have been unthinkable.</p><p style=\"letter-spacing: 0.4992px;\">In conclusion, women in Nigeria are acquiring greater independence, which is causing sweeping changes in society, at home, at work, and in politics. Some men may not be happy with these changes, but the women are always quick to point out that it was they, the men, who created the conditions leading to the reaction of the women.</p>"
+  },
+  {
+   "id": "jambpro_english_38138",
+   "question": "<p>From the last paragraph, it can be concluded that&nbsp;</p>",
+   "option": {
+    "a": "<p>the liberation movement is women's reaction to men's actions.</p>",
+    "b": "<p>Nigerian men are opposed to the women's liberation movement.</p>",
+    "c": "<p>the effects of women's liberation are felt only at home and at work.</p>",
+    "d": "the women's liberation movement has brought untold hardship to many Nigerian men."
+   },
+   "answer": "a",
+   "solution": "<p>In the final sentence, the passage clearly states that “the women are always quick to point out that it was they, the men, who created the conditions leading to the reaction of the women.” This means the women’s liberation movement arose as a response to men’s past attitudes and actions, not from opposition alone or hardship.</p>",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.4992px;\">In recent times, women in Nigeria have been seeking greater independence and recognition. No longer content with their traditional roles as housewives and mothers, the women have joined together to create a kind of women liberation movement, first under the umbrella of WRAPA, an acronym for Women's Rights and Privileges Agency, and later under several other bodies including non-governmental agencies like Women in Nigeria (Win), Association of Northern Women in Science and Technology (ANWIST) and Convention for the Elimination of all Forms of Discrimination Against Women (CEDAW). A whole federal ministry called the Ministry for Women Affairs has been established since 1995 for the development and advancement of Nigerian women towards what they call 'gender equality.</p><p style=\"letter-spacing: 0.4992px;\">Through all these bodies, Nigerian women hope to acquire the freedom to pursue interests outside the home, like&nbsp;<span style=\"font-size: 0.875rem; letter-spacing: 0.0312rem;\">the opportunity to acquire an education or pursue a career, instead of spending all their time doing housework.</span></p><p style=\"letter-spacing: 0.4992px;\">The effects of the changes brought about by these bodies are already being felt in some families. For instance, the traditional husband-wife relationship appears to be undergoing a radical transformation. Because so many women are now working, men are learning to share the household tasks of cooking, cleaning, and even caring for the children. In some families, there appears to be a complete reversal of the traditional roles: the husband stays home while the wife earns the family's income. It should be pointed out, however, that this is the exception, not the rule.</p><p style=\"letter-spacing: 0.4992px;\">The effects of women's liberation are being felt not only in the home but also on the job. More and more women are working, and they are demanding equal responsible positions. It is not uncommon these days for a woman to head major government ministries and parastatals. Many businesses now encourage women to advance to high management positions, and every year, the nation's higher institutions produce more women doctors, lawyers, and accountants.</p><p style=\"letter-spacing: 0.4992px;\">Politics and government are other areas that are feeling the impact of the women's movement. Although Nigerians do not appear ready to accept a woman president, women are already being elected to public offices in increasing numbers as senators and members of national and state assemblies. Although Nigeria is yet to have a woman governor, which is the highest office in a state, there have been a few women deputy governors and house speakers.</p><p style=\"letter-spacing: 0.4992px;\">A few years ago, this would have been unthinkable.</p><p style=\"letter-spacing: 0.4992px;\">In conclusion, women in Nigeria are acquiring greater independence, which is causing sweeping changes in society, at home, at work, and in politics. Some men may not be happy with these changes, but the women are always quick to point out that it was they, the men, who created the conditions leading to the reaction of the women.</p>"
+  },
+  {
+   "id": "jambpro_english_38150",
+   "question": "<p>Did you have&nbsp;________&nbsp;when you went to visit the medical doctor?</p>",
+   "option": {
+    "a": "diarrhoea",
+    "b": "<p>diarrehea</p>",
+    "c": "<p>&nbsp;diarhoea</p>",
+    "d": "<p>&nbsp;diarhea</p><div><br></div>"
+   },
+   "answer": "a",
+   "solution": "",
+   "image": null,
+   "examyear": "2006",
+   "subject": "english",
+   "section": "Choose the option that best completes the gap(s)."
+  }
+ ]
+}

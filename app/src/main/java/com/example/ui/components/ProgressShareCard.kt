@@ -10,6 +10,16 @@ import androidx.core.content.FileProvider
 import java.io.File
 import java.io.FileOutputStream
 
+/**
+ * Brand palette for the shared progress image. This is drawn with [Canvas] and shared as a
+ * PNG outside the app, so there is no Compose theme context here: the card is intentionally
+ * theme-independent and keeps its own fixed colours (white title on dark green >= 10:1).
+ */
+private const val CARD_BACKGROUND = "#0B3D2E"
+private const val CARD_TITLE = "#FFFFFF"
+private const val CARD_BODY = "#DCEFCB"
+private const val CARD_ACCENT = "#F5C542"
+
 /** Renders a simple, theme-neutral progress card to a PNG and shares it. */
 object ProgressShareCard {
 
@@ -22,19 +32,19 @@ object ProgressShareCard {
     ) {
         val bitmap = Bitmap.createBitmap(1080, 720, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(bitmap)
-        canvas.drawColor(Color.parseColor("#0B3D2E"))
+        canvas.drawColor(Color.parseColor(CARD_BACKGROUND))
 
         val title = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-            color = Color.WHITE
+            color = Color.parseColor(CARD_TITLE)
             textSize = 64f
             isFakeBoldText = true
         }
         val body = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-            color = Color.parseColor("#DCEFCB")
+            color = Color.parseColor(CARD_BODY)
             textSize = 42f
         }
         val accent = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-            color = Color.parseColor("#F5C542")
+            color = Color.parseColor(CARD_ACCENT)
             textSize = 96f
             isFakeBoldText = true
         }

@@ -2,7 +2,7 @@
  "subject": "english",
  "year": 2019,
  "fetchedAt": "2026-12-02T09:25:07.817276+00:00",
- "count": 60,
+ "count": 75,
  "data": [
   {
    "id": "3b79bd90-4dcd-4e96-972f-daff7cdd5df7",
@@ -963,6 +963,246 @@
    "examyear": "2019",
    "subject": "english",
    "section": "Read the Passage carefully and answer the questions that follow. <br><br>\nWith its radiant color and plant-like shape, the sea anemone looks more like a flower than animal. More specifically, the sea anemone is formed quite like a flower for which is named, with body like a stem and tentacles like petals in brilliant shades; blue, pink, green and red. Its diameters vary from about six millimeters in some species to more than ninety centimeters in the giant verities of Australia. Like corals, hydras and jelly fish, sea anemones are coelenterates. They can move slowly, but more often they attach the lower part of their cylindrical bodies to rocks, shells or wharf pilings.  <br><br>\nThe upper and end of the sea anemone has a mouth surrounded by tentacles which the animal uses to capture its food. Stinging cells in the tentacles throw out tiny poison threads that paralyze other small sea animals. The tentacles then drag this prey into the sea anemone's mouth.The food is digested in the large inner body cavity. When disturbed, a sea anemone retracts its lump on a rock. Anemones may reproduce by forming eggs. dividing in half or developing buds that grow and break off as independent animals."
+  },
+  {
+   "id": "jambpro_english_11802",
+   "question": "<p>Did you have&nbsp;________&nbsp;when you went to visit the medicinal doctor?</p>",
+   "option": {
+    "a": "<p>Diarrhea&nbsp;</p>",
+    "b": "<p>Diarrheroa&nbsp;</p>",
+    "c": "<p>Diarrheoa&nbsp;</p>",
+    "d": "<p>Diarrhria&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The right spelling is among the options is the American spelling of the word\r\ndiarrhea while the British is diarrhoea which means a condition in which feaces\r\nare discharged from the bowels frequently in a liquid form.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11813",
+   "question": "<p>For beating&nbsp;________&nbsp;his coursemate, Agbaji was&nbsp;________&nbsp;from the university&nbsp;</p>",
+   "option": {
+    "a": "<p>Away/sent out&nbsp;</p>",
+    "b": "<p>On/expelled&nbsp;</p>",
+    "c": "<p>At/removed&nbsp;</p>",
+    "d": "<p>Up/rusticated&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The two words that fill the gap are “up and rusticated” beat up means to\r\nassault while rusticated is to suspend a student from a university as a\r\npunishment.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11816",
+   "question": "<p>The old man was rushed to hospital when his blood pressure dropped to a&nbsp;________&nbsp;level&nbsp;</p>",
+   "option": {
+    "a": "Dangerous low&nbsp;",
+    "b": "<p>Dangerous lowly&nbsp;</p>",
+    "c": "<p>Dangerously low&nbsp;</p>",
+    "d": "<p>Dangerously lowly&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The phrase that best fills the gap is “dangerously low” because it is only\r\ngrammatically correct to say a dangerously low level.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Choose the option that best fills the gap(s)."
+  },
+  {
+   "id": "jambpro_english_11836",
+   "question": "<p>The group got an&nbsp;<mark>ecstatic</mark>&nbsp;&nbsp;welcome from the crowd&nbsp;</p>",
+   "option": {
+    "a": "<p>A joyous&nbsp;</p>",
+    "b": "<p>An unexpected&nbsp;</p>",
+    "c": "<p>A thunderous&nbsp;</p>",
+    "d": "<p>A cold&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The word in italics “ecstatic” means feeling or expressing overwhelming\r\nhappiness or joyful excitement, therefore, the phrase that is opposite in\r\nmeaning to the word in italics is ‘A cold’ welcome.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_11838",
+   "question": "<p>Sailors are usually&nbsp; <mark>dauntless</mark>&nbsp;&nbsp;in their exploits&nbsp;</p>",
+   "option": {
+    "a": "<p>Excited&nbsp;</p>",
+    "b": "<p>Ruthless&nbsp;</p>",
+    "c": "<p>Frightened&nbsp;</p>",
+    "d": "<p>Selfless</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The word in italics “daunted” means showing fearlessness and determination\r\ntowards something, hence, the opposite in meaning to the word in italics is ‘frightened’\r\nwhich means to fearful or scared.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_11844",
+   "question": "<p>The flying eagles put up a&nbsp; <mark>plucky</mark> defense against their opponents</p>",
+   "option": {
+    "a": "<p>Weak&nbsp;</p>",
+    "b": "<p>Strong&nbsp;</p>",
+    "c": "<p>Careless&nbsp;</p>",
+    "d": "<p>Tactful&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The word that is opposite in meaning to the italicized word “plucky”\r\n(meaning: showing determined courage in the face of difficulties) is ‘weak’\r\nhence, when someone isn’t brave or plucky the person is termed to be weak.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_11850",
+   "question": "<p>The dictator wanted&nbsp;<mark>tractable</mark> men in his cabinet&nbsp;</p>",
+   "option": {
+    "a": "<p>Tough&nbsp;</p>",
+    "b": "<p>Intelligent&nbsp;</p>",
+    "c": "<p>Unruly&nbsp;</p>",
+    "d": "<p>Reliable&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size:10.5pt;mso-bidi-font-size:12.0pt;\r\nline-height:107%;font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;\r\nmso-fareast-font-family:SimSun;mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:\r\nminor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;\r\nmso-font-kerning:1.0pt;mso-ansi-language:EN-US;mso-fareast-language:ZH-CN;\r\nmso-bidi-language:AR-SA\">The italicized word ‘tractable’ means a person who is\r\neasy to control or influence, while the opposite in meaning to the italicized\r\nword is “unruly” which means difficult to control.</span><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_11857",
+   "question": "<p>in spite of constant financial support from his father, Udenyi treats his studies with considerable <mark>levity</mark>&nbsp;</p>",
+   "option": {
+    "a": "<p>Lassitude&nbsp;</p>",
+    "b": "<p>Enthusiasm&nbsp;</p>",
+    "c": "<p>Wastefulness&nbsp;</p>",
+    "d": "<p>Seriousness&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The italicized word ‘levity’ means the treatment of a serious matter with\r\nhumor or carefreeness, therefore the opposite in meaning of the italicized word\r\nis ‘seriousness’.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Choose the option opposite in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_11860",
+   "question": "<p>The school's bag is the <mark>insignia</mark> of office for all the prefects in the school&nbsp;</p>",
+   "option": {
+    "a": "<p>Seal&nbsp;</p>",
+    "b": "<p>Recognition&nbsp;</p>",
+    "c": "<p>Power&nbsp;</p>",
+    "d": "<p>Symbol&nbsp;</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The word that is nearest in meaning to the italicized word ‘insignia’ (a\r\nsymbol or design which shows a person or object belongs to a particular\r\norganization) is “symbol”.<o:p></o:p></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_11866",
+   "question": "<p>The prosecutor was fully able to <mark>substantiate</mark> that charge&nbsp;</p>",
+   "option": {
+    "a": "<p>Expatiate on&nbsp;</p>",
+    "b": "<p>Weaken&nbsp;</p>",
+    "c": "<p>Prove&nbsp;</p>",
+    "d": "<p>Dismiss&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-size:10.5pt;mso-bidi-font-size:12.0pt;\r\nline-height:107%;font-family:&quot;Calibri&quot;,sans-serif;mso-ascii-theme-font:minor-latin;\r\nmso-fareast-font-family:SimSun;mso-fareast-theme-font:minor-fareast;mso-hansi-theme-font:\r\nminor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;mso-bidi-theme-font:minor-bidi;\r\nmso-font-kerning:1.0pt;mso-ansi-language:EN-US;mso-fareast-language:ZH-CN;\r\nmso-bidi-language:AR-SA\">The italicized word ‘substantiate’ means to provide\r\nevidence or prove the truth of something, therefore, the nearest in meaning to\r\nitalicized word among the options is ‘prove’.</span><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Choose the option nearest in meaning to the highlighted word."
+  },
+  {
+   "id": "jambpro_english_15727",
+   "question": "<p>The writer's argument that is fool hardly to offer one's services where such as apparently not required implies that in Nigeria&nbsp;</p>",
+   "option": {
+    "a": "<p>The authorities do not solicit for the services of the citizens&nbsp;</p>",
+    "b": "<p>Mediocrity is the order of the day&nbsp;</p>",
+    "c": "<p>The authorities are indifferent to offers of help from the citizens&nbsp;</p>",
+    "d": "<p>To offer to serve the country is dangerous&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The phrase 'each striving to be recognized as being the most cogent' in this context means each answer or reason trying to show itself as the most logical, convincing, or acceptable. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The writer is showing that all the thoughts or reasons they come up with are vying for acceptance as the best explanation for why they haven't left the country.</font></span><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Whenever I have had to ask myself the question why I have not left this country for good, many answers rush to my mind, each striving to be recognized as being the most cogent. I am reminded of the popular slogan that \" this country belongs to us all\" , for which reason every Nigerian must join hands in trying to salvage it. I try to dismiss the argument by reasoning that is fool hardly attempting to lend a helping hand where one's services are apparently not required. Then I am reminded that I left the country in a hurry just because our political instability and economic hardships, my commitments to my family and extended family at home would suffer. I reply by saying that as soon as I got settled abroad, I would arrange for my family to join me. Other financial problems at home would be taken care of by my regular remittances. Would I then never think of going back home in future? Not until the situation in the country improved considerably, I would answer.&nbsp; And who did I expect to carry on with the task of national rehabilitation when the likes of me are all out of the country? Those who messed up in the country in the first place, I would argue. And so on. This dialogue of self has been going on for the last ten years or so, meanwhile, I am yet to leave the country.</p><p>&nbsp;When I wonder how many people share my kind of metal experience, I realize that we must be very few; For not many have the means of escape. Even among the elite who consider this possibility, the uncertainty of a future outside their fatherland intimidates. And so we all end up staying and stumbling.</p>"
+  },
+  {
+   "id": "jambpro_english_15728",
+   "question": "<p>To leave the country 'for good ' means leaving the country&nbsp;</p>",
+   "option": {
+    "a": "<p>Unexpectedly&nbsp;</p>",
+    "b": "<p>For better opportunities&nbsp;</p>",
+    "c": "<p>Permanently&nbsp;</p>",
+    "d": "<p>Now that things are not very good&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The phrase 'for good' in this context means to leave permanently or forever. The writer is discussing the idea of leaving his home country and not returning. It's a common English phrase that implies a finality to the action being taken.</font></span></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p>Whenever I have had to ask myself the question of why I have not left this country for good, many answers rush to my mind, each striving to be recognized as being the most cogent. I am reminded of the popular slogan that \" this country belongs to us all\", for which reason every Nigerian must join hands in trying to salvage it. I try to dismiss the argument by reasoning that is fool hardly attempt to lend a helping hand when one's services are apparently not required. Then I am reminded that I left the country in a hurry just because of our political instability and economic hardships; my commitments to my family and extended family at home would suffer. I replied by saying that as soon as I got settled abroad, I would arrange for my family to join me. Other financial problems at home would be taken care of by my regular remittances. Would I then never think of going back home in future? Not until the situation in the country improved considerably, I would answer.&nbsp; And who did I expect to carry on with the task of national rehabilitation when the likes of me are all out of the country? Those who messed up in the country in the first place, I would argue. And so on. This dialogue of self has been going on for the last ten years or so. Meanwhile, I am yet to leave the country.</p><p><br></p><p>&nbsp;When I wonder how many people share my kind of mental experience, I realize that we must be very few; For not many have the means of escape. Even among the elite who consider this possibility, the uncertainty of a future outside their fatherland intimidates them. And so we all end up staying and stumbling.</p>"
+  },
+  {
+   "id": "jambpro_english_15730",
+   "question": "<p>The last paragraph of the passage reveals that&nbsp;</p>",
+   "option": {
+    "a": "<p>The writer is a member of the elite alone indulges in this kind of thinking</p>",
+    "b": "<p>People in the country only end up arguing among themselves, while nobody does anything about the situation&nbsp;</p>",
+    "c": "<p>The majority of the citizens in the country do not possess the ability to argue the way the writer does&nbsp;</p>",
+    "d": "<p>Deciding to leave the country is as bad as deciding to stay&nbsp;</p>"
+   },
+   "answer": "a",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">In the last paragraph, the author talks about \"the elite who consider this possibility\" - this refers to the possibility of leaving the country. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The author acknowledges that many people in the country don't have the means or option to leave, and even among the </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">elites who do, the uncertainty of a future outside their homeland can be intimidating. This suggests that the internal debate the author is having is a privileged one, not shared by the majority.</font></span></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Whenever I have had to ask myself the question why I have not left this country for good, many answers rush to my mind, each striving to be recognized as being the most cogent. I am reminded of the popular slogan that \" this country belongs to us all\" , for which reason every Nigerian must join hands in trying to salvage it. I try to dismiss the argument by reasoning that is fool hardly attempting to lend a helping hand where one's services are apparently not required. Then I am reminded that I left the country in a hurry just because of our political instability and economic hardships, my commitments to my family and extended family at home would suffer. I reply by saying that as soon as I got settled abroad, I would arrange for my family to join me. Other financial problems at home would be taken care of by my regular remittances. Would I then never think of going back home in future? Not until the situation in the country improved considerably, I would answer.&nbsp; And who did I expect to carry on with the task of national rehabilitation when the likes of me are all out of the country? Those who messed up in the country in the first place, I would argue. And so on. This dialogue of self has been going on for the last ten years or so, meanwhile, I am yet to leave the country.</p><p style=\"letter-spacing: 0.7488px;\"><br></p><p style=\"letter-spacing: 0.7488px;\">&nbsp;When I wonder how many people share my kind of metal experience, I realize that we must be very few; For not many have the means of escape. Even among the elite who consider this possibility, the uncertainty of a future outside their fatherland intimidates. And so we all end up staying and stumbling.</p>"
+  },
+  {
+   "id": "jambpro_english_15731",
+   "question": "<p>The expression 'each striving to be recognized as being the most cogent' means each&nbsp;</p>",
+   "option": {
+    "a": "<p>Trying to prove its superiority&nbsp;</p>",
+    "b": "<p>Determined to prove that is the most acceptable&nbsp;</p>",
+    "c": "<p>Resolved not to be dislodged&nbsp;</p>",
+    "d": "<p>Attempting to show that it is the brightest&nbsp;</p>"
+   },
+   "answer": "b",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The phrase 'each striving to be recognized as being the most cogent' in this context means each answer or reason trying to show itself as the most logical, convincing, or acceptable. </font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The writer is showing that all the thoughts or reasons they come up with are vying for acceptance as the best explanation for why they haven't left the country.</font></span><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp;Whenever I have had to ask myself the question why I have not left this country for good, many answers rush to my mind, each striving to be recognized as being the most cogent. I am reminded of the popular slogan that \" this country belongs to us all\" , for which reason every Nigerian must join hands in trying to salvage it. </p><p style=\"letter-spacing: 0.7488px;\">&nbsp; &nbsp;I try to dismiss the argument by reasoning that is fool hardly attempting to lend a helping hand when one's services are apparently not required. Then I am reminded that I left the country in a hurry just because of our political instability and economic hardships, my commitments to my family and extended family at home would suffer. I reply by saying that as soon as I got settled abroad, I would arrange for my family to join me. Other financial problems at home would be taken care of by my regular remittances. </p><p style=\"letter-spacing: 0.7488px;\">&nbsp; Would I then never think of going back home in future? Not until the situation in the country improved considerably, I would answer.&nbsp; And who did I expect to carry on with the task of national rehabilitation when the likes of me are all out of the country? Those who messed up in the country in the first place, I would argue. And so on. This dialogue of self has been going on for the last ten years or so, meanwhile, I am yet to leave the country.</p><p style=\"letter-spacing: 0.7488px;\"><br></p><p style=\"letter-spacing: 0.7488px;\">&nbsp;When I wonder how many people share my kind of metal experience, I realize that we must be very few; For not many have the means of escape. Even among the elite who consider this possibility, the uncertainty of a future outside their fatherland intimidates. And so we all end up staying and stumbling.</p>"
+  },
+  {
+   "id": "jambpro_english_15732",
+   "question": "<p>The writer's posture as to who caused the problems in his country can be described as&nbsp;</p>",
+   "option": {
+    "a": "<p>Indifferent&nbsp;</p>",
+    "b": "<p>Unpatriotic&nbsp;</p>",
+    "c": "<p>Self-righteous</p>",
+    "d": "<p>Logical&nbsp;</p>"
+   },
+   "answer": "c",
+   "solution": "<p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\">The phrase 'each striving to be recognized as being the most cogent' in this context means each answer or reason trying to show itself as the most logical, convincing, or acceptable.</font></span></p><p><span style=\"font-family: Söhne, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, Ubuntu, Cantarell, &quot;Noto Sans&quot;, sans-serif, &quot;Helvetica Neue&quot;, Arial, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 24px; letter-spacing: normal; white-space-collapse: preserve;\"><font color=\"#ffffff\"> The writer is showing that all the thoughts or reasons they come up with are vying for acceptance as the best explanation for why they haven't left the country.</font></span><br></p>",
+   "image": null,
+   "examyear": "2019",
+   "subject": "english",
+   "section": "Read the passage and answer the question.\n\n<p style=\"letter-spacing: 0.7488px;\">Whenever I have had to ask myself the question of why I have not left this country for good, many answers rush to my mind, each striving to be recognized as being the most cogent. I am reminded of the popular slogan that \" this country belongs to us all\", for which reason every Nigerian must join hands in trying to salvage it.</p><p style=\"letter-spacing: 0.7488px;\"> I try to dismiss the argument by reasoning that fools hardly attempt to lend a helping hand where one's services are apparently not required. Then I am reminded that I left the country in a hurry just because of our political instability and economic hardships; my commitments to my family and extended family at home would suffer. I replied by saying that as soon as I got settled abroad, I would arrange for my family to join me.</p><p style=\"letter-spacing: 0.7488px;\">&nbsp;Other financial problems at home would be taken care of by my regular remittances. Would I then never think of going back home in future? Not until the situation in the country improved considerably, I would answer.&nbsp; And who did I expect to carry on with the task of national rehabilitation when the likes of me are all out of the country? Those who messed up in the country in the first place, I would argue. And so on. This dialogue of self has been going on for the last ten years or so. Meanwhile, I am yet to leave the country.</p><p style=\"letter-spacing: 0.7488px;\"><br></p><p style=\"letter-spacing: 0.7488px;\">&nbsp;When I wonder how many people share my kind of mental experience, I realize that we must be very few; For not many have the means of escape. Even among the elite who consider this possibility, the uncertainty of a future outside their fatherland intimidates them. And so we all end up staying and stumbling.</p>"
   }
  ]
 }

@@ -32,8 +32,10 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -55,7 +57,14 @@ fun ExamSetupScreen(
     launchError: String?,
     isLaunching: Boolean = false,
     onStartExam: (ExamMode, Boolean, List<String>, String) -> Unit,
-    onStartCustomExam: (Int, Int, List<String>, Boolean, String) -> Unit,
+    onStartCustomExam: (
+        englishCount: Int,
+        otherCount: Int,
+        timeMinutes: Int,
+        subjects: List<String>,
+        isPractice: Boolean,
+        examYear: String
+    ) -> Unit,
     onDismissError: () -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier
@@ -72,7 +81,7 @@ fun ExamSetupScreen(
     val subtitle = when (formatIndex) {
         0 -> "180 Questions • 120 Mins • English + 3 Electives • Answers hidden until submit"
         1 -> "Flexible test • Timed • English + 3 Electives • Answers at end"
-        else -> "Instant feedback • Choose any 1 to 4 subjects • Correct answers revealed per question"
+        else -> "Instant feedback • Choose any subjects • Correct answers revealed per question"
     }
 
     var selectedSubjects by remember(hubState.selectedSubjects) {
@@ -85,9 +94,13 @@ fun ExamSetupScreen(
         )
     }
 
-    var questionCount by remember { mutableStateOf(if (isFullUtme) 180 else 40) }
-    var timeMinutes by remember { mutableStateOf(if (isFullUtme) 120 else 60) }
-    var selectedExamYear by remember { mutableStateOf("AUTO") }
+    // Saveable so a rotation or recreation keeps the chosen parameters instead of
+    // silently resetting them to the format defaults.
+    // English is counted separately from the other subjects in Custom & Practice.
+    var englishCount by rememberSaveable { mutableIntStateOf(10) }
+    var otherCount by rememberSaveable { mutableIntStateOf(10) }
+    var timeMinutes by rememberSaveable { mutableIntStateOf(if (isFullUtme) 120 else 60) }
+    var selectedExamYear by rememberSaveable { mutableStateOf("AUTO") }
 
     Scaffold(
         topBar = {
@@ -242,7 +255,7 @@ fun ExamSetupScreen(
                             ) {
                                 rowYears.forEach { yr ->
                                     val isSelected = selectedExamYear == yr
-                                    val offlineCount = hubState.alocYearCounts[yr] ?: 0
+                                    val offlineCount = hubState.offlineYearCounts[yr] ?: 0
                                     val isOfflineReady = offlineCount > 0
                                     OutlinedButton(
                                         onClick = { selectedExamYear = yr },
@@ -317,28 +330,82 @@ fun ExamSetupScreen(
                             )
 
                             Column {
-                                Text("Number of Questions: $questionCount", style = MaterialTheme.typography.bodySmall)
+                                Text("Use of English Questions: $englishCount", style = MaterialTheme.typography.bodySmall)
                                 Spacer(modifier = Modifier.height(4.dp))
                                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
-                                    listOf(20, 40, 80, 160).forEach { cnt ->
-                                        if (questionCount == cnt) {
+                                    listOf(10, 20, 40, 60).forEach { cnt ->
+                                        if (englishCount == cnt) {
                                             Button(
-                                                onClick = { questionCount = cnt },
-                                                modifier = Modifier.weight(1f),
+                                                onClick = { englishCount = cnt },
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .testTag("english_count_preset_$cnt"),
                                                 contentPadding = PaddingValues(0.dp)
                                             ) {
                                                 Text("$cnt", style = MaterialTheme.typography.labelSmall)
                                             }
                                         } else {
                                             OutlinedButton(
-                                                onClick = { questionCount = cnt },
-                                                modifier = Modifier.weight(1f),
+                                                onClick = { englishCount = cnt },
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .testTag("english_count_preset_$cnt"),
                                                 contentPadding = PaddingValues(0.dp)
                                             ) {
                                                 Text("$cnt", style = MaterialTheme.typography.labelSmall)
                                             }
                                         }
                                     }
+                                }
+                            }
+
+                            Column {
+                                Text("Questions per Other Subject: $otherCount", style = MaterialTheme.typography.bodySmall)
+                                Spacer(modifier = Modifier.height(4.dp))
+                                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                                    listOf(5, 10, 20, 40).forEach { cnt ->
+                                        if (otherCount == cnt) {
+                                            Button(
+                                                onClick = { otherCount = cnt },
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .testTag("other_count_preset_$cnt"),
+                                                contentPadding = PaddingValues(0.dp)
+                                            ) {
+                                                Text("$cnt", style = MaterialTheme.typography.labelSmall)
+                                            }
+                                        } else {
+                                            OutlinedButton(
+                                                onClick = { otherCount = cnt },
+                                                modifier = Modifier
+                                                    .weight(1f)
+                                                    .testTag("other_count_preset_$cnt"),
+                                                contentPadding = PaddingValues(0.dp)
+                                            ) {
+                                                Text("$cnt", style = MaterialTheme.typography.labelSmall)
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            val englishSelected = selectedSubjects.contains(JambSubject.ENGLISH.slug)
+                            val otherSubjectCount = selectedSubjects.count { it != JambSubject.ENGLISH.slug }
+                            val totalQuestions =
+                                (if (englishSelected) englishCount else 0) + otherCount * otherSubjectCount
+                            Column {
+                                Text(
+                                    text = "Total questions: $totalQuestions",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    color = MaterialTheme.colorScheme.primary,
+                                    fontWeight = FontWeight.Bold
+                                )
+                                if (!englishSelected) {
+                                    Text(
+                                        text = "English is not selected, so the English count is not used.",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                                    )
                                 }
                             }
 
@@ -385,7 +452,7 @@ fun ExamSetupScreen(
                         if (isFullUtme) {
                             onStartExam(ExamMode.FULL_UTME, false, selectedSubjects, selectedExamYear)
                         } else {
-                            onStartCustomExam(questionCount, timeMinutes, selectedSubjects, isPractice, selectedExamYear)
+                            onStartCustomExam(englishCount, otherCount, timeMinutes, selectedSubjects, isPractice, selectedExamYear)
                         }
                     },
                     enabled = !isLaunching,
@@ -409,7 +476,7 @@ fun ExamSetupScreen(
                             text = if (selectedExamYear == "AUTO") {
                                 "Preparing your exam..."
                             } else {
-                                "Downloading $selectedExamYear questions..."
+                                "Preparing $selectedExamYear questions..."
                             },
                             style = MaterialTheme.typography.titleMedium
                         )
@@ -424,13 +491,13 @@ fun ExamSetupScreen(
                 }
 
                 if (selectedExamYear != "AUTO") {
-                    val cached = hubState.alocYearCounts[selectedExamYear] ?: 0
+                    val cached = hubState.offlineYearCounts[selectedExamYear] ?: 0
                     Spacer(modifier = Modifier.height(6.dp))
                     Text(
                         text = if (cached > 0) {
                             "Offline Ready • $cached questions cached on this device"
                         } else {
-                            "Not downloaded yet — it will be fetched from ALOC on start"
+                            "Not cached yet — Auto-Mix will use all cached years"
                         },
                         style = MaterialTheme.typography.labelSmall,
                         color = if (cached > 0) {

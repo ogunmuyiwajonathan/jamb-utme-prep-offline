@@ -1,0 +1,600 @@
+{
+ "subject": "government",
+ "year": 2001,
+ "fetchedAt": "2026-12-23T12:15:39.871423+00:00",
+ "count": 37,
+ "data": [
+  {
+   "id": "jambpro_government_41622",
+   "question": "<p>Which of the following is true of a parliamentary system of government?</p>",
+   "option": {
+    "a": "<p>Clear separation of government organs.</p>",
+    "b": "<p>Strict operation of bicameral legislature.</p>",
+    "c": "<p>Removal of government by impeachment.</p>",
+    "d": "<p>Adherence to majority rule.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>In a parliamentary system, the government stays in power only if it has support from the majority in parliament.</p><p>That is why majority rule is very important there.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41623",
+   "question": "<p>The central decision-making organ of a confederation is made up of</p>",
+   "option": {
+    "a": "<p>Technocrats appointed by the units</p>",
+    "b": "<p>Politicians elected from the confederal constituencies</p>",
+    "c": "<p>Politicians nominated by the government of member states</p>",
+    "d": "<p>Representatives of pressure groups.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>In a confederation, the member states remain very powerful and send their own delegates to the central body.</p><p>So the central organ is made up of representatives chosen by each member government, not directly elected by one national vote.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41625",
+   "question": "<p>Where the constitution is supreme, unconstitutional acts of the executive and the legislature can be checked by the courts through</p>",
+   "option": {
+    "a": "<p>Recall</p>",
+    "b": "<p>Judicial review</p>",
+    "c": "<p>Vote of no confidence&nbsp;</p>",
+    "d": "<p>Impeachment</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Judicial review is when courts check whether a law or action follows the constitution.</p><p>If it breaks the constitution, the court can cancel it or declare it invalid.</p><p>Recall, vote of no confidence, and impeachment are political actions, not court checks.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41628",
+   "question": "<p>The standing committee of a legislature is one</p>",
+   "option": {
+    "a": "<p>Whose member stand while deliberating</p>",
+    "b": "<p>That has statutory responsibilities</p>",
+    "c": "<p>That perform adhoc functions</p>",
+    "d": "<p>That has legislators as members</p>"
+   },
+   "answer": "b",
+   "solution": "<p>A standing committee is a permanent committee that exists all the time in the legislature.</p><p>It has official duties given to it by the rules or law, not temporary tasks.</p><p>So it is not about standing up, ad hoc work, or just “having legislators” because most committees have legislators.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41647",
+   "question": "<p>Power differs from influence in that it is</p>",
+   "option": {
+    "a": "<p>Persuasive while influence is directive</p>",
+    "b": "<p>Coercive while influence is harmfu</p>",
+    "c": "<p>Coercive while influence is persuasive</p>",
+    "d": "<p>Arrogant while influence is corruptive</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Power can force someone to do something, even if they do not want to.</p><p>Influence is more about convincing.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41651",
+   "question": "<p>The central point of capitalism, as expounded by Karl Marx, is that</p>",
+   "option": {
+    "a": "<p>Capitalist profit is the surplus value obtained from workers labour</p>",
+    "b": "<p>Workers are inherently incapable of being owners of their labour</p>",
+    "c": "<p>Capitalists shall always increase worker earning capacity through wages</p>",
+    "d": "<p>Capitslists shall always readily consent to workers welfare demands.</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Karl Marx said workers create value by working.</p><p>He said capitalists pay workers less than the value they produce.</p><p>The extra value kept by the capitalist is called surplus value, and that is profit.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41652",
+   "question": "<p>A constitution that requires a plebiscite or a referendum to be amended is</p>",
+   "option": {
+    "a": "<p>Rigid</p>",
+    "b": "<p>Unwritten</p>",
+    "c": "<p>Flexible</p>",
+    "d": "<p>Written</p>"
+   },
+   "answer": "a",
+   "solution": "<p>A rigid constitution is hard to change.</p><p>It often needs a special process like a referendum or plebiscite.</p><p>A flexible constitution is easier to amend without those extra steps.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41659",
+   "question": "<p>When a bill passed by the legislature is vetoed by the executive, the action underscores the principle</p>",
+   "option": {
+    "a": "<p>Probity and accountability</p>",
+    "b": "<p>Separation of powers</p>",
+    "c": "<p>Collective responsibility</p>",
+    "d": "<p>Checks and balances</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A veto is a way for the executive to stop or delay a law from the legislature.</p><p>This prevents one arm of government from having all the power.</p><p>It shows how each branch can control the others to keep balance.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41663",
+   "question": "<p>One of the advantages of a bicameral over a unicameral legislature is that it</p>",
+   "option": {
+    "a": "<p>Is cheap to maintain</p>",
+    "b": "<p>Promotes social equality</p>",
+    "c": "<p>Takes less time for the bills to be passed</p>",
+    "d": "<p>Prevents the passage of ill-considered bills</p>"
+   },
+   "answer": "d",
+   "solution": "<p>A bicameral legislature has two chambers that check each other.</p><p>A bill is reviewed twice, so mistakes can be caught.</p><p>This makes it harder for a rushed or bad bill to pass.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41665",
+   "question": "<p>The fundamental rights of citizens include rights to</p>",
+   "option": {
+    "a": "<p>Free education, employment and freedom of thought</p>",
+    "b": "<p>Life, speech and association</p>",
+    "c": "<p>Life, liberty and property</p>",
+    "d": "<p>Association, property and social security</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Fundamental rights usually include the right to life.</p><p>They also include freedom of speech and freedom to join groups.</p><p>The other options include things that are not always listed as fundamental rights in many constitutions.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41678",
+   "question": "<p>A major function of the warrant chiefs was to</p>",
+   "option": {
+    "a": "<p>Prevent tribal wars</p>",
+    "b": "<p>Supervise native courts and markets</p>",
+    "c": "<p>Stop ritual killings</p>",
+    "d": "<p>Take charge of local administration.</p>"
+   },
+   "answer": "d",
+   "solution": "<p>Warrant chiefs were appointed by the British to run local areas for them.</p><p>They helped to enforce British rules, collect taxes, and keep order.</p><p>They also worked with native courts, but their main job was leading local administration for the colonial government</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41679",
+   "question": "<p>The method used by the British to facilitate the administration of Southern Nigeria was</p>",
+   "option": {
+    "a": "<p>Persuasion</p>",
+    "b": "<p>Dialogue</p>",
+    "c": "<p>Divide and rule</p>",
+    "d": "<p>Trade Association</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The British used divide and rule by separating groups and controlling them in parts.</p><p>This made it harder for the people to unite against them.</p><p>It helped the British manage Southern Nigeria more easily.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41685",
+   "question": "<p>The political neutrality of civil servants implies that they</p>",
+   "option": {
+    "a": "<p>Are not allowed to join any organisation or group</p>",
+    "b": "<p>Have no dealings with politicians</p>",
+    "c": "<p>Are not allowed to be involved in partisan politics</p>",
+    "d": "<p>Are not allowed to vote</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Political neutrality means civil servants should not take sides in party politics.</p><p>They should serve any government in power fairly.</p><p>They can still vote, but they should not campaign for parties while doing their job.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41688",
+   "question": "<p>Public opinion is a view that is</p>",
+   "option": {
+    "a": "<p>Held by the majority</p>",
+    "b": "<p>Active in the public realm</p>",
+    "c": "<p>Widely publicized</p>",
+    "d": "<p>No longer a secret</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Public opinion means what most people in a society think about an issue.</p><p>It is like the general view of the public.</p><p>It does not have to be widely publicized to still be the majority view.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41690",
+   "question": "<p>Associational interest groups are organized to</p>",
+   "option": {
+    "a": "<p>Further the interest of members</p>",
+    "b": "<p>Specifically lobby the government</p>",
+    "c": "<p>Support the government</p>",
+    "d": "<p>Achieve goals affecting other associations</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Associational interest groups are formed by people with the same interest.</p><p>They work to protect and promote what their members need.</p><p>For example, a teachers’ union fights for better pay and working conditions for teachers.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41695",
+   "question": "<p>The equivalent of the commissioner at the local government level is the</p>",
+   "option": {
+    "a": "<p>Executive chairman</p>",
+    "b": "<p>Secretary</p>",
+    "c": "<p>Councilor</p>",
+    "d": "<p>Supervisory councilor</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Executive Chairman is the head of the local government.</p><p>They are responsible for overseeing local government affairs.</p><p>This role is similar to that of a commissioner in the state or federal government.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41700",
+   "question": "<p>Before Nigeria became a republic, the highest body charged with the administrator of justice was the</p>",
+   "option": {
+    "a": "<p>Privy council</p>",
+    "b": "<p>High court</p>",
+    "c": "<p>Supreme court</p>",
+    "d": "<p>Court of appeal</p>"
+   },
+   "answer": "a",
+   "solution": "<p>Before Nigeria became a republic, the Privy Council in the United Kingdom was the highest court for Nigerian cases.</p><p>It acted as the final court of appeal.</p><p>The Supreme Court of Nigeria was established after Nigeria became a republic in 1963.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41702",
+   "question": "<p>Under the 1963 constitution, items not listed in the exclusive and concurrent list were within the exclusive competence of the</p>",
+   "option": {
+    "a": "<p>Executive</p>",
+    "b": "<p>Federal parliament</p>",
+    "c": "<p>Regional legislatures</p>",
+    "d": "<p>Judiciary</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Under the 1963 constitution, anything not in the exclusive or concurrent list was left to the regional legislatures.</p><p>This meant that the regions had the power to make laws on matters not covered by the federal government.</p><p>It helped balance power between the central and regional governments.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41706",
+   "question": "<p>Which of these constitutions recognized local government as a third tier of government in Nigeria?</p>",
+   "option": {
+    "a": "<p>1946 Constitution</p>",
+    "b": "<p>1960 Constitution</p>",
+    "c": "<p>1963 Constitution</p>",
+    "d": "<p>1979 Constitution</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The 1979 Constitution recognized local government as the third tier of government in Nigeria.</p><p>This was an important development in Nigeria's governance system.</p><p>It gave local governments a constitutional role alongside the federal and state governments.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41707",
+   "question": "<p>The central legislature of Nigeria became bicameral in</p>",
+   "option": {
+    "a": "<p>1960</p>",
+    "b": "<p>1951</p>",
+    "c": "<p>1959</p>",
+    "d": "<p>1963</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In 1951, Nigeria’s central legislature became bicameral.</p><p>This meant it had two chambers: the House of Representatives and the Senate.</p><p>It was part of constitutional reforms to prepare for independence.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41721",
+   "question": "<p>The Nigerian Youth Movement collapsed as the result of</p>",
+   "option": {
+    "a": "<p>Its failure to win election</p>",
+    "b": "<p>Shortage of funds to run its affairs</p>",
+    "c": "<p>The harassment of its leadership by government</p>",
+    "d": "<p>The breakup of its leadership</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The Nigerian Youth Movement collapsed because of divisions within its leadership.</p><p>These divisions led to disagreements and weakened the group.</p><p>As a result, it could no longer effectively function as a political force.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41723",
+   "question": "<p>The first restructure of the Nigerian Federation took place with the</p>",
+   "option": {
+    "a": "<p>Creation of mid-west Region in 1963</p>",
+    "b": "<p>Abolition of federalism in 1966</p>",
+    "c": "<p>Military counter-coup in 1966</p>",
+    "d": "<p>Creation of states in 1967</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The first major restructure of the Nigerian Federation happened when states were created in 1967.</p><p>This divided the country into 12 states, changing the structure of the federation.</p><p>It marked a shift from regions to states, which has continued in the country's development.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41731",
+   "question": "<p>The most remarkable legacy of the 1976 Local Government Reform in Nigeria was the introduction of</p>",
+   "option": {
+    "a": "<p>The office of sole administrators</p>",
+    "b": "<p>Caretaker management committees</p>",
+    "c": "<p>Uniformity in structure and functions</p>",
+    "d": "<p>The third tier of government.</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The 1976 Local Government Reform aimed to standardize local governments across Nigeria.</p><p>It created a uniform structure and similar functions for local governments.</p><p>This made local government operations more consistent across the country.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41734",
+   "question": "<p>The major factor that influenced the formulation of Nigerian foreign policy in the First Republic was</p>",
+   "option": {
+    "a": "<p>Geographical location</p>",
+    "b": "<p>The colonial legacy</p>",
+    "c": "<p>Economic consideration</p>",
+    "d": "<p>The parliamentary system</p>"
+   },
+   "answer": "b",
+   "solution": "<p>The colonial legacy played a big role in shaping Nigeria's foreign policy after independence.</p><p>Many of Nigeria's foreign policy decisions were influenced by its history under British rule.</p><p>This included aligning with other former colonies and maintaining relations with the British Commonwealth.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41736",
+   "question": "<p>The Barclay's Bank and the British Petroleum Company in Nigeria were nationalised in the late 1970's for transacting business with</p>",
+   "option": {
+    "a": "<p>France</p>",
+    "b": "<p>South Africa</p>",
+    "c": "<p>Portugal</p>",
+    "d": "<p>Libya</p>"
+   },
+   "answer": "c",
+   "solution": "<p>The nationalization of Barclays Bank and British Petroleum was due to their dealings with Portugal during the colonial era.</p><p>This was in protest against Portugal’s actions in its African colonies, like Angola.</p><p>Nigeria sought to distance itself from supporting Portugal during its colonial rule.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41741",
+   "question": "<p>South-South cooperation is a major policy plan on which Nigeria bases her relations with</p>",
+   "option": {
+    "a": "<p>Developed countries</p>",
+    "b": "<p>Countries of the southern hemisphere</p>",
+    "c": "<p>Developing countries</p>",
+    "d": "<p>Mmber countries of OAU</p>"
+   },
+   "answer": "c",
+   "solution": "<p>South-South cooperation means countries that are still developing working together.</p><p>They share ideas, trade, and support each other to grow faster.</p><p>It is not mainly about rich developed countries or only Organisation of African Unity members.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41746",
+   "question": "<p>The first Nigerian Permanent Representative to the United Nations was</p>",
+   "option": {
+    "a": "<p>Alhaji Yusuf Maitama Sule</p>",
+    "b": "<p>General Joseph Garba</p>",
+    "c": "<p>Professor Ibrahim Gambari</p>",
+    "d": "<p>Chief Samuel Adebo</p>"
+   },
+   "answer": "d",
+   "solution": "<p>He was Nigeria’s first Permanent Representative to the United Nations.</p><p>He started that role around the time Nigeria became independent.</p><p>The first person to hold that UN position for Nigeria was Chief Samuel Adebo.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41749",
+   "question": "<p>In 1981, Nigeria participated in an Organization of African Unity peace-keeping force to replace Libyan forces in</p>",
+   "option": {
+    "a": "<p>Somalia</p>",
+    "b": "<p>Chad</p>",
+    "c": "<p>Ethiopia</p>",
+    "d": "<p>Zaire</p>"
+   },
+   "answer": "b",
+   "solution": "<p>In 1981, the Organisation of African Unity planned a peacekeeping force to replace Libyan troops in Chad.</p><p>Nigeria was one of the countries that contributed troops to that mission.</p><p>The place where Libyan forces were to be replaced was Chad.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41758",
+   "question": "<p>Nigeria's departure from pro-west policy during the Murtala Muhammed regime was as a result of</p>",
+   "option": {
+    "a": "<p>The economic interest of the West in Nigeria</p>",
+    "b": "<p>Nigeria's increased international influence</p>",
+    "c": "<p>The growing trade between Nigeria and the East</p>",
+    "d": "<p>Nigeria's concern for decolonization in Africa</p>"
+   },
+   "answer": "d",
+   "solution": "<p>During the Murtala Muhammed regime, Nigeria shifted its foreign policy to focus on supporting African liberation movements and decolonization efforts.</p><p>It distanced itself from pro-Western policies. </p><p>This change reflected Nigeria's commitment to African solidarity and anti-colonial causes.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41764",
+   "question": "<p>Which of the following is the function of the Council of the Ministers of the O.A.U</p>",
+   "option": {
+    "a": "<p>Cordinating of the general policy of the organization</p>",
+    "b": "<p>Directing the finances of the organization</p>",
+    "c": "<p>Preparing the agenda of the organization's meetings</p>",
+    "d": "<p>Reviewing the functions and activities of other organs of the organizations</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The Council of Ministers of the OAU (Organization of African Unity) was responsible for coordinating the overall policy of the organization.</p><p>This body made decisions on issues affecting the entire organization and its member states.</p><p>It helped guide the direction of the OAU's activities and initiatives.</p><p>The Council of Ministers played a key role in shaping the policy agenda for the organization.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_41766",
+   "question": "<p>The major demand of the Third World countries on the United Nations in recent times is the</p>",
+   "option": {
+    "a": "<p>Expansion of the permanent membership of the security Council</p>",
+    "b": "<p>Post of the Secretary-General of the organization</p>",
+    "c": "<p>Withdrawal of the veto power from the security council</p>",
+    "d": "<p>Enforcement of resolutions on the super powers</p>"
+   },
+   "answer": "a",
+   "solution": "<p>In recent years, many Third World countries have called for the expansion of the Security Council's permanent membership.</p><p>They argue that this would make the Council more representative of the world's current political realities.</p><p>This demand aims to give more influence to countries in Africa, Asia, and Latin America.</p><p>The goal is to ensure that the Security Council better reflects global power dynamics.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48192",
+   "question": "<p>The western zone of the Sokoto caliphate was administered from</p>",
+   "option": {
+    "a": "<p>Kebbi</p>",
+    "b": "<p>Ilorin</p>",
+    "c": "<p>Bida</p>",
+    "d": "<p>Gwandu</p>"
+   },
+   "answer": "d",
+   "solution": "<p>The western zone of the Sokoto Caliphate was controlled from Gwandu.</p><p>This made Gwandu the main headquarters in that area.</p><p>It served as the administrative center of the western zone.</p><p>Other places like Kebbi, Ilorin, and Bida were not the main center.</p><p>Gwandu remained the key location for western administration.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48194",
+   "question": "<p>The president of Nigeria is advised on the sovereignty and territorial integrity of the country by the</p>",
+   "option": {
+    "a": "<p>National Security Council</p>",
+    "b": "<p>National Defense Council</p>",
+    "c": "<p>Council of state</p>",
+    "d": "<p>Federal Executive Council</p>"
+   },
+   "answer": "a",
+   "solution": "<p>The National Security Council advises the president on matters of national security.</p><p>This includes issues related to sovereignty and territorial integrity.</p><p>It helps guide the president on protecting the country's security.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48196",
+   "question": "<p>The main source of financing local government in Nigeria is</p>",
+   "option": {
+    "a": "<p>Internal revenue generation</p>",
+    "b": "<p>Statutory revenue allocation</p>",
+    "c": "<p>Special state grants</p>",
+    "d": "<p>Grants-in-aid</p>"
+   },
+   "answer": "b",
+   "solution": "<p>Most local governments get their biggest money from the federation account.</p><p>This money is shared to them by law, so it is called statutory allocation.</p><p>Internal revenue is important, but it is usually smaller than the allocation.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48198",
+   "question": "<p>A major feature of authoritarianism is that government is</p>",
+   "option": {
+    "a": "<p>Consensual</p>",
+    "b": "<p>Personalized</p>",
+    "c": "<p>Centralized</p>",
+    "d": "<p>Decentralized</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Authoritarianism means power is held by a small group or one leader.</p><p>Decisions are made at the top and everyone else must follow.</p><p>The government is mainly controlled from the center, not shared widely.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48202",
+   "question": "<p>An important function of a constitution is that it</p>",
+   "option": {
+    "a": "<p>Provide a framework for the study of government</p>",
+    "b": "<p>Facilities cross-fertilization of ideas of governance</p>",
+    "c": "<p>Serves as the fountain head of authority for the exercise of power</p>",
+    "d": "<p>Promotes citizen participation in government and administration</p>"
+   },
+   "answer": "c",
+   "solution": "<p>A constitution is the main law that gives government its legal power.</p><p>It shows who can rule and what they are allowed to do.</p><p>Without it, government power would have no clear legal source.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  },
+  {
+   "id": "jambpro_government_48203",
+   "question": "<p>The manipulation of boundaries of constituencies in order to win more seats is called</p>",
+   "option": {
+    "a": "<p>Devolution</p>",
+    "b": "<p>Rigging</p>",
+    "c": "<p>Gerrymandering</p>",
+    "d": "<p>Delimitation</p>"
+   },
+   "answer": "c",
+   "solution": "<p>Gerrymandering means drawing constituency boundaries in a tricky way.</p><p>It is done to help a party win more seats than it should.</p><p>It is about changing map lines to gain political advantage.</p>",
+   "image": null,
+   "examyear": "2001",
+   "subject": "government",
+   "section": ""
+  }
+ ]
+}

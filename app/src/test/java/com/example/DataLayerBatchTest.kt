@@ -497,25 +497,28 @@ class DataLayerBatchTest {
                 .associateBy { it.getString("questionId") }
             val q1Flag = flagsById.getValue(q1.id)
             assertEquals(
-                setOf("questionId", "subject", "topic", "year", "questionHtml"),
+                setOf("questionId", "subject", "topic", "year", "questionHtml", "flaggedAt"),
                 q1Flag.keys().asSequence().toSet()
             )
             assertEquals("english", q1Flag.getString("subject"))
             assertEquals("Concord", q1Flag.getString("topic"))
             assertEquals("2023", q1Flag.getString("year"))
             assertEquals(q1.questionHtml, q1Flag.getString("questionHtml"))
+            assertEquals(100L, q1Flag.getLong("flaggedAt"))
 
             val deletedFlag = flagsById.getValue(deleted.id)
             assertEquals("biology", deletedFlag.getString("subject"))
             assertEquals("Genetics", deletedFlag.getString("topic"))
             assertEquals("", deletedFlag.getString("year"))
             assertEquals("", deletedFlag.getString("questionHtml"))
+            assertTrue(deletedFlag.getLong("flaggedAt") > 0L)
 
             val ghostFlag = flagsById.getValue("ghost_q")
             assertEquals("chemistry", ghostFlag.getString("subject"))
             assertEquals("Gas Laws", ghostFlag.getString("topic"))
             assertEquals("", ghostFlag.getString("year"))
             assertEquals("", ghostFlag.getString("questionHtml"))
+            assertEquals(999L, ghostFlag.getLong("flaggedAt"))
 
             val reportsArray = root.getJSONArray("reports")
             assertEquals(2, reportsArray.length())

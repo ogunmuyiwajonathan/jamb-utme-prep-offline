@@ -841,6 +841,7 @@ class StudyRepository(
                     put("topic", question?.topic ?: row.topic)
                     put("year", question?.year ?: "")
                     put("questionHtml", question?.questionHtml ?: "")
+                    put("flaggedAt", row.flaggedAt)
                 }
             )
         }

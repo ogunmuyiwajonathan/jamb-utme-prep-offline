@@ -96,7 +96,12 @@ class UserPreferencesRepository(private val context: Context) {
         val REMINDER_INACTIVITY_NOTIFIED_EPOCH_DAY = longPreferencesKey("reminder_inactivity_notified_epoch_day")
         val LAST_ACTIVE_EPOCH_MILLIS = longPreferencesKey("last_active_epoch_millis")
         val PLAN_PROGRESS = stringPreferencesKey("plan_progress")
+        // Local epoch day the 16-week study plan was started; -1 = not started yet.
+        val PLAN_START_EPOCH_DAY = longPreferencesKey("plan_start_epoch_day")
         val FLASHCARD_INTERVALS = stringPreferencesKey("flashcard_intervals")
+
+        // Local epoch day of the last one-day sprint streak repair; -1 = never repaired.
+        val LAST_SPRINT_REPAIR_EPOCH_DAY = longPreferencesKey("last_sprint_repair_epoch_day")
     }
 
     data class ReminderSettings(
@@ -217,6 +222,37 @@ class UserPreferencesRepository(private val context: Context) {
             .mapNotNull { it.trim().toIntOrNull() }
             .filter { it in 1..16 }
             .toSet()
+    }
+
+    /** Local epoch day the 16-week study plan started, or -1 when not started. */
+    val planStartEpochDay: Flow<Long> = preferencesFlow.map { prefs ->
+        prefs[Keys.PLAN_START_EPOCH_DAY] ?: -1L
+    }
+
+    /**
+     * Sets the plan start day to today only when it was never set (< 0).
+     * Existing week progress is left untouched.
+     */
+    suspend fun startStudyPlan(nowMillis: Long = System.currentTimeMillis()) {
+        val today = currentLocalEpochDay(nowMillis)
+        context.dataStore.edit { prefs ->
+            val existing = prefs[Keys.PLAN_START_EPOCH_DAY] ?: -1L
+            if (existing < 0L) {
+                prefs[Keys.PLAN_START_EPOCH_DAY] = today
+            }
+        }
+    }
+
+    /**
+     * Restarts the 16-week plan: clears completed-week progress and sets the start
+     * day to today in one atomic DataStore edit.
+     */
+    suspend fun restartStudyPlan(nowMillis: Long = System.currentTimeMillis()) {
+        val today = currentLocalEpochDay(nowMillis)
+        context.dataStore.edit { prefs ->
+            prefs.remove(Keys.PLAN_PROGRESS)
+            prefs[Keys.PLAN_START_EPOCH_DAY] = today
+        }
     }
 
     suspend fun saveReminderSettings(settings: ReminderSettings) {
@@ -508,7 +544,13 @@ class UserPreferencesRepository(private val context: Context) {
         }
     }
 
-    /** Records a finished daily sprint and returns the new consecutive-day count. */
+    /**
+     * Records a finished daily sprint and returns the new consecutive-day count.
+     *
+     * One missed day (previous sprint exactly two days ago) can be repaired once
+     * every 7 days, keeping the streak alive as prev + 1. Larger gaps reset to 1,
+     * and recording twice on the same day never double-increments.
+     */
     suspend fun recordSprintCompleted(nowMillis: Long = System.currentTimeMillis()): Int {
         val today = currentLocalEpochDay(nowMillis)
         var newStreak = 1
@@ -516,10 +558,20 @@ class UserPreferencesRepository(private val context: Context) {
             val previousDay = prefs[Keys.LAST_SPRINT_EPOCH_DAY] ?: -1L
             val previousStreak = prefs[Keys.STREAK_CURRENT] ?: 0
             val longest = prefs[Keys.STREAK_LONGEST] ?: 0
+            val lastRepairDay = prefs[Keys.LAST_SPRINT_REPAIR_EPOCH_DAY] ?: -1L
+            val repairEligible = lastRepairDay < 0L || today - lastRepairDay >= 7L
+            var didRepair = false
             newStreak = when {
                 previousDay == today -> maxOf(previousStreak, 1)
                 previousDay == today - 1L -> previousStreak + 1
+                previousDay == today - 2L && previousStreak > 0 && repairEligible -> {
+                    didRepair = true
+                    previousStreak + 1
+                }
                 else -> 1
+            }
+            if (didRepair) {
+                prefs[Keys.LAST_SPRINT_REPAIR_EPOCH_DAY] = today
             }
             prefs[Keys.LAST_SPRINT_EPOCH_DAY] = today
             prefs[Keys.STREAK_CURRENT] = newStreak

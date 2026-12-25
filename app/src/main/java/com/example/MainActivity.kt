@@ -303,7 +303,9 @@ fun NaijaPrepApp(
                 context = context,
                 questionDao = db.questionDao(),
                 prefsRepo = prefsRepo
-            )
+            ),
+            flagDao = db.flagDao(),
+            reportDao = db.questionReportDao()
         )
     }
 

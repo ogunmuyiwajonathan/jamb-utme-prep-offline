@@ -15,11 +15,15 @@ import com.example.data.local.BookmarkedQuestionEntity
 import com.example.data.local.CachedAiExplanationEntity
 import com.example.data.local.ExamHistoryDao
 import com.example.data.local.ExamHistoryEntity
+import com.example.data.local.FlaggedQuestionDao
+import com.example.data.local.FlaggedQuestionEntity
 import com.example.data.local.MistakeDao
 import com.example.data.local.MistakeEntryEntity
 import com.example.data.local.MistakeWithQuestion
 import com.example.data.local.QuestionDao
 import com.example.data.local.QuestionEntity
+import com.example.data.local.QuestionReportDao
+import com.example.data.local.QuestionReportEntity
 import com.example.data.local.StarterQuestionSeeder
 import com.example.data.local.SubjectCountTuple
 import com.example.data.local.TopicLessonDao
@@ -30,6 +34,8 @@ import com.example.data.model.AiProvider
 import com.example.data.model.AiProviderConfig
 import com.example.data.model.ExamMode
 import com.example.data.model.JambSubject
+import com.example.data.model.QuestionSearchFilters
+import com.example.data.model.QuestionSearchPage
 import com.example.data.model.StudyStreakInfo
 import com.example.data.model.SubjectScoreSummary
 import com.example.data.model.ThemeMode
@@ -39,6 +45,7 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
@@ -63,7 +70,9 @@ class StudyRepository(
     private val topicLessonDao: TopicLessonDao,
     private val prefsRepo: UserPreferencesRepository,
     val aiTutorRepository: AiTutorRepository,
-    private val bundledImporter: BundledAlocImporter? = null
+    private val bundledImporter: BundledAlocImporter? = null,
+    private val flagDao: FlaggedQuestionDao? = null,
+    private val reportDao: QuestionReportDao? = null
 ) {
     val selectedSubjects: Flow<List<String>> = prefsRepo.selectedSubjects
     val preferredExamMode: Flow<ExamMode> = prefsRepo.preferredExamMode
@@ -72,6 +81,7 @@ class StudyRepository(
     val masteredTopics: Flow<Set<String>> = prefsRepo.masteredTopics
     val reminderSettings: Flow<UserPreferencesRepository.ReminderSettings> = prefsRepo.reminderSettings
     val planProgress: Flow<Set<Int>> = prefsRepo.planProgress
+    val planStartEpochDay: Flow<Long> = prefsRepo.planStartEpochDay
     val aiProviderConfig: Flow<AiProviderConfig> = prefsRepo.aiProviderConfig
     val useCustomAiKeys: Flow<Boolean> = prefsRepo.useCustomAiKeys
     val pomodoroFocusEnabled: Flow<Boolean> = prefsRepo.pomodoroFocusEnabled
@@ -99,10 +109,19 @@ class StudyRepository(
     val bookmarks: Flow<List<BookmarkedQuestionEntity>> = bookmarkDao.observeBookmarks()
     val bookmarkCount: Flow<Int> = bookmarkDao.observeBookmarkCount()
     val sprintInfo: Flow<UserPreferencesRepository.SprintInfo> = prefsRepo.sprintInfo
+    val flaggedIds: Flow<Set<String>> =
+        (flagDao?.observeFlagged() ?: flowOf(emptyList<FlaggedQuestionEntity>()))
+            .map { rows -> rows.map { it.questionId }.toSet() }
+    val flaggedCount: Flow<Int> = flagDao?.observeFlaggedCount() ?: flowOf(0)
+    val reports: Flow<List<QuestionReportEntity>> =
+        reportDao?.observeReports() ?: flowOf(emptyList())
 
     companion object {
         /** Bump when the cleanup rules change so the scan re-runs once on next launch. */
         private const val ALOC_CLEANUP_POLICY_VERSION = "cleanup-v1"
+
+        /** Upper bound fetched before shuffling diagram practice questions. */
+        private const val DIAGRAM_FETCH_CAP = 200
 
         /** Parsed offline question lists, reused when switching subjects/topics. */
         private val parsedOfflineCache = ConcurrentHashMap<String, List<QuestionEntity>>()
@@ -724,6 +743,135 @@ class StudyRepository(
         return questionDao.getQuestionsByIds(ids)
     }
 
+    // ---- Flagged questions ----
+
+    /** Toggles the persistent flag for [question] and returns the new flagged state. */
+    suspend fun toggleFlag(question: QuestionEntity): Boolean {
+        val dao = flagDao ?: return false
+        return if (dao.isFlagged(question.id)) {
+            dao.remove(question.id)
+            false
+        } else {
+            dao.upsert(
+                FlaggedQuestionEntity(
+                    questionId = question.id,
+                    subject = question.subject,
+                    topic = question.topic
+                )
+            )
+            true
+        }
+    }
+
+    suspend fun setQuestionFlagged(question: QuestionEntity, flagged: Boolean) {
+        val dao = flagDao ?: return
+        if (flagged) {
+            dao.upsert(
+                FlaggedQuestionEntity(
+                    questionId = question.id,
+                    subject = question.subject,
+                    topic = question.topic
+                )
+            )
+        } else {
+            dao.remove(question.id)
+        }
+    }
+
+    suspend fun isQuestionFlagged(questionId: String): Boolean =
+        flagDao?.isFlagged(questionId) ?: false
+
+    /** Usable flagged questions, newest flagged first, optionally scoped to one subject. */
+    suspend fun getFlaggedQuestions(subjectFilter: String? = null): List<QuestionEntity> {
+        val dao = flagDao ?: return emptyList()
+        val subject = subjectFilter?.trim()?.lowercase().orEmpty()
+        val rows = dao.getFlaggedOnce(subject)
+        if (rows.isEmpty()) return emptyList()
+        val byId = questionDao.getQuestionsByIds(rows.map { it.questionId }).associateBy { it.id }
+        return rows.mapNotNull { byId[it.questionId] }
+    }
+
+    // ---- Question reports ----
+
+    suspend fun addQuestionReport(
+        question: QuestionEntity,
+        reason: String,
+        note: String = ""
+    ): Long? {
+        val dao = reportDao ?: return null
+        return dao.insert(
+            QuestionReportEntity(
+                questionId = question.id,
+                subject = question.subject,
+                topic = question.topic,
+                reason = reason.trim(),
+                note = note.trim(),
+                createdAt = System.currentTimeMillis()
+            )
+        )
+    }
+
+    suspend fun getQuestionReportsSnapshot(): List<QuestionReportEntity> =
+        reportDao?.getAllReportsOnce() ?: emptyList()
+
+    /**
+     * Human-readable JSON export of all flags and reports for the student.
+     * Contains no account or device identifiers; question metadata falls back to
+     * the stored snapshot when the question was deleted or is unusable.
+     */
+    suspend fun exportFlaggedAndReportsJson(
+        nowMillis: Long = System.currentTimeMillis()
+    ): String {
+        val flags = flagDao?.getAllFlaggedOnce() ?: emptyList()
+        val reportRows = reportDao?.getAllReportsOnce() ?: emptyList()
+        val questionIds = (flags.map { it.questionId } + reportRows.map { it.questionId }).distinct()
+        val byId = if (questionIds.isEmpty()) {
+            emptyMap()
+        } else {
+            questionDao.getQuestionsByIds(questionIds).associateBy { it.id }
+        }
+
+        val flagsJson = JSONArray()
+        flags.forEach { row ->
+            val question = byId[row.questionId]
+            flagsJson.put(
+                JSONObject().apply {
+                    put("questionId", row.questionId)
+                    put("subject", question?.subject ?: row.subject)
+                    put("topic", question?.topic ?: row.topic)
+                    put("year", question?.year ?: "")
+                    put("questionHtml", question?.questionHtml ?: "")
+                }
+            )
+        }
+
+        val reportsJson = JSONArray()
+        reportRows.forEach { row ->
+            val question = byId[row.questionId]
+            reportsJson.put(
+                JSONObject().apply {
+                    put("id", row.id)
+                    put("questionId", row.questionId)
+                    put("subject", row.subject)
+                    put("topic", row.topic)
+                    put("year", question?.year ?: "")
+                    put("questionHtml", question?.questionHtml ?: "")
+                    put("reason", row.reason)
+                    put("note", row.note)
+                    put("createdAt", row.createdAt)
+                }
+            )
+        }
+
+        return JSONObject().apply {
+            put("app", "NaijaPrep")
+            put("exportType", "flagged_and_reports")
+            put("exportedAt", nowMillis)
+            put("flags", flagsJson)
+            put("reports", reportsJson)
+        }.toString(2)
+    }
+
     suspend fun getCachedAiExplanation(cacheKey: String): CachedAiExplanationEntity? =
         aiCacheDao.get(cacheKey)
 
@@ -779,6 +927,12 @@ class StudyRepository(
 
     suspend fun togglePlanWeek(week: Int) = prefsRepo.toggleWeekDone(week)
 
+    suspend fun startStudyPlan(nowMillis: Long = System.currentTimeMillis()) =
+        prefsRepo.startStudyPlan(nowMillis)
+
+    suspend fun restartStudyPlan(nowMillis: Long = System.currentTimeMillis()) =
+        prefsRepo.restartStudyPlan(nowMillis)
+
     val flashcardIntervals: Flow<Map<String, Int>> = prefsRepo.flashcardIntervals
 
     suspend fun recordFlashcardReview(cardId: String, gotIt: Boolean) =
@@ -809,15 +963,280 @@ class StudyRepository(
     ): List<QuestionEntity> = withContext(Dispatchers.IO) {
         val clean = query.trim()
         if (clean.isEmpty()) return@withContext emptyList()
-        val escaped = clean
-            .replace("\\", "\\\\")
-            .replace("%", "\\%")
-            .replace("_", "\\_")
         questionDao.searchQuestions(
-            pattern = "%$escaped%",
+            pattern = "%${escapeLike(clean)}%",
             subject = subjectSlug.orEmpty(),
             limit = limit.coerceIn(1, 200)
         )
+    }
+
+    /**
+     * Paginated filtered search. A blank query is allowed only when another filter
+     * is active; with no text and no filters this returns an empty page. `%`, `_`
+     * and `\` in the query are escaped to match literally.
+     */
+    suspend fun searchQuestionPage(
+        filters: QuestionSearchFilters,
+        limit: Int = 30,
+        offset: Int = 0
+    ): QuestionSearchPage = withContext(Dispatchers.IO) {
+        val clean = filters.normalized()
+        val safeLimit = limit.coerceIn(1, 100)
+        val safeOffset = offset.coerceAtLeast(0)
+        if (!clean.hasActiveFilter) {
+            return@withContext QuestionSearchPage(
+                items = emptyList(),
+                total = 0,
+                offset = safeOffset,
+                limit = safeLimit
+            )
+        }
+        val pattern = searchPatternFor(clean)
+        val items = questionDao.searchQuestionsPage(
+            pattern = pattern,
+            subject = clean.subjectSlug,
+            year = clean.year,
+            topic = clean.topic,
+            diagramOnly = clean.hasDiagramOnly,
+            limit = safeLimit,
+            offset = safeOffset
+        )
+        val total = questionDao.countSearchQuestions(
+            pattern = pattern,
+            subject = clean.subjectSlug,
+            year = clean.year,
+            topic = clean.topic,
+            diagramOnly = clean.hasDiagramOnly
+        )
+        QuestionSearchPage(items = items, total = total, offset = safeOffset, limit = safeLimit)
+    }
+
+    /**
+     * Distinct topics matching the query/subject/year/diagram filters for a topic
+     * dropdown. The exact topic filter is ignored so other topics stay selectable.
+     * Returns empty when every filter is blank.
+     */
+    suspend fun getSearchTopics(filters: QuestionSearchFilters): List<String> =
+        withContext(Dispatchers.IO) {
+            val clean = filters.normalized()
+            if (!clean.hasActiveFilter) return@withContext emptyList()
+            questionDao.getSearchTopics(
+                pattern = searchPatternFor(clean),
+                subject = clean.subjectSlug,
+                year = clean.year,
+                diagramOnly = clean.hasDiagramOnly
+            )
+        }
+
+    private fun escapeLike(raw: String): String = raw
+        .replace("\\", "\\\\")
+        .replace("%", "\\%")
+        .replace("_", "\\_")
+
+    private fun searchPatternFor(filters: QuestionSearchFilters): String =
+        if (filters.query.isBlank()) "" else "%${escapeLike(filters.query)}%"
+
+    // ---- Practice builders (search / bookmarks + flags / diagrams / single subject) ----
+
+    suspend fun startSearchPractice(
+        filters: QuestionSearchFilters,
+        limit: Int = 40
+    ): Result<LoadedExamSession> = withContext(Dispatchers.IO) {
+        val clean = filters.normalized()
+        if (!clean.hasActiveFilter) {
+            return@withContext Result.failure(
+                IllegalStateException("Type a search term or choose a filter to start search practice.")
+            )
+        }
+        val cap = limit.coerceIn(1, 40)
+        val questions = questionDao.searchQuestionsPage(
+            pattern = searchPatternFor(clean),
+            subject = clean.subjectSlug,
+            year = clean.year,
+            topic = clean.topic,
+            diagramOnly = clean.hasDiagramOnly,
+            limit = cap,
+            offset = 0
+        ).filter { it.isUsableForStudents() }
+        if (questions.isEmpty()) {
+            return@withContext Result.failure(
+                IllegalStateException(
+                    "No questions match your search and filters yet. Try a different keyword or clear a filter."
+                )
+            )
+        }
+        persistPracticeSession(
+            mode = ExamMode.QUICK_20,
+            title = "Search Practice (${questions.size} Qs)",
+            questions = questions,
+            remainingSeconds = (questions.size * 60).coerceIn(300, 3600),
+            isPracticeMode = true
+        )
+    }
+
+    /** Practice from the union of bookmarked and flagged questions (distinct). */
+    suspend fun startBookmarkFlagPractice(limit: Int = 20): Result<LoadedExamSession> =
+        withContext(Dispatchers.IO) {
+            val bookmarkIds = bookmarkDao.getBookmarkedIds()
+            val flagIds = flagDao?.getFlaggedIds() ?: emptyList()
+            val combined = (bookmarkIds + flagIds).distinct()
+            val cap = limit.coerceIn(1, 100)
+            val questions = if (combined.isEmpty()) {
+                emptyList()
+            } else {
+                questionDao.getQuestionsByIds(combined).shuffled().take(cap)
+            }
+            if (questions.isEmpty()) {
+                return@withContext Result.failure(
+                    IllegalStateException(
+                        "No bookmarked or flagged questions yet. Star or flag a question to build your practice list."
+                    )
+                )
+            }
+            persistPracticeSession(
+                mode = ExamMode.TOPIC_DRILL,
+                title = "Bookmarks + Flagged Practice",
+                questions = questions,
+                remainingSeconds = (questions.size * 60).coerceIn(300, 3600),
+                isPracticeMode = true
+            )
+        }
+
+    /** Count usable questions with a real diagram image in the resolved subjects. */
+    suspend fun countDiagramQuestions(subjects: Collection<String> = emptyList()): Int =
+        withContext(Dispatchers.IO) {
+            val resolved = resolveSubjects(subjects)
+            if (resolved.isEmpty()) return@withContext 0
+            questionDao.countDiagramQuestions(resolved)
+        }
+
+    /** Diagram-only practice; empty [subjects] uses the student's selected subjects. */
+    suspend fun startDiagramPractice(
+        subjects: Collection<String> = emptyList(),
+        limit: Int = 20
+    ): Result<LoadedExamSession> = withContext(Dispatchers.IO) {
+        val resolved = resolveSubjects(subjects)
+        val cap = limit.coerceIn(1, 100)
+        val questions = if (resolved.isEmpty()) {
+            emptyList()
+        } else {
+            questionDao.getDiagramQuestions(resolved, DIAGRAM_FETCH_CAP)
+                .shuffled()
+                .take(cap)
+        }
+        if (questions.isEmpty()) {
+            return@withContext Result.failure(
+                IllegalStateException("No diagram questions are available for the selected subjects yet.")
+            )
+        }
+        persistPracticeSession(
+            mode = ExamMode.TOPIC_DRILL,
+            title = "Diagram Practice (${questions.size} Qs)",
+            questions = questions,
+            remainingSeconds = (questions.size * 60).coerceIn(300, 3600),
+            isPracticeMode = true
+        )
+    }
+
+    /**
+     * Timed mock exam for a single validated subject. Fails with a plain message
+     * when fewer than [questionCount] usable questions exist for that subject.
+     */
+    suspend fun startSingleSubjectMock(
+        subjectSlug: String,
+        questionCount: Int = 40,
+        durationMinutes: Int = 40
+    ): Result<LoadedExamSession> = withContext(Dispatchers.IO) {
+        val cleanSlug = subjectSlug.trim().lowercase()
+        val subject = JambSubject.entries.firstOrNull { it.slug == cleanSlug }
+            ?: return@withContext Result.failure(
+                IllegalStateException("Choose a valid subject to start a mock exam.")
+            )
+        val requestedCount = questionCount.coerceIn(1, 200)
+        val duration = durationMinutes.coerceIn(1, 240)
+        ensureStarterQuestionsSeeded()
+        val available = questionDao.getQuestionsForSubject(subject.slug)
+            .filterNot { q ->
+                AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
+                    subjectSlug = q.subject,
+                    questionHtml = q.questionHtml,
+                    section = q.section,
+                    options = listOf(q.optionA, q.optionB, q.optionC, q.optionD),
+                    explanation = q.baseExplanation,
+                    examYear = AlocSyllabusPolicy.parseExamYear(q.year)
+                )
+            }
+        if (available.size < requestedCount) {
+            return@withContext Result.failure(
+                IllegalStateException(
+                    "Only ${available.size} ${subject.displayName} questions are available offline, " +
+                        "but $requestedCount were requested for this mock."
+                )
+            )
+        }
+        val picked = available.shuffled().take(requestedCount)
+        val idsBySubject = linkedMapOf(subject.slug to picked.map { it.id })
+        val entity = ActiveExamEntity(
+            id = 1,
+            mode = ExamMode.STANDARD_40.name,
+            title = "${subject.displayName} Mock ($requestedCount Qs • $duration min)",
+            subjectsCsv = subject.slug,
+            questionIdsBySubjectJson = encodeIdsBySubject(idsBySubject),
+            answersJson = "{}",
+            flaggedIdsJson = "[]",
+            remainingSeconds = duration * 60,
+            currentSubject = subject.slug,
+            currentIndexInSubject = 0,
+            isSubmitted = false,
+            isPracticeMode = false,
+            elapsedSeconds = 0
+        )
+        activeExamDao.saveActiveExam(entity)
+        loadActiveExamSession()
+    }
+
+    private suspend fun resolveSubjects(subjects: Collection<String>): List<String> {
+        val cleaned = subjects.map { it.trim().lowercase() }
+            .filter { it.isNotEmpty() }
+            .distinct()
+        if (cleaned.isNotEmpty()) return cleaned
+        return prefsRepo.selectedSubjects.first()
+            .map { it.trim().lowercase() }
+            .filter { it.isNotEmpty() }
+            .distinct()
+    }
+
+    private suspend fun persistPracticeSession(
+        mode: ExamMode,
+        title: String,
+        questions: List<QuestionEntity>,
+        remainingSeconds: Int,
+        isPracticeMode: Boolean
+    ): Result<LoadedExamSession> {
+        val idsBySubject = linkedMapOf<String, List<String>>()
+        questions.groupBy { it.subject }.forEach { (slug, list) ->
+            idsBySubject[slug] = list.map { it.id }
+        }
+        if (idsBySubject.isEmpty()) {
+            return Result.failure(IllegalStateException("No matching questions available yet."))
+        }
+        val entity = ActiveExamEntity(
+            id = 1,
+            mode = mode.name,
+            title = title,
+            subjectsCsv = idsBySubject.keys.joinToString(","),
+            questionIdsBySubjectJson = encodeIdsBySubject(idsBySubject),
+            answersJson = "{}",
+            flaggedIdsJson = "[]",
+            remainingSeconds = remainingSeconds,
+            currentSubject = idsBySubject.keys.first(),
+            currentIndexInSubject = 0,
+            isSubmitted = false,
+            isPracticeMode = isPracticeMode,
+            elapsedSeconds = 0
+        )
+        activeExamDao.saveActiveExam(entity)
+        return loadActiveExamSession()
     }
 
     // ---- AI Study Coach (grounded in the student's own on-device data) ----

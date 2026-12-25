@@ -153,6 +153,97 @@ interface QuestionDao {
         subject: String,
         limit: Int = 60
     ): List<QuestionEntity>
+
+    /**
+     * Paginated filtered search. [pattern] is a pre-escaped LIKE pattern from
+     * [com.example.data.repository.StudyRepository]; an empty pattern disables the
+     * text condition (filter-only browsing). Blank subject/year/topic strings disable
+     * those filters. `diagramOnly` keeps rows with a nonblank imageUrl.
+     * Ordering is deterministic: newest year first, then id descending.
+     */
+    @Query(
+        "SELECT * FROM questions WHERE " + QuestionSearchSql.FILTERS + " AND " +
+            QuestionSqlPredicate.USABLE +
+            " ORDER BY year DESC, id DESC LIMIT :limit OFFSET :offset"
+    )
+    suspend fun searchQuestionsPage(
+        pattern: String,
+        subject: String,
+        year: String,
+        topic: String,
+        diagramOnly: Boolean,
+        limit: Int,
+        offset: Int
+    ): List<QuestionEntity>
+
+    /** Total row count matching the same filters as [searchQuestionsPage]. */
+    @Query(
+        "SELECT COUNT(*) FROM questions WHERE " + QuestionSearchSql.FILTERS + " AND " +
+            QuestionSqlPredicate.USABLE
+    )
+    suspend fun countSearchQuestions(
+        pattern: String,
+        subject: String,
+        year: String,
+        topic: String,
+        diagramOnly: Boolean
+    ): Int
+
+    /**
+     * Distinct nonblank topics matching the search's query/subject/year/diagram filters.
+     * The exact topic filter is intentionally not applied so a topic dropdown can still
+     * list other topics; sorted case-insensitively.
+     */
+    @Query(
+        "SELECT DISTINCT topic FROM questions WHERE topic != '' AND " +
+            QuestionSearchSql.BASE_FILTERS + " AND " +
+            QuestionSqlPredicate.USABLE +
+            " ORDER BY topic COLLATE NOCASE ASC"
+    )
+    suspend fun getSearchTopics(
+        pattern: String,
+        subject: String,
+        year: String,
+        diagramOnly: Boolean
+    ): List<String>
+
+    /** Count usable questions that actually carry a diagram image. */
+    @Query(
+        "SELECT COUNT(*) FROM questions WHERE subject IN (:subjects) " +
+            "AND imageUrl IS NOT NULL AND TRIM(imageUrl) != '' " +
+            "AND " + QuestionSqlPredicate.USABLE
+    )
+    suspend fun countDiagramQuestions(subjects: List<String>): Int
+
+    /** Usable diagram questions for the given subjects, capped by [limit]. */
+    @Query(
+        "SELECT * FROM questions WHERE subject IN (:subjects) " +
+            "AND imageUrl IS NOT NULL AND TRIM(imageUrl) != '' " +
+            "AND " + QuestionSqlPredicate.USABLE +
+            " ORDER BY subject ASC, id ASC LIMIT :limit"
+    )
+    suspend fun getDiagramQuestions(subjects: List<String>, limit: Int): List<QuestionEntity>
+}
+
+/**
+ * Shared WHERE fragments for filtered search so the page, count and topic
+ * queries stay in lockstep. Empty-string parameters disable their filter.
+ */
+object QuestionSearchSql {
+    const val BASE_FILTERS =
+        "(:subject = '' OR subject = :subject) AND " +
+            "(:year = '' OR year = :year) AND " +
+            "(:diagramOnly = 0 OR (imageUrl IS NOT NULL AND TRIM(imageUrl) != '')) AND " +
+            "(:pattern = '' OR (" +
+            "questionHtml LIKE :pattern ESCAPE '\\' " +
+            "OR optionA LIKE :pattern ESCAPE '\\' " +
+            "OR optionB LIKE :pattern ESCAPE '\\' " +
+            "OR optionC LIKE :pattern ESCAPE '\\' " +
+            "OR optionD LIKE :pattern ESCAPE '\\' " +
+            "OR topic LIKE :pattern ESCAPE '\\'" +
+            "))"
+
+    const val FILTERS = BASE_FILTERS + " AND (:topic = '' OR topic = :topic)"
 }
 
 @Dao
@@ -325,4 +416,73 @@ interface AiCacheDao {
 
     @Query("DELETE FROM cached_ai_explanations WHERE questionId = :questionId")
     suspend fun deleteForQuestion(questionId: String)
+}
+
+@Dao
+interface FlaggedQuestionDao {
+    @Query(
+        "SELECT f.* FROM flagged_questions f " +
+            "INNER JOIN questions q ON q.id = f.questionId " +
+            "WHERE " + QuestionSqlPredicate.USABLE + " " +
+            "ORDER BY f.flaggedAt DESC"
+    )
+    fun observeFlagged(): Flow<List<FlaggedQuestionEntity>>
+
+    @Query(
+        "SELECT COUNT(*) FROM flagged_questions f " +
+            "INNER JOIN questions q ON q.id = f.questionId " +
+            "WHERE " + QuestionSqlPredicate.USABLE
+    )
+    fun observeFlaggedCount(): Flow<Int>
+
+    @Query(
+        "SELECT f.questionId FROM flagged_questions f " +
+            "INNER JOIN questions q ON q.id = f.questionId " +
+            "WHERE " + QuestionSqlPredicate.USABLE
+    )
+    suspend fun getFlaggedIds(): List<String>
+
+    /** One-shot list of usable flagged rows, optionally scoped to one subject, newest first. */
+    @Query(
+        "SELECT f.* FROM flagged_questions f " +
+            "INNER JOIN questions q ON q.id = f.questionId " +
+            "WHERE (:subject = '' OR f.subject = :subject) AND " +
+            QuestionSqlPredicate.USABLE + " " +
+            "ORDER BY f.flaggedAt DESC"
+    )
+    suspend fun getFlaggedOnce(subject: String): List<FlaggedQuestionEntity>
+
+    /** All raw flag rows (including flags whose question was deleted) for export. */
+    @Query("SELECT * FROM flagged_questions ORDER BY flaggedAt DESC")
+    suspend fun getAllFlaggedOnce(): List<FlaggedQuestionEntity>
+
+    @Query("SELECT * FROM flagged_questions WHERE questionId = :questionId LIMIT 1")
+    suspend fun getFlaggedById(questionId: String): FlaggedQuestionEntity?
+
+    @Query("SELECT EXISTS(SELECT 1 FROM flagged_questions WHERE questionId = :questionId)")
+    suspend fun isFlagged(questionId: String): Boolean
+
+    @Query("SELECT EXISTS(SELECT 1 FROM flagged_questions WHERE questionId = :questionId)")
+    fun observeIsFlagged(questionId: String): Flow<Boolean>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsert(entity: FlaggedQuestionEntity)
+
+    @Query("DELETE FROM flagged_questions WHERE questionId = :questionId")
+    suspend fun remove(questionId: String)
+
+    @Query("DELETE FROM flagged_questions WHERE questionId IN (:ids)")
+    suspend fun removeByIds(ids: List<String>)
+}
+
+@Dao
+interface QuestionReportDao {
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insert(report: QuestionReportEntity): Long
+
+    @Query("SELECT * FROM question_reports ORDER BY createdAt DESC")
+    fun observeReports(): Flow<List<QuestionReportEntity>>
+
+    @Query("SELECT * FROM question_reports ORDER BY createdAt DESC")
+    suspend fun getAllReportsOnce(): List<QuestionReportEntity>
 }

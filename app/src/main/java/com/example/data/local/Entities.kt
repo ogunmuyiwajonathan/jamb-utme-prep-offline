@@ -89,6 +89,40 @@ data class BookmarkedQuestionEntity(
     val savedAt: Long = System.currentTimeMillis()
 )
 
+/**
+ * A question the student starred for later review. [questionId] matches
+ * [QuestionEntity.id] (a string id), mirroring the other per-question tables.
+ * Added in DB v7.
+ */
+@Entity(
+    tableName = "flagged_questions",
+    indices = [Index(value = ["subject"])]
+)
+data class FlaggedQuestionEntity(
+    @PrimaryKey val questionId: String,
+    val subject: String,
+    val topic: String,
+    val flaggedAt: Long = System.currentTimeMillis()
+)
+
+/** A student-submitted report about a question (typo, wrong answer, etc.). Added in DB v7. */
+@Entity(
+    tableName = "question_reports",
+    indices = [
+        Index(value = ["questionId"]),
+        Index(value = ["createdAt"])
+    ]
+)
+data class QuestionReportEntity(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val questionId: String,
+    val subject: String,
+    val topic: String,
+    val reason: String,
+    val note: String = "",
+    val createdAt: Long = System.currentTimeMillis()
+)
+
 @Entity(tableName = "cached_ai_explanations")
 data class CachedAiExplanationEntity(
     @PrimaryKey val cacheKey: String,

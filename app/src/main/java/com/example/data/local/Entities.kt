@@ -5,6 +5,7 @@ import androidx.room.Entity
 import androidx.room.Index
 import androidx.room.PrimaryKey
 import androidx.room.Relation
+import com.example.data.remote.AlocSyllabusPolicy
 
 @Entity(
     tableName = "questions",
@@ -53,6 +54,29 @@ data class QuestionEntity(
             optionC.isNotBlank() && optionD.isNotBlank() &&
             (answer == "a" || answer == "b" || answer == "c" || answer == "d")
     }
+
+    /**
+     * A student-facing question must also render a visible stem — rows whose
+     * HTML collapses to nothing (e.g. `<p></p>` or `<p><br></p>`) are
+     * incomplete and hidden from every list, search, count and drill.
+     */
+    fun isCompleteForStudents(): Boolean =
+        isUsableForStudents() && AlocSyllabusPolicy.hasVisibleQuestionText(questionHtml)
+
+    /**
+     * Single eligibility rule for student-facing question paths: complete
+     * (visible stem, four options, valid answer key) and not one of the
+     * retired/pre-Lekki JAMB English novel questions.
+     */
+    fun isEligibleForStudents(): Boolean =
+        isCompleteForStudents() && !AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
+            subjectSlug = subject,
+            questionHtml = questionHtml,
+            section = section,
+            options = listOf(optionA, optionB, optionC, optionD),
+            explanation = baseExplanation,
+            examYear = AlocSyllabusPolicy.parseExamYear(year)
+        )
 }
 
 @Entity(

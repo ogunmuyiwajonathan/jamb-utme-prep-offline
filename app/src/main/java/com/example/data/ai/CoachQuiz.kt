@@ -430,7 +430,7 @@ internal fun coachQuizBankSourceLabel(year: String, subjectLabel: String): Strin
  * explanation, or an image-dependent question).
  */
 internal fun bankQuestionToCoachQuiz(question: QuestionEntity): CoachQuizQuestion? {
-    if (!question.isUsableForStudents()) return null
+    if (!question.isEligibleForStudents()) return null
     if (!question.imageUrl.isNullOrBlank()) return null
 
     val stem = htmlToPlainText(question.questionHtml)

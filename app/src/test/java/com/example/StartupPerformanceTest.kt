@@ -50,7 +50,7 @@ class StartupPerformanceTest {
 
             repo.ensureStarterQuestionsSeeded()
             assertEquals(
-                "cleanup-v1|${AlocSyllabusPolicy.currentYear()}|test-pack-v1",
+                "cleanup-v2|${AlocSyllabusPolicy.currentYear()}|test-pack-v1",
                 prefs.alocCleanupSignature.first()
             )
 
@@ -83,7 +83,7 @@ class StartupPerformanceTest {
             repo.ensureStarterQuestionsSeeded()
             assertNull(db.questionDao().getQuestionById(stale.id))
             assertEquals(
-                "cleanup-v1|${AlocSyllabusPolicy.currentYear()}|test-pack-v2",
+                "cleanup-v2|${AlocSyllabusPolicy.currentYear()}|test-pack-v2",
                 prefs.alocCleanupSignature.first()
             )
         } finally {

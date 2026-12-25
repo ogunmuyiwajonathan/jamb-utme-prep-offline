@@ -207,6 +207,55 @@ interface QuestionDao {
         diagramOnly: Boolean
     ): List<String>
 
+    /**
+     * Unpaginated equivalent of [searchQuestions] for repository use so Kotlin-only
+     * eligibility rules (visible stem, retired English novels) are applied before the
+     * caller's limit. Same filters and ordering as [searchQuestions].
+     */
+    @Query(
+        """
+        SELECT * FROM questions
+        WHERE (:subject = '' OR subject = :subject)
+          AND """ + QuestionSqlPredicate.USABLE + """
+          AND (
+            questionHtml LIKE :pattern ESCAPE '\'
+            OR optionA LIKE :pattern ESCAPE '\'
+            OR optionB LIKE :pattern ESCAPE '\'
+            OR optionC LIKE :pattern ESCAPE '\'
+            OR optionD LIKE :pattern ESCAPE '\'
+            OR topic LIKE :pattern ESCAPE '\'
+          )
+        ORDER BY subject ASC, year DESC
+        """
+    )
+    suspend fun searchQuestionsMatching(pattern: String, subject: String): List<QuestionEntity>
+
+    /**
+     * Unpaginated filtered search matching [QuestionSearchSql.FILTERS] so repository
+     * eligibility rules can be applied before pagination and totals/counts agree.
+     */
+    @Query(
+        "SELECT * FROM questions WHERE " + QuestionSearchSql.FILTERS + " AND " +
+            QuestionSqlPredicate.USABLE +
+            " ORDER BY year DESC, id DESC"
+    )
+    suspend fun searchQuestionsMatchingFilters(
+        pattern: String,
+        subject: String,
+        year: String,
+        topic: String,
+        diagramOnly: Boolean
+    ): List<QuestionEntity>
+
+    /** Unpaginated diagram rows for the given subjects (repository filters eligibility). */
+    @Query(
+        "SELECT * FROM questions WHERE subject IN (:subjects) " +
+            "AND imageUrl IS NOT NULL AND TRIM(imageUrl) != '' " +
+            "AND " + QuestionSqlPredicate.USABLE +
+            " ORDER BY subject ASC, id ASC"
+    )
+    suspend fun getDiagramQuestionsAll(subjects: List<String>): List<QuestionEntity>
+
     /** Count usable questions that actually carry a diagram image. */
     @Query(
         "SELECT COUNT(*) FROM questions WHERE subject IN (:subjects) " +

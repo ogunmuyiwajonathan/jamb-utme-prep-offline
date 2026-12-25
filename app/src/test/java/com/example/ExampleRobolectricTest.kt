@@ -528,7 +528,7 @@ class ExampleRobolectricTest {
     }
 
     @Test
-    fun `english 2013 potters wheel novel questions stay at parse and cleanup while other years filter`() = runBlocking {
+    fun `english potters wheel novel questions are retired at parse and cleanup for every year`() = runBlocking {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)
             .allowMainThreadQueries()
@@ -548,7 +548,7 @@ class ExampleRobolectricTest {
                 aiTutorRepository = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
             )
 
-            // Parse-time: only 2013 is exempt; 2014 keeps the retired-novel filter.
+            // Parse-time: The Potter's Wheel is a retired/pre-Lekki novel in 2013 too.
             val sampleJson = """
                 {
                   "data": [
@@ -578,10 +578,10 @@ class ExampleRobolectricTest {
                 requestedYear = 2013,
                 minYear = AlocSyllabusPolicy.BUNDLED_MIN_YEAR
             )
-            assertEquals(listOf("aloc_english_201"), batch.questions.map { it.id })
-            assertEquals(1, batch.filteredOutCount)
+            assertTrue(batch.questions.isEmpty())
+            assertEquals(2, batch.filteredOutCount)
             assertTrue(
-                !AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
+                AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
                     subjectSlug = "english",
                     questionHtml = "In The Potter's Wheel",
                     section = "Chukwuemeka Ike's The Potter's Wheel",
@@ -619,8 +619,8 @@ class ExampleRobolectricTest {
             db.questionDao().upsertAll(listOf(kept2013, filtered2014))
 
             val removed = repo.cleanupOutdatedAlocQuestions(referenceYear = 2027)
-            assertEquals(1, removed)
-            assertNotNull(db.questionDao().getQuestionById(kept2013.id))
+            assertEquals(2, removed)
+            assertNull(db.questionDao().getQuestionById(kept2013.id))
             assertNull(db.questionDao().getQuestionById(filtered2014.id))
         } finally {
             db.close()
@@ -628,7 +628,7 @@ class ExampleRobolectricTest {
     }
 
     @Test
-    fun `blank option legacy aloc rows are quarantined from counts listing and search while raw row stays`() = runBlocking {
+    fun `blank option legacy aloc rows are quarantined from counts listing and search then cleaned up`() = runBlocking {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)
             .allowMainThreadQueries()
@@ -760,12 +760,14 @@ class ExampleRobolectricTest {
             assertEquals("biology", mistakeSubjectCounts.single().subject)
             assertEquals(1, mistakeSubjectCounts.single().questionCount)
 
-            // Raw rows are preserved in the DB and untouched by cleanup.
-            assertTrue(db.questionDao().getAllAlocQuestions().any { it.id == blankOption.id })
-            assertTrue(db.questionDao().getAllAlocQuestions().any { it.id == tabOption.id })
-            assertEquals(0, repo.cleanupOutdatedAlocQuestions(referenceYear = 2027))
-            assertTrue(db.questionDao().getAllAlocQuestions().any { it.id == blankOption.id })
-            assertTrue(db.questionDao().getAllAlocQuestions().any { it.id == tabOption.id })
+            // Cleanup deletes malformed ALOC rows and their mistakes; the valid row survives.
+            assertEquals(2, repo.cleanupOutdatedAlocQuestions(referenceYear = 2027))
+            assertTrue(db.questionDao().getAllAlocQuestions().none { it.id == blankOption.id })
+            assertTrue(db.questionDao().getAllAlocQuestions().none { it.id == tabOption.id })
+            assertNotNull(db.questionDao().getQuestionById(valid.id))
+            assertNull(db.mistakeDao().getMistakeById(blankOption.id))
+            assertNull(db.mistakeDao().getMistakeById(tabOption.id))
+            assertNotNull(db.mistakeDao().getMistakeById(valid.id))
         } finally {
             db.close()
         }

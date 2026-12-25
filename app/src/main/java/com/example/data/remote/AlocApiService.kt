@@ -50,8 +50,26 @@ object AlocSyllabusPolicy {
      */
     const val BUNDLED_ENGLISH_MIN_YEAR = 2013
 
-    /** Exam year whose genuine novel questions stay outside the retired-novel filter. */
-    const val EXEMPT_ENGLISH_NOVEL_YEAR = 2013
+    private val HTML_TAG_PATTERN = Regex("<[^>]*>")
+    private val WHITESPACE_PATTERN = Regex("\\s+")
+
+    /**
+     * True when [html] still shows at least one character after tags are
+     * stripped, the common entities are decoded and whitespace is collapsed.
+     * A row whose stem renders blank is incomplete and must never be shown,
+     * counted or studied by a student.
+     */
+    fun hasVisibleQuestionText(html: String): Boolean {
+        val withoutTags = HTML_TAG_PATTERN.replace(html, " ")
+        val decoded = withoutTags
+            .replace("&nbsp;", " ", ignoreCase = true)
+            .replace("&amp;", "&", ignoreCase = true)
+            .replace("&lt;", "<", ignoreCase = true)
+            .replace("&gt;", ">", ignoreCase = true)
+            .replace("&#39;", "'", ignoreCase = true)
+            .replace("&quot;", "\"", ignoreCase = true)
+        return decoded.replace(WHITESPACE_PATTERN, " ").trim().isNotEmpty()
+    }
 
     fun currentYear(): Int {
         val deviceYear = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
@@ -98,20 +116,28 @@ object AlocSyllabusPolicy {
         Regex("\\bthe\\s+life\\s+changer\\b", RegexOption.IGNORE_CASE),
         Regex("\\blife\\s+changer\\b", RegexOption.IGNORE_CASE),
         Regex("\\bin\\s+dependence\\b", RegexOption.IGNORE_CASE),
-        Regex("\\blast\\s+days\\s+at\\s+forcados(?:\\s+high\\s+school)?\\b", RegexOption.IGNORE_CASE),
-        Regex("\\bforcados\\s+high\\s+school\\b", RegexOption.IGNORE_CASE),
+        // ALOC also spells the title "Forcado High School" (without the s).
+        Regex("\\blast\\s+days\\s+at\\s+forcado(?:s)?(?:\\s+high\\s+school)?\\b", RegexOption.IGNORE_CASE),
+        Regex("\\bforcado(?:s)?\\s+high\\s+school\\b", RegexOption.IGNORE_CASE),
+        Regex("\\bforcado(?:s)?\\b", RegexOption.IGNORE_CASE),
         Regex("\\bthe\\s+potter'?s\\s+wheel\\b", RegexOption.IGNORE_CASE),
         Regex("\\bpotter'?s\\s+wheel\\b", RegexOption.IGNORE_CASE),
         // Distinctive authors and character clusters of retired JAMB Use of English texts
         Regex("\\bbolaji\\s+abdullahi\\b", RegexOption.IGNORE_CASE),
-        Regex("\\bkhadija\\s+abubakar\\s+jalli\\b", RegexOption.IGNORE_CASE),
+        Regex("\\bkhadijat?\\s+abubakar\\s+jalli\\b", RegexOption.IGNORE_CASE),
+        Regex("\\bjalli\\b", RegexOption.IGNORE_CASE),
         Regex("\\bsarah\\s+ladipo\\s+manyika\\b", RegexOption.IGNORE_CASE),
+        // 2017 rows quote "S. L. Manyika's INDEPENDENCE" / "S.I Manyika's INDEPENDENCE".
+        Regex("\\bmanyika\\b", RegexOption.IGNORE_CASE),
         Regex("\\bchukwuemeka\\s+ike\\b", RegexOption.IGNORE_CASE),
         Regex("\\bchike\\s+momah\\b", RegexOption.IGNORE_CASE),
+        Regex("\\bobuosa\\b", RegexOption.IGNORE_CASE),
         Regex("\\bummi\\b.*\\b(salma|bint|jamila|talle|omar)\\b|\\b(salma|bint|talle)\\b.*\\bummi\\b", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)),
         Regex("\\bsalma\\b.*\\b(khadi|labaran|habib|zaki|lafiya)\\b", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)),
         Regex("\\baliya\\b.*\\bmr\\s+bello\\b|\\baliyu\\b.*\\bbello\\b.*\\bsweet\\b", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)),
         Regex("\\btayo\\s+ajayi\\b|\\bvanessa\\s+richardson\\b", RegexOption.IGNORE_CASE),
+        // In Dependence rows that name only the characters/novel ("Tayo met Vanessa").
+        Regex("\\bvanessa\\b.*\\b(tayo|charlie|novel|independence)\\b|\\b(tayo|charlie|novel|independence)\\b.*\\bvanessa\\b", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)),
         Regex("\\bjide\\s+middleton\\b|\\befe\\s+ekpo\\b|\\bnene\\s+ekpo\\b", RegexOption.IGNORE_CASE),
         Regex("\\bobuosa\\b.*\\b(ike|ikechukwu|teacher\\s+zaccheus)\\b|\\bteacher\\s+zaccheus\\b", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL))
     )
@@ -125,10 +151,6 @@ object AlocSyllabusPolicy {
         examYear: Int? = null
     ): Boolean {
         if (!subjectSlug.equals("english", ignoreCase = true)) return false
-        // The genuine 2013 English questions on Chukwuemeka Ike's 'The Potter's
-        // Wheel' are kept; only exam-year 2013 is exempt from the retired-novel
-        // filter, and every other year keeps filtering as before.
-        if (examYear == EXEMPT_ENGLISH_NOVEL_YEAR) return false
         val combined = buildString {
             append(questionHtml).append(' ')
             append(section).append(' ')
@@ -204,14 +226,20 @@ class AlocApiClient {
         for (i in 0 until itemsArray.length()) {
             val obj = itemsArray.optJSONObject(i) ?: continue
             val questionText = AlocSyllabusPolicy.normalizeText(obj.optString("question"))
-            if (questionText.isEmpty()) continue
+            if (!AlocSyllabusPolicy.hasVisibleQuestionText(questionText)) {
+                filteredOut++
+                continue
+            }
 
             val optionObj = obj.optJSONObject("option")
             val optA = AlocSyllabusPolicy.normalizeText(optionObj?.optString("a") ?: obj.optString("option_a"))
             val optB = AlocSyllabusPolicy.normalizeText(optionObj?.optString("b") ?: obj.optString("option_b"))
             val optC = AlocSyllabusPolicy.normalizeText(optionObj?.optString("c") ?: obj.optString("option_c"))
             val optD = AlocSyllabusPolicy.normalizeText(optionObj?.optString("d") ?: obj.optString("option_d"))
-            if (optA.isEmpty() && optB.isEmpty() && optC.isEmpty() && optD.isEmpty()) continue
+            if (optA.isBlank() || optB.isBlank() || optC.isBlank() || optD.isBlank()) {
+                filteredOut++
+                continue
+            }
 
             val rawYearField = obj.optString("examyear").ifBlank { obj.optString("year") }.trim()
             val parsedYear = AlocSyllabusPolicy.parseExamYear(rawYearField) ?: requestedYear
@@ -243,7 +271,11 @@ class AlocApiClient {
 
             val rawId = obj.opt("id")?.toString()?.takeIf { it.isNotBlank() } ?: "${now}_$i"
             val answer = AlocSyllabusPolicy.normalizeText(obj.optString("answer"))
-                .lowercase().take(1).ifEmpty { "a" }
+                .lowercase().take(1)
+            if (answer != "a" && answer != "b" && answer != "c" && answer != "d") {
+                filteredOut++
+                continue
+            }
             val imageUrl = obj.optString("image").takeIf {
                 it.isNotBlank() && !it.equals("null", ignoreCase = true)
             }

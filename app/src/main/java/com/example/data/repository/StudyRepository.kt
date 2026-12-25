@@ -19,6 +19,8 @@ import com.example.data.local.FlaggedQuestionDao
 import com.example.data.local.FlaggedQuestionEntity
 import com.example.data.local.MistakeDao
 import com.example.data.local.MistakeEntryEntity
+import com.example.data.local.MistakeSubjectTuple
+import com.example.data.local.MistakeTopicTuple
 import com.example.data.local.MistakeWithQuestion
 import com.example.data.local.QuestionDao
 import com.example.data.local.QuestionEntity
@@ -100,7 +102,7 @@ class StudyRepository(
     }
     val unmasteredMistakes: Flow<List<MistakeWithQuestion>> =
         mistakeDao.observeUnmasteredMistakes().map { mistakes ->
-            mistakes.filter { it.question?.isUsableForStudents() == true }
+            mistakes.filter { it.question?.isEligibleForStudents() == true }
         }
     val activeExam: Flow<ActiveExamEntity?> = activeExamDao.observeActiveExam()
     val recentHistory: Flow<List<ExamHistoryEntity>> = examHistoryDao.observeRecentHistory()
@@ -118,10 +120,7 @@ class StudyRepository(
 
     companion object {
         /** Bump when the cleanup rules change so the scan re-runs once on next launch. */
-        private const val ALOC_CLEANUP_POLICY_VERSION = "cleanup-v1"
-
-        /** Upper bound fetched before shuffling diagram practice questions. */
-        private const val DIAGRAM_FETCH_CAP = 200
+        private const val ALOC_CLEANUP_POLICY_VERSION = "cleanup-v2"
 
         /** Parsed offline question lists, reused when switching subjects/topics. */
         private val parsedOfflineCache = ConcurrentHashMap<String, List<QuestionEntity>>()
@@ -172,6 +171,7 @@ class StudyRepository(
                 else -> minYear
             }
             !AlocSyllabusPolicy.isWithinRollingWindow(q.year, floor) ||
+                !q.isCompleteForStudents() ||
                 AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
                     subjectSlug = q.subject,
                     questionHtml = q.questionHtml,
@@ -250,16 +250,7 @@ class StudyRepository(
 
         for (slug in subjects) {
             val allForSubject = questionDao.getQuestionsForSubject(slug)
-                .filterNot { q ->
-                    AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
-                        subjectSlug = q.subject,
-                        questionHtml = q.questionHtml,
-                        section = q.section,
-                        options = listOf(q.optionA, q.optionB, q.optionC, q.optionD),
-                        explanation = q.baseExplanation,
-                        examYear = AlocSyllabusPolicy.parseExamYear(q.year)
-                    )
-                }
+                .filter { it.isEligibleForStudents() }
             val available = if (examYear == "AUTO") {
                 allForSubject
             } else {
@@ -323,16 +314,7 @@ class StudyRepository(
 
         for (slug in subjectList) {
             val allForSubject = questionDao.getQuestionsForSubject(slug)
-                .filterNot { q ->
-                    AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
-                        subjectSlug = q.subject,
-                        questionHtml = q.questionHtml,
-                        section = q.section,
-                        options = listOf(q.optionA, q.optionB, q.optionC, q.optionD),
-                        explanation = q.baseExplanation,
-                        examYear = AlocSyllabusPolicy.parseExamYear(q.year)
-                    )
-                }
+                .filter { it.isEligibleForStudents() }
             val available = if (examYear == "AUTO") {
                 allForSubject
             } else {
@@ -383,7 +365,7 @@ class StudyRepository(
         drillTitle: String? = null
     ): Result<LoadedExamSession> {
         val mistakes = mistakeDao.getUnmasteredMistakesOnce()
-            .filter { it.question?.isUsableForStudents() == true }
+            .filter { it.question?.isEligibleForStudents() == true }
             .filter { subjectFilter == null || it.entry.subject == subjectFilter }
             .filter { it.entry.wrongCount >= minWrongCount }
 
@@ -431,6 +413,7 @@ class StudyRepository(
 
     suspend fun startSavedTopicDrill(subjectSlug: String, topic: String): Result<LoadedExamSession> {
         val questions = questionDao.getAiDrillQuestions(subjectSlug, topic)
+            .filter { it.isEligibleForStudents() }
         if (questions.isEmpty()) {
             return Result.failure(IllegalStateException("No saved drill questions found for $topic."))
         }
@@ -455,7 +438,7 @@ class StudyRepository(
     /** Cached past-question counts per topic for the Practice-by-Topic page. */
     suspend fun getPastTopicCounts(subjectSlug: String): Map<String, Int> =
         questionDao.getQuestionsForSubject(subjectSlug)
-            .filter { it.source.equals("ALOC", ignoreCase = true) }
+            .filter { it.source.equals("ALOC", ignoreCase = true) && it.isEligibleForStudents() }
             .groupingBy { it.topic }
             .eachCount()
 
@@ -466,6 +449,7 @@ class StudyRepository(
         questionCount: Int = 20
     ): Result<LoadedExamSession> {
         val questions = questionDao.getPastQuestionsForTopic(subjectSlug, topic)
+            .filter { it.isEligibleForStudents() }
             .shuffled()
             .take(questionCount.coerceAtLeast(1))
         if (questions.isEmpty()) {
@@ -686,7 +670,7 @@ class StudyRepository(
 
     suspend fun getUnmasteredMistakesSnapshot(subjectFilter: String? = null): List<MistakeWithQuestion> {
         return mistakeDao.getUnmasteredMistakesOnce()
-            .filter { it.question?.isUsableForStudents() == true }
+            .filter { it.question?.isEligibleForStudents() == true }
             .filter { subjectFilter.isNullOrBlank() || it.entry.subject.equals(subjectFilter, ignoreCase = true) }
     }
 
@@ -740,7 +724,7 @@ class StudyRepository(
         } else {
             bookmarkDao.getBookmarksForSubject(subjectFilter).map { it.questionId }
         }
-        return questionDao.getQuestionsByIds(ids)
+        return questionDao.getQuestionsByIds(ids).filter { it.isEligibleForStudents() }
     }
 
     // ---- Flagged questions ----
@@ -788,7 +772,7 @@ class StudyRepository(
         val rows = dao.getFlaggedOnce(subject)
         if (rows.isEmpty()) return emptyList()
         val byId = questionDao.getQuestionsByIds(rows.map { it.questionId }).associateBy { it.id }
-        return rows.mapNotNull { byId[it.questionId] }
+        return rows.mapNotNull { byId[it.questionId] }.filter { it.isEligibleForStudents() }
     }
 
     // ---- Question reports ----
@@ -894,6 +878,7 @@ class StudyRepository(
     suspend fun getTopicQuestions(subjectSlug: String, topic: String): List<QuestionEntity> =
         cachedQuestions("topic|$subjectSlug|$topic") {
             questionDao.getPastQuestionsForTopic(subjectSlug, topic)
+                .filter { it.isEligibleForStudents() }
         }
 
     suspend fun getCachedTopicLesson(subjectSlug: String, topic: String): CachedTopicLessonEntity? =
@@ -964,17 +949,20 @@ class StudyRepository(
     ): List<QuestionEntity> = withContext(Dispatchers.IO) {
         val clean = query.trim()
         if (clean.isEmpty()) return@withContext emptyList()
-        questionDao.searchQuestions(
+        questionDao.searchQuestionsMatching(
             pattern = "%${escapeLike(clean)}%",
-            subject = subjectSlug.orEmpty(),
-            limit = limit.coerceIn(1, 200)
+            subject = subjectSlug.orEmpty()
         )
+            .filter { it.isEligibleForStudents() }
+            .take(limit.coerceIn(1, 200))
     }
 
     /**
      * Paginated filtered search. A blank query is allowed only when another filter
      * is active; with no text and no filters this returns an empty page. `%`, `_`
-     * and `\` in the query are escaped to match literally.
+     * and `\` in the query are escaped to match literally. Eligibility (visible
+     * stem, complete options/answer, no retired English novels) is applied before
+     * pagination so items, total and page bounds always describe the same set.
      */
     suspend fun searchQuestionPage(
         filters: QuestionSearchFilters,
@@ -992,23 +980,17 @@ class StudyRepository(
                 limit = safeLimit
             )
         }
-        val pattern = searchPatternFor(clean)
-        val items = questionDao.searchQuestionsPage(
-            pattern = pattern,
-            subject = clean.subjectSlug,
-            year = clean.year,
-            topic = clean.topic,
-            diagramOnly = clean.hasDiagramOnly,
-            limit = safeLimit,
-            offset = safeOffset
-        )
-        val total = questionDao.countSearchQuestions(
-            pattern = pattern,
+        val eligible = questionDao.searchQuestionsMatchingFilters(
+            pattern = searchPatternFor(clean),
             subject = clean.subjectSlug,
             year = clean.year,
             topic = clean.topic,
             diagramOnly = clean.hasDiagramOnly
-        )
+        ).filter { it.isEligibleForStudents() }
+        val total = eligible.size
+        val from = safeOffset.coerceAtMost(total)
+        val until = (from + safeLimit).coerceAtMost(total)
+        val items = if (from < until) eligible.subList(from, until) else emptyList()
         QuestionSearchPage(items = items, total = total, offset = safeOffset, limit = safeLimit)
     }
 
@@ -1021,12 +1003,19 @@ class StudyRepository(
         withContext(Dispatchers.IO) {
             val clean = filters.normalized()
             if (!clean.hasActiveFilter) return@withContext emptyList()
-            questionDao.getSearchTopics(
+            questionDao.searchQuestionsMatchingFilters(
                 pattern = searchPatternFor(clean),
                 subject = clean.subjectSlug,
                 year = clean.year,
+                topic = "",
                 diagramOnly = clean.hasDiagramOnly
             )
+                .asSequence()
+                .filter { it.topic.isNotBlank() && it.isEligibleForStudents() }
+                .map { it.topic }
+                .distinct()
+                .sortedWith(String.CASE_INSENSITIVE_ORDER)
+                .toList()
         }
 
     private fun escapeLike(raw: String): String = raw
@@ -1050,15 +1039,7 @@ class StudyRepository(
             )
         }
         val cap = limit.coerceIn(1, 40)
-        val questions = questionDao.searchQuestionsPage(
-            pattern = searchPatternFor(clean),
-            subject = clean.subjectSlug,
-            year = clean.year,
-            topic = clean.topic,
-            diagramOnly = clean.hasDiagramOnly,
-            limit = cap,
-            offset = 0
-        ).filter { it.isUsableForStudents() }
+        val questions = searchQuestionPage(clean, limit = cap, offset = 0).items
         if (questions.isEmpty()) {
             return@withContext Result.failure(
                 IllegalStateException(
@@ -1085,7 +1066,10 @@ class StudyRepository(
             val questions = if (combined.isEmpty()) {
                 emptyList()
             } else {
-                questionDao.getQuestionsByIds(combined).shuffled().take(cap)
+                questionDao.getQuestionsByIds(combined)
+                    .filter { it.isEligibleForStudents() }
+                    .shuffled()
+                    .take(cap)
             }
             if (questions.isEmpty()) {
                 return@withContext Result.failure(
@@ -1103,12 +1087,12 @@ class StudyRepository(
             )
         }
 
-    /** Count usable questions with a real diagram image in the resolved subjects. */
+    /** Count eligible questions with a real diagram image in the resolved subjects. */
     suspend fun countDiagramQuestions(subjects: Collection<String> = emptyList()): Int =
         withContext(Dispatchers.IO) {
             val resolved = resolveSubjects(subjects)
             if (resolved.isEmpty()) return@withContext 0
-            questionDao.countDiagramQuestions(resolved)
+            questionDao.getDiagramQuestionsAll(resolved).count { it.isEligibleForStudents() }
         }
 
     /** Diagram-only practice; empty [subjects] uses the student's selected subjects. */
@@ -1121,7 +1105,8 @@ class StudyRepository(
         val questions = if (resolved.isEmpty()) {
             emptyList()
         } else {
-            questionDao.getDiagramQuestions(resolved, DIAGRAM_FETCH_CAP)
+            questionDao.getDiagramQuestionsAll(resolved)
+                .filter { it.isEligibleForStudents() }
                 .shuffled()
                 .take(cap)
         }
@@ -1157,16 +1142,7 @@ class StudyRepository(
         val duration = durationMinutes.coerceIn(1, 240)
         ensureStarterQuestionsSeeded()
         val available = questionDao.getQuestionsForSubject(subject.slug)
-            .filterNot { q ->
-                AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
-                    subjectSlug = q.subject,
-                    questionHtml = q.questionHtml,
-                    section = q.section,
-                    options = listOf(q.optionA, q.optionB, q.optionC, q.optionD),
-                    explanation = q.baseExplanation,
-                    examYear = AlocSyllabusPolicy.parseExamYear(q.year)
-                )
-            }
+            .filter { it.isEligibleForStudents() }
         if (available.size < requestedCount) {
             return@withContext Result.failure(
                 IllegalStateException(
@@ -1246,8 +1222,18 @@ class StudyRepository(
     suspend fun buildStudentContext(): StudentContext = withContext(Dispatchers.IO) {
         val profile = prefsRepo.studentProfile.first()
         val subjects = prefsRepo.selectedSubjects.first()
-        val mistakeTopics = mistakeDao.getUnmasteredTopicCounts(8)
-        val mistakeSubjects = mistakeDao.getUnmasteredSubjectCounts()
+        val eligibleMistakes = mistakeDao.getUnmasteredMistakesOnce()
+            .filter { it.question?.isEligibleForStudents() == true }
+        val mistakeTopics = eligibleMistakes
+            .filter { it.entry.topic.isNotBlank() }
+            .groupBy { it.entry.subject to it.entry.topic }
+            .map { (key, rows) -> MistakeTopicTuple(key.first, key.second, rows.size) }
+            .sortedByDescending { it.questionCount }
+            .take(8)
+        val mistakeSubjects = eligibleMistakes
+            .groupBy { it.entry.subject }
+            .map { (subject, rows) -> MistakeSubjectTuple(subject, rows.size) }
+            .sortedByDescending { it.questionCount }
         val history = examHistoryDao.getRecentHistoryOnce(8)
         StudentContext.from(
             studentName = profile.studentName,
@@ -1308,14 +1294,14 @@ class StudyRepository(
         val picked = linkedMapOf<String, List<String>>()
         subjects.forEachIndexed { index, slug ->
             val pool = questionDao.getQuestionsForSubject(slug)
-                .filter { it.source.equals("ALOC", ignoreCase = true) }
+                .filter { it.source.equals("ALOC", ignoreCase = true) && it.isEligibleForStudents() }
                 .shuffled()
             picked[slug] = pool.take(quotas.getOrElse(index) { 2 }).map { it.id }
         }
         if (picked.values.sumOf { it.size } < 10) {
             val extras = subjects.flatMap { slug ->
                 questionDao.getQuestionsForSubject(slug)
-                    .filter { it.source.equals("ALOC", ignoreCase = true) }
+                    .filter { it.source.equals("ALOC", ignoreCase = true) && it.isEligibleForStudents() }
                     .map { it.id }
             }.distinct().shuffled()
             var needed = 10 - picked.values.sumOf { it.size }

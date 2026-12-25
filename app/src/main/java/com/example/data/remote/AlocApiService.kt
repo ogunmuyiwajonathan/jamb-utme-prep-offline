@@ -138,8 +138,44 @@ object AlocSyllabusPolicy {
         Regex("\\btayo\\s+ajayi\\b|\\bvanessa\\s+richardson\\b", RegexOption.IGNORE_CASE),
         // In Dependence rows that name only the characters/novel ("Tayo met Vanessa").
         Regex("\\bvanessa\\b.*\\b(tayo|charlie|novel|independence)\\b|\\b(tayo|charlie|novel|independence)\\b.*\\bvanessa\\b", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)),
-        Regex("\\bjide\\s+middleton\\b|\\befe\\s+ekpo\\b|\\bnene\\s+ekpo\\b", RegexOption.IGNORE_CASE),
-        Regex("\\bobuosa\\b.*\\b(ike|ikechukwu|teacher\\s+zaccheus)\\b|\\bteacher\\s+zaccheus\\b", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL))
+        Regex("\\bjide\\s+middleton\\b|\\befe\\s+ekpo\\b|\\bnene\\s+ekpo\\b", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)),
+        Regex("\\bobuosa\\b.*\\b(ike|ikechukwu|teacher\\s+zaccheus)\\b|\\bteacher\\s+zaccheus\\b", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)),
+        // 2013/2014 The Successors (Jerry Agada). The 2013 archive also stores
+        // the apostrophe mojibaked ("Agadaâ€™s"), so distinctive character names
+        // and the "based on ... The Successors" framing back up the author
+        // rule. A bare "the successor(s)" rule is deliberately NOT used: that
+        // phrase is ordinary English a comprehension passage can contain.
+        Regex("\\bjerry\\s+agada\\b", RegexOption.IGNORE_CASE),
+        Regex(
+            "\\bterkura\\b|\\bifenne\\b|\\bow[io]{2}cho\\b|\\btorkwase\\b|\\bokoh\\b|\\bonyilo\\b|\\bmifa\\b",
+            RegexOption.IGNORE_CASE
+        ),
+        Regex(
+            "\\bbased\\s+on\\b[^.]{0,60}\\bthe\\s+successors?\\b",
+            setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)
+        ),
+        // 2017 In Dependence rows whose stem omits the author and the novel
+        // title and carries only the plot or topic. Every rule is paired with
+        // a second cue from the same question so a generic passage (Negritude,
+        // a Nigerian film, a student's paper) and the 2013 "Novel laureate"
+        // vocab row or Abuja pottery passage are never filtered.
+        Regex(
+            "\\bnegritude\\b[^.]*\\bnovel\\b|\\bnovel\\b[^.]*\\bnegritude\\b",
+            setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)
+        ),
+        Regex("\\bmr\\.?\\s+richardson\\b", RegexOption.IGNORE_CASE),
+        Regex(
+            "\\barticle\\s+published\\s+in\\s+(?:the\\s+)?student'?s?\\s+paper\\b",
+            RegexOption.IGNORE_CASE
+        ),
+        Regex(
+            "\\bfrancis\\b.*\\b(ike|simon|margery|charlie)\\b|\\b(ike|simon|margery|charlie)\\b.*\\bfrancis\\b",
+            setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)
+        ),
+        Regex(
+            "\\b(simon|margery)\\b.*\\b(ike|francis|charlie)\\b|\\b(ike|francis|charlie)\\b.*\\b(simon|margery)\\b",
+            setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)
+        )
     )
 
     fun isOutdatedEnglishNovelQuestion(

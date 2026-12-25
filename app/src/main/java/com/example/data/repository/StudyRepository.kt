@@ -120,7 +120,7 @@ class StudyRepository(
 
     companion object {
         /** Bump when the cleanup rules change so the scan re-runs once on next launch. */
-        private const val ALOC_CLEANUP_POLICY_VERSION = "cleanup-v2"
+        private const val ALOC_CLEANUP_POLICY_VERSION = "cleanup-v3"
 
         /** Parsed offline question lists, reused when switching subjects/topics. */
         private val parsedOfflineCache = ConcurrentHashMap<String, List<QuestionEntity>>()

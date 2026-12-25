@@ -18,6 +18,8 @@ import com.example.data.remote.MultiProviderAiService
 import com.example.data.repository.StudyRepository
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import org.json.JSONArray
+import org.json.JSONObject
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -189,6 +191,458 @@ class RetiredNovelAndIncompleteQuestionTest {
         )
         // Non-English subjects are never filtered by the English novel policy.
         assertFalse(flagged("In The Potter's Wheel, what was the theme?", subject = "literature"))
+    }
+
+    // ---- cleanup-v3: remaining pre-Lekki bundled English novel rows ----
+
+    private data class NovelRow(
+        val label: String,
+        val year: Int,
+        val id: String,
+        val question: String,
+        val section: String,
+        val options: List<String>,
+        val solution: String
+    )
+
+    /**
+     * Mirrors [AlocApiClient.parseAlocResponse]: each field is normalized with
+     * [AlocSyllabusPolicy.normalizeText] before the policy sees it.
+     */
+    private fun flaggedAsParsed(row: NovelRow, subject: String = "english"): Boolean =
+        AlocSyllabusPolicy.isOutdatedEnglishNovelQuestion(
+            subjectSlug = subject,
+            questionHtml = AlocSyllabusPolicy.normalizeText(row.question),
+            section = AlocSyllabusPolicy.normalizeText(row.section)
+                .takeIf { !it.equals("null", ignoreCase = true) }.orEmpty(),
+            options = row.options.map { AlocSyllabusPolicy.normalizeText(it) },
+            explanation = AlocSyllabusPolicy.normalizeText(row.solution)
+                .takeIf { !it.equals("null", ignoreCase = true) }.orEmpty(),
+            examYear = row.year
+        )
+
+    // ---- rows added in cleanup-v3 (copied verbatim from app/src/main/assets/alocpack/english) ----
+
+    private val newlyFlaggedNovelRows = listOf(
+        NovelRow(
+            label = "successors_2013_inferred_terkura",
+            year = 2013,
+            id = "e28580a2-490f-491b-a7be-1d618b239b84",
+            question = """It can be inferred from the novel that Mr, 
+Eze was Terkura Atsenâ€™s""",
+            section = """<b>Questions 31 - 35 are based on Jerry Agadaâ€™s 
+The Successors.</b>""",
+            options = listOf(
+                """business partner""",
+                """uncle""",
+                """role model""",
+                """boss."""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "successors_2013_ifenne_politics",
+            year = 2013,
+            id = "f6da73dd-7056-445f-b95b-d56400d005c7",
+            question = """From the novel, David thought Ifenne 
+should be involved in politics because he 
+wanted him to â€¦â€¦â€¦""",
+            section = """<b>Questions 31 - 35 are based on Jerry Agadaâ€™s 
+The Successors.</b>""",
+            options = listOf(
+                """make a â€˜nameâ€™ for posterity""",
+                """rig the election for someone""",
+                """take part in the election process""",
+                """extort money from the people"""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "successors_2013_owiocho_civil_war",
+            year = 2013,
+            id = "ad8574a5-13ac-47ed-ab1d-b93fdcfa0ef1",
+            question = """The civil war created business opportunities 
+for people like Owiocho because""",
+            section = """<b>Questions 31 - 35 are based on Jerry Agadaâ€™s 
+The Successors.</b>""",
+            options = listOf(
+                """he became the supplier of all essential 
+commodities""",
+                """the Ibos were conscripted into the army""",
+                """the exit of the Ibos created a vacuum""",
+                """the Ibos had ventured into other businesses."""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "successors_2013_ifenne_future_bright",
+            year = 2013,
+            id = "8dc15c60-b7ea-4fc4-87b8-2d97d9c98b93",
+            question = """My boy, your future is bright, you can be 
+anything you want to be â€¦.
+The statement above was made because Ifenne 
+â€˜had""",
+            section = """<b>Questions 31 - 35 are based on Jerry Agadaâ€™s 
+The Successors.</b>""",
+            options = listOf(
+                """purchased his first bus""",
+                """been working for others to make profit""",
+                """been planning to excel""",
+                """proven himself faithful and committed"""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "successors_2013_ibo_competitors",
+            year = 2013,
+            id = "174fe6c7-1be3-42c7-adac-151a0ac02654",
+            question = """The departure of Ibo competitors to the 
+East had favoured""",
+            section = """<b>Questions 31 - 35 are based on Jerry Agadaâ€™s 
+The Successors.</b>""",
+            options = listOf(
+                """Okohâ€™s marriage""",
+                """Mama Okohâ€™s business""",
+                """Torkwase at Otukpo""",
+                """Sgt. Onyilo in the war front"""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "successors_2013_owoicho_civil_war",
+            year = 2013,
+            id = "jambpro_english_22890",
+            question = """<p>The civil war created business opportunities for people like Owoicho because</p>""",
+            section = """The question is based on Jerry Agada's The Successors.""",
+            options = listOf(
+                """<p style="letter-spacing: 0.4992px;">The Ibos were conscripted into the army</p>""",
+                """<p style="letter-spacing: 0.4992px;">The exit of the Ibos created a vacuum</p>""",
+                """<p style="letter-spacing: 0.4992px;">The Ibos had ventured into other businesses</p>""",
+                """<p><span style="letter-spacing: 0.4992px;">He became the supplier of all essential commodities</span><br></p>"""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "successors_2014_okoh_meh_marriage",
+            year = 2014,
+            id = "jambpro_english_17636",
+            question = """<p>The entertainment expenses for Okoh Ameh's traditional marriage rites were paid for by</p>""",
+            section = """Questions are based on Jerry Agada's 'The Successor'.""",
+            options = listOf(
+                """<p>OkohAme's parents</p>""",
+                """<p>The bride's parents</p>""",
+                """<p>Okoh Ameh&nbsp;</p>""",
+                """<p>Terkura Atsen</p>"""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "successors_2014_mifa_bob_marley",
+            year = 2014,
+            id = "jambpro_english_17638",
+            question = """<p>Mifa's friend asserted that Bob Marley and other reggae stars were&nbsp;<span style="font-size: 0.875rem; letter-spacing: 0.0312rem;">good because they</span></p>""",
+            section = """Questions are based on Jerry Agada's 'The Successor'.""",
+            options = listOf(
+                """<p>Smoke Indian hemp</p>""",
+                """<p>Were gainfully employed</p>""",
+                """<p>Listened to their parents</p>""",
+                """<p>Went to school</p>"""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "successors_2014_terkura_balance_money",
+            year = 2014,
+            id = "jambpro_english_17639",
+            question = """<p>From the novel, what did Terkura do with the balance of the money Chief Ofega paid him?</p>""",
+            section = """Questions are based on Jerry Agada's 'The Successor'.""",
+            options = listOf(
+                """<p>He married another wife</p>""",
+                """<p>He bought a beautiful house</p>""",
+                """<p>He invested it in business</p>""",
+                """<p>He bought two cars to his father</p>"""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "successors_2014_makurdi_prominent",
+            year = 2014,
+            id = "jambpro_english_17640",
+            question = """<p>Makurdi became more prominent because of the&nbsp;</p>""",
+            section = """Questions are based on Jerry Agada's 'The Successor'.""",
+            options = listOf(
+                """<p>Road</p>""",
+                """<p>Bridge</p>""",
+                """<p>International hotle</p>""",
+                """<p>Railway</p>"""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "successors_2014_maria_husband_hotel",
+            year = 2014,
+            id = "jambpro_english_17642",
+            question = """<p>In the novel, Maria's tolerance of her husband spending half the night on duty at the hotel was considered a</p>""",
+            section = """Questions are based on Jerry Agada's 'The Successor'.""",
+            options = listOf(
+                """<p>Way of taking a great risk&nbsp;</p>""",
+                """<p>Way to remedy all marital problems</p>""",
+                """<p>Necessary price for the success of their marriage</p>""",
+                """<p>The bad thing that couples should discourage</p>"""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "independence_2017_nigerian_film",
+            year = 2017,
+            id = "jambpro_english_14079",
+            question = """<p>From the novel, the Nigerian film shown created mixed reactions in</p>""",
+            section = """""",
+            options = listOf(
+                """<p>Simon</p>""",
+                """<p>Ike</p>""",
+                """<p>Francis</p>""",
+                """<p>Margery</p>"""
+            ),
+            solution = """<p class="MsoNormal">The answer is B Ike one of the minor characters in the
+text<o:p></o:p></p>"""
+        ),
+        NovelRow(
+            label = "independence_2017_negritude",
+            year = 2017,
+            id = "jambpro_english_14080",
+            question = """<p>The mention of Negritude, in the novel, is an example of&nbsp;</p>""",
+            section = """""",
+            options = listOf(
+                """<p>African contribution to democracy&nbsp;</p>""",
+                """<p>African tribal custom</p>""",
+                """<p>African contribution to western civilization</p>""",
+                """<p>African adoption of western culture&nbsp;</p>"""
+            ),
+            solution = """<p class="MsoNormal">The answer is C African contribution to Western civilization
+as highlighted in the text&nbsp;<o:p></o:p></p>"""
+        ),
+        NovelRow(
+            label = "independence_2017_cross_cultural_breeding",
+            year = 2017,
+            id = "jambpro_english_14082",
+            question = """<p>Who among the following emphasized the importance of cross-cultural breeding?</p>""",
+            section = """""",
+            options = listOf(
+                """<p>Senghor</p>""",
+                """<p>Cesaire</p>""",
+                """<p>Charlie</p>""",
+                """<p>Simon</p>"""
+            ),
+            solution = """<p class="MsoNormal">The answer is A <b>Senghor</b> a reference to Leopold Senghor a
+famous scholar<o:p></o:p></p>"""
+        ),
+        NovelRow(
+            label = "independence_2017_lumumba",
+            year = 2017,
+            id = "jambpro_english_14083",
+            question = """<p>Mr. Richardson's daughter was bothered about Lumumba and thus wanted to go to</p>""",
+            section = """""",
+            options = listOf(
+                """<p>Gabon</p>""",
+                """<p>Congo</p>""",
+                """<p>Togo</p>""",
+                """<p>Guinea</p>"""
+            ),
+            solution = """<p class="MsoNormal">The answer is D Guinea an Afro country<o:p></o:p></p>"""
+        ),
+        NovelRow(
+            label = "independence_2017_students_paper",
+            year = 2017,
+            id = "jambpro_english_14086",
+            question = """<p>The article published in student's paper criticized women for</p>""",
+            section = """""",
+            options = listOf(
+                """<p>Playing music always&nbsp;</p>""",
+                """<p>Overdressing</p>""",
+                """<p>Distracting the men</p>""",
+                """<p>Partying</p>"""
+            ),
+            solution = """<p class="MsoNormal">The answer is D Partying as highlighted in the text&nbsp;<o:p></o:p></p>"""
+        ),
+        NovelRow(
+            label = "independence_2017_francis_pointed_out",
+            year = 2017,
+            id = "jambpro_english_14087",
+            question = """<p>In the novel, Francis pointed out to Ike that Nigerians</p>""",
+            section = """""",
+            options = listOf(
+                """<p>Were inexperienced in western democracy</p>""",
+                """<p>Had taken control of their own affairs</p>""",
+                """<p>Should know their history better</p>""",
+                """<p>Should speak with one voice&nbsp;</p>"""
+            ),
+            solution = """<p class="MsoNormal">The answer is D Should speak with one voice as highlighted in
+the text&nbsp;<o:p></o:p></p>"""
+        ),
+    )
+
+    private val protectedPassageRows = listOf(
+        NovelRow(
+            label = "protected_2013_novel_laureate_vocab",
+            year = 2013,
+            id = "9c4a03f6-53dc-4d4e-93a7-2334cbfb863c",
+            question = """The Novel laureate's activity in the field of science is <u>heinous</u>""",
+            section = """In each of questions 46 to 55, choose the option <b>opposite</b> in meaning to the word or phrase underlined.""",
+            options = listOf(
+                """Laudable""",
+                """Deplorable""",
+                """forgettable""",
+                """Indelible"""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "protected_2013_abuja_pottery",
+            year = 2013,
+            id = "jambpro_english_22864",
+            question = """<div>Which of the following was a reason for choosing Abuja as pottery centre?</div>""",
+            section = """Read the passage and answer the question.
+
+<p>&nbsp;In 1951, the Government decided to start a Pottery Training Centre where new and more advantaged technical methods, especially glazing, could be taught. The centre was intended to serve the whole of the defunct Northern Region, and there were several reasons for choosing Abuja.</p><p><br></p><p>The first was the excellence of the traditional pottery made in the Emirate. Secondly, firewood is plentiful; this is a most important consideration, because in the making of glazed pottery, more firewood than clay is required. Thirdly, there are good clays, and good local sources for the raw materials needed for the glazes. Fourthly, water, which is another important raw material, is plentiful. Finally, Abuja is in a central position for the whole region and is a town where learners from many different parts can find a congenial temporary home, and where the Emir and his Council are actively interested in the project.</p><p><br></p><p>&nbsp; &nbsp;Nearly all the making is done by a process called 'throwing', so called because the lumps of clay are thrown the potter onto a wheel-head. They are weigh out so that each pot will be roughly the same size; for example, for making pint-sized jugs, the lumps of clay will be one and a half kilogrammes.</p><p><br></p><p>The potter sits on the saddle of the wheel and spins it by pushing a pedal with his left foot. He has a bowl of water, a loofah, a bamboo knife, a pointed stick or porcupine quill, a wooden-smoothing tool which potters call a rib, and a piece of wire-like object that is used for wedging. He makes the wheel-heal slightly damp, and throws the lumps into the middle. The first work is to force the lump to the centre, then he presses his thumb into the middle of the lump, using water to keep it slippery.</p><p><br></p><p>When the bottom is of the right thickness, he begins to draw up the walls until they are of the right height. Then he shapes the belly and shoulder of the pot. He trims off any waste clay. In this way, a small and medium-sized pot can be made quickly and accurately.</p><p><br></p><p>Adapted from Robert, J.M.E and Smith, L.E.M (1978) Testing English language, AUP</p>""",
+            options = listOf(
+                """<p>It was the only place for pot makers</p>""",
+                """<p>Its proximity to raw materials</p>""",
+                """<p>It was the only place for glazed project</p>""",
+                """<p>Its medium sized pot project</p>"""
+            ),
+            solution = """<p>The passage mentions several reasons for choosing Abuja as the location for the pottery training center. </p><p>One of these reasons is the availability of raw materials needed for pottery making, especially for glazing. </p><p>The passage highlights that Abuja has good clays and local sources for the raw materials required for glazes, indicating its proximity to these essential resources.&nbsp;<br></p>"""
+        ),
+        NovelRow(
+            label = "protected_2020_independent_university",
+            year = 2020,
+            id = "0fd748c0-0603-4435-86fb-9a459ab21b58",
+            question = """It is important for university to be independent so that they can________""",
+            section = """The financing of the university will always be a vexatious problem not only because of the need for it to maintain a level of independence that allows for the thriving of intellectual pursuit but also for the size of the funding that is required to maintain an acceptable level of infrastructure in a modern university. The experience of the Nigerian university in recent years has, in this regard, been almost alarming. The funding levels requited constitute sufficient reasons for diversifying the sources. Even if the government was in a position on its own to meet all of the university's financial requirements, I consider it desirable that every effort be made to reduce such contribution in the interest of university autonomy. I also hold the view that the university should seek to become dependent, in a substantial way, on funds generated from within. In other words, the sources of funding the university should be diversified as much as possible. Based on this principle, Â·we can identify four sources - government, industry, students, and individual philanthropists. I must add quickly that each source has its own set of problems in its continuous interaction with the university, which ought to be addressed here. <br><br>
+Of all the four major sources of financing university education mentioned above, contribution through fees from the students involves intricate issues of special concern If government gives as an expression of its obligation to promote the general welfare of society if industry gives in order to enhance its chances of procurement of needed human information and material resources, as well as enhance its social responsibility if the general public gives as an indication of voluntary support for a worthy social cause, students (and by inference, their parents) should give in order to purchase an economic good for meeting their own felt need in the expectation that they will be satisfied with the product purchased. . <br><br>
+
+[Adapted from Onosode, GO: 'The politics of Managing People, Prospects and Poverty: The Role of the University, 1990 OAU Convocation}""",
+            options = listOf(
+                """attract funds from industries""",
+                """determine their goals""",
+                """be left to expand without any hindrances""",
+                """carry out effective research"""
+            ),
+            solution = """"""
+        ),
+        NovelRow(
+            label = "protected_2025_lekki_first",
+            year = 2025,
+            id = "jambpro_english_38554",
+            question = """<p>What was the common ritual at the morning assembly at Stardom on Tuesdays and&nbsp;<span style="font-size: 0.875rem; letter-spacing: 0.0312rem;">Thursdays?&nbsp;</span></p><div><br></div>""",
+            section = """From the novel; The Lekki Headmaster.""",
+            options = listOf(
+                """<p>Christian and Muslim Prayers.</p>""",
+                """<p>Words of Exaltation.</p>""",
+                """<p style="letter-spacing: 0.4992px;">The second stanza of the national anthem.</p>""",
+                """<p><span style="letter-spacing: 0.4992px;">The principal's address.</span></p>"""
+            ),
+            solution = """<p>On Tuesdays and Thursdays, Stardom Schools recited the second stanza of the national anthem:<b> "Oh God of creation, direct our noble cause..."</b> This can be found on page 6 of the novel.</p><div><br></div>"""
+        ),
+    )
+
+    @Test
+    fun `remaining bundled english novel rows from 2013 2014 and 2017 are flagged`() {
+        assertEquals(17, newlyFlaggedNovelRows.size)
+        assertEquals(17, newlyFlaggedNovelRows.map { it.id }.toSet().size)
+        assertEquals(12, newlyFlaggedNovelRows.count { it.id.startsWith("jambpro_english_") })
+        newlyFlaggedNovelRows.forEach { row ->
+            assertTrue(
+                "expected retired novel flag for ${row.label} (${row.id})",
+                flaggedAsParsed(row)
+            )
+        }
+        // The exact asset text is what the policy receives, including the
+        // mojibaked 2013 apostrophe that the author-only rule cannot rely on.
+        assertTrue(newlyFlaggedNovelRows.any { it.section.contains("Agadaâ€™s") })
+        assertTrue(newlyFlaggedNovelRows.any { it.question.contains("Mr. Richardson's daughter") })
+    }
+
+    @Test
+    fun `protected bundled english passages are not flagged by the retired novel policy`() {
+        assertEquals(4, protectedPassageRows.size)
+        assertEquals(4, protectedPassageRows.map { it.id }.toSet().size)
+        protectedPassageRows.forEach { row ->
+            assertFalse(
+                "protected passage must not be filtered: ${row.label} (${row.id})",
+                flaggedAsParsed(row)
+            )
+        }
+    }
+
+    @Test
+    fun `successors 2013 row from the bundled asset is dropped by parser and cleanup`() = runBlocking {
+        val successors = newlyFlaggedNovelRows.first {
+            it.id == "e28580a2-490f-491b-a7be-1d618b239b84"
+        }
+
+        // Parser path: the exact asset fields in an ALOC payload are filtered out.
+        val payload = JSONObject().put(
+            "data",
+            JSONArray().put(
+                JSONObject()
+                    .put("id", successors.id)
+                    .put("question", successors.question)
+                    .put("section", successors.section)
+                    .put(
+                        "option",
+                        JSONObject()
+                            .put("a", successors.options[0])
+                            .put("b", successors.options[1])
+                            .put("c", successors.options[2])
+                            .put("d", successors.options[3])
+                    )
+                    .put("answer", "c")
+                    .put("solution", successors.solution)
+                    .put("examyear", successors.year.toString())
+                    .put("subject", "english")
+            )
+        ).toString()
+        val batch = AlocApiClient().parseAlocResponse(
+            rawJson = payload,
+            subjectSlug = "english",
+            minYear = AlocSyllabusPolicy.BUNDLED_ENGLISH_MIN_YEAR
+        )
+        assertTrue(batch.questions.isEmpty())
+        assertEquals(1, batch.filteredOutCount)
+
+        // Stored-row path: ineligible for students, deleted by cleanup with its mistake.
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val db = Room.inMemoryDatabaseBuilder(context, NaijaPrepDatabase::class.java)
+            .allowMainThreadQueries()
+            .build()
+        try {
+            val prefs = UserPreferencesRepository(context)
+            val repo = buildRepo(db, prefs)
+            val storedSuccessors = q(
+                id = "aloc_english_${successors.id}",
+                year = successors.year.toString(),
+                section = AlocSyllabusPolicy.normalizeText(successors.section),
+                stem = AlocSyllabusPolicy.normalizeText(successors.question),
+                optionA = AlocSyllabusPolicy.normalizeText(successors.options[0]),
+                optionB = AlocSyllabusPolicy.normalizeText(successors.options[1]),
+                optionC = AlocSyllabusPolicy.normalizeText(successors.options[2]),
+                optionD = AlocSyllabusPolicy.normalizeText(successors.options[3]),
+                correctOption = "c"
+            )
+            val validRow = q(id = "cleanup_valid_neighbour")
+            assertFalse(storedSuccessors.isEligibleForStudents())
+            assertTrue(validRow.isEligibleForStudents())
+
+            db.questionDao().upsertAll(listOf(storedSuccessors, validRow))
+            db.mistakeDao().upsertMistake(mistake(storedSuccessors))
+            assertEquals(1, repo.cleanupOutdatedAlocQuestions(referenceYear = 2027))
+            assertNull(db.questionDao().getQuestionById(storedSuccessors.id))
+            assertNull(db.mistakeDao().getMistakeById(storedSuccessors.id))
+            assertNotNull(db.questionDao().getQuestionById(validRow.id))
+        } finally {
+            db.close()
+        }
     }
 
     // ---- Part B: visible stem + completeness helpers ----
@@ -407,7 +861,7 @@ class RetiredNovelAndIncompleteQuestionTest {
             val repo = buildRepo(db, prefs)
             prefs.saveBundledAlocImportVersion("pack-v1")
             prefs.saveAlocCleanupSignature(
-                "cleanup-v1|${AlocSyllabusPolicy.currentYear()}|pack-v1"
+                "cleanup-v2|${AlocSyllabusPolicy.currentYear()}|pack-v1"
             )
 
             val staleBlankStem = q(id = "stale_blank_stem", stem = "<p></p>")
@@ -417,7 +871,7 @@ class RetiredNovelAndIncompleteQuestionTest {
                 db.questionDao().getAllAlocQuestions().none { it.id == staleBlankStem.id }
             )
             assertEquals(
-                "cleanup-v2|${AlocSyllabusPolicy.currentYear()}|pack-v1",
+                "cleanup-v3|${AlocSyllabusPolicy.currentYear()}|pack-v1",
                 prefs.alocCleanupSignature.first()
             )
 
@@ -449,7 +903,7 @@ class RetiredNovelAndIncompleteQuestionTest {
             // repository-level eligibility filters themselves are exercised.
             prefs.saveBundledAlocImportVersion("test-pack")
             prefs.saveAlocCleanupSignature(
-                "cleanup-v2|${AlocSyllabusPolicy.currentYear()}|test-pack"
+                "cleanup-v3|${AlocSyllabusPolicy.currentYear()}|test-pack"
             )
             prefs.saveSelectedSubjects(listOf("english"))
 

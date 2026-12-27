@@ -5,8 +5,9 @@
 - Goal: Owner finishes testing v1.2.0 on phone (install from `C:\Users\User\Documents\NaijaPrep-v1.2.0.apk` or pull the GitHub release asset); fix anything reported.
 - Files in play: per report.
 - Evidence: v1.2.0 shipped 2026-12-27 — commits `4c4ea51` (features, 26 files +1065/-154), `c2f9d3e` (stage docs), `e147ffe` (snappier page transitions: NavHost fadeIn 120ms / fadeOut 90ms); branch `clean-main` pushed to `origin/main`; tag `v1.2.0` pushed; GitHub release https://github.com/ogunmuyiwajonathan/jamb-utme-prep-offline/releases/tag/v1.2.0 with asset `NaijaPrep-v1.2.0.apk` (31,000,055 bytes, sha256 284BA1BBFB16566F349D5ED736EA19C70FC8E14ECD03AEA0CB8F7DC173709FD3); APK copied to `C:\Users\User\Documents\NaijaPrep-v1.2.0.apk`; phone R58NC1G3TQN was disconnected at release time so the phone has the earlier v1.2.0 build without nav tweak (rebuild installed before = sha256 F11F…3B86). Portfolio updated to v1.2.0 and pushed (`b7fe4d2`, build OK, APK link = `releases/latest/download/NaijaPrep-v1.2.0.apk` HTTP 200).
-- Next step: confirm Vercel deployment of portfolio shows v1.2.0; install new APK on phone (when connected) and re-check page switching speed; address owner test reports.
-- Blockers: Phone not connected to adb at push time.
+- Next step: address owner test reports on the freshly installed v1.2.0 build.
+- Evidence (install): 2026-12-27 phone R58NC1G3TQN reconnected → `adb uninstall com.aistudio.naijaprep.jambqx` Success → `adb install -r NaijaPrep-v1.2.0.apk` (sha256 284BA1…9FD3) Success → versionName 1.2.0/versionCode 6, MainActivity resumed, no crash, first-run onboarding shown (app data cleared by uninstall).
+- Blockers: None.
 - Last update: 2026-12-27
 
 ## History

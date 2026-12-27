@@ -36,6 +36,8 @@ data class ExamScreenState(
     val targetJambScore: Int = 280,
     val remainingSeconds: Int = 7200,
     val isSubmitted: Boolean = false,
+    val isSubmitting: Boolean = false,
+    val submitError: String? = null,
     val isPracticeMode: Boolean = false,
     val elapsedSeconds: Int = 0,
     val showPracticeSummaryDialog: Boolean = false,
@@ -101,12 +103,6 @@ class ExamViewModel(private val repository: StudyRepository) : ViewModel() {
             val result = repository.loadActiveExamSession()
             result.onSuccess { session ->
                 loadedSession = session
-                val cachedAi = mutableMapOf<String, UiState<String>>()
-                session.questionsBySubject.values.flatten().forEach { q ->
-                    if (!q.aiExplanation.isNullOrBlank()) {
-                        cachedAi[q.id] = UiState.Success(q.aiExplanation)
-                    }
-                }
                 val startSubject = session.entity.currentSubject
                     .takeIf { session.subjects.contains(it) }
                     ?: session.subjects.firstOrNull().orEmpty()
@@ -133,7 +129,6 @@ class ExamViewModel(private val repository: StudyRepository) : ViewModel() {
                         isPracticeMode = session.entity.isPracticeMode,
                         elapsedSeconds = session.entity.elapsedSeconds,
                         scoreSummaries = computeSummaries(session.subjects, session.questionsBySubject, session.answers),
-                        aiTutorStates = cachedAi,
                         pomodoroEnabled = savedPomodoro && !session.entity.isSubmitted,
                         pomodoroContinuousSeconds = 0,
                         showPomodoroBreakPrompt = false,
@@ -163,7 +158,7 @@ class ExamViewModel(private val repository: StudyRepository) : ViewModel() {
             while (true) {
                 delay(1_000L)
                 val current = _state.value
-                if (current.isSubmitted) break
+                if (current.isSubmitted || current.isSubmitting) break
                 val nextState = advanceExamTimerTick(current)
                 _state.value = nextState
                 if (!nextState.isOnPomodoroBreak && !nextState.showPomodoroBreakPrompt && (nextState.remainingSeconds % 5 == 0 || nextState.elapsedSeconds % 5 == 0)) {
@@ -209,7 +204,7 @@ class ExamViewModel(private val repository: StudyRepository) : ViewModel() {
 
     fun pickOption(optionLetter: String) {
         val current = _state.value
-        if (current.isSubmitted) return
+        if (current.isSubmitted || current.isSubmitting) return
         val q = current.currentQuestion ?: return
 
         // In Practice Mode, options lock immediately once selected
@@ -239,7 +234,7 @@ class ExamViewModel(private val repository: StudyRepository) : ViewModel() {
 
     fun toggleFlagCurrent() {
         val current = _state.value
-        if (current.isSubmitted) return
+        if (current.isSubmitted || current.isSubmitting) return
         val q = current.currentQuestion ?: return
         val updated = current.flaggedIds.toMutableSet()
         if (!updated.add(q.id)) {
@@ -250,7 +245,8 @@ class ExamViewModel(private val repository: StudyRepository) : ViewModel() {
     }
 
     fun setSubmitDialogVisible(visible: Boolean) {
-        _state.update { it.copy(showSubmitDialog = visible) }
+        if (!visible && _state.value.isSubmitting) return
+        _state.update { it.copy(showSubmitDialog = visible, submitError = if (visible) it.submitError else null) }
     }
 
     fun setCalculatorVisible(visible: Boolean) {
@@ -311,27 +307,45 @@ class ExamViewModel(private val repository: StudyRepository) : ViewModel() {
     fun submitExamNow() {
         val session = loadedSession ?: return
         val current = _state.value
-        if (current.isSubmitted) return
+        if (current.isSubmitted || current.isSubmitting) return
+        _state.update { it.copy(isSubmitting = true, submitError = null, showSubmitDialog = true) }
         timerJob?.cancel()
+        timerJob = null
+        aiJob?.cancel()
+        aiJob = null
         viewModelScope.launch {
-            val summaries = repository.submitAndGradeExam(
-                session = session,
-                answers = current.answers,
-                flaggedIds = current.flaggedIds,
-                remainingSeconds = current.remainingSeconds,
-                currentSubject = current.activeSubject,
-                currentIndexInSubject = current.currentIndex,
-                elapsedSeconds = current.elapsedSeconds
-            )
-            _state.update {
-                it.copy(
-                    isSubmitted = true,
-                    showSubmitDialog = false,
-                    showPracticeSummaryDialog = current.isPracticeMode,
-                    showPomodoroBreakPrompt = false,
-                    isOnPomodoroBreak = false,
-                    scoreSummaries = summaries
+            try {
+                val summaries = repository.submitAndGradeExam(
+                    session = session,
+                    answers = current.answers,
+                    flaggedIds = current.flaggedIds,
+                    remainingSeconds = current.remainingSeconds,
+                    currentSubject = current.activeSubject,
+                    currentIndexInSubject = current.currentIndex,
+                    elapsedSeconds = current.elapsedSeconds
                 )
+                _state.update {
+                    it.copy(
+                        isSubmitted = true,
+                        isSubmitting = false,
+                        submitError = null,
+                        showSubmitDialog = false,
+                        showPracticeSummaryDialog = current.isPracticeMode,
+                        showPomodoroBreakPrompt = false,
+                        isOnPomodoroBreak = false,
+                        scoreSummaries = summaries
+                    )
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _state.update {
+                    it.copy(
+                        isSubmitting = false,
+                        submitError = e.localizedMessage?.takeIf { msg -> msg.isNotBlank() }
+                            ?: "Could not submit your exam. Check your connection and try again."
+                    )
+                }
             }
         }
     }

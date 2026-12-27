@@ -96,11 +96,11 @@ internal fun studentFacingAiFailureMessage(kind: AiFailureKind): String = when (
     AiFailureKind.AUTH ->
         "The AI key could not be used. Open Settings, check the API key, then try again."
     AiFailureKind.RATE_LIMITED ->
-        "The AI service is busy right now. Wait a minute, then try again."
+        "This AI has reached its limit and cannot help you again right now. Wait a minute, then tap Try Again."
     AiFailureKind.SERVER ->
-        "The AI service is unavailable right now. Try again in a few minutes."
+        "The AI service is unavailable right now. Tap Try Again in a moment."
     AiFailureKind.NETWORK ->
-        "The AI service could not be reached. Check your internet connection, then try again."
+        "I am offline. Check your internet connection, then tap Try Again."
     AiFailureKind.EMPTY ->
         "The AI service returned an empty reply. Try again, or switch models in Settings."
     AiFailureKind.REQUEST ->
@@ -112,8 +112,9 @@ internal fun studentFacingAiFailureMessage(kind: AiFailureKind): String = when (
 /**
  * Builds the ordered, deduplicated, bounded candidate list for one live text request:
  * primary config as selected, the same-provider overload retry (Gemini `gemma-3-27b-it`
- * or OpenRouter `openrouter/free`), then other credentials already saved in Settings
- * (OpenRouter key, Gemini Vision key). Pure so unit tests can verify the plan offline.
+ * or OpenRouter `openrouter/free`), then the saved OpenRouter key. Vision keys are never
+ * used for text-only requests so image quota/tokens are only spent on actual images.
+ * Pure so unit tests can verify the plan offline.
  */
 internal fun buildAiTextAttempts(
     config: AiProviderConfig,
@@ -183,17 +184,6 @@ internal fun buildAiTextAttempts(
                 model = OPENROUTER_TEXT_FALLBACK_MODEL,
                 apiKey = openRouterKey,
                 baseUrl = AiProvider.OPENROUTER.defaultBaseUrl
-            )
-        )
-    }
-    val geminiVisionKey = config.geminiVisionApiKey.trim()
-    if (geminiVisionKey.isNotEmpty()) {
-        add(
-            AiTextAttempt(
-                provider = AiProvider.GEMINI_1,
-                model = GEMINI_TEXT_FALLBACK_MODEL,
-                apiKey = geminiVisionKey,
-                baseUrl = AiProvider.GEMINI_1.defaultBaseUrl
             )
         )
     }
@@ -312,6 +302,9 @@ class MultiProviderAiService {
         val prompt = """
             You are an experienced Nigerian JAMB UTME tutor for $subjectName.
             Give a direct, clear JAMB exam explanation in under 150 words.
+            Voice: warm, witty teacher. Teach clearly first; one tiny playful tease about the
+            mistake is fine, but never mock the student's appearance, family, identity or ability,
+            and drop the teasing if the student sounds upset. Never insult or use profanity.
             $focusInstruction
 
             Question: ${question.questionHtml}
@@ -528,9 +521,14 @@ class MultiProviderAiService {
         config: AiProviderConfig,
         question: String,
         studentContext: String,
-        history: List<com.example.data.ai.CoachTurn> = emptyList()
+        history: List<com.example.data.ai.CoachTurn> = emptyList(),
+        imageBase64: String? = null,
+        imageMime: String = "image/jpeg"
     ): Result<String> {
-        val trimmedQuestion = question.trim()
+        val hasImage = !imageBase64.isNullOrBlank()
+        val trimmedQuestion = question.trim().ifEmpty {
+            if (hasImage) "Please explain this image/diagram." else ""
+        }
         if (trimmedQuestion.isEmpty()) {
             return Result.failure(IllegalArgumentException("Type a question for the coach first."))
         }
@@ -540,8 +538,11 @@ class MultiProviderAiService {
                 else "Coach: ${turn.text.trim().take(COACH_HISTORY_TURN_CHARS)}"
             }
         val prompt = buildString {
-            appendLine("You are NaijaPrep's UTME Study Coach for a Nigerian JAMB candidate.")
-            appendLine("Be direct, encouraging and practical. Write in plain English, no markdown headers.")
+            appendLine("You are NaijaPrep's UTME Study Coach for a Nigerian JAMB candidate — a witty, street-smart Nigerian teacher.")
+            appendLine("Voice: playful, funny, light Naija teacher flavour (e.g. 'Ah ah!', 'Oya', 'small small', 'no wahala'), short and clear. Teach first, tease second.")
+            appendLine("Mood check: read the student's tone. If they are playful, tease them lightly back. If they sound tired, sad, frustrated, anxious or discouraged, switch to a warm, caring, encouraging tone and drop the teasing completely.")
+            appendLine("Safe roasting: tease ONLY about the mistake, study habit or the question — NEVER about appearance, family, tribe, religion, identity, intelligence or ability. No insults, slurs or profanity. If the student asks you to stop or sounds hurt, apologise briefly and teach normally.")
+            appendLine("Write in plain English, no markdown headers.")
             appendLine()
             appendLine(studentContext)
             appendLine()
@@ -551,13 +552,33 @@ class MultiProviderAiService {
                 appendLine()
             }
             appendLine("Student's question: $trimmedQuestion")
+            if (hasImage) {
+                appendLine("The student attached an image/diagram. Look at it carefully, describe what you see briefly, then answer using it. Never guess what is not visible.")
+            }
             appendLine()
             appendLine("Rules:")
             appendLine("- Use the snapshot when relevant (name their weakest topics, scores and mistakes).")
             appendLine("- If they ask what to study, give at most 3 concrete actions with minutes each.")
             appendLine("- If they ask about a subject concept, explain it in 3-4 short steps.")
+            appendLine("- Always give the correct academic answer even when teasing.")
             appendLine("- Keep the whole reply under 180 words.")
         }.trimIndent()
+        if (hasImage) {
+            if (config.openrouterApiKey.isNotBlank()) {
+                return generateVisionExplanationOpenRouter(
+                    config = config,
+                    prompt = prompt,
+                    imageUrl = "data:$imageMime;base64,${imageBase64!!.trim()}"
+                )
+            }
+            val visionKey = config.geminiVisionApiKey.trim().ifEmpty { config.apiKey.trim() }
+            if (visionKey.isEmpty()) {
+                return Result.failure(
+                    IllegalStateException("Image questions need a vision-capable AI key. Add a Gemini Vision key in Settings, then tap Try Again.")
+                )
+            }
+            return generateGeminiVisionExplanation(config, prompt, imageBase64!!.trim(), visionKey)
+        }
         return generateText(config = config, prompt = prompt, expectJson = false)
     }
 

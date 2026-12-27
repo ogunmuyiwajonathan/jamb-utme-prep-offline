@@ -1,6 +1,10 @@
 package com.example.ui.viewmodel
 
 import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.net.Uri
+import android.util.Base64
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
@@ -31,6 +35,7 @@ import com.example.data.ai.quizTargetFromQuestion
 import com.example.data.ai.resolveQuizTarget
 import com.example.data.repository.StudyRepository
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -39,6 +44,8 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
+import java.io.ByteArrayOutputStream
 import java.util.Locale
 
 internal const val COACH_PERSISTENCE_FAILED_NOTICE =
@@ -81,7 +88,11 @@ data class AiCoachUiState(
     /** Past conversations, newest first, for the local chat history list. */
     val conversations: List<CoachConversationSummary> = emptyList(),
     /** True while the chat box is in "Quiz me on what?" compose mode. */
-    val quizMeMode: Boolean = false
+    val quizMeMode: Boolean = false,
+    /** Compressed JPEG base64 of a pending attached image, sent only after Send is tapped. */
+    val pendingImageBase64: String? = null,
+    /** Small preview bitmap for the pending attached image. */
+    val pendingImagePreview: android.graphics.Bitmap? = null
 )
 
 /** Context kept so the error banner's Retry can repeat the exact quiz generation request. */
@@ -93,7 +104,8 @@ private data class PendingQuizRequest(
 
 class AiCoachViewModel(
     private val repository: StudyRepository,
-    private val chatStore: CoachChatStore
+    private val chatStore: CoachChatStore,
+    private val appContext: Context? = null
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(AiCoachUiState())
@@ -101,6 +113,8 @@ class AiCoachViewModel(
 
     private var nextId = 1L
     private var lastFailedQuestion: String? = null
+    private var lastFailedImageBase64: String? = null
+    private var lastFailedImageMime: String = "image/jpeg"
     private var lastFailedQuiz: PendingQuizRequest? = null
     private var historyEpoch = 0
     private var restoreJob: Job? = null
@@ -226,7 +240,60 @@ class AiCoachViewModel(
         }
         val history = boundedHistory(priorMessages)
         _uiState.update { it.copy(isReplying = true, error = null) }
-        streamReply(question, history)
+        streamReply(question, history, lastFailedImageBase64, lastFailedImageMime)
+    }
+
+    /** Reads, downscales and compresses a picked image so vision tokens stay small. */
+    fun attachImage(uri: Uri) {
+        val ctx = appContext ?: return
+        viewModelScope.launch {
+            val result = withContext(Dispatchers.IO) {
+                runCatching { readCompressedImageBase64(ctx, uri) }
+            }
+            result.fold(
+                onSuccess = { (base64, preview) ->
+                    _uiState.update {
+                        it.copy(pendingImageBase64 = base64, pendingImagePreview = preview, error = null)
+                    }
+                },
+                onFailure = {
+                    _uiState.update { it.copy(error = "Could not read that image. Try another photo.") }
+                }
+            )
+        }
+    }
+
+    fun clearPendingImage() {
+        _uiState.update { it.copy(pendingImageBase64 = null, pendingImagePreview = null) }
+    }
+
+    private fun readCompressedImageBase64(ctx: Context, uri: Uri): Pair<String, Bitmap> {
+        val resolver = ctx.contentResolver
+        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        resolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, bounds) }
+        require(bounds.outWidth > 0 && bounds.outHeight > 0) { "Unreadable image" }
+        var sample = 1
+        while (bounds.outWidth / (sample * 2) >= 512 || bounds.outHeight / (sample * 2) >= 512) {
+            sample *= 2
+        }
+        val decoded = resolver.openInputStream(uri)?.use {
+            BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = sample })
+        } ?: error("Decode failed")
+        val maxDim = 1024
+        val scaled = if (decoded.width > maxDim || decoded.height > maxDim) {
+            val ratio = maxDim.toFloat() / maxOf(decoded.width, decoded.height)
+            Bitmap.createScaledBitmap(
+                decoded,
+                (decoded.width * ratio).toInt().coerceAtLeast(1),
+                (decoded.height * ratio).toInt().coerceAtLeast(1),
+                true
+            )
+        } else {
+            decoded
+        }
+        val out = ByteArrayOutputStream()
+        scaled.compress(Bitmap.CompressFormat.JPEG, 72, out)
+        return Base64.encodeToString(out.toByteArray(), Base64.NO_WRAP) to scaled
     }
 
     fun send(presetQuestion: String? = null) {
@@ -259,7 +326,9 @@ class AiCoachViewModel(
             else -> Unit
         }
 
-        if (state.quizMeMode) {
+        val pendingImageBase64 = state.pendingImageBase64
+        val hasPendingImage = pendingImageBase64 != null
+        if (state.quizMeMode && !hasPendingImage) {
             // Blank input keeps quiz mode open so the student can finish typing.
             if (question.isEmpty()) return
             val parsed = parseCoachQuizRequest(question)
@@ -275,12 +344,12 @@ class AiCoachViewModel(
             return
         }
 
-        if (question.isEmpty()) {
-            _uiState.update { it.copy(error = "Type a question first.") }
+        if (question.isEmpty() && !hasPendingImage) {
+            _uiState.update { it.copy(error = "Type a question or attach an image first.") }
             return
         }
 
-        val quizRequest = parseCoachQuizRequest(question)
+        val quizRequest = if (hasPendingImage) null else parseCoachQuizRequest(question)
         if (quizRequest != null) {
             when (quizRequest.kind) {
                 CoachQuizRequestKind.NEW_QUIZ -> {
@@ -309,19 +378,29 @@ class AiCoachViewModel(
 
         val history = boundedHistory(state.messages)
 
-        val studentMsg = CoachMessage(nextId++, fromStudent = true, text = question)
+        val promptQuestion = if (question.isNotEmpty()) question else "Explain this image for me."
+        val bubbleText = if (hasPendingImage) {
+            "📎 Image attached" + if (question.isNotEmpty()) " · $question" else ""
+        } else {
+            question
+        }
+        val studentMsg = CoachMessage(nextId++, fromStudent = true, text = bubbleText)
         _uiState.update {
             it.copy(
                 messages = it.messages + studentMsg,
                 input = if (presetQuestion == null) "" else it.input,
                 isReplying = true,
-                error = null
+                error = null,
+                pendingImageBase64 = null,
+                pendingImagePreview = null
             )
         }
         lastFailedQuiz = null
+        lastFailedImageBase64 = pendingImageBase64
+        lastFailedImageMime = "image/jpeg"
         // Save immediately so the student's turn survives leaving the screen or a restart.
         persistMessages()
-        streamReply(question, history)
+        streamReply(promptQuestion, history, pendingImageBase64, "image/jpeg")
     }
 
     /** Locks a quiz card to the chosen option (chat-only; never writes practice stats). */
@@ -563,15 +642,24 @@ class AiCoachViewModel(
         persistMessages()
     }
 
-    private fun streamReply(question: String, history: List<CoachTurn>) {
+    private fun streamReply(
+        question: String,
+        history: List<CoachTurn>,
+        imageBase64: String? = null,
+        imageMime: String = "image/jpeg"
+    ) {
         val coachMsgId = nextId++
         val placeholder = CoachMessage(coachMsgId, fromStudent = false, text = "", isStreaming = true)
         _uiState.update { it.copy(messages = it.messages + placeholder) }
         lastFailedQuestion = question
+        if (imageBase64 != null) {
+            lastFailedImageBase64 = imageBase64
+            lastFailedImageMime = imageMime
+        }
 
         viewModelScope.launch {
             try {
-                repository.askCoach(question, history).collect { chunk ->
+                repository.askCoachWithImage(question, history, imageBase64, imageMime).collect { chunk ->
                     when (chunk) {
                         is AiStreamChunk.Partial -> updateCoachMessage(coachMsgId, chunk.text, streaming = true)
                         is AiStreamChunk.Complete -> updateCoachMessage(coachMsgId, chunk.fullText, streaming = false)
@@ -579,6 +667,7 @@ class AiCoachViewModel(
                 }
                 markCoachMessageSettled(coachMsgId)
                 lastFailedQuestion = null
+                lastFailedImageBase64 = null
                 _uiState.update { it.copy(isReplying = false) }
                 persistMessages()
                 refreshSnapshot()
@@ -612,6 +701,7 @@ class AiCoachViewModel(
             )
         }
         lastFailedQuestion = null
+        lastFailedImageBase64 = null
         lastFailedQuiz = null
         nextId = 1L
         viewModelScope.launch {
@@ -943,19 +1033,24 @@ class AiCoachViewModel(
     private fun friendlyCoachError(e: Exception): String {
         val raw = (e.localizedMessage ?: e.message).orEmpty().lowercase()
         return when {
-            raw.contains("internet") || raw.contains("unknownhost") || raw.contains("failed to connect") ||
+            raw.contains("reached its limit") || raw.contains("limit") || raw.contains("quota") ||
+                raw.contains("resource_exhausted") || raw.contains("429") ->
+                "This AI has reached its limit and cannot help you again right now. Wait a minute, then tap Try Again."
+
+            raw.contains("i am offline") || raw.contains("offline") || raw.contains("internet") ||
+                raw.contains("unknownhost") || raw.contains("failed to connect") ||
                 raw.contains("timeout") || raw.contains("unable to reach") ->
-                "No internet connection. Check Wi-Fi or mobile data, then tap Retry."
+                "I am offline. Check your internet connection and tap Try Again."
 
-            raw.contains("quota") || raw.contains("resource_exhausted") || raw.contains("429") ||
-                raw.contains("503") || raw.contains("overloaded") ->
-                "The AI is busy right now. Wait a minute, then tap Retry."
+            raw.contains("unavailable") || raw.contains("busy") || raw.contains("503") ||
+                raw.contains("overloaded") || raw.contains("server") ->
+                "The AI service is busy right now. Tap Try Again in a moment."
 
-            raw.contains("api key") || raw.contains("unauthorized") || raw.contains("403") ||
-                raw.contains("401") || raw.contains("invalid") ->
-                "The AI key could not be used. Open Settings and run Test Built-in AI."
+            raw.contains("api key") || raw.contains("key") || raw.contains("unauthorized") ||
+                raw.contains("403") || raw.contains("401") || raw.contains("vision") ->
+                "This AI key cannot be used. Check your AI key in Settings, then tap Try Again."
 
-            else -> "The coach could not reply right now. Tap Retry."
+            else -> "The coach could not reply right now. Tap Try Again."
         }
     }
 
@@ -965,6 +1060,6 @@ class AiCoachViewModel(
     ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T =
-            AiCoachViewModel(repository, CoachChatStore(appContext)) as T
+            AiCoachViewModel(repository, CoachChatStore(appContext), appContext) as T
     }
 }

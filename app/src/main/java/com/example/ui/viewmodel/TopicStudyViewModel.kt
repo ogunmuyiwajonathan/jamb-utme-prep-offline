@@ -9,14 +9,31 @@ import com.example.data.model.JambSubject
 import com.example.data.model.UiState
 import com.example.data.repository.StudyRepository
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
 class TopicStudyViewModel(private val repository: StudyRepository) : ViewModel() {
 
-    private val _subject = MutableStateFlow(JambSubject.MATHEMATICS)
+    private val _subject = MutableStateFlow(JambSubject.ENGLISH)
     val subject: StateFlow<JambSubject> = _subject.asStateFlow()
+
+    /** Only the student's saved 4 subjects (English + 3 electives). */
+    val savedSubjects: StateFlow<List<JambSubject>> = repository.selectedSubjects
+        .map { slugs ->
+            val normalized = JambSubject.ensureEnglishCompulsory(
+                slugs.filter { it != JambSubject.ENGLISH.slug }.distinct().take(3)
+            )
+            normalized.mapNotNull { slug -> JambSubject.fromSlug(slug) }
+        }
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(5_000),
+            initialValue = emptyList()
+        )
 
     private val _topic = MutableStateFlow("")
     val topic: StateFlow<String> = _topic.asStateFlow()
@@ -30,12 +47,38 @@ class TopicStudyViewModel(private val repository: StudyRepository) : ViewModel()
     private val _questions = MutableStateFlow<List<QuestionEntity>>(emptyList())
     val questions: StateFlow<List<QuestionEntity>> = _questions.asStateFlow()
 
+    private val _topicCounts = MutableStateFlow<Map<String, Int>>(emptyMap())
+    val topicCounts: StateFlow<Map<String, Int>> = _topicCounts.asStateFlow()
+
+    init {
+        viewModelScope.launch {
+            savedSubjects.collect { subjects ->
+                if (subjects.isNotEmpty() && subjects.none { it.slug == _subject.value.slug }) {
+                    selectSubject(subjects.first())
+                }
+            }
+        }
+        viewModelScope.launch {
+            savedSubjects.collect { subjects ->
+                if (subjects.isNotEmpty()) refreshTopicCounts()
+            }
+        }
+    }
+
     fun selectSubject(subject: JambSubject) {
         _subject.value = subject
         _topic.value = ""
         _lesson.value = UiState.Idle
         _cachedLesson.value = null
         _questions.value = emptyList()
+        refreshTopicCounts()
+    }
+
+    fun refreshTopicCounts() {
+        val slug = _subject.value.slug
+        viewModelScope.launch {
+            _topicCounts.value = repository.getPastTopicCounts(slug)
+        }
     }
 
     fun selectTopic(topic: String) {

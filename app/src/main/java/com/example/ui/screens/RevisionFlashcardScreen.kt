@@ -1,5 +1,8 @@
 package com.example.ui.screens
 
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -23,6 +26,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -78,6 +83,12 @@ fun RevisionFlashcardScreen(
 
             val card = cards.getOrNull(index)
             if (card != null) {
+                val flipRotation by animateFloatAsState(
+                    targetValue = if (flipped) 180f else 0f,
+                    animationSpec = tween(durationMillis = 150, easing = FastOutSlowInEasing),
+                    label = "revision_flip_rotation"
+                )
+                val cameraDensity = LocalDensity.current.density
                 Card(
                     onClick = { viewModel.flip() },
                     shape = RoundedCornerShape(20.dp),
@@ -88,6 +99,10 @@ fun RevisionFlashcardScreen(
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(280.dp)
+                        .graphicsLayer {
+                            rotationY = flipRotation
+                            cameraDistance = 14f * cameraDensity
+                        }
                 ) {
                     Column(
                         modifier = Modifier.fillMaxSize().padding(24.dp),
@@ -100,10 +115,13 @@ fun RevisionFlashcardScreen(
                             color = MaterialTheme.colorScheme.onPrimaryContainer
                         )
                         Text(
-                            if (flipped) card.back else card.front,
+                            text = if (flipRotation <= 90f) card.front else card.back,
                             style = MaterialTheme.typography.headlineSmall,
                             color = MaterialTheme.colorScheme.onPrimaryContainer,
-                            textAlign = TextAlign.Center
+                            textAlign = TextAlign.Center,
+                            modifier = Modifier.graphicsLayer {
+                                if (flipRotation > 90f) this.rotationY = 180f
+                            }
                         )
                         val interval = intervals[card.id] ?: 0
                         if (interval > 0) {

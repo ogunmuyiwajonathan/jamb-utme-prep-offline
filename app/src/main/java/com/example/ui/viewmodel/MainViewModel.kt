@@ -220,9 +220,18 @@ class MainViewModel(
     }
 
     fun updateSelectedSubjects(subjects: List<String>) {
-        if (subjects.size != 4) return
+        val normalized = JambSubject.ensureEnglishCompulsory(
+            subjects.filter { it != JambSubject.ENGLISH.slug }.distinct().take(3)
+        )
+        if (normalized.size != 4) return
         viewModelScope.launch {
-            repository.saveSelectedSubjects(subjects)
+            repository.saveSelectedSubjects(normalized)
+        }
+    }
+
+    fun clearExamHistory() {
+        viewModelScope.launch {
+            repository.clearExamHistory()
         }
     }
 

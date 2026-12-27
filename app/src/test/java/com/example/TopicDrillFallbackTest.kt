@@ -108,24 +108,26 @@ class TopicDrillFallbackTest {
     }
 
     @Test
-    fun `unconfigured repository returns sample drill with honest sample notice`() = runBlocking {
+    fun `unconfigured repository fails with a clear setup message instead of faking a drill`() = runBlocking {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val prefs = UserPreferencesRepository(context)
         prefs.saveUseCustomAiKeys(true)
         prefs.saveAiProviderConfig(AiProviderConfig())
         val repo = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
 
-        val drill = repo.generateTopicDrill("chemistry", "Electrolysis", 3).getOrThrow()
-        assertTrue(drill.isSampleMode)
-        assertEquals(SAMPLE_DRILL_NOTICE, drill.fallbackNotice)
+        val result = repo.generateTopicDrill("chemistry", "Electrolysis", 3)
+        assertTrue(result.isFailure)
+        val message = result.exceptionOrNull()?.message.orEmpty()
+        assertTrue(message.isNotBlank())
+        assertFalse(message.contains("http", ignoreCase = true))
     }
 
     @Test
-    fun `live AI failure repository path returns offline fallback notice`() = runBlocking {
+    fun `live AI failure repository path returns a clear offline error instead of fake questions`() = runBlocking {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val prefs = UserPreferencesRepository(context)
         // Custom key pointing at a closed local port: the live call fails fast with
-        // no external network, exercising the real failure -> sample fallback path.
+        // no external network, exercising the real offline failure path.
         prefs.saveUseCustomAiKeys(true)
         prefs.saveAiProviderConfig(
             AiProviderConfig(
@@ -137,17 +139,11 @@ class TopicDrillFallbackTest {
         )
         val repo = UnifiedAiTutorRepository(prefs, MultiProviderAiService())
 
-        val drill = repo.generateTopicDrill("chemistry", "Electrolysis", 3).getOrThrow()
-        assertTrue(drill.isSampleMode)
-        assertEquals(OFFLINE_DRILL_FALLBACK_NOTICE, drill.fallbackNotice)
-        assertTrue(
-            drill.questions.none {
-                it.section.contains("Add API key", ignoreCase = true) ||
-                    it.section.contains("Add an API key", ignoreCase = true) ||
-                    it.baseExplanation.contains("Add an API key", ignoreCase = true)
-            }
-        )
-        assertEquals(OFFLINE_DRILL_FALLBACK_NOTICE, drillNoticeForQuestions(drill.questions))
+        val result = repo.generateTopicDrill("chemistry", "Electrolysis", 3)
+        assertTrue(result.isFailure)
+        val message = result.exceptionOrNull()?.message.orEmpty()
+        assertTrue(message.contains("I am offline", ignoreCase = true))
+        assertFalse(message.contains("127.0.0.1"))
     }
 
     @Test

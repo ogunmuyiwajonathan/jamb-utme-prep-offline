@@ -355,8 +355,11 @@ fun CbtExamScreen(
     if (state.showSubmitDialog) {
         val unanswered = (state.totalQuestionsCount - state.totalAnsweredCount).coerceAtLeast(0)
         val flagged = state.flaggedIds.size
+        val submitError = state.submitError
         AlertDialog(
-            onDismissRequest = { viewModel.setSubmitDialogVisible(false) },
+            onDismissRequest = {
+                if (!state.isSubmitting) viewModel.setSubmitDialogVisible(false)
+            },
             title = { Text(stringResource(R.string.exam_submit_title)) },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -364,27 +367,62 @@ fun CbtExamScreen(
                     Text("Unanswered: $unanswered")
                     Text("Flagged for review: $flagged")
                     Spacer(modifier = Modifier.height(4.dp))
-                    Text(
-                        text = "Wrong or skipped questions will automatically be saved to your offline Mistake Bank.",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
+                    if (state.isSubmitting) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            CircularProgressIndicator(modifier = Modifier.size(16.dp), strokeWidth = 2.dp)
+                            Text("Submitting your answers and calculating your score…")
+                        }
+                    } else if (submitError != null) {
+                        Text(
+                            text = submitError,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.error
+                        )
+                        Text(
+                            text = "Tap Submit Now to try again.",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    } else {
+                        Text(
+                            text = "Wrong or skipped questions will automatically be saved to your offline Mistake Bank.",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
                 }
             },
             confirmButton = {
                 Button(
                     onClick = { viewModel.submitExamNow() },
+                    enabled = !state.isSubmitting,
                     colors = ButtonDefaults.buttonColors(
                         containerColor = MaterialTheme.colorScheme.error,
                         contentColor = MaterialTheme.colorScheme.onError
                     ),
                     modifier = Modifier.testTag("confirm_submit_exam_button")
                 ) {
-                    Text("Submit Now")
+                    if (state.isSubmitting) {
+                        CircularProgressIndicator(
+                            modifier = Modifier.size(16.dp),
+                            strokeWidth = 2.dp,
+                            color = MaterialTheme.colorScheme.onError
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text("Submitting…")
+                    } else {
+                        Text("Submit Now")
+                    }
                 }
             },
             dismissButton = {
-                TextButton(onClick = { viewModel.setSubmitDialogVisible(false) }) {
+                TextButton(
+                    onClick = { viewModel.setSubmitDialogVisible(false) },
+                    enabled = !state.isSubmitting
+                ) {
                     Text("Keep Practicing")
                 }
             }
@@ -1038,30 +1076,58 @@ private fun ExamMainContent(
                 )
             }
 
-            // Built-in Explanation & AI Tutor Panel.
-            // Also shown mid-exam once the student asks for an AI explanation.
+            // Offline Explanation & AI Tutor Panel.
+            // Offline explanation is always shown first (no internet, no AI tokens).
+            // AI breakdown only appears after the student taps an AI button.
             val aiState = state.aiTutorStates[q.id]
-            if (state.isSubmitted || aiState != null) {
-                if (q.baseExplanation.isNotBlank() && aiState == null) {
-                    Surface(
-                        shape = RoundedCornerShape(12.dp),
-                        color = MaterialTheme.colorScheme.surfaceVariant
+            val showOfflineAnswerHelp =
+                state.isSubmitted || (state.isPracticeMode && picked != null) || aiState != null
+            if (showOfflineAnswerHelp) {
+                val pickedIsCorrect = picked?.equals(q.correctOption, ignoreCase = true) == true
+                Surface(
+                    shape = RoundedCornerShape(12.dp),
+                    color = MaterialTheme.colorScheme.surfaceVariant
+                ) {
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(12.dp),
+                        verticalArrangement = Arrangement.spacedBy(4.dp)
                     ) {
-                        Column(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(12.dp),
-                            verticalArrangement = Arrangement.spacedBy(4.dp)
-                        ) {
-                            Text(
-                                text = "Answer Note",
-                                style = MaterialTheme.typography.labelLarge,
-                                color = MaterialTheme.colorScheme.primary
-                            )
+                        Text(
+                            text = if (picked == null) {
+                                "Why ${q.correctOption.uppercase()} is the correct answer"
+                            } else if (pickedIsCorrect) {
+                                "Correct! Why your answer is right"
+                            } else {
+                                "Why your answer (${picked.uppercase()}) is wrong"
+                            },
+                            style = MaterialTheme.typography.labelLarge,
+                            color = MaterialTheme.colorScheme.primary
+                        )
+                        Text(
+                            text = buildString {
+                                append("Correct answer: ${q.correctOption.uppercase()}")
+                                if (picked != null && !pickedIsCorrect) {
+                                    append(" · Your answer: ${picked.uppercase()}")
+                                } else if (picked == null) {
+                                    append(" · You skipped this question")
+                                }
+                            },
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                        if (q.baseExplanation.isNotBlank()) {
                             Text(
                                 text = formatQuestionHtml(q.baseExplanation),
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = MaterialTheme.colorScheme.onSurface
+                            )
+                        } else {
+                            Text(
+                                text = "No built-in explanation for this question. Tap an AI button below if you want a live explanation (needs internet).",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
                         }
                     }
@@ -1111,11 +1177,19 @@ private fun ExamMainContent(
                                     )
                                 }
                                 is UiState.Error -> {
-                                    Text(
-                                        text = aiState.message,
-                                        style = MaterialTheme.typography.bodyMedium,
-                                        color = MaterialTheme.colorScheme.error
-                                    )
+                                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                                        Text(
+                                            text = aiState.message,
+                                            style = MaterialTheme.typography.bodyMedium,
+                                            color = MaterialTheme.colorScheme.error
+                                        )
+                                        OutlinedButton(
+                                            onClick = { onExplainAi(q, "FULL") },
+                                            modifier = Modifier.testTag("explain_ai_retry_button")
+                                        ) {
+                                            Text("Try Again")
+                                        }
+                                    }
                                 }
                             }
                         }

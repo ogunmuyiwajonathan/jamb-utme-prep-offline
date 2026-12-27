@@ -80,7 +80,7 @@ class AiCoachFallbackTest {
     }
 
     @Test
-    fun `gemini overload tries lighter model then falls back to vision key`() = runBlocking {
+    fun `gemini overload tries lighter text model only and excludes vision key from text attempts`() = runBlocking {
         val config = AiProviderConfig(
             provider = AiProvider.GEMINI_1,
             apiKey = "gemini-primary",
@@ -88,33 +88,32 @@ class AiCoachFallbackTest {
             geminiVisionApiKey = "gemini-vision-alt"
         )
         val attempts = buildAiTextAttempts(config)
+        // Text requests must only use the text key/model: the vision key is reserved
+        // for actual image/diagram requests so vision quota is never wasted on text.
         assertEquals(
-            listOf("gemini-primary", "gemini-primary", "gemini-vision-alt"),
+            listOf("gemini-primary", "gemini-primary"),
             attempts.map { it.apiKey }
         )
         assertEquals(
-            listOf("gemini-3.6-flash", "gemma-3-27b-it", "gemini-3.5-flash-lite"),
+            listOf("gemini-3.6-flash", "gemma-3-27b-it"),
             attempts.map { it.model }
         )
         assertFalse(attempts[0].sameProviderModelFallback)
         assertTrue(attempts[1].sameProviderModelFallback)
-        assertFalse(attempts[2].sameProviderModelFallback)
 
         val used = mutableListOf<String>()
         val result = tryAiTextAttempts(attempts) { attempt ->
             used += "${attempt.model}|${attempt.apiKey}"
             when (attempt.model) {
                 "gemini-3.6-flash" -> AiAttemptOutcome.Failure(AiFailureKind.SERVER, retryable = true, detail = "HTTP 503")
-                "gemma-3-27b-it" -> AiAttemptOutcome.Failure(AiFailureKind.RATE_LIMITED, retryable = true, detail = "HTTP 429")
-                else -> AiAttemptOutcome.Success("vision-key reply")
+                else -> AiAttemptOutcome.Success("lighter-model reply")
             }
         }
-        assertEquals("vision-key reply", result.getOrNull())
+        assertEquals("lighter-model reply", result.getOrNull())
         assertEquals(
             listOf(
                 "gemini-3.6-flash|gemini-primary",
-                "gemma-3-27b-it|gemini-primary",
-                "gemini-3.5-flash-lite|gemini-vision-alt"
+                "gemma-3-27b-it|gemini-primary"
             ),
             used
         )
@@ -265,6 +264,8 @@ class AiCoachFallbackTest {
         }
         assertTrue(studentFacingAiFailureMessage(AiFailureKind.AUTH).contains("Settings"))
         assertTrue(studentFacingAiFailureMessage(AiFailureKind.NETWORK).contains("internet"))
+        assertTrue(studentFacingAiFailureMessage(AiFailureKind.NETWORK).contains("I am offline", ignoreCase = true))
+        assertTrue(studentFacingAiFailureMessage(AiFailureKind.RATE_LIMITED).contains("reached its limit", ignoreCase = true))
     }
 
     @Test

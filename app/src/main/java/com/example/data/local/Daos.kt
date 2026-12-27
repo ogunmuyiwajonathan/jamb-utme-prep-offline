@@ -384,8 +384,11 @@ interface ActiveExamDao {
 
 @Dao
 interface ExamHistoryDao {
-    @Query("SELECT * FROM exam_history ORDER BY completedAt DESC LIMIT 20")
+    @Query("SELECT * FROM exam_history ORDER BY completedAt DESC LIMIT 10")
     fun observeRecentHistory(): Flow<List<ExamHistoryEntity>>
+
+    @Query("DELETE FROM exam_history")
+    suspend fun deleteAllHistory()
 
     @Query("SELECT * FROM exam_history ORDER BY completedAt ASC")
     fun observeAllHistory(): Flow<List<ExamHistoryEntity>>

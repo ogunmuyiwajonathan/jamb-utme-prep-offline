@@ -15,6 +15,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -24,8 +25,22 @@ class TopicDrillViewModel(
     private val noticeStore: DrillNoticeStore
 ) : ViewModel() {
 
-    private val _selectedSubject = MutableStateFlow(JambSubject.CHEMISTRY)
+    private val _selectedSubject = MutableStateFlow(JambSubject.ENGLISH)
     val selectedSubject: StateFlow<JambSubject> = _selectedSubject.asStateFlow()
+
+    /** Only the student's saved 4 subjects (English + 3 electives). */
+    val savedSubjects: StateFlow<List<JambSubject>> = repository.selectedSubjects
+        .map { slugs ->
+            val normalized = JambSubject.ensureEnglishCompulsory(
+                slugs.filter { it != JambSubject.ENGLISH.slug }.distinct().take(3)
+            )
+            normalized.mapNotNull { slug -> JambSubject.fromSlug(slug) }
+        }
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(5_000),
+            initialValue = emptyList()
+        )
 
     private val _topicQuery = MutableStateFlow("")
     val topicQuery: StateFlow<String> = _topicQuery.asStateFlow()
@@ -43,6 +58,13 @@ class TopicDrillViewModel(
     init {
         refreshPastTopicCounts()
         refreshDrillNotices()
+        viewModelScope.launch {
+            savedSubjects.collect { subjects ->
+                if (subjects.isNotEmpty() && subjects.none { it.slug == _selectedSubject.value.slug }) {
+                    selectSubject(subjects.first())
+                }
+            }
+        }
     }
 
     private fun refreshDrillNotices() {
@@ -82,6 +104,7 @@ class TopicDrillViewModel(
     )
 
     fun selectSubject(subject: JambSubject) {
+        if (savedSubjects.value.isNotEmpty() && savedSubjects.value.none { it.slug == subject.slug }) return
         _selectedSubject.value = subject
         refreshPastTopicCounts()
     }

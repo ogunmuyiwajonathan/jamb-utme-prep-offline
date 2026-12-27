@@ -58,6 +58,8 @@ fun TopicStudyScreen(
     onAskAi: () -> Unit = {}
 ) {
     val subject by viewModel.subject.collectAsStateWithLifecycle()
+    val savedSubjects by viewModel.savedSubjects.collectAsStateWithLifecycle()
+    val topicCounts by viewModel.topicCounts.collectAsStateWithLifecycle()
     val topic by viewModel.topic.collectAsStateWithLifecycle()
     val lesson by viewModel.lesson.collectAsStateWithLifecycle()
     val cachedLesson by viewModel.cachedLesson.collectAsStateWithLifecycle()
@@ -77,14 +79,38 @@ fun TopicStudyScreen(
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
             item {
+                val subjectOptions = savedSubjects.ifEmpty { listOf(subject) }
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    JambSubject.entries.forEach { sub ->
-                        OutlinedButton(
-                            onClick = { viewModel.selectSubject(sub) },
-                            modifier = Modifier.weight(1f),
-                            contentPadding = androidx.compose.foundation.layout.PaddingValues(2.dp)
-                        ) {
-                            Text(sub.shortCode, style = MaterialTheme.typography.labelSmall)
+                    subjectOptions.forEach { sub ->
+                        val isSelected = sub.slug == subject.slug
+                        if (isSelected) {
+                            Button(
+                                onClick = { viewModel.selectSubject(sub) },
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("study_subject_${sub.slug}"),
+                                contentPadding = androidx.compose.foundation.layout.PaddingValues(2.dp)
+                            ) {
+                                Text(
+                                    "✓ ${sub.shortCode}",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    maxLines = 1
+                                )
+                            }
+                        } else {
+                            OutlinedButton(
+                                onClick = { viewModel.selectSubject(sub) },
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("study_subject_${sub.slug}"),
+                                contentPadding = androidx.compose.foundation.layout.PaddingValues(2.dp)
+                            ) {
+                                Text(
+                                    sub.shortCode,
+                                    style = MaterialTheme.typography.labelSmall,
+                                    maxLines = 1
+                                )
+                            }
                         }
                     }
                 }
@@ -93,13 +119,22 @@ fun TopicStudyScreen(
             item {
                 Text("JAMB syllabus topics", style = MaterialTheme.typography.titleMedium)
                 val topics = JambTopicTaxonomy.topicsFor(subject.slug)
+                    .filter { (topicCounts[it] ?: 0) > 0 }
+                if (topics.isEmpty()) {
+                    Text(
+                        text = "No practice questions available for this subject yet.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
                 topics.forEach { name ->
+                    val count = topicCounts[name] ?: 0
                     OutlinedButton(
                         onClick = { viewModel.selectTopic(name) },
                         modifier = Modifier.fillMaxWidth()
                     ) {
                         Text(
-                            if (name == topic) "✓ $name" else name,
+                            if (name == topic) "✓ $name ($count)" else "$name ($count)",
                             style = MaterialTheme.typography.labelMedium
                         )
                     }
@@ -180,10 +215,14 @@ fun TopicStudyScreen(
                         item {
                             Button(
                                 onClick = { onStartPractice(subject.slug, topic) },
+                                enabled = questions.isNotEmpty(),
                                 modifier = Modifier.fillMaxWidth()
                             ) { Text("Start ${questions.size}-Question Topic Practice") }
                             if (questions.isEmpty()) {
-                                Text("No cached past questions for this topic yet.", style = MaterialTheme.typography.bodySmall)
+                                Text(
+                                    "No cached past questions for this topic yet. Pick another topic.",
+                                    style = MaterialTheme.typography.bodySmall
+                                )
                             }
                         }
                         items(questions, key = { it.id }) { q ->

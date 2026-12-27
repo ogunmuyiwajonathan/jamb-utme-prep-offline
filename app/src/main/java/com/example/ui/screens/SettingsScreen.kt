@@ -21,6 +21,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.HelpOutline
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.BrightnessAuto
@@ -47,15 +48,18 @@ import androidx.compose.material3.ExposedDropdownMenuBox
 import androidx.compose.material3.ExposedDropdownMenuDefaults
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.InputChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.MenuAnchorType
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -105,6 +109,7 @@ fun SettingsScreen(
     updateState: com.example.data.update.UpdateState = com.example.data.update.UpdateState.Idle,
     onCheckUpdate: () -> Unit = {},
     onOpenUpdate: () -> Unit = {},
+    onBack: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val semantic = NaijaPrepThemeTokens.semantic
@@ -175,11 +180,25 @@ fun SettingsScreen(
         ) {
             item {
                 Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    Text(
-                        text = "Settings",
-                        style = MaterialTheme.typography.headlineMedium,
-                        color = MaterialTheme.colorScheme.onBackground
-                    )
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        IconButton(
+                            onClick = onBack,
+                            modifier = Modifier.testTag("settings_back_button")
+                        ) {
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                                contentDescription = "Back"
+                            )
+                        }
+                        Text(
+                            text = "Settings",
+                            style = MaterialTheme.typography.headlineMedium,
+                            color = MaterialTheme.colorScheme.onBackground
+                        )
+                    }
                     Text(
                         text = "Customize theme appearance, your UTME subject combination, offline question bank, and AI Tutor.",
                         style = MaterialTheme.typography.bodyMedium,
@@ -839,19 +858,30 @@ fun SettingsScreen(
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
                             }
-                            if (draftSubjects != hubState.selectedSubjects && draftSubjects.size == 4) {
-                                Button(
-                                    onClick = {
-                                        val clean = JambSubject.ensureEnglishCompulsory(draftSubjects)
-                                        onUpdateSubjects(clean)
-                                        draftSubjects = clean
-                                        subjectHint = "Saved subject combination."
-                                    },
-                                    modifier = Modifier.testTag("save_subjects_button")
-                                ) {
-                                    Text("Save Choice")
-                                }
+                            val draftElectives = draftSubjects.filter { it != JambSubject.ENGLISH.slug }
+                            val canSaveSubjects = draftSubjects != hubState.selectedSubjects &&
+                                draftSubjects.contains(JambSubject.ENGLISH.slug) &&
+                                draftElectives.size == 3
+                            Button(
+                                onClick = {
+                                    val clean = JambSubject.ensureEnglishCompulsory(draftSubjects)
+                                    onUpdateSubjects(clean)
+                                    draftSubjects = clean
+                                    subjectHint = "Saved subject combination."
+                                },
+                                enabled = canSaveSubjects,
+                                modifier = Modifier.testTag("save_subjects_button")
+                            ) {
+                                Text("Save Choice")
                             }
+                        }
+                        if (draftSubjects.filter { it != JambSubject.ENGLISH.slug }.size < 3) {
+                            val remaining = 3 - draftSubjects.filter { it != JambSubject.ENGLISH.slug }.size
+                            Text(
+                                text = "Select $remaining more elective${if (remaining == 1) "" else "s"} — you need 3 electives to save.",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.primary
+                            )
                         }
 
                         FlowRow(
@@ -881,11 +911,7 @@ fun SettingsScreen(
                                                 electives
                                             }
                                         }
-                                        val full = JambSubject.ensureEnglishCompulsory(nextElectives)
-                                        draftSubjects = full
-                                        if (full.size == 4) {
-                                            onUpdateSubjects(full)
-                                        }
+                                        draftSubjects = JambSubject.ensureEnglishCompulsory(nextElectives)
                                     },
                                     label = {
                                         val prefix = if (isEnglish) "[Compulsory] " else ""

@@ -75,6 +75,7 @@ import com.example.ui.components.FloatingCoachButton
 @Composable
 fun TopicDrillScreen(
     selectedSubject: JambSubject,
+    savedSubjects: List<JambSubject> = emptyList(),
     topicQuery: String,
     generationState: UiState<TopicDrillResult>,
     savedPacks: List<AiDrillPackSummary>,
@@ -210,11 +211,22 @@ fun TopicDrillScreen(
                         LazyRow(
                             horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
-                            items(JambSubject.entries, key = { it.slug }) { subject ->
+                            items(
+                                savedSubjects.ifEmpty { listOf(selectedSubject) },
+                                key = { it.slug }
+                            ) { subject ->
                                 FilterChip(
                                     selected = subject == selectedSubject,
                                     onClick = { onSelectSubject(subject) },
-                                    label = { Text(subject.displayName) }
+                                    label = {
+                                        Text(
+                                            if (subject == selectedSubject) {
+                                                "✓ ${subject.displayName}"
+                                            } else {
+                                                subject.displayName
+                                            }
+                                        )
+                                    }
                                 )
                             }
                         }
@@ -367,9 +379,10 @@ fun TopicDrillScreen(
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                         val topics = JambTopicTaxonomy.topicsFor(selectedSubject.slug)
+                            .filter { (pastTopicCounts[it] ?: 0) > 0 }
                         if (topics.isEmpty()) {
                             Text(
-                                text = "No topic list configured for this subject.",
+                                text = "No practice questions available for this subject yet.",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )

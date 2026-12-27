@@ -535,6 +535,7 @@ fun NaijaPrepApp(
                             },
                             onTogglePlanWeek = { mainViewModel.togglePlanWeek(it) },
                             onOpenRevisionCards = { navController.navigate(ROUTE_REVISION_CARDS) },
+                            onClearHistory = mainViewModel::clearExamHistory,
                             onShareProgress = {
                                 val latestScore = hubState.recentHistory.firstOrNull()?.utmeScaledScore ?: 0
                                 com.example.ui.components.ProgressShareCard.share(
@@ -614,7 +615,9 @@ fun NaijaPrepApp(
                             onDeleteConversation = coachVm::deleteConversation,
                             onQuizMe = coachVm::beginQuizMe,
                             onCancelQuizMe = coachVm::cancelQuizMe,
-                            onBack = { navController.popBackStack() }
+                            onBack = { navController.popBackStack() },
+                            onAttachImage = coachVm::attachImage,
+                            onClearPendingImage = coachVm::clearPendingImage
                         )
                     }
 
@@ -668,6 +671,7 @@ fun NaijaPrepApp(
                         val topicVm: TopicDrillViewModel =
                             viewModel(factory = TopicDrillViewModel.Factory(repository, context))
                         val subject by topicVm.selectedSubject.collectAsStateWithLifecycle()
+                        val savedSubjectOptions by topicVm.savedSubjects.collectAsStateWithLifecycle()
                         val query by topicVm.topicQuery.collectAsStateWithLifecycle()
                         val genState by topicVm.generationState.collectAsStateWithLifecycle()
                         val savedPacks by topicVm.savedPacks.collectAsStateWithLifecycle()
@@ -677,6 +681,7 @@ fun NaijaPrepApp(
                         val aiNotice by topicVm.aiTutorNotice.collectAsStateWithLifecycle()
                         TopicDrillScreen(
                             selectedSubject = subject,
+                            savedSubjects = savedSubjectOptions,
                             topicQuery = query,
                             generationState = genState,
                             savedPacks = savedPacks,
@@ -764,7 +769,8 @@ fun NaijaPrepApp(
                             },
                             updateState = updateState,
                             onCheckUpdate = { mainViewModel.checkForUpdate(force = true) },
-                            onOpenUpdate = { showUpdateOverlay = true }
+                            onOpenUpdate = { showUpdateOverlay = true },
+                            onBack = { navController.popBackStack() }
                         )
                     }
 

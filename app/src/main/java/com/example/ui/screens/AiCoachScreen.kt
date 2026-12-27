@@ -1,6 +1,10 @@
 package com.example.ui.screens
 
+import android.graphics.Bitmap
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -31,6 +35,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.automirrored.filled.TrendingUp
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.AttachFile
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
@@ -69,9 +74,12 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
@@ -124,8 +132,15 @@ fun AiCoachScreen(
     onQuizMe: () -> Unit,
     onCancelQuizMe: () -> Unit,
     onBack: () -> Unit,
+    onAttachImage: (android.net.Uri) -> Unit = {},
+    onClearPendingImage: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
+    val imagePicker = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.GetContent()
+    ) { uri ->
+        if (uri != null) onAttachImage(uri)
+    }
     val listState = rememberLazyListState()
     var showHistory by remember { mutableStateOf(false) }
     var renameTarget by remember { mutableStateOf<CoachConversationSummary?>(null) }
@@ -232,10 +247,14 @@ fun AiCoachScreen(
             input = uiState.input,
             isReplying = uiState.isReplying,
             quizMeMode = uiState.quizMeMode,
+            hasPendingImage = uiState.pendingImageBase64 != null,
+            pendingImagePreview = uiState.pendingImagePreview,
             onInputChange = onInputChange,
             onSend = onSend,
             onQuizMe = onQuizMe,
-            onCancelQuizMe = onCancelQuizMe
+            onCancelQuizMe = onCancelQuizMe,
+            onPickImage = { imagePicker.launch("image/*") },
+            onClearPendingImage = onClearPendingImage
         )
     }
 
@@ -744,7 +763,7 @@ private fun CoachErrorBanner(
                         contentColor = MaterialTheme.colorScheme.onError
                     )
                 ) {
-                    Text("Retry", maxLines = 1)
+                    Text("Try Again", maxLines = 1)
                 }
                 TextButton(
                     onClick = onDismiss,
@@ -797,10 +816,14 @@ private fun CoachInputBar(
     input: String,
     isReplying: Boolean,
     quizMeMode: Boolean,
+    hasPendingImage: Boolean,
+    pendingImagePreview: Bitmap?,
     onInputChange: (String) -> Unit,
     onSend: () -> Unit,
     onQuizMe: () -> Unit,
-    onCancelQuizMe: () -> Unit
+    onCancelQuizMe: () -> Unit,
+    onPickImage: () -> Unit,
+    onClearPendingImage: () -> Unit
 ) {
     val focusRequester = remember { FocusRequester() }
     val focusManager = LocalFocusManager.current
@@ -874,6 +897,40 @@ private fun CoachInputBar(
                     }
                 }
             }
+            if (hasPendingImage) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(start = 12.dp, end = 12.dp, top = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    if (pendingImagePreview != null) {
+                        Image(
+                            bitmap = pendingImagePreview.asImageBitmap(),
+                            contentDescription = "Attached image preview",
+                            contentScale = ContentScale.Crop,
+                            modifier = Modifier
+                                .size(52.dp)
+                                .clip(RoundedCornerShape(10.dp))
+                                .testTag("coach_image_preview")
+                        )
+                    }
+                    Text(
+                        text = "Image ready to send (uses vision AI)",
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.weight(1f)
+                    )
+                    TextButton(
+                        onClick = onClearPendingImage,
+                        enabled = !isReplying,
+                        modifier = Modifier.testTag("coach_remove_image")
+                    ) {
+                        Text("Remove")
+                    }
+                }
+            }
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -881,6 +938,19 @@ private fun CoachInputBar(
                 verticalAlignment = Alignment.Bottom,
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
+                IconButton(
+                    onClick = onPickImage,
+                    enabled = !isReplying,
+                    modifier = Modifier
+                        .size(48.dp)
+                        .testTag("coach_attach_image")
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.AttachFile,
+                        contentDescription = "Attach image",
+                        tint = MaterialTheme.colorScheme.primary
+                    )
+                }
                 OutlinedTextField(
                     value = input,
                     onValueChange = onInputChange,
@@ -903,13 +973,13 @@ private fun CoachInputBar(
                     keyboardOptions = KeyboardOptions(imeAction = ImeAction.Send),
                     keyboardActions = KeyboardActions(
                         onSend = {
-                            if (!isReplying && input.isNotBlank()) onSend()
+                            if (!isReplying && (input.isNotBlank() || hasPendingImage)) onSend()
                         }
                     )
                 )
                 FilledIconButton(
                     onClick = onSend,
-                    enabled = !isReplying && input.isNotBlank(),
+                    enabled = !isReplying && (input.isNotBlank() || hasPendingImage),
                     modifier = Modifier
                         .size(52.dp)
                         .testTag("coach_send")

@@ -1,11 +1,11 @@
 package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
-import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.AnimationSpec
+import androidx.compose.animation.core.FastOutLinearInEasing
 import androidx.compose.animation.core.FastOutSlowInEasing
-import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animate
 import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
@@ -65,6 +65,7 @@ import com.example.ui.components.isVisualQuestion
 import com.example.ui.components.resolveImageUrl
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -90,9 +91,18 @@ import com.example.ui.components.formatQuestionHtml
 import com.example.ui.theme.JetBrainsMonoFontFamily
 import com.example.ui.theme.NaijaPrepThemeTokens
 import com.example.ui.viewmodel.RapidFlashcardUiState
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 import kotlin.math.abs
 import kotlin.math.roundToInt
+
+// Snappy flashcard motion timings (shared by flip, fly-out and snap-back).
+private const val FLIP_DURATION_MILLIS = 150
+private const val SWIPE_FLY_OUT_MILLIS = 120
+private const val SNAP_BACK_MILLIS = 160
+private val FlipRotationSpec = tween<Float>(durationMillis = FLIP_DURATION_MILLIS, easing = FastOutSlowInEasing)
+private val SwipeFlyOutSpec = tween<Float>(durationMillis = SWIPE_FLY_OUT_MILLIS, easing = FastOutLinearInEasing)
+private val SnapBackSpec = tween<Float>(durationMillis = SNAP_BACK_MILLIS, easing = FastOutSlowInEasing)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -115,35 +125,40 @@ fun RapidFlashcardScreen(
     val currentCard = uiState.currentCard
     val currentCardKey = "${currentCard?.entry?.questionId}_${uiState.reviewedCount}_${uiState.remainingCount}"
 
-    val offsetX = remember(currentCardKey) { Animatable(0f) }
+    var offsetX by remember(currentCardKey) { mutableFloatStateOf(0f) }
     var isAnimatingOut by remember(currentCardKey) { mutableStateOf(false) }
+    var motionJob by remember(currentCardKey) { mutableStateOf<Job?>(null) }
 
     val density = LocalDensity.current
     val swipeThresholdPx = with(density) { 115.dp.toPx() }
     val flyOutPx = with(density) { 520.dp.toPx() }
 
+    fun animateOffsetTo(
+        target: Float,
+        spec: AnimationSpec<Float>,
+        onFinished: (() -> Unit)? = null
+    ) {
+        motionJob?.cancel()
+        motionJob = scope.launch {
+            animate(
+                initialValue = offsetX,
+                targetValue = target,
+                animationSpec = spec
+            ) { value, _ -> offsetX = value }
+            onFinished?.invoke()
+        }
+    }
+
     fun triggerSwipeRight() {
         if (currentCard == null || isAnimatingOut) return
         isAnimatingOut = true
-        scope.launch {
-            offsetX.animateTo(
-                targetValue = flyOutPx,
-                animationSpec = tween(durationMillis = 210, easing = FastOutSlowInEasing)
-            )
-            onSwipeRightGotIt()
-        }
+        animateOffsetTo(flyOutPx, SwipeFlyOutSpec) { onSwipeRightGotIt() }
     }
 
     fun triggerSwipeLeft() {
         if (currentCard == null || isAnimatingOut) return
         isAnimatingOut = true
-        scope.launch {
-            offsetX.animateTo(
-                targetValue = -flyOutPx,
-                animationSpec = tween(durationMillis = 210, easing = FastOutSlowInEasing)
-            )
-            onSwipeLeftAgain()
-        }
+        animateOffsetTo(-flyOutPx, SwipeFlyOutSpec) { onSwipeLeftAgain() }
     }
 
     Scaffold(
@@ -256,7 +271,7 @@ fun RapidFlashcardScreen(
                         ) {
                             val nextCard = uiState.nextCard
                             if (nextCard != null) {
-                                val dragRatio = (abs(offsetX.value) / swipeThresholdPx).coerceIn(0f, 1f)
+                                val dragRatio = (abs(offsetX) / swipeThresholdPx).coerceIn(0f, 1f)
                                 val backScale = 0.94f + (0.04f * dragRatio)
                                 val backAlpha = 0.72f + (0.23f * dragRatio)
                                 Surface(
@@ -294,35 +309,26 @@ fun RapidFlashcardScreen(
                             TinderFlipFlashcard(
                                 item = currentCard,
                                 isFlipped = uiState.isFlipped,
-                                offsetX = offsetX.value,
+                                offsetX = offsetX,
                                 swipeThresholdPx = swipeThresholdPx,
                                 aiExplainState = uiState.aiExplainState,
                                 aiTutorNotice = aiTutorNotice,
                                 onToggleFlip = onToggleFlip,
                                 onExplainAi = onExplainAi,
+                                onHorizontalDragStart = {
+                                    if (!isAnimatingOut) motionJob?.cancel()
+                                },
                                 onHorizontalDragDelta = { delta ->
                                     if (!isAnimatingOut) {
-                                        scope.launch {
-                                            offsetX.snapTo(offsetX.value + delta)
-                                        }
+                                        offsetX += delta
                                     }
                                 },
                                 onHorizontalDragEnd = {
                                     if (isAnimatingOut) return@TinderFlipFlashcard
                                     when {
-                                        offsetX.value > swipeThresholdPx -> triggerSwipeRight()
-                                        offsetX.value < -swipeThresholdPx -> triggerSwipeLeft()
-                                        else -> {
-                                            scope.launch {
-                                                offsetX.animateTo(
-                                                    targetValue = 0f,
-                                                    animationSpec = spring(
-                                                        dampingRatio = Spring.DampingRatioMediumBouncy,
-                                                        stiffness = Spring.StiffnessMedium
-                                                    )
-                                                )
-                                            }
-                                        }
+                                        offsetX > swipeThresholdPx -> triggerSwipeRight()
+                                        offsetX < -swipeThresholdPx -> triggerSwipeLeft()
+                                        else -> animateOffsetTo(0f, SnapBackSpec)
                                     }
                                 },
                                 modifier = Modifier
@@ -519,6 +525,7 @@ private fun TinderFlipFlashcard(
     aiTutorNotice: String,
     onToggleFlip: () -> Unit,
     onExplainAi: () -> Unit,
+    onHorizontalDragStart: () -> Unit,
     onHorizontalDragDelta: (Float) -> Unit,
     onHorizontalDragEnd: () -> Unit,
     modifier: Modifier = Modifier
@@ -526,10 +533,7 @@ private fun TinderFlipFlashcard(
     val q = item.question ?: return
     val flipRotation by animateFloatAsState(
         targetValue = if (isFlipped) 180f else 0f,
-        animationSpec = spring(
-            dampingRatio = Spring.DampingRatioNoBouncy,
-            stiffness = Spring.StiffnessMedium
-        ),
+        animationSpec = FlipRotationSpec,
         label = "flashcard_flip_rotation"
     )
     val density = LocalDensity.current.density
@@ -555,6 +559,7 @@ private fun TinderFlipFlashcard(
             }
             .pointerInput(item.entry.questionId) {
                 detectHorizontalDragGestures(
+                    onDragStart = { onHorizontalDragStart() },
                     onDragEnd = { onHorizontalDragEnd() },
                     onDragCancel = { onHorizontalDragEnd() },
                     onHorizontalDrag = { change, dragAmount ->
@@ -795,12 +800,8 @@ private fun FlashcardAnswerFace(
     val correctText = question.optionText(question.correctOption)
     val picked = item.entry.lastPickedOption
 
-    val resolvedExplanationState = when {
-        aiExplainState !is UiState.Idle -> aiExplainState
-        !question.aiExplanation.isNullOrBlank() -> UiState.Success(question.aiExplanation)
-        question.baseExplanation.isNotBlank() -> UiState.Success(question.baseExplanation)
-        else -> null
-    }
+    val offlineExplanation = question.baseExplanation.trim().takeIf { it.isNotBlank() }
+    val showAiSection = aiExplainState !is UiState.Idle
 
     Column(
         modifier = modifier
@@ -885,11 +886,46 @@ private fun FlashcardAnswerFace(
             }
         }
 
-        if (resolvedExplanationState != null) {
+        // Offline built-in explanation is always shown first and never replaced by AI output.
+        Surface(
+            shape = RoundedCornerShape(14.dp),
+            color = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.55f),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.tertiary.copy(alpha = 0.35f))
+        ) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(14.dp),
+                verticalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                Text(
+                    text = "WHY THIS IS THE ANSWER",
+                    style = MaterialTheme.typography.labelSmall,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.onTertiaryContainer
+                )
+                if (offlineExplanation != null) {
+                    Text(
+                        text = offlineExplanation,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                } else {
+                    Text(
+                        text = "No built-in explanation for this question. Tap Explain with AI if you need more help.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
+        }
+
+        // AI output appears only after the student taps the button below.
+        if (showAiSection) {
             Surface(
                 shape = RoundedCornerShape(14.dp),
-                color = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.55f),
-                border = BorderStroke(1.dp, MaterialTheme.colorScheme.tertiary.copy(alpha = 0.35f))
+                color = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.55f),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary.copy(alpha = 0.35f))
             ) {
                 Column(
                     modifier = Modifier
@@ -898,12 +934,12 @@ private fun FlashcardAnswerFace(
                     verticalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
                     Text(
-                        text = "STEP-BY-STEP EXPLANATION",
+                        text = "AI EXPLANATION",
                         style = MaterialTheme.typography.labelSmall,
                         fontWeight = FontWeight.Bold,
-                        color = MaterialTheme.colorScheme.onTertiaryContainer
+                        color = MaterialTheme.colorScheme.onSecondaryContainer
                     )
-                    when (resolvedExplanationState) {
+                    when (aiExplainState) {
                         UiState.Idle -> Unit
                         UiState.Loading -> {
                             Row(
@@ -915,17 +951,17 @@ private fun FlashcardAnswerFace(
                             }
                         }
                         is UiState.Streaming -> Text(
-                            text = resolvedExplanationState.partialText,
+                            text = aiExplainState.partialText,
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurface
                         )
                         is UiState.Success -> Text(
-                            text = resolvedExplanationState.data,
+                            text = aiExplainState.data,
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurface
                         )
                         is UiState.Error -> Text(
-                            text = resolvedExplanationState.message,
+                            text = aiExplainState.message,
                             style = MaterialTheme.typography.bodySmall,
                             color = semantic.wrongContent
                         )
@@ -934,25 +970,23 @@ private fun FlashcardAnswerFace(
             }
         }
 
-        if (question.aiExplanation.isNullOrBlank()) {
-            AiNoticeBanner(notice = aiTutorNotice)
-            OutlinedButton(
-                onClick = onExplainAi,
-                enabled = aiExplainState !is UiState.Loading && aiExplainState !is UiState.Streaming,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(48.dp)
-                    .testTag("flashcard_ai_explain_button"),
-                shape = RoundedCornerShape(12.dp)
-            ) {
-                Icon(
-                    imageVector = Icons.Default.AutoAwesome,
-                    contentDescription = "Explain with AI",
-                    modifier = Modifier.size(18.dp)
-                )
-                Spacer(modifier = Modifier.width(6.dp))
-                Text("Explain with AI")
-            }
+        AiNoticeBanner(notice = aiTutorNotice)
+        OutlinedButton(
+            onClick = onExplainAi,
+            enabled = aiExplainState !is UiState.Loading && aiExplainState !is UiState.Streaming,
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(48.dp)
+                .testTag("flashcard_ai_explain_button"),
+            shape = RoundedCornerShape(12.dp)
+        ) {
+            Icon(
+                imageVector = Icons.Default.AutoAwesome,
+                contentDescription = "Explain with AI",
+                modifier = Modifier.size(18.dp)
+            )
+            Spacer(modifier = Modifier.width(6.dp))
+            Text("Explain with AI")
         }
     }
 }

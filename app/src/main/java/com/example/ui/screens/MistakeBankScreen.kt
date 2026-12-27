@@ -224,7 +224,6 @@ private fun MistakeCard(
     val q = item.question ?: return
     val sub = JambSubject.fromSlug(q.subject)
     val picked = item.entry.lastPickedOption
-    val cachedOrAi = aiState ?: q.aiExplanation?.takeIf { it.isNotBlank() }?.let { UiState.Success(it) }
 
     Card(
         shape = RoundedCornerShape(18.dp),
@@ -333,7 +332,40 @@ private fun MistakeCard(
                 }
             }
 
-            if (cachedOrAi != null) {
+            // Offline explanation first — no internet or AI tokens needed.
+            Surface(
+                shape = RoundedCornerShape(12.dp),
+                color = MaterialTheme.colorScheme.surfaceVariant
+            ) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(12.dp),
+                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    Text(
+                        text = "Why ${q.correctOption.uppercase()} is the correct answer",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                    if (q.baseExplanation.isNotBlank()) {
+                        Text(
+                            text = formatQuestionHtml(q.baseExplanation),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurface
+                        )
+                    } else {
+                        Text(
+                            text = "No built-in explanation for this question. Tap Explain with AI if you need a live explanation (needs internet).",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+
+            // AI output only appears after the student taps "Explain with AI".
+            if (aiState != null) {
                 Surface(
                     shape = RoundedCornerShape(12.dp),
                     color = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.55f),
@@ -345,7 +377,7 @@ private fun MistakeCard(
                             .padding(12.dp),
                         verticalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
-                        when (cachedOrAi) {
+                        when (aiState) {
                             UiState.Idle -> Unit
                             UiState.Loading -> {
                                 Row(
@@ -357,20 +389,28 @@ private fun MistakeCard(
                                 }
                             }
                             is UiState.Streaming -> Text(
-                                text = cachedOrAi.partialText,
+                                text = aiState.partialText,
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurface
                             )
                             is UiState.Success -> Text(
-                                text = cachedOrAi.data,
+                                text = aiState.data,
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurface
                             )
-                            is UiState.Error -> Text(
-                                text = cachedOrAi.message,
-                                style = MaterialTheme.typography.bodySmall,
-                                color = semantic.wrongContent
-                            )
+                            is UiState.Error -> Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                Text(
+                                    text = aiState.message,
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = semantic.wrongContent
+                                )
+                                OutlinedButton(
+                                    onClick = { onExplain(q) },
+                                    modifier = Modifier.testTag("mistake_ai_retry_button")
+                                ) {
+                                    Text("Try Again")
+                                }
+                            }
                         }
                     }
                 }

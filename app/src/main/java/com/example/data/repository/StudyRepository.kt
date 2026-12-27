@@ -49,6 +49,8 @@ import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
@@ -107,6 +109,8 @@ class StudyRepository(
     val activeExam: Flow<ActiveExamEntity?> = activeExamDao.observeActiveExam()
     val recentHistory: Flow<List<ExamHistoryEntity>> = examHistoryDao.observeRecentHistory()
     val allHistory: Flow<List<ExamHistoryEntity>> = examHistoryDao.observeAllHistory()
+
+    suspend fun clearExamHistory() = examHistoryDao.deleteAllHistory()
     val aiDrillPacks: Flow<List<AiDrillPackSummary>> = questionDao.observeAiDrillPacks()
     val bookmarks: Flow<List<BookmarkedQuestionEntity>> = bookmarkDao.observeBookmarks()
     val bookmarkCount: Flow<Int> = bookmarkDao.observeBookmarkCount()
@@ -525,6 +529,8 @@ class StudyRepository(
         )
     }
 
+    private val gradingMutex = Mutex()
+
     suspend fun submitAndGradeExam(
         session: LoadedExamSession,
         answers: Map<String, String>,
@@ -533,7 +539,13 @@ class StudyRepository(
         currentSubject: String,
         currentIndexInSubject: Int,
         elapsedSeconds: Int = 0
-    ): List<SubjectScoreSummary> {
+    ): List<SubjectScoreSummary> = gradingMutex.withLock {
+        // Idempotent grading: a repeated submit (double tap / race) must not write
+        // duplicate history entries or duplicate mistakes.
+        val persistedActive = activeExamDao.getActiveExamOnce()
+        if (persistedActive?.isSubmitted == true || session.entity.isSubmitted) {
+            return@withLock computeScoreSummariesOnly(session, answers)
+        }
         persistExamProgress(
             answers = answers,
             flaggedIds = flaggedIds,
@@ -610,6 +622,32 @@ class StudyRepository(
         prefsRepo.recordCompletedPracticeSession()
         if (session.entity.mode == ExamMode.DAILY_SPRINT.name) {
             prefsRepo.recordSprintCompleted()
+        }
+        summaries
+    }
+
+    private fun computeScoreSummariesOnly(
+        session: LoadedExamSession,
+        answers: Map<String, String>
+    ): List<SubjectScoreSummary> {
+        val summaries = mutableListOf<SubjectScoreSummary>()
+        for (slug in session.subjects) {
+            val list = session.questionsBySubject[slug].orEmpty()
+            var subCorrect = 0
+            for (q in list) {
+                val picked = answers[q.id]?.lowercase()
+                if (picked == q.correctOption.lowercase()) subCorrect++
+            }
+            val scaled100 = if (list.isNotEmpty()) ((subCorrect.toFloat() / list.size) * 100f).toInt() else 0
+            summaries.add(
+                SubjectScoreSummary(
+                    subjectSlug = slug,
+                    subjectName = JambSubject.fromSlug(slug).displayName,
+                    correct = subCorrect,
+                    total = list.size,
+                    scaledOver100 = scaled100
+                )
+            )
         }
         return summaries
     }
@@ -1252,6 +1290,17 @@ class StudyRepository(
     ): Flow<AiStreamChunk> = flow {
         val contextBlock = buildStudentContext().toPromptBlock()
         aiTutorRepository.askCoach(question, contextBlock, history).collect { emit(it) }
+    }
+
+    fun askCoachWithImage(
+        question: String,
+        history: List<CoachTurn> = emptyList(),
+        imageBase64: String? = null,
+        imageMime: String = "image/jpeg"
+    ): Flow<AiStreamChunk> = flow {
+        val contextBlock = buildStudentContext().toPromptBlock()
+        aiTutorRepository.askCoachWithImage(question, contextBlock, history, imageBase64, imageMime)
+            .collect { emit(it) }
     }
 
     suspend fun saveStudentProfile(

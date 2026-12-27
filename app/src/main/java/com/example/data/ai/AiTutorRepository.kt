@@ -11,6 +11,8 @@ import com.example.data.remote.MultiProviderAiService
 import com.example.data.remote.studentFacingAiFailureMessage
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flow
@@ -53,6 +55,10 @@ internal const val OFFLINE_DRILL_FALLBACK_NOTICE =
     "Offline fallback — live AI could not be reached, so this is an offline sample drill generated on your device. Check your internet connection and tap Generate again for live questions."
 internal const val SAMPLE_DRILL_NOTICE =
     "Sample drill — no AI key is configured yet, so these questions come from the offline sample bank. Add an API key in Settings for live AI questions."
+
+/** Shown when live AI is requested without any configured key. */
+internal const val AI_NOT_CONFIGURED_MESSAGE =
+    "AI is not set up yet. Add an AI key in Settings, then tap Try Again."
 
 /** Section markers written into generated drill questions so saved packs can be classified later. */
 internal const val DRILL_SECTION_OFFLINE_MARKER = "Offline sample drill"
@@ -145,6 +151,19 @@ interface AiTutorRepository {
     ): Flow<AiStreamChunk>
 
     /**
+     * Coach reply that may include one attached image/diagram. Text-only callers keep
+     * using [askCoach]; the unified repository routes image turns to the vision model
+     * and text turns to the text model only.
+     */
+    fun askCoachWithImage(
+        question: String,
+        studentContext: String,
+        history: List<CoachTurn> = emptyList(),
+        imageBase64: String? = null,
+        imageMime: String = "image/jpeg"
+    ): Flow<AiStreamChunk> = askCoach(question, studentContext, history)
+
+    /**
      * Creates one original JAMB UTME-standard multiple-choice question with live AI for
      * chat quiz cards. Default body keeps simple test fakes compiling; the unified
      * repository overrides it with the real provider fallback chain. Failures always carry
@@ -157,9 +176,43 @@ interface AiTutorRepository {
         Result.failure(IllegalStateException(QUIZ_AI_GENERATION_FAILED_MESSAGE))
 }
 
+/** Serializes AI calls and spaces them out so free models are not hammered. */
+class AiRequestRateLimiter(
+    private val minIntervalMs: Long = 1_200L,
+    private val cooldownMs: Long = 30_000L,
+    private val nowMs: () -> Long = { System.currentTimeMillis() }
+) {
+    private val mutex = Mutex()
+    private var lastRequestAt = 0L
+    private var cooldownUntil = 0L
+
+    suspend fun acquire() = mutex.withLock {
+        val now = nowMs()
+        if (now < cooldownUntil) {
+            val seconds = ((cooldownUntil - now) / 1000L + 1L).coerceAtLeast(1L)
+            throw IllegalStateException(
+                "This AI has reached its limit and cannot help you again right now. Wait ${seconds}s, then tap Try Again."
+            )
+        }
+        val wait = minIntervalMs - (now - lastRequestAt)
+        if (wait > 0) delay(wait)
+        lastRequestAt = nowMs()
+    }
+
+    fun noteFailure(error: Throwable?) {
+        val msg = error?.message.orEmpty().lowercase()
+        if (msg.contains("reached its limit") || msg.contains("429") || msg.contains("quota") ||
+            msg.contains("resource_exhausted")
+        ) {
+            cooldownUntil = nowMs() + cooldownMs
+        }
+    }
+}
+
 class UnifiedAiTutorRepository(
     private val prefsRepo: UserPreferencesRepository,
-    private val remoteService: MultiProviderAiService
+    private val remoteService: MultiProviderAiService,
+    private val rateLimiter: AiRequestRateLimiter = AiRequestRateLimiter()
 ) : AiTutorRepository {
 
     private val sampleFallback = SampleAiTutorRepository()
@@ -210,10 +263,10 @@ class UnifiedAiTutorRepository(
 
         val cfg = prefsRepo.effectiveAiProviderConfig.first()
         if (!cfg.isConfigured) {
-            sampleFallback.explainQuestionStream(question, studentPicked, focus).collect { emit(it) }
-            return@flow
+            throw IllegalStateException(AI_NOT_CONFIGURED_MESSAGE)
         }
 
+        rateLimiter.acquire()
         val result = try {
             remoteService.explainQuestion(cfg, question, studentPicked, focus)
         } catch (e: CancellationException) {
@@ -223,10 +276,9 @@ class UnifiedAiTutorRepository(
         }
         val fullText = result.getOrNull()?.takeIf { it.isNotBlank() }
         if (fullText == null) {
-            sampleFallback.explainQuestionStream(question, studentPicked, focus)
-                .withOfflineFallbackPrefix(OFFLINE_EXPLAIN_FALLBACK_LINE)
-                .collect { emit(it) }
-            return@flow
+            val error = result.exceptionOrNull()
+            rateLimiter.noteFailure(error)
+            throw error ?: IllegalStateException(studentFacingAiFailureMessage(AiFailureKind.UNKNOWN))
         }
         val words = fullText.split(" ")
         val builder = StringBuilder()
@@ -248,10 +300,11 @@ class UnifiedAiTutorRepository(
     ): Result<TopicDrillResult> {
         val cfg = prefsRepo.effectiveAiProviderConfig.first()
         if (!cfg.isConfigured) {
-            return sampleFallback.generateTopicDrill(subjectSlug, topic, count)
+            return Result.failure(IllegalStateException(AI_NOT_CONFIGURED_MESSAGE))
         }
 
         val cleanTopic = topic.trim().ifEmpty { "Core Syllabus Review" }
+        rateLimiter.acquire()
         val result = try {
             remoteService.generateTopicDrill(cfg, subjectSlug, cleanTopic, count)
         } catch (e: CancellationException) {
@@ -270,14 +323,11 @@ class UnifiedAiTutorRepository(
                     )
                 )
             },
-            onFailure = {
-                // A key IS configured here, so never tell the student to add one:
-                // label this as an offline fallback because live AI could not be reached.
-                sampleFallback.generateTopicDrill(
-                    subjectSlug = subjectSlug,
-                    topic = cleanTopic,
-                    count = count,
-                    offlineAfterFailure = true
+            onFailure = { error ->
+                rateLimiter.noteFailure(error)
+                Result.failure(
+                    error as? IllegalStateException
+                        ?: IllegalStateException(studentFacingAiFailureMessage(AiFailureKind.UNKNOWN))
                 )
             }
         )
@@ -291,19 +341,28 @@ class UnifiedAiTutorRepository(
         question: String,
         studentContext: String,
         history: List<CoachTurn>
+    ): Flow<AiStreamChunk> = askCoachWithImage(question, studentContext, history)
+
+    override fun askCoachWithImage(
+        question: String,
+        studentContext: String,
+        history: List<CoachTurn>,
+        imageBase64: String?,
+        imageMime: String
     ): Flow<AiStreamChunk> = flow {
-        if (question.isBlank()) {
+        val hasImage = !imageBase64.isNullOrBlank()
+        if (question.isBlank() && !hasImage) {
             emit(AiStreamChunk.Complete("Type a question for the coach first."))
             return@flow
         }
         val cfg = prefsRepo.effectiveAiProviderConfig.first()
         if (!cfg.isConfigured) {
-            sampleFallback.coachStream(question, studentContext, history).collect { emit(it) }
-            return@flow
+            throw IllegalStateException(AI_NOT_CONFIGURED_MESSAGE)
         }
 
+        rateLimiter.acquire()
         val result = try {
-            remoteService.coachAnswer(cfg, question, studentContext, history)
+            remoteService.coachAnswer(cfg, question, studentContext, history, imageBase64, imageMime)
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
@@ -311,10 +370,9 @@ class UnifiedAiTutorRepository(
         }
         val fullText = result.getOrNull()?.takeIf { it.isNotBlank() }
         if (fullText == null) {
-            sampleFallback.coachStream(question, studentContext, history)
-                .withOfflineFallbackPrefix(OFFLINE_COACH_FALLBACK_LINE)
-                .collect { emit(it) }
-            return@flow
+            val error = result.exceptionOrNull()
+            rateLimiter.noteFailure(error)
+            throw error ?: IllegalStateException(studentFacingAiFailureMessage(AiFailureKind.UNKNOWN))
         }
         val words = fullText.split(" ")
         val builder = StringBuilder()

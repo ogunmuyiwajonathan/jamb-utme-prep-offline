@@ -220,10 +220,8 @@ class MainViewModel(
     }
 
     fun updateSelectedSubjects(subjects: List<String>) {
-        val normalized = JambSubject.ensureEnglishCompulsory(
-            subjects.filter { it != JambSubject.ENGLISH.slug }.distinct().take(3)
-        )
-        if (normalized.size != 4) return
+        // Student can select/deselect any electives freely (English stays compulsory).
+        val normalized = JambSubject.normalizeChosenSubjects(subjects)
         viewModelScope.launch {
             repository.saveSelectedSubjects(normalized)
         }

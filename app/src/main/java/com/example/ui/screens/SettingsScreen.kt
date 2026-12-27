@@ -79,7 +79,6 @@ import androidx.compose.ui.unit.dp
 import com.example.data.local.UserPreferencesRepository
 import com.example.data.model.AiProvider
 import com.example.data.model.AiProviderConfig
-import com.example.data.model.CourseRequirements
 import com.example.data.model.JambSubject
 import com.example.data.model.ThemeMode
 import com.example.data.model.UiState
@@ -113,7 +112,6 @@ fun SettingsScreen(
     modifier: Modifier = Modifier
 ) {
     val semantic = NaijaPrepThemeTokens.semantic
-    var draftSubjects by remember(hubState.selectedSubjects) { mutableStateOf(hubState.selectedSubjects) }
     var subjectHint by remember { mutableStateOf<String?>(null) }
 
     // Multi-provider AI draft state synced from DataStore
@@ -161,10 +159,6 @@ fun SettingsScreen(
         if (granted) {
             updateReminderSettings(reminderSettings.copy(enabled = true))
         }
-    }
-
-    LaunchedEffect(hubState.selectedSubjects) {
-        draftSubjects = hubState.selectedSubjects
     }
 
     Box(
@@ -237,7 +231,7 @@ fun SettingsScreen(
                                 is UpdateState.Downloading ->
                                     "Downloading update: ${(updateState.progress * 100).toInt()}%" to "View Download"
                                 is UpdateState.ReadyToInstall ->
-                                    "Update downloaded — ready to install" to "Install Update"
+                                    "Update downloaded â€” ready to install" to "Install Update"
                                 else -> "" to "Open Update"
                             }
                             Surface(
@@ -613,7 +607,7 @@ fun SettingsScreen(
                 }
             }
 
-            // AI Tutor & Diagram Solver Card — built-in keys by default.
+            // AI Tutor & Diagram Solver Card â€” built-in keys by default.
             item {
                 Card(
                     shape = RoundedCornerShape(18.dp),
@@ -719,7 +713,7 @@ fun SettingsScreen(
                                     color = MaterialTheme.colorScheme.onSurface
                                 )
                                 Text(
-                                    text = "Off: built-in keys • On: your own keys",
+                                    text = "Off: built-in keys â€¢ On: your own keys",
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
@@ -853,44 +847,19 @@ fun SettingsScreen(
                                     color = MaterialTheme.colorScheme.onSurface
                                 )
                                 Text(
-                                    text = "1 Compulsory (Use of English) + 3 Electives",
+                                    text = "Use of English is compulsory — tap to choose or deselect up to 3 electives (saved instantly)",
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
                             }
-                            val draftElectives = draftSubjects.filter { it != JambSubject.ENGLISH.slug }
-                            val canSaveSubjects = draftSubjects != hubState.selectedSubjects &&
-                                draftSubjects.contains(JambSubject.ENGLISH.slug) &&
-                                draftElectives.size == 3
-                            Button(
-                                onClick = {
-                                    val clean = JambSubject.ensureEnglishCompulsory(draftSubjects)
-                                    onUpdateSubjects(clean)
-                                    draftSubjects = clean
-                                    subjectHint = "Saved subject combination."
-                                },
-                                enabled = canSaveSubjects,
-                                modifier = Modifier.testTag("save_subjects_button")
-                            ) {
-                                Text("Save Choice")
-                            }
                         }
-                        if (draftSubjects.filter { it != JambSubject.ENGLISH.slug }.size < 3) {
-                            val remaining = 3 - draftSubjects.filter { it != JambSubject.ENGLISH.slug }.size
-                            Text(
-                                text = "Select $remaining more elective${if (remaining == 1) "" else "s"} — you need 3 electives to save.",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.primary
-                            )
-                        }
-
                         FlowRow(
                             horizontalArrangement = Arrangement.spacedBy(8.dp),
                             verticalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
                             JambSubject.entries.forEach { subject ->
                                 val isEnglish = subject == JambSubject.ENGLISH
-                                val selected = draftSubjects.contains(subject.slug) || isEnglish
+                                val selected = isEnglish || hubState.selectedSubjects.contains(subject.slug)
                                 val count = hubState.subjectCounts[subject.slug]?.totalCount ?: 0
                                 FilterChip(
                                     selected = selected,
@@ -899,19 +868,20 @@ fun SettingsScreen(
                                             subjectHint = "Use of English is compulsory for all UTME candidates."
                                             return@FilterChip
                                         }
-                                        subjectHint = null
-                                        val electives = draftSubjects.filter { it != JambSubject.ENGLISH.slug }
-                                        val nextElectives = if (electives.contains(subject.slug)) {
-                                            electives - subject.slug
-                                        } else {
-                                            if (electives.size < 3) {
-                                                electives + subject.slug
-                                            } else {
-                                                subjectHint = "Deselect an elective first before choosing a new one."
-                                                electives
-                                            }
+                                        // Tap to select, tap again to deselect â€” saved immediately.
+                                        val current = hubState.selectedSubjects
+                                            .filter { it != JambSubject.ENGLISH.slug }
+                                        val next = when {
+                                            current.contains(subject.slug) -> current - subject.slug
+                                            current.size < 3 -> current + subject.slug
+                                            else -> null
                                         }
-                                        draftSubjects = JambSubject.ensureEnglishCompulsory(nextElectives)
+                                        if (next == null) {
+                                            subjectHint = "You can pick up to 3 electives. Tap a selected elective to remove it first."
+                                        } else {
+                                            subjectHint = null
+                                            onUpdateSubjects(JambSubject.normalizeChosenSubjects(next))
+                                        }
                                     },
                                     label = {
                                         val prefix = if (isEnglish) "[Compulsory] " else ""
@@ -919,40 +889,6 @@ fun SettingsScreen(
                                         Text("$prefix${subject.displayName}$suffix")
                                     }
                                 )
-                            }
-                        }
-
-                        Spacer(modifier = Modifier.height(4.dp))
-                        Text(
-                            text = "Course Requirement Helper (Tap to auto-select 3 electives):",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            fontWeight = FontWeight.Bold
-                        )
-
-                        FlowRow(
-                            horizontalArrangement = Arrangement.spacedBy(6.dp),
-                            verticalArrangement = Arrangement.spacedBy(6.dp)
-                        ) {
-                            CourseRequirements.ALL.forEach { req ->
-                                Surface(
-                                    onClick = {
-                                        val combo = req.fullSubjectSlugs
-                                        draftSubjects = combo
-                                        onUpdateSubjects(combo)
-                                        subjectHint = "Selected ${req.courseName} prerequisites!"
-                                    },
-                                    shape = RoundedCornerShape(8.dp),
-                                    color = MaterialTheme.colorScheme.secondaryContainer,
-                                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
-                                ) {
-                                    Text(
-                                        text = req.courseName,
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = MaterialTheme.colorScheme.onSecondaryContainer,
-                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
-                                    )
-                                }
                             }
                         }
 

@@ -145,7 +145,7 @@ class UserPreferencesRepository(private val context: Context) {
             JambSubject.DEFAULT_FOUR
         } else {
             val parsed = raw.split(",").map { it.trim() }.filter { it.isNotEmpty() }
-            if (parsed.size == 4) JambSubject.ensureEnglishCompulsory(parsed) else JambSubject.DEFAULT_FOUR
+            JambSubject.normalizeChosenSubjects(parsed)
         }
     }
 
@@ -483,8 +483,7 @@ class UserPreferencesRepository(private val context: Context) {
     }
 
     suspend fun saveSelectedSubjects(subjects: List<String>) {
-        val sanitized = JambSubject.ensureEnglishCompulsory(subjects)
-        if (sanitized.size != 4) return
+        val sanitized = JambSubject.normalizeChosenSubjects(subjects)
         context.dataStore.edit { prefs ->
             prefs[Keys.SELECTED_SUBJECTS] = sanitized.joinToString(",")
         }

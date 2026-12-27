@@ -31,10 +31,7 @@ class TopicDrillViewModel(
     /** Only the student's saved 4 subjects (English + 3 electives). */
     val savedSubjects: StateFlow<List<JambSubject>> = repository.selectedSubjects
         .map { slugs ->
-            val normalized = JambSubject.ensureEnglishCompulsory(
-                slugs.filter { it != JambSubject.ENGLISH.slug }.distinct().take(3)
-            )
-            normalized.mapNotNull { slug -> JambSubject.fromSlug(slug) }
+            JambSubject.normalizeChosenSubjects(slugs).mapNotNull { slug -> JambSubject.fromSlug(slug) }
         }
         .stateIn(
             scope = viewModelScope,

@@ -106,6 +106,21 @@ enum class JambSubject(
             return result
         }
 
+        /**
+         * Keeps exactly what the student picked: Use of English plus up to three electives.
+         * Unlike ensureEnglishCompulsory this never pads missing electives with defaults, so a
+         * student can freely deselect and select subjects in Settings.
+         */
+        fun normalizeChosenSubjects(subjects: List<String>): List<String> {
+            val engSlug = ENGLISH.slug
+            val valid = entries.map { it.slug }.toSet()
+            val electives = subjects.map { it.trim().lowercase() }
+                .filter { it in valid && it != engSlug }
+                .distinct()
+                .take(3)
+            return listOf(engSlug) + electives
+        }
+
         // For practice mode: any number of valid subjects, no English forced
         fun ensureMinimumSubjects(subjects: List<String>): List<String> {
             return subjects.filter { slug -> entries.any { it.slug == slug } }.distinct()

@@ -10,6 +10,10 @@ import androidx.activity.compose.setContent
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.animation.core.LinearOutSlowInEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
@@ -497,7 +501,14 @@ fun NaijaPrepApp(
                 NavHost(
                     navController = navController,
                     startDestination = ROUTE_HUB,
-                    modifier = Modifier.weight(1f)
+                    modifier = Modifier.weight(1f),
+                    // Snappy page switches: navigation-compose's default is a 700 ms
+                    // crossfade, which makes every tab tap feel slow. A short fade reads
+                    // as instant while avoiding a hard cut.
+                    enterTransition = { fadeIn(animationSpec = tween(120, easing = LinearOutSlowInEasing)) },
+                    exitTransition = { fadeOut(animationSpec = tween(90)) },
+                    popEnterTransition = { fadeIn(animationSpec = tween(120, easing = LinearOutSlowInEasing)) },
+                    popExitTransition = { fadeOut(animationSpec = tween(90)) }
                 ) {
                     composable(ROUTE_HUB) {
                         PracticeHubScreen(

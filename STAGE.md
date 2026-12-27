@@ -24,6 +24,7 @@
 
 ## Unresolved
 
+- Fine Art questions: decided NOT to add (owner, 2026-12-27). No Fine Art in ALOC, JAMB Pro or bundled pack; Vantelum/Myschool/Skolra are all-rights-reserved. Do not revisit.
 - On-device verification of Settings persistence/back arrow, Topic Study lists, submit dialog and recent-scores cap was not completed (phone left WhatsApp foreground mid-run).
 - Mistake Bank "Correct answer" line shows raw HTML for option text (e.g. `<p style=...>&nbsp;To</p>`) — pre-existing formatting issue, not fixed in v1.1.3.
 - Security audit (`secure-app.md` dry-run read-only pass) over v1.1.3 changes not yet run.

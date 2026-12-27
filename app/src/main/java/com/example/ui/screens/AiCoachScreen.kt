@@ -101,6 +101,7 @@ import com.example.data.ai.QUIZ_GENERIC_STUDENT_TEXT
 import com.example.data.ai.QUIZ_LOADING_TEXT
 import com.example.data.ai.roundScoreLine
 import com.example.ui.components.CoachQuizCard
+import com.example.ui.components.formatAiText
 import com.example.ui.viewmodel.AiCoachUiState
 import com.example.ui.viewmodel.CoachMessage
 import kotlinx.coroutines.delay
@@ -530,7 +531,7 @@ private fun CoachMessageBubble(
         ) {
             if (message.text.isNotBlank()) {
                 Text(
-                    text = message.text,
+                    text = formatAiText(message.text),
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurface,
                     lineHeight = 22.sp
@@ -628,7 +629,7 @@ private fun CoachMessageBubble(
                 } else {
                     SelectionContainer {
                         Text(
-                            text = message.text,
+                            text = if (isStudent) AnnotatedString(message.text) else formatAiText(message.text),
                             style = MaterialTheme.typography.bodyMedium,
                             color = if (isStudent) {
                                 MaterialTheme.colorScheme.onPrimaryContainer

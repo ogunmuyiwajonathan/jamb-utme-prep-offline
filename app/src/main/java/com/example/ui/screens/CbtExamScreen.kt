@@ -87,6 +87,7 @@ import com.example.ui.components.MissingDiagramFallbackCard
 import com.example.ui.components.PopupCalculatorSheet
 import com.example.ui.components.PracticeSummaryDialog
 import com.example.ui.components.QuestionNavigationGrid
+import com.example.ui.components.formatAiText
 import com.example.ui.components.formatQuestionHtml
 import com.example.ui.components.isVisualQuestion
 import com.example.ui.components.resolveImageUrl
@@ -1164,14 +1165,14 @@ private fun ExamMainContent(
                                 }
                                 is UiState.Streaming -> {
                                     Text(
-                                        text = aiState.partialText,
+                                        text = formatAiText(aiState.partialText),
                                         style = MaterialTheme.typography.bodyMedium,
                                         color = MaterialTheme.colorScheme.onSurface
                                     )
                                 }
                                 is UiState.Success -> {
                                     Text(
-                                        text = aiState.data,
+                                        text = formatAiText(aiState.data),
                                         style = MaterialTheme.typography.bodyMedium,
                                         color = MaterialTheme.colorScheme.onSurface
                                     )

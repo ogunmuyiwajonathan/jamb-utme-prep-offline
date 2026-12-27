@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.example.data.ai.AiStreamChunk
 import com.example.data.local.MistakeWithQuestion
 import com.example.data.model.UiState
+import com.example.data.remote.toStudentFacingAiMessage
 import com.example.data.repository.StudyRepository
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -290,7 +291,7 @@ class RapidFlashcardViewModel(
             } catch (e: Exception) {
                 _uiState.update {
                     it.copy(
-                        aiExplainState = UiState.Error(e.localizedMessage ?: "Failed to load AI explanation.")
+                        aiExplainState = UiState.Error(e.toStudentFacingAiMessage())
                     )
                 }
             }

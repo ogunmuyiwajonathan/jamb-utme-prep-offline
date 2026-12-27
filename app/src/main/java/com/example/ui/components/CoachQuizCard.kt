@@ -157,7 +157,7 @@ fun CoachQuizCard(
                             )
                             SelectionContainer {
                                 Text(
-                                    text = quiz.explanation,
+                                    text = formatAiText(quiz.explanation),
                                     style = MaterialTheme.typography.bodyMedium,
                                     color = MaterialTheme.colorScheme.onSurface,
                                     lineHeight = 21.sp

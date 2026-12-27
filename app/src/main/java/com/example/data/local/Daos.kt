@@ -311,6 +311,17 @@ interface MistakeDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertMistake(entry: MistakeEntryEntity)
 
+    /** Batch read used by exam grading so one submit is one query, not one per question. */
+    @Query("SELECT * FROM mistake_entries WHERE questionId IN (:questionIds)")
+    suspend fun getMistakesByIds(questionIds: List<String>): List<MistakeEntryEntity>
+
+    /** Batch write used by exam grading (one statement for all missed questions). */
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertMistakes(entries: List<MistakeEntryEntity>)
+
+    @Query("UPDATE mistake_entries SET mastered = 1 WHERE questionId IN (:questionIds)")
+    suspend fun markMasteredBatch(questionIds: List<String>)
+
     @Query("UPDATE mistake_entries SET mastered = 1 WHERE questionId = :questionId")
     suspend fun markMastered(questionId: String)
 

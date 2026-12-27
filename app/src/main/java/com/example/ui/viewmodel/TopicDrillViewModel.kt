@@ -9,6 +9,7 @@ import com.example.data.ai.TopicDrillResult
 import com.example.data.local.AiDrillPackSummary
 import com.example.data.model.JambSubject
 import com.example.data.model.UiState
+import com.example.data.remote.toStudentFacingAiMessage
 import com.example.data.repository.StudyRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -140,7 +141,7 @@ class TopicDrillViewModel(
                 persistDrillNotice(drill)
                 onReadyToQuiz(drill.subject, drill.topic)
             }.onFailure { err ->
-                _generationState.value = UiState.Error(err.localizedMessage ?: "Failed to generate topic drill.")
+                _generationState.value = UiState.Error(err.toStudentFacingAiMessage())
             }
         }
     }

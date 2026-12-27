@@ -1,5 +1,6 @@
 package com.example.data.repository
 
+import androidx.room.withTransaction
 import com.example.data.ai.AiStreamChunk
 import com.example.data.ai.AiTutorRepository
 import com.example.data.ai.CoachTurn
@@ -22,6 +23,7 @@ import com.example.data.local.MistakeEntryEntity
 import com.example.data.local.MistakeSubjectTuple
 import com.example.data.local.MistakeTopicTuple
 import com.example.data.local.MistakeWithQuestion
+import com.example.data.local.NaijaPrepDatabase
 import com.example.data.local.QuestionDao
 import com.example.data.local.QuestionEntity
 import com.example.data.local.QuestionReportDao
@@ -76,7 +78,9 @@ class StudyRepository(
     val aiTutorRepository: AiTutorRepository,
     private val bundledImporter: BundledAlocImporter? = null,
     private val flagDao: FlaggedQuestionDao? = null,
-    private val reportDao: QuestionReportDao? = null
+    private val reportDao: QuestionReportDao? = null,
+    /** When present, exam grading writes run in one Room transaction (one fsync). */
+    private val database: NaijaPrepDatabase? = null
 ) {
     val selectedSubjects: Flow<List<String>> = prefsRepo.selectedSubjects
     val preferredExamMode: Flow<ExamMode> = prefsRepo.preferredExamMode
@@ -559,6 +563,10 @@ class StudyRepository(
 
         val isMistakeRetake = session.entity.mode == ExamMode.MISTAKE_RETAKE.name
         val summaries = mutableListOf<SubjectScoreSummary>()
+        // Grading is computed in memory first; all database writes then happen in one batch
+        // (one query + one upsert + one history insert) instead of ~2 round-trips per question.
+        val missed = ArrayList<Pair<QuestionEntity, String>>()
+        val masteredIds = ArrayList<String>()
         var totalCorrect = 0
         var totalQuestions = 0
 
@@ -573,10 +581,10 @@ class StudyRepository(
                     subCorrect++
                     totalCorrect++
                     if (isMistakeRetake) {
-                        mistakeDao.markMastered(q.id)
+                        masteredIds.add(q.id)
                     }
                 } else {
-                    recordMistake(q, picked.orEmpty())
+                    missed.add(q to picked.orEmpty())
                 }
             }
             val scaled100 = if (list.isNotEmpty()) ((subCorrect.toFloat() / list.size) * 100f).toInt() else 0
@@ -595,21 +603,25 @@ class StudyRepository(
             ((totalCorrect.toFloat() / totalQuestions) * 400f).toInt()
         } else 0
 
-        examHistoryDao.insertHistory(
-            ExamHistoryEntity(
-                mode = session.entity.mode,
-                title = session.entity.title,
-                totalCorrect = totalCorrect,
-                totalQuestions = totalQuestions,
-                utmeScaledScore = utmeScaled,
-                breakdownJson = encodeBreakdown(summaries),
-                timingJson = JSONObject().apply {
-                    put("elapsedSeconds", elapsedSeconds)
-                    put("questions", totalQuestions)
-                }.toString(),
-                isPracticeMode = session.entity.isPracticeMode
-            )
+        val historyRecord = ExamHistoryEntity(
+            mode = session.entity.mode,
+            title = session.entity.title,
+            totalCorrect = totalCorrect,
+            totalQuestions = totalQuestions,
+            utmeScaledScore = utmeScaled,
+            breakdownJson = encodeBreakdown(summaries),
+            timingJson = JSONObject().apply {
+                put("elapsedSeconds", elapsedSeconds)
+                put("questions", totalQuestions)
+            }.toString(),
+            isPracticeMode = session.entity.isPracticeMode
         )
+        val db = database
+        if (db != null) {
+            db.withTransaction { persistGradingWrites(missed, masteredIds, historyRecord) }
+        } else {
+            persistGradingWrites(missed, masteredIds, historyRecord)
+        }
         // Topic mastery: 80%+ on a past-question topic drill graduates the topic.
         if (session.entity.mode == ExamMode.TOPIC_DRILL.name &&
             session.entity.title.startsWith("Past Questions:")
@@ -624,6 +636,45 @@ class StudyRepository(
             prefsRepo.recordSprintCompleted()
         }
         summaries
+    }
+
+    /**
+     * Persists everything one exam submit produces: the missed questions become (or
+     * increment) mistake entries, mistake-retake winners graduate, and one history row is
+     * written. Runs in a single transaction when the caller passed the database.
+     */
+    private suspend fun persistGradingWrites(
+        missed: List<Pair<QuestionEntity, String>>,
+        masteredIds: List<String>,
+        historyRecord: ExamHistoryEntity
+    ) {
+        if (missed.isNotEmpty()) {
+            val previousById = mistakeDao
+                .getMistakesByIds(missed.map { it.first.id })
+                .associateBy { it.questionId }
+            val now = System.currentTimeMillis()
+            val entries = missed.map { (question, picked) ->
+                val previous = previousById[question.id]
+                MistakeEntryEntity(
+                    questionId = question.id,
+                    subject = question.subject,
+                    lastPickedOption = picked,
+                    wrongCount = (previous?.wrongCount ?: 0) + 1,
+                    lastMissedAt = now,
+                    mastered = false,
+                    easeFactor = previous?.easeFactor ?: 2.5,
+                    intervalDays = previous?.intervalDays ?: 0,
+                    repetitions = previous?.repetitions ?: 0,
+                    dueEpochDay = previous?.dueEpochDay ?: (now / 86_400_000L),
+                    topic = question.topic
+                )
+            }
+            mistakeDao.upsertMistakes(entries)
+        }
+        if (masteredIds.isNotEmpty()) {
+            mistakeDao.markMasteredBatch(masteredIds)
+        }
+        examHistoryDao.insertHistory(historyRecord)
     }
 
     private fun computeScoreSummariesOnly(

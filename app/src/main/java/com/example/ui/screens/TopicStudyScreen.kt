@@ -44,6 +44,7 @@ import com.example.data.model.JambTopicTaxonomy
 import com.example.data.model.TopicStudyGuides
 import com.example.data.model.UiState
 import com.example.ui.components.MissingDiagramFallbackCard
+import com.example.ui.components.formatAiText
 import com.example.ui.components.formatQuestionHtml
 import com.example.ui.components.isVisualQuestion
 import com.example.ui.components.resolveImageUrl
@@ -194,12 +195,12 @@ fun TopicStudyScreen(
                                 when (val state = lesson) {
                                     UiState.Idle -> {
                                         val saved = cachedLesson?.lessonText
-                                        if (saved != null) Text(saved, style = MaterialTheme.typography.bodyMedium)
+                                        if (saved != null) Text(formatAiText(saved), style = MaterialTheme.typography.bodyMedium)
                                         else Text("No lesson yet. Generate a beginner-friendly explanation with worked JAMB examples.", style = MaterialTheme.typography.bodyMedium)
                                     }
                                     UiState.Loading -> CircularProgressIndicator()
-                                    is UiState.Streaming -> Text(state.partialText, style = MaterialTheme.typography.bodyMedium)
-                                    is UiState.Success -> Text(state.data, style = MaterialTheme.typography.bodyMedium)
+                                    is UiState.Streaming -> Text(formatAiText(state.partialText), style = MaterialTheme.typography.bodyMedium)
+                                    is UiState.Success -> Text(formatAiText(state.data), style = MaterialTheme.typography.bodyMedium)
                                     is UiState.Error -> Text(state.message, color = MaterialTheme.colorScheme.error)
                                 }
                                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

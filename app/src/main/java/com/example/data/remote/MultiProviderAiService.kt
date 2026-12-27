@@ -229,7 +229,10 @@ internal suspend fun <R> tryAiTextAttempts(
     return Result.failure(IllegalStateException(studentFacingAiFailureMessage(lastKind)))
 }
 
-class MultiProviderAiService {
+class MultiProviderAiService(
+    /** Resolves bundled/remote question diagrams into vision-ready inline images. */
+    private val imageLoader: QuestionImageLoader? = null
+) {
 
     private val jsonMediaType = "application/json; charset=utf-8".toMediaType()
 
@@ -320,33 +323,75 @@ class MultiProviderAiService {
             1. Why option ${question.correctOption.uppercase()} is right.
             2. Why student's pick ($pickedLabel) is wrong (or confirm if right).
             3. A short JAMB exam tip.
+
+            Formatting: write maths with plain Unicode symbols and simple HTML sub/sup only
+            (for example Δv = v₀t + ½at², sin θ, 10<sup>-3</sup>, H<sub>2</sub>O, x²).
+            NEVER use LaTeX (no \\frac, \\Delta, \\sqrt, $...$) and no Markdown (**bold**).
         """.trimIndent()
 
         val detectedImageUrl = extractImageUrlFromQuestion(question)
         if (!detectedImageUrl.isNullOrBlank()) {
             val primaryVisionKey = config.geminiVisionApiKey.trim().ifEmpty { config.apiKey.trim() }
-            if (primaryVisionKey.isEmpty() && config.openrouterApiKey.isBlank() && config.provider == AiProvider.GROQ) {
+            val hasOpenRouter = config.openrouterApiKey.isNotBlank()
+            if (primaryVisionKey.isEmpty() && !hasOpenRouter) {
                 return Result.success("I'm sorry, but I cannot see the diagram for this question as the active AI configuration is a text-only model. Please configure a Gemini Vision API key in Settings to analyze diagrams.")
             }
-            if (config.openrouterApiKey.isNotBlank()) {
-                return generateVisionExplanationOpenRouter(config, prompt, detectedImageUrl)
+            val loadedImage = resolveQuestionImage(detectedImageUrl)
+            if (loadedImage != null) {
+                if (hasOpenRouter) {
+                    val openRouterResult = generateVisionExplanationOpenRouter(config, prompt, loadedImage.dataUrl())
+                    if (openRouterResult.isSuccess || primaryVisionKey.isEmpty()) return openRouterResult
+                    val geminiResult = generateGeminiVisionExplanation(config, prompt, loadedImage, primaryVisionKey)
+                    return if (geminiResult.isSuccess) geminiResult else openRouterResult
+                }
+                return generateGeminiVisionExplanation(config, prompt, loadedImage, primaryVisionKey)
             }
-            if (primaryVisionKey.isNotEmpty()) {
-                return generateGeminiVisionExplanation(config, prompt, detectedImageUrl, primaryVisionKey)
+            // The diagram could not be read on this device: explain from the question text
+            // and say plainly that the diagram was not seen.
+            return generateText(
+                config = config,
+                prompt = prompt + "\n\nImportant: the diagram image could not be opened on this device. " +
+                    "Explain from the question text alone and briefly say you could not see the diagram.",
+                expectJson = false
+            ).map { answer ->
+                "I couldn't load the diagram on this device, so this explanation is based on the question text only.\n\n$answer"
             }
         }
 
         return generateText(config = config, prompt = prompt, expectJson = false)
     }
 
+    /**
+     * Resolves a question's image reference (bundled asset path, data URL or http URL)
+     * into base64 inline data. Returns null when the image cannot be read.
+     */
+    private suspend fun resolveQuestionImage(imageRef: String): QuestionImage? {
+        val trimmed = imageRef.trim()
+        val dataUrl = Regex("^data:(image/[A-Za-z0-9.+-]+);base64,(.+)$", RegexOption.DOT_MATCHES_ALL).find(trimmed)
+        if (dataUrl != null) {
+            return QuestionImage(
+                base64 = dataUrl.groupValues[2].replace(Regex("\\s+"), ""),
+                mimeType = dataUrl.groupValues[1]
+            )
+        }
+        return imageLoader?.load(trimmed)
+    }
+
+    private fun visionFailure(error: Exception): Result<String> = Result.failure(
+        IllegalStateException(
+            studentFacingAiFailureMessage(
+                if (error is java.io.IOException) AiFailureKind.NETWORK else AiFailureKind.UNKNOWN
+            )
+        )
+    )
+
     private suspend fun generateGeminiVisionExplanation(
         config: AiProviderConfig,
         prompt: String,
-        imageUrl: String,
+        image: QuestionImage,
         primaryKey: String
     ): Result<String> {
         val visionModel = config.geminiVisionModel.trim().ifEmpty { "gemini-3.5-flash-lite" }
-        val rawBase64 = imageUrl.replace(Regex("^data:image/[a-zA-Z]+;base64,"), "").trim()
 
         val payload = JSONObject().apply {
             put(
@@ -360,8 +405,8 @@ class MultiProviderAiService {
                                 JSONObject().put(
                                     "inlineData",
                                     JSONObject().apply {
-                                        put("mimeType", "image/jpeg")
-                                        put("data", rawBase64)
+                                        put("mimeType", image.mimeType)
+                                        put("data", image.base64)
                                     }
                                 )
                             )
@@ -371,34 +416,40 @@ class MultiProviderAiService {
             )
         }
 
-        var response = geminiApi.callGeminiGenerateContent(
-            model = visionModel,
-            apiKey = primaryKey,
-            body = payload.toString().toRequestBody(jsonMediaType)
-        )
-
-        val fallbackKey = if (primaryKey == config.geminiVisionApiKey.trim()) config.apiKey.trim() else config.geminiVisionApiKey.trim()
-        if ((!response.isSuccessful || response.code() == 429 || response.code() == 503) && fallbackKey.isNotEmpty()) {
-            response = geminiApi.callGeminiGenerateContent(
-                model = "gemini-3.6-flash",
-                apiKey = fallbackKey,
+        try {
+            var response = geminiApi.callGeminiGenerateContent(
+                model = visionModel,
+                apiKey = primaryKey,
                 body = payload.toString().toRequestBody(jsonMediaType)
             )
-        }
 
-        val rawBody = response.body()?.string().orEmpty()
+            val fallbackKey = if (primaryKey == config.geminiVisionApiKey.trim()) config.apiKey.trim() else config.geminiVisionApiKey.trim()
+            if ((!response.isSuccessful || response.code() == 429 || response.code() == 503) && fallbackKey.isNotEmpty()) {
+                response = geminiApi.callGeminiGenerateContent(
+                    model = "gemini-3.6-flash",
+                    apiKey = fallbackKey,
+                    body = payload.toString().toRequestBody(jsonMediaType)
+                )
+            }
 
-        if (!response.isSuccessful) {
-            return Result.failure(
-                IllegalStateException(studentFacingAiFailureMessage(aiFailureKindForHttpCode(response.code())))
-            )
-        }
+            val rawBody = response.body()?.string().orEmpty()
 
-        val text = extractGeminiText(rawBody)
-        return if (text.isBlank()) {
-            Result.failure(IllegalStateException(studentFacingAiFailureMessage(AiFailureKind.EMPTY)))
-        } else {
-            Result.success(text)
+            if (!response.isSuccessful) {
+                return Result.failure(
+                    IllegalStateException(studentFacingAiFailureMessage(aiFailureKindForHttpCode(response.code())))
+                )
+            }
+
+            val text = extractGeminiText(rawBody)
+            return if (text.isBlank()) {
+                Result.failure(IllegalStateException(studentFacingAiFailureMessage(AiFailureKind.EMPTY)))
+            } else {
+                Result.success(text)
+            }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            return visionFailure(e)
         }
     }
 
@@ -432,44 +483,50 @@ class MultiProviderAiService {
             }))
         }
 
-        var response = geminiApi.callOpenAiChatCompletions(
-            fullUrl = endpoint,
-            authorization = "Bearer $openrouterKey",
-            referer = "https://naijaprep.local",
-            appTitle = "NaijaPrep UTME",
-            body = payload.toString().toRequestBody(jsonMediaType)
-        )
-
-        if (response.code() == 429 || response.code() == 503) {
-            val fallbackPayload = JSONObject().apply {
-                put("model", "openrouter/free")
-                put("messages", JSONArray().put(JSONObject().apply {
-                    put("role", "user")
-                    put("content", contentArray)
-                }))
-            }
-            response = geminiApi.callOpenAiChatCompletions(
+        try {
+            var response = geminiApi.callOpenAiChatCompletions(
                 fullUrl = endpoint,
                 authorization = "Bearer $openrouterKey",
                 referer = "https://naijaprep.local",
                 appTitle = "NaijaPrep UTME",
-                body = fallbackPayload.toString().toRequestBody(jsonMediaType)
+                body = payload.toString().toRequestBody(jsonMediaType)
             )
-        }
 
-        val rawBody = response.body()?.string().orEmpty()
+            if (response.code() == 429 || response.code() == 503) {
+                val fallbackPayload = JSONObject().apply {
+                    put("model", "openrouter/free")
+                    put("messages", JSONArray().put(JSONObject().apply {
+                        put("role", "user")
+                        put("content", contentArray)
+                    }))
+                }
+                response = geminiApi.callOpenAiChatCompletions(
+                    fullUrl = endpoint,
+                    authorization = "Bearer $openrouterKey",
+                    referer = "https://naijaprep.local",
+                    appTitle = "NaijaPrep UTME",
+                    body = fallbackPayload.toString().toRequestBody(jsonMediaType)
+                )
+            }
 
-        if (!response.isSuccessful) {
-            return Result.failure(
-                IllegalStateException(studentFacingAiFailureMessage(aiFailureKindForHttpCode(response.code())))
-            )
-        }
+            val rawBody = response.body()?.string().orEmpty()
 
-        val text = extractOpenAiText(rawBody)
-        return if (text.isBlank()) {
-            Result.failure(IllegalStateException(studentFacingAiFailureMessage(AiFailureKind.EMPTY)))
-        } else {
-            Result.success(text)
+            if (!response.isSuccessful) {
+                return Result.failure(
+                    IllegalStateException(studentFacingAiFailureMessage(aiFailureKindForHttpCode(response.code())))
+                )
+            }
+
+            val text = extractOpenAiText(rawBody)
+            return if (text.isBlank()) {
+                Result.failure(IllegalStateException(studentFacingAiFailureMessage(AiFailureKind.EMPTY)))
+            } else {
+                Result.success(text)
+            }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            return visionFailure(e)
         }
     }
 
@@ -494,6 +551,7 @@ class MultiProviderAiService {
         val prompt = """
             Generate exactly $count original JAMB UTME-standard multiple-choice questions for ${subject.displayName} focused strictly on the syllabus topic: "$topic".
             $novelInstruction
+            Write maths with plain Unicode symbols (Δ, θ, ×, ÷, √, ², °, ≤, ≥) and simple HTML sub/sup only. Never use LaTeX or Markdown bold.
             Return ONLY a valid JSON array (no markdown fences, no commentary) where every item has:
             {
               "question": "string",
@@ -562,6 +620,7 @@ class MultiProviderAiService {
             appendLine("- If they ask about a subject concept, explain it in 3-4 short steps.")
             appendLine("- Always give the correct academic answer even when teasing.")
             appendLine("- Keep the whole reply under 180 words.")
+            appendLine("- Write maths with plain Unicode symbols and simple HTML sub/sup only (Δ, θ, ×, ÷, √, ², <sup>/<sub>). Never use LaTeX or Markdown bold.")
         }.trimIndent()
         if (hasImage) {
             if (config.openrouterApiKey.isNotBlank()) {
@@ -577,7 +636,12 @@ class MultiProviderAiService {
                     IllegalStateException("Image questions need a vision-capable AI key. Add a Gemini Vision key in Settings, then tap Try Again.")
                 )
             }
-            return generateGeminiVisionExplanation(config, prompt, imageBase64!!.trim(), visionKey)
+            return generateGeminiVisionExplanation(
+                config = config,
+                prompt = prompt,
+                image = QuestionImage(imageBase64!!.trim(), imageMime),
+                primaryKey = visionKey
+            )
         }
         return generateText(config = config, prompt = prompt, expectJson = false)
     }
@@ -606,6 +670,7 @@ class MultiProviderAiService {
             - Exactly four options A-D; only one is unambiguously correct.
             - The explanation states why the correct option is right and why a common trap is wrong.
             - Use plain text only: no HTML, no markdown, no extra commentary.
+            - Write maths with plain Unicode symbols (Δ, θ, ×, ÷, √, ², °, ≤, ≥). Never use LaTeX.
             Return ONLY a valid JSON object with these keys:
             {
               "subject": "biology" | "chemistry" | "crk" | "english" | "government" | "literature" | "mathematics" | "physics",
@@ -656,6 +721,8 @@ class MultiProviderAiService {
             3. One worked JAMB-style example with full working.
             4. Two traps JAMB commonly sets in this topic.
             Keep it under 350 words and format with short paragraphs.
+            Formatting: write maths with plain Unicode symbols and simple HTML sub/sup only
+            (for example Δ, θ, ×, ÷, √, ², 10<sup>-3</sup>). Never use LaTeX or Markdown bold.
         """.trimIndent()
         return generateText(config = config, prompt = prompt, expectJson = false)
     }

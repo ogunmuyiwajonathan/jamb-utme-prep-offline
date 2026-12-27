@@ -189,7 +189,12 @@ abstract class NaijaPrepDatabase : RoomDatabase() {
                 ).addMigrations(
                     MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4,
                     MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7
-                ).build().also { INSTANCE = it }
+                )
+                    // WAL keeps exam grading, mistake writes and snapshots fast: one fsync
+                    // per transaction instead of the slow default journal.
+                    .setJournalMode(RoomDatabase.JournalMode.WRITE_AHEAD_LOGGING)
+                    .build()
+                    .also { INSTANCE = it }
             }
         }
     }

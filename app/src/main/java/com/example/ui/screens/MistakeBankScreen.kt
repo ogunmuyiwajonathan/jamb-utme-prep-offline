@@ -61,6 +61,7 @@ import com.example.data.model.UiState
 import com.example.ui.components.ActionButtonSpec
 import com.example.ui.components.AiNoticeBanner
 import com.example.ui.components.AppActionButtonRow
+import com.example.ui.components.formatAiText
 import com.example.ui.components.formatQuestionHtml
 import com.example.ui.theme.NaijaPrepThemeTokens
 import com.example.ui.viewmodel.MistakeBankUiState
@@ -389,12 +390,12 @@ private fun MistakeCard(
                                 }
                             }
                             is UiState.Streaming -> Text(
-                                text = aiState.partialText,
+                                text = formatAiText(aiState.partialText),
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurface
                             )
                             is UiState.Success -> Text(
-                                text = aiState.data,
+                                text = formatAiText(aiState.data),
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurface
                             )

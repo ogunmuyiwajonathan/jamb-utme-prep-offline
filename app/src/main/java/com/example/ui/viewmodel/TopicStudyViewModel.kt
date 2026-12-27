@@ -7,6 +7,7 @@ import com.example.data.local.CachedTopicLessonEntity
 import com.example.data.local.QuestionEntity
 import com.example.data.model.JambSubject
 import com.example.data.model.UiState
+import com.example.data.remote.toStudentFacingAiMessage
 import com.example.data.repository.StudyRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -99,7 +100,7 @@ class TopicStudyViewModel(private val repository: StudyRepository) : ViewModel()
                 }
                 .onFailure { error ->
                     _lesson.value = UiState.Error(
-                        error.localizedMessage ?: "Could not generate the lesson. Check your AI key in Settings."
+                        error.toStudentFacingAiMessage()
                     )
                 }
         }

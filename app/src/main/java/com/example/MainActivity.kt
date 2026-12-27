@@ -297,7 +297,9 @@ fun NaijaPrepApp(
             prefsRepo = prefsRepo,
             aiTutorRepository = UnifiedAiTutorRepository(
                 prefsRepo = prefsRepo,
-                remoteService = MultiProviderAiService()
+                remoteService = MultiProviderAiService(
+                    imageLoader = com.example.data.remote.AndroidQuestionImageLoader(context)
+                )
             ),
             bundledImporter = BundledAlocImporter(
                 context = context,
@@ -305,7 +307,8 @@ fun NaijaPrepApp(
                 prefsRepo = prefsRepo
             ),
             flagDao = db.flagDao(),
-            reportDao = db.questionReportDao()
+            reportDao = db.questionReportDao(),
+            database = db
         )
     }
 

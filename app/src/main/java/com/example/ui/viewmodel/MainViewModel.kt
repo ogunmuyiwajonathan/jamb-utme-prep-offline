@@ -13,6 +13,7 @@ import com.example.data.model.JambSubject
 import com.example.data.model.StudyStreakInfo
 import com.example.data.model.ThemeMode
 import com.example.data.model.UiState
+import com.example.data.remote.toStudentFacingAiMessage
 import com.example.data.repository.StudyRepository
 import com.example.data.update.shouldReopenUpdateOverlayOnForcedCheck
 import kotlinx.coroutines.flow.Flow
@@ -282,7 +283,7 @@ class MainViewModel(
                 _aiTestState.value = UiState.Success(msg)
             }.onFailure { err ->
                 _aiTestState.value = UiState.Error(
-                    err.localizedMessage ?: "API key test failed."
+                    err.toStudentFacingAiMessage()
                 )
             }
         }
@@ -301,7 +302,7 @@ class MainViewModel(
                 repository.savePreferredExamMode(mode)
                 val res = repository.startStandardExam(mode, isPracticeMode = isPracticeMode, examYear = examYear)
                 res.onSuccess { onReady() }
-                    .onFailure { _launchError.value = it.localizedMessage }
+                    .onFailure { _launchError.value = it.toStudentFacingAiMessage() }
             } finally {
                 _isLaunching.value = false
             }
@@ -335,7 +336,7 @@ class MainViewModel(
                     subjects = subjects
                 )
                 res.onSuccess { onReady() }
-                    .onFailure { _launchError.value = it.localizedMessage }
+                    .onFailure { _launchError.value = it.toStudentFacingAiMessage() }
             } finally {
                 _isLaunching.value = false
             }
@@ -347,7 +348,7 @@ class MainViewModel(
             _launchError.value = null
             val res = repository.startMistakeRetake(subjectFilter)
             res.onSuccess { onReady() }
-                .onFailure { _launchError.value = it.localizedMessage }
+                .onFailure { _launchError.value = it.toStudentFacingAiMessage() }
         }
     }
 
@@ -358,7 +359,7 @@ class MainViewModel(
             try {
                 repository.startDailySprint()
                     .onSuccess { onReady() }
-                    .onFailure { _launchError.value = it.localizedMessage }
+                    .onFailure { _launchError.value = it.toStudentFacingAiMessage() }
             } finally {
                 _isLaunching.value = false
             }
@@ -370,7 +371,7 @@ class MainViewModel(
             _launchError.value = null
             repository.startPastQuestionTopicDrill(subjectSlug, topic)
                 .onSuccess { onReady() }
-                .onFailure { _launchError.value = it.localizedMessage }
+                .onFailure { _launchError.value = it.toStudentFacingAiMessage() }
         }
     }
 
@@ -381,7 +382,7 @@ class MainViewModel(
                 minWrongCount = 2,
                 drillTitle = "Repeat Questions Drill"
             ).onSuccess { onReady() }
-                .onFailure { _launchError.value = it.localizedMessage }
+                .onFailure { _launchError.value = it.toStudentFacingAiMessage() }
         }
     }
 
@@ -390,7 +391,7 @@ class MainViewModel(
             _launchError.value = null
             repository.startBookmarkPractice(subjectFilter)
                 .onSuccess { onReady() }
-                .onFailure { _launchError.value = it.localizedMessage }
+                .onFailure { _launchError.value = it.toStudentFacingAiMessage() }
         }
     }
 
@@ -399,7 +400,7 @@ class MainViewModel(
             _launchError.value = null
             val res = repository.startSavedTopicDrill(subjectSlug, topic)
             res.onSuccess { onReady() }
-                .onFailure { _launchError.value = it.localizedMessage }
+                .onFailure { _launchError.value = it.toStudentFacingAiMessage() }
         }
     }
 

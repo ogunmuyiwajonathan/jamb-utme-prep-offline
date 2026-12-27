@@ -9,6 +9,7 @@ import com.example.data.local.QuestionEntity
 import com.example.data.model.SubjectScoreSummary
 import com.example.data.model.UiState
 import com.example.data.repository.LoadedExamSession
+import com.example.data.remote.toStudentFacingAiMessage
 import com.example.data.repository.StudyRepository
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
@@ -145,7 +146,7 @@ class ExamViewModel(private val repository: StudyRepository) : ViewModel() {
                 _state.update {
                     it.copy(
                         isLoading = false,
-                        loadError = err.localizedMessage ?: "Failed to load exam session."
+                        loadError = "Could not load the exam session. Go back and start the exam again."
                     )
                 }
             }
@@ -342,8 +343,7 @@ class ExamViewModel(private val repository: StudyRepository) : ViewModel() {
                 _state.update {
                     it.copy(
                         isSubmitting = false,
-                        submitError = e.localizedMessage?.takeIf { msg -> msg.isNotBlank() }
-                            ?: "Could not submit your exam. Check your connection and try again."
+                        submitError = "Could not submit your exam. Tap Submit Now to try again."
                     )
                 }
             }
@@ -396,7 +396,7 @@ class ExamViewModel(private val repository: StudyRepository) : ViewModel() {
                 _state.update {
                     it.copy(
                         aiTutorStates = it.aiTutorStates + (question.id to UiState.Error(
-                            e.localizedMessage ?: "Failed to generate AI explanation."
+                            e.toStudentFacingAiMessage()
                         ))
                     )
                 }

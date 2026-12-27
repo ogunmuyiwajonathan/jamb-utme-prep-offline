@@ -4,8 +4,10 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.AnimationSpec
 import androidx.compose.animation.core.FastOutLinearInEasing
 import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animate
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
@@ -65,6 +67,7 @@ import com.example.ui.components.isVisualQuestion
 import com.example.ui.components.resolveImageUrl
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -87,6 +90,7 @@ import com.example.data.local.QuestionEntity
 import com.example.data.model.JambSubject
 import com.example.data.model.UiState
 import com.example.ui.components.AiNoticeBanner
+import com.example.ui.components.formatAiText
 import com.example.ui.components.formatQuestionHtml
 import com.example.ui.theme.JetBrainsMonoFontFamily
 import com.example.ui.theme.NaijaPrepThemeTokens
@@ -96,11 +100,14 @@ import kotlinx.coroutines.launch
 import kotlin.math.abs
 import kotlin.math.roundToInt
 
-// Snappy flashcard motion timings (shared by flip, fly-out and snap-back).
-private const val FLIP_DURATION_MILLIS = 150
+// Flashcard motion timings: the Q/A flip is a full springy card turn in BOTH directions
+// (question→answer and answer→question); swipes stay snappy.
+private val FlipRotationSpec = spring<Float>(
+    dampingRatio = Spring.DampingRatioNoBouncy,
+    stiffness = Spring.StiffnessMedium
+)
 private const val SWIPE_FLY_OUT_MILLIS = 120
 private const val SNAP_BACK_MILLIS = 160
-private val FlipRotationSpec = tween<Float>(durationMillis = FLIP_DURATION_MILLIS, easing = FastOutSlowInEasing)
 private val SwipeFlyOutSpec = tween<Float>(durationMillis = SWIPE_FLY_OUT_MILLIS, easing = FastOutLinearInEasing)
 private val SnapBackSpec = tween<Float>(durationMillis = SNAP_BACK_MILLIS, easing = FastOutSlowInEasing)
 
@@ -305,37 +312,42 @@ fun RapidFlashcardScreen(
                                 }
                             }
 
-                            // Active Top Flashcard
-                            TinderFlipFlashcard(
-                                item = currentCard,
-                                isFlipped = uiState.isFlipped,
-                                offsetX = offsetX,
-                                swipeThresholdPx = swipeThresholdPx,
-                                aiExplainState = uiState.aiExplainState,
-                                aiTutorNotice = aiTutorNotice,
-                                onToggleFlip = onToggleFlip,
-                                onExplainAi = onExplainAi,
-                                onHorizontalDragStart = {
-                                    if (!isAnimatingOut) motionJob?.cancel()
-                                },
-                                onHorizontalDragDelta = { delta ->
-                                    if (!isAnimatingOut) {
-                                        offsetX += delta
-                                    }
-                                },
-                                onHorizontalDragEnd = {
-                                    if (isAnimatingOut) return@TinderFlipFlashcard
-                                    when {
-                                        offsetX > swipeThresholdPx -> triggerSwipeRight()
-                                        offsetX < -swipeThresholdPx -> triggerSwipeLeft()
-                                        else -> animateOffsetTo(0f, SnapBackSpec)
-                                    }
-                                },
-                                modifier = Modifier
-                                    .fillMaxSize()
-                                    .padding(bottom = 8.dp)
-                                    .testTag("flashcard_top_card")
-                            )
+                            // Active Top Flashcard. Keyed per card so a newly dealt card
+                            // starts flat on its question side (never inherits the previous
+                            // card's 180° answer rotation), and every flip — forward and back —
+                            // is animated by its own spring.
+                            key(currentCard.entry.questionId) {
+                                TinderFlipFlashcard(
+                                    item = currentCard,
+                                    isFlipped = uiState.isFlipped,
+                                    offsetX = offsetX,
+                                    swipeThresholdPx = swipeThresholdPx,
+                                    aiExplainState = uiState.aiExplainState,
+                                    aiTutorNotice = aiTutorNotice,
+                                    onToggleFlip = onToggleFlip,
+                                    onExplainAi = onExplainAi,
+                                    onHorizontalDragStart = {
+                                        if (!isAnimatingOut) motionJob?.cancel()
+                                    },
+                                    onHorizontalDragDelta = { delta ->
+                                        if (!isAnimatingOut) {
+                                            offsetX += delta
+                                        }
+                                    },
+                                    onHorizontalDragEnd = {
+                                        if (isAnimatingOut) return@TinderFlipFlashcard
+                                        when {
+                                            offsetX > swipeThresholdPx -> triggerSwipeRight()
+                                            offsetX < -swipeThresholdPx -> triggerSwipeLeft()
+                                            else -> animateOffsetTo(0f, SnapBackSpec)
+                                        }
+                                    },
+                                    modifier = Modifier
+                                        .fillMaxSize()
+                                        .padding(bottom = 8.dp)
+                                        .testTag("flashcard_top_card")
+                                )
+                            }
                         }
 
                         // Swipe Instructions Hint + Quick Action Buttons
@@ -951,12 +963,12 @@ private fun FlashcardAnswerFace(
                             }
                         }
                         is UiState.Streaming -> Text(
-                            text = aiExplainState.partialText,
+                            text = formatAiText(aiExplainState.partialText),
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurface
                         )
                         is UiState.Success -> Text(
-                            text = aiExplainState.data,
+                            text = formatAiText(aiExplainState.data),
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurface
                         )

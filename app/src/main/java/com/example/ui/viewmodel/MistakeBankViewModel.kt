@@ -7,6 +7,7 @@ import com.example.data.ai.AiStreamChunk
 import com.example.data.local.MistakeWithQuestion
 import com.example.data.local.QuestionEntity
 import com.example.data.model.UiState
+import com.example.data.remote.toStudentFacingAiMessage
 import com.example.data.repository.StudyRepository
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -89,7 +90,7 @@ class MistakeBankViewModel(private val repository: StudyRepository) : ViewModel(
                 throw e
             } catch (e: Exception) {
                 _aiStates.update {
-                    it + (question.id to UiState.Error(e.localizedMessage ?: "Failed to load explanation."))
+                    it + (question.id to UiState.Error(e.toStudentFacingAiMessage()))
                 }
             }
         }
